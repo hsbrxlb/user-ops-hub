@@ -1,33 +1,8 @@
-// 可复用Skills：卡片印记、页内阅读 Markdown、复制与下载。
+// 可复用Skills：页内阅读 Markdown、复制与下载。
 (() => {
   const gallery = document.querySelector('#sg-gallery');
   const detail = document.querySelector('#sg-detail');
   if (!gallery || !detail) return;
-
-  // 由技能名生成固定的印记：几道同心弧加一个落点，像一枚手盖的章。
-  const hash = (text) => [...text].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
-  const glyph = (seed) => {
-    let h = hash(seed);
-    const rand = () => { h = (h * 1103515245 + 12345) >>> 0; return (h >>> 8) / 16777216; };
-    const rings = 3 + Math.floor(rand() * 3);
-    let paths = '';
-    for (let i = 0; i < rings; i += 1) {
-      const r = 10 + i * (30 / rings) + rand() * 3;
-      const start = rand() * Math.PI * 2;
-      const sweep = Math.PI * (0.6 + rand() * 1.2);
-      const x1 = 50 + r * Math.cos(start);
-      const y1 = 50 + r * Math.sin(start);
-      const x2 = 50 + r * Math.cos(start + sweep);
-      const y2 = 50 + r * Math.sin(start + sweep);
-      const width = (0.8 + rand() * 1.8).toFixed(2);
-      paths += `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} A${r.toFixed(1)} ${r.toFixed(1)} 0 ${sweep > Math.PI ? 1 : 0} 1 ${x2.toFixed(1)} ${y2.toFixed(1)}" stroke-width="${width}"/>`;
-    }
-    const angle = rand() * Math.PI * 2;
-    const dist = 8 + rand() * 30;
-    const dot = `<circle cx="${(50 + dist * Math.cos(angle)).toFixed(1)}" cy="${(50 + dist * Math.sin(angle)).toFixed(1)}" r="${(2.5 + rand() * 3).toFixed(1)}" fill="currentColor" stroke="none"/>`;
-    return `<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round">${paths}${dot}</svg>`;
-  };
-  document.querySelectorAll('.sg-glyph').forEach((el) => { el.innerHTML = glyph(el.dataset.seed); });
 
   let index = null;
   const loadIndex = async () => {
@@ -78,14 +53,18 @@
     } catch (error) { meta = null; }
     if (!meta) {
       detail.querySelector('#sg-detail-title').textContent = '没有找到这个 Skill';
-      md.innerHTML = '<p><a href="#">回到全部 Skills</a></p>';
+      md.innerHTML = '<p><a href="#">返回可复用Skills</a></p>';
       return;
     }
-    const shelf = index.shelves.find((s) => s.id === meta.shelf);
     detail.querySelector('#sg-detail-title').textContent = meta.title;
     detail.querySelector('#sg-detail-does').textContent = meta.does;
-    const [y, m, d] = meta.updated.split('-');
-    detail.querySelector('#sg-detail-meta').textContent = `${meta.name}.md · ${shelf ? shelf.title : ''} · ${meta.tags.join(' · ')} · 更新于 ${Number(m)}月${Number(d)}日`;
+    const [, m, d] = meta.updated.split('-');
+    const metaLine = detail.querySelector('#sg-detail-meta');
+    metaLine.replaceChildren(...[`${meta.name}.md`, `${Number(m)}月${Number(d)}日更新`].map((text) => {
+      const span = document.createElement('span');
+      span.textContent = text;
+      return span;
+    }));
     const download = detail.querySelector('#sg-download');
     download.href = `skills/${meta.name}.md`;
     download.setAttribute('download', `${meta.name}.md`);
