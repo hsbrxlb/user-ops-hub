@@ -125,7 +125,7 @@ for (const file of publicFiles.filter((item) => path.extname(item) === '.html'))
 const skillsDirectory = path.join(root, 'skills');
 const skillsIndex = path.join(skillsDirectory, 'index.json');
 if (!fs.existsSync(skillsIndex)) {
-  errors.push('技能画廊缺少 skills/index.json');
+  errors.push('可复用Skills缺少 skills/index.json');
 } else {
   const { skills } = JSON.parse(fs.readFileSync(skillsIndex, 'utf8'));
   const markdownFiles = fs.readdirSync(skillsDirectory).filter((name) => name.endsWith('.md'));

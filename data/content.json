@@ -79,7 +79,7 @@
     },
     {
       "id": "skills",
-      "label": "技能画廊",
+      "label": "可复用Skills",
       "file": "skills.html",
       "group": "社媒内容"
     },

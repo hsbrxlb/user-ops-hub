@@ -58,7 +58,7 @@ Hub 按部门任务线汇集项目进展、上下文与下载资产，通过 Git
 
 - `flipbooks.html`：Flip Book Demo（翻页书），进入 Brand Story 与 Car Owner Survey
 - `mascot.html`：展示公牛布诺与随行的救援板小伙伴，包含五张角色图与两张社媒、周边场景图；六类应用示意、角色表达与数字素材下载分别有锚点。`data/mascot-kit.json`只收公开安全内容，素材路径和哈希由`check-mascot-page.js`核对；内部确认与厂家材料不进入公开包。
-- `mascot-workflow.html` 跳转 `mascot.html#design-workflow`；Bruno 页合并角色迭代、应用与素材、设计技能，设计说明可从技能画廊打开。
+- `mascot-workflow.html` 跳转 `mascot.html#design-workflow`；Bruno 页合并角色迭代、应用与素材、设计技能，设计说明可从可复用Skills打开。
 - 侧栏包含 Discord 频道设计和品牌口吻，沿用对应的 `topic.html?slug=...` 网址。邀请活动归社区与邮件，首批触达归用户与市场研究。
 - Discord 配置位于频道结构下方；没有实际用途证据的机器人与空配置区不显示。品牌表达页包含品牌名大小写建议和六个双语场景示例，示例不代表已发送消息。
 - 原“公开信号与用户关系”网址兼容跳转至讨论卡片；页面已移除通用处理流程说明，旧 `#feedback-method` 链接仍可打开。

@@ -1,4 +1,4 @@
-// 技能画廊：卡片印记、页内阅读 Markdown、复制与下载。
+// 可复用Skills：卡片印记、页内阅读 Markdown、复制与下载。
 (() => {
   const gallery = document.querySelector('#sg-gallery');
   const detail = document.querySelector('#sg-detail');
@@ -61,7 +61,7 @@
   const showGallery = () => {
     detail.hidden = true;
     gallery.hidden = false;
-    document.title = '技能画廊｜海外用户运营 Hub';
+    document.title = '可复用Skills｜海外用户运营 Hub';
     window.scrollTo(0, galleryScroll);
   };
 
@@ -77,8 +77,8 @@
       meta = (await loadIndex()).skills.find((s) => s.name === name);
     } catch (error) { meta = null; }
     if (!meta) {
-      detail.querySelector('#sg-detail-title').textContent = '没有找到这个技能';
-      md.innerHTML = '<p><a href="#">回到全部技能</a></p>';
+      detail.querySelector('#sg-detail-title').textContent = '没有找到这个 Skill';
+      md.innerHTML = '<p><a href="#">回到全部 Skills</a></p>';
       return;
     }
     const shelf = index.shelves.find((s) => s.id === meta.shelf);
@@ -90,7 +90,7 @@
     download.href = `skills/${meta.name}.md`;
     download.setAttribute('download', `${meta.name}.md`);
     detail.querySelector('#sg-copied').textContent = '';
-    document.title = `${meta.title}｜技能画廊`;
+    document.title = `${meta.title}｜可复用Skills`;
     detail.querySelector('#sg-detail-title').setAttribute('tabindex', '-1');
     detail.querySelector('#sg-detail-title').focus({ preventScroll: true });
     try {

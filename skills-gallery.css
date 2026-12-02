@@ -1,4 +1,4 @@
-/* 技能画廊：像一排排书架，卡片只用细线、字重和暖金印记区分。 */
+/* 可复用Skills：像一排排书架，卡片只用细线、字重和暖金印记区分。 */
 .skills-gallery { --sg-rule: var(--border); }
 @media (min-width: 1181px) {
   .main-content.skills-gallery { width: min(var(--content-wide), calc(100% - 64px)); }
