@@ -144,7 +144,8 @@ h1{font:600 clamp(36px,5.2vw,60px)/1.02 "Pool Cond","Arial Narrow",sans-serif;le
     el.id = it.a;
     it.cur = it.pf[0];
     const multi = it.th.length > 1;
-    const dlLabel = multi ? 'Download ' + it.th.length : 'Download';
+    it.slide = 0;
+    const dlLabel = () => multi ? 'Download ' + (it.slide + 1) + '/' + it.th.length : 'Download';
     el.innerHTML =
       '<div class="shots"><div class="track">' +
       it.th.map((t, i) => '<a href="' + it.full[i] + '" target="_blank" rel="noopener"><img src="' + t + '" width="640" height="800" loading="lazy" decoding="async" alt="' + esc(it.purpose) + (multi ? ' (' + (i + 1) + ' of ' + it.th.length + ')' : '') + '"></a>').join('') +
@@ -157,7 +158,7 @@ h1{font:600 clamp(36px,5.2vw,60px)/1.02 "Pool Cond","Arial Narrow",sans-serif;le
       '</div><p class="cap" lang="en"></p>' +
       '<button type="button" class="zh-btn" aria-expanded="false">中文 ' + icon.down + '</button><p class="zh" lang="zh-CN" hidden>' + esc(it.zh) + '</p>' +
       '<div class="acts"><button type="button" class="act copy">' + icon.copy + '<span>Copy</span></button>' +
-      '<button type="button" class="act dl">' + icon.dl + '<span>' + dlLabel + '</span></button></div></div>';
+      '<button type="button" class="act dl">' + icon.dl + '<span>' + dlLabel() + '</span></button></div></div>';
     it.el = el;
     it.capEl = el.querySelector('.cap');
     setCap(it, it.cur);
@@ -172,9 +173,14 @@ h1{font:600 clamp(36px,5.2vw,60px)/1.02 "Pool Cond","Arial Narrow",sans-serif;le
     if (multi) {
       const track = el.querySelector('.track'), dots = [...el.querySelectorAll('.dots button')];
       dots.forEach((d, i) => d.addEventListener('click', () => track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' })));
+      it.go = i => track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
       track.addEventListener('scroll', () => {
         const i = Math.round(track.scrollLeft / track.clientWidth);
+        if (i === it.slide) return;
+        it.slide = i;
         dots.forEach((d, j) => d.setAttribute('aria-current', i === j));
+        const s = el.querySelector('.dl span');
+        if (!el.querySelector('.dl')._busy && !el.querySelector('.dl')._t) s.textContent = dlLabel();
       }, { passive: true });
     }
   });
@@ -193,7 +199,7 @@ h1{font:600 clamp(36px,5.2vw,60px)/1.02 "Pool Cond","Arial Narrow",sans-serif;le
     const s = btn.querySelector('span');
     s.textContent = text;
     clearTimeout(btn._t);
-    btn._t = setTimeout(() => { s.textContent = label; }, 1600);
+    btn._t = setTimeout(() => { btn._t = null; s.textContent = typeof label === 'function' ? label() : label; }, 1600);
   }
 
   async function copy(it, btn) {
@@ -228,23 +234,23 @@ h1{font:600 clamp(36px,5.2vw,60px)/1.02 "Pool Cond","Arial Narrow",sans-serif;le
   async function download(it, btn, label) {
     if (btn._busy) return;
     btn._busy = true;
+    clearTimeout(btn._t); btn._t = null;
     btn.querySelector('span').textContent = 'Downloading';
-    for (let i = 0; i < it.full.length; i++) {
-      const base = it.a + (it.full.length > 1 ? '-' + (i + 1) : '');
-      let blob, name = base + '.jpg';
-      try { blob = await toJpeg(it.full[i]); } catch (e) {
-        try { blob = await (await fetch(it.full[i])).blob(); name = base + '.webp'; } catch (e2) { blob = null; }
-      }
-      const a = document.createElement('a');
-      a.href = blob ? URL.createObjectURL(blob) : it.full[i];
-      a.download = blob ? name : '';
-      document.body.appendChild(a); a.click(); a.remove();
-      if (blob) setTimeout(() => URL.revokeObjectURL(a.href), 10000);
-      if (i < it.full.length - 1) await new Promise(r => setTimeout(r, 400));
+    const i = it.slide || 0, multi = it.full.length > 1;
+    const base = it.a + (multi ? '-' + (i + 1) : '');
+    let blob, name = base + '.jpg';
+    try { blob = await toJpeg(it.full[i]); } catch (e) {
+      try { blob = await (await fetch(it.full[i])).blob(); name = base + '.webp'; } catch (e2) { blob = null; }
     }
+    const a = document.createElement('a');
+    a.href = blob ? URL.createObjectURL(blob) : it.full[i];
+    a.download = blob ? name : '';
+    document.body.appendChild(a); a.click(); a.remove();
+    if (blob) setTimeout(() => URL.revokeObjectURL(a.href), 10000);
     btn._busy = false;
     flash(btn, 'Downloaded', label);
     live.textContent = 'Image downloaded';
+    if (multi && i < it.full.length - 1) setTimeout(() => it.go(i + 1), 700);
   }
 
   function chips() {
