@@ -1069,10 +1069,9 @@ async function preparePackage(article, { data = D, config = D.config, asset = si
   if (photos.length) files.set('internal/asset-provenance.json', strToU8(A.jsonFile(provenance)));
   for (const [src, bytes] of uploads) files.set(`public/${src}`, bytes);
   for (const [path, content] of site.files) files.set(`dist/${path}`, strToU8(content));
-  for (const path of ['site.css', 'site.js', ...site.publicAssets]) {
-    const bytes = uploads.get(path) || await asset(path);
-    if (bytes) files.set(`dist/${path}`, bytes);
-  }
+  const paths = ['site.css', 'site.js', ...site.publicAssets];
+  const loaded = await Promise.all(paths.map(async path => uploads.get(path) || asset(path)));
+  paths.forEach((path, i) => { if (loaded[i]) files.set(`dist/${path}`, loaded[i]); });
   return { entries, photos, files, site, links, trucksChanged, data: { catalog: saved, editorial, provenance } };
 }
 
@@ -1182,7 +1181,7 @@ async function openPublish() {
   await flushSave();
   const article = onTrucks() ? null : current;
   let pkg;
-  try { pkg = await preparePackage(article); }
+  try { pkg = await preparePackage(article, { asset: async () => null }); }
   catch (err) { pkg = { error: err.message }; }
   const body = $('#publish-body');
   if (pkg.error) {
@@ -1221,11 +1220,17 @@ async function openPublish() {
         </div>
       </details>
       ${r ? exportLinks(r) : ''}`;
-    $('#download-pack').addEventListener('click', () => {
-      const entries = {}; for (const [p, bytes] of pkg.files) entries[p] = [bytes, { level: /\.(jpe?g|png|webp|woff2)$/.test(p) ? 0 : 6 }];
-      const stamp = A.today().replace(/-/g, '');
-      download(`oedro-guides-${name}-${stamp}.zip`, new Blob([zipSync(entries, { mtime: new Date() })], { type: 'application/zip' }));
-      toast('发布包已下载');
+    $('#download-pack').addEventListener('click', async e => {
+      const button = e.currentTarget;
+      button.disabled = true; button.textContent = '正在打包…';
+      try {
+        const full = await preparePackage(article);
+        const entries = {}; for (const [p, bytes] of full.files) entries[p] = [bytes, { level: /\.(jpe?g|png|webp|woff2)$/.test(p) ? 0 : 6 }];
+        const stamp = A.today().replace(/-/g, '');
+        download(`oedro-guides-${name}-${stamp}.zip`, new Blob([zipSync(entries, { mtime: new Date() })], { type: 'application/zip' }));
+        toast('发布包已下载');
+      } catch { toast('打包没成功，请检查网络后再点一次'); }
+      button.disabled = false; button.textContent = '下载发布包';
     });
   }
   publishDlg.showModal();
