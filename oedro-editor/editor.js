@@ -2,33 +2,41 @@
 // The preview and the publish package use the same templates and render code as the site build.
 import { Editor, Node, Extension, mergeAttributes, generateJSON, StarterKit, Link, Placeholder, Suggestion, PluginKey, zipSync, strToU8, marked } from './editor-lib/vendor.js';
 import * as A from './editor-lib/article.mjs';
-import { shell, articlePage } from './editor-lib/templates.mjs';
+import { shell, articlePage, readingMinutes } from './editor-lib/templates.mjs';
 import { renderSite } from './editor-lib/site-render.mjs';
+import { visibleIn } from './editor-lib/editorial.mjs';
+import { dataURLBytes, coverCopies, canWriteWebp, WEBP_NEEDED } from './images.js';
+import { initVehicles } from './vehicles.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = A.esc;
 const debounce = (fn, ms) => { let t; const d = (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; d.flush = () => { clearTimeout(t); fn(); }; return d; };
+let unsaved = false;    // typed since the last save
 const newId = p => `${p}${Date.now().toString(36)}${Math.random().toString(36).slice(2, 7)}`;
 const timeLabel = t => new Date(t).toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' });
 const dayLabel = t => { const d = new Date(t), n = new Date(); return d.toDateString() === n.toDateString() ? `今天 ${timeLabel(t)}` : `${d.getMonth() + 1}月${d.getDate()}日 ${timeLabel(t)}`; };
-const SAMPLE_COVERS = { 'tonneau-cover-car-wash.md': 'assets/tonneau-cover-troubleshooting.jpg', 'running-boards-nerf-bars-rock-sliders.md': 'assets/how-to-choose-running-boards-fitment.jpg' };
 const PLACEHOLDER_COVER = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900"><rect width="1200" height="900" fill="#e9edf1"/><g fill="none" stroke="#9aa6b2" stroke-width="10"><rect x="480" y="360" width="240" height="180" rx="18"/><path d="M480 500l70-70 70 70 40-40 60 60"/></g></svg>');
 
-let D = {};             // site data: catalog, faqs, editorial, site, provenance, designAssets, config
+let D = {};             // site data: catalog, faqs, editorial, store, products, provenance, designAssets, config
 let drafts = [];
 let current = null;
 let editor = null;
 let storage = null;
 let lastPreview = '';
 let built = null;       // latest buildRecord result for the current draft
+let vehicles = null;    // truck list (车型)
 
 /* ================= storage ================= */
 function openStore() {
   return new Promise(resolve => {
     try {
-      const req = indexedDB.open('oedro-guides-editor', 1);
-      req.onupgradeneeded = () => req.result.createObjectStore('drafts', { keyPath: 'id' });
+      const req = indexedDB.open('oedro-guides-editor', 2);
+      req.onupgradeneeded = () => {
+        const has = name => req.result.objectStoreNames.contains(name);
+        if (!has('drafts')) req.result.createObjectStore('drafts', { keyPath: 'id' });
+        if (!has('meta')) req.result.createObjectStore('meta', { keyPath: 'id' });
+      };
       req.onsuccess = () => resolve(req.result);
       req.onerror = () => resolve(null);
       req.onblocked = () => resolve(null);
@@ -41,8 +49,18 @@ const tx = (mode, fn) => new Promise((resolve, reject) => {
 });
 async function loadDrafts() { if (!storage) return []; try { return (await tx('readonly', s => s.getAll())) || []; } catch { return []; } }
 const savedEl = () => $('#saved');
+const meta = (mode, fn) => new Promise((resolve, reject) => {
+  const t = storage.transaction('meta', mode); const r = fn(t.objectStore('meta'));
+  t.oncomplete = () => resolve(r?.result); t.onerror = () => reject(t.error); t.onabort = () => reject(t.error);
+});
+const loadVehicles = async () => { if (!storage) return null; try { return (await meta('readonly', s => s.get('vehicles')))?.value || null; } catch { return null; } };
+async function saveVehicles(value) {
+  try { await meta('readwrite', s => s.put({ id: 'vehicles', value })); savedEl().textContent = `已保存 ${timeLabel(Date.now())}`; savedEl().dataset.state = 'ok'; }
+  catch { savedEl().textContent = '没能保存到本机，关闭页面前请先下载'; savedEl().dataset.state = 'bad'; }
+}
 async function saveNow() {
   if (!current) return;
+  unsaved = false;
   current.doc = editor.getJSON();
   current.updatedAt = Date.now();
   try { localStorage.setItem('oedro-guides-editor-current', current.id); } catch {}
@@ -54,8 +72,9 @@ async function saveNow() {
     savedEl().textContent = '没能保存到本机：浏览器空间不足'; savedEl().dataset.state = 'bad';
   }
 }
-const saveSoon = debounce(saveNow, 500);
-function dirty() { savedEl().textContent = '正在保存…'; savedEl().dataset.state = ''; saveSoon(); }
+const saveSoon = debounce(() => unsaved && saveNow(), 500);
+const flushSave = () => unsaved ? saveNow() : null;
+function dirty() { unsaved = true; savedEl().textContent = '正在保存…'; savedEl().dataset.state = ''; saveSoon(); }
 async function removeDraft(id) { if (storage) try { await tx('readwrite', s => s.delete(id)); } catch {} }
 
 function newDraft(fields = A.blankFields(), doc = { type: 'doc', content: [{ type: 'paragraph' }] }) {
@@ -93,8 +112,16 @@ const BlockStyle = Extension.create({
   }
 });
 
+// On the clipboard an uploaded image travels as assets/draft-<id>.jpg; the picture itself stays in the draft.
 function imageAttrs(img, caption) {
   const src = img.getAttribute('src') || '';
+  const id = src.match(/^assets\/draft-(i[a-z0-9]+)\.jpg$/)?.[1];
+  if (id) {
+    const photo = current?.images?.[id] || drafts.find(d => d.images?.[id])?.images[id];
+    if (!photo) return false;
+    current.images[id] = photo;
+    return { src: '', imageId: id, alt: img.getAttribute('alt') || '', caption: caption || '', width: photo.width, height: photo.height };
+  }
   if (!/^assets\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|svg|webp)$/.test(src)) return false;
   return { src, imageId: '', alt: img.getAttribute('alt') || '', caption: caption || '', width: Number(img.getAttribute('width')) || 1200, height: Number(img.getAttribute('height')) || 800 };
 }
@@ -111,7 +138,7 @@ const Figure = Node.create({
   },
   renderHTML({ node }) {
     const a = node.attrs;
-    return ['figure', {}, ['img', mergeAttributes({ src: a.src, alt: a.alt, width: a.width, height: a.height })], ...(a.caption ? [['figcaption', {}, a.caption]] : [])];
+    return ['figure', {}, ['img', mergeAttributes({ src: a.imageId ? `assets/draft-${a.imageId}.jpg` : a.src, alt: a.alt, width: a.width, height: a.height })], ...(a.caption ? [['figcaption', {}, a.caption]] : [])];
   },
   addNodeView() {
     return ({ node, getPos, editor: ed }) => {
@@ -457,7 +484,6 @@ function toggleStyle(open = stylePop.hidden) {
 }
 addEventListener('resize', placeStyle);
 new ResizeObserver(() => placeStyle()).observe($('#write'));
-new ResizeObserver(() => placeStyle()).observe($('#write'));
 $('#sp-close').addEventListener('click', () => { toggleStyle(false); editor.commands.focus(); });
 stylePop.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); toggleStyle(false); styleBtn.focus(); } });
 // clicking a control must not move the text selection the panel is editing (Safari moves it on mousedown)
@@ -615,13 +641,20 @@ $('#library-grid').addEventListener('click', e => {
 
 /* ================= settings ================= */
 const form = $('#settings');
-function rowsHTML(list, name) {
-  return (list.length ? list : []).map((l, i) => `<li class="row" data-i="${i}">
-    <label><span class="sr-only">名称</span><input data-k="title" value="${esc(l.title)}" placeholder="${name === 'sources' ? '来源名称，例如 Ford: 2024 F-150 specifications' : '产品名称'}"></label>
+function rowsHTML(list) {
+  return list.map((l, i) => `<li class="row" data-i="${i}">
+    <label><span class="sr-only">名称</span><input data-k="title" value="${esc(l.title)}" placeholder="来源名称，例如 Ford: 2024 F-150 specifications"></label>
     <label><span class="sr-only">网址</span><input data-k="url" value="${esc(l.url)}" placeholder="https://…" inputmode="url" spellcheck="false"></label>
     <button type="button" class="icon-btn" data-remove aria-label="删除这一条"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button></li>`).join('');
 }
-function paintRows() { for (const name of ['sources', 'productLinks']) $(`#${name}`).innerHTML = rowsHTML(current.fields[name], name); }
+function paintRows() { $('#sources').innerHTML = rowsHTML(current.fields.sources); }
+function paintProducts() {
+  const picked = new Set(current.fields.productLinks.map(l => l.url));
+  const known = D.products.filter(p => p.available || picked.has(p.url));
+  const unknown = current.fields.productLinks.filter(l => !D.products.some(p => p.url === l.url));
+  $('#products').innerHTML = [...unknown.map(l => ({ url: l.url, name: l.title || l.url, note: '不在产品清单里，请取消' })), ...known.map(p => ({ url: p.url, name: p.name, note: p.kind === 'collection' ? '合集页' : '产品页' }))]
+    .map(p => `<label class="rel"><input type="checkbox" value="${esc(p.url)}"${picked.has(p.url) ? ' checked' : ''}><span>${esc(p.name)}<small>${p.note}</small></span></label>`).join('');
+}
 function paintRelated() {
   const f = current.fields, slug = built?.record.slug;
   const options = D.catalog.filter(a => a.status !== 'draft' && a.slug !== slug && a.id !== current.sourceId);
@@ -637,7 +670,7 @@ function fillSettings() {
   const original = originalRecord();
   $('#status-legacy').hidden = original?.status !== 'legacy-demo';
   for (const r of form.elements.status) r.checked = r.value === f.status;
-  paintRows(); paintCover(); paintRelated(); paintStatus();
+  paintRows(); paintProducts(); paintCover(); paintRelated(); paintStatus();
 }
 function paintStatus() {
   const f = current.fields;
@@ -654,6 +687,10 @@ form.addEventListener('input', e => {
   else if (el.name === 'coverCaption' && f.cover) f.cover.caption = el.value;
   else if (el.name === 'status') { f.status = el.value; paintStatus(); }
   else if (el.name === 'pinTop') f.pinTop = el.checked;
+  else if (el.closest('#products')) {
+    const old = new Map(f.productLinks.map(l => [l.url, l]));
+    f.productLinks = $$('#products input:checked').map(i => old.get(i.value) || { title: D.products.find(p => p.url === i.value).name, url: i.value });
+  }
   else if (el.closest('#related')) {
     f.related = $$('#related input:checked').map(i => i.value);
     paintRelated();
@@ -682,8 +719,9 @@ function refresh() {
   $('#kicker').textContent = rec.categoryLabel;
   $('#docs-name').textContent = rec.title || '未命名文章';
   document.title = `${rec.title || '未命名文章'} · OEDRO 文章编辑器`;
-  $('#word-count').textContent = `${built.words.toLocaleString('en-US')} 词 · ${rec.readingMinutes} 分钟`;
-  $('#reading').textContent = `${rec.readingMinutes} 分钟`;
+  const minutes = readingMinutes(rec);
+  $('#word-count').textContent = `${built.words.toLocaleString('en-US')} 词 · ${minutes} 分钟`;
+  $('#reading').textContent = `${minutes} 分钟`;
   paintPreview(rec);
   paintChecks(rec);
 }
@@ -691,14 +729,20 @@ const refreshSoon = debounce(() => refresh(), 150);
 
 function previewHTML(rec) {
   const c = current.fields.cover;
-  const cover = rec.cover ? { ...rec.cover, src: c.kind === 'upload' ? c.data : rec.cover.src } : { src: PLACEHOLDER_COVER, alt: '', width: 1200, height: 900 };
-  const shown = { ...rec, title: rec.title || 'Untitled guide', intro: rec.intro || 'Your intro answers the reader’s question in one or two sentences.', displayDate: D.site.launchDate, cover };
-  const visible = D.catalog.filter(a => a.status !== 'draft' && a.id !== rec.id);
+  // The templates ask for web-sized copies, which do not exist yet for a new photo: show the photo itself.
+  const fresh = !rec.cover || c.kind === 'upload';
+  const cover = fresh ? { src: 'assets/__cover__.jpg', alt: rec.cover?.alt || '', width: rec.cover?.width || 1200, height: rec.cover?.height || 900 } : rec.cover;
+  const shown = { ...rec, title: rec.title || 'Untitled guide', description: rec.description || 'Your intro answers the reader’s question in one or two sentences.', cover };
+  const visible = D.catalog.filter(a => visibleIn(a, D.config.mode) && a.id !== rec.id);
   const related = (rec.related.length ? rec.related.map(s => visible.find(a => a.slug === s)).filter(Boolean)
     : visible.filter(a => a.category === rec.category)).slice(0, D.editorial.relatedLimit);
   const footer = D.editorial.footerArticleIds.map(id => D.catalog.find(a => a.id === id)).filter(Boolean);
-  const page = articlePage({ article: shown, articles: [], relatedArticles: related, editorialPreview: rec.status !== 'approved' });
-  return shell({ ...page, active: 'blog', assetPrefix: '', footerArticles: footer, head: '<meta name="robots" content="noindex">' });
+  const products = rec.productLinks.map(l => D.products.find(p => p.url === l.url)).filter(p => p?.available);
+  const page = articlePage({ article: shown, relatedArticles: related, products, store: D.store });
+  const html = shell({ ...page, active: 'blog', assetPrefix: '', footerArticles: footer, store: D.store, head: '<meta name="robots" content="noindex">' });
+  if (!fresh) return html;
+  const src = rec.cover ? c.data : PLACEHOLDER_COVER;
+  return html.replace(/ srcset="assets\/__cover__[^"]*"/g, '').replace(/assets\/__cover__-(?:640|1280)\.webp/g, () => src);
 }
 const frame = $('#preview');
 function paintPreview(rec) {
@@ -780,7 +824,7 @@ function paintChecks(rec) {
   const counter = (name, len, lo, hi) => { const el = $(`[data-count=${name}]`); el.textContent = `${len} / ${hi}`; el.className = len >= lo && len <= hi ? 'is-ok' : len > hi ? 'is-bad' : ''; };
   counter('seoTitle', rec.seoTitle.length, 30, 60);
   counter('description', rec.description.length, 70, 160);
-  const problems = A.publishProblems(current, built, { catalog: D.catalog, originalId: current.sourceId });
+  const problems = A.publishProblems(current, built, { catalog: D.catalog, originalId: current.sourceId, products: D.products });
   $('#problems').innerHTML = problems.length
     ? problems.map(p => `<li><button type="button" data-field="${p.field}">${esc(p.text)}</button></li>`).join('')
     : '<li class="done">都齐了，可以发布</li>';
@@ -791,7 +835,7 @@ function paintChecks(rec) {
 const FIELD_TARGETS = {
   title: ['write', '#title'], intro: ['write', '#intro'], body: ['write', null], cover: ['write', '#cover-drop'],
   slug: ['settings', '#f-slug'], seoTitle: ['settings', '#f-seoTitle'], description: ['settings', '#f-description'], coverAlt: ['settings', '#f-coverAlt'],
-  sources: ['settings', '#sources'], productLinks: ['settings', '#productLinks'], approvalRef: ['settings', '#f-approvalRef'], rights: ['settings', '#f-rightsNote']
+  sources: ['settings', '#sources'], productLinks: ['settings', '#products'], approvalRef: ['settings', '#f-approvalRef'], rights: ['settings', '#f-rightsNote']
 };
 function goField(field) {
   const [view, sel] = FIELD_TARGETS[field] || ['write', null];
@@ -821,6 +865,19 @@ function setView(view) {
 $$('[data-view]').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
 wide.addEventListener('change', () => setView(desk.dataset.view));
 
+/* ================= 文章 / 车型 ================= */
+function setSection(section) {
+  document.body.dataset.section = section;
+  for (const b of $$('[data-section-tab]')) b.setAttribute('aria-pressed', String(b.dataset.sectionTab === section));
+  $('.desk').hidden = section !== 'articles';
+  $('#trucks').hidden = section !== 'trucks';
+  $('.docs').hidden = $('.views').hidden = section !== 'articles';
+  if (section === 'trucks') { toggleStyle(false); vehicles.show(); }
+  else requestAnimationFrame(() => { layout(); autosize(titleEl); autosize(introEl); });
+  try { history.replaceState(null, '', section === 'trucks' ? '#trucks' : location.pathname + location.search); } catch {}
+}
+for (const b of $$('[data-section-tab]')) b.addEventListener('click', () => setSection(b.dataset.sectionTab));
+
 /* ================= drafts menu ================= */
 const docsBtn = $('#docs-btn'), docsMenu = $('#docs-menu');
 function paintDocs() {
@@ -844,9 +901,10 @@ document.addEventListener('keydown', e => {
   else if (!stylePop.hidden && e.target.closest?.('.prose')) toggleStyle(false);
 });
 async function switchTo(d) {
-  if (current) await saveNow();
+  await flushSave();
   current = d; lastPreview = '';
   editor.commands.setContent(d.doc, { emitUpdate: false });
+  editor.view.updateState(editor.state.constructor.create({ doc: editor.state.doc, plugins: editor.state.plugins }));
   titleEl.value = d.fields.title; introEl.value = d.fields.intro;
   requestAnimationFrame(() => { autosize(titleEl); autosize(introEl); });
   refresh(); fillSettings(); paintToolbar();
@@ -856,7 +914,7 @@ $('#new-doc').addEventListener('click', async () => {
   const d = newDraft(); drafts.push(d); toggleDocs(false); await switchTo(d); await saveNow(); setView('write'); titleEl.focus();
 });
 docsMenu.addEventListener('click', async e => {
-  const open = e.target.closest('[data-open]'), del = e.target.closest('[data-delete]'), edit = e.target.closest('[data-edit]'), sample = e.target.closest('[data-sample]');
+  const open = e.target.closest('[data-open]'), del = e.target.closest('[data-delete]'), edit = e.target.closest('[data-edit]');
   if (open) { toggleDocs(false); await switchTo(drafts.find(d => d.id === open.dataset.open)); }
   if (del) {
     const d = drafts.find(x => x.id === del.dataset.delete);
@@ -872,14 +930,6 @@ docsMenu.addEventListener('click', async e => {
     const d = draftFromRecord(D.catalog.find(a => a.id === edit.dataset.edit));
     drafts.push(d); await switchTo(d); await saveNow(); toast('已打开，修改后在“发布”里生成新文件');
   }
-  if (sample) {
-    toggleDocs(false);
-    try {
-      const res = await fetch(`editor-lib/samples/${sample.dataset.sample}`); if (!res.ok) throw new Error();
-      const d = draftFromMarkdown(await res.text(), SAMPLE_COVERS[sample.dataset.sample]);
-      drafts.push(d); await switchTo(d); await saveNow(); toast('示例已载入为新草稿');
-    } catch { toast('示例没有载入，请刷新页面后再试'); }
-  }
 });
 $('#import-md').addEventListener('change', async e => {
   const file = e.target.files[0]; e.target.value = ''; toggleDocs(false);
@@ -889,7 +939,7 @@ $('#import-md').addEventListener('change', async e => {
 });
 
 function docFromHTML(html) { return generateJSON(html || '<p></p>', EXTENSIONS); }
-function draftFromMarkdown(text, coverSrc) {
+function draftFromMarkdown(text) {
   const { fields, markdown } = A.parseMarkdownFile(text);
   let md = markdown;
   const tail = md.match(/\n##\s+(Sources|Sources & further reading|References|参考来源)\s*\n([\s\S]*)$/i);
@@ -897,8 +947,6 @@ function draftFromMarkdown(text, coverSrc) {
     const links = [...tail[2].matchAll(/\[([^\]]+)\]\((https:[^)\s]+)\)/g)].map(m => ({ title: m[1], url: m[2] }));
     if (links.length) { fields.sources = links; md = md.slice(0, tail.index) + '\n'; }
   }
-  const cover = coverSrc && D.catalog.find(a => a.cover.src === coverSrc)?.cover;
-  if (cover) fields.cover = { kind: 'library', src: cover.src, alt: cover.alt, caption: '', width: cover.width, height: cover.height };
   return newDraft(fields, docFromHTML(cleanPastedHTML(marked.parse(md))));
 }
 function draftFromRecord(a) {
@@ -931,81 +979,120 @@ function migrateV1() {
 }
 
 /* ================= publish ================= */
-const dataURLBytes = url => { const b = atob(url.split(',')[1]); const u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; };
 async function sha256(bytes) { const h = await crypto.subtle.digest('SHA-256', bytes); return [...new Uint8Array(h)].map(x => x.toString(16).padStart(2, '0')).join(''); }
 const kb = n => n >= 1024 * 1024 ? `${(n / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`;
+async function siteAsset(path) {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(`编辑器里缺少站点文件：${path}`);
+  return new Uint8Array(await res.arrayBuffer());
+}
 
-async function preparePackage() {
-  const original = originalRecord();
-  const result = A.buildRecord(current, { catalog: D.catalog, original });
-  const problems = A.publishProblems(current, result, { catalog: D.catalog, originalId: current.sourceId });
-  if (problems.length) return { problems, result };
-  const { record, plan } = result;
-  const images = [];
-  for (const [key, src] of plan) {
-    const img = key === 'cover' ? current.fields.cover : current.images[key];
-    const bytes = dataURLBytes(img.data);
-    const alt = key === 'cover' ? record.cover.alt : (built.body.images.find(i => i.imageId === key)?.alt || '');
-    const caption = key === 'cover' ? record.cover.caption : '';
-    images.push({ src, bytes, entry: A.provenanceEntry({ slug: record.slug, src, name: img.name, alt, caption, bytes: bytes.length, sha256: await sha256(bytes), rights: current.fields.rights, rightsNote: current.fields.rightsNote }) });
+/** One package for the whole site: the open article (if any), guides the trucks point to, and the truck list. */
+async function preparePackage(article) {
+  const list = vehicles.list;
+  const wanted = new Map(list.filter(v => v.draftId).map(v => [v.draftId, drafts.find(d => d.id === v.draftId)]));
+  if (article) wanted.set(article.id, article);
+  const entries = [];
+  for (const draft of wanted.values()) {
+    if (!draft) continue;
+    const original = draft.sourceId ? D.catalog.find(a => a.id === draft.sourceId) || null : null;
+    const result = A.buildRecord(draft, { catalog: D.catalog, original });
+    const problems = A.publishProblems(draft, result, { catalog: D.catalog, originalId: draft.sourceId, products: D.products });
+    if (problems.length) return { problems, result, draftId: draft.id };
+    if (entries.some(e => e.result.record.slug === result.record.slug)) return { error: `有两篇草稿的网址都是 ${result.record.slug}，请到“设置”里改掉一篇` };
+    entries.push({ draft, result, isNew: !original });
   }
-  const articles = A.mergeArticles(D.catalog, record);
-  const provenance = A.mergeProvenance(D.provenance, images.map(i => i.entry));
-  const site = renderSite({ articles, faqs: D.faqs, config: D.editorial, launchDate: D.site.launchDate, provenance, designAssets: D.designAssets, ...D.config });
+  const truckProblems = vehicles.problems();
+  if (truckProblems.length) return { truckProblems };
+
+  const uploads = new Map();   // public path -> bytes
+  const photos = [];           // originals that get a provenance line
+  const keep = async (src, bytes, info) => { uploads.set(src, bytes); photos.push({ src, bytes, entry: A.provenanceEntry({ ...info, src, bytes: bytes.length, sha256: await sha256(bytes) }) }); };
+  let articles = D.catalog;
+  for (const { draft, result } of entries) {
+    const { record, plan, body } = result;
+    for (const [key, src] of plan) {
+      const img = key === 'cover' ? draft.fields.cover : draft.images[key];
+      if (key === 'cover') {
+        if (!canWriteWebp()) throw new Error(WEBP_NEEDED);
+        for (const [suffix, url] of Object.entries(await coverCopies(img.data))) uploads.set(src.replace(/\.jpg$/, suffix), dataURLBytes(url));
+      }
+      const alt = key === 'cover' ? record.cover.alt : (body.images.find(i => i.src === src)?.alt || '');
+      await keep(src, dataURLBytes(img.data), { slug: record.slug, name: img.name, alt, caption: key === 'cover' ? record.cover.caption : '', rights: draft.fields.rights, rightsNote: draft.fields.rightsNote });
+    }
+    articles = A.mergeArticles(articles, record);
+  }
+  const links = [];
+  for (const v of list) {
+    const record = v.draftId ? entries.find(e => e.draft.id === v.draftId)?.result.record : null;
+    links.push(A.vehicleLink(record ? { ...v, articleId: record.id } : v));
+    const photo = v.imageId && vehicles.images[v.imageId];
+    if (!photo) continue;
+    uploads.set(A.truckThumb(v.image), dataURLBytes(photo.small));
+    await keep(v.image, dataURLBytes(photo.data), { slug: 'guides-by-truck', name: photo.name, alt: v.label, rights: 'official', transform: 'Resized to at most 1000px and exported as WebP by the OEDRO Guides editor' });
+  }
+  const editorial = { ...D.editorial, vehicleLinks: links };
+  const trucksChanged = JSON.stringify(links) !== JSON.stringify(D.editorial.vehicleLinks) || list.some(v => v.imageId);
+  const provenance = A.mergeProvenance(D.provenance, photos.map(p => p.entry));
+  const site = renderSite({ articles, faqs: D.faqs, config: editorial, store: D.store, products: D.products, provenance, designAssets: D.designAssets, ...D.config });
+
   const files = new Map();
-  files.set('content/articles.json', strToU8(A.jsonFile(articles)));
-  if (images.length) files.set('internal/asset-provenance.json', strToU8(A.jsonFile(provenance)));
-  for (const i of images) files.set(`public/${i.src}`, i.bytes);
+  if (entries.length) files.set('content/articles.json', strToU8(A.jsonFile(articles)));
+  if (trucksChanged) files.set('content/editorial.json', strToU8(A.jsonFile(editorial)));
+  if (photos.length) files.set('internal/asset-provenance.json', strToU8(A.jsonFile(provenance)));
+  for (const [src, bytes] of uploads) files.set(`public/${src}`, bytes);
   for (const [path, content] of site.files) files.set(`dist/${path}`, strToU8(content));
-  for (const i of images) if (site.publicAssets.has(i.src)) files.set(`dist/${i.src}`, i.bytes);
-  return { result, record, images, files, site, isNew: !original };
+  for (const path of ['site.css', 'site.js', ...site.publicAssets]) files.set(`dist/${path}`, uploads.get(path) || await siteAsset(path));
+  return { entries, photos, files, site, links, trucksChanged };
 }
 
 const publishDlg = $('#publish');
+const onTrucks = () => document.body.dataset.section === 'trucks';
 async function openPublish() {
-  await saveNow();
+  await flushSave();
+  const article = onTrucks() ? null : current;
   let pkg;
-  try { pkg = await preparePackage(); }
+  try { pkg = await preparePackage(article); }
   catch (err) { pkg = { error: err.message }; }
   const body = $('#publish-body');
   if (pkg.error) {
-    body.innerHTML = `<p class="publish-lede">生成站点文件时没有通过检查：</p><p class="publish-error">${esc(pkg.error)}</p><p class="muted">请检查正文里的链接和图片，或把这段提示发给开发同事。</p>`;
+    body.innerHTML = `<p class="publish-lede">生成站点文件时没有通过检查：</p><p class="publish-error">${esc(pkg.error)}</p><p class="muted">请检查正文里的链接和图片，或把这段提示发给网站同事。</p>`;
   } else if (pkg.problems) {
-    body.innerHTML = `<p class="publish-lede">还差 ${pkg.problems.length} 项就能发布：</p><ul class="problems in-dialog">${pkg.problems.map(p => `<li><button type="button" data-goto="${p.field}">${esc(p.text)}</button></li>`).join('')}</ul>
-      ${exportLinks(pkg.result.record)}`;
+    body.innerHTML = `<p class="publish-lede">「${esc(pkg.result.record.title || '未命名文章')}」还差 ${pkg.problems.length} 项：</p><ul class="problems in-dialog">${pkg.problems.map(p => `<li><button type="button" data-goto="${p.field}" data-draft="${pkg.draftId}">${esc(p.text)}</button></li>`).join('')}</ul>
+      ${article ? exportLinks(pkg.result.record) : ''}`;
+  } else if (pkg.truckProblems) {
+    body.innerHTML = `<p class="publish-lede">车型这几张还上不了线：</p><ul class="problems in-dialog">${pkg.truckProblems.map(([label, p]) => `<li><button type="button" data-goto="trucks">${esc(label)}：${esc(p)}</button></li>`).join('')}</ul>`;
+  } else if (!article && !pkg.trucksChanged && !pkg.entries.length) {
+    body.innerHTML = '<p class="publish-lede">车型和网站上现在的一样，没有要发布的改动。</p>';
   } else {
-    const r = pkg.record, distPages = [...pkg.site.files.keys()].length;
-    const statusText = r.status === 'approved' ? '审核通过，生成后站点会显示这篇文章' : r.status === 'legacy-demo' ? '演示状态：测试站显示，正式站不显示' : '草稿：文件里保留这篇文章，站点暂不显示';
+    const r = article ? pkg.entries.find(e => e.draft.id === article.id).result.record : null;
+    const distPages = pkg.site.files.size;
+    const statusText = !r ? '' : r.status === 'approved' ? '审核通过，生成后站点会显示这篇文章' : r.status === 'legacy-demo' ? '演示状态：测试站显示，正式站不显示' : '草稿：文件里保留这篇文章，站点暂不显示';
+    const truckLine = pkg.links.length ? `车型这一排：${pkg.links.map(l => l.label).join('、')}` : '车型这一排：显示 “Guides for your truck are on the way.”';
     const rows = [
-      ['content/articles.json', pkg.isNew ? `新增这篇文章，共 ${D.catalog.length + 1} 篇` : '更新这篇文章'],
-      ...(pkg.images.length ? [['internal/asset-provenance.json', `登记 ${pkg.images.length} 张图片的来源`]] : []),
-      ...pkg.images.map(i => [`public/${i.src}`, `${i.src.endsWith(`${r.slug}.jpg`) ? '封面' : '正文图片'} · ${kb(i.bytes.length)}`]),
-      [`dist/`, `重新生成的站点页面 ${distPages} 个文件${pkg.images.length ? '和新图片' : ''}，可以直接上线`]
+      ...(pkg.entries.length ? [['content/articles.json', pkg.entries.map(e => `${e.isNew ? '新增' : '更新'}「${e.result.record.title}」`).join('，')]] : []),
+      ...(pkg.trucksChanged ? [['content/editorial.json', r ? truckLine : '车型配置']] : []),
+      ...(pkg.photos.length ? [['internal/asset-provenance.json', `登记 ${pkg.photos.length} 张图片的来源`]] : []),
+      ...pkg.photos.map(i => [`public/${i.src}`, `新图片 · ${kb(i.bytes.length)}`]),
+      ['dist/', `重新生成的整个站点（${distPages} 个页面文件和图片、样式）`]
     ];
+    const name = r ? r.slug : 'trucks';
     body.innerHTML = `
-      <div class="publish-card">
+      ${r ? `<div class="publish-card">
         <img src="${esc(current.fields.cover?.kind === 'upload' ? current.fields.cover.data : r.cover?.src || PLACEHOLDER_COVER)}" alt="">
         <div><p class="publish-cat">${esc(r.categoryLabel)}</p><h3>${esc(r.title)}</h3><p class="publish-url">/guides/${esc(r.slug)}.html</p><p class="publish-status" data-status="${r.status}">${statusText}</p></div>
-      </div>
+      </div>` : `<p class="publish-lede">${esc(truckLine)}</p>`}
       <h3 class="publish-h">发布包里的文件</h3>
       <ul class="manifest">${rows.map(([p, d]) => `<li><code>${esc(p)}</code><span>${esc(d)}</span></li>`).join('')}</ul>
       <div class="publish-actions">
         <button type="button" class="btn-primary" id="download-pack">下载发布包</button>
-        <p class="muted">把发布包解压到代码仓库的根目录，同名文件直接替换，然后像平常一样提交上线。</p>
+        <p class="muted">下载后发给网站同事，请他放上网站。这里还不能自己点上线。这个包放上网站、编辑器更新之后，再做下一个包。</p>
       </div>
-      <section class="gitlab" aria-labelledby="gitlab-title">
-        <div class="gitlab-head"><h3 id="gitlab-title">提交到公司 GitLab</h3><span class="soon">接入后开放</span></div>
-        <p>接入后，点一下就会把上面这些文件提交到 GitLab 的内容分支，并发起合并请求，开发确认后上线。提交由公司服务器完成，编辑器里不保存任何密钥。</p>
-        <div class="gitlab-row">
-          <label><span>目标分支</span><input value="content/guides-${esc(r.slug)}" disabled></label>
-          <button type="button" class="btn-secondary" disabled aria-disabled="true">提交到 GitLab</button>
-        </div>
-      </section>
-      ${exportLinks(r)}`;
+      ${r ? exportLinks(r) : ''}`;
     $('#download-pack').addEventListener('click', () => {
-      const entries = {}; for (const [p, bytes] of pkg.files) entries[p] = [bytes, { level: /\.(jpe?g|png|webp)$/.test(p) ? 0 : 6 }];
+      const entries = {}; for (const [p, bytes] of pkg.files) entries[p] = [bytes, { level: /\.(jpe?g|png|webp|woff2)$/.test(p) ? 0 : 6 }];
       const stamp = A.today().replace(/-/g, '');
-      download(`oedro-guides-${r.slug}-${stamp}.zip`, new Blob([zipSync(entries, { mtime: new Date() })], { type: 'application/zip' }));
+      download(`oedro-guides-${name}-${stamp}.zip`, new Blob([zipSync(entries, { mtime: new Date() })], { type: 'application/zip' }));
       toast('发布包已下载');
     });
   }
@@ -1015,9 +1102,16 @@ function exportLinks(rec) {
   if (!rec.title || !rec.slug) return '';
   return `<details class="more-exports"><summary>其他导出</summary><div><button type="button" class="link-btn" data-export="json">只下载这篇文章的数据（.json）</button><button type="button" class="link-btn" data-export="md">导出 Markdown（.md）</button></div></details>`;
 }
-publishDlg.addEventListener('click', e => {
+publishDlg.addEventListener('click', async e => {
   const go = e.target.closest('[data-goto]');
-  if (go) { publishDlg.close(); goField(go.dataset.goto); return; }
+  if (go) {
+    publishDlg.close();
+    if (go.dataset.goto === 'trucks') return setSection('trucks');
+    setSection('articles');
+    const other = drafts.find(d => d.id === go.dataset.draft);
+    if (other && other !== current) await switchTo(other);
+    goField(go.dataset.goto); return;
+  }
   const ex = e.target.closest('[data-export]');
   if (!ex) return;
   const { record } = A.buildRecord(current, { catalog: D.catalog, original: originalRecord() });
@@ -1055,15 +1149,15 @@ for (const dlg of $$('dialog')) {
 }
 $('#keys-btn').addEventListener('click', () => $('#keys').showModal());
 document.addEventListener('keydown', e => {
-  if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 's') { e.preventDefault(); saveSoon.flush(); toast('已保存到本机'); }
+  if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 's') { e.preventDefault(); flushSave(); toast('已保存到本机'); }
 });
 let toastTimer;
 function toast(msg) {
   const el = $('#toast'); el.textContent = msg; el.hidden = false;
   clearTimeout(toastTimer); toastTimer = setTimeout(() => { el.hidden = true; }, 3200);
 }
-addEventListener('pagehide', () => saveSoon.flush());
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') saveSoon.flush(); });
+addEventListener('pagehide', flushSave);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flushSave(); });
 
 /* ================= start ================= */
 new ResizeObserver(([entry]) => document.documentElement.style.setProperty('--head', `${Math.round(entry.target.getBoundingClientRect().height)}px`)).observe($('.top'));
@@ -1075,20 +1169,18 @@ async function start() {
       catch (err) { if (attempt >= 2) throw err; await new Promise(r => setTimeout(r, 400 * (attempt + 1))); }
     }
   };
-  const [catalog, faqs, editorial, site, provenance, designAssets, config] = await Promise.all(['articles', 'faqs', 'editorial', 'site', 'asset-provenance', 'design-assets', 'site-config'].map(get));
-  D = { catalog, faqs, editorial, site, provenance, designAssets, config };
+  const [catalog, faqs, editorial, store, products, provenance, designAssets, config] = await Promise.all(['articles', 'faqs', 'editorial', 'store', 'products', 'asset-provenance', 'design-assets', 'site-config'].map(get));
+  D = { catalog, faqs, editorial, store, products, provenance, designAssets, designFiles: designAssets.files, config };
   $('#f-category').innerHTML = A.CATEGORIES.map(([id, en, zh]) => `<option value="${id}">${zh}（${en}）</option>`).join('');
   makeEditor();
   storage = await openStore();
   drafts = await loadDrafts();
-  drafts.push(...migrateV1());
+  const moved = migrateV1();
+  drafts.push(...moved);
+  if (storage) for (const d of moved) try { await tx('readwrite', s => s.put(JSON.parse(JSON.stringify(d)))); } catch {}
   let id = null; try { id = localStorage.getItem('oedro-guides-editor-current'); } catch {}
   let first = drafts.find(d => d.id === id) || [...drafts].sort((a, b) => b.updatedAt - a.updatedAt)[0];
-  if (!first) {
-    try { first = draftFromMarkdown(await (await fetch('editor-lib/samples/tonneau-cover-car-wash.md')).text(), SAMPLE_COVERS['tonneau-cover-car-wash.md']); }
-    catch { first = newDraft(); }
-    drafts.push(first);
-  }
+  if (!first) { first = newDraft(); drafts.push(first); }
   // forget body images no longer used by the draft
   for (const d of drafts) {
     const used = new Set(); const walk = n => { if (n.attrs?.imageId) used.add(n.attrs.imageId); (n.content || []).forEach(walk); }; walk(d.doc || {});
@@ -1097,9 +1189,12 @@ async function start() {
   }
   await switchTo(first);
   await saveNow();
+  vehicles = initVehicles({ data: () => D, drafts: () => drafts, load: loadVehicles, save: saveVehicles, toast });
+  await vehicles.restore();
   savedEl().textContent = storage ? (drafts.length > 1 || first.updatedAt < Date.now() - 2000 ? '已恢复本机草稿' : '草稿会自动保存在这台电脑') : '浏览器不允许本机存储，关闭页面前请先下载';
   setView(wide.matches ? 'preview' : 'write');
   if (!wide.matches) { $$('[data-device=mobile]')[0].click(); }
+  setSection(location.hash === '#trucks' ? 'trucks' : 'articles');
   document.body.dataset.ready = '1';
 }
 start().catch(err => { console.error(err); document.body.dataset.ready = 'error'; toast('编辑器没有启动，请刷新页面'); });

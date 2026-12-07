@@ -1,0 +1,59 @@
+{
+  "storeOrigin": "https://www.oedro.com",
+  "announcement": { "text": "Up to $80 off with OEDRO Discord", "url": "https://discord.gg/CXM9tuFqG7" },
+  "navigation": [
+    { "label": "Recovery Running Boards", "url": "https://www.oedro.com/vehicle/brand/oedroPro.html" },
+    { "label": "Exterior", "url": "https://www.oedro.com/category/exterior-c-991.html" },
+    { "label": "Interior", "url": "https://www.oedro.com/category/interior-c-988.html" },
+    { "label": "Lighting", "url": "https://www.oedro.com/category/lighting-c-984.html" },
+    { "label": "Fork Mounted", "url": "https://www.oedro.com/category/fork-mounted-c-998.html" }
+  ],
+  "vehicleSelectorUrl": "https://www.oedro.com/",
+  "accountUrl": "https://www.oedro.com/user/login",
+  "cartUrl": "https://www.oedro.com/cart",
+  "topicShopLinks": {
+    "bed-covers": { "label": "Shop tonneau covers", "url": "https://www.oedro.com/category/tonneau-cover-c-992.html" },
+    "running-boards": { "label": "Shop running boards", "url": "https://www.oedro.com/category/running-boards-c-995.html" },
+    "floor-mats": { "label": "Shop floor mats", "url": "https://www.oedro.com/category/floor-mats-c-990.html" },
+    "bumpers": { "label": "Shop bumpers", "url": "https://www.oedro.com/category/bumper-c-993.html" }
+  },
+  "offers": {
+    "discord": { "title": "Up to $80 off with OEDRO Discord", "body": "Bigger orders save more.", "cta": "Join Discord", "url": "https://discord.gg/CXM9tuFqG7" },
+    "newsletter": { "title": "Join our newsletter for 10% off", "cta": "Get 10% off", "url": "https://www.oedro.com/" }
+  },
+  "trust": [
+    { "icon": "shipping", "title": "Free shipping", "body": "On all orders" },
+    { "icon": "returns", "title": "30-day returns", "body": "Returns made easy" },
+    { "icon": "fitment", "title": "Guaranteed fitment", "body": "Direct-fit auto parts" },
+    { "icon": "warranty", "title": "1-year warranty", "body": "Shop with confidence" }
+  ],
+  "footer": {
+    "customerService": [
+      { "label": "Contact Us", "url": "https://www.oedro.com/help" },
+      { "label": "Track Order", "url": "https://www.oedro.com/track" },
+      { "label": "Return Policy", "url": "https://www.oedro.com/article/return-policy.html?aid=90" },
+      { "label": "Shipping & Delivery", "url": "https://www.oedro.com/article/shipping-delivery-policy.html?aid=91" }
+    ],
+    "information": [
+      { "label": "Our Story", "url": "https://www.oedro.com/our-story" },
+      { "label": "About Us", "url": "https://www.oedro.com/about-oedro" },
+      { "label": "Affiliates Program", "url": "https://www.oedro.com/affiliate-program" },
+      { "label": "Terms & Conditions", "url": "https://www.oedro.com/article/conditions.html?aid=86" },
+      { "label": "Privacy Policy", "url": "https://www.oedro.com/article/privacy.html?aid=88" },
+      { "label": "Aftermarket products, not OEM", "url": "https://www.oedro.com/article/trademark-brand-disclaimer.html?aid=210" }
+    ],
+    "contact": {
+      "phoneLabel": "+1 888-641-9128",
+      "phoneUrl": "tel:+18886419128",
+      "email": "service@oedro.com",
+      "hours": ["Mon – Fri: 8:00 AM – 4:30 PM PST", "Saturday: 8:00 AM – 12:00 PM PST (except holidays)"]
+    },
+    "social": [
+      { "network": "facebook", "label": "Facebook", "url": "https://www.facebook.com/profile.php?id=61560226375409" },
+      { "network": "instagram", "label": "Instagram", "url": "https://www.instagram.com/oedroautoparts/" },
+      { "network": "youtube", "label": "YouTube", "url": "https://www.youtube.com/channel/UCJ2Hexjg59NLlFZAodX6eWg" },
+      { "network": "discord", "label": "Discord", "url": "https://discord.gg/CXM9tuFqG7" }
+    ],
+    "copyright": "Copyright © 2026 Oedro.com All Rights Reserved."
+  }
+}

@@ -1,4 +1,4 @@
-@font-face{font-family:OedroRoboto;src:url('assets/figma-roboto.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:OedroRoboto;src:url('assets/roboto-var.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
 :root{
   --ink:#16202a;--muted:#5a6775;--faint:#5d6976;--line:#dde3e9;--line-strong:#c5ced7;
   --paper:#fff;--chrome:#f2f4f6;--chrome-2:#e9edf1;
@@ -57,6 +57,13 @@ kbd{display:inline-block;min-width:22px;padding:1px 6px;border:1px solid var(--l
 .score-chip[data-level=ok]{background:var(--ok-wash);color:var(--ok)}
 .score-chip[data-level=warn]{background:var(--warn-wash);color:var(--warn)}
 .score-chip[data-level=bad]{background:var(--bad-wash);color:var(--bad)}
+
+/* ---------- 文章 / 车型 ---------- */
+.sections{display:flex;align-self:stretch;gap:4px;flex:none}
+.sections button{position:relative;padding:0 12px;border:0;background:none;color:var(--muted);font-weight:600}
+.sections button[aria-pressed=true]{color:var(--ink)}
+.sections button[aria-pressed=true]::after{content:"";position:absolute;left:10px;right:10px;bottom:-1px;height:2px;border-radius:2px;background:var(--brand)}
+body[data-section=trucks] .publish-btn{margin-left:auto}
 
 /* ---------- popovers ---------- */
 .pop{position:absolute;z-index:40;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 48px rgba(22,32,42,.16),0 2px 6px rgba(22,32,42,.06)}
@@ -293,19 +300,50 @@ dialog.sheet::backdrop{background:rgba(22,32,42,.42)}
 .publish-actions{display:flex;align-items:center;gap:16px;margin-top:18px}
 .publish-actions .muted{margin:0}
 .muted{font-size:13px;color:var(--muted)}
-.gitlab{margin-top:22px;padding:14px 16px;border:1px dashed var(--line-strong);border-radius:12px;background:var(--chrome)}
-.gitlab-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.gitlab h3{margin:0;font-size:14px}
-.gitlab p{margin:6px 0 12px;font-size:13px;color:var(--muted)}
-.soon{padding:2px 8px;border-radius:10px;background:#fff;border:1px solid var(--line);font-size:12px;color:var(--muted)}
-.gitlab-row{display:flex;align-items:flex-end;gap:10px}
-.gitlab-row label{flex:1;font-size:12px;color:var(--muted)}
-.gitlab-row input{display:block;width:100%;height:38px;margin-top:4px;padding:0 10px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;color:var(--faint);font:13px ui-monospace,SFMono-Regular,Menlo,monospace}
 .more-exports{margin-top:16px;font-size:14px}
 .more-exports summary{color:var(--muted);cursor:pointer}
 .more-exports div{display:flex;flex-wrap:wrap;gap:18px;margin-top:10px}
 
 .toast{position:fixed;left:50%;bottom:28px;z-index:60;transform:translateX(-50%);max-width:calc(100vw - 32px);padding:10px 16px;border-radius:10px;background:var(--ink);color:#fff;font-size:14px;box-shadow:0 10px 30px rgba(22,32,42,.25)}
+
+/* ---------- trucks ---------- */
+.fleet{display:grid;grid-template-columns:minmax(0,640px) minmax(0,1fr);height:calc(100dvh - var(--top))}
+.fleet-edit{overflow:auto;padding:22px 24px 48px;background:#fff;border-right:1px solid var(--line)}
+.fleet h1{margin:0 0 6px;font-size:20px}
+.fleet-empty{margin:0 0 4px;font-size:14px;color:var(--muted)}
+.truck-list{list-style:none;margin:0;padding:0}
+.truck-list li{display:grid;grid-template-columns:28px 96px minmax(0,1fr) auto;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.truck-list li.is-editing{background:var(--brand-wash)}
+.truck-move{display:grid;gap:2px}
+.truck-move button{display:grid;place-items:center;width:28px;height:26px;padding:0;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--muted)}
+.truck-move button:disabled{opacity:.3}
+.truck-move svg{width:14px;height:14px}
+.truck-list img{width:96px;height:68px;object-fit:contain;border-radius:8px;background:var(--chrome)}
+.truck-text{min-width:0}
+.truck-text b{display:block;font-size:16px}
+.truck-text span{display:block;overflow-wrap:anywhere;font-size:13px;color:var(--muted)}
+.truck-text em{display:block;font-style:normal;font-size:13px;color:var(--bad)}
+.truck-act{display:flex;gap:14px;font-size:14px;white-space:nowrap}
+.truck-act .link-btn{text-decoration:none}
+.truck-form{margin-top:20px}
+.truck-grid{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px}
+.truck-photo{display:grid;place-items:center;width:150px;height:132px;padding:0;overflow:hidden;border:1.5px dashed var(--line-strong);border-radius:10px;background:var(--chrome);color:var(--brand);font-weight:600}
+.truck-photo:hover{border-color:var(--brand);background:var(--brand-wash)}
+.truck-photo img{width:100%;height:100%;object-fit:contain}
+.kinds{display:flex;flex-wrap:wrap;gap:6px 22px}
+.kinds legend{float:left;width:100%}
+.kinds .check{display:flex;margin:0;font-size:14px;font-weight:400;color:var(--ink)}
+.truck-stock{display:flex;flex-wrap:wrap;gap:8px}
+.truck-stock button{width:86px;padding:4px 2px;border:1.5px solid var(--line);border-radius:8px;background:#fff}
+.truck-stock span{font-size:12px;color:var(--muted)}
+.truck-stock button[aria-pressed=true]{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand-wash)}
+.truck-stock img{width:100%;height:48px;object-fit:contain}
+.truck-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:6px}
+.fleet-view{min-width:0;overflow:auto;padding:22px 24px}
+.fleet-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.fleet-bar h2{margin:0;font-size:16px}
+.truck-viewport{position:relative;overflow:hidden}
+.truck-viewport .device{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
 
 /* ---------- narrow screens ---------- */
 .only-narrow{display:none}
@@ -327,11 +365,23 @@ dialog.sheet::backdrop{background:rgba(22,32,42,.42)}
   .toolbar::-webkit-scrollbar{display:none}
   .pane{overflow:visible;flex:none}
   .pane-preview{height:calc(100dvh - var(--head,101px))}
+  .fleet{display:block;height:auto}
+  .fleet-edit{overflow:visible;border:0;padding:18px 16px 24px}
+  .fleet-view{overflow:visible;padding:18px 16px 48px}
+  .sections{height:36px;align-self:center}
 }
 @media (max-width:640px){
   .brand span{display:none}
+  .top{column-gap:8px}
+  .sections button{padding:0 8px}
+  .docs{order:4;width:100%}
+  .docs-btn{max-width:100%}
+  .truck-list li{grid-template-columns:28px 72px minmax(0,1fr);gap:10px}
+  .truck-list img{width:72px;height:54px}
+  .truck-act{grid-column:2/-1;justify-content:flex-start;gap:20px}
+  .truck-grid{grid-template-columns:1fr}
   .brand img{width:84px;height:auto}
-  .docs-btn{max-width:42vw;padding:0 6px;font-size:14px}
+  .docs-btn{padding:0 6px;font-size:14px}
   .publish-btn{height:34px;padding:0 14px}
   .paper{padding:18px 16px 120px}
   .title{font-size:28px}
@@ -350,7 +400,7 @@ dialog.sheet::backdrop{background:rgba(22,32,42,.42)}
   .publish-card{grid-template-columns:88px 1fr}
   .publish-card img{width:88px;height:66px}
   .manifest li{grid-template-columns:1fr;gap:2px}
-  .publish-actions,.gitlab-row{flex-direction:column;align-items:stretch}
+  .publish-actions{flex-direction:column;align-items:stretch}
   .linkpop{left:8px!important;right:8px;width:auto}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

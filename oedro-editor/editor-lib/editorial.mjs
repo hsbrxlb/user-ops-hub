@@ -50,7 +50,7 @@ export function selectEditorial(articles, faqs, config, mode = 'preview') {
   const relatedFor = article => (article.related?.length
     ? article.related.map(slug => bySlug.get(slug))
     : selected.filter(a => a.id !== article.id && a.category === article.category)).slice(0, config.relatedLimit);
-  const vehicles = (config.vehicleLinks || []).map(item => ({...item, article:configuredArticle(item.articleId, 'vehicle guide')}));
+  const vehicles = (config.vehicleLinks || []).map(item => ({...item, article:item.url ? null : configuredArticle(item.articleId, 'vehicle guide')}));
   const footerArticles = (config.footerArticleIds || []).map(id => configuredArticle(id, 'footer guide'));
   return {articles:selected, faqs:questions, lead, secondary, relatedFor, vehicles, footerArticles};
 }

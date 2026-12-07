@@ -156,10 +156,20 @@ export function validateEditorial(config,articles) {
   const ids=new Set(articles.map(a=>a.id));
   for (const key of ['featuredArticleId','secondaryArticleId']) if (config[key] != null && !ids.has(config[key])) throw new Error(`Missing ${key} target`);
   if (!Array.isArray(config.footerArticleIds) || new Set(config.footerArticleIds).size!==config.footerArticleIds.length || config.footerArticleIds.some(id=>!ids.has(id))) throw new Error('Invalid footer article targets');
-  if (!Array.isArray(config.vehicleLinks) || new Set(config.vehicleLinks.map(v=>v.articleId)).size!==config.vehicleLinks.length) throw new Error('Invalid or duplicate vehicle targets');
+  if (!Array.isArray(config.vehicleLinks)) throw new Error('Invalid vehicle list');
+  // A truck card opens either one guide (articleId) or one store page (url).
+  const labels=new Set(), targets=new Set();
   for (const item of config.vehicleLinks) {
-    if (!ids.has(item.articleId) || Object.keys(item).some(k=>!['articleId','label','image'].includes(k)) || !/^assets\/[a-zA-Z0-9_-]+\.(?:png|webp)$/.test(item.image)) throw new Error('Invalid vehicle guide');
+    if (Object.keys(item).some(k=>!['articleId','url','label','image'].includes(k)) || !/^assets\/[a-zA-Z0-9_-]+\.(?:png|webp)$/.test(item.image)) throw new Error('Invalid vehicle guide');
     requireText(item.label,'vehicle label');
+    if ((item.articleId === undefined) === (item.url === undefined)) throw new Error(`Invalid vehicle guide: ${item.label} needs one guide or one store page`);
+    if (item.url !== undefined) httpsURL(item.url);
+    else if (!ids.has(item.articleId)) throw new Error('Invalid vehicle guide');
+    else if (targets.has(item.articleId)) throw new Error('Invalid or duplicate vehicle targets');
+    else targets.add(item.articleId);
+    const label=item.label.trim().toLowerCase();
+    if (labels.has(label)) throw new Error('Invalid or duplicate vehicle targets');
+    labels.add(label);
   }
 }
 

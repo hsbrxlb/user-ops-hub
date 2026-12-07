@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>OEDRO Guides 文章编辑器</title>
-<meta name="description" content="写 OEDRO Guides 文章，实时看到正式文章页效果，一键生成站点发布文件。">
+<title>OEDRO Guides 编辑器</title>
+<meta name="description" content="写 OEDRO Guides 文章、管理车型，实时看到网页效果，生成站点发布文件。">
 <meta name="theme-color" content="#0d4d95">
 <link rel="icon" href="assets/logo.png">
-<link rel="preload" href="assets/figma-roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/roboto-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="editor.css">
 <link rel="modulepreload" href="editor-lib/vendor.js">
 <link rel="modulepreload" href="editor-lib/article.mjs">
@@ -16,6 +16,8 @@
 <link rel="modulepreload" href="editor-lib/site-render.mjs">
 <link rel="modulepreload" href="editor-lib/validate.mjs">
 <link rel="modulepreload" href="editor-lib/editorial.mjs">
+<link rel="modulepreload" href="images.js">
+<link rel="modulepreload" href="vehicles.js">
 <link rel="preload" href="editor-lib/data/articles.json" as="fetch" crossorigin>
 <script type="module" src="editor.js"></script>
 </head>
@@ -25,8 +27,13 @@
 <header class="top">
   <a class="brand" href="index.html" title="打开 Guides 首页">
     <img src="assets/figma-store-logo.svg" alt="OEDRO" width="104" height="20">
-    <span>文章编辑器</span>
+    <span>编辑器</span>
   </a>
+
+  <nav class="sections" aria-label="内容类型">
+    <button type="button" data-section-tab="articles" aria-pressed="true">文章</button>
+    <button type="button" data-section-tab="trucks" aria-pressed="false">车型</button>
+  </nav>
 
   <div class="docs">
     <button type="button" class="docs-btn" id="docs-btn" aria-haspopup="true" aria-expanded="false" aria-controls="docs-menu">
@@ -42,10 +49,8 @@
         <ul class="doc-list" id="site-list"></ul>
       </details>
       <details class="pop-more">
-        <summary>从示例或 Markdown 开始</summary>
+        <summary>从 Markdown 文件开始</summary>
         <div class="pop-row">
-          <button type="button" data-sample="tonneau-cover-car-wash.md">示例：货箱盖能不能进洗车机</button>
-          <button type="button" data-sample="running-boards-nerf-bars-rock-sliders.md">示例：踏板、侧踏管和岩石护杠</button>
           <label class="file-link">导入 Markdown 文件…<input type="file" id="import-md" accept=".md,.markdown,text/markdown,text/plain"></label>
         </div>
       </details>
@@ -155,7 +160,7 @@
             <p class="serp-desc" id="serp-desc"></p>
           </div>
           <label class="field"><span>SEO 标题 <small data-count="seoTitle"></small></span><input name="seoTitle" id="f-seoTitle" maxlength="120" placeholder="留空则用“标题 | OEDRO”"></label>
-          <label class="field"><span>SEO 描述 <small data-count="description"></small></span><textarea name="description" id="f-description" rows="3" maxlength="300" placeholder="留空则用导语"></textarea></label>
+          <label class="field"><span>SEO 描述 <small data-count="description"></small></span><textarea name="description" id="f-description" rows="3" maxlength="300" placeholder="留空则用导语；也显示在文章标题下面"></textarea></label>
         </section>
 
         <section class="group">
@@ -180,10 +185,9 @@
         </section>
 
         <section class="group">
-          <h2>产品链接 <small>可选</small></h2>
-          <p class="hint">显示为“Check your vehicle fit”，提醒读者到产品页核对车型。</p>
-          <ul class="rows" id="productLinks" data-list="productLinks"></ul>
-          <button type="button" class="add-row" data-add="productLinks">添加产品链接</button>
+          <h2>文章里推荐的产品 <small>可选</small></h2>
+          <p class="hint">从店铺产品清单里勾选，显示在文章页的“Parts in this guide”。</p>
+          <div class="related" id="products"></div>
         </section>
 
         <section class="group">
@@ -194,7 +198,7 @@
         <section class="group">
           <h2>发布</h2>
           <div class="pair">
-            <label class="field"><span>发布日期 <small>留空则显示上线日</small></span><input type="date" name="publishedAt" id="f-publishedAt"></label>
+            <label class="field"><span>发布日期 <small>留空则不显示日期</small></span><input type="date" name="publishedAt" id="f-publishedAt"></label>
             <div class="field readout"><span>阅读时长</span><output id="reading">–</output></div>
           </div>
           <fieldset class="field status">
@@ -218,6 +222,49 @@
       <h2 class="sub">发布前还差</h2>
       <ul class="problems" id="problems"></ul>
     </div>
+  </section>
+</main>
+
+<main class="fleet" id="trucks" hidden>
+  <section class="fleet-edit" aria-labelledby="fleet-title">
+    <h1 id="fleet-title">车型</h1>
+    <p class="fleet-empty" id="truck-empty">现在一辆车都没有，博客首页这一排显示一句 “Guides for your truck are on the way.”</p>
+    <ul class="truck-list" id="truck-list"></ul>
+    <form class="group truck-form" id="truck-form" novalidate>
+      <h2 id="truck-form-title">添加车型</h2>
+      <div class="truck-grid">
+        <div>
+          <button type="button" class="truck-photo" id="truck-photo"><img id="truck-photo-img" alt="已选的车图" hidden><span id="truck-photo-empty">选车图</span></button>
+          <input type="file" id="truck-file" accept="image/jpeg,image/png,image/webp" aria-label="选择车图" hidden>
+        </div>
+        <div>
+          <label class="field"><span>车型名称</span><input name="label" maxlength="40" placeholder="例如 Ford F-150" autocomplete="off"></label>
+          <fieldset class="field kinds">
+            <legend>点开后去</legend>
+            <label class="check"><input type="radio" name="kind" value="article" checked> 一篇文章</label>
+            <label class="check"><input type="radio" name="kind" value="url"> 店铺页面</label>
+          </fieldset>
+          <label class="field" id="truck-guide-field"><span class="sr-only">文章</span><select name="guide"></select></label>
+          <label class="field" id="truck-url-field" hidden><span class="sr-only">店铺页面网址</span><input name="url" inputmode="url" spellcheck="false" placeholder="https://www.oedro.com/…"></label>
+        </div>
+      </div>
+      <div class="field"><span>或用现成车图</span><div class="truck-stock" id="truck-stock"></div></div>
+      <p class="link-error" id="truck-error" role="alert" hidden></p>
+      <div class="truck-actions">
+        <button type="button" class="ghost" id="truck-cancel" hidden>取消</button>
+        <button type="submit" class="btn-secondary" id="truck-submit">添加</button>
+      </div>
+    </form>
+  </section>
+  <section class="fleet-view" aria-labelledby="fleet-view-title">
+    <div class="fleet-bar">
+      <h2 id="fleet-view-title">网页效果</h2>
+      <div class="seg" role="group" aria-label="预览设备">
+        <button type="button" data-truck-device="desktop" aria-pressed="true">电脑</button>
+        <button type="button" data-truck-device="mobile" aria-pressed="false">手机</button>
+      </div>
+    </div>
+    <div class="truck-viewport" id="truck-viewport" data-device="desktop"><div class="device" id="truck-device"><iframe id="truck-preview" title="Guides by truck 效果预览"></iframe></div></div>
   </section>
 </main>
 

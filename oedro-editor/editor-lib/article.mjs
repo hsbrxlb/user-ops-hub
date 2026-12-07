@@ -42,19 +42,19 @@ export function linkProblem(href) {
 /**
  * A text block keeps its semantic tag in the node (paragraph, or heading level 2-6) and its look in
  * attrs.sizePc / sizeM / color / weight. null means "follow site.css", so older drafts render exactly as before.
- * These defaults mirror site.css for .article-body at 1920px (pc) and at 760px and below (m).
+ * These defaults mirror site.css for .prose at 1920px (pc) and at 760px and below (m).
  */
 export const TEXT_DEFAULTS = {
-  p: { pc: 18, m: 18, weight: 400 },
-  h2: { pc: 24, m: 24, weight: 500 },
-  h3: { pc: 21, m: 21, weight: 500 },
-  h4: { pc: 18, m: 18, weight: 500 },
-  h5: { pc: 16, m: 16, weight: 500 },
-  h6: { pc: 15, m: 15, weight: 500 }
+  p: { pc: 18, m: 17, weight: 400 },
+  h2: { pc: 34, m: 28, weight: 700 },
+  h3: { pc: 22, m: 22, weight: 700 },
+  h4: { pc: 20, m: 20, weight: 700 },
+  h5: { pc: 18, m: 18, weight: 700 },
+  h6: { pc: 16, m: 16, weight: 700 }
 };
 export const TEXT_TAGS = ['p', 'h2', 'h3', 'h4', 'h5', 'h6'];
 export const TEXT_WEIGHTS = [400, 500, 700];
-export const TEXT_COLOR_DEFAULT = '#161b20';
+export const TEXT_COLOR_DEFAULT = '#1a2738';
 export const SIZE_MIN = 8, SIZE_MAX = 120;
 export const STYLE_KEYS = ['sizePc', 'sizeM', 'color', 'weight'];
 
@@ -202,13 +202,17 @@ export function blankFields() {
 }
 
 /** Published file names for every uploaded image in a draft. */
-export function assetPlan(draft, slug) {
+export function assetPlan(draft, slug, catalog = []) {
   const plan = new Map();
   const base = slug || 'new-guide';
   if (draft.fields.cover?.kind === 'upload') plan.set('cover', `assets/${base}.jpg`);
+  const taken = new Set(catalog.flatMap(a => [a.cover?.src, ...[...String(a.bodyHtml || '').matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map(m => m[1])]));
+  const collect = node => { if (node.type === 'figure' && node.attrs?.src) taken.add(node.attrs.src); (node.content || []).forEach(collect); };
+  collect(draft.doc || {});
   let n = 1;
+  const nextName = () => { while (taken.has(`assets/${base}-${n}.jpg`)) n++; return `assets/${base}-${n++}.jpg`; };
   const walk = node => {
-    if (node.type === 'figure' && node.attrs?.imageId && draft.images?.[node.attrs.imageId] && !plan.has(node.attrs.imageId)) plan.set(node.attrs.imageId, `assets/${base}-${n++}.jpg`);
+    if (node.type === 'figure' && node.attrs?.imageId && draft.images?.[node.attrs.imageId] && !plan.has(node.attrs.imageId)) plan.set(node.attrs.imageId, nextName());
     (node.content || []).forEach(walk);
   };
   walk(draft.doc || { content: [] });
@@ -222,7 +226,7 @@ export function assetPlan(draft, slug) {
 export function buildRecord(draft, { catalog = [], original = null, preview = false, previewSrc } = {}) {
   const f = draft.fields;
   const slug = (f.slugAuto && !original ? slugify(f.title) : f.slug) || '';
-  const plan = assetPlan(draft, slug);
+  const plan = assetPlan(draft, slug, catalog);
   const imageSrc = a => {
     if (a.imageId && draft.images?.[a.imageId]) return preview && previewSrc ? previewSrc(a.imageId) : plan.get(a.imageId);
     return a.src && /^assets\//.test(a.src) ? a.src : '';
@@ -285,7 +289,7 @@ export function buildRecord(draft, { catalog = [], original = null, preview = fa
 /* ---------- checks before publishing ---------- */
 
 /** Plain-language problems that stop the publish package, in the order a writer meets them. */
-export function publishProblems(draft, { record, body }, { catalog = [], originalId = null } = {}) {
+export function publishProblems(draft, { record, body }, { catalog = [], originalId = null, products = null } = {}) {
   const f = draft.fields;
   const out = [];
   const add = (field, text) => out.push({ field, text });
@@ -314,6 +318,8 @@ export function publishProblems(draft, { record, body }, { catalog = [], origina
       if (p || !/^https:/.test(l.url)) add(name, `${name === 'sources' ? '参考来源' : '产品链接'}「${l.title || l.url || '未命名'}」：${p || '要用 https:// 开头的完整网址'}`);
     }
   }
+  // The site only builds product links that are in content/products.json.
+  if (products) for (const l of record.productLinks) if (!products.some(p => p.url === l.url)) add('productLinks', `「${l.title || l.url}」不在产品清单里，请取消后从清单里选`);
   for (const href of body.links) {
     const m = href.match(/^([a-z0-9-]+)\.html/);
     if (m && !['index', 'blog', 'faq'].includes(m[1]) && !catalog.some(a => a.slug === m[1] && a.status !== 'draft')) add('body', `正文链接到的「${m[1]}」不是已上线的指南`);
@@ -334,7 +340,7 @@ export function mergeArticles(catalog, record) {
   return next;
 }
 
-export function provenanceEntry({ slug, src, name, alt, caption, bytes, sha256, rights, rightsNote }) {
+export function provenanceEntry({ slug, src, name, alt, caption, bytes, sha256, rights, rightsNote, transform }) {
   return {
     slug,
     source: name || src.split('/').pop(),
@@ -344,7 +350,7 @@ export function provenanceEntry({ slug, src, name, alt, caption, bytes, sha256, 
     src,
     bytes,
     sha256,
-    transform: 'Resized to at most 1600px and exported as JPEG by the OEDRO Guides editor',
+    transform: transform || 'Resized to at most 1600px and exported as JPEG by the OEDRO Guides editor',
     verifiedAt: today(),
     rightsBasis: rights === 'licensed' ? `${RIGHTS.licensed} ${String(rightsNote || '').trim()}`.trim() : RIGHTS[rights] || RIGHTS.official
   };
@@ -356,6 +362,40 @@ export function mergeProvenance(list, entries) {
 }
 
 export const jsonFile = value => JSON.stringify(value, null, 2) + '\n';
+
+/* ---------- trucks ("Guides by truck") ---------- */
+
+export const truckThumb = image => String(image || '').replace(/\.\w+$/, '-480.webp');
+export function vehicleFromLink(link, i = 0) {
+  return { key: `site${i}`, label: link.label, kind: link.url ? 'url' : 'article', articleId: link.articleId || '', draftId: '', url: link.url || '', image: link.image, imageId: '' };
+}
+/** The record kept in content/editorial.json. */
+export function vehicleLink(v) {
+  return v.kind === 'url' ? { url: v.url, label: v.label, image: v.image } : { articleId: v.articleId, label: v.label, image: v.image };
+}
+/** File name for an uploaded truck photo that does not overwrite another truck's or a design file. */
+export function truckFile(label, taken = [], reserved = []) {
+  const name = slugify(label) || 'photo';
+  let file = `assets/truck-${name}.webp`;
+  for (let n = 2; taken.includes(file) || reserved.includes(file); n++) file = `assets/truck-${name}-${n}.webp`;
+  return file;
+}
+/** One plain sentence about why a truck card cannot go on the site, or ''. */
+export function vehicleProblem(v, { others = [], options = [], value = '' } = {}) {
+  if (!v.label.trim()) return '填写车型名称';
+  if (others.some(o => o.label.trim().toLowerCase() === v.label.trim().toLowerCase())) return '已经有这个车型了';
+  if (!v.image && !v.imageId) return '选一张车图';
+  if (v.kind === 'url') {
+    if (!v.url) return '填写店铺页面网址';
+    return /^https:\/\//i.test(v.url) && !linkProblem(v.url) ? '' : '店铺页面网址要是 https:// 开头的完整网址';
+  }
+  if (!value) return '选一篇文章';
+  const guide = options.find(o => o.value === value);
+  if (!guide) return '这篇文章找不到了，请重新选';
+  if (!guide.ready) return '这篇文章还上不了线，先到“文章”里写完并选“审核通过”';
+  const same = others.find(o => o.kind === 'article' && (o.draftId ? `d:${o.draftId}` : `a:${o.articleId}`) === value);
+  return same ? `这篇文章已经挂在 ${same.label} 上了` : '';
+}
 
 /* ---------- Markdown import ---------- */
 
