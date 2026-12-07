@@ -1,0 +1,8 @@
+{
+  "gitlab": { "url": "https://gitlab.autosaver88.com", "project": "fe/oedro-blog" },
+  "targets": [
+    { "id": "test", "label": "测试站", "branch": "beta", "mode": "preview", "origin": "https://betaoe.yitashop.com", "base": "/guides/", "view": "https://betaoe.yitashop.com:7979/guides/", "auto": false },
+    { "id": "pre", "label": "pre 环境", "branch": null, "mode": "release", "origin": "https://www.oedro.com", "base": "/guides/", "view": null, "auto": false },
+    { "id": "live", "label": "正式站", "branch": null, "mode": "release", "origin": "https://www.oedro.com", "base": "/guides/", "view": "https://www.oedro.com/guides/", "auto": false }
+  ]
+}

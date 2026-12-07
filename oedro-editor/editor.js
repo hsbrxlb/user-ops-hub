@@ -7,6 +7,7 @@ import { renderSite } from './editor-lib/site-render.mjs';
 import { visibleIn } from './editor-lib/editorial.mjs';
 import { dataURLBytes, coverCopies, canWriteWebp, WEBP_NEEDED } from './images.js';
 import { initVehicles } from './vehicles.js';
+import { repoClient, RepoError, blobId, base64, DATA_FILES, RENDERER_FILES } from './repo.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -18,7 +19,7 @@ const timeLabel = t => new Date(t).toLocaleTimeString('zh-CN', { hour: '2-digit'
 const dayLabel = t => { const d = new Date(t), n = new Date(); return d.toDateString() === n.toDateString() ? `今天 ${timeLabel(t)}` : `${d.getMonth() + 1}月${d.getDate()}日 ${timeLabel(t)}`; };
 const PLACEHOLDER_COVER = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900"><rect width="1200" height="900" fill="#e9edf1"/><g fill="none" stroke="#9aa6b2" stroke-width="10"><rect x="480" y="360" width="240" height="180" rx="18"/><path d="M480 500l70-70 70 70 40-40 60 60"/></g></svg>');
 
-let D = {};             // site data: catalog, faqs, editorial, store, products, provenance, designAssets, config
+let D = {};             // site data: catalog, faqs, editorial, store, products, provenance, designAssets, config, publish
 let drafts = [];
 let current = null;
 let editor = null;
@@ -931,9 +932,24 @@ docsMenu.addEventListener('click', async e => {
     drafts.push(d); await switchTo(d); await saveNow(); toast('已打开，修改后在“发布”里生成新文件');
   }
 });
+$('#backup-doc').addEventListener('click', async () => {
+  toggleDocs(false); await flushSave();
+  const name = A.slugify(current.fields.title) || 'draft';
+  download(`${name}.oedro-draft.json`, new Blob([JSON.stringify({ kind: 'oedro-guides-draft', draft: current })], { type: 'application/json' }));
+  toast('草稿备份已下载');
+});
 $('#import-md').addEventListener('change', async e => {
   const file = e.target.files[0]; e.target.value = ''; toggleDocs(false);
   if (!file) return;
+  if (file.name.endsWith('.json')) {
+    try {
+      const { kind, draft } = JSON.parse(await file.text());
+      if (kind !== 'oedro-guides-draft' || !draft?.fields || !draft.doc) throw new Error();
+      const d = { ...newDraft({ ...A.blankFields(), ...draft.fields }, draft.doc), images: draft.images || {}, sourceId: draft.sourceId || null };
+      drafts.push(d); await switchTo(d); await saveNow(); toast('草稿备份已导入');
+    } catch { toast('这个文件不是编辑器的草稿备份'); }
+    return;
+  }
   if (file.size > 1024 * 1024) return toast('文件超过 1 MB，请拆分后导入');
   const d = draftFromMarkdown(await file.text()); drafts.push(d); await switchTo(d); await saveNow(); toast(`已导入 ${file.name}`);
 });
@@ -981,23 +997,27 @@ function migrateV1() {
 /* ================= publish ================= */
 async function sha256(bytes) { const h = await crypto.subtle.digest('SHA-256', bytes); return [...new Uint8Array(h)].map(x => x.toString(16).padStart(2, '0')).join(''); }
 const kb = n => n >= 1024 * 1024 ? `${(n / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`;
+// A file the editor's folder lacks was published after it was set up, so the site has it already.
 async function siteAsset(path) {
   const res = await fetch(path);
-  if (!res.ok) throw new Error(`编辑器里缺少站点文件：${path}`);
-  return new Uint8Array(await res.arrayBuffer());
+  return res.ok ? new Uint8Array(await res.arrayBuffer()) : null;
 }
 
-/** One package for the whole site: the open article (if any), guides the trucks point to, and the truck list. */
-async function preparePackage(article) {
+/**
+ * One package for the whole site: the open article (if any), guides the trucks point to, and the truck list.
+ * data is what the site currently holds; asset(path) returns the bytes of a file the site already has,
+ * or null when the destination has it already.
+ */
+async function preparePackage(article, { data = D, config = D.config, asset = siteAsset } = {}) {
   const list = vehicles.list;
   const wanted = new Map(list.filter(v => v.draftId).map(v => [v.draftId, drafts.find(d => d.id === v.draftId)]));
   if (article) wanted.set(article.id, article);
   const entries = [];
   for (const draft of wanted.values()) {
     if (!draft) continue;
-    const original = draft.sourceId ? D.catalog.find(a => a.id === draft.sourceId) || null : null;
-    const result = A.buildRecord(draft, { catalog: D.catalog, original });
-    const problems = A.publishProblems(draft, result, { catalog: D.catalog, originalId: draft.sourceId, products: D.products });
+    const original = draft.sourceId ? data.catalog.find(a => a.id === draft.sourceId) || null : null;
+    const result = A.buildRecord(draft, { catalog: data.catalog, original });
+    const problems = A.publishProblems(draft, result, { catalog: data.catalog, originalId: draft.sourceId, products: data.products });
     if (problems.length) return { problems, result, draftId: draft.id };
     if (entries.some(e => e.result.record.slug === result.record.slug)) return { error: `有两篇草稿的网址都是 ${result.record.slug}，请到“设置”里改掉一篇` };
     entries.push({ draft, result, isNew: !original });
@@ -1008,7 +1028,7 @@ async function preparePackage(article) {
   const uploads = new Map();   // public path -> bytes
   const photos = [];           // originals that get a provenance line
   const keep = async (src, bytes, info) => { uploads.set(src, bytes); photos.push({ src, bytes, entry: A.provenanceEntry({ ...info, src, bytes: bytes.length, sha256: await sha256(bytes) }) }); };
-  let articles = D.catalog;
+  let articles = data.catalog;
   for (const { draft, result } of entries) {
     const { record, plan, body } = result;
     for (const [key, src] of plan) {
@@ -1031,23 +1051,133 @@ async function preparePackage(article) {
     uploads.set(A.truckThumb(v.image), dataURLBytes(photo.small));
     await keep(v.image, dataURLBytes(photo.data), { slug: 'guides-by-truck', name: photo.name, alt: v.label, rights: 'official', transform: 'Resized to at most 1000px and exported as WebP by the OEDRO Guides editor' });
   }
-  const editorial = { ...D.editorial, vehicleLinks: links };
-  const trucksChanged = JSON.stringify(links) !== JSON.stringify(D.editorial.vehicleLinks) || list.some(v => v.imageId);
-  const provenance = A.mergeProvenance(D.provenance, photos.map(p => p.entry));
-  const site = renderSite({ articles, faqs: D.faqs, config: editorial, store: D.store, products: D.products, provenance, designAssets: D.designAssets, ...D.config });
+  let editorial = { ...data.editorial, vehicleLinks: links };
+  const trucksChanged = JSON.stringify(links) !== JSON.stringify(data.editorial.vehicleLinks) || list.some(v => v.imageId);
+  const provenance = A.mergeProvenance(data.provenance, photos.map(p => p.entry));
+  let saved = articles;   // what goes into content/articles.json
+  if (config.mode === 'release') {
+    if (entries.some(e => e.result.record.status !== 'approved')) return { error: '正式站只发“审核通过”的文章，请到“设置”里改状态' };
+    const release = A.releaseData(articles, editorial);
+    if (release.hiddenTrucks.length) return { error: `这些车型指向的文章不会上正式站：${release.hiddenTrucks.join('、')}。请到“车型”里换一个链接` };
+    saved = release.articles; editorial = release.editorial;
+  }
+  const site = renderSite({ articles: saved, faqs: data.faqs, config: editorial, store: data.store, products: data.products, provenance, designAssets: data.designAssets, mode: config.mode, origin: config.origin, base: config.base });
 
   const files = new Map();
-  if (entries.length) files.set('content/articles.json', strToU8(A.jsonFile(articles)));
-  if (trucksChanged) files.set('content/editorial.json', strToU8(A.jsonFile(editorial)));
+  if (entries.length) files.set('content/articles.json', strToU8(A.jsonFile(saved)));
+  if (trucksChanged || config.mode === 'release') files.set('content/editorial.json', strToU8(A.jsonFile(editorial)));
   if (photos.length) files.set('internal/asset-provenance.json', strToU8(A.jsonFile(provenance)));
   for (const [src, bytes] of uploads) files.set(`public/${src}`, bytes);
   for (const [path, content] of site.files) files.set(`dist/${path}`, strToU8(content));
-  for (const path of ['site.css', 'site.js', ...site.publicAssets]) files.set(`dist/${path}`, uploads.get(path) || await siteAsset(path));
-  return { entries, photos, files, site, links, trucksChanged };
+  for (const path of ['site.css', 'site.js', ...site.publicAssets]) {
+    const bytes = uploads.get(path) || await asset(path);
+    if (bytes) files.set(`dist/${path}`, bytes);
+  }
+  return { entries, photos, files, site, links, trucksChanged, data: { catalog: saved, editorial, provenance } };
 }
 
 const publishDlg = $('#publish');
 const onTrucks = () => document.body.dataset.section === 'trucks';
+
+/* ---------- direct publish ---------- */
+const TOKEN_KEY = 'oedro-guides-token';
+// On a public demo address other pages share the browser storage: keep the token only while the page is open.
+const PUBLIC_HOST = location.hostname.endsWith('github.io');
+const tokenStore = () => PUBLIC_HOST ? sessionStorage : localStorage;
+const token = () => { try { return tokenStore().getItem(TOKEN_KEY) || ''; } catch { return ''; } };
+const setToken = value => { try { value ? tokenStore().setItem(TOKEN_KEY, value) : tokenStore().removeItem(TOKEN_KEY); } catch {} };
+
+async function readRepo(repo, ref) {
+  const entries = await Promise.all(Object.entries(DATA_FILES).map(async ([key, path]) => [key, await repo.json(path, ref)]));
+  return Object.fromEntries(entries);
+}
+/** Replace the editor's copy of the site with what the repository holds now. */
+function adopt(data) {
+  Object.assign(D, data, { designFiles: data.designAssets?.files || D.designFiles });
+  vehicles.rebase();
+  paintRelated(); paintProducts(); refresh();
+}
+async function syncFromRepo() {
+  const target = D.publish.targets.find(t => t.branch);
+  if (!token() || !target) return;
+  try {
+    const repo = repoClient({ ...D.publish.gitlab, token: token() });
+    adopt(await readRepo(repo, await repo.head(target.branch)));
+    savedEl().textContent = '已读到仓库最新内容'; savedEl().dataset.state = 'ok';
+  } catch (err) { toast(`${err.message} 现在用的是编辑器自带的内容。`); }
+}
+
+async function publishTo(target, article) {
+  const repo = repoClient({ ...D.publish.gitlab, token: token() });
+  const head = await repo.head(target.branch);
+  const [data, tree] = await Promise.all([readRepo(repo, head), repo.tree(head)]);
+  // An editor older than the repository would put the old page design back.
+  for (const file of RENDERER_FILES) {
+    const own = new Uint8Array(await (await fetch(`editor-lib/${file}`, { cache: 'no-store' })).arrayBuffer());
+    if (tree.get(file) !== await blobId(own)) throw new RepoError('编辑器和仓库里的网页版本对不上，先别发布。请把这句话发给网站同事，让编辑器更新一次。');
+  }
+  const pkg = await preparePackage(article, { data, config: target, asset: async path => tree.has(`dist/${path}`) && !['site.css', 'site.js'].includes(path) ? null : repo.bytes(`public/${path}`, head) });
+  if (!pkg.files) return { pkg };
+
+  const actions = [];
+  for (const [path, bytes] of pkg.files) {
+    if (tree.get(path) === await blobId(bytes)) continue;
+    actions.push({ action: tree.has(path) ? 'update' : 'create', file_path: path, content: base64(bytes), encoding: 'base64' });
+  }
+  // pages of guides that no longer show are removed with the same commit
+  for (const path of tree.keys()) if (/^dist\/[^/]+\.html$/.test(path) && !pkg.files.has(path)) actions.push({ action: 'delete', file_path: path });
+  if (!actions.length) return { pkg, unchanged: true };
+  if (await repo.head(target.branch) !== head) throw new RepoError('刚刚有人改过仓库，请再点一次发布。');
+  const titles = pkg.entries.map(e => e.result.record.title).join(', ') || 'truck list';
+  const commit = await repo.commit(target.branch, `Guides editor: ${titles}`, actions);
+
+  // The drafts are now guides on the site: the next publish updates them.
+  for (const { draft, result } of pkg.entries) {
+    const stored = drafts.find(d => d.id === draft.id);
+    stored.sourceId = result.record.id; stored.fields.slug = result.record.slug; stored.fields.slugAuto = false;
+    vehicles.published(stored.id, result.record.id);
+    if (storage) try { await tx('readwrite', s => s.put(JSON.parse(JSON.stringify(stored)))); } catch {}
+  }
+  if (target.id === D.publish.targets[0].id) adopt({ ...data, ...pkg.data });
+  return { pkg, commit, count: actions.length };
+}
+
+function repoSection() {
+  const open = D.publish.targets.filter(t => t.branch);
+  return `<section class="repo" aria-label="直接发布">
+    <label class="field" id="token-field"${token() ? ' hidden' : ''}><span>访问令牌 <small>网站同事给的一串字符，${PUBLIC_HOST ? '关掉这个页面就清掉' : '只存在这台电脑的浏览器里'}</small></span><input type="password" id="repo-token" autocomplete="off" spellcheck="false"></label>
+    <div class="repo-actions">${D.publish.targets.map((t, i) => `<button type="button" class="${i ? 'btn-secondary' : 'btn-primary'}" data-publish="${t.id}"${t.branch ? '' : ' disabled'}>发布到${/^[a-z]/i.test(t.label) ? ' ' : ''}${t.label}${t.branch ? '' : '（还没开通）'}</button>`).join('')}</div>
+    ${token() && open.length ? '<button type="button" class="link-btn" id="token-reset">换一个访问令牌</button>' : ''}
+    <p class="publish-error" id="repo-error" role="alert" hidden></p>
+  </section>`;
+}
+async function onRepoClick(e) {
+  if (e.target.closest('#token-reset')) { setToken(''); $('#token-field').hidden = false; $('#repo-token').focus(); return; }
+  const button = e.target.closest('[data-publish]'); if (!button) return;
+  const target = D.publish.targets.find(t => t.id === button.dataset.publish);
+  const fail = message => { $('#repo-error').textContent = message; $('#repo-error').hidden = false; };
+  const typed = $('#repo-token').value.trim();
+  if (typed) setToken(typed);
+  if (!token()) { fail('先粘贴访问令牌'); $('#token-field').hidden = false; $('#repo-token').focus(); return; }
+  const buttons = $$('[data-publish]'), label = button.textContent;
+  buttons.forEach(b => { b.disabled = true; }); button.textContent = '正在发布…'; $('#repo-error').hidden = true;
+  try {
+    const done = await publishTo(target, onTrucks() ? null : current);
+    if (done.pkg.error) fail(done.pkg.error);
+    else if (done.pkg.problems) fail(`还不能发：${done.pkg.problems.map(p => p.text).join('；')}`);
+    else if (done.pkg.truckProblems) fail(`车型还不能发：${done.pkg.truckProblems.map(([l, p]) => `${l}：${p}`).join('；')}`);
+    else {
+      const next = done.unchanged ? '网站内容和现在一样，不用发。' : target.auto ? '网站几分钟后自动更新。' : `已经存进仓库。${target.label}现在还要网站同事点一下更新才会变。`;
+      $('#publish-body').innerHTML = `<p class="publish-lede">${done.unchanged ? '没有新改动' : `已发布到${target.label}`}</p><p>${next}</p>${target.view ? `<p><a href="${esc(target.view)}" target="_blank" rel="noopener noreferrer">打开${target.label}</a></p>` : ''}`;
+      return;
+    }
+  } catch (err) {
+    fail(err.message);
+    if (/令牌/.test(err.message)) { setToken(''); $('#token-field').hidden = false; }
+  }
+  button.textContent = label;
+  buttons.forEach(b => { b.disabled = !D.publish.targets.find(t => t.id === b.dataset.publish).branch; });
+}
 async function openPublish() {
   await flushSave();
   const article = onTrucks() ? null : current;
@@ -1082,12 +1212,14 @@ async function openPublish() {
         <img src="${esc(current.fields.cover?.kind === 'upload' ? current.fields.cover.data : r.cover?.src || PLACEHOLDER_COVER)}" alt="">
         <div><p class="publish-cat">${esc(r.categoryLabel)}</p><h3>${esc(r.title)}</h3><p class="publish-url">/guides/${esc(r.slug)}.html</p><p class="publish-status" data-status="${r.status}">${statusText}</p></div>
       </div>` : `<p class="publish-lede">${esc(truckLine)}</p>`}
-      <h3 class="publish-h">发布包里的文件</h3>
-      <ul class="manifest">${rows.map(([p, d]) => `<li><code>${esc(p)}</code><span>${esc(d)}</span></li>`).join('')}</ul>
-      <div class="publish-actions">
-        <button type="button" class="btn-primary" id="download-pack">下载发布包</button>
-        <p class="muted">下载后发给网站同事，请他放上网站。这里还不能自己点上线。这个包放上网站、编辑器更新之后，再做下一个包。</p>
-      </div>
+      ${repoSection()}
+      <details class="more-exports"><summary>不直接发布，下载文件包</summary>
+        <ul class="manifest">${rows.map(([p, d]) => `<li><code>${esc(p)}</code><span>${esc(d)}</span></li>`).join('')}</ul>
+        <div class="publish-actions">
+          <button type="button" class="btn-secondary" id="download-pack">下载发布包</button>
+          <p class="muted">下载后发给网站同事放上去。</p>
+        </div>
+      </details>
       ${r ? exportLinks(r) : ''}`;
     $('#download-pack').addEventListener('click', () => {
       const entries = {}; for (const [p, bytes] of pkg.files) entries[p] = [bytes, { level: /\.(jpe?g|png|webp|woff2)$/.test(p) ? 0 : 6 }];
@@ -1102,6 +1234,7 @@ function exportLinks(rec) {
   if (!rec.title || !rec.slug) return '';
   return `<details class="more-exports"><summary>其他导出</summary><div><button type="button" class="link-btn" data-export="json">只下载这篇文章的数据（.json）</button><button type="button" class="link-btn" data-export="md">导出 Markdown（.md）</button></div></details>`;
 }
+publishDlg.addEventListener('click', onRepoClick);
 publishDlg.addEventListener('click', async e => {
   const go = e.target.closest('[data-goto]');
   if (go) {
@@ -1159,6 +1292,16 @@ function toast(msg) {
 addEventListener('pagehide', flushSave);
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flushSave(); });
 
+/* ================= images published from the editor ================= */
+// A photo published after this editor was set up is not in its folder: show the copy on the test site.
+function fromSite(e) {
+  const img = e.target, view = D.publish?.targets.find(t => t.view)?.view;
+  const path = img.tagName === 'IMG' && !img.dataset.fromSite && img.getAttribute('src')?.match(/^(assets\/[\w.-]+)$/)?.[1];
+  if (path && view) { img.dataset.fromSite = '1'; img.removeAttribute('srcset'); img.src = view + path; }
+}
+document.addEventListener('error', fromSite, true);
+for (const id of ['#preview', '#truck-preview']) $(id).addEventListener('load', () => $(id).contentDocument.addEventListener('error', fromSite, true));
+
 /* ================= start ================= */
 new ResizeObserver(([entry]) => document.documentElement.style.setProperty('--head', `${Math.round(entry.target.getBoundingClientRect().height)}px`)).observe($('.top'));
 
@@ -1169,8 +1312,8 @@ async function start() {
       catch (err) { if (attempt >= 2) throw err; await new Promise(r => setTimeout(r, 400 * (attempt + 1))); }
     }
   };
-  const [catalog, faqs, editorial, store, products, provenance, designAssets, config] = await Promise.all(['articles', 'faqs', 'editorial', 'store', 'products', 'asset-provenance', 'design-assets', 'site-config'].map(get));
-  D = { catalog, faqs, editorial, store, products, provenance, designAssets, designFiles: designAssets.files, config };
+  const [catalog, faqs, editorial, store, products, provenance, designAssets, config, publish] = await Promise.all(['articles', 'faqs', 'editorial', 'store', 'products', 'asset-provenance', 'design-assets', 'site-config', 'publish'].map(get));
+  D = { catalog, faqs, editorial, store, products, provenance, designAssets, designFiles: designAssets.files, config, publish };
   $('#f-category').innerHTML = A.CATEGORIES.map(([id, en, zh]) => `<option value="${id}">${zh}（${en}）</option>`).join('');
   makeEditor();
   storage = await openStore();
@@ -1196,5 +1339,6 @@ async function start() {
   if (!wide.matches) { $$('[data-device=mobile]')[0].click(); }
   setSection(location.hash === '#trucks' ? 'trucks' : 'articles');
   document.body.dataset.ready = '1';
+  syncFromRepo();
 }
 start().catch(err => { console.error(err); document.body.dataset.ready = 'error'; toast('编辑器没有启动，请刷新页面'); });

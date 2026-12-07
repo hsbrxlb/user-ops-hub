@@ -12,8 +12,8 @@ const STOCK = Object.keys(STOCK_NAMES).map(name => `assets/figma-truck-${name}.w
 
 export function initVehicles({ data, drafts, load, save, toast }) {
   const D = data();
-  const siteLinks = D.editorial.vehicleLinks || [];
-  const base = JSON.stringify(siteLinks);
+  let siteLinks = D.editorial.vehicleLinks || [];
+  let base = JSON.stringify(siteLinks);
   let state = { base, list: siteLinks.map(A.vehicleFromLink), images: {} };
   let editing = null;   // key of the truck being edited, null when adding
   let picked = null;    // { image } for a stock photo, { imageId } for an upload
@@ -215,6 +215,20 @@ export function initVehicles({ data, drafts, load, save, toast }) {
       openForm(); paintPreview();
     },
     show() { paintGuides(); paintList(); paintPreview(); layout(); },
+    /** The site's own list changed. Untouched local lists follow it; local edits stay. */
+    rebase() {
+      const local = JSON.stringify(state.list.map(A.vehicleLink));
+      siteLinks = D.editorial.vehicleLinks || [];
+      const next = JSON.stringify(siteLinks);
+      if (local === base && !state.list.some(v => v.imageId || v.draftId)) state.list = siteLinks.map(A.vehicleFromLink);
+      base = state.base = next;
+      openForm(); paintPreview();
+    },
+    /** A draft a truck pointed to is now a guide on the site. */
+    published(draftId, articleId) {
+      for (const v of state.list) if (v.draftId === draftId) Object.assign(v, { draftId: '', articleId });
+      commit();
+    },
     get list() { return state.list; },
     get images() { return state.images; },
     problems() { const options = guideOptions(); return state.list.map(v => [v.label, problemOf(v, options)]).filter(([, p]) => p); }

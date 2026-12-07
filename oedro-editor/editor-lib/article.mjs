@@ -226,7 +226,7 @@ export function assetPlan(draft, slug, catalog = []) {
 export function buildRecord(draft, { catalog = [], original = null, preview = false, previewSrc } = {}) {
   const f = draft.fields;
   const slug = (f.slugAuto && !original ? slugify(f.title) : f.slug) || '';
-  const plan = assetPlan(draft, slug, catalog);
+  const plan = assetPlan(draft, slug, catalog.filter(a => a.id !== original?.id));
   const imageSrc = a => {
     if (a.imageId && draft.images?.[a.imageId]) return preview && previewSrc ? previewSrc(a.imageId) : plan.get(a.imageId);
     return a.src && /^assets\//.test(a.src) ? a.src : '';
@@ -261,7 +261,6 @@ export function buildRecord(draft, { catalog = [], original = null, preview = fa
     intro,
     bodyHtml: body.html,
     related: (f.related || []).filter(s => s !== slug && catalog.some(a => a.slug === s)).slice(0, 3),
-    factNotes: original?.factNotes || [],
     id: original?.id || slug,
     seoTitle: f.seoTitle.trim() || (title ? `${title} | OEDRO` : ''),
     categoryLabel: CATEGORIES.find(([id]) => id === category)[1],
@@ -362,6 +361,25 @@ export function mergeProvenance(list, entries) {
 }
 
 export const jsonFile = value => JSON.stringify(value, null, 2) + '\n';
+
+/**
+ * The production build shows approved guides only. Home-page picks and related lists that point at
+ * unapproved guides are dropped; truck cards the writer chose are reported instead.
+ */
+export function releaseData(articles, editorial) {
+  const live = articles.filter(a => a.status === 'approved');
+  const ids = new Set(live.map(a => a.id)), slugs = new Set(live.map(a => a.slug));
+  return {
+    articles: articles.map(a => a.status === 'approved' && a.related?.some(s => !slugs.has(s)) ? { ...a, related: a.related.filter(s => slugs.has(s)) } : a),
+    editorial: {
+      ...editorial,
+      featuredArticleId: ids.has(editorial.featuredArticleId) ? editorial.featuredArticleId : null,
+      secondaryArticleId: ids.has(editorial.secondaryArticleId) ? editorial.secondaryArticleId : null,
+      footerArticleIds: editorial.footerArticleIds.filter(id => ids.has(id))
+    },
+    hiddenTrucks: editorial.vehicleLinks.filter(v => v.articleId && !ids.has(v.articleId)).map(v => v.label)
+  };
+}
 
 /* ---------- trucks ("Guides by truck") ---------- */
 
