@@ -1,7 +1,7 @@
 // 全网讨论：加载 data/fullweb 下的分块数据，在浏览器内筛选和全文搜索。
 (function () {
   const PAGE = 40;
-  const KIND = { post: '帖子', comment: '评论', video: '视频', article: '文章', official: '官方账号' };
+  const KIND = { post: '帖子', comment: '评论', message: '私信', video: '视频', article: '文章', official: '官方账号' };
   const REL = { direct: '直接提到品牌', context: '相关讨论', official: '官方账号' };
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const state = { q: '', type: new Set(['用户讨论']), brand: new Set(), source: new Set(), topic: new Set(), kind: new Set(), rel: new Set(), from: '', to: '', undated: true, sort: 'new', shown: PAGE };
@@ -68,9 +68,9 @@
       const title = i.t || i.c || '';
       const body = i.c || i.x || '';
       return `<article class="fw-item"><div class="fw-meta"><time${i.d ? ` datetime="${i.d}"` : ''}>${fmtDate(i.d)}</time><span>${esc(i.s)}</span><span class="fw-brand fw-brand-${i.b === 'Cozeware' ? 'cz' : 'oe'}">${esc(i.b)}</span></div>
-      <div class="fw-body">${title ? `<h2><a href="${esc(i.u)}" target="_blank" rel="noopener noreferrer">${mark(title, state.q)}</a></h2>` : ''}${body && body !== title ? `<p>${mark(body, state.q)}</p>` : ''}${i.x && i.c ? `<p class="fw-orig">${mark(i.x, state.q)}</p>` : ''}
+      <div class="fw-body">${title ? `<h2>${i.u ? `<a href="${esc(i.u)}" target="_blank" rel="noopener noreferrer">${mark(title, state.q)}</a>` : mark(title, state.q)}</h2>` : ''}${body && body !== title ? `<p>${mark(body, state.q)}</p>` : ''}${i.x && i.c ? `<p class="fw-orig">${mark(i.x, state.q)}</p>` : ''}
       <div class="fw-tags"><span class="fw-kind">${esc(i.y || '商家内容')}</span><span class="fw-kind">${esc(KIND[i.k] || i.k)}</span>${i.g.map((g) => `<span>${esc(g)}</span>`).join('')}</div></div>
-      <a class="fw-open" href="${esc(i.u)}" target="_blank" rel="noopener noreferrer" aria-label="在${esc(i.s)}查看原帖：${esc((title || body).slice(0, 40))}">查看原帖 <span aria-hidden="true">↗</span></a></article>`;
+      ${i.u ? `<a class="fw-open" href="${esc(i.u)}" target="_blank" rel="noopener noreferrer" aria-label="在${esc(i.s)}查看原帖：${esc((title || body).slice(0, 40))}">查看原帖 <span aria-hidden="true">↗</span></a>` : ''}</article>`;
     }).join('');
     const active = chips.length + (state.q ? 1 : 0);
     root.querySelector('.fw-rail-body').innerHTML = filtersHtml + dateHtml;
