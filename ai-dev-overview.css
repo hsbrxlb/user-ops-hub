@@ -1,0 +1,124 @@
+/* 成果一览：目录、运转方式图、成果段落。投屏阅读，字号整体放大一档。 */
+.main-content.aov { width: min(1280px, 100%); }
+.aov-nw { white-space: nowrap; }
+.aov-head { padding: 8px 0 32px; }
+#content .aov-head h1 { margin: 0; font-size: clamp(40px, 4.8vw, 66px); line-height: 1.05; letter-spacing: -.035em; font-weight: 700; }
+.aov-head p { margin: 16px 0 0; color: var(--text-secondary); font-size: 19px; line-height: 1.6; }
+
+.aov-index { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; border-top: 2px solid var(--text); }
+#content .aov-index a { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; min-height: 68px; padding: 14px 0 12px; border-bottom: 1px solid var(--border-strong); color: var(--text); text-decoration: none; }
+.aov-index span { font-size: 21px; font-weight: 650; letter-spacing: -.01em; white-space: nowrap; }
+.aov-index b { text-align: right; font-size: 17px; font-weight: 400; color: var(--text-secondary); }
+.aov-index em { font-style: normal; font-family: var(--font-numerals); font-size: 32px; font-weight: 600; line-height: 1; color: var(--text); font-variant-numeric: tabular-nums; }
+#content .aov-index a:hover span { color: var(--accent); }
+
+#content .aov-sec { margin: 104px 0 0; padding: 0; border: 0; scroll-margin-top: 84px; }
+#content .aov-sec h2 { margin: 0 0 28px; font-size: clamp(28px, 2.8vw, 38px); line-height: 1.2; letter-spacing: -.025em; font-weight: 700; }
+#content .aov h3, #content .aov-sec h3 { letter-spacing: -.01em; }
+
+/* 做了什么 / 结果 / 复用 */
+.aov-dl { margin: 0; }
+.aov-dl > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-top: 1px solid var(--border-strong); }
+.aov-dl dt { margin: 0; padding-top: 2px; font-size: 15px; font-weight: 650; color: var(--text); }
+.aov-dl dd { margin: 0; min-width: 0; color: var(--text-secondary); font-size: 18px; line-height: 1.75; }
+.aov-dl-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr); gap: 0 40px; margin-top: 36px; }
+.aov-dl-row > div { display: block; border-top: 1px solid var(--text); }
+.aov-dl-row dt { margin-bottom: 10px; }
+.aov-num { display: flex; align-items: baseline; gap: 14px; margin: 0; }
+.aov-num + .aov-num { margin-top: 16px; }
+.aov-num b { flex: none; min-width: 44px; font-family: var(--font-numerals); font-size: 56px; font-weight: 600; line-height: .95; letter-spacing: -.005em; color: var(--accent); font-variant-numeric: tabular-nums; }
+.aov-num b small { margin: 0 3px; font-family: var(--font-body); font-size: 18px; font-weight: 600; letter-spacing: 0; }
+.aov-num span { min-width: 0; font-size: 17px; line-height: 1.65; }
+
+.aov-links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 12px 0 0; }
+#content .aov-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 600; }
+
+/* 左文右图 */
+#content .aov-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 56px; align-items: center; }
+#content .aov-split.is-flip { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+.aov-split.is-flip .aov-copy { order: 2; }
+#content .aov-split h2 { margin-bottom: 20px; }
+.aov-shot { margin: 0; min-width: 0; overflow: hidden; border-radius: 20px; background: var(--surface); box-shadow: var(--shadow-media); }
+.aov-shot.is-night { justify-self: center; width: min(520px, 100%); padding: 10px; background: #313338; }
+#content .aov-shot img { display: block; width: 100%; height: auto; max-block-size: none; margin: 0; border-radius: 0; box-shadow: none; }
+
+/* 运转方式 */
+.aov-stage { display: grid; justify-items: center; padding: 40px 36px 12px; border-radius: 28px; background: var(--night); color: var(--night-text); }
+#content .aov-stage h3 { margin: 0 0 6px; color: var(--night-text); font-size: 22px; font-weight: 650; line-height: 1.35; }
+.aov-stage p { margin: 0; color: var(--night-text); opacity: .82; font-size: 18px; line-height: 1.65; }
+.aov-stage ul { margin: 0; padding: 0; list-style: none; }
+.aov-stage li { margin: 0; }
+.aov-node { padding: 18px 22px; border-radius: 16px; background: var(--night-raised); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12); text-align: center; }
+.aov-human, .aov-lead { position: relative; width: min(460px, 100%); margin-bottom: 30px; }
+.aov-human::after, .aov-lead::after { content: ''; position: absolute; left: 50%; top: 100%; width: 1px; height: 30px; background: rgba(255, 255, 255, .45); }
+.aov-lead { box-shadow: inset 0 0 0 2px #9fb1ff; }
+.aov-lanes { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; width: 100%; padding-top: 24px !important; }
+.aov-lanes::before { content: ''; position: absolute; top: 0; left: calc((100% - 32px) / 6); right: calc((100% - 32px) / 6); height: 1px; background: rgba(255, 255, 255, .45); }
+.aov-lanes li { position: relative; }
+.aov-lanes li::before { content: ''; position: absolute; left: 50%; bottom: 100%; width: 1px; height: 24px; background: rgba(255, 255, 255, .45); }
+.aov-lead:has(+ .aov-lanes) { margin-bottom: 30px; }
+.aov-base { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; width: 100%; margin-top: 32px !important; border-top: 1px solid rgba(255, 255, 255, .2); }
+.aov-base li { padding: 22px 22px 18px; text-align: center; }
+
+/* 内容拼图 */
+.aov-mosaic { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+#content .aov-mosaic img { display: block; width: 100%; height: auto; max-block-size: none; margin: 0; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; box-shadow: var(--shadow-1); }
+
+/* 知识库三列与作品墙 */
+.aov-three, .aov-works { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px 32px; align-items: start; }
+.aov-three { row-gap: 0; }
+.aov-three article { display: grid; grid-row: span 6; grid-template-rows: subgrid; align-content: start; }
+.aov-three .aov-dl { display: contents; }
+.aov-three .aov-links { margin-bottom: 40px; }
+.aov-three article, .aov-works article { min-width: 0; }
+#content .aov-thumb { display: block; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 16px; background: var(--surface); box-shadow: var(--shadow-1); text-decoration: none; }
+#content a.aov-thumb:hover { box-shadow: var(--shadow-2); }
+#content .aov-thumb img { display: block; width: 100%; height: 100%; max-block-size: none; margin: 0; object-fit: cover; object-position: top center; border-radius: 0; box-shadow: none; }
+#content .aov-sources { display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 18px 22px; background: var(--night); color: var(--night-text); }
+.aov-sources ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.aov-sources li { margin: 0; padding: 10px 8px; border-radius: 10px; background: var(--night-raised); font-size: 15px; line-height: 1.4; text-align: center; }
+#content .aov-sources p { position: relative; margin: 6px 0 0; padding: 12px; border-radius: 10px; background: var(--night-text); color: var(--night); font-size: 16px; font-weight: 650; text-align: center; }
+.aov-sources p::before { content: ''; position: absolute; left: 50%; bottom: 100%; width: 1px; height: 18px; background: rgba(255, 255, 255, .5); }
+#content .aov-three h3, #content .aov-works h3 { margin: 20px 0 12px; font-size: 22px; font-weight: 650; line-height: 1.35; }
+#content .aov-works h3 a { display: inline-flex; align-items: center; min-height: 32px; color: var(--text); }
+.aov-dl.is-stack > div { display: block; padding: 14px 0; }
+.aov-dl.is-stack dt { margin-bottom: 6px; }
+.aov-dl.is-stack dd { font-size: 17px; }
+.aov-dl.is-stack .aov-num b { font-size: 46px; }
+.aov-dl.is-mini > div { grid-template-columns: 70px minmax(0, 1fr); gap: 10px; padding: 9px 0; }
+.aov-dl.is-mini dt { font-size: 15px; }
+.aov-dl.is-mini dd { font-size: 17px; line-height: 1.6; }
+
+/* 复用清单 */
+.aov-reuse { margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--text); }
+.aov-reuse li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: center; margin: 0; min-height: 64px; padding: 10px 0; border-bottom: 1px solid var(--border-strong); }
+#content .aov-reuse a { display: inline-flex; align-items: center; min-height: 44px; font-size: 20px; font-weight: 650; }
+.aov-reuse span { color: var(--text-secondary); font-size: 17px; line-height: 1.6; }
+
+@media (max-width: 1180px) {
+  #content .aov-split, #content .aov-split.is-flip { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .aov-split.is-flip .aov-copy { order: 0; }
+  .aov-dl-row { grid-template-columns: minmax(0, 1fr); }
+  .aov-dl-row > div { display: grid; border-top-color: var(--border-strong); }
+  .aov-dl-row dt { margin-bottom: 0; }
+  .aov-three, .aov-works { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .aov-head p { font-size: 17px; }
+  .aov-index { grid-template-columns: minmax(0, 1fr); }
+  #content .aov-sec { margin-top: 68px; }
+  .aov-dl > div, .aov-dl-row > div { display: block; }
+  .aov-dl dt { margin-bottom: 6px; }
+  .aov-dl.is-mini > div { display: grid; }
+  .aov-dl.is-mini dt { margin-bottom: 0; }
+  .aov-num b { font-size: 46px; }
+  .aov-stage { padding: 20px 14px 6px; border-radius: 20px; }
+  .aov-lanes, .aov-base { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .aov-lanes { padding-top: 0 !important; }
+  .aov-lanes::before, .aov-lanes li::before { display: none; }
+  .aov-base { margin-top: 20px !important; }
+  .aov-base li { padding: 14px 8px; }
+  .aov-mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .aov-three, .aov-works { grid-template-columns: minmax(0, 1fr); }
+  .aov-reuse li { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}
