@@ -36,7 +36,7 @@
     const docSize = doc.byteSize >= 1e6 ? `${(doc.byteSize / 1e6).toFixed(2)} MB` : `${(doc.byteSize / 1000).toFixed(1)} KB`;
     return `
       <nav class="family-nav" aria-label="产品品牌目录"><a href="products.html"${cozeware ? '' : ' aria-current="page"'}>OEDRO</a><a href="products-cozeware.html"${cozeware ? ' aria-current="page"' : ''}>Cozeware</a><a href="product-library.html">分享产品库</a></nav><header class="catalog-hero">
-        <div><h1>${title}</h1></div>
+        <div><h1>${title}</h1><p class="catalog-cadence">每天北京时间 09:00 自动核对官网，有变化才更新；每周一整站重抓。</p></div>
         <dl class="catalog-stats">
           <div><dt>商品</dt><dd>${m.productCount.toLocaleString('zh-CN')}</dd></div>
           <div><dt>分类</dt><dd>${m.categories.length}</dd></div>
@@ -68,7 +68,7 @@
         <div class="catalog-section-head"><div><span class="index-number">03</span><h2 id="policy-heading">售后政策（官网原文）</h2></div><span>更新于 ${h(m.updatedAt)}</span></div>
         <div id="policy-list"><p class="catalog-loading">正在载入官网政策…</p></div>
       </section>
-      <p class="catalog-footnote">${h(m.coverageText || `${m.uncoveredSitemapUrls || 0} 条链接未形成商品记录。`)} ${m.notes.map(h).join(' ')} 每天核对官网，有变化时才更新本页。</p>`;
+      <p class="catalog-footnote">${h(m.coverageText || `${m.uncoveredSitemapUrls || 0} 条链接未形成商品记录。`)} ${m.notes.map(h).join(' ')}</p>`;
   }
 
   function visibleProducts() {

@@ -136,3 +136,4 @@
 .change-none .meta { color: var(--text-muted); font-size: 14px; font-weight: 400; }
 .change-section { padding-top: 8px; }
 #policies { scroll-margin-top: 72px; }
+.catalog-cadence { margin: 10px 0 0; max-width: 30em; color: var(--text-secondary); font-size: 16px; }

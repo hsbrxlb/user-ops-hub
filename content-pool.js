@@ -18,6 +18,75 @@
 
   const typeOf = (id) => data.types.find((t) => t.id === id) || { id, zh: id, en: id };
 
+  const arrow = (d) => `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="${d}"/></svg>`;
+
+  // A post with several images gets arrows, a page number and dots around its picture.
+  function shots(picture, count) {
+    if (count < 2) return picture;
+    return `<div class="pool-shots">${picture}<button type="button" class="shot-nav prev" aria-label="上一张" aria-disabled="true">${arrow('m15 5-7 7 7 7')}</button><button type="button" class="shot-nav next" aria-label="下一张">${arrow('m9 5 7 7-7 7')}</button><span class="shot-count">1/${count}</span><div class="shot-dots">${Array.from({ length: count }, (_, i) => `<button type="button" aria-label="第 ${i + 1} 张" data-shot="${i}"${i ? '' : ' aria-current="true"'}></button>`).join('')}</div></div>`;
+  }
+
+  function showShot(box, index) {
+    const large = box.querySelector('.feed-large');
+    const pages = large.dataset.pages.split('|');
+    const i = Math.max(0, Math.min(pages.length - 1, index));
+    large.dataset.imageIndex = i;
+    large.querySelector('img').src = pages[i];
+    box.querySelector('.shot-count').textContent = `${i + 1}/${pages.length}`;
+    box.querySelector('.shot-nav.prev').setAttribute('aria-disabled', String(i === 0));
+    box.querySelector('.shot-nav.next').setAttribute('aria-disabled', String(i === pages.length - 1));
+    for (const dot of box.querySelectorAll('[data-shot]')) dot.setAttribute('aria-current', String(Number(dot.dataset.shot) === i));
+  }
+
+  const shotIndex = (box) => Number(box.querySelector('.feed-large').dataset.imageIndex) || 0;
+  let pointed = null;
+  let swipe = null;
+  let swiped = false;
+
+  root.addEventListener('click', (event) => {
+    const box = event.target.closest('.pool-shots');
+    if (!box) return;
+    const nav = event.target.closest('.shot-nav');
+    const dot = event.target.closest('[data-shot]');
+    if (nav) showShot(box, shotIndex(box) + (nav.classList.contains('next') ? 1 : -1));
+    else if (dot) showShot(box, Number(dot.dataset.shot));
+    // A swipe must not also open the large viewer.
+    if (nav || dot || swiped) { event.preventDefault(); event.stopPropagation(); }
+    swiped = false;
+  });
+  root.addEventListener('pointerdown', (event) => {
+    swiped = false;
+    const large = event.target.closest('.pool-shots .feed-large');
+    swipe = large && event.pointerType !== 'mouse' ? { box: large.closest('.pool-shots'), x: event.clientX, y: event.clientY } : null;
+  });
+  root.addEventListener('pointerup', (event) => {
+    if (!swipe) return;
+    const dx = event.clientX - swipe.x;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(event.clientY - swipe.y)) {
+      swiped = true;
+      showShot(swipe.box, shotIndex(swipe.box) + (dx < 0 ? 1 : -1));
+    }
+    swipe = null;
+  });
+  for (const type of ['pointerover', 'focusin']) {
+    root.addEventListener(type, (event) => { pointed = event.target.closest('.pool-card')?.querySelector('.pool-shots') || pointed; });
+  }
+  // Arrow keys turn the card under the pointer or focus, otherwise the one nearest the middle of the screen.
+  const offCentre = (box) => {
+    const r = box.getBoundingClientRect();
+    if (r.bottom < 120 || r.top > innerHeight - 40) return Infinity;
+    return Math.hypot(r.left + r.width / 2 - innerWidth / 2, r.top + r.height / 2 - innerHeight / 2);
+  };
+  document.addEventListener('keydown', (event) => {
+    if ((event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (document.querySelector('dialog[open]') || event.target.closest('input, textarea, select, [contenteditable]')) return;
+    const visible = [...root.querySelectorAll('.pool-shots')].filter((box) => offCentre(box) < Infinity);
+    const box = visible.includes(pointed) ? pointed : visible.sort((a, b) => offCentre(a) - offCentre(b))[0];
+    if (!box) return;
+    event.preventDefault();
+    showShot(box, shotIndex(box) + (event.key === 'ArrowRight' ? 1 : -1));
+  });
+
   function card(item) {
     const type = typeOf(item.type);
     const pages = Array.isArray(item.image) ? item.image : [item.image];
@@ -26,7 +95,7 @@
     const sources = (item.meme?.sources || []).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join('');
     const product = item.product ? `<a href="${esc(item.product.url)}" target="_blank" rel="noopener">${esc(item.product.name)} ↗</a>` : '';
     return `<article class="pool-card" id="pool-${esc(item.id)}" data-brand="${esc(item.brand)}" data-type="${esc(item.type)}">
-<button class="feed-large" type="button" aria-label="查看大图" data-title="${esc(item.title)}" data-pages="${esc(pages.join('|'))}" style="--feed-ratio:${item.w / item.h}"><img src="${esc(pages[0])}" alt="${esc(item.title)}" width="${item.w}" height="${item.h}" loading="lazy"></button>
+${shots(`<button class="feed-large" type="button" aria-label="查看大图" data-title="${esc(item.title)}" data-pages="${esc(pages.join('|'))}" style="--feed-ratio:${item.w / item.h}"><img src="${esc(pages[0])}" alt="${esc(item.title)}" width="${item.w}" height="${item.h}" loading="lazy"></button>`, pages.length)}
 <ul class="pool-meta"><li class="pool-brand-pill">${esc(item.brand)}</li><li class="pool-type-pill">${esc(type.zh)}<span lang="en">${esc(type.en)}</span></li><li class="post-status" data-status="${esc(item.status)}">${esc(status.zh)} <span lang="en">${esc(status.en)}</span></li><li class="pool-id">${esc(item.id)}</li></ul>
 <h4 lang="en">${esc(item.title)}</h4>
 <p class="pool-story">${esc(item.zh)}</p>

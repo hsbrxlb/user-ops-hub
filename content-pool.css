@@ -84,6 +84,18 @@
 #content .pool-card .feed-large img { display: block; inline-size: 100%; block-size: 100%; max-block-size: none; object-fit: contain; border-radius: 0; box-shadow: none; transition: transform 600ms var(--ease-out); }
 #content .pool-card .feed-large:hover img { transform: scale(1.02); }
 
+.pool-shots { position: relative; }
+.pool-shots .feed-large { touch-action: pan-y; }
+#content .pool-shots .shot-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 1; inline-size: 44px; block-size: 44px; min-height: 0; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: rgba(255, 255, 255, .92); color: #16181d; box-shadow: 0 2px 10px rgba(0, 0, 0, .3); cursor: pointer; }
+#content .pool-shots .shot-nav.prev { left: 10px; }
+#content .pool-shots .shot-nav.next { right: 10px; }
+#content .pool-shots .shot-nav[aria-disabled="true"] { opacity: 0; pointer-events: none; }
+.pool-shots .shot-count { position: absolute; top: 10px; right: 10px; padding: 3px 11px; border-radius: 13px; background: rgba(0, 0, 0, .66); color: #fff; font-size: 14px; font-weight: 600; line-height: 20px; font-variant-numeric: tabular-nums; pointer-events: none; }
+.pool-shots .shot-dots { position: absolute; left: 0; right: 0; bottom: 8px; display: flex; justify-content: center; pointer-events: none; }
+#content .pool-shots .shot-dots button { inline-size: 26px; block-size: 26px; min-height: 0; padding: 0; border: 0; background: none; display: grid; place-items: center; cursor: pointer; pointer-events: auto; }
+.pool-shots .shot-dots button::before { content: ""; inline-size: 8px; block-size: 8px; border-radius: 50%; background: rgba(255, 255, 255, .6); box-shadow: 0 0 0 1px rgba(0, 0, 0, .35); }
+.pool-shots .shot-dots button[aria-current="true"]::before { background: #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .6); }
+
 .pool-card .pool-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .pool-card .pool-meta .post-status { margin: 0; }
 .pool-card .pool-meta .pool-id { margin-left: auto; color: var(--text-muted); font-family: var(--font-numerals); font-size: 14px; font-variant-numeric: tabular-nums; }
@@ -110,6 +122,7 @@
 @media (max-width: 760px) {
   .main-content.pool-main { padding-top: 24px; }
   .pool-card { padding: 14px 14px 18px; border-radius: 18px; }
+  #content .pool-shots .shot-nav { inline-size: 48px; block-size: 48px; }
   .pool-brands button { padding: 0 14px; }
   #content .pool-section > h2 { margin-top: 40px; }
   .pool-card { scroll-margin-top: 170px; }
