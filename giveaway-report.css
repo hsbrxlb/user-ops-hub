@@ -1,0 +1,24 @@
+/* giveaway-r1.html */
+.main-content.report-main { width: min(860px, 100%); padding-top: 44px; padding-bottom: 80px; }
+.report-main .page-heading .when { margin-top: 8px; font-size: 14px; color: var(--text-muted); }
+.report-main section { margin-top: 52px; }
+.report-main h2 { margin: 0 0 16px; font-size: var(--type-h2); }
+.report-main h3 { margin: 24px 0 8px; font-size: var(--type-h3); }
+.report-main ul { margin: 0; padding-left: 1.2em; }
+.report-main li { margin: 8px 0; line-height: 1.7; }
+.report-main .note { margin: 14px 0 0; max-width: 62ch; font-size: 14px; line-height: 1.7; color: var(--text-muted); }
+.report-main .figures { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 32px 0 0; padding: 20px 0; border-top: var(--hairline) solid var(--border-strong); border-bottom: var(--hairline) solid var(--border-strong); }
+.report-main section .figures { margin-top: 0; }
+.report-main .figures div { display: flex; flex-direction: column-reverse; gap: 6px; }
+.report-main .figures dt { font-size: 14px; color: var(--text-muted); }
+.report-main .figures dd { margin: 0; font-family: var(--font-numerals); font-size: 40px; line-height: 1.05; color: var(--text); }
+.report-main .table-scroll { overflow-x: auto; }
+.report-main table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.report-main th, .report-main td { padding: 10px 12px 10px 0; text-align: left; vertical-align: top; border-bottom: var(--hairline) solid var(--border-strong); font-variant-numeric: tabular-nums; }
+.report-main tbody th { font-weight: 550; color: var(--text); }
+.report-main tr.total th, .report-main tr.total td { font-weight: 700; }
+@media (max-width: 640px) {
+  .report-main .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .report-main table { font-size: 14px; }
+  .report-main th, .report-main td { padding-right: 8px; }
+}
