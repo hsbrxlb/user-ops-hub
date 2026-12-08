@@ -16,10 +16,13 @@
 .plan-main .note { color: var(--text-secondary); }
 .plan-main .more { margin: 16px 0 0; }
 .plan-main .total { margin: 14px 0 0; font-weight: 600; }
+.plan-main table.order tr > :first-child { width: 4em; }
+.plan-main h3 { margin: 28px 0 8px; }
 .plan-main .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 @media (max-width: 640px) {
   .plan-main section { margin-top: 44px; }
   .plan-main .timeline b { font-size: 26px; }
   .plan-main .report-table tr > :first-child { width: 6.5em; }
+  .plan-main table.order tr > :first-child { width: 3.5em; }
   .plan-main table.other tr > :first-child { width: 9.5em; }
 }
