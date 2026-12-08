@@ -1,0 +1,25 @@
+/* ugc-plan.html */
+.plan-main .page-heading p { max-width: 34em; }
+.plan-main section { margin-top: 56px; }
+.plan-main .report-table { table-layout: fixed; width: 100%; }
+.plan-main .report-table tr > :first-child { width: 8em; }
+.plan-main table.other tr > :first-child { width: 9em; }
+.plan-main .report-table td { font-variant-numeric: tabular-nums; }
+.plan-main table td[colspan] { text-align: left; }
+.plan-main table.prizes strong { font-weight: 600; color: var(--text); }
+.plan-main table.prizes tr:last-child > * { padding-top: 14px; padding-bottom: 14px; }
+.plan-main .timeline { display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; padding: 0; list-style: none; }
+.plan-main .timeline li { position: relative; margin: 0; padding: 22px 12px 0 0; border-top: 2px solid var(--border-strong); }
+.plan-main .timeline li::before { content: ""; position: absolute; top: -7px; left: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+.plan-main .timeline b { display: block; font-family: var(--font-numerals); font-size: 32px; font-weight: 600; line-height: 1.1; }
+.plan-main .timeline span { color: var(--text-secondary); }
+.plan-main .note { color: var(--text-secondary); }
+.plan-main .more { margin: 16px 0 0; }
+.plan-main .total { margin: 14px 0 0; font-weight: 600; }
+.plan-main .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (max-width: 640px) {
+  .plan-main section { margin-top: 44px; }
+  .plan-main .timeline b { font-size: 26px; }
+  .plan-main .report-table tr > :first-child { width: 7.5em; }
+  .plan-main table.other tr > :first-child { width: 9.5em; }
+}
