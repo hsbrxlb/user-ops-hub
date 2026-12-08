@@ -4,7 +4,7 @@
 .plan-main .report-table { table-layout: fixed; width: 100%; }
 .plan-main .report-table tr > :first-child { width: 8em; }
 .plan-main table.other tr > :first-child { width: 9em; }
-.plan-main .report-table td { font-variant-numeric: tabular-nums; }
+.plan-main .report-table td { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .plan-main table td[colspan] { text-align: left; }
 .plan-main table.prizes strong { font-weight: 600; color: var(--text); }
 .plan-main table.prizes tr:last-child > * { padding-top: 14px; padding-bottom: 14px; }
@@ -20,6 +20,6 @@
 @media (max-width: 640px) {
   .plan-main section { margin-top: 44px; }
   .plan-main .timeline b { font-size: 26px; }
-  .plan-main .report-table tr > :first-child { width: 7.5em; }
+  .plan-main .report-table tr > :first-child { width: 6.5em; }
   .plan-main table.other tr > :first-child { width: 9.5em; }
 }
