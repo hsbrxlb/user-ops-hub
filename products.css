@@ -128,7 +128,7 @@
   font-weight: 700;
   text-decoration-thickness: 2px;
 }
-.policy-section h3 { margin: 26px 0 8px; font-family: var(--font-heading); font-size: 18px; }
+.change-section h3, .policy-section h3 { margin: 26px 0 8px; font-family: var(--font-heading); font-size: 18px; }
 .quote-list { margin: 0; padding-left: 18px; }
 .quote-list li { margin-bottom: 12px; overflow-wrap: anywhere; color: var(--text-secondary); }
 .quote-list a { min-height: 0; margin-right: 12px; font-size: 14px; }

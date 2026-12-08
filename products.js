@@ -68,7 +68,7 @@
         <div class="catalog-section-head"><div><span class="index-number">03</span><h2 id="policy-heading">售后政策（官网原文）</h2></div><span>更新于 ${h(m.updatedAt)}</span></div>
         <div id="policy-list"><p class="catalog-loading">正在载入官网政策…</p></div>
       </section>
-      <p class="catalog-footnote">${h(m.coverageText || `${m.uncoveredSitemapUrls || 0} 条链接未形成商品记录。`)} ${m.notes.map(h).join(' ')}</p>`;
+      <p class="catalog-footnote">${h(m.coverageText || `${m.uncoveredSitemapUrls || 0} 条链接未形成商品记录。`)} ${m.notes.map(h).join(' ')} 每天核对官网，有变化时才更新本页。</p>`;
   }
 
   function visibleProducts() {
@@ -251,7 +251,7 @@
     }
   }
 
-  const CHANGE_LABELS = [['added', '新增'], ['removed', '下架'], ['moved', '换链接'], ['priceChanged', '改价'], ['factChanged', '适配或质保改动'], ['stockChanged', '供货状态改动'], ['policyChanged', '政策改动']];
+  const CHANGE_LABELS = [['added', '新增'], ['removed', '下架'], ['moved', '换链接'], ['priceChanged', '改价'], ['factChanged', '适配或质保改动'], ['stockChanged', '供货状态改动'], ['infoChanged', '其他资料改动'], ['policyChanged', '政策改动']];
 
   function changeRow(key, item) {
     if (key === 'policyChanged') {
@@ -261,9 +261,14 @@
     const note = key === 'priceChanged' ? `${money(item.old)} → ${money(item.new)}`
       : key === 'factChanged' ? `${item.field}：${item.old || '无'} → ${item.new || '无'}`
       : key === 'stockChanged' ? `${item.old} → ${item.new}`
+      : key === 'infoChanged' ? `${item.fields}有改动`
       : key === 'removed' ? item.reason : money(item.price);
     return `<li>${h(item.brand)} ${h(item.sku || item.id)} · ${link(item.url, item.name)}<br><span class="meta">${h(note)}</span></li>`;
   }
+
+  const changeGroups = (run, index) => CHANGE_LABELS.map(([key, label]) => run[key]?.length
+    ? `<details class="catalog-policy" data-change="${key}" data-run="${index}"><summary><span>${label}</span><span class="meta">${run[key].length} 项</span></summary><div><ul class="quote-list"></ul></div></details>`
+    : index === 0 ? `<p class="change-none"><span>${label}</span><span class="meta">0</span></p>` : '').join('');
 
   async function loadChanges() {
     const target = document.querySelector('#change-list');
@@ -271,14 +276,15 @@
       const family = state.family;
       const response = await fetch(state.manifest.changesFile, { cache: 'no-store' });
       if (!response.ok) throw new Error('变化清单加载失败');
-      const run = (await response.json()).runs[0];
+      const runs = (await response.json()).runs;
       if (family !== state.family) return;
-      target.innerHTML = CHANGE_LABELS.map(([key, label]) => run[key].length
-        ? `<details class="catalog-policy" data-change="${key}"><summary><span>${label}</span><span class="meta">${run[key].length} 项</span></summary><div><ul class="quote-list"></ul></div></details>`
-        : `<p class="change-none"><span>${label}</span><span class="meta">0</span></p>`).join('');
+      target.innerHTML = changeGroups(runs[0], 0) + (runs.length > 1
+        ? `<details class="catalog-policy earlier-changes"><summary><span>更早的变化</span><span class="meta">${runs.length - 1} 次</span></summary><div>${runs.slice(1).map((run, i) => `<h3>${h(run.previousDate)} → ${h(run.date)}</h3><div class="policy-list">${changeGroups(run, i + 1)}</div>`).join('')}</div></details>`
+        : '');
       target.querySelectorAll('[data-change]').forEach(details => details.addEventListener('toggle', () => {
         const list = details.querySelector('ul');
-        if (details.open && !list.childElementCount) list.innerHTML = run[details.dataset.change].map(item => changeRow(details.dataset.change, item)).join('');
+        const key = details.dataset.change;
+        if (details.open && !list.childElementCount) list.innerHTML = runs[Number(details.dataset.run)][key].map(item => changeRow(key, item)).join('');
       }));
     } catch (error) {
       target.innerHTML = '<p role="alert">变化清单未载入。</p>';
