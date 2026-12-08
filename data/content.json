@@ -232,6 +232,12 @@
       "group": "活动"
     },
     {
+      "id": "ugc-weekly",
+      "label": "晒单周报",
+      "file": "ugc-weekly.html",
+      "group": "活动"
+    },
+    {
       "id": "giveaway-r1",
       "label": "抽奖第 1 轮复盘",
       "file": "giveaway-r1.html",
