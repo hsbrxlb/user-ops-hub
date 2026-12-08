@@ -22,3 +22,10 @@
   .report-main table { font-size: 14px; }
   .report-main th, .report-main td { padding-right: 8px; }
 }
+/* keep real tables on phones; the wide mail table scrolls sideways */
+.report-main .report-table thead { display: table-header-group; }
+.report-main .report-table tbody { display: table-row-group; }
+.report-main .report-table tr { display: table-row; }
+.report-main .report-table th, .report-main .report-table td { display: table-cell; width: auto; }
+.report-main .report-table.wide { min-width: 540px; }
+.report-main .report-table.wide th, .report-main .report-table.wide td { white-space: nowrap; }
