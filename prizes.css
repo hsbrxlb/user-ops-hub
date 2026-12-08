@@ -1,0 +1,21 @@
+/* Round 2 prize page: giveaway-r2-prizes.html */
+.main-content.prize-main { width: min(1040px, 100%); padding-top: 44px; }
+#content .prize-brand { margin-top: 40px; }
+#content .prize-brand > h2 { margin: 0 0 16px; }
+.prize-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.prize { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius-card); background: var(--surface); box-shadow: var(--shadow-1); }
+.prize.is-wide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-column: 1 / -1; }
+.prize-photo { display: block; background: #fff; aspect-ratio: 1; }
+.prize-photo img { display: block; width: 100%; height: 100%; padding: 24px; box-sizing: border-box; object-fit: contain; }
+.prize-body { display: flex; flex-direction: column; gap: 10px; padding: 24px; }
+.prize.is-wide .prize-body { justify-content: center; }
+.prize-tag { align-self: flex-start; padding: 3px 12px; border-radius: var(--radius-chip); background: var(--text); color: var(--on-accent); font-size: 14px; }
+.prize-tag.is-alt { background: var(--surface-sunken); color: var(--text-secondary); }
+#content .prize-body h3 { margin: 0; line-height: 1.35; }
+.prize-price { margin: 0; font-family: var(--font-numerals); font-size: 34px; line-height: 1.1; }
+.prize-body ul { margin: 0; padding: 0; list-style: none; color: var(--text-secondary); line-height: 1.8; }
+.prize-link { display: inline-flex; align-items: center; min-height: 44px; align-self: flex-start; }
+.prize-date { margin: 32px 0 0; color: var(--text-muted); font-size: 14px; }
+@media (max-width: 720px) {
+  .prize-grid, .prize.is-wide { grid-template-columns: minmax(0, 1fr); }
+}

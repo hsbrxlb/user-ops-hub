@@ -238,6 +238,12 @@
       "group": "活动"
     },
     {
+      "id": "giveaway-r2-prizes",
+      "label": "第 2 轮抽奖奖品",
+      "file": "giveaway-r2-prizes.html",
+      "group": "活动"
+    },
+    {
       "id": "ugc-activity",
       "label": "OEDRO 车主故事征集",
       "file": "ugc-activity.html",
