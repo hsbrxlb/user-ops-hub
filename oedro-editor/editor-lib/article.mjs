@@ -251,6 +251,10 @@ export function buildRecord(draft, { catalog = [], original = null, preview = fa
   if (original && approved) modifiedAt = today();
   if (modifiedAt && publishedAt && modifiedAt < publishedAt) modifiedAt = publishedAt;
   const links = list => (list || []).map(l => ({ title: String(l.title || '').trim(), url: String(l.url || '').trim() })).filter(l => l.title || l.url);
+  const products = list => (list || []).map(l => ({
+    title: String(l.title || '').trim(), url: String(l.url || '').trim(),
+    ...(l.sku ? { sku: String(l.sku) } : {}), ...(l.image ? { image: String(l.image).trim() } : {}), ...(String(l.price || '').trim() ? { price: String(l.price).trim() } : {})
+  })).filter(l => l.title || l.url);
   const maxOrder = catalog.reduce((m, a) => Math.max(m, Number(a.sortOrder) || 0), 0);
   const sortOrder = original ? (original.sortOrder ?? 0) : f.pinTop ? maxOrder + 10 : 0;
   const record = {
@@ -271,7 +275,7 @@ export function buildRecord(draft, { catalog = [], original = null, preview = fa
     cover,
     sections: body.sections,
     sources: links(f.sources),
-    productLinks: links(f.productLinks),
+    productLinks: products(f.productLinks),
     status,
     sortOrder,
     publication: {
@@ -318,7 +322,8 @@ export function publishProblems(draft, { record, body }, { catalog = [], origina
     }
   }
   // The site only builds product links that are in content/products.json.
-  if (products) for (const l of record.productLinks) if (!products.some(p => p.url === l.url)) add('productLinks', `「${l.title || l.url}」不在产品清单里，请取消后从清单里选`);
+  if (products) for (const l of record.productLinks) if (!l.image && !products.some(p => p.url === l.url)) add('productLinks', `「${l.title || l.url}」没有主图，请删掉后按 SKU 重新添加`);
+  for (const l of record.productLinks) if (l.image && !/^https:\/\//.test(l.image)) add('productLinks', `「${l.title || l.url}」的主图网址要以 https:// 开头`);
   for (const href of body.links) {
     const m = href.match(/^([a-z0-9-]+)\.html/);
     if (m && !['index', 'blog', 'faq'].includes(m[1]) && !catalog.some(a => a.slug === m[1] && a.status !== 'draft')) add('body', `正文链接到的「${m[1]}」不是已上线的指南`);
@@ -379,6 +384,25 @@ export function releaseData(articles, editorial) {
     },
     hiddenTrucks: editorial.vehicleLinks.filter(v => v.articleId && !ids.has(v.articleId)).map(v => v.label)
   };
+}
+
+/* ---------- recommended products by SKU ---------- */
+
+export const PRODUCT_API = 'https://www.oedro.com/api/product/getProductInfo?products_sku_id=';
+/** The store's numeric SKU from what the writer typed: a product page address, the number, or a code like OEEPRB-0172. */
+export function skuFromInput(text, index = {}) {
+  const value = String(text || '').trim();
+  const fromPage = value.match(/-p-(\d{1,10})\.html/);
+  if (fromPage) return fromPage[1];
+  const number = value.match(/^(?:sku\s*)?(\d{1,10})$/i);
+  if (number) return number[1];
+  return index[value.toUpperCase()] || null;
+}
+/** The product link kept in the article, from the store's product_info. */
+export function productFromStore(info) {
+  const photo = info?.image_list?.find(i => i.image_path)?.image_path;
+  if (!info?.products_name || !info.url || !photo) return null;
+  return { title: String(info.products_name).trim(), url: info.url, sku: String(info.products_sku_id), image: photo.replace(/\/fit-in\/\d+x\d+\//, '/fit-in/600x600/') };
 }
 
 /* ---------- trucks ("Guides by truck") ---------- */

@@ -188,8 +188,21 @@
 
         <section class="group">
           <h2>文章里推荐的产品 <small>可选</small></h2>
-          <p class="hint">从店铺产品清单里勾选，显示在文章页的“Parts in this guide”。</p>
-          <div class="related" id="products"></div>
+          <p class="hint">填 SKU，主图、标题和链接从商城带出来；价格在读者打开文章时现取。</p>
+          <ul class="picked" id="products"></ul>
+          <div class="sku-add">
+            <input id="f-sku" placeholder="OEEPRB-0172、6752 或商品页网址" aria-label="SKU 或商品页网址" autocomplete="off" spellcheck="false">
+            <button type="button" class="btn-secondary" id="sku-btn">添加</button>
+          </div>
+          <p class="link-error" id="sku-error" role="alert" hidden></p>
+          <details class="sku-manual" id="sku-manual">
+            <summary>查不到时手动填</summary>
+            <label class="field"><span>名称</span><input id="m-title" maxlength="200" autocomplete="off"></label>
+            <label class="field"><span>商品页网址</span><input id="m-url" inputmode="url" spellcheck="false" placeholder="https://www.oedro.com/products/…" autocomplete="off"></label>
+            <label class="field"><span>主图网址 <small>在商品页的图上点右键，复制图片地址</small></span><input id="m-image" inputmode="url" spellcheck="false" placeholder="https://img.yitashop.com/…" autocomplete="off"></label>
+            <label class="field"><span>价格 <small>可选；手填的价格不会自动更新</small></span><input id="m-price" maxlength="20" placeholder="$129.99" autocomplete="off"></label>
+            <button type="button" class="btn-secondary" id="m-add">添加这个产品</button>
+          </details>
         </section>
 
         <section class="group">

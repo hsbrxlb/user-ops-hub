@@ -113,3 +113,15 @@ if (headings.length) {
 document.querySelector('.toc-mobile')?.addEventListener('click', event => {
   if (event.target.closest('a')) event.currentTarget.open = false;
 });
+
+// Product prices are read from the store when the page is opened, so a guide never shows an old price.
+const priceNodes = [...document.querySelectorAll('[data-price-sku]')];
+for (const sku of new Set(priceNodes.map(node => node.dataset.priceSku))) {
+  fetch(`https://www.oedro.com/api/product/getProductInfo?products_sku_id=${encodeURIComponent(sku)}`)
+    .then(response => response.json())
+    .then(({ data }) => {
+      const price = data?.product_info?.format_sale_price;
+      if (price) for (const node of priceNodes) if (node.dataset.priceSku === sku) node.textContent = price;
+    })
+    .catch(() => {});
+}

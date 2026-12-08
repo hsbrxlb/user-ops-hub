@@ -225,6 +225,8 @@ main:focus { outline: none; }
 .product:hover .product-media img { transform: scale(1.04); }
 .product-copy { display: grid; gap: 10px; padding-top: 14px; }
 .product-name { font-size: 15px; line-height: 1.45; font-weight: 500; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.product-price { font-size: 18px; font-weight: 700; color: var(--ink); }
+.product-price:empty { display: none; }
 .product-cta { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--brand); }
 .product-cta .icon { width: 16px; height: 16px; transition: transform .2s; }
 .product:hover .product-cta .icon { transform: translateX(3px); }

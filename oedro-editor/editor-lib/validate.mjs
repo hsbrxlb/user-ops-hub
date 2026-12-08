@@ -26,7 +26,12 @@ function httpsURL(value) {
 }
 function validateLinks(links, label, required = false) {
   if (!Array.isArray(links) || (required && !links.length)) throw new Error(`Missing sources: ${label}`);
-  for (const link of links) { requireText(link.title,label); httpsURL(link.url); }
+  for (const link of links) {
+    requireText(link.title,label); httpsURL(link.url);
+    if (link.image !== undefined) httpsURL(link.image);
+    if (link.sku !== undefined && !/^[0-9]{1,10}$/.test(link.sku)) throw new Error(`Invalid product SKU: ${label}`);
+    if (link.price !== undefined) requireText(link.price,`${label}.price`);
+  }
 }
 function validateHTML(html, label) {
   requireText(html, label);

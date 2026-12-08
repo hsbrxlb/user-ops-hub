@@ -3,12 +3,18 @@ import { validateCollections, validateEditorial, bodyImages } from './validate.m
 import { selectEditorial, publicationMetadata } from './editorial.mjs';
 import { shell, blogPage, faqPage, articlePage, notFoundPage, derivedImages, ogImage, truckImage } from './templates.mjs';
 
+/** The card for one product link: from its own fields, or from content/products.json. */
+export function productFor(link, catalog) {
+  if (!link.image) return catalog.get(link.url);
+  return { kind: 'product', available: true, name: link.title, url: link.url, image: link.image, sku: link.sku, price: link.price, width: 600, height: 600 };
+}
+
 export function renderSite({ articles: sourceArticles, faqs: sourceFaqs, config, store, products: catalog, provenance, designAssets, mode, origin, base }) {
 const allArticles = structuredClone(sourceArticles);
 const allFaqs = structuredClone(sourceFaqs);
 const catalogByUrl = new Map(catalog.map(item => [item.url, item]));
-for (const article of allArticles) for (const link of article.productLinks || []) if (!catalogByUrl.has(link.url)) throw new Error(`Product link missing from content/products.json: ${article.slug} -> ${link.url}`);
-const productsFor = article => (article.productLinks || []).map(link => catalogByUrl.get(link.url)).filter(item => item.available);
+for (const article of allArticles) for (const link of article.productLinks || []) if (!link.image && !catalogByUrl.has(link.url)) throw new Error(`Product link missing from content/products.json: ${article.slug} -> ${link.url}`);
+const productsFor = article => (article.productLinks || []).map(link => productFor(link, catalogByUrl)).filter(item => item.available);
 validateCollections(allArticles, allFaqs);
 validateEditorial(config, allArticles);
 const selected = selectEditorial(allArticles, allFaqs, config, mode);
@@ -16,7 +22,7 @@ const {articles, faqs, footerArticles} = selected;
 for (const article of articles) if (!provenance.some(item => item.src === article.cover.src)) throw new Error(`Missing cover provenance: ${article.slug}`);
 if (!Array.isArray(designAssets.files) || designAssets.files.some(path => !/^assets\/[a-zA-Z0-9_-]+\.(?:svg|png|jpg|jpeg|webp|woff2|ttf|txt)$/.test(path))) throw new Error('Design asset manifest contains an unsafe public path.');
 for (const article of articles) for (const src of bodyImages(article.bodyHtml)) if (!provenance.some(item => item.src === src)) throw new Error(`Missing body image provenance: ${article.slug} -> ${src}`);
-const publicAssets = new Set(['assets/logo.png', 'assets/bed-measurement.svg', 'assets/fitment-decision.svg', ...articles.flatMap(article => [article.cover, ...(article.featureImage ? [article.featureImage] : [])].flatMap(derivedImages)), ...articles.flatMap(article => bodyImages(article.bodyHtml)), ...selected.vehicles.map(v=>truckImage(v.image)), ...articles.flatMap(article => productsFor(article).map(item => item.image)), ...designAssets.files]);
+const publicAssets = new Set(['assets/logo.png', 'assets/bed-measurement.svg', 'assets/fitment-decision.svg', ...articles.flatMap(article => [article.cover, ...(article.featureImage ? [article.featureImage] : [])].flatMap(derivedImages)), ...articles.flatMap(article => bodyImages(article.bodyHtml)), ...selected.vehicles.map(v=>truckImage(v.image)), ...articles.flatMap(article => productsFor(article).map(item => item.image).filter(src => !src.startsWith('https://'))), ...designAssets.files]);
 for (const article of articles) {
   if (article.slug === 'how-to-measure-truck-bed-for-tonneau-cover') {
     article.bodyHtml = article.bodyHtml.replace('<h2 id="measure-the-bed">', '<span id="measure-between-the-two-inside-faces"></span><h2 id="measure-the-bed">');

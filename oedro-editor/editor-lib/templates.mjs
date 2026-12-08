@@ -111,7 +111,7 @@ function discordBand(store) {
 
 function productCard(product, { compact = false } = {}) {
   const collection = product.kind === 'collection';
-  return `<a class="product${compact ? ' product--compact' : ''}" href="${esc(product.url)}"><span class="product-media"><img src="${esc(product.image)}" alt="" width="${product.width}" height="${product.height}" loading="lazy" decoding="async"></span><span class="product-copy"><span class="product-name">${esc(collection ? `OEDRO ${product.name.toLowerCase()}` : product.name)}</span><span class="product-cta">${collection ? 'Shop the collection' : 'View on OEDRO'}${svg('arrow')}</span></span></a>`;
+  return `<a class="product${compact ? ' product--compact' : ''}" href="${esc(product.url)}"><span class="product-media"><img src="${esc(product.image)}" alt="" width="${product.width}" height="${product.height}" loading="lazy" decoding="async"></span><span class="product-copy"><span class="product-name">${esc(collection ? `OEDRO ${product.name.toLowerCase()}` : product.name)}</span>${product.price ? `<span class="product-price">${esc(product.price)}</span>` : product.sku ? `<span class="product-price" data-price-sku="${esc(product.sku)}"></span>` : ''}<span class="product-cta">${collection ? 'Shop the collection' : 'View on OEDRO'}${svg('arrow')}</span></span></a>`;
 }
 
 export function blogPage({ articles, lead = articles[0], secondary, vehicles = [], faqs = [], categoryOptions = categories, store }) {

@@ -3,7 +3,7 @@
 import { Editor, Node, Extension, mergeAttributes, generateJSON, StarterKit, Link, Placeholder, Suggestion, PluginKey, zipSync, strToU8, marked } from './editor-lib/vendor.js';
 import * as A from './editor-lib/article.mjs';
 import { shell, articlePage, readingMinutes } from './editor-lib/templates.mjs';
-import { renderSite } from './editor-lib/site-render.mjs';
+import { renderSite, productFor } from './editor-lib/site-render.mjs';
 import { visibleIn } from './editor-lib/editorial.mjs';
 import { dataURLBytes, coverCopies, canWriteWebp, WEBP_NEEDED } from './images.js';
 import { initVehicles } from './vehicles.js';
@@ -649,13 +649,71 @@ function rowsHTML(list) {
     <button type="button" class="icon-btn" data-remove aria-label="删除这一条"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button></li>`).join('');
 }
 function paintRows() { $('#sources').innerHTML = rowsHTML(current.fields.sources); }
+const seenPrices = new Map();   // SKU -> today's store price, for the list and the preview
+const catalogByUrl = () => new Map(D.products.map(p => [p.url, p]));
 function paintProducts() {
-  const picked = new Set(current.fields.productLinks.map(l => l.url));
-  const known = D.products.filter(p => p.available || picked.has(p.url));
-  const unknown = current.fields.productLinks.filter(l => !D.products.some(p => p.url === l.url));
-  $('#products').innerHTML = [...unknown.map(l => ({ url: l.url, name: l.title || l.url, note: '不在产品清单里，请取消' })), ...known.map(p => ({ url: p.url, name: p.name, note: p.kind === 'collection' ? '合集页' : '产品页' }))]
-    .map(p => `<label class="rel"><input type="checkbox" value="${esc(p.url)}"${picked.has(p.url) ? ' checked' : ''}><span>${esc(p.name)}<small>${p.note}</small></span></label>`).join('');
+  const catalog = catalogByUrl();
+  $('#products').innerHTML = current.fields.productLinks.map((l, i) => {
+    const card = productFor(l, catalog);
+    const price = l.price || seenPrices.get(l.sku);
+    return `<li data-i="${i}">${card?.image ? `<img src="${esc(card.image)}" alt="" referrerpolicy="no-referrer">` : '<span class="picked-blank"></span>'}
+      <div><b>${esc(l.title || card?.name || l.url)}</b><span>${[l.sku ? `SKU ${esc(l.sku)}` : '', price ? esc(price) : ''].filter(Boolean).join(' · ') || esc(l.url)}</span></div>
+      <button type="button" class="icon-btn" data-drop aria-label="删掉这个产品"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button></li>`;
+  }).join('');
 }
+async function storeProduct(sku) {
+  const res = await fetch(A.PRODUCT_API + encodeURIComponent(sku));
+  const info = (await res.json())?.data?.product_info;
+  if (info?.format_sale_price) seenPrices.set(sku, info.format_sale_price);
+  return A.productFromStore(info);
+}
+/** Fill in today's prices for the open draft's products. */
+async function loadPrices() {
+  const missing = current.fields.productLinks.filter(l => l.sku && !seenPrices.has(l.sku)).map(l => l.sku);
+  if (!missing.length) return;
+  await Promise.allSettled(missing.map(storeProduct));
+  paintProducts(); refresh();
+}
+function addProduct(link) {
+  if (current.fields.productLinks.some(l => l.url === link.url)) return false;
+  current.fields.productLinks.push(link);
+  paintProducts(); refresh(); dirty();
+  return true;
+}
+const skuFail = (message, manual = true) => { $('#sku-error').textContent = message; $('#sku-error').hidden = false; if (manual) $('#sku-manual').open = true; };
+async function addBySku() {
+  const typed = $('#f-sku').value.trim();
+  $('#sku-error').hidden = true;
+  if (!typed) return skuFail('先填 SKU 或商品页网址', false);
+  const sku = A.skuFromInput(typed, D.skuIndex);
+  if (!sku) return skuFail(`编辑器里没有「${typed}」这个编码。可以贴商品页网址，或在下面手动填。`);
+  const draft = current, button = $('#sku-btn');
+  button.disabled = true; button.textContent = '查询中…';
+  let product = null, offline = false;
+  try { product = await storeProduct(sku); } catch { offline = true; }
+  button.disabled = false; button.textContent = '添加';
+  if (draft !== current) return;
+  if (offline) return skuFail('现在连不上商城。过一会儿再点，或在下面手动填。');
+  if (!product) return skuFail(`商城里查不到 SKU ${sku}。核对一下，或在下面手动填。`);
+  if (!addProduct(product)) return skuFail('这个产品已经在列表里了', false);
+  $('#f-sku').value = '';
+}
+$('#sku-btn').addEventListener('click', addBySku);
+$('#f-sku').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); addBySku(); } });
+$('#m-add').addEventListener('click', () => {
+  const [title, url, image, price] = ['#m-title', '#m-url', '#m-image', '#m-price'].map(s => $(s).value.trim());
+  $('#sku-error').hidden = true;
+  if (!title || !url || !image) return skuFail('手动添加要填名称、商品页网址和主图网址');
+  if (![url, image].every(v => /^https:\/\//i.test(v) && !A.linkProblem(v))) return skuFail('两个网址都要是 https:// 开头的完整网址');
+  if (!addProduct({ title, url, image, ...(price ? { price } : {}) })) return skuFail('这个产品已经在列表里了', false);
+  for (const s of ['#m-title', '#m-url', '#m-image', '#m-price']) $(s).value = '';
+  $('#sku-manual').open = false;
+});
+$('#products').addEventListener('click', e => {
+  const row = e.target.closest('[data-drop]')?.closest('[data-i]'); if (!row) return;
+  current.fields.productLinks.splice(Number(row.dataset.i), 1);
+  paintProducts(); refresh(); dirty();
+});
 function paintRelated() {
   const f = current.fields, slug = built?.record.slug;
   const options = D.catalog.filter(a => a.status !== 'draft' && a.slug !== slug && a.id !== current.sourceId);
@@ -688,10 +746,7 @@ form.addEventListener('input', e => {
   else if (el.name === 'coverCaption' && f.cover) f.cover.caption = el.value;
   else if (el.name === 'status') { f.status = el.value; paintStatus(); }
   else if (el.name === 'pinTop') f.pinTop = el.checked;
-  else if (el.closest('#products')) {
-    const old = new Map(f.productLinks.map(l => [l.url, l]));
-    f.productLinks = $$('#products input:checked').map(i => old.get(i.value) || { title: D.products.find(p => p.url === i.value).name, url: i.value });
-  }
+  else if (el.closest('.sku-add, .sku-manual')) return;   // saved when the product is added
   else if (el.closest('#related')) {
     f.related = $$('#related input:checked').map(i => i.value);
     paintRelated();
@@ -738,9 +793,11 @@ function previewHTML(rec) {
   const related = (rec.related.length ? rec.related.map(s => visible.find(a => a.slug === s)).filter(Boolean)
     : visible.filter(a => a.category === rec.category)).slice(0, D.editorial.relatedLimit);
   const footer = D.editorial.footerArticleIds.map(id => D.catalog.find(a => a.id === id)).filter(Boolean);
-  const products = rec.productLinks.map(l => D.products.find(p => p.url === l.url)).filter(p => p?.available);
+  const catalog = catalogByUrl();
+  const products = rec.productLinks.map(l => productFor(l, catalog)).filter(p => p?.available);
   const page = articlePage({ article: shown, relatedArticles: related, products, store: D.store });
-  const html = shell({ ...page, active: 'blog', assetPrefix: '', footerArticles: footer, store: D.store, head: '<meta name="robots" content="noindex">' });
+  const html = shell({ ...page, active: 'blog', assetPrefix: '', footerArticles: footer, store: D.store, head: '<meta name="robots" content="noindex">' })
+    .replace(/data-price-sku="(\d+)"><\/span>/g, (m, sku) => `data-price-sku="${sku}">${esc(seenPrices.get(sku) || '')}</span>`);
   if (!fresh) return html;
   const src = rec.cover ? c.data : PLACEHOLDER_COVER;
   return html.replace(/ srcset="assets\/__cover__[^"]*"/g, '').replace(/assets\/__cover__-(?:640|1280)\.webp/g, () => src);
@@ -908,7 +965,7 @@ async function switchTo(d) {
   editor.view.updateState(editor.state.constructor.create({ doc: editor.state.doc, plugins: editor.state.plugins }));
   titleEl.value = d.fields.title; introEl.value = d.fields.intro;
   requestAnimationFrame(() => { autosize(titleEl); autosize(introEl); });
-  refresh(); fillSettings(); paintToolbar();
+  refresh(); fillSettings(); paintToolbar(); loadPrices();
   try { localStorage.setItem('oedro-guides-editor-current', d.id); } catch {}
 }
 $('#new-doc').addEventListener('click', async () => {
@@ -1317,8 +1374,8 @@ async function start() {
       catch (err) { if (attempt >= 2) throw err; await new Promise(r => setTimeout(r, 400 * (attempt + 1))); }
     }
   };
-  const [catalog, faqs, editorial, store, products, provenance, designAssets, config, publish] = await Promise.all(['articles', 'faqs', 'editorial', 'store', 'products', 'asset-provenance', 'design-assets', 'site-config', 'publish'].map(get));
-  D = { catalog, faqs, editorial, store, products, provenance, designAssets, designFiles: designAssets.files, config, publish };
+  const [catalog, faqs, editorial, store, products, provenance, designAssets, config, publish, skuIndex] = await Promise.all(['articles', 'faqs', 'editorial', 'store', 'products', 'asset-provenance', 'design-assets', 'site-config', 'publish', 'sku-index'].map(get));
+  D = { catalog, faqs, editorial, store, products, provenance, designAssets, designFiles: designAssets.files, config, publish, skuIndex };
   $('#f-category').innerHTML = A.CATEGORIES.map(([id, en, zh]) => `<option value="${id}">${zh}（${en}）</option>`).join('');
   makeEditor();
   storage = await openStore();
