@@ -39,6 +39,11 @@
    "id": "giveaway",
    "zh": "抽奖",
    "en": "Giveaway"
+  },
+  {
+   "id": "campaign",
+   "zh": "活动",
+   "en": "Campaign"
   }
  ],
  "statuses": {
@@ -585,6 +590,48 @@
     "Facebook": "I got so mad I locked the toolbox. The wrench was inside. Anyway. The lid on our F-150 bed toolbox locks with a combination padlock, so pick a code you'll remember when you're calm. Fits the 2015-2026 F-150, passenger side.\n\nWhat's the silliest thing you've done while mad at a bolt?",
     "X": "I got so mad I locked the toolbox. The wrench was inside. Anyway. Combination padlock, lockable lid, fits the 2015-2026 F-150 passenger side."
    }
+  },
+  {
+   "id": "OE-GS01",
+   "brand": "OEDRO",
+   "type": "campaign",
+   "status": "review",
+   "title": "Garage Stories",
+   "zh": "Garage Stories 月评公告图：车主蹲在打开的驾驶门边拍脚垫。（写实）",
+   "product": {
+    "name": "OEDRO floor mats",
+    "url": "https://www.oedro.com/category/floor-mats-c-990.html"
+   },
+   "captions": {
+    "Instagram": "Thank you for letting us ride along this year! As a small way of giving something back, Garage Stories has a brand new prize.\n\nShow us your truck or SUV with your OEDRO gear. Every month three of you each pick one item on OEDRO.com up to $150, and we ship it to your door.\n\nTo join December, post your shot with the OEDROBuilt hashtag, tag @oedroautoparts and write \"Garage Stories entry\". You can also drop it in the Garage Stories thread in our Discord. Entries close December 31 and winners are named in early January. Videos rank above photos, so hit record.\n\nWhat's the muddiest thing your floor mats have survived this winter? We've got more fun planned.\n\nFull rules are pinned in that thread, over at discord.gg/CXM9tuFqG7\n#OEDRO #OEDROBuilt #TruckLife #TruckBuild",
+    "Facebook": "Thanks for all the miles this year! As a small way of giving something back, Garage Stories has a new prize.\n\nPost your truck or SUV with your OEDRO gear in December, add #OEDROBuilt, tag OEDRO Office and write \"Garage Stories entry\". Three winners each pick one item on OEDRO.com up to $150, shipped to their door. Got 10 seconds? A video ranks above a photo. We'll name them in early January, and this won't be the last treat.\n\nSo what's riding around in your truck right now that should've been unloaded in October?\n\nFull rules are pinned in our Discord https://discord.gg/CXM9tuFqG7\n#OEDRO #OEDROBuilt",
+    "X": "thanks for the miles this year! show your rig with your OEDRO gear, tag @oedroautoparts, add our OEDROBuilt hashtag and write \"Garage Stories entry\". 3 winners a month each pick 1 item up to $150, shipped. ends Dec 31. rules https://discord.gg/CXM9tuFqG7\n#OEDRO #OEDROBuilt",
+    "Threads": "garage stories has a new prize! show us your truck with your OEDRO gear, tag @oedroautoparts, add the OEDROBuilt topic and write \"Garage Stories entry\". three of you each pick one item up to $150, shipped. video ranks above photos. entries close Dec 31. rules are in our Discord, discord.gg/CXM9tuFqG7\n#TruckLife"
+   },
+   "image": "assets/pool/oedro-garage-stories-1208.jpg",
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "id": "CZ-HS01",
+   "brand": "Cozeware",
+   "type": "campaign",
+   "status": "review",
+   "title": "Home Stories",
+   "zh": "Home Stories 月评公告图：客厅里举手机拍墙上的室内机，桌上放着礼卡。（写实）",
+   "product": {
+    "name": "Cozeware mini split",
+    "url": "https://www.cozeware.com/"
+   },
+   "captions": {
+    "Instagram": "Thank you for letting us into your rooms this year! As a small way of giving something back, we're opening Home Stories.\n\nShow us the spot your Cozeware looks after. Every month one of you gets a $100 Amazon gift card for whatever that room is missing next.\n\nTo join December, post your shot with the CozewareHome hashtag, tag @cozeware and write \"Home Stories entry\". You can also share it in show-off in our Discord. Entries close December 31 and the winner is named in early January. Videos rank above photos, so give us a little tour.\n\nWho has claimed the comfiest seat at your place? We've got more cozy plans.\n\nFull rules are pinned in show-off. New here? Tap verify first, over at discord.gg/jSNeFnDmpy\n#Cozeware #CozewareHome #HomeComfort #CozyCorner",
+    "Facebook": "Thanks for having us in your home this year! As a small way of giving something back, we're opening Home Stories.\n\nPost the room your Cozeware looks after in December, add #CozewareHome, tag Cozeware and write \"Home Stories entry\". One winner gets a $100 Amazon gift card, and a 10 second video ranks above a photo. We'll share the name in early January, and this won't be the last treat.\n\nWhich chair in your house is officially a coat rack by now?\n\nFull rules are pinned in show-off, just tap verify first https://discord.gg/jSNeFnDmpy\n#Cozeware #CozewareHome",
+    "X": "thanks for having us in your home this year! show the room your Cozeware looks after, tag @cozewareac, add our CozewareHome hashtag and write \"Home Stories entry\". one $100 Amazon gift card a month. ends Dec 31. rules after verify https://discord.gg/jSNeFnDmpy\n#Cozeware #CozewareHome",
+    "Threads": "home stories is open! show us the room your Cozeware looks after, tag @cozeware, add the CozewareHome topic and write \"Home Stories entry\". one of you gets a $100 Amazon gift card. video ranks above photos. entries close Dec 31. rules are in our Discord after verify, discord.gg/jSNeFnDmpy\n#HomeComfort"
+   },
+   "image": "assets/pool/cozeware-home-stories-1208.jpg",
+   "w": 1080,
+   "h": 1350
   }
  ]
 }
