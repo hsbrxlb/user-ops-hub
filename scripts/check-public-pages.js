@@ -95,12 +95,11 @@ if (fs.existsSync(appPath)) {
 for (const file of publicFiles.filter((item) => textExtensions.has(path.extname(item)))) {
   const relative = path.relative(root, file);
   if (/^experiences\/flipbooks\/assets\/index-[^/]+\.js$/.test(relative)) continue;
-  if (/^data\/products\/category-\d+\.json$/.test(relative)) continue;
   const rawSource = fs.readFileSync(file, 'utf8');
   // This URL parser property rejects credential-bearing URLs; it is not a stored secret.
   // Keep all remaining forbidden-content checks active for this module.
   const source = relative === 'fakesite/admin/model.mjs' ? rawSource.replace(/url\.password/g,'url.credentialField') : rawSource;
-  if (/^data\/(?:products\/category-\d+\.json|cozeware-products\/|product-library\/)/.test(relative)) continue;
+  if (/^data\/(?:products\/|cozeware-products\/|product-library\/)/.test(relative)) continue;
   forbidden.forEach((pattern) => {
     if (pattern.test(source)) errors.push(relative + ' 含有公开禁止内容：' + pattern);
   });

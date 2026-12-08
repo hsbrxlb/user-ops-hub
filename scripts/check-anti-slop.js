@@ -40,7 +40,7 @@ for (const file of files) {
   if (path.extname(file) !== '.css') {
     const rejectedCopy = /示意图为\s*AI\s*生成|未使用真实用户照片|OEDRO订阅原有10%优惠|导入邮件系统用文件|Company mailing address|成员总数包含机器人|成员与在线状态为当时快照/;
     if (rejectedCopy.test(source)) errors.push(`${relative}: 被用户退回的过程说明或占位文案重新出现`);
-    const officialProductSnapshot = /^data\/products\/category-\d+\.json$/.test(relative);
+    const officialProductSnapshot = /^data\/products\//.test(relative);
     if (!officialProductSnapshot) {
       for (const [label, pattern] of /^data\/(?:products\/category-\d+\.json|cozeware-products\/|product-library\/|fullweb\/)/.test(relative) ? [] : highRiskCopy) {
         // These exact phrases carry product scope, permissions or atomic redemption rules.

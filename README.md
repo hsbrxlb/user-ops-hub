@@ -38,7 +38,7 @@ Hub 按部门任务线汇集项目进展、上下文与下载资产，通过 Git
 
 - `first-outreach.html` / `first-outreach-users.html`：近期访问与累计高消费客户的筛选说明、合并去重名单和分类分页；首批触达页保留筛选与聚合人数；旧名单页转到聚合统计。发布前运行 `node scripts/check-outreach-users.js` 核对公开目录不含逐客户数据。
 
-- `products.html`：产品知识库；1,209 条目录记录按 12 个分类拆分加载，每页只渲染 24 件，完整适配、规格、说明、媒体和政策快照可按商品展开。标题与统计区顶部对齐。
+- `products.html`、`products-cozeware.html`：两品牌产品知识库，按分类浏览商品，带「更新于」日期、和上一版的变化清单、售后政策官网原文与各页原句对照，可下载品牌总稿（MD）。`data/products/`、`data/cozeware-products/`、`data/product-library/` 由每周一的本机脚本从两个官网生成并推送，不手改。
 - `ai-dev*.html`：侧栏「AI 开发成果」，成果一览加七个演示页（访谈问卷回放、Discord 机器人对话回放、内容站样站、翻页书、工作灯问卷、用户声音、推送检查回放）；样式 `ai-dev.css`，交互 `ai-dev.js`。页面加 `?embed=1` 时隐藏侧栏，供演示框嵌入。
 - `fakesite/`：独立品牌内容站样站，通过独立网址打开；包含 Blog、12篇有来源的完整指南及34条可搜索FAQ。采用独立的阅读版式，不套Hub外壳。公开演示禁止索引，不接购物或公司正式发布。
 - `fakesite/admin/index.html`：与顾客页面分开的员工内容演示；富文本、图片、文章与FAQ、草稿审核、发布快照、撤回、版本记录及备份导入导出均在浏览器内操作。角色切换仅为演示，不是登录或生产权限。公司身份、共享数据/图片存储及发布接口尚未连接。旧`fakesite/editor.html`转入该独立工作台，顾客导航不提供后台入口。
@@ -105,8 +105,8 @@ python3 scripts/test-customer-analytics.py
 node scripts/check-public-pages.js
 node scripts/check-public-user-voice.js
 node scripts/test-public-user-voice-check.js
-python3 scripts/build-products-data.py
 node scripts/check-products.js
+node scripts/check-product-library.js
 ```
 
 本地预览确认后提交并推送，GitHub Actions会自动发布。
@@ -168,7 +168,7 @@ node scripts/check-email-templates.js
 
 `product-library.html` 是供同事直接浏览的独立入口，复用产品图片、分类、详情与 `data/products` 数据，不加载 Hub 导航或工作计划。它仍是公开静态页面，独立入口不构成访问控制。
 
-“下载 Markdown”在浏览器本地生成当前分类、品牌及资料状态筛选下的全部记录，包含所有分页。文件保留清单、分类元信息与每条产品的完整 JSON 字段，供 AI 读取；价格库存是原抓取时快照。无上传或模型调用。验证：`node scripts/check-product-library.js` 和 `node scripts/check-products.js`。
+“下载当前筛选的完整资料”在浏览器本地生成当前分类、品牌及资料状态筛选下的全部记录，包含所有分页，供 AI 读取；价格库存是更新当天的快照。无上传或模型调用。验证：`node scripts/check-product-library.js` 和 `node scripts/check-products.js`。
 
 Cozeware Post Schedule（`feed-cozeware.html`）里的 FreshFlow 帖子每次更新后都从 Cozeware Content Plan 的 Schedule 表读取 Date（B）、Post ID（E）及 Link（T）。保留每条标有 `freshflow` 用途的帖子的对应行，空链接写空值，链接单元格优先取实际超链接。把这些行转换成含 `day`、`id`、`url` 的 JSON 数组（`day` 用 `YYYY-MM-DD`），通过标准输入交给 `node scripts/update-freshflow-schedule-links.js`，再检查提交差异。脚本按 ID 和日期匹配，只在有网址的卡片下显示链接，旧链接清空后也会移除。
 

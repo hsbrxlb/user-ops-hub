@@ -32,9 +32,8 @@
     const cozeware = state.family === 'cozeware';
     const brand = cozeware ? 'Cozeware' : 'OEDRO';
     const title = `${brand} 产品知识库`;
-    const docName = cozeware ? 'Cozeware_产品与官方资料汇总.md' : 'OEDRO_产品与官方资料汇总.md';
-    const docBytes = cozeware ? '497512' : '3869332';
-    const docSize = cozeware ? '497.5 KB' : '3.87 MB';
+    const doc = m.summary;
+    const docSize = doc.byteSize >= 1e6 ? `${(doc.byteSize / 1e6).toFixed(2)} MB` : `${(doc.byteSize / 1000).toFixed(1)} KB`;
     return `
       <nav class="family-nav" aria-label="产品品牌目录"><a href="products.html"${cozeware ? '' : ' aria-current="page"'}>OEDRO</a><a href="products-cozeware.html"${cozeware ? ' aria-current="page"' : ''}>Cozeware</a><a href="product-library.html">分享产品库</a></nav><header class="catalog-hero">
         <div><h1>${title}</h1></div>
@@ -42,13 +41,18 @@
           <div><dt>商品</dt><dd>${m.productCount.toLocaleString('zh-CN')}</dd></div>
           <div><dt>分类</dt><dd>${m.categories.length}</dd></div>
           <div><dt>品牌</dt><dd>${Object.keys(m.brandCounts).length}</dd></div>
-          <div><dt>快照</dt><dd>${h(dateText(m.capturedAt))}</dd></div>
+          <div><dt>更新于</dt><dd>${h(m.updatedAt)}</dd></div>
         </dl>
       </header>
       <nav class="catalog-downloads" aria-label="品牌资料总稿">
-        <a href="data/product-library/brand-summaries/${encodeURIComponent(docName)}" download="${docName}" data-download-bytes="${docBytes}"><span class="download-icon" aria-hidden="true">⤓</span> 下载 ${brand} 总稿（MD，${docSize}）</a>
+        <a href="data/product-library/brand-summaries/${encodeURIComponent(doc.name)}" download="${h(doc.name)}" data-download-bytes="${doc.byteSize}"><span class="download-icon" aria-hidden="true">⤓</span> 下载 ${brand} 总稿（MD，${docSize}）</a>
+        <a href="#policies">售后政策</a>
         ${cozeware ? '<a href="freshflow.html">FreshFlow 新风机</a>' : ''}
       </nav>
+      <section class="catalog-section change-section" aria-labelledby="change-heading">
+        <div class="catalog-section-head"><div><h2 id="change-heading">和上一版比</h2></div><span>${h(m.previousDate)} → ${h(m.updatedAt)}</span></div>
+        <div id="change-list" class="policy-list"><p class="catalog-loading">正在载入…</p></div>
+      </section>
       <form id="product-search" class="product-search"><label for="sku-query">查商品名称或 SKU</label><input id="sku-query" type="search" autocomplete="off"><button type="submit">查找</button></form>
       <section class="catalog-section category-section" aria-labelledby="category-heading">
         <div class="catalog-section-head"><div><span class="index-number">01</span><h2 id="category-heading">按官网分类浏览</h2></div><a href="${h(m.sourceUrl)}" target="_blank" rel="noreferrer">打开${state.family === 'cozeware' ? ' Cozeware ' : ' OEDRO '}官网 ↗</a></div>
@@ -60,9 +64,9 @@
         <div id="resource-results"></div><div class="product-grid" id="product-grid" aria-busy="true"></div>
         <nav class="catalog-pagination" id="catalog-pagination" aria-label="商品分页"></nav>
       </section>
-      <section class="catalog-section policy-section" aria-labelledby="policy-heading">
-        <div class="catalog-section-head"><div><span class="index-number">03</span><h2 id="policy-heading">官网政策快照</h2></div></div>
-        <div id="policy-list"><button class="load-policies" type="button">查看官网政策与相关资料</button></div>
+      <section class="catalog-section policy-section" id="policies" aria-labelledby="policy-heading">
+        <div class="catalog-section-head"><div><span class="index-number">03</span><h2 id="policy-heading">售后政策（官网原文）</h2></div><span>更新于 ${h(m.updatedAt)}</span></div>
+        <div id="policy-list"><p class="catalog-loading">正在载入官网政策…</p></div>
       </section>
       <p class="catalog-footnote">${h(m.coverageText || `${m.uncoveredSitemapUrls || 0} 条链接未形成商品记录。`)} ${m.notes.map(h).join(' ')}</p>`;
   }
@@ -118,7 +122,7 @@
       ${item.description ? `<section><h4>产品说明</h4><p>${h(item.description)}</p></section>` : ''}
       ${item.highlights?.length ? `<section><h4>产品卖点</h4><ul>${item.highlights.map((value) => `<li>${h(value)}</li>`).join('')}</ul></section>` : ''}
       ${usage.length ? `<section><h4>使用条件</h4><ul>${usage.map(value => `<li>${h(typeof value === 'string' ? value : value.official_text)}</li>`).join('')}</ul></section>` : ''}
-      ${item.conflicts?.length ? `<section><h4>官网资料里的冲突</h4><pre class="fact-text">${h(JSON.stringify(item.conflicts, null, 2))}</pre></section>` : ''}
+      ${item.conflicts?.length ? `<section><h4>官网写法不一致的地方</h4>${item.conflicts.map(conflict => `<ul>${(conflict.claims || []).map(claim => `<li>${h(claim.value)} <a href="${h(claim.url)}" target="_blank" rel="noreferrer">${h(claim.location || '来源')} ↗</a></li>`).join('')}</ul>`).join('')}</section>` : ''}
       <section><h4>规格</h4>${definitionList(item.specifications)}</section>
       ${item.package.length ? `<section><h4>包装清单</h4><ul>${item.package.map((value) => `<li>${h(value.name)}${value.num ? ` × ${h(value.num)}` : ''}</li>`).join('')}</ul></section>` : ''}
       <section><h4>安装与文档</h4>${item.installation.notes ? `<p>${h(item.installation.notes)}</p>` : ''}${documents.length ? `<ul>${documents.map((doc) => `<li><a href="${h(doc.url)}" target="_blank" rel="noreferrer">${h(doc.name || '安装文件')} ↗</a></li>`).join('')}</ul>` : "<p class=\"detail-empty\">官网上没有安装文件。</p>"}</section>
@@ -218,6 +222,10 @@
     }
   }
 
+  const link = (url, text) => `<a href="${h(url)}" target="_blank" rel="noreferrer">${h(text)} ↗</a>`;
+
+  const policyItem = (item) => `<details class="catalog-policy"><summary><span>${h(item.title)}</span><span class="meta">${h(dateText(item.capturedAt))}</span></summary><div><p>${h(item.officialText)}</p>${link(item.url, '打开官网原页')}</div></details>`;
+
   async function loadPolicies() {
     const target = document.querySelector('#policy-list');
     target.innerHTML = '<p class="catalog-loading">正在载入官网政策…</p>';
@@ -227,10 +235,53 @@
       if (!response.ok) throw new Error('官网政策加载失败');
       const data = await response.json();
       if (policyFamily !== state.family) return;
-      target.innerHTML = `<div class="policy-list">${data.policies.map((item) => `<details class="catalog-policy"><summary><span>${h(item.title)}</span><small>${h(dateText(item.capturedAt))}</small></summary><div><p>${h(item.officialText)}</p><a href="${h(item.url)}" target="_blank" rel="noreferrer">打开官网政策 ↗</a></div></details>`).join('')}</div>`;
+      const groups = [...new Set(data.policies.filter(item => item.group).map(item => item.group))];
+      const others = data.policies.filter(item => !item.group);
+      target.innerHTML = groups.map(group => `<h3>${h(group)}</h3><div class="policy-list">${data.policies.filter(item => item.group === group).map(policyItem).join('')}</div>`).join('')
+        + `<h3>各页原句对照</h3><div class="policy-list">${(data.quotes || []).map(block => `<details class="catalog-policy"><summary><span>${h(block.topic)}</span><span class="meta">${block.rows.length} 句</span></summary><div><ul class="quote-list">${block.rows.map(row => `<li>${h(row.text)}<br>${row.sources.map(source => link(source.url, source.title)).join(' ')}</li>`).join('')}</ul></div></details>`).join('')}</div>`
+        + (others.length ? `<h3>其他官网资料</h3><details class="catalog-policy other-policies"><summary><span>安装、故障、博客与其他页面</span><span class="meta">${others.length} 页</span></summary><div class="policy-list"></div></details>` : '');
+      target.querySelector('.other-policies')?.addEventListener('toggle', (event) => {
+        const list = event.currentTarget.querySelector('.policy-list');
+        if (event.currentTarget.open && !list.childElementCount) list.innerHTML = others.map(policyItem).join('');
+      });
     } catch (error) {
       target.innerHTML = "<div class=\"catalog-load-error\" role=\"alert\"><strong>官网政策暂时未载入</strong><p>检查连接后可以重试。</p><button type=\"button\" id=\"retry-policies\">重试</button></div>";
       document.querySelector('#retry-policies').addEventListener('click', loadPolicies);
+      console.error(error);
+    }
+  }
+
+  const CHANGE_LABELS = [['added', '新增'], ['removed', '下架'], ['moved', '换链接'], ['priceChanged', '改价'], ['factChanged', '适配或质保改动'], ['stockChanged', '供货状态改动'], ['policyChanged', '政策改动']];
+
+  function changeRow(key, item) {
+    if (key === 'policyChanged') {
+      const lines = (label, values) => (values || []).map(value => `<br><span class="meta">${label}</span>${h(value)}`).join('');
+      return `<li>${h(item.kind)}：${link(item.url, item.title)}${lines('删掉：', item.removed)}${lines('新写：', item.added)}</li>`;
+    }
+    const note = key === 'priceChanged' ? `${money(item.old)} → ${money(item.new)}`
+      : key === 'factChanged' ? `${item.field}：${item.old || '无'} → ${item.new || '无'}`
+      : key === 'stockChanged' ? `${item.old} → ${item.new}`
+      : key === 'removed' ? item.reason : money(item.price);
+    return `<li>${h(item.brand)} ${h(item.sku || item.id)} · ${link(item.url, item.name)}<br><span class="meta">${h(note)}</span></li>`;
+  }
+
+  async function loadChanges() {
+    const target = document.querySelector('#change-list');
+    try {
+      const family = state.family;
+      const response = await fetch(state.manifest.changesFile, { cache: 'no-store' });
+      if (!response.ok) throw new Error('变化清单加载失败');
+      const run = (await response.json()).runs[0];
+      if (family !== state.family) return;
+      target.innerHTML = CHANGE_LABELS.map(([key, label]) => run[key].length
+        ? `<details class="catalog-policy" data-change="${key}"><summary><span>${label}</span><span class="meta">${run[key].length} 项</span></summary><div><ul class="quote-list"></ul></div></details>`
+        : `<p class="change-none"><span>${label}</span><span class="meta">0</span></p>`).join('');
+      target.querySelectorAll('[data-change]').forEach(details => details.addEventListener('toggle', () => {
+        const list = details.querySelector('ul');
+        if (details.open && !list.childElementCount) list.innerHTML = run[details.dataset.change].map(item => changeRow(details.dataset.change, item)).join('');
+      }));
+    } catch (error) {
+      target.innerHTML = '<p role="alert">变化清单未载入。</p>';
       console.error(error);
     }
   }
@@ -251,15 +302,16 @@
       }));
       const matches = indexes.flatMap(index => index.products.filter(product =>
         `${product.name} ${product.sku} ${product.id}`.toLowerCase().includes(query.toLowerCase()) ||
-        (index.skuLookup[query] || []).includes(product.key)));
-      const resources = indexes.flatMap(index => (index.resources || []).filter(resource => `${resource.title} ${resource.url} ${(resource.searchTerms || []).join(' ')}`.toLowerCase().includes(query.toLowerCase())));
+        (index.skuLookup[query] || []).includes(product.id) || (index.relatedSkuLookup[query] || []).includes(product.id)));
+      const files = {};
       const products = await Promise.all(matches.map(async product => {
-        const response = await fetch(`data/product-library/${product.json}`, {cache:'no-store'});
-        if (!response.ok) throw new Error("产品事实信息加载失败");
-        return response.json();
+        const response = await (files[product.file] ||= fetch(product.file, {cache:'no-store'}).then(result => {
+          if (!result.ok) throw new Error("产品事实信息加载失败");
+          return result.json();
+        }));
+        return response.products.find(item => String(item.id) === String(product.id) && item.url === product.url);
       }));
       if (requestId !== state.requestId) return;
-      document.querySelector('#resource-results').innerHTML = resources.length ? `<section><h3>相关官网资料</h3><ul>${resources.map(resource => `<li><a href="${h(resource.url)}" target="_blank" rel="noreferrer">${h(resource.title)}</a> · ${h(dateText(resource.capturedAt))} · <a href="data/product-library/${h(resource.json)}" target="_blank" rel="noreferrer">查看来源快照</a></li>`).join('')}</ul></section>` : '';
       state.exportReady = true;
       state.products = products; state.brand = '全部'; state.quality = '全部'; state.page = 1;
       state.category = {id:'search', name:`“${query}”`, brands:Object.fromEntries([...new Set(products.map(p=>p.brand))].map(brand=>[brand,products.filter(p=>p.brand===brand).length]))};
@@ -298,7 +350,8 @@
     document.title = `${manifest.title}｜产品资料库`;
     document.querySelector('#content').innerHTML = shellMarkup();
     document.querySelectorAll('[data-category]').forEach(button => button.addEventListener('click', () => loadCategory(button.dataset.category)));
-    document.querySelector('#policy-list .load-policies').addEventListener('click', loadPolicies);
+    loadChanges();
+    loadPolicies();
     document.querySelector('#product-search').addEventListener('submit', searchProducts);
     const url = new URL(location.href); url.searchParams.set('brand', family); history.replaceState(null,'',url);
     const requested = url.searchParams.get('category');

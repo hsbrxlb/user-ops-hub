@@ -34,6 +34,20 @@ for (const category of manifest.categories) {
 if (count !== manifest.productCount) fail(`manifest total ${manifest.productCount} differs from ${count}`);
 if (duplicateRecords !== manifest.duplicateRecords) fail(`duplicate record count differs: ${duplicateRecords}`);
 
+for (const dir of ['data/products', 'data/cozeware-products']) {
+  const info = readJson(`${dir}/manifest.json`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(info.updatedAt || '')) fail(`${dir}: missing update date`);
+  const policies = readJson(info.policyFile);
+  const groups = new Set(policies.policies.map((item) => item.group).filter(Boolean));
+  for (const group of ['退换与退款', '物流', '质保', '联系方式']) if (!groups.has(group)) fail(`${dir}: policy group missing ${group}`);
+  if (policies.policies.some((item) => !item.url || !item.capturedAt || !item.officialText)) fail(`${dir}: policy without source`);
+  if (!readJson(info.changesFile).runs?.length) fail(`${dir}: change list missing`);
+  if (!fs.existsSync(path.join(root, info.summary.file)) || fs.statSync(path.join(root, info.summary.file)).size !== info.summary.byteSize) fail(`${dir}: summary download differs`);
+  for (const name of fs.readdirSync(path.join(root, dir))) {
+    if (/raw_snapshot|\/Users\/|file:\/\/|\.html\.gz/.test(fs.readFileSync(path.join(root, dir, name), 'utf8'))) fail(`private path leaked in ${dir}/${name}`);
+  }
+}
+
 const nav = readJson('data/content.json').nav;
 if (!nav.some((item) => item.id === 'products' && item.file === 'products.html')) fail('product catalog is missing from shared navigation');
 const html = fs.readFileSync(path.join(root, 'products.html'), 'utf8');
