@@ -144,21 +144,56 @@
       "discord_post": "Cozy news: our Stanley giveaway is live! ☕ Three of you will each win a Stanley Quencher H2.0 FlowState Tumbler, 40 oz, so your drink can stay as comfy as the room. To enter, hop over to the giveaway post on our Instagram, Facebook, X or Threads and follow the steps there. It ends Dec 4, 11:59 p.m. ET, and we'll draw the winners live right here in Discord. No purchase necessary. Open to the 48 contiguous states and DC, 18 or older. Official rules: https://docs.google.com/document/d/e/2PACX-1vSwZRbZrCTI3KDqqRJoG4kTua6yApjQf0kZZ59c3eEgL8usKZe7TcieI41_sW6fOPFJgLnOfmfHs7OM/pub"
     },
     {
-      "id": "oedro-garage-stories-reward",
+      "id": "oedro-garage-stories-monthly",
       "brand": "OEDRO",
       "type": "story-reward",
-      "name": "Garage Stories contributor reward",
-      "offer": "$20 off orders of $21+",
-      "how_to_get": "Garage Stories 投稿审核通过后，私下发给投稿人。",
-      "scope_include": "全部商品",
-      "scope_exclude": "",
-      "min_spend": "$21",
-      "stacking": "不能和其他优惠码同用",
-      "start": "2026-10-08",
-      "end": "2027-01-31",
-      "channel_links": [],
+      "name": "Garage Stories monthly pick",
+      "offer": "3 winners a month each pick one item up to $150, free shipping",
+      "how_to_get": "在 Discord 的 Garage Stories 投稿串，或在 Instagram、Facebook、X、Threads 发公开帖，带 #OEDROBuilt、艾特 OEDRO 并写 “Garage Stories entry”；视频排在照片前，每月评 3 位。",
+      "scope_include": "官网价格 150 美元内的现货商品，任选一件",
+      "scope_exclude": "美国本土 48 州和华盛顿特区以外的地区；未满 18 岁；公司员工及其家人",
+      "min_spend": "",
+      "stacking": "",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "channel_links": [
+        {
+          "label": "Garage Stories 投稿串",
+          "url": "https://discord.com/channels/1518518326551121980/1552631507993231521"
+        },
+        {
+          "label": "规则页",
+          "url": "https://hsbrxlb.github.io/user-ops-hub/ugc-activity.html"
+        }
+      ],
       "status": "running",
-      "source": "Coupon delivery record, 2026-10-09"
+      "source": "Garage Stories rules thread, posted 2026-12-09"
+    },
+    {
+      "id": "cozeware-home-stories-monthly",
+      "brand": "Cozeware",
+      "type": "story-reward",
+      "name": "Home Stories monthly pick",
+      "offer": "1 winner a month gets a $100 Amazon gift card",
+      "how_to_get": "在 Cozeware Discord 的 show-off 频道（先点 verify），或在 Instagram、Facebook、X、Threads 发公开帖，带 #CozewareHome、艾特 Cozeware 并写 “Home Stories entry”；视频排在照片前，每月评 1 位。",
+      "scope_include": "Amazon 礼卡 100 美元",
+      "scope_exclude": "美国本土 48 州和华盛顿特区以外的地区；未满 18 岁；公司员工及其家人",
+      "min_spend": "",
+      "stacking": "",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "channel_links": [
+        {
+          "label": "Cozeware Discord",
+          "url": "https://discord.gg/jSNeFnDmpy"
+        },
+        {
+          "label": "规则页",
+          "url": "https://hsbrxlb.github.io/user-ops-hub/ugc-plan.html"
+        }
+      ],
+      "status": "running",
+      "source": "Home Stories rules in show-off, posted 2026-12-09"
     }
   ]
 }
