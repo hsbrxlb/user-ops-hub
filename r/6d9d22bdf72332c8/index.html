@@ -26,6 +26,12 @@ ul{margin:0;padding-left:1.2em}
 li{margin:0 0 6px}
 .plan{background:var(--surface);border-radius:10px;padding:8px 28px}
 .solo{padding:20px 0}
+.pics{display:flex;flex-wrap:wrap;gap:20px;margin:16px 0 0}
+.pics figure{margin:0;max-width:100%}
+.pics img{display:block;max-width:100%;height:auto;border-radius:10px}
+.pics figure:first-child img{width:420px}
+.pics figure:last-child img{width:600px}
+figcaption{color:var(--ink-2);font-size:14px;margin-top:6px}
 .plan section{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding:20px 0;border-top:1px solid var(--line)}
 .plan section:first-child{border-top:0}
 table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:10px;overflow:hidden;margin:0 0 20px}
@@ -52,7 +58,7 @@ pre{margin:0;background:var(--surface);border-radius:10px;padding:20px 22px;whit
 <main>
 <h1>邮件稿：Garage Partner 招募</h1>
 <p class="state">待审 / In review</p>
-<article class="draft"><div><h3>邮件</h3><p>发给买过产品的老客户。两个主题任选一个，预览行、标题、正文、按钮都在下面。图的位置已标出，图还在做。</p></div><pre lang="en">Subject A: We&#x27;re paying OEDRO owners to talk trucks
+<article class="draft"><div><h3>邮件</h3><p>发给买过产品的老客户。两个主题任选一个，预览行、标题、正文、按钮都在下面，两张图放在文中标出的位置。</p></div><pre lang="en">Subject A: We&#x27;re paying OEDRO owners to talk trucks
 Subject B: A paid spot for the friend everyone texts about their truck
 Preview text: Garage Partner is a paid role for OEDRO owners. Join us in Discord.
 
@@ -75,6 +81,7 @@ Button link: https://discord.gg/95JDW89pyG
 
 Talk soon,
 The OEDRO team</pre></article>
+<div class="pics"><figure><img src="oedro-partner-hero-1209.jpg" width="1122" height="1402" alt="A man looks at a text on his phone that reads will this fit, standing next to a gray pickup with OEDRO running boards, with the title Garage Partner, a paid role for OEDRO owners"><figcaption>开场主图（社媒、邮件第一张）</figcaption></figure><figure><img src="oedro-partner-detail-1209.jpg" width="1536" height="1024" alt="Close-up of two hands bolting an OEDRO running board bracket onto a pickup with a socket wrench"><figcaption>邮件第二张</figcaption></figure></div>
 </main>
 </body>
 </html>
