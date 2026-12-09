@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>邮件稿 Garage Partner</title>
+<title>OEDRO Garage Partner 招募邮件</title>
 <link rel="icon" href="data:,">
 <style>
 :root{--bg:#eceff3;--surface:#fff;--ink:#132033;--ink-2:#46546a;--line:#d3dae3;--accent:#0d4d95}
@@ -26,6 +26,7 @@ ul{margin:0;padding-left:1.2em}
 li{margin:0 0 6px}
 .plan{background:var(--surface);border-radius:10px;padding:8px 28px}
 .solo{padding:20px 0}
+.frame{display:block;border:0;border-radius:10px;background:#e5ebee}
 .pics{display:flex;flex-wrap:wrap;gap:20px;margin:16px 0 0}
 .pics figure{margin:0;max-width:100%}
 .pics img{display:block;max-width:100%;height:auto;border-radius:10px}
@@ -56,32 +57,20 @@ pre{margin:0;background:var(--surface);border-radius:10px;padding:20px 22px;whit
 </head>
 <body>
 <main>
-<h1>邮件稿：Garage Partner 招募</h1>
+<h1>OEDRO Garage Partner 招募邮件</h1>
 <p class="state">待审 / In review</p>
-<article class="draft"><div><h3>邮件</h3><p>发给买过产品的老客户。两个主题任选一个，预览行、标题、正文、按钮都在下面，两张图放在文中标出的位置。</p></div><pre lang="en">Subject A: We&#x27;re paying OEDRO owners to talk trucks
-Subject B: A paid spot for the friend everyone texts about their truck
-Preview text: Garage Partner is a paid role for OEDRO owners. Join us in Discord.
-
-Headline: Be an OEDRO Garage Partner. It&#x27;s a paid role.
-
-Hey, we&#x27;re OEDRO, the auto parts and accessories folks. Are you the one who gets the &quot;will this fit?&quot; text? Usually with a photo, usually around 9 p.m.
-
-[Image 1: the phone with the &quot;will this fit?&quot; text]
-
-We&#x27;re starting a small crew of Garage Partners in our Discord, and it&#x27;s a paid role. You&#x27;d show up when it suits you, answer the fitment and install questions you&#x27;re sure about, share what worked on your own build, and make new owners feel at home. Order and warranty questions go to our support team, so you can stick to the truck talk.
-
-[Image 2: hands and a bolted-on part up close]
-
-Everyone starts with a short tryout, so we can both see if it fits. Down the road we&#x27;d love to meet some of our Partners in person, maybe out on the trails. Nothing&#x27;s planned yet, but we&#x27;re fond of the idea.
-
-To get started, join our Discord with the button below, open a private chat in the service-ticket channel, and tell us you&#x27;re here for the Partner role. Have your order number handy and tell us what you drive.
-
-Button: Join OEDRO Discord
-Button link: https://discord.gg/95JDW89pyG
-
-Talk soon,
-The OEDRO team</pre></article>
-<div class="pics"><figure><img src="oedro-partner-hero-1209.jpg" width="1122" height="1402" alt="A man looks at a text on his phone that reads will this fit, standing next to a gray pickup with OEDRO running boards, with the title Garage Partner, a paid role for OEDRO owners"><figcaption>开场主图（社媒、邮件第一张）</figcaption></figure><figure><img src="oedro-partner-detail-1209.jpg" width="1536" height="1024" alt="Close-up of two hands bolting an OEDRO running board bracket onto a pickup with a socket wrench"><figcaption>邮件第二张</figcaption></figure></div>
+<ul class="decide"><li>主题（二选一）：A <span lang="en">We're paying OEDRO owners to talk trucks</span>；B <span lang="en">A paid spot for the friend everyone texts about their truck</span></li><li>预览行：<span lang="en">Garage Partner is a paid role for OEDRO owners. Join us in Discord.</span></li><li>可直接导入 Klaviyo 的 HTML：<a href="email-klaviyo.html" download>email-klaviyo.html</a>。页脚的公司地址和退订用 Klaviyo 的标签，图片地址指向本页，进 Klaviyo 后可换成 Klaviyo 里上传的图。</li></ul>
+<nav><a href="#desktop">电脑宽度</a><a href="#phone">手机宽度</a></nav>
+<h2 id="desktop">电脑宽度</h2>
+<iframe class="frame" id="f-desktop" src="email-preview.html" title="邮件电脑宽度" style="width:100%;height:2450px"></iframe>
+<h2 id="phone">手机宽度</h2>
+<iframe class="frame" id="f-phone" src="email-preview.html" title="邮件手机宽度" style="width:390px;max-width:100%;height:2250px"></iframe>
+<script>
+for (const f of document.querySelectorAll('.frame')) {
+  const fit = () => { try { f.style.height = (f.contentDocument.documentElement.scrollHeight + 4) + 'px'; } catch (e) {} };
+  f.addEventListener('load', fit);
+}
+</script>
 </main>
 </body>
 </html>
