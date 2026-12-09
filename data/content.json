@@ -10,6 +10,11 @@
       "file": "index.html"
     },
     {
+      "id": "q4-kpi",
+      "label": "Q4 KPI 冲刺",
+      "file": "q4-kpi.html"
+    },
+    {
       "id": "daily-ops",
       "label": "用户运营每日工作",
       "file": "daily-ops.html",
