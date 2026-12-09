@@ -330,6 +330,30 @@
       "parent": "campaigns-cozeware"
     },
     {
+      "id": "survey-index",
+      "label": "调研总览",
+      "file": "survey-index.html",
+      "group": "调研"
+    },
+    {
+      "id": "survey-tonneau",
+      "label": "皮卡后高盖需求问卷",
+      "file": "survey-tonneau.html",
+      "group": "调研"
+    },
+    {
+      "id": "survey-order",
+      "label": "下单全流程体验问卷",
+      "file": "survey-order.html",
+      "group": "调研"
+    },
+    {
+      "id": "survey-lamp",
+      "label": "深渊车灯审美投票",
+      "file": "survey-lamp.html",
+      "group": "调研"
+    },
+    {
       "id": "customer-analytics",
       "label": "OEDRO 下单与复购分析",
       "file": "customer-analytics.html",

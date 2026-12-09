@@ -29,6 +29,8 @@ Hub 按部门任务线汇集项目进展、上下文与下载资产，通过 Git
 
 ## 当前页面
 
+- 侧栏「调研」分组：`survey-index.html`（调研总览）加每份调研一页（`survey-tonneau.html` 皮卡后高盖需求问卷、`survey-order.html` 下单全流程体验问卷、`survey-lamp.html` 深渊车灯审美投票），样式 `survey-report.css`。以后每做一份用户调研，都在这个分组加一页，写清先说结论、怎么设计的、做了哪些功课、结果、现状和下一步，并更新总览页的三份对照表。新增页面要同时改 `data/content.json`、首页目录、`scripts/test-hub-navigation.js` 的顺序、`app.js` 的 `staticContentPage`，再跑 `node scripts/build-nav.js`。页面里不写同事名字、内部备注和本机路径。
+
 - `competitor-experience.html`：汽配竞品体验报告；2026-10-27实测及10-30补测、邮件观察至11-02；六封营销或弃购邮件全文及验证码元数据按北京时间整理，五个品牌按实际覆盖区分，27张安全网页截图含35个面板。原始报告保持私有，网页不包含内部KPI、排期或私密邮件链接。
 
 - `newsletter.html`：The Glovebox Newsletter，完整首期邮件、桌面／手机预览及逐段中英对照。沿用已选浅色刊物与摄影，正文涵盖冷天胎压变化、车辆标签、检查步骤及系统故障判断。Hub 默认不展示准备中、待发送、已发送或归档等流程状态，只有用户明确要求时才添加。
