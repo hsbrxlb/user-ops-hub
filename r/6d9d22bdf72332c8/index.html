@@ -60,10 +60,27 @@ pre{margin:0;background:var(--surface);border-radius:10px;padding:20px 22px;whit
 <h1>OEDRO Garage Partner 招募邮件</h1>
 <p class="state">待审 / In review</p>
 <ul class="decide"><li>主题（二选一）：A <span lang="en">We're paying OEDRO owners to talk trucks</span>；B <span lang="en">A paid spot for the friend everyone texts about their truck</span></li><li>预览行：<span lang="en">Garage Partner is a paid role for OEDRO owners. Join us in Discord.</span></li><li>可直接导入 Klaviyo 的 HTML：<a href="email-klaviyo.html" download>email-klaviyo.html</a>。页脚的公司地址和退订用 Klaviyo 的标签，图片地址指向本页，进 Klaviyo 后可换成 Klaviyo 里上传的图。</li></ul>
-<nav><a href="#desktop">电脑宽度</a><a href="#phone">手机宽度</a></nav>
-<h2 id="desktop">电脑宽度</h2>
+<nav><a href="#promo">圣诞促销邮件里的招募区块</a><a href="#desktop">单独成封（电脑）</a><a href="#phone">单独成封（手机）</a></nav>
+<h2 id="promo">12-11 圣诞促销邮件里的招募区块</h2>
+<ul class="decide"><li>放在促销下面，是一整块自带样式的表格，可直接插进那封邮件的 HTML。图片地址指向本页，进 Klaviyo 后换成 Klaviyo 图库里的图。</li><li>下载：<a href="promo-block-klaviyo.html" download>HTML 片段</a>，<a href="promo-block.txt" download>纯文本</a></li></ul>
+<iframe class="frame" id="f-promo" src="promo-block-preview.html" title="招募区块预览" style="width:100%;height:760px"></iframe>
+<div class="draft"><div><h3>纯文本</h3></div><pre lang="en">A PAID ROLE FOR OEDRO OWNERS
+
+Are you the friend everyone texts when something won&#x27;t fit? We&#x27;re starting a paid crew of OEDRO owners in our Discord, called Garage Partners, who answer the fitment and install questions they&#x27;re sure about and make new owners feel at home. To apply, join the Discord and open a private chat in the service-ticket channel with your order number handy.
+
+Join OEDRO Discord: https://discord.gg/95JDW89pyG
+</pre></div>
+<div class="draft"><div><h3>HTML 片段</h3></div><pre lang="en" style="font:13px/1.5 ui-monospace,Menlo,monospace">&lt;table role=&quot;presentation&quot; width=&quot;100%&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot; border=&quot;0&quot; bgcolor=&quot;#ffffff&quot; style=&quot;width:100%;max-width:640px;background:#ffffff;color:#142e40;&quot;&gt;
+&lt;tr&gt;&lt;td style=&quot;padding:34px 40px 0;border-top:2px solid #16578c;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.35;letter-spacing:1px;color:#516777;&quot;&gt;GARAGE PARTNER&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;padding:10px 40px 18px;&quot;&gt;&lt;h2 style=&quot;margin:0;font-family:Georgia,&#x27;Times New Roman&#x27;,serif;font-size:30px;line-height:1.17;font-weight:400;letter-spacing:-0.4px;color:#142e40;&quot;&gt;A paid role for OEDRO owners&lt;/h2&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;font-size:0;line-height:0;&quot;&gt;&lt;img src=&quot;https://hsbrxlb.github.io/user-ops-hub/r/6d9d22bdf72332c8/oedro-partner-detail-1209.jpg&quot; width=&quot;640&quot; height=&quot;427&quot; alt=&quot;Close-up of two hands bolting a running board bracket onto a pickup with a socket wrench.&quot; style=&quot;display:block;width:100%;max-width:640px;height:auto;border:0;&quot;&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;padding:22px 40px 8px;&quot;&gt;&lt;p style=&quot;margin:0;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.5;color:#142e40;&quot;&gt;Are you the friend everyone texts when something won&#x27;t fit? We&#x27;re starting a paid crew of OEDRO owners in our Discord, called Garage Partners, who answer the fitment and install questions they&#x27;re sure about and make new owners feel at home. To apply, join the Discord and open a private chat in the service-ticket channel with your order number handy.&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td style=&quot;padding:12px 40px 36px;&quot;&gt;&lt;table role=&quot;presentation&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot; border=&quot;0&quot;&gt;&lt;tr&gt;&lt;td bgcolor=&quot;#123752&quot; style=&quot;border-radius:6px;background:#123752;&quot;&gt;&lt;a href=&quot;https://discord.gg/95JDW89pyG&quot; style=&quot;display:inline-block;padding:15px 28px;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.4;font-weight:700;text-decoration:none;color:#ffffff;border-radius:6px;&quot;&gt;Join OEDRO Discord&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+</pre></div>
+<h2 id="desktop">单独成封（电脑宽度）</h2>
 <iframe class="frame" id="f-desktop" src="email-preview.html" title="邮件电脑宽度" style="width:100%;height:2450px"></iframe>
-<h2 id="phone">手机宽度</h2>
+<h2 id="phone">单独成封（手机宽度）</h2>
 <iframe class="frame" id="f-phone" src="email-preview.html" title="邮件手机宽度" style="width:390px;max-width:100%;height:2250px"></iframe>
 <script>
 for (const f of document.querySelectorAll('.frame')) {
