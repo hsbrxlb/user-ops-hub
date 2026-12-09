@@ -3,7 +3,7 @@
 import { Editor, Node, Extension, mergeAttributes, generateJSON, StarterKit, Link, Placeholder, Suggestion, PluginKey, zipSync, strToU8, marked } from './editor-lib/vendor.js';
 import * as A from './editor-lib/article.mjs';
 import { shell, articlePage, readingMinutes } from './editor-lib/templates.mjs';
-import { renderSite, productFor } from './editor-lib/site-render.mjs';
+import { renderSite, versionSite, productFor } from './editor-lib/site-render.mjs';
 import { visibleIn } from './editor-lib/editorial.mjs';
 import { dataURLBytes, coverCopies, canWriteWebp, WEBP_NEEDED } from './images.js';
 import { initVehicles } from './vehicles.js';
@@ -1054,18 +1054,26 @@ function migrateV1() {
 /* ================= publish ================= */
 async function sha256(bytes) { const h = await crypto.subtle.digest('SHA-256', bytes); return [...new Uint8Array(h)].map(x => x.toString(16).padStart(2, '0')).join(''); }
 const kb = n => n >= 1024 * 1024 ? `${(n / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`;
-// A file the editor's folder lacks was published after it was set up, so the site has it already.
-async function siteAsset(path) {
-  const res = await fetch(path);
-  return res.ok ? new Uint8Array(await res.arrayBuffer()) : null;
+// The files behind a download: the editor's own copy, or the repository for pictures published after it was set up.
+function localSource() {
+  const cache = new Map();
+  const load = async path => {
+    const res = await fetch(path);
+    if (res.ok) return new Uint8Array(await res.arrayBuffer());
+    const target = D.publish.targets.find(t => t.branch);
+    if (token() && target) return repoClient({ ...D.publish.gitlab, token: token() }).bytes(`public/${path}`, target.branch);
+    throw new RepoError(`编辑器里没有 ${path} 这个文件。请把这句话发给网站同事，让编辑器更新一次。`);
+  };
+  const read = path => { if (!cache.has(path)) cache.set(path, load(path)); return cache.get(path); };
+  return { read, id: async path => blobId(await read(path)), has: () => false };
 }
 
 /**
  * One package for the whole site: the open article (if any), guides the trucks point to, and the truck list.
- * data is what the site currently holds; asset(path) returns the bytes of a file the site already has,
- * or null when the destination has it already.
+ * data is what the site currently holds. source gives the id and bytes of its public files and says which
+ * dist files the destination already has; without one the package only lists what would change.
  */
-async function preparePackage(article, { data = D, config = D.config, asset = siteAsset } = {}) {
+async function preparePackage(article, { data = D, config = D.config, source = localSource() } = {}) {
   const list = vehicles.list;
   const wanted = new Map(list.filter(v => v.draftId).map(v => [v.draftId, drafts.find(d => d.id === v.draftId)]));
   if (article) wanted.set(article.id, article);
@@ -1125,11 +1133,20 @@ async function preparePackage(article, { data = D, config = D.config, asset = si
   if (trucksChanged || config.mode === 'release') files.set('content/editorial.json', strToU8(A.jsonFile(editorial)));
   if (photos.length) files.set('internal/asset-provenance.json', strToU8(A.jsonFile(provenance)));
   for (const [src, bytes] of uploads) files.set(`public/${src}`, bytes);
-  for (const [path, content] of site.files) files.set(`dist/${path}`, strToU8(content));
-  const paths = ['site.css', 'site.js', ...site.publicAssets];
-  const loaded = await Promise.all(paths.map(async path => uploads.get(path) || asset(path)));
-  paths.forEach((path, i) => { if (loaded[i]) files.set(`dist/${path}`, loaded[i]); });
-  return { entries, photos, files, site, links, trucksChanged, data: { catalog: saved, editorial, provenance } };
+  const pkg = { entries, photos, files, site, links, trucksChanged, data: { catalog: saved, editorial, provenance } };
+  if (!source) return pkg;
+
+  const paths = ['site.js', ...site.publicAssets];
+  const ids = new Map(await Promise.all(paths.map(async path => [path, uploads.has(path) ? await blobId(uploads.get(path)) : await source.id(path)])));
+  const css = new TextDecoder().decode(await source.read('site.css'));
+  const built = await versionSite(site, { css, ids, hash: text => blobId(strToU8(text)), origin: config.origin, base: config.base });
+  for (const [path, content] of built.files) files.set(`dist/${path}`, strToU8(content));
+  files.set(`dist/${built.names.get('site.css')}`, strToU8(built.css));
+  const missing = paths.filter(path => !source.has(built.names.get(path)));
+  const loaded = await Promise.all(missing.map(async path => uploads.get(path) || source.read(path)));
+  missing.forEach((path, i) => files.set(`dist/${built.names.get(path)}`, loaded[i]));
+  pkg.dist = new Set([...built.files.keys(), ...built.names.values()].map(path => `dist/${path}`));
+  return pkg;
 }
 
 const publishDlg = $('#publish');
@@ -1172,7 +1189,13 @@ async function publishTo(target, article) {
     const own = new Uint8Array(await (await fetch(`editor-lib/${file}`, { cache: 'no-store' })).arrayBuffer());
     if (tree.get(file) !== await blobId(own)) throw new RepoError('编辑器和仓库里的网页版本对不上，先别发布。请把这句话发给网站同事，让编辑器更新一次。');
   }
-  const pkg = await preparePackage(article, { data, config: target, asset: async path => tree.has(`dist/${path}`) && !['site.css', 'site.js'].includes(path) ? null : repo.bytes(`public/${path}`, head) });
+  // A versioned name already in dist/ holds the same bytes, so only new files are fetched.
+  const known = async path => {
+    if (!tree.has(`public/${path}`)) throw new RepoError(`仓库里没有 public/${path} 这个文件，请把这句话发给网站同事。`);
+    return tree.get(`public/${path}`);
+  };
+  const source = { id: known, read: path => repo.bytes(`public/${path}`, head), has: name => tree.has(`dist/${name}`) };
+  const pkg = await preparePackage(article, { data, config: target, source });
   if (!pkg.files) return { pkg };
 
   const actions = [];
@@ -1180,8 +1203,8 @@ async function publishTo(target, article) {
     if (tree.get(path) === await blobId(bytes)) continue;
     actions.push({ action: tree.has(path) ? 'update' : 'create', file_path: path, content: base64(bytes), encoding: 'base64' });
   }
-  // pages of guides that no longer show are removed with the same commit
-  for (const path of tree.keys()) if (/^dist\/[^/]+\.html$/.test(path) && !pkg.files.has(path)) actions.push({ action: 'delete', file_path: path });
+  // pages of guides that no longer show, and replaced file versions, are removed with the same commit
+  for (const path of tree.keys()) if (path.startsWith('dist/') && !pkg.dist.has(path)) actions.push({ action: 'delete', file_path: path });
   if (!actions.length) return { pkg, unchanged: true };
   if (await repo.head(target.branch) !== head) throw new RepoError('刚刚有人改过仓库，请再点一次发布。');
   const titles = pkg.entries.map(e => e.result.record.title).join(', ') || 'truck list';
@@ -1238,7 +1261,7 @@ async function openPublish() {
   await flushSave();
   const article = onTrucks() ? null : current;
   let pkg;
-  try { pkg = await preparePackage(article, { asset: async () => null }); }
+  try { pkg = await preparePackage(article, { source: null }); }
   catch (err) { pkg = { error: err.message }; }
   const body = $('#publish-body');
   if (pkg.error) {
@@ -1286,7 +1309,7 @@ async function openPublish() {
         const stamp = A.today().replace(/-/g, '');
         download(`oedro-guides-${name}-${stamp}.zip`, new Blob([zipSync(entries, { mtime: new Date() })], { type: 'application/zip' }));
         toast('发布包已下载');
-      } catch { toast('打包没成功，请检查网络后再点一次'); }
+      } catch (err) { toast(err instanceof RepoError ? err.message : '打包没成功，请检查网络后再点一次'); }
       button.disabled = false; button.textContent = '下载发布包';
     });
   }

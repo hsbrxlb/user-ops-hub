@@ -63,3 +63,29 @@ files.set('index.html', files.get('blog.html'));
 files.set('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${pages.map(([path,,,article])=>`<url><loc>${escape(absolute(path))}</loc>${article && publicationMetadata(article).dateModified ? `<lastmod>${publicationMetadata(article).dateModified}</lastmod>` : ''}</url>`).join('')}</urlset>`);
 return { files, publicAssets, routes: ['index.html', ...pages.map(([path]) => path), '404.html'], articleCount: articles.length, faqCount: faqs.length };
 }
+
+/**
+ * Puts a content id into the name of every stylesheet, script and asset, so a CDN or browser cache never
+ * serves an old copy. Pages and sitemap.xml keep their addresses and must not be cached.
+ * ids holds the git blob id of site.js and of each asset; hash(text) returns the same id for the stylesheet.
+ */
+export async function versionSite({ files, publicAssets }, { css, ids, hash, origin, base }) {
+  const names = new Map();
+  const rename = (path, id) => {
+    if (!id) throw new Error(`Missing file: public/${path}`);
+    names.set(path, path.replace(/\.[a-z0-9]+$/i, ext => `.${id.slice(0, 8)}${ext}`));
+  };
+  for (const path of ['site.js', ...publicAssets]) rename(path, ids.get(path));
+  const styles = css.replace(/url\((["']?)([^"')]+)\1\)/g, (whole, quote, ref) => names.has(ref) ? `url(${quote}${names.get(ref)}${quote})` : whole);
+  rename('site.css', await hash(styles));
+  const refs = new Map();
+  for (const [path, versioned] of names) {
+    refs.set(base + path, base + versioned);
+    if (path.startsWith('assets/')) refs.set(path, versioned);   // srcset entries are relative
+  }
+  const literal = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const keys = [...refs.keys()].sort((a, b) => b.length - a.length).map(literal).join('|');
+  const pattern = new RegExp(`(["'\\s,(]|${literal(origin)})(${keys})(?=["'\\s,?#)<])`, 'g');
+  const pages = new Map([...files].map(([path, text]) => [path, text.replace(pattern, (whole, before, ref) => before + refs.get(ref))]));
+  return { files: pages, css: styles, names };
+}
