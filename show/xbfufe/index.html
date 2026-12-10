@@ -192,7 +192,7 @@ function orgIdle(){}
 .jobcard .t{font-family:var(--mono);color:var(--accent);font-size:14px}
 .jobcard b{display:block;font-size:clamp(22px,1.9vw,32px);font-weight:500;margin-top:6px;font-family:var(--serif)}
 .jobcard p{color:var(--mute-d);margin-top:10px;line-height:1.6;font-size:15px}
-.more{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid var(--line-d)}
+.more{display:grid;grid-template-columns:repeat(2,1fr);margin-top:30px;border-top:1px solid var(--line-d)}
 .more div{padding:16px 14px 14px 0;border-bottom:1px solid var(--line-d)}
 .more .num{font-size:clamp(36px,3.4vw,64px);display:block;line-height:1}
 .more small{display:block;font-size:13px;color:var(--mute-d);margin-top:8px;line-height:1.5}
@@ -458,8 +458,8 @@ h2{font-size:clamp(28px,2.7vw,46px)}
 <!-- 6 dial -->
 <section class="scene dark" id="dial" data-name="定时任务">
   <div class="wrap">
-    <h2 class="reveal">自动任务总调度</h2>
-    <p class="lede reveal d1">20 个定时任务由总调度统一管理；图中为每日固定时刻运行的 11 次，红线为当前时间。</p>
+    <h2 class="reveal">自动任务</h2>
+    <p class="lede reveal d1">20 个定时任务自动运行；图中为每日固定时刻运行的 11 次，红线为当前时间。</p>
   </div>
   <div class="wrap dialwrap">
     <div class="dial reveal d1">
@@ -471,7 +471,6 @@ h2{font-size:clamp(28px,2.7vw,46px)}
       <div class="more">
         <div><span class="num">1,081</span><small>条品牌相关公开讨论已入库，可追溯原帖</small></div>
         <div><span class="num">222</span><small>件下架商品于 12 月 8 日核对中自动识别，另有新增 97 件、改价 37 件</small></div>
-        <div><span class="num">39</span><small>张事项卡，记录决定、出处与下一步</small></div>
       </div>
     </div>
   </div>
@@ -484,7 +483,7 @@ h2{font-size:clamp(28px,2.7vw,46px)}
     <div class="take reveal d1">
       <div><b>Skill 文件</b><p>将做法写成文件，涵盖品牌口吻、出图、漫画、社区回复、问卷搭建；10 份可在 Hub「可复用 Skills」页下载。</p></div>
       <div><b>产品知识库总稿</b><p>单一文本文件，供人工查询与 AI 读取，每日自动更新；可在 Hub「产品知识库」页下载。</p></div>
-      <div><b>事项卡 + 总调度</b><p>事项逐件建卡，定时任务集中管理；与具体业务无关，模板可会后提供。</p></div>
+      <div><b>AI 调研问卷框架</b><p>同一框架已用于 3 套问卷；更换题目即可用于新的调研，回答可导出并附原话出处。</p></div>
     </div>
     <div class="realshots">
       <figure><img src="img/hub-skills.jpg" alt="Hub 可复用 Skills 页面截图"><figcaption>Hub「可复用 Skills」页，10 份文件可下载</figcaption></figure>
@@ -538,7 +537,7 @@ function onEnter(id){
 }
 
 /* ticker */
-const tick=[['02:30','每晚补记录：各会话的决定和进展写回事项卡'],['03:30','备份所有 AI 对话记录'],['04:30','冷数据备份到移动硬盘'],['07:30','知识库本机与云端核对'],['07:40','抓取公开网页上的品牌讨论'],['08:00','知识库同步到云端'],['09:00','两个官网商品逐件核对'],['12:00','清理 AI 用完没关的标签和窗口'],['14:45','内容排期检查'],['每 5 分钟','规则文件自动存档']];
+const tick=[['03:30','备份所有 AI 对话记录'],['04:30','冷数据备份到移动硬盘'],['07:30','知识库本机与云端核对'],['07:40','抓取公开网页上的品牌讨论'],['08:00','知识库同步到云端'],['09:00','两个官网商品逐件核对'],['12:00','清理 AI 用完没关的标签和窗口'],['14:45','内容排期检查'],['每 5 分钟','规则文件自动存档']];
 const row=tick.map(([t,s])=>`<span><b>${t}</b>${s}</span>`).join('');$('#tickerRow').innerHTML=row+row;
 
 /* ---------- survey ---------- */
@@ -674,7 +673,7 @@ nowLine();setInterval(nowLine,60000);
 
 /* ---------- dial ---------- */
 const J=[
- ['02:30','夜间补记','各会话当日的决定与进展，夜间自动写回事项卡。'],
+ ['02:30','夜间补记','当日的决定与进展，夜间自动归档。'],
  ['03:30','备份 AI 对话记录','AI 会话记录每日备份两次（03:30、15:30），便于追溯。'],
  ['04:30','冷数据备份','低频大文件备份至移动硬盘。'],
  ['07:30','知识库两边核对','本机与云端知识库逐文件比对，发现差异即报告。'],
