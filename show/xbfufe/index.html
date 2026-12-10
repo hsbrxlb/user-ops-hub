@@ -258,6 +258,7 @@ function orgIdle(){}
 .hint{left:auto;right:clamp(20px,5vw,96px)}
 
 /* plain work-report look */
+.cover-mid{grid-template-columns:1fr!important;gap:5vh!important;justify-items:start}.toc{display:flex!important;width:min(760px,70vw);align-self:start}.toc a{font-size:clamp(20px,1.7vw,30px)!important;padding:clamp(12px,1.8vh,20px) 0!important}.toc a em{display:none}
 .sys{display:none!important}.figs{grid-template-columns:repeat(3,1fr)!important}.lede{max-width:none!important}
 .realshots{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:3vh}.realshots img{width:100%;max-height:44vh;object-fit:cover;object-position:top;border:1px solid rgba(0,0,0,.2);display:block}.realshots figcaption{font-size:clamp(14px,1vw,18px);color:#444;margin-top:8px}.take{margin-top:3vh!important}.take div{padding:16px 28px 10px 0!important}
 #cover{justify-content:center}.toc{align-self:center}
@@ -351,19 +352,11 @@ h2{font-size:clamp(28px,2.7vw,46px)}
     <div class="cover-mid">
       <div>
         <h1 class="cover-title reveal d1">海外用户运营<br>AI 用法和结果</h1>
-        <p class="cover-sub reveal d2">OEDRO 汽配与 Cozeware 家电两个品牌的 AI 应用成果。</p>
       </div>
       <nav class="toc reveal d2" id="toc"></nav>
     </div>
-    <div class="stats reveal d3">
-      <div class="stat"><span class="num" data-count="20">0</span><small>个定时任务自动运行</small></div>
-      <div class="stat"><span class="num" data-count="2169">0</span><small>位 OEDRO Discord 成员</small></div>
-      <div class="stat"><span class="num" data-count="1109">0</span><small>件在售商品每日自动核对</small></div>
-      <div class="stat"><span class="num" data-count="10">0</span><small>份可复用 Skill 文件</small></div>
     </div>
-  </div>
-  <div class="wrap ticker reveal d3" aria-hidden="true"><div id="tickerRow"></div></div>
-</section>
+  </section>
 
 <!-- 2 survey -->
 <section class="scene dark" id="survey" data-name="AI 问卷">
@@ -538,7 +531,7 @@ function onEnter(id){
 
 /* ticker */
 const tick=[['03:30','备份所有 AI 对话记录'],['04:30','冷数据备份到移动硬盘'],['07:30','知识库本机与云端核对'],['07:40','抓取公开网页上的品牌讨论'],['08:00','知识库同步到云端'],['09:00','两个官网商品逐件核对'],['12:00','清理 AI 用完没关的标签和窗口'],['14:45','内容排期检查'],['每 5 分钟','规则文件自动存档']];
-const row=tick.map(([t,s])=>`<span><b>${t}</b>${s}</span>`).join('');$('#tickerRow').innerHTML=row+row;
+const row=tick.map(([t,s])=>`<span><b>${t}</b>${s}</span>`).join('');if($('#tickerRow'))$('#tickerRow').innerHTML=row+row;
 
 /* ---------- survey ---------- */
 const S=[
