@@ -8,7 +8,7 @@
 <link rel="icon" href="data:,">
 <style>
 :root{
-  --paper:#EEEAE2; --paper-2:#E4DFD4; --ink:#141311; --ink-2:#1D1C19; --mute:#77726A; --mute-d:#9d978c;
+  --paper:#EEEAE2; --paper-2:#E4DFD4; --ink:#141311; --ink-2:#1D1C19; --mute:#5c5750; --mute-d:#b8b2a7;
   --line:rgba(20,19,17,.14); --line-d:rgba(238,234,226,.14);
   --accent:#D9481E; --ok:#2E7D5B; --oedro:#2A55B0; --coze:#2F7D6D;
   --serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",serif;
@@ -19,7 +19,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-snap-type:y proximity;background:var(--ink)}
-body{font-family:var(--sans);color:var(--ink);background:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{outline:none;font-family:var(--sans);color:var(--ink);background:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .scene{min-height:100vh;scroll-snap-align:start;position:relative;padding:clamp(28px,5vh,64px) clamp(20px,5vw,96px);display:flex;flex-direction:column;justify-content:center}
 .dark{background:var(--ink);color:var(--paper)}
@@ -27,8 +27,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .wrap{width:100%;max-width:1680px;margin:0 auto}
 h1,h2{font-family:var(--serif);font-weight:900;letter-spacing:-.01em;line-height:1.08}
 h2{font-size:clamp(34px,4.2vw,76px)}
-.lede{font-size:clamp(16px,1.3vw,24px);line-height:1.65;color:#5d5952;max-width:36em;margin-top:18px}
-.dark .lede{color:#a9a399}
+.lede{font-size:clamp(16px,1.3vw,24px);line-height:1.65;color:#4a463f;max-width:36em;margin-top:18px}
+.dark .lede{color:#c4beb3}
 .num{font-family:var(--grot);font-variant-numeric:tabular-nums;font-weight:300;letter-spacing:-.03em}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .in .reveal{opacity:1;transform:none}
@@ -233,7 +233,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 
 
 /* projection sizes */
-.stat small{font-size:clamp(14px,.95vw,19px)}
+.stat small{font-size:clamp(16px,1.2vw,23px);line-height:1.45;color:#c4beb3;max-width:15em}
 .ticker{font-size:clamp(13px,.8vw,16px)}
 .node b{font-size:clamp(15px,1vw,20px)}.node small{font-size:clamp(12px,.78vw,15px)}
 .node.exec b{font-size:clamp(14px,.9vw,18px)}
@@ -336,7 +336,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
     <div class="stats reveal d3">
       <div class="stat"><span class="num" data-count="20">0</span><small>个定时任务每天自己跑</small></div>
       <div class="stat"><span class="num" data-count="2000" data-prefix="约 ">0</span><small>位 OEDRO Discord 成员。11 月 24 日只有 63 位</small></div>
-      <div class="stat"><span class="num" data-count="1130">0</span><small>件在售商品，每天 09:00 自动对一遍官网</small></div>
+      <div class="stat"><span class="num" data-count="1109">0</span><small>件在售商品，每天 09:00 自动对一遍官网</small></div>
       <div class="stat"><span class="num" data-count="10">0</span><small>份 Skill 文件，同事可以直接拿去用</small></div>
     </div>
   </div>
@@ -474,10 +474,10 @@ h2{font-size:clamp(34px,4.2vw,76px)}
       <div class="center"><div><span class="num" data-count="20">0</span><small>个定时任务</small></div></div>
     </div>
     <div class="reveal d2">
-      <div class="jobcard" id="jobcard"><span class="t">09:00 · 每天</span><b>核对两个官网的商品</b><p>1,130 件在售商品逐件比对，改价、下架、新品当天出变化清单。纯脚本，不花模型额度。</p></div>
+      <div class="jobcard" id="jobcard"><span class="t">09:00 · 每天</span><b>核对两个官网的商品</b><p>1,109 件在售商品逐件比对，改价、下架、新品当天出变化清单。纯脚本，不花模型额度。</p></div>
       <div class="more">
         <div><span class="num">1,081</span><small>条网上提到两个品牌的公开讨论已入库，每条能点回原帖</small></div>
-        <div><span class="num">222</span><small>件已下架的商品被自动查出来，另有新上架 97 件、改价 37 件</small></div>
+        <div><span class="num">222</span><small>件已下架的商品，在 12 月 8 日那次核对里被自动查出来，另有新上架 97 件、改价 37 件</small></div>
         <div><span class="num">39</span><small>张事项卡，每件事的决定、出处和下一步都在卡上</small></div>
       </div>
     </div>
@@ -511,11 +511,21 @@ scenes.forEach(s=>io.observe(s));
 const tocSub={org:'人、总控、执行线',survey:'点着答一遍',persona:'初稿变成稿',visual:'两版图对比',discord:'四种情况回放',dial:'24 小时转盘',end:'三样东西'};
 $('#toc').innerHTML=scenes.slice(1).map((s,i)=>`<a href="#${s.id}"><i>0${i+1}</i><span>${s.dataset.name}</span><em>${tocSub[s.id]||''}</em></a>`).join('');
 function cur(){let best=0,bd=1e9;scenes.forEach((s,i)=>{const d=Math.abs(s.getBoundingClientRect().top);if(d<bd){bd=d;best=i}});return best}
-addEventListener('keydown',e=>{
-  if(['INPUT','TEXTAREA'].includes(document.activeElement.tagName))return;
-  let d=0; if(['ArrowDown','PageDown',' ','ArrowRight'].includes(e.key))d=1; if(['ArrowUp','PageUp','ArrowLeft'].includes(e.key))d=-1;
-  if(!d)return; e.preventDefault(); const i=Math.max(0,Math.min(scenes.length-1,cur()+d)); scenes[i].scrollIntoView({behavior:'smooth'});
-});
+let kTarget=null,kTime=0;
+function flip(d){const now=Date.now();const base=(kTarget!==null&&now-kTime<1200)?kTarget:cur();kTarget=Math.max(0,Math.min(scenes.length-1,base+d));kTime=now;scenes[kTarget].scrollIntoView({behavior:'smooth'})}
+function onKey(e){
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
+  const k=e.key,c=e.code;let d=0;
+  if(['ArrowDown','PageDown',' ','Spacebar','ArrowRight','Enter','n','N'].includes(k)||c==='Space')d=1;
+  if(['ArrowUp','PageUp','ArrowLeft','Backspace','p','P'].includes(k))d=-1;
+  if(k==='Enter'&&document.activeElement&&document.activeElement.tagName==='BUTTON')return;
+  if(k==='Home'){e.preventDefault();kTarget=0;kTime=Date.now();scenes[0].scrollIntoView({behavior:'smooth'});return}
+  if(k==='End'){e.preventDefault();kTarget=scenes.length-1;kTime=Date.now();scenes[kTarget].scrollIntoView({behavior:'smooth'});return}
+  if(!d)return; e.preventDefault(); if(e.repeat)return; flip(d);
+}
+document.addEventListener('keydown',onKey,true);
+function grab(){try{window.focus();document.body.tabIndex=-1;document.body.focus({preventScroll:true})}catch(_){}}
+grab();addEventListener('load',grab);addEventListener('pageshow',grab);document.addEventListener('visibilitychange',()=>{if(!document.hidden)grab()});document.addEventListener('pointerenter',grab,{once:true});
 
 /* counters */
 function countUp(el){if(el.dataset.done)return;el.dataset.done=1;const to=+el.dataset.count,pre=el.dataset.prefix||'';const t0=performance.now(),dur=1400;
@@ -549,7 +559,7 @@ async function moveToken(a,b){const el=document.getElementById(`p-${a}-${b}`);if
 const steps=[
   ['n-me',null,'我在聊天里说一句','“产品知识库能不能每天更新？”'],
   ['n-chief',['n-me','n-chief'],'总控 AI 拆活','拆成三件：改定时到每天 09:00、当场实跑一遍、把决定写进事项卡。派给知识库执行线。'],
-  ['n-e2',['n-chief','n-e2'],'执行线干活','改脚本、改定时，当场实跑：1,130 件商品逐件比对，跑通。'],
+  ['n-e2',['n-chief','n-e2'],'执行线干活','改脚本、改定时，当场实跑：1,100 多件商品逐件比对，跑通。'],
   ['n-chief',null,'总控 AI 验收','不看“已完成”三个字，打开真实结果看：变化清单出来了、页面上线了，才算过。'],
   ['n-card',['n-e2','n-card'],'写进事项卡','决定、出处、下一步写进卡。明天换个会话接手，也知道为什么这么改。'],
   ['n-sched',['n-e2','n-sched'],'交给总调度','从第二天起每天 09:00 自动跑，有变化才更新。我这边不用再管。']
@@ -707,7 +717,7 @@ const J=[
  ['07:30','知识库两边核对','本机和云端的知识库逐文件比对，有差异就报。'],
  ['07:40','抓公开讨论','公开网页上提到两个品牌的帖子、评论、视频，每天抓一遍汇进讨论库，现在 1,081 条。'],
  ['08:00','知识库同步云端','每天 08:00、13:00、20:00 把本机知识库推到云端。'],
- ['09:00','核对两个官网的商品','1,130 件在售商品逐件比对，改价、下架、新品当天出变化清单。纯脚本，不花模型额度。'],
+ ['09:00','核对两个官网的商品','1,109 件在售商品逐件比对，改价、下架、新品当天出变化清单。纯脚本，不花模型额度。'],
  ['12:00','清理残留窗口','AI 开了没关的浏览器标签、窗口，中午统一清掉。'],
  ['14:45','内容排期检查','看两品牌排期页今天该发的内容齐不齐。'],
  ['15:30','对话记录二次备份','下午再备份一次 AI 对话记录。'],
