@@ -1,9 +1,9 @@
 # OEDRO 产品与官方资料汇总
 
-更新于 2026-12-09。来源：https://www.oedro.com/。
+更新于 2026-12-10。来源：https://www.oedro.com/。
 每天北京时间 09:00 自动核对官网，有变化才更新；每周一整站重抓。
 价格、库存、活动是抓取当天的官网快照，引用前打开链接核一眼。官网各页写法不一致的地方照原样保留。
-商品数：YITAMOTOR 664、OEDRO 430、OEDRO PRO 6。
+商品数：YITAMOTOR 645、OEDRO 431、OEDRO PRO 6。
 YITAMOTOR 是官网上的并列品牌，单独成章，参数和适配不能套到 OEDRO 商品上。
 
 ## 售后政策（官网原文）
@@ -12,7 +12,7 @@ YITAMOTOR 是官网上的并列品牌，单独成章，参数和适配不能套�
 
 #### 30 Days Worry-Free Returns
 
-https://www.oedro.com/article/30-days-worry-free-returns.html?aid=79（2026-12-09 抓取）
+https://www.oedro.com/article/30-days-worry-free-returns.html?aid=79（2026-12-10 抓取）
 
 We want you to be completely satisfied with your purchase. If you're not, you can return eligible items within 30 days of receiving them.
 Eligibility: Items must be in new, unused, and resealable condition.
@@ -22,7 +22,7 @@ Exclusions: Clearance items, final sale products, and used items are not eligibl
 
 #### Return Policy
 
-https://www.oedro.com/article/return-policy.html?aid=90（2026-12-09 抓取）
+https://www.oedro.com/article/return-policy.html?aid=90（2026-12-10 抓取）
 
 At OEDRO, we are committed to your satisfaction. All products undergo quality inspection prior to shipment to ensure they meet our standards. Please review the following return and refund policy carefully.
 For returns caused by customer reasons, including but not limited to ordering the wrong product, changing your mind, or no longer needing the item, the customer will be responsible for the return shipping cost and related handling fees. A minimum charge fee of 20% of the product value may be deducted from the refund to cover return transportation, package processing, inspection, and restocking expenses after the returned package is received and processed.
@@ -97,7 +97,7 @@ If the return is due to OEDRO's error (defective, damaged, or incorrect item), O
 
 #### Shipping & Return
 
-https://www.oedro.com/article/shipping-return.html?aid=84（2026-12-09 抓取）
+https://www.oedro.com/article/shipping-return.html?aid=84（2026-12-10 抓取）
 
 Free Shipping Across the U.S.
 OEDRO offers free shipping to all U.S. states, excluding Hawaii (HI), Puerto Rico (PR), Alaska (AK), APO/FPO/AE/AFF, Guam (GU), Virgin Islands (VI), Federated States of Micronesia (FM), and Northern Mariana Islands (MP).
@@ -141,7 +141,7 @@ The restocking fee helps cover the costs of inspecting and restocking returned i
 
 #### Free Shipping
 
-https://www.oedro.com/article/free-shipping.html?aid=78（2026-12-09 抓取）
+https://www.oedro.com/article/free-shipping.html?aid=78（2026-12-10 抓取）
 
 Shipping & Delivery:
 Items ship immediately upon availability, with free shipping for all customers.
@@ -152,7 +152,7 @@ Cannot deliver to PO boxes or parcel lockers.
 
 #### Shipping & Delivery Policy
 
-https://www.oedro.com/article/shipping-delivery-policy.html?aid=91（2026-12-09 抓取）
+https://www.oedro.com/article/shipping-delivery-policy.html?aid=91（2026-12-10 抓取）
 
 As a fast developed e-commerce corporation, and to give customers a better online shopping experience, OEDRO has established 6 warehouses in the USA，and provides Free Shipping service in the whole united states except for states of HI; PR; AK; APO; GU; APO/FPO/AE; VI; FM; MP.
 6 Warehouses Shipping Address listed as follow:
@@ -190,7 +190,7 @@ If you have any questions, please feel free contact us to get the latest info: s
 
 #### 1-Year Warranty
 
-https://www.oedro.com/article/1-year-warranty.html?aid=81（2026-12-09 抓取）
+https://www.oedro.com/article/1-year-warranty.html?aid=81（2026-12-10 抓取）
 
 OEDRO products are covered by a 1-Year Warranty against manufacturing defects. This warranty excludes damage caused by improper use, negligence, accidents, or unauthorized modifications. For claims, please contact customer support with proof of purchase. Excludes normal wear and tear.
 
@@ -198,19 +198,19 @@ OEDRO products are covered by a 1-Year Warranty against manufacturing defects. T
 
 #### Best Price Guaranteed
 
-https://www.oedro.com/article/best-price-guaranteed.html?aid=85（2026-12-09 抓取）
+https://www.oedro.com/article/best-price-guaranteed.html?aid=85（2026-12-10 抓取）
 
 OEDRO will refund the price difference if you find an identical item at a lower price within 14 days. Exclusions apply to bundle offers, clearance items, and sale/promotional prices.
 
 #### Guaranteed Fitment
 
-https://www.oedro.com/article/guaranteed-fitment.html?aid=80（2026-12-09 抓取）
+https://www.oedro.com/article/guaranteed-fitment.html?aid=80（2026-12-10 抓取）
 
 We ensure that every part fits your vehicle perfectly. If it doesn’t, we’ll offer a refund and free return, except in cases of customer fitment errors.
 
 #### TERMS & CONDITIONS
 
-https://www.oedro.com/article/terms-conditions.html?aid=86（2026-12-09 抓取）
+https://www.oedro.com/article/terms-conditions.html?aid=86（2026-12-10 抓取）
 
 OVERVIEW
 This website/application is operated by www.oedro.com team. Throughout the website/application, the terms “we”, “us” and “our” refer to www.oedro.com team. www.oedro.com offers this website/application, including all information, tools and services available from this site to you, the user, conditioned upon your acceptance of all terms, conditions, policies and notices stated here. By visiting our site and/ or purchasing something from us, you engage in our “Service” and agree to be bound by the following terms and conditions (“TERMS AND CONDITIONS”, “Terms”), including those additional terms, conditions and policies referenced herein and/or available by hyperlink. These TERMS AND CONDITIONS apply to all users of the site, including without limitation users who are browsers, vendors, customers, merchants, and/ or contributors of content. Please read these TERMS AND CONDITIONS carefully before accessing or using our website/application. By accessing or using any part of the site, you agree to be bound by these TERMS AND CONDITIONS. If you do not agree to all the terms and conditions of this agreement, then you may not access the website/application or use any services. If these TERMS AND CONDITIONS are considered an offer, acceptance is expressly limited to these TERMS AND CONDITIONS. Any new features or tools which are added to the current store shall also be subject to the TERMS AND CONDITIONS. You can review the most current version of the TERMS AND CONDITIONS at any time on this page. We reserve the right to update, change or replace any part of these TERMS AND CONDITIONS by posting updates and/or changes to our website/application. It is your responsibility to check this page periodically for changes. Your continued use of or access to the website/application following the posting of any changes constitutes acceptance of those changes.
@@ -258,7 +258,7 @@ Company number:70238942
 
 #### Contact Us / Help Center
 
-https://www.oedro.com/help（2026-12-09 抓取）
+https://www.oedro.com/help（2026-12-10 抓取）
 
 Call Us
 +18886419128 (TEL. Free)
@@ -289,11 +289,11 @@ Saturday 8:00 AM-12:00 PM PST
 ### 质保期限
 
 - OEDRO products are covered by a 1-Year Warranty against manufacturing defects.（[1-Year Warranty](<https://www.oedro.com/article/1-year-warranty.html?aid=81>)）
-- OEDRO 商品页写 “1 Year”（288 个商品页）（[例：OEATRB-4001](<https://www.oedro.com/products/oedro-68-inch-two-stairs-running-boards-compatible-with-2019-2026-ram-1500-crew-cab-two-raised-drop-step-side-steps-bolt-on-heavy-duty-carbon-steel-black-nerf-bars-p-10152.html>)）
+- OEDRO 商品页写 “1 Year”（289 个商品页）（[例：OEATRB-4001](<https://www.oedro.com/products/oedro-68-inch-two-stairs-running-boards-compatible-with-2019-2026-ram-1500-crew-cab-two-raised-drop-step-side-steps-bolt-on-heavy-duty-carbon-steel-black-nerf-bars-p-10152.html>)）
 - OEDRO 商品页写 “2 Years”（126 个商品页）（[例：OEAUFM-2001](<https://www.oedro.com/products/oedro-floor-mats-fit-2023-2027-honda-hr-v-and-2025-2026-acura-adx-full-set-with-cargo-liner-and-seat-back-mats-custom-fit-tpe-all-weather-floor-liners-waterproof-car-mats-front-and-rear-interior-protection-p-10283.html>)）
 - OEDRO PRO 商品页写 “3 Years”（6 个商品页）（[例：PROATRB-0130](<https://www.oedro.com/products/oedro-pro-2-in-1-recovery-running-boards-compatible-with-2007-2018-chevy-silverado-1500-double-cab-heavy-duty-steel-side-steps-with-removable-nylon-traction-boards-off-road-nerf-bars-no-drill-installation-p-10257.html>)）
-- YITAMOTOR 商品页写 “1 Year”（414 个商品页）（[例：OE-YTLLHL-0141](<https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html>)）
-- YITAMOTOR 商品页写 “2 Years”（132 个商品页）（[例：OE-AUIDFM-1002](<https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html>)）
+- YITAMOTOR 商品页写 “1 Year”（397 个商品页）（[例：OE-YTLLHL-0136](<https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html>)）
+- YITAMOTOR 商品页写 “2 Years”（131 个商品页）（[例：OE-AUIDFM-1002](<https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html>)）
 
 ### 退货期限
 
@@ -371,23 +371,53 @@ Saturday 8:00 AM-12:00 PM PST
 - Mon - Fri: 8:00 AM-4:30 PM PST（[Contact Us / Help Center](<https://www.oedro.com/help>)）
 - Saturday 8:00 AM-12:00 PM PST（[Contact Us / Help Center](<https://www.oedro.com/help>)）
 
-## 和上一版（2026-12-08）比
+## 和上一版（2026-12-09）比
 
-新增 1，下架 4，换链接 0，改价 0，适配或质保改动 0，供货状态改动 0，其他资料改动 0，政策改动 0。
+新增 1，下架 19，换链接 0，改价 2，适配或质保改动 0，供货状态改动 2，其他资料改动 2，政策改动 0。
 
 ### 新增
 
-- OEDRO OEATRB-6037｜[OEDRO Three Raised Running Boards for 2018-2027 Jeep Wrangler JL JLU Unlimited 4 Door, 6" Heavy Duty Bolt-On Side Steps, 76mm Steel Nerf Bars, 550 lbs Anti-Slip Step Bars (Not for JK)](<https://www.oedro.com/products/oedro-three-raised-running-boards-for-2018-2027-jeep-wrangler-jl-jlu-unlimited-4-door-6-inch-heavy-duty-bolt-on-side-steps-76mm-steel-nerf-bars-550-lbs-anti-slip-step-bars-not-for-jk-p-10661.html>)｜399.99
+- OEDRO OEEPRB-0165｜[OEDRO Running Boards Compatible with 2005-2027 Nissan Frontier Crew Cab with Two Stair design, Carbon Steel Bolt-On Side Steps, Black Powder-Coated Nerf Bars](<https://www.oedro.com/products/oedro-2005-2027-nissan-frontier-crew-cab-running-boards-0165-p-5854.html>)｜329.99
 
 ### 下架
 
-- OEDRO OEIPFM-1254｜[Premium All Weather TPE Floor Mats & Carpet Liners for 2020-2025 Kia Telluride (Fits 2nd Row Bucket Seats, No Center Console)](<https://www.oedro.com/products/all-weather-tpe-floor-mats-liners-carpet-mat-for-2020-2025-kia-telluride-w-2nd-row-bucket-seats-no-center-console-p-5866.html>)｜商品页已跳到分类页
-- OEDRO EO1001W032｜[OEDRO Floor Mats Fit for 2016-2025 Chevy Malibu, All Weather Protection | Custom Fit All Weather Protection TPE Floor Liners Car Accessories](<https://www.oedro.com/products/chevrolet-malibu-2016-2018-floor-mats-full-set-3-mats-unique-black-tpe-all-weather-guard-liners-p-5367.html>)｜商品页已跳到分类页
-- OEDRO OEATRB-6015｜[OEDRO 6-Inch Two-Step Running Boards for 2018-2027 Jeep Wrangler JL JLU 4-Door, 3.5-Inch Drop Side Steps, 550 lbs Capacity Heavy-Duty Carbon Steel Nerf Bars, Non-Slip Bolt-On Rock Sliders, Black](<https://www.oedro.com/products/oedro-6-inch-two-step-running-boards-for-2018-2027-jeep-wrangler-jl-jlu-4-door-35-inch-drop-side-steps-550-lbs-capacity-heavy-duty-carbon-steel-nerf-bars-non-slip-bolt-on-rock-sliders-black-p-10611.html>)｜商品页已跳到分类页
-- OEDRO OEEPTC-6017｜[OEDRO Low-Profile Hard Tri-Fold 5.5 Feet Tonneau Cover Compatible with Toyota Tundra 2022-2026 (Excl. Trail) 5.5ft Bed with Deck Rail System, One-Handed Quick Release, Drainage Design](<https://www.oedro.com/products/oedro-low-profile-hard-tri-fold-55-feet-tonneau-cover-compatible-with-toyota-tundra-2022-2026-excl-trail-55ft-bed-with-deck-rail-system-one-handed-quick-release-drainage-design-p-9123.html>)｜原链接现在是另一个商品页
+- YITAMOTOR OE-YTFRPF-0233｜[YITAMOTOR 15 Cubic Feet ATV Lawn Mower Trailer, Tow Behind Dump Cart with Removable Sides,Capacity 750 lbs, Black](<https://www.oedro.com/products/yitamotor-15-cubic-feet-atv-lawn-mower-trailer-tow-behind-dump-cart-with-removable-sidescapacity-750-lbs-black-p-8401.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-YTFRPF-1001｜[YITAMOTOR 20x10-8 Lawn Mower Tires, Suitable for Lawnmowers, Motorcycles, Garden Tractors, Golf Carts, and Farm Equipment, 4Ply, Set of 2](<https://www.oedro.com/products/yitamotor-20x10-8-lawn-mower-tires-suitable-for-lawnmowers-motorcycles-garden-tractors-golf-carts-and-farm-equipment-4ply-set-of-2-p-8108.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-YTFRPF-1006｜[YITAMOTOR 23x8.5-12 Lawn Mower Tires, Suitable for Lawnmowers, Motorcycles, Garden Tractors, Golf Carts, and Farm Equipment, 4Ply, Set of 2](<https://www.oedro.com/products/yitamotor-23x85-12-lawn-mower-tires-suitable-for-lawnmowers-motorcycles-garden-tractors-golf-carts-and-farm-equipment-4ply-set-of-2-p-7393.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-HA0101W133_XS1F｜[YITAMOTOR Replacement Headlights Compatible with 2003-2006 Chevy Silverado & Avalanche, Chrome Housing, Driver & Passenger Side Pair](<https://www.oedro.com/products/yitamotor-chevy-silverado-led-head-lamp-1008-p-6061.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-YTFRPF-0243｜[YITAMOTOR Single Folding Security Gate, 50" H x 75" W Door Gate | Flexible Expanding Security Gate, Steel Safety Gates, 360° Rolling Barricade Gate, Scissor Gate w/ Padlock, Aluminum Alloy](<https://www.oedro.com/products/yitamotor-double-folding-security-gate-61-inch-h-x-130-inch-w-door-gateflexible-expanding-security-gate-steel-safety-gates-360-rolling-barricade-gate-scissor-gate-with-padlock-aluminum-alloy-meshblack-p-8107.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-YTLLHL-2146｜[YITAMOTOR OE Style Chrome Housing Smoke Lens Headlight Assembly Pair for 2004-2008 Ford F-150](<https://www.oedro.com/products/yitamotor-ford-f-led-head-lamp-2146-p-6080.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-YTLLHL-2033｜[YITAMOTOR Projector Headlight Assembly Pair for 2005-2007 Ford F-250 F-350 F-450 F-550 Super Duty & 2005 Excursion](<https://www.oedro.com/products/yitamotor-ford-f250-oe-head-lamps-2033-p-6932.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-YTLLHL-1172｜[YITAMOTOR LED DRL Headlights Assembly Compatible with 1999-2004 Ford Mustang Headlamp Replacement Pair with Daytime Running Light Black Housing Clear Reflector](<https://www.oedro.com/products/yitamotor-ford-mustang-led-head-lamp-1172-p-6093.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-YTLLHL-0141｜[YITAMOTOR LED DRL Headlight Assembly kit Compatible with 2014-2016 Nissan Rogue Headlamp Replacement Clear Lens Black Housing Amber Reflector](<https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-ES0101W030_x1k｜[YITAMOTOR Floor Mats Compatible with 2016-2022 Honda Pilot, Custom Fit Floor Liners for Honda Pilot Accessories, 1st & 2nd Row All Weather Protection](<https://www.oedro.com/products/yitamotor-honda-pilot-black-floor-mats-1084-p-6017.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-CETCTC-3001-YITA｜[YITAMOTOR Soft Quad-fold Tonneau Cover Fits for 2009-2024 Dodge Ram 1500 (Inclu. Classic & New), 2010-2026 Dodge Ram 2500 3500 6.4ft Bed Without Rambox](<https://www.oedro.com/products/yitamotor-ram-1500-bed-tonneau-cover-3001-p-6276.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-YTEPTW-0173｜[YITAMOTOR Right Passenger Side Mirror Towing Mirror Compatible with 2003-2019 Chevy Express GMC Savana 1500 2500 3500 Manual Folding Manual Adjustment Door Mirror Tow Mirror Black](<https://www.oedro.com/products/yitamotor-right-passenger-side-mirror-towing-mirror-compatible-with-2003-2019-chevy-express-gmc-savana-1500-2500-3500-manual-folding-manual-adjustment-door-mirror-tow-mirror-black-p-7845.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-FRSSPF-0099-YITA｜[YITAMOTOR 3/8" thick Mount Plate with 2" Removable Trailer Hitch Receiver](<https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0099-p-6817.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-YTEPTW-0216｜[YITAMOTOR Towing Mirrors Compatible with 2014-2018 Silverado Sierra 1500, 2015-2019 Silverado Sierra 2500 HD 3500 HD, Power Heated Manually Folding Switchback LED Turn Signal Light (Black Inside)](<https://www.oedro.com/products/yitamotor-towing-mirrors-compatible-with-2014-2018-silverado-sierra-1500-2015-2019-silverado-sierra-2500-hd-3500-hd-power-heated-manually-folding-switchback-led-turn-signal-light-black-inside-p-7859.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-YTLLHL-2204｜[YITAMOTOR Projector Replacement Headlights Compatible with 2007-2009 Toyota Camry, Chrome Housing Smoke Lens, Driver & Passenger Side, Excl. Hybrid Models](<https://www.oedro.com/products/yitamotor-toyota-camry-led-head-lamps-2204-p-6509.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-HA01-G002_XS1S｜[YITAMOTOR Chrome Housing Headlight Assembly Pair for 2005-2006 Toyota Tundra & 2005-2007 Sequoia](<https://www.oedro.com/products/yitamotor-toyota-tundra-led-head-lamp-1012-p-6168.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-HA01-G003-yita｜[YITAMOTOR Headlight & Corner Light Set for 2005-2006 Toyota Tundra & 2005-2007 Sequoia](<https://www.oedro.com/products/yitamotor-toyota-tundra-led-head-lamp-1013-p-6062.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-FRSSPF-0122-YITA｜[YITAMOTOR Manual Quick Implement Lift 1-Point Lift System for ATV/UTV With 2-inch Receiver](<https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0122-p-6813.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-FRSSPF-0076-YITA｜[YITAMOTOR Adjustable Skid Steer Adapter Quick Tach Attachment Conversion Attach Plate Universal Adapter Compatible for Bobcat Kubota](<https://www.oedro.com/products/yitamotor-universal-quick-attach-mount-plate-0076-p-6786.html>)｜商品页已跳到分类页
+
+### 改价
+
+- OEDRO OEORL-2001｜[4 Inch Square Reflector-and-lens LED Off Road Lights Pods for Trucks, 2 Pack, High/Low Beam Auxiliary Work Lights | OEDRO](<https://www.oedro.com/products/4-inch-off-road-light-pair-oedro-p-10552.html>)｜151.99 → 159.99
+- OEDRO OEORL-2002｜[5 Inch Amber/White Reflector-and-lens LED Off Road Lights Pods for Trucks, 2 Pack, High/Low Beam Auxiliary Work Lights | OEDRO](<https://www.oedro.com/products/5-inch-amberwhite-off-road-driving-light-led-pods-pair-oedro-p-10554.html>)｜161.49 → 169.99
+
+### 供货状态改动
+
+- OEDRO OEORL-2001｜[4 Inch Square Reflector-and-lens LED Off Road Lights Pods for Trucks, 2 Pack, High/Low Beam Auxiliary Work Lights | OEDRO](<https://www.oedro.com/products/4-inch-off-road-light-pair-oedro-p-10552.html>)｜预售 → 现货
+- OEDRO OEORL-2002｜[5 Inch Amber/White Reflector-and-lens LED Off Road Lights Pods for Trucks, 2 Pack, High/Low Beam Auxiliary Work Lights | OEDRO](<https://www.oedro.com/products/5-inch-amberwhite-off-road-driving-light-led-pods-pair-oedro-p-10554.html>)｜预售 → 现货
+
+### 其他资料改动
+
+- OEDRO OETESS-0035｜[OEDRO 6" Running Boards for 2007-2018 Jeep Wrangler JK Unlimited 4 Door, Black Powder Coated Bolt-On Side Steps, Leaf-Shape Anti-Slip Step Bars, Off-Road Nerf Bars (Not for JL)](<https://www.oedro.com/products/oedror-all-steel-build-running-boards-for-2007-2018-jeep-wrangler-jk-4-door-bolt-on-side-steps-with-leaf-shaped-design-black-powder-coated-nerf-bar-p-5524.html>)｜名称、说明、包装与说明书有改动
+- YITAMOTOR OE-YTEPRB-6012｜[YITAMOTOR Running Boards Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2007-2019 2500HD 3500HD, Two Raised Steps, Bed Access Side Steps Steel Nerf Bars ,Not fit for Diesel Models Equipped with DEF Tank](<https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2007-2018-chevy-silveradogmc-sierra-1500-crew-cab-2007-2019-2500hd-3500hd-two-raised-steps-bed-access-side-steps-steel-nerf-bars-p-8713.html>)｜名称有改动
 
 
-## OEDRO 商品（430）
+## OEDRO 商品（431）
 
 ### OEDRO · 脚踏板
 
@@ -434,15 +464,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 规格：Brand=OEDRO；Color=Black; Red；Condition=New；Fitment type=Direct replacement；Material=Steel；Warranty=1 Year
 - 商品页质保：1 Year
 - 说明书：[OETESS-0050.pdf](<https://img.yitashop.com/product_pdf/SKU5532.pdf>)
-
-#### OETESS-0035｜6" Running Boards for 2007-2018 Jeep Wrangler JK 4 Door, Bolt-on Black Powder Coated Side Steps
-
-- 链接：https://www.oedro.com/products/oedror-all-steel-build-running-boards-for-2007-2018-jeep-wrangler-jk-4-door-bolt-on-side-steps-with-leaf-shaped-design-black-powder-coated-nerf-bar-p-5524.html
-- 售价：299.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
-- 适配：Compatible with 2007-2018 Jeep Wrangler JK 4 Door.
-- 规格：Brand=OEDRO；Color=Black；Condition=New；Fitment type=Custom；Installation=Bolt-on；Item dimensions=71 x 6 x 6 inches；Item weight=63.9 pounds；Material=Carbon steel；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[OETESS-0035.pdf](<https://img.yitashop.com/product_pdf/SKU5524.pdf>)
 
 #### OEEPRB-0137｜6" Running Boards Side Steps for 2019-2026 Dodge RAM 1500 New Body Crew Cab
 
@@ -715,6 +736,15 @@ Saturday 8:00 AM-12:00 PM PST
 - 商品页质保：1 Year
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vglcsachfi/SKU5788_Installation_Guide_1.pdf>)
 
+#### OETESS-0035｜OEDRO 6" Running Boards for 2007-2018 Jeep Wrangler JK Unlimited 4 Door, Black Powder Coated Bolt-On Side Steps, Leaf-Shape Anti-Slip Step Bars, Off-Road Nerf Bars (Not for JL)
+
+- 链接：https://www.oedro.com/products/oedror-all-steel-build-running-boards-for-2007-2018-jeep-wrangler-jk-4-door-bolt-on-side-steps-with-leaf-shaped-design-black-powder-coated-nerf-bar-p-5524.html
+- 售价：299.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
+- 适配：Compatible with 2007-2018 Jeep Wrangler JK 4 Door.
+- 规格：Brand=OEDRO；Color=Black；Condition=New；Fitment type=Custom；Installation=Bolt-on；Item dimensions=71 x 6 x 6 inches；Item weight=63.9 pounds；Material=Carbon steel；Warranty=1 Year
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wzncskbaue/SKU5524_Installation_Guide_1.pdf>)
+
 #### YR0501W015｜OEDRO 6" Running Boards Replacement for 2007-2021 Toyota Tundra Double Cab(2 Half-Size Rear Doors), Textured Black Side Step Nerf Bars
 
 - 链接：https://www.oedro.com/products/oedro-running-boards-replacement-for-2007-2020-toyota-tundra-double-cab-textured-black-side-step-6-inch-nerf-bars-p-5480.html
@@ -925,6 +955,15 @@ Saturday 8:00 AM-12:00 PM PST
 - 适配：Compatible with 1999-2016 Ford F-250 F-350 Super Duty Super cab/Extended Cab
 - 规格：Automotive Fit Type=Vehicle Specific Fit；Brand=OEDRO；Color=Black；Condition=New；Installation=Bolt-on；Material=Carbon Steel；Placement=Driver side & passenger side；Warranty=1 Year
 - 商品页质保：1 Year
+
+#### OEEPRB-0165｜OEDRO Running Boards Compatible with 2005-2027 Nissan Frontier Crew Cab with Two Stair design, Carbon Steel Bolt-On Side Steps, Black Powder-Coated Nerf Bars
+
+- 链接：https://www.oedro.com/products/oedro-2005-2027-nissan-frontier-crew-cab-running-boards-0165-p-5854.html
+- 售价：329.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
+- 适配：Compatible with 2005-2027 Nissan frontier crew Cab.
+- 规格：Brand=OEDRO；Color=Black；Item weight=67.02 pounds；Material=Carbon steel；Vehicle service type=Truck
+- 商品页质保：1-Year Warranty
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5854.pdf>)
 
 #### OEEPRB-6002｜OEDRO Running Boards Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2007-2019 2500HD 3500HD, Two Stairs Square Side Steps Rails, Black Steel Nerf Bars (Incl. 2019 1500 LD)
 
@@ -2606,14 +2645,14 @@ Saturday 8:00 AM-12:00 PM PST
 #### OEORL-2001｜4 Inch Square Reflector-and-lens LED Off Road Lights Pods for Trucks, 2 Pack, High/Low Beam Auxiliary Work Lights | OEDRO
 
 - 链接：https://www.oedro.com/products/4-inch-off-road-light-pair-oedro-p-10552.html
-- 售价：151.99 USD（标示原价 159.99）；Pre-Order. Estimated Time of Delivery: Dec 15
+- 售价：159.99 USD（标示原价 159.99）；In Stock. Delivery in 3–5 Days
 - 规格：Brand=OEDRO；Color Temperature=Low Beam 6000K + High Beam 6000K；Dimensions=9.8CM*8.1CM*7CM；Lumens=12012.052lm；Operating Temperature=-40℃ to 105℃；Optical Structure=Single Cup + Direct Light；Power=Low Beam 45W ± 2W, High Beam 80W ± 5W；Shape Size=4 Inch；Theoretical Lifespan=25000H；Voltage=9-36V；Waterproof Rating=IP68
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vqmdpltglc/SKU10552_Installation_Guide_1.pdf>)
 
 #### OEORL-2002｜5 Inch Amber/White Reflector-and-lens LED Off Road Lights Pods for Trucks, 2 Pack, High/Low Beam Auxiliary Work Lights | OEDRO
 
 - 链接：https://www.oedro.com/products/5-inch-amberwhite-off-road-driving-light-led-pods-pair-oedro-p-10554.html
-- 售价：161.49 USD（标示原价 169.99）；Pre-Order. Estimated Time of Delivery: Dec 15
+- 售价：169.99 USD（标示原价 169.99）；In Stock. Delivery in 3–5 Days
 - 规格：Brand=OEDRO；Color Temperature=Low beam 6000K + High beam 3200K；Dimensions=12.3CM*7.2CM*8CM；Lumens=14584.568lm；Operating Temperature=-40℃ to 105℃；Optical Structure=Dual Cup + Dual Direct；Power=Low beam 55W ± 2W, High beam 86W ± 2W；Shape Size=5 Inch；Theoretical Lifespan=25000H；Voltage=9-36V；Waterproof Rating=IP68
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qajdfbeavk/SKU10554_Installation_Guide_1.pdf>)
 
@@ -4233,7 +4272,7 @@ Saturday 8:00 AM-12:00 PM PST
 - 商品页质保：3 Years
 
 
-## YITAMOTOR 商品（664）
+## YITAMOTOR 商品（645）
 
 ### YITAMOTOR · 前大灯总成
 
@@ -4331,15 +4370,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 商品页质保：1 Year
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wmhxrqmnuk/SKU6049_Installation_Guide_1.pdf>)
 
-#### OE-HA01-G002_XS1S｜YITAMOTOR Chrome Housing Headlight Assembly Pair for 2005-2006 Toyota Tundra & 2005-2007 Sequoia
-
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-led-head-lamp-1012-p-6168.html
-- 售价：149.99 USD（标示原价 209.99）；In Stock. Delivery in 3–5 Days
-- 适配：2005-2006 Toyota Tundra Double / Crew Cab (Not suitable for Regular Cab and Assess Cab) 2005-2007 Toyota Sequoia Limited Sport Utility 4-Door 2005-2007 Toyota Sequoia SR5 Sport Utility 4-Door Will Not Fit Toyota Tundra Regular ( Standard ) Models With 2 Full-Size Front Doors Only Will Not Fit Toyota Tundra Access ( Extended ) Cab Models With 2 Full-Size Front Doors & Half Size Backward Doors Professional installation would be highly recommended
-- 规格：Brand=YITAMOTOR；Bulb type=Halogen；High/low beam bulb type=H4 (Bulb NOT Included)；Housing color=Chrome；Lens Color=Clear；Material=Oem grade plastic housing; Polycarbonate lens；Part number=6221-0126L, 6221-0126R, 6221-0060L, 6221-0060R；Parts link=TO2502158, TO2502158C, TO2503158, TO2503158C；Reflector=Amber；Turn signal light bulb type=3157A (Bulb NOT Included)；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xuwfrcicht/SKU6168_Installation_Guide_1.pdf>)
-
 #### OE-AULIAL-0024｜YITAMOTOR DRL Projector Replacement Headlights Compatible with 2009-2014 Ford F-150, For Factory Halogen Models Only, H7 Dual-Beam Projector, LED Sequential Turn Signals, H7 & 3157NA Bulbs and Harness Included
 
 - 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html
@@ -4355,15 +4385,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 适配：2009-2014 Ford F150(ONLY Fit for stock Halogen Headlight Models) Professional installation would be highly recommended
 - 规格：Auto part position=Front Outside；Brand=YITAMOTOR；Bulb type=‎LED；Exterior=Textured (paintable)；High beam bulb type=H7(Bulbs are included )；Housing color=Chrome；Item weight=14.1 Pounds；Lens Color=Clear；Light Source Type=Halogen；Low beam bulb type=H7(Bulbs are included )；Material=Oem grade plastic housing; Polycarbonate lens；Package Dimensions=20.27 x 20.47 x 16.33 inches；Reflector=Amber；Special Feature=Waterproof；Warranty=1 Year；Working voltage=Dc 12v
 - 商品页质保：1 Year
-
-#### OE-HA01-G003-yita｜YITAMOTOR Headlight & Corner Light Set for 2005-2006 Toyota Tundra & 2005-2007 Sequoia
-
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-led-head-lamp-1013-p-6062.html
-- 售价：169.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：2005 2006 Toyota Tundra Double/Crew Cab(Not suitable for Regular Cab and Extended Cab) 2005 2006 2007 Toyota Sequoia Limited Sport Utility 4-Door 2005 2006 2007 Toyota Sequoia SR5 Sport Utility 4-Door Professional installation would be highly recommended
-- 规格：Brand=YITAMOTOR；High beam bulb type=9004 (bulb NOT included)；Hollander=114-59487L, 114-59486R, 114-59449L, 114-59449L, 114-59448R , 114-59448R；Housing color=Black；Lens Color=Clear；Low beam bulb type=9004 (bulb NOT included)；Material=Abs plastic housing; Polycarbonate lens；Oem part number=81150-0C040, 81110-0C040, 81150-0C031, 81150-0C031, 81110-0C031, 81110-0C031；Part number=6221-0126L , 6221-0126R, 6221-0060L, 6221-0060L-CAPA ,6221-0060R, 6221-0060R-CAPA；Reflector=Amber；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xnlyvaxtvx/SKU6062_Installation_Guide_1.pdf>)
 
 #### OE-HA01001W01+HA-203-xS1y｜YITAMOTOR Headlight Assembly & Taillights Combo Set For 99-02 Chevy Silverado 1500 2500/01-02 Chevy Silverado 1500HD 2500HD 3500 Not suitable for Barn Door, Stepside models
 
@@ -4435,23 +4456,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 适配：2002-2005 Dodge Ram 1500 2003-2005 Dodge Ram 2500 3500 Professional installation would be highly recommended
 - 规格：Auto part position=Front Outside；Brand=YITAMOTOR；Bulb type=Halogen；Exterior=Textured (paintable)；High beam bulb type=HB5 (Bulb Not Included)；Housing color=Chrome；Item weight=9.92 Pounds；Lens Color=Clear；Light Source Type=LED；Low beam bulb type=HB5 (Bulb Not Included)；Material=Oem grade plastic housing; Polycarbonate lens；Oem part number=55077121AC, 55077121AE, 55077121AF；Package Dimensions=21.65 x 18.11 x 10.82 inches；Reflector=Amber；Special Feature=Waterproof；Warranty=1 Year；Working voltage=Dc 12v
 - 商品页质保：1 Year
-
-#### OE-YTLLHL-0141｜YITAMOTOR LED DRL Headlight Assembly kit Compatible with 2014-2016 Nissan Rogue Headlamp Replacement Clear Lens Black Housing Amber Reflector
-
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html
-- 售价：189.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：2014-2016 Nissan Rogue, Not Compatible with 2014-2015 Select Compatible w/ stock Halogen Headlight Models Only, Not Compatible with stock LED Headlight Models Professional installation would be highly recommended
-- 规格：Auto part position=Front Outside；Brand=YITAMOTOR；Bulb type=Halogen；Exterior=Textured (paintable)；High beam bulb type=HB9(Bulbs not Included)；Housing color=Black；Item weight=13.22 Pounds；Lens Color=Clear；Light Source Type=Halogen；Low beam bulb type=H11 (Bulbs Not Included)；Material=Oem grade plastic housing; Polycarbonate lens；Oem part number=NI2502226 , 260604BA0A,260104BA0A, NI2503226；Package Dimensions=25 x 23.22 x 12.59 inches；Reflector=Amber；Special Feature=Waterproof；Warranty=1 Year；Working voltage=Dc 12v
-- 商品页质保：1 Year
-
-#### OE-YTLLHL-1172｜YITAMOTOR LED DRL Headlights Assembly Compatible with 1999-2004 Ford Mustang Headlamp Replacement Pair with Daytime Running Light Black Housing Clear Reflector
-
-- 链接：https://www.oedro.com/products/yitamotor-ford-mustang-led-head-lamp-1172-p-6093.html
-- 售价：199.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：1999-2004 Ford Mustang Professional installation would be highly recommended
-- 规格：Brand=YITAMOTOR；Certifications=Dot, sae；High beam bulb type=9007(Bulb Not Included)；Housing color=Black；Lens Color=Clear；Low beam bulb type=9007(Bulb Not Included)；Material=Abs plastic housing; Polycarbonate lens；Reflector=Clear；Turn signal bulb type=3157a(bulb not included)；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bsctaocqps/SKU6093_Installation_Guide_1.pdf>)
 
 #### OE-AULIAL-0039｜YITAMOTOR LED DRL Headlights with Sequential Turn Signal for 2005-2006 Toyota Tundra Double/Crew Cab & 2005-2007 Sequoia - Black Housing, Waterproof, No Bulbs
 
@@ -4719,14 +4723,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 规格：Brand=YITAMOTOR；Bulb type=Halogen；High/low beam bulb type=9007/HB5 Bulbs(Bulbs Not Included)；Housing color=Black；Lens Color=Smoke；Material=Oem grade plastic housing; Polycarbonate lens；Oem part number=55077121ae, 55077120ae；Reflector=Amber；Warranty=1 Year
 - 商品页质保：1 Year
 
-#### OE-YTLLHL-2146｜YITAMOTOR OE Style Chrome Housing Smoke Lens Headlight Assembly Pair for 2004-2008 Ford F-150
-
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-led-head-lamp-2146-p-6080.html
-- 售价：99.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
-- 适配：2004-2008 Ford F150 Pickup NOT Compatible with 2004 F150 Heritage NOT Compatible with Flareside Beds Models Professional installation would be highly recommended
-- 规格：Brand=YITAMOTOR；Bulb type=Halogen；High/low beam bulb type=H13/9008 (bulb not included)；Housing color=Chrome；Lens Color=Smoke；Material=Abs plastic housing; Polycarbonate lens；Oem part number=7l3z 13008 ga, 7l3z 13008 fa；Other part number=3221-2005l; 3221-2005r；Parts link=Fo2502201; Fo2503201；Reflector=Clear；Turn signal light=3457/W5W；Warranty=1 Year
-- 商品页质保：1 Year
-
 #### OE-YTLLHL-1103｜YITAMOTOR Projector 2013-2015 Nissan Altima 4-Door Sedan(Not for Coupe) Headlight Assembly
 
 - 链接：https://www.oedro.com/products/yitamotor-nissan-altima-head-lamps-assembly-1103-p-6573.html
@@ -4734,15 +4730,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 适配：2013-2015 Nissan Altima\[4-Door Sedan\] \[Not Compatible on 2-door Coupe Models\] \[Not Compatible on Models w/ Factory HID Xenon Headlights\] Professional installation would be highly recommended
 - 规格：Brand=YITAMOTOR；Bulb type=Halogen；High beam bulb type=H9(Bulbs not Included)；Housing color=Black；Lens Color=Clear；Low beam bulb type=H11(Bulbs Not Included)；Material=Abs plastic housing; Polycarbonate lens；Oem part number=260603TA0A, 260103TA0A, NI2502208, NI2503208；Reflector=Amber；Turn signal bulbs type=3157A(Bulbs not Included)；Warranty=1 Year
 - 商品页质保：1 Year
-
-#### OE-YTLLHL-2033｜YITAMOTOR Projector Headlight Assembly Pair for 2005-2007 Ford F-250 F-350 F-450 F-550 Super Duty & 2005 Excursion
-
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-oe-head-lamps-2033-p-6932.html
-- 售价：169.99 USD（标示原价 299.99）；In Stock. Delivery in 3–5 Days
-- 适配：2005-2007 Ford F-250 Super Duty models only 2005-2007 Ford F-350 Super Duty models only 2005-2007 Ford F-450 Super Duty models only 2005-2007 Ford F-550 Super Duty models only Do not fit with the Sealed Beam Headlight model 2005 Ford Excursion US models only Professional installation would be highly recommended
-- 规格：Brand=YITAMOTOR；Certifications=Dot, sae；High beam bulb type=H13 (bulb not included)；Housing color=Black；Lens Color=Smoke；Low beam bulb type=H13 (bulb not included)；Material=Abs plastic housing; Polycarbonate lens；Oem parts number=6c3z13008bb, 6c3z13008ab；Reflector=Amber；Turn signal light bulb type=3157(bulb not included)；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/zokhrtxkgn/SKU6932_Installation_Guide_1.pdf>)
 
 #### OE-AULIAL-0037｜YITAMOTOR Projector Headlights with LED DRL for 2005-2011 Toyota Tacoma - Dual-Beam Lens, Black Housing, Amber Reflector, Clear PC Lens, Waterproof, Bulbs & Harness Included
 
@@ -4864,14 +4851,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 规格：Auto part position=Front Outside；Brand=YITAMOTOR；Bulb type=‎LED；Exterior=Textured (paintable)；High beam bulb type=H7 (Bulb not included)；Housing color=Chrome；Item weight=12.56 pounds；Lens Color=Clear；Light Source Type=Halogen；Low beam bulb type=H7 (Bulb not included)；Material=Oem grade plastic housing; Polycarbonate lens；Oem part number=8111004180, 8111004181, 8115004180, 8115004181；Package Dimensions=21.26 x 21.06 x 14.76 inches；Reflector=Amber；Special Feature=Waterproof；Warranty=1 Year；Working voltage=Dc 12v
 - 商品页质保：1 Year
 
-#### OE-YTLLHL-2204｜YITAMOTOR Projector Replacement Headlights Compatible with 2007-2009 Toyota Camry, Chrome Housing Smoke Lens, Driver & Passenger Side, Excl. Hybrid Models
-
-- 链接：https://www.oedro.com/products/yitamotor-toyota-camry-led-head-lamps-2204-p-6509.html
-- 售价：149.99 USD（标示原价 299.99）；In Stock. Delivery in 3–5 Days
-- 适配：2007-2009 Toyota Camry Does Not Fit Hybrid Models Only fits US Version Professional installation would be highly recommended
-- 规格：Brand=YITAMOTOR；Bulb type=Halogen；Front Sidemarker Light=2825；Front turn signal light=3157-SCK, 3457NAK(Bulbs Not Included)；High beam bulb type=9005(Bulbs Not Included)；Hollander=TO25181052518105, TO2519105；Housing color=Chrome；Lens Color=Smoke；Low beam bulb type=H11-55W(Bulbs Not Included)；Material=Abs plastic housing; Polycarbonate lens；Oem part number=8117006202, 8113006201；Part number=6221-0057L, 6221-0057R；Parts link=114-50310BL, 114-50309BR；Reflector=Amber；Warranty=1 Year
-- 商品页质保：1 Year
-
 #### OE-AULIAL-0023｜YITAMOTOR Projector Replacement Headlights Compatible with 2009-2014 Ford F-150, Amber Reflector, LED Daytime Running Lights, H7 Dual-Beam Projector, For Factory Halogen Models Only, H7 & 3157NA Bulbs and Harness Included
 
 - 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html
@@ -4950,15 +4929,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 规格：Brand=YITAMOTOR；High beam bulb type=HB5 (Bulb Not Included)；Housing color=Chrome；Interchange part number=FO2503173, FO2502173；Lens Color=Clear；Low beam bulb type=HB5 (Bulb Not Included)；Material=Abs plastic housing; Polycarbonate lens；Oem part number=3L5Z13008CA, F87Z13008FB, 3L5Z13008BA, F87Z13008EB；Other part number=6L5Z13008BA, 6L5Z13008AA；Reflector=Amber；Warranty=1 Year
 - 商品页质保：1 Year
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qvowdnxypk/SKU6415_Installation_Guide_1.pdf>)
-
-#### OE-HA0101W133_XS1F｜YITAMOTOR Replacement Headlights Compatible with 2003-2006 Chevy Silverado & Avalanche, Chrome Housing, Driver & Passenger Side Pair
-
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-led-head-lamp-1008-p-6061.html
-- 售价：99.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
-- 适配：2003-2006 Chevy Silverado 1500/2500/3500/1500 HD/2500 HD Pickup 2007 Chevy Silverado 1500/1500 HD/2500 HD/3500 Classic Body Pickup Only 2003-2006 Chevy Avalanche 1500/2500 Pickup (Without Body Cladding) Professional installation would be highly recommended
-- 规格：Brand=YITAMOTOR；Bulb type=Halogen；High beam bulb type=9005 (Bulb Not Included)；Housing color=Chrome；Interchange part number=10396913, 15199557, 2503224, 2502224, 2521185, 2520185；Lens Color=Clear；Low beam bulb type=9006 (bulb not included)；Manufacturer part number=A02HA01063, A02HA01064；Material=Abs plastic housing; Polycarbonate lens；Oem part number=GM2502257, GM2503257；Reflector=Amber；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/gfmftgrmlf/SKU6061_Installation_Guide_1.pdf>)
 
 #### OE-HA-107_XS1FA｜YITAMOTOR Replacement Headlights Compatible with 2003-2006 Chevy Silverado & Avalanche, Headlamp Assembly, Driver & Passenger Side Pair
 
@@ -5814,7 +5784,7 @@ Saturday 8:00 AM-12:00 PM PST
 - 商品页质保：1 Year
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/yerhtpgjiq/SKU5916_Installation_Guide_1.pdf>)
 
-#### OE-YTEPRB-6012｜YITAMOTOR Running Boards Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2007-2019 2500HD 3500HD, Two Raised Steps, Bed Access Side Steps Steel Nerf Bars
+#### OE-YTEPRB-6012｜YITAMOTOR Running Boards Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2007-2019 2500HD 3500HD, Two Raised Steps, Bed Access Side Steps Steel Nerf Bars ,Not fit for Diesel Models Equipped with DEF Tank
 
 - 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2007-2018-chevy-silveradogmc-sierra-1500-crew-cab-2007-2019-2500hd-3500hd-two-raised-steps-bed-access-side-steps-steel-nerf-bars-p-8713.html
 - 售价：309.99 USD（标示原价 699.99）；In Stock. Delivery in 3–5 Days
@@ -6461,608 +6431,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 商品页质保：1 Year
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/usrejjdcro/SKU7053_Installation_Guide_1.pdf>)
 
-### YITAMOTOR · 农机与通用工具
-
-#### OE-FRSSPF-0137-YITA｜YITAMOTOR 10 Cubic Feet Dump Cart Steel Dump Trailer
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0137-p-6835.html
-- 售价：230.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 规格：Brand=YITAMOTOR；Capacity=500 lbs / 10 Cu. Ft.；Color=Black；Hopper Height=26.8 inches；Hopper Length=40.5 inches；Hopper Width=30.7 inches；Material=Steel；Warranty=1 Year；Weight=90.6 lbs
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/iicnabnrwy/SKU6835_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0233｜YITAMOTOR 15 Cubic Feet ATV Lawn Mower Trailer, Tow Behind Dump Cart with Removable Sides,Capacity 750 lbs, Black
-
-- 链接：https://www.oedro.com/products/yitamotor-15-cubic-feet-atv-lawn-mower-trailer-tow-behind-dump-cart-with-removable-sidescapacity-750-lbs-black-p-8401.html
-- 售价：269.99 USD（标示原价 699.99）；In Stock. Delivery in 3–5 Days
-- 规格：Brand=YITAMOTOR；Capacity=750 Pounds；Color=Black；Material=Alloy steel；Package dimension=78"D x 42"W x 30"H；Style=Garden；Warranty=1 Year；Weight=101.4 lbs
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/oqgmywozay/SKU_Installation_Guide_1.pdf>)
-
-#### OE-AGAPPA-0006｜YITAMOTOR 15x6.00-6 Flat Free Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits John Deere, Lawn Tractors, More Riding Mowers | 3" Offset Hub, 3/4" Bearings (2 Pack)
-
-- 链接：https://www.oedro.com/products/yitamotor-15x600-6-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-john-deere-lawn-tractors-more-riding-mowers-3-inch-offset-hub-34-inch-bearings-2-pack-p-9611.html
-- 售价：99.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=19.26 Pounds；Load capacity=570 Pounds；Rim width=4.5 Inches；Section width=6 Inches；Size=15x6.00-6；Tread depth=4 Millimeters；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-AGAPPA-0005｜YITAMOTOR 15x6.00-6 Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits John Deere, Lawn Tractors, More Riding Mowers | 3" Centered Hub, 3/4" Bearings (2 Pack)
-
-- 链接：https://www.oedro.com/products/yitamotor-15x600-6-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-john-deere-lawn-tractors-more-riding-mowers-3-inch-centered-hub-34-inch-bearings-2-pack-p-9610.html
-- 售价：89.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=18.51 Pounds；Load capacity=570 Pounds；Rim width=4.5 Inches；Section width=6 Inches；Size=15x6.00-6；Tread depth=4 Millimeters；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-AGAPPA-0003｜YITAMOTOR 15x6.00-6 Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits John Deere, Lawn Tractors, More Riding Mowers | 3" Centered Hub, 3/4" Bearings, 570LBS (Set of 2)
-
-- 链接：https://www.oedro.com/products/yitamotor-15x600-6-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-john-deere-lawn-tractors-more-riding-mowers-3-inch-centered-hub-34-inch-bearings-570lbs-set-of-2-p-9608.html
-- 售价：79.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=18 pounds；Load capacity=570 Pounds；Rim width=4.5 Inches；Section width=6 Inches；Size=15x6.00-6；Tread depth=4 Millimeters；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-AGAPPA-0010｜YITAMOTOR 16x6.50-8 Flat Free Lawn Mower Tires & Wheel Assemblies, 4 Ply Tubeless Front Tires Replacement Fits Lawn Tractors, More Riding Mowers | 3" Offset Hub, 3/4" Bushings, 620LBS (2 Pack)
-
-- 链接：https://www.oedro.com/products/yitamotor-16x650-8-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-3-inch-offset-hub-34-inch-bushings-620lbs-2-pack-p-9614.html
-- 售价：109.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=28 Pounds；Load capacity=620 Pounds；Rim width=8 Inches；Section width=6.5 Inches；Size=16x6.50-8；Tread depth=‎6 Millimeters；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-AGAPPA-0008｜YITAMOTOR 16x6.50-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits Lawn Tractors, More Riding Mowers & Garden Vehicle | 3" Offset Hub, 3/4" Bushings, 620LBS (2 Pack)
-
-- 链接：https://www.oedro.com/products/yitamotor-16x650-8-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-3-inch-offset-hub-34-inch-bushings-620lbs-2-pack-p-9628.html
-- 售价：99.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=23.7 Pounds；Load capacity=620 Pounds；Rim width=8 Inches；Section width=6.5 Inches；Size=16x6.50-8；Tread depth=‎6 Millimeters；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-AGAPPA-0007｜YITAMOTOR 16x6.50-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits Lawn Tractors, More Riding Mowers & Garden Vehicle | 4" Centered Hub, 0.984" Bushings,620LBS(2 Pack)
-
-- 链接：https://www.oedro.com/products/yitamotor-16x650-8-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-3-inch-centered-hub-34-inch-bushings620lbs2-pack-p-9627.html
-- 售价：99.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=23.7 Pounds；Load capacity=620 Pounds；Rim width=8 Inches；Section width=6.5 Inches；Size=16x6.50-8；Tread depth=‎6 Millimeters；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-AGAPPA-0009｜YITAMOTOR 16x6.50-8 Lawn Mower Tires & Wheels Assemblies, 4-Ply Tubeless Pneumatic Tires, 4" Centered Hub, 0.98" Bearing Bore, 620 lb Load Capacity
-
-- 链接：https://www.oedro.com/products/yitamotor-16x650-8-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-3-inch-centered-hub-34-inch-bushings-620lbs-2-pack-p-9613.html
-- 售价：109.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=28 Pounds；Load capacity=620 Pounds；Rim width=8 Inches；Section width=6.5 Inches；Size=16x6.50-8；Tread depth=‎6 Millimeters；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-FRSSPF-0039-YITA｜YITAMOTOR 2'' Forklift Trailer Hitch Receiver for Dual Pallet Forks, 6500lbs Towing Capacity Forklift Tow Hitch Attachment Adapter for 2'' Class III & IV Inserts
-
-- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0039-p-6774.html
-- 售价：129.99 USD（标示原价 299.99）；In Stock. Delivery in 3–5 Days
-- 适配：Widely used in heavy-duty work of industrial, agriculture, and construction business. it can be used for various occasions, such as a boat, RV, trailer, camping accessories, etc. For your safety, professional installation recommended.
-- 规格：Brand=YITAMOTOR；Capacity=6500 LBS；Finish type=Powder coated；Fits forks=Up to 5.55" Width；Height=5.12"；Length=14.02"；Material=1/2" thick Steel；Trailer hitch receiver=2"*2"；Warranty=1 Year；Weight=47.18 LBS；Width=11"
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/enegkbgvlr/SKU6774_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0271｜YITAMOTOR 2000 LBS Heavy Duty Platform Truck Push Cart Dolly, Foldable Large Flatbed Cart with 6" Swivel Wheels, Steel Platform Dolly Moving Cart Hand Truck for Groceries, Garage (36" x 24")
-
-- 链接：https://www.oedro.com/products/yitamotor-2000-lbs-heavy-duty-platform-truck-push-cart-dolly-foldable-large-flatbed-cart-with-6-inch-swivel-wheels-steel-platform-dolly-moving-cart-hand-truck-for-groceries-garage-36-inch-x-24-inch-p-7386.html
-- 售价：199.99 USD（标示原价 309.99）；In Stock. Delivery in 3–5 Days
-- 规格：Brand=YITAMOTOR；Color=Silver；Item weight=62.8 Pounds；Load capacity=2000 Pounds；Material=Alloy steel；Package Dimensions=37.4 x 26.3 x 5.9 inches；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bccxhzceaj/SKU7386_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0272｜YITAMOTOR 2000lbs Platform Truck Cart with Cage, 6-in-1 Foldable Heavy Duty Hand Truck Flatbed Cart with 6" Swivel Casters, Multi-Functional Push Dolly for Grocery, Laundry, Warehouse, Storage
-
-- 链接：https://www.oedro.com/products/yitamotor-2000lbs-platform-truck-cart-with-cage-6-in-1-foldable-heavy-duty-hand-truck-flatbed-cart-with-6-inch-swivel-casters-multi-functional-push-dolly-for-grocery-laundry-warehouse-storage-p-7387.html
-- 售价：209.99 USD（标示原价 409.99）；In Stock. Delivery in 3–5 Days
-- 规格：Brand=YITAMOTOR；Color=Silver；Item weight=76 pounds；Load capacity=2000 Pounds；Material=Steel；Package dimension=39 x 26 x 42 inches；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/eihshkirud/SKU7387_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-1001｜YITAMOTOR 20x10-8 Lawn Mower Tires, Suitable for Lawnmowers, Motorcycles, Garden Tractors, Golf Carts, and Farm Equipment, 4Ply, Set of 2
-
-- 链接：https://www.oedro.com/products/yitamotor-20x10-8-lawn-mower-tires-suitable-for-lawnmowers-motorcycles-garden-tractors-golf-carts-and-farm-equipment-4ply-set-of-2-p-8108.html
-- 售价：109.99 USD（标示原价 309.99）；In Stock. Delivery in 3–5 Days
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=29 pounds；Load capacity=1190 Pounds；Section width=9.8 Inches；Size=20x10-8；Tread depth=7.1 Millimeters；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-AGAPPA-0001｜YITAMOTOR 20x10.00-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Tubeless Front Tires Replacement Fits Lawn Tractors, More Riding Mowers & Garden Vehicle | 3/4" Bore Hole, 3/16" Keyway,1200LBS (2 Pack)
-
-- 链接：https://www.oedro.com/products/yitamotor-20x1000-8-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-34-inch-bore-hole-316-inch-keyway1200lbs-2-pack-p-9615.html
-- 售价：180.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=39.68 Pounds；Load capacity=1200 Pounds；Rim width=8 Inches；Section width=10 Inches；Size=20x10.00-8；Tread depth=7 Millimeters；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-AGAPPA-0002｜YITAMOTOR 20x8.00-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Tubeless Front Tires Replacement Fits Lawn Tractors, More Riding Mowers & Garden Vehicle | 3/4" Bore Hole, 3/16" Keyway, 960LBS (2 Pack)
-
-- 链接：https://www.oedro.com/products/yitamotor-20x800-8-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-34-inch-bore-hole-316-inch-keyway-960lbs-2-pack-p-9616.html
-- 售价：149.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=33.59 Pounds；Load capacity=960 Pounds；Rim width=8 Inches；Section width=8 Inches；Size=20x8.00-8；Tread depth=5 Millimeters；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-YTFRPF-0203｜YITAMOTOR 21 Pine Straw Rake with 2" Receiver for Lawn Tractors ATVs / UTVs Implement Lift
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0203-p-6856.html
-- 售价：269.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
-- 适配：21 Pine Straw Rake with 2" Receiver for Lawn Tractors ATVs / UTVs Implement Lift
-- 规格：Brand=YITAMOTOR；Material=Heavy duty steel；Quantity of steel tines=21；Weight=58lbs；Width=60"
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bxjhtkulyn/SKU6856_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0121-YITA｜YITAMOTOR 21" Fork Length Clamp-On Debris Forks Fit 60" Loader Buckets Skid Steers 4000LBS
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-skid-quick-tach-conversion-0121-p-6814.html
-- 售价：309.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
-- 适配：Compatible with 60" or Bigger size Tractor Buckets. Widely in farms, factories, and warehouses for highly efficient mechanical loading/unloading, stacking, and short-distance transportation, the pallet fork easily handles palletized loads. For your safety, professional installation is recommended.
-- 规格：Brand=YITAMOTOR；Fork Line Height=2"；Fork Line Length=21"；Fork Line Width=2"；Frame Width=60"；Material=50 structural steel；Max capacity=4000 LBS；Total length=31"；Warranty=1 Year；Weight=94 lbs
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fexqorcajw/SKU6814_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-1006｜YITAMOTOR 23x8.5-12 Lawn Mower Tires, Suitable for Lawnmowers, Motorcycles, Garden Tractors, Golf Carts, and Farm Equipment, 4Ply, Set of 2
-
-- 链接：https://www.oedro.com/products/yitamotor-23x85-12-lawn-mower-tires-suitable-for-lawnmowers-motorcycles-garden-tractors-golf-carts-and-farm-equipment-4ply-set-of-2-p-7393.html
-- 售价：119.99 USD（标示原价 309.99）；In Stock. Delivery in 3–5 Days
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=‎32 pounds；Load capacity=1120 Pounds；Section width=8.5 Inches；Size=23x8.5-12；Tread depth=9.9 Millimeters；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-YTFRPF-0295+0274X2｜YITAMOTOR 2500 lbs Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 42" Fork Blades for Loaders Tractors Quick Tach Mount
-
-- 链接：https://www.oedro.com/products/yitamotor-2500-lbs-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-42-inch-fork-blades-for-loaders-tractors-quick-tach-mount-p-9459.html
-- 售价：749.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
-- 适配：Suitable for most loaders and tractors; Compatible with Bobcat Skid Steer, New Holland and Kubota tractors; Ideal for handling most farm, warehouse and construction site work
-- 规格：Brand=YITAMOTOR；Color=Black；Material=Alloy steel；Package Dimensions=3.54 x 1.18 x 42.12 inches；Power Source=Hand_powered；Warranty=1 Year；Weight capacity=2500 lbs
-- 商品页质保：1 Year
-
-#### OE-FRSSPF-0117-YITA｜YITAMOTOR 28" Width Disc Plow Harrow with Universal 2" Receiver Mount for ATV UTV Black
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-disc-plow-harrow-mount-0117-p-6810.html
-- 售价：229.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
-- 适配：Compatible with any ATV or UTV model (not compatible with lawnmowers)
-- 规格：Brand=YITAMOTOR；Color=Black；Cut Width=28 inches；Material=Steel；Size=27.95*18.89*6.69 inches；Warranty=1 Year；Weight=50 lbs
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6810.pdf>)
-
-#### OE-FRSSPF-0040-YITA｜YITAMOTOR 3 Point Hitch Ballast Box, 800 lbs Tractor Ballast Box with 2'' Quick Hitch Receiver for 3 Point Category 1 Tractors, Loaders and Skid Steers, Red
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-ballast-box-0040-p-6780.html
-- 售价：199.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
-- 适配：Fits for 3 point category 1 tractors and skid steers. Fits for a 2" hitch ball receiver. (Hitch ball receiver is not included) Widely used in heavy-duty work of industrial, agricultural, and construction business. With 800lbs capacity, it can be used on various occasions. Please do not abuse, misuse or overload the use of this product. For your safety, professional installation recommended.
-- 规格：Bottom to the center of lower lift pin=8"；Box Dimensions=27" x 16" x 26"；Brand=YITAMOTOR；Fork Pocket=6"；Material=Coated welded steel；Max capacity=800 LBS；Tool holder pocket diameter=3"；Volume=5.3 cubic meters ft；Warranty=1 Year；Weight=83.78 LBS
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/jqmlwcmmui/SKU6780_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0047-YITA｜YITAMOTOR 3 Point Hitch Pallet Fork, 1500lbs Capacity Adjustable Pallet Fork Quick Hitch for Category 1
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0047-p-6793.html
-- 售价：309.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
-- 适配：Widely used in farms, factories, and warehouses for highly efficient mechanical loading/unloading, stacking, and short-distance. For your safety, professional installation recommended.
-- 规格：Adjustment size ranges=29" to 40”；Brand=YITAMOTOR；Fork Blades Spacing=20.86"；Fork Tine Size:=47" L x 3" W x 2" H；Material=Coated welded steel；Max capacity=1500 LBS；Overall Size=50" L x 55" W x 25.4" H；Warranty=1 Year；Weight=91.7 LBS
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vlycxbdnbi/SKU6793_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0082-yita｜YITAMOTOR 3 Point Quick Hitch for Category 1 Tractor, 3000 lbs 3-Pt Attachment with 2" Receiver Trailer Hitch Adaptation with 5 Level Adjustable Bolt
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0082-p-6800.html
-- 售价：169.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
-- 适配：Compatible with CAT 1 3-Pt Tractor
-- 规格：Brand=YITAMOTOR；Capacity=3000 LBS；Color=Black；Finish type=Powder coated；Material=Alloy steel；Overall Weight=61.73lb；Overall length=30.2"；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dyjdtzvboo/SKU6800_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0179-YITA｜YITAMOTOR 3 Point Quick Hitch for Category 1 Tractor, 3000 lbs 3-Pt Attachment with 2" Receiver Trailer Hitch Adaptation with 5 Level Adjustable Bolt
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0179-p-6826.html
-- 售价：159.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：Compatible with CAT 1 3-Pt Tractor
-- 规格：Brand=YITAMOTOR；Capacity=3000 LBS；Color=Green；Finish type=Powder coated；Material=Alloy steel；Overall length=30.2"；Warranty=1 Year；Weight=61.73 LBS
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lrxupcajmp/SKU6826_Installation_Guide_1.pdf>)
-
-#### OE-AGAPPA-0044｜YITAMOTOR 3 Point Quick Hitch with Upgrade Versatile Adapter & 2" Receiver for Category 1 Tractors, 3000 lbs 3-Pt Trailer Hitch Attachment with 5 Level Adjustable Bolt (Green)
-
-- 链接：https://www.oedro.com/products/yitamotor-3-point-quick-hitch-with-upgrade-versatile-adapter-and-2-inch-receiver-for-category-1-tractors-3000-lbs-3-pt-trailer-hitch-attachment-with-5-level-adjustable-bolt-green-p-9498.html
-- 售价：169.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：Compatible with CAT 1 3-Pt Tractor
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Capacity=3000 LBS；Color=Green；Finish type=Powder coated；Item weight=63.2 pounds；Material=Alloy steel；Package Dimensions=31.29 x 24.6 x 9.64 inches；Vehicle service type=Tractor；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-FRSSPF-0130-YITA｜YITAMOTOR 3 Point Tractor Ballast Box for Category 1 Tractors, 800 lbs Weight Ballast Height Box Attachment with 2'' Quick Trailer Hitch Receiver for Tractors, Loaders and Skid Steers, Green
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0130-p-6804.html
-- 售价：199.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
-- 适配：Fits 3-point category 1 tractor and skid steers. Fits for a 2" hitch ball receiver. (Hitch ball receiver is not included) Widely used in heavy-duty work of industrial, agricultural, and construction businesses. With 800 lbs capacity, it can be used on various occasions. Please do not abuse, misuse or overload the use of this product. For your safety, professional installation is recommended.
-- 规格：Box Dimensions=27.55*25.59*18.89 inches；Brand=YITAMOTOR；Material=Coated welded steel；Max capacity=800 LBS；Warranty=1 Year；Weight=83.78 LBS
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/gfxhanvzzp/SKU6804_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0051-YITA｜YITAMOTOR 3 Point Trailer Hitch with 2 Inch Receiver, 49" Hay Bale Spear & 2 Stabilizer Spears with Trailer Gooseneck Ball Drawbar for Category 1 Tractor, 3000 lbs Capacity
-
-- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0051-p-6763.html
-- 售价：220.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
-- 适配：Fit for Category 1 Tractor Widely used in heavy-duty work of industrial and construction. For your safety, professional installation recommended.
-- 规格：Bottom Hole Diameter=1.26"；Bottom receiver size=2"*2"；Brand=YITAMOTOR；Material=0.3" thick steel；Middle Hole Diameter=1.26"；Overall height=19"；Overall length=49"；Overall width=26"；Stabilizer spears=17"；Top receiver size=2.52"；Trailer Ball Size=1-7/8 trailer ball；Warranty=1 Year；Weight=68.34LBS
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/jhbdiukqqq/SKU6763_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0042-YITA｜YITAMOTOR 3 Point Trailer Hitch with 2" Receiver for Category 1 Tractors, 3000 lbs Capacity Tow Hitch with Trailer Gooseneck Ball Drawbar
-
-- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0042-p-6764.html
-- 售价：139.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：Designed for category 1 tractors. With standard 2” receiver hitch and trailer ball. For your safety, professional installation recommended.
-- 规格：Bottom Hole Diameter=1.26"；Bottom receiver size=2"*2"；Brand=YITAMOTOR；Material=0.3" thick steel；Middle Hole Diameter=1.26"；Overall height=19"；Overall width=26"；Top receiver size=2.52"；Trailer Ball Size=1-7/8 trailer ball；Warranty=1 Year；Weight=35.71 LBS
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/cdpzmacnus/SKU6764_Installation_Guide_1.pdf>)
-
-#### OE-FRSSMP-0007-YITA｜YITAMOTOR 3/8" Skid Steer Attachment Plate Universal Quick Attach Mount Plate Compatible with Kubota, Bobcat Skid Steers and Tractors
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-quick-attach-mount-plate-0007-p-6772.html
-- 售价：169.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：It is compatible with skid steers and tractors with a universal quick-attach mounting system, especially fitting Kubota and Bobcat skid steers and tractors. Mention: Please confirm your skid steer or tractor model and specs before purchase. For your safety, professional installation is recommended.
-- 规格：Brand=YITAMOTOR；Inside width=44.29；Length=16.81；Material=Grade 50 steel；Outside width=45.2；Thickness=3/8 inches；Warranty=1 Year；Weight=99.21 lbs
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/iqepezdhfv/SKU6772_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0099-YITA｜YITAMOTOR 3/8" thick Mount Plate with 2" Removable Trailer Hitch Receiver
-
-- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0099-p-6817.html
-- 售价：209.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
-- 适配：Universal Skid Steer Adapter Plate fits various loaders, tractors, Bobcats, and other vehicles with up to 44’’ interior width. For your safety, professional installation is recommended.
-- 规格：Brand=YITAMOTOR；Color=Black；Finish type=Powder coated；Inner Length=44.2 inches；Material=Grade 50 structural steel；Outer Length=45.4 inches；Thickness=3/8 inches；Warranty=1 Year；Weight=94 lbs；Width=16.81 inches
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/zxuateakcm/SKU6817_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0270｜YITAMOTOR 39" Hay Spear Bale Spears Universal HD Front Skid Steer Tractor Loader Bucket Attachment, 3000 LB Capacity
-
-- 链接：https://www.oedro.com/products/yitamotor-39-inch-hay-spear-bale-spears-universal-hd-front-skid-steer-tractor-loader-bucket-attachment-3000-lb-capacity-p-7579.html
-- 售价：299.99 USD（标示原价 569.99）；In Stock. Delivery in 3–5 Days
-- 适配：Effortless handling of hay, greatly improving work efficiency and saving time and effort in agricultural, landscaping, yard, and pasture applications. For your safety, professional installation is recommended.
-- 规格：Brand=YITAMOTOR；Color=Black; Red；Item weight=93 pounds；Load capacity=3000 Pounds；Material=Steel；Package Dimensions=33.66 x 26.58 x 7.48 inches；Power Source=Hand_powered；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-YTFRPF-0296+0273x2｜YITAMOTOR 4000 lbs Skid Steer Pallet Fork Attachment, 45" Fork Frame with 48" Fork Blades for Kubota Bobcat Loaders, Tractors & Skid Steers
-
-- 链接：https://www.oedro.com/products/yitamotor-45-inch-skid-steer-pallet-fork-frame-pallet-forks-4000lbs-48-inch-fork-blades-for-kubota-bobcat-skid-steer-quick-tach-loaders-tractors-p-7891.html
-- 售价：759.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
-- 适配：This Pallet Fok Frame is compatible with a wide range of skid steers, loaders, and tractors, including models from New Holland, Bobcat, and Kubota. It features a universal skid steer-style quick connect system, allowing for easy and secure attachment. Compatible with Universal Skid Steer Quick Attach (SSQA) system.
-- 规格：Brand=YITAMOTOR；Color=Black；Material=Metal；Package Dimensions=‎47 x 37 x 7.8 inches；Power Source=Hand_powered；Warranty=1 Year；Weight capacity=4000lbs
-- 商品页质保：1 Year
-
-#### OE-FRSSPF-0071-YITA｜YITAMOTOR 4000lbs 46" Skid Steer Pallet Fork Frame with Bale Spear Sleeve Fits John Deere Loaders
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0071-p-6820.html
-- 售价：409.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
-- 适配：Fits JD loaders and tractors only.
-- 规格：Brand=YITAMOTOR；Material=Coated welded steel；Overall height=30 inches；Overall Length=50 inches；Weight=127.9 lbs
-
-#### OE-FRSSPF-0032-YITA｜YITAMOTOR 4000lbs Clamp on 60" Pallet Forks with Adjustable Stabilizer Bar
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0032-p-6767.html
-- 售价：189.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：It is an essential piece of farm equipment. Compatible with most loader bucket skid steer tractors. Widely used to move fence posts, lumber, pallets, and logs around. For your safety, professional installation recommended.
-- 规格：Brand=YITAMOTOR；Bucket lip gap=2.48"；Fork height=1.97"；Fork length=43"；Fork width=3.7"；Material=Coated welded steel；Stabilizer bar=Adjusted from 18" to 34" W(inside the forks)；Total length=60"；Warranty=1 Year；Weight=89.2 LBS
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/pillrjjoms/SKU6767_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0298+0273x2｜YITAMOTOR 4000lbs HD Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 48" Fork Blades for Tractors Quick Tach Mount,Orange
-
-- 链接：https://www.oedro.com/products/yitamotor-4000lbs-hd-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-48-inch-fork-blades-for-tractors-quick-tach-mountorange-p-7738.html
-- 售价：749.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
-- 适配：Easily attach this Pallet Fork Frame to a wide range of skid steers, loaders, and tractors including popular models like New Holland, Bobcat Skid Steer, and Kubota tractors.
-- 规格：Brand=YITAMOTOR；Color=Orange; Black；Item weight=‎145 pounds；Material=Stainless Steel；Package dimension=41 x 7 x 47 inches；Power Source=Hand_powered；Warranty=1 Year；Weight capacity=4000lbs
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/hnolebgtxu/SKU7738_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0172｜YITAMOTOR 4000lbs Pallet Fork Frame Attachment, 45" Skid Steer Pallet Fork Frame with 2" Hitch Receiver & Spear Sleeves for Loaders Tractors Quick Tach Mount
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0172-p-6845.html
-- 售价：520.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
-- 适配：Suitable for most loaders and tractors; Compatible with Bobcat Skid Steer, New Holland, and Kubota tractors; Ideal for handling most farm, factory, warehouse, and construction site work
-- 规格：Brand=YITAMOTOR；Compatible with=This skid steer fork is suitable for skid steer, tractor, and loaders such as Bobcat, Kubota；Height=35"；Length=45"；Material=Steel；Pallet fork frame's total weight=136 lbs；Width=4"
-
-#### OE-YTFRPF-0215｜YITAMOTOR 4000lbs Pallet Fork Frame, 46" Skid Steer Pallet Fork Frame for Kubota Bobcat Skid Steer Loaders Tractors, Green Steel
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0215-p-6859.html
-- 售价：429.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
-- 适配：This Pallet Fork Frame is suitable for skid steer, tractor, and loaders such as Bobcat, Kubota and John Deere
-- 规格：Brand=YITAMOTOR；Color=Green；Condition=100% brand new；Dimension=47.05 x 39.96 x 8.07 inches；Frame length=45"；Material=Q235 steel；Overall Hight of Frame=37.8"；Warranty=1 Year；Weight=137.79lbs；Weight capacity=4000lbs
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/harssvgyqy/SKU6859_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0172+0273X2｜YITAMOTOR 4000lbs Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 48" Fork Blades for Loaders Tractors Quick Tach Mount
-
-- 链接：https://www.oedro.com/products/yitamotor-4000lbs-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-48-inch-fork-blades-for-loaders-tractors-quick-tach-mount-p-7261.html
-- 售价：729.99 USD（标示原价 1,099.99）；In Stock. Delivery in 3–5 Days
-- 适配：The frontier pallet fork compatible with Bobcat Skid Steer, New Holland and Kubota tractors; Ideal for handling most farm, factory, warehouse and construction site work . For your safety, professional installation is recommended.
-- 规格：Brand=YITAMOTOR；Color=Black；Material=Alloy steel；Max Load=4000Lbs；Package Dimensions=48 x 36 x 8 inches；Power Source=Hand_powered；Size=‎48 Inch; 45 Inch；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-YTFRPF-0125+0273X2｜YITAMOTOR 4000lbs Skid Steer Pallet Fork Attachment, 48" Fork Blades and 45" Pallet Fork Frame for Loaders Tractors Quick Tach Mount
-
-- 链接：https://www.oedro.com/products/yitamotor-4000lbs-skid-steer-pallet-fork-attachment-48-inch-fork-blades-and-45-inch-pallet-fork-frame-for-loaders-tractors-quick-tach-mount-p-7184.html
-- 售价：759.99 USD（标示原价 1,099.99）；In Stock. Delivery in 3–5 Days
-- 适配：The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors. Compatible with Universal Skid Steer Quick Attach (SSQA) system. For your safety, professional installation is recommended.
-- 规格：Brand=YITAMOTOR；Capacity=4000lbs；Color=Black；Condition=100% brand new；Package Dimensions=45 x 30 x 3 inches；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-YTFRPF-0293+0273x2｜YITAMOTOR 4000lbs Universal Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 48" Fork Blades, Quick Attach Pallet Fork for Tractors Loaders
-
-- 链接：https://www.oedro.com/products/yitamotor-4000lbs-universal-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-48-inch-fork-blades-quick-attach-pallet-fork-for-tractors-loaders-p-7890.html
-- 售价：709.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
-- 适配：This pallet fork frame is compatible with a wide range of loaders and tractors, including popular brands such as Bobcat Skid Steer, New Holland, and Kubota tractors. It is an ideal tool for various applications in farm, factory, warehouse, and construction site work. Professional installation would be highly recommended
-- 规格：Brand=YITAMOTOR；Color=Black；Material=Alloy steel；Package dimension=23.4 x 38 x 45.4 inches；Power Source=Hand_powered；Warranty=1 Year；Weight capacity=4000lbs
-- 商品页质保：1 Year
-
-#### OE-FRSSPF-0078X2-YITA｜YITAMOTOR 42" Pallet Fork Blades, 2500lbs Capacity Forklift Blades for Tractors Loaders Skid Steer Attachment, 2 Packs
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0078-p-6784.html
-- 售价：389.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
-- 适配：The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
-- 规格：Brand=YITAMOTOR；Material=Coated welded steel；Overall height=22"；Overall width=4"；Overall Length=42"；Warranty=1 Year；Weight=149.92 lbs
-- 商品页质保：1 Year
-
-#### OE-FRSSPF-0135-YITA｜YITAMOTOR 42" Tow Behind Lawn Sweeper Leaf Collector Sweeper for Lawn
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-tow-behind-lawn-sweeper-0135-p-6833.html
-- 售价：249.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
-- 规格：Brand=YITAMOTOR；Capacity=12.9 Cu. Ft.；Color=Black；Height=23.6 inches；Material=Steel；Warranty=1 Year；Weight=68.78 lbs；Width=42 inches
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/gydwyraezh/SKU6833_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0030-YITA｜YITAMOTOR 43" Clamp on Pallet Forks, 2000lbs Skid Steer Tractor Bucket Fork
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0030-p-6782.html
-- 售价：129.99 USD（标示原价 299.99）；In Stock. Delivery in 3–5 Days
-- 适配：It is an essential piece of farm equipment. Compatible with most loader bucket skid steer tractors. Widely used to move fence posts, lumber, pallets, and logs around. For your safety, professional installation recommended.
-- 规格：Brand=YITAMOTOR；Bucket lip gap=2.48"；Fork height=1.97"；Fork tine length=30"；Fork width=2.95"；Material=Coated welded steel；Total length=43"；Warranty=1 Year；Weight=51lb
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wvgnrlnomc/SKU6782_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0213｜YITAMOTOR 45" Pallet Fork Frame, 4000lbs Skid Steer Pallet Fork Frame for Kubota Bobcat Skid Steer Quick Tach Loaders Tractors, 2" Receiver Hitch
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0213-p-6883.html
-- 售价：509.99 USD（标示原价 609.99）；In Stock. Delivery in 3–5 Days
-- 适配：This Pallet Fork Frame is compatible with a wide range of skid steers, loaders, and tractors, including popular models such as New Holland, Bobcat Skid Steer, and Kubota tractors. It features a universal skid steer style quick connect for easy attachment.
-- 规格：Brand=YITAMOTOR；Color=Black；Dimension=46.85 x 35.43 x7.28 inches；Frame length=45.47"；Material=Q235 steel；Overall Hight of Frame=34.52"；Weight=123.46lbs；Weight capacity=4000lbs
-
-#### OE-FRSSPF-0036-YITA｜YITAMOTOR 46" Pallet Fork 2000lbs Attachments for Tractors and Loaders
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-5354-p-6868.html
-- 售价：469.99 USD（标示原价 599.99）；In Stock. Delivery in 3–5 Days
-- 适配：Widely used in heavy-duty work of industrial and construction business. Adapt to most tractors, loaders, and lawnmowers, such as Kubota, Deere, and other models. For your safety, professional installation recommended.
-- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Finish type=Powder coated；Fork Blades Spacing=20.86"；Fork Tine Size:=46" L x 4" W x 2" H；Item weight=‎150 Pounds；Material=Coated welded steel；Max capacity=2000 Pounds；Package Dimensions=‎47 x 34.5 x 0.06 inches；Trailer Hitch Ball=1-7/8 diameter；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/suxrvrkzjw/SKU6868_Installation_Guide_1.pdf>)
-
-#### OE-FRSSMP-0009+FRSSPF-0077X2-YITA｜YITAMOTOR 48" 4000lbs Skid Steer Pallet Fork Quick Attach W/Receiver Hitch & Spear Sleeves
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-skid-steer-0077-p-6803.html
-- 售价：729.99 USD（标示原价 999.99）；In Stock. Delivery in 3–5 Days
-- 适配：The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
-- 规格：Brand=YITAMOTOR；Item weight=335.11lbs；Material=Coated welded steel；Overall height=22"；Overall width=4"；Overall Length=48"；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-FRSSPF-0043-YITA｜YITAMOTOR 48" Bucket Clamp-On Pallet Fork 2500 lbs Attachments
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0043-p-6779.html
-- 售价：209.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
-- 适配：Compatible with 48” or Bigger size Tractor Buckets. Widely in farms, factories, and warehouses for highly efficient mechanical loading/unloading, stacking, and short-distance transportation, the pallet fork easily handles palletized loads. Note: This Clamp on Debris Forks can withstand up to 2500 pounds. After testing, as long as it does not exceed the product's bearing range, the bucket will not bend. Before purchasing, please confirm whether the tractor bucket is suitable for installing this Clamp on Debris Forks. For your safety, professional installation is recommended.
-- 规格：Brand=YITAMOTOR；Fork Line Height=2"；Fork Line Length=21"；Fork Line Width=2"；Frame Width=42"；Material=50 structural steel；Max capacity=2500 LBS；Total length=31"；Warranty=1 Year；Weight=71 LBS
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bruuydvoeb/SKU6779_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0077X2-YITA｜YITAMOTOR 48" Pallet Fork Blades, 4000lbs Capacity Forklift Blades for Tractors Loaders Skid Steer Attachment, 2 Packs
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0077-p-6785.html
-- 售价：499.99 USD（标示原价 709.99）；In Stock. Delivery in 3–5 Days
-- 适配：The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
-- 规格：Brand=YITAMOTOR；Material=Coated welded steel；Overall height=22"；Overall width=4"；Overall Length=48"；Warranty=1 Year；Weight=198.42 lbs
-- 商品页质保：1 Year
-
-#### OE-FRSSPF-0125-YITA｜YITAMOTOR 48" Pallet Fork Frame 5000lbs Skid Steer Heavy-Duty Attachment Quick Tach Tractor
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0125-p-6811.html
-- 售价：369.99 USD（标示原价 699.99）；In Stock. Delivery in 3–5 Days
-- 适配：Fits almost all skid steers, loaders, and tractors such as the New Holland, Bobcat Skid Steer, and Kubota tractors.
-- 规格：Brand=YITAMOTOR；Color=Black；Dimension=49.8 x 41.73 x 7.87 inches；Material=Steel Steel；Warranty=1 Year；Weight=145.51 lbs；Weight capacity=5000 lbs；Width=48 inches
-- 商品页质保：1 Year
-
-#### OE-FRSSPF-0136-YITA｜YITAMOTOR 48" Tow Behind Lawn Sweeper Leaf Collector Sweeper for Lawn
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-tow-behind-lawn-sweeper-0136-p-6834.html
-- 售价：279.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
-- 规格：Brand=YITAMOTOR；Capacity=20 Cu. Ft.；Color=Black；Height=23.6 inches；Material=Steel；Warranty=1 Year；Weight=78.71 lbs；Width=48 inches
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/chbfqabifc/SKU6834_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0087｜YITAMOTOR 48.7" Adjustable Disc Bedder, Heavy Duty Garden Disc Plow Compatible for Category 1, 3 Point Quick Hitch for Tractor
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0087-p-6869.html
-- 售价：399.99 USD（标示原价 699.99）；In Stock. Delivery in 3–5 Days
-- 适配：3 POINT QUICK HITCH COMPATIBLE: The Category 1, 3 point disc bedder seamlessly integrates with tractor quick hitches.
-- 规格：Brand=YITAMOTOR；Color=Black；Item Package Quantity=1；Item weight=112.4 pounds；Material=Alloy steel；Package dimension=48.7 x 16 x 38 inches
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dixcyjussj/SKU6869_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0290｜YITAMOTOR 60 lb Walk Behind Lawn and Garden Spreader for Seeds and Fertilizer with Easy to Use Flow Control
-
-- 链接：https://www.oedro.com/products/yitamotor-60-lb-walk-behind-lawn-and-garden-spreader-for-seeds-and-fertilizer-with-easy-to-use-flow-control-p-7390.html
-- 售价：85.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
-- 规格：Brand=YITAMOTOR；Color=Black; Green；Item model number=60lb；Item weight=10.11 pounds；Material=Plastic; Steel；Package dimension=19 x 25 x 16 inches
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fzdizatigk/SKU7390_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0139｜YITAMOTOR 60" ATV Tow Behind Lawn Rake Durable Corrosion Resistant Steel Pine Straw Rake
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-tow-behind-lawn-sweeper-0139-p-6842.html
-- 售价：225.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
-- 适配：Ideal For Yard Debris: A landscape rake is ideal for pine needles, straw, leaves, grass, and other yard debris.
-- 规格：Brand=YITAMOTOR；Color=Black；Overall Weight=66.14lbs；Product dimension=60.63*14.56*6.69 in；Rake material=Durable steel；Weight=71.21 lbs；Wheel Material=Rubber；Working width=60"(5ft)
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wbvdcxwiso/SKU6842_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0045-YITA｜YITAMOTOR 60" Clamp on Pallet Forks 2000LB with Adjustable Stabilizer Bar
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0045-p-6794.html
-- 售价：169.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：It is an essential piece of farm equipment. Compatible with most loader bucket skid steer tractors. Widely used to move fence posts, lumber, pallets, and logs around. For your safety, professional installation recommended.
-- 规格：Brand=YITAMOTOR；Bucket lip gap=2.48"；Fork height=1.97"；Fork width=2.95"；Material=Coated welded steel；Stabilizer bar=Adjusted from 18" to 34" W(inside the forks)；Total length=60"；Warranty=1 Year；Weight=62LB
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mqblctdkpr/SKU6794_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0208｜YITAMOTOR 72" Durable Powder Coated Steel Pine Straw Rake Steel Spring Landscape Rake Attaches to Cat 0 Cat 1,3 Point Hitch for Tractor, Yellow
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0208-p-6881.html
-- 售价：329.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
-- 适配：The rake conveniently attaches to a Class 0 or Class 1 3-point suspension, enabling easy connection to a trailer or tractor when working on larger areas. With its durable powder-coated steel construction, this 3-point, 72-inch pine rake enables you to accomplish yard work quickly and effectively.
-- 规格：Brand=YITAMOTOR；Color=Black; Yellow；Item dimension=39.76* 23.62* 5.12 inche；Item weight=76.26lb；Material=Heavy duty steel；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wmtldgnzlb/SKU6881_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0076-YITA｜YITAMOTOR Adjustable Skid Steer Adapter Quick Tach Attachment Conversion Attach Plate Universal Adapter Compatible for Bobcat Kubota
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-quick-attach-mount-plate-0076-p-6786.html
-- 售价：289.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
-- 适配：Compatible with most Bobcats, Kubota tractors & loaders, and widely used in agriculture, industry, and construction.
-- 规格：Adjustable Cross Brace Length=9.84”；Adjustable Total Length=34.45”- 49.21”；Brand=YITAMOTOR；Capacity=4000lbs；Color=Black；Material=Grade 50 structural steel；Warranty=1 Year；Weight=110.23 lbs
-- 商品页质保：1 Year
-
-#### OE-YTFRPF-0218｜YITAMOTOR Aluminum Tri-Fold Ramp with Treads, 1500 lbs ATV Ramp, Folding Loading Ramp with Load Strap for Motorcycle, Trailer, Tractor, Truck, ATV/UTV, Lawnmower, Snow Blower, 69" x 44", 1pc
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0218-p-6884.html
-- 售价：269.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
-- 适配：These portable ramps are versatile and essential for a wide range of outdoor activities. They can be used with ATVs, UTVs, pickup trucks, trailers, motorcycles, dirt bikes, lawn mowers, snow blowers, and more.
-- 规格：Brand=YITAMOTOR；Expanded size=69" x 44" /1752.6 x 1117.6mm；Material=Aluminum；Product dimension=69"L x 44"W x 2"H；Weight=31.2lb；Weight capacity=1500lbs
-
-#### OE-YTFRPF-0201｜YITAMOTOR ATV UTV 6 x 3 Feet Heavy Duty Durable Drag Mat Zinc and Steel Mesh Field Surface Leveling Drag Mat for Manual or Vehicle Pulling
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0201-p-6878.html
-- 售价：149.99 USD（标示原价 309.99）；In Stock. Delivery in 3–5 Days
-- 适配：This drag mat offers a wide range of uses, including leveling driveways, yards, and baseball diamonds, grading fine soil, creating food plots, maintaining parking lots, and handling infield jobs with ease.
-- 规格：Brand=YITAMOTOR；Item Width=3 FT；Item length=6 FT；Item weight=38 lbs；Material=Zinc; Steel；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-YTFRPF-0195｜YITAMOTOR ATV/UTV Scrape Blade Implement 42" Tow Behind Box Scraper 2" Inside Diameter Fits ATV/UTV Manual Implement Lift
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0195-p-6876.html
-- 售价：229.99 USD（标示原价 409.99）；In Stock. Delivery in 3–5 Days
-- 适配：42" Tow Behind Box Scraper Blade "2 ID Fits ATV/UTV Manual Implement Lift
-- 规格：Brand=YITAMOTOR；Color=Black；Inside diameter=2"；Length=42.9"；Material=Steel；Warranty=1 Year；Weight=49.8lbs
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/hgxnwkrnte/SKU6876_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0187｜YITAMOTOR Clamp on Debris Forks to 42" Bucket, Heavy Duty Pallet Fork 2500 lbs Capacity Fit for Loader Bucket Skidsteer Tractor
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0187-p-6850.html
-- 售价：239.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：Used widely in farms, factories, and warehouses for highly efficient mechanical loading/unloading, stacking, and short-distance transportation, the pallet fork easily handles palletized loads.
-- 规格：Brand=YITAMOTOR；Fork length=21"；Number of forks=4；Total fork length=31"；Weight=77.03 lbs；Weight capacity=2500 lbs；Width=42"
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/rfjrupdbcc/SKU6850_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0196｜YITAMOTOR Detachable Cultivator Manual Implement 6 Scarifier Shanks Fit For ATV/UTV Steel
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0196-p-6852.html
-- 售价：249.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
-- 适配：6 Scarifier Shank Fits ATV/UTV Manual Implement Lift ATV/UTV Plow Implement
-- 规格：Brand=YITAMOTOR；Color=Black；Material=High strength steel；Size=As the picture；Warranty=1 Year；Weight=66.87 lbs
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/rxshzqwcws/SKU6852_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0116-YITA｜YITAMOTOR Detachable Scarifier Cultivator W/ 6 Shank & Mount Brackets for CAT-0 & Cat 1
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0116-p-6809.html
-- 售价：320.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
-- 适配：Fits both CAT-0 and CAT-1 tractors;
-- 规格：Brand=YITAMOTOR；Color=Black；Material=Q235 steel；Overall height=7.5 inches；Overall length=48 inches；Overall width=38 inches；Size=50*9.05*20.86 inch；Warranty=1 Year；Weight=101.4 lbs
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/imqdiastqu/SKU6809_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0278+0279｜YITAMOTOR Fork Mounted Telescoping Crane Jib Boom 5500lb Lift Capacity, Manual Telescopes 31in-79in for Warehouse or Factories
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-2526-p-6887.html
-- 售价：899.99 USD（标示原价 1,099.99）；In Stock. Delivery in 3–5 Days
-- 适配：Made from heavy-duty steel with a thickness of 0.5", this crane attachment is built to withstand professional construction and industrial jobs. It is a durable piece of hardware that can handle tough tasks.
-- 规格：Brand=YITAMOTOR；Color=Yellow；Hooks positioned=From 47.25" to 77"；Jib Boom Length Telescopes=31"79"；Material=Heavy duty steel；Overall width=19.5"；Weight=154.11 LB；Weight capacity=5500lbs
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qfrpbbdekh/SKU6887_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0275+0276+0277｜YITAMOTOR Forklift Mobile Crane 6000lbs/3T Capacity,Adjustable Hoist Pivoting Forklift Jib Boom Crane Forklift Lifting Attachment 2 Hooks Hoisting Attachment for Forklift
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-14951-p-6872.html
-- 售价：1,249.99 USD（标示原价 2,099.99）；In Stock. Delivery in 3–5 Days
-- 适配：With this multifunctional forklift mobile crane, your forklift quickly transforms into a versatile lifting machine. It can handle an array of tasks, including hoisting, cargo loading and unloading, and debris clearing on construction sites.
-- 规格：Brand=YITAMOTOR；Color=Yellow；Item weight=311.069 lbs；Material=Heavy duty steel；Product dimension=130.5 x 19.5 x 17.5 inches；Weight capacity=6000lbs
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/whshdsovbu/SKU6872_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0122-YITA｜YITAMOTOR Manual Quick Implement Lift 1-Point Lift System for ATV/UTV With 2-inch Receiver
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0122-p-6813.html
-- 售价：209.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：It easily connects to your 2" receiver. ATV/UTV/SxS/Garden Tractor/Lawn Tractor. (Requires a 2" hitch receiver (not included) installed on ATV/UTV)
-- 规格：Brand=YITAMOTOR；Color=Black；Dimension=49.8 x 41.73 x 7.87 inches；Material=Q235 Steel Steel；Warranty=1 Year；Weight=50.33 lbs
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/nnmjghlpdu/SKU6813_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0118-YITA｜YITAMOTOR Middle Buster for Category 1, 3 Point Quick Hitch Tractors, Heavy Duty Steel Potato Plow
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0118-p-6818.html
-- 售价：199.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：Suitable for Category 1 tractor, with 3 Point Quick Hitch.
-- 规格：Brand=YITAMOTOR；Material=Coated welded steel；Overall height=33.8 inches；Overall width=25.2 inches；Overall Length=32 inches；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dnbejpuapp/SKU6818_Installation_Guide_1.pdf>)
-
-#### OE-FRSSPF-0086-YITA｜YITAMOTOR Middle Buster Plow for Category 1, 3 Point Quick Hitch Tractors, Heavy Duty Steel Furrowing Plow
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0086-p-6806.html
-- 售价：169.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：Suitable for Category 1 tractor, with 3 Point Quick Hitch.
-- 规格：Brand=YITAMOTOR；Material=Coated welded steel；Overall height=4.3 inches；Overall width=25.2 inches；Overall Length=18.1 inches；Weight=50.7 lbs
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ugqogfjwfg/SKU6806_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0243｜YITAMOTOR Single Folding Security Gate, 50" H x 75" W Door Gate | Flexible Expanding Security Gate, Steel Safety Gates, 360° Rolling Barricade Gate, Scissor Gate w/ Padlock, Aluminum Alloy
-
-- 链接：https://www.oedro.com/products/yitamotor-double-folding-security-gate-61-inch-h-x-130-inch-w-door-gateflexible-expanding-security-gate-steel-safety-gates-360-rolling-barricade-gate-scissor-gate-with-padlock-aluminum-alloy-meshblack-p-8107.html
-- 售价：129.99 USD（标示原价 299.99）；In Stock. Delivery in 3–5 Days
-- 规格：Brand=YITAMOTOR；Color=Black；Item weight=22 pounds；Material=Metal；Package dimension=75"W x 50"H；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/nfyiumemne/SKU_Installation_Guide_1.pdf>)
-
-#### OE-FRSSMP-0010+FRSSPF-0078X2-YITA｜YITAMOTOR Skid Steer Pallet Fork Attachment, 45" Fork Frame with 42" Pallet Forks, Heavy Duty Loader Attachment
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-skid-steer-0010-p-6802.html
-- 售价：699.99 USD（标示原价 999.99）；In Stock. Delivery in 3–5 Days
-- 适配：The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
-- 规格：Brand=YITAMOTOR；Item weight=260.15lbs；Material=Coated welded steel；Overall height=22"；Overall width=4"；Overall Length=42"；Warranty=1 Year
-- 商品页质保：1 Year
-
-#### OE-YTFRPF-0307+0273x2｜YITAMOTOR Skid Steer Pallet Forks, 4000 Lbs Heavy-Duty Quick Attach Pallet Forks, 45" Pallet Fork Frame with 48" Fork Blades, Compatible with Bobcat, New Holland, Kubota
-
-- 链接：https://www.oedro.com/products/yitamotor-skid-steer-pallet-forks-4000-lbs-heavy-duty-quick-attach-pallet-forks-45-inch-pallet-fork-frame-with-48-inch-fork-blades-compatible-with-bobcat-new-holland-kubota-p-7892.html
-- 售价：729.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
-- 适配：This Pallet Fork Frame is designed to fit most skid steers, loaders, and tractors, including popular brands like New Holland, Bobcat Skid Steer, and Kubota. It features a universal skid steer style quick connect for easy attachment.
-- 规格：Brand=YITAMOTOR；Color=Green；Material=Metal；Package Dimensions=40 x 8 x 47 inches；Power Source=Hand_powered；Warranty=1 Year；Weight capacity=4000lbs
-- 商品页质保：1 Year
-
-#### OE-YTFRPF-0178｜YITAMOTOR Skid Steer Quick Attach Adapter Universal Attachment Plate Quick Tach Conversion Adapter Mount Compatible for Kubota Bobcat
-
-- 链接：https://www.oedro.com/products/yitamotor-universal-quick-attach-mount-plate-0178-p-6849.html
-- 售价：315.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
-- 适配：Universal Skid Steer Mount Quick Tach Conversion Adapter Plate is compatible with most Bobcats, Kubota tractors & loaders, and widely used in agriculture, industry, and construction.
-- 规格：Brand=YITAMOTOR；Capacity=4000lbs；Color=Red；Length=34.45"- 49.21"(9.84" Adjustable Cross Brace length）；Material=High Strength Spring Steel；Retractable Cross Brace Length=9.84"；Thickness=8mm；Weight=‎110.23lbs
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/coesqkdliu/SKU6849_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0291｜YITAMOTOR Tow Behind Lawn & Garden Broadcast Spreader for Seed Holds up to 130 lbs with 13" Pneumatic Tires and Adjustable Flow Control Lever,for Fertilizer, Grass Seed, Salt, Ice Melt, Lawn
-
-- 链接：https://www.oedro.com/products/yitamotor-tow-behind-lawn-and-garden-broadcast-spreader-for-seed-holds-up-to-130-lbs-with-13-inch-pneumatic-tires-and-adjustable-flow-control-leverfor-fertilizer-grass-seed-salt-ice-melt-lawn-p-7391.html
-- 售价：159.99 USD（标示原价 309.99）；In Stock. Delivery in 3–5 Days
-- 规格：Brand=YITAMOTOR；Color=Black；Item model number=130 lbs；Item weight=26.4 pounds；Material=Plastic; Steel；Package dimension=24 x 20 x 16 inches
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/zcyafaayrr/SKU7391_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0246｜YITAMOTOR® Double Folding Security Gate, 85" H x 150" W, Steel Accordion Design, 360° Rolling, Barricade Gate with Keys, Aluminium Mesh
-
-- 链接：https://www.oedro.com/products/-p-7155.html
-- 售价：239.99 USD（标示原价 699.99）；In Stock. Delivery in 3–5 Days
-- 规格：Brand=YITAMOTOR；Capacity=85" H x 150" W；Color=Black；Material=High-quality steel；Package dimension=85 x 8 x 6 inches；Warranty=1 Year；Weight=71 pounds
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qxxdfiaupi/SKU7155_Installation_Guide_1.pdf>)
-
-#### OE-YTFRPF-0263｜YITAMOTOR® Mini Skid Steer Receiver Hitch Mount Plate, 1/4" Thick, Toro Dingo Quick Tach Mount, 2" Receiver Hitch; Weld-On or Bolt Surface, for Lightweight Towing
-
-- 链接：https://www.oedro.com/products/-p-7157.html
-- 售价：129.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：Users have found these skid steer attachments invaluable for farm tasks, from hauling chopped wood to towing logs and posts. With a durable paint finish, it withstands the rigors of tough outdoor work. For your safety, professional installation is recommended.
-- 规格：Brand=YITAMOTOR；Material=Grade 50 steel；Thickness=1/4”；Weight=33.07 lbs
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fyxzxyngcx/SKU7157_Installation_Guide_1.pdf>)
-
 ### YITAMOTOR · 脚垫与后备箱垫
 
 #### OE-CIFMFM-1124-YITA｜YITAMOTOR 2015-2026 Ford F-150 Super Cab/Extended Cab Floor Mats with 1st Row Bench Seats & 2nd Row Floor Liner Set, All-Weather Protection
@@ -7405,15 +6773,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 规格：Brand=YITAMOTOR；Color=Black；Material=TPE；Special features=Solid, easy to install, easy to clean, precision 3d laser measured, perfect fit, waterproof, anti-slip, durable, non-toxic tpe material, all-weather protection；Warranty=2 Years
 - 商品页质保：2 Years
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/zwtreebitw/SKU5978_Installation_Guide_1.pdf>)
-
-#### OE-ES0101W030_x1k｜YITAMOTOR Floor Mats Compatible with 2016-2022 Honda Pilot, Custom Fit Floor Liners for Honda Pilot Accessories, 1st & 2nd Row All Weather Protection
-
-- 链接：https://www.oedro.com/products/yitamotor-honda-pilot-black-floor-mats-1084-p-6017.html
-- 售价：89.99 USD（标示原价 209.99）；In Stock. Delivery in 3–5 Days
-- 适配：2016-2022 Honda Pilot Not for Vinyl Flooring,Only fit for carpet flooring.
-- 规格：Brand=YITAMOTOR；Color=Black；Item weight=9.13 pounds；Material=TPE；Package dimension=29.33 x 22.63 x 6.1 inches；Warranty=2 Years
-- 商品页质保：2 Years
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fekyjaizpz/SKU6017_Installation_Guide_1.pdf>)
 
 #### OE-YTIPFM-1215｜YITAMOTOR Floor Mats Compatible with 2017-2026 Chrysler Pacifica 7or 8 Passenger Model (Not Hybrid Models)/2020-2026 Chrysler Voyager Models, Included 3 Row and Cargo Mat
 
@@ -8971,15 +8330,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 商品页质保：1 Year
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/pwprxxayqc/SKU6281_Installation_Guide_1.pdf>)
 
-#### OE-CETCTC-3001-YITA｜YITAMOTOR Soft Quad-fold Tonneau Cover Fits for 2009-2024 Dodge Ram 1500 (Inclu. Classic & New), 2010-2026 Dodge Ram 2500 3500 6.4ft Bed Without Rambox
-
-- 链接：https://www.oedro.com/products/yitamotor-ram-1500-bed-tonneau-cover-3001-p-6276.html
-- 售价：239.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：2009-2024 Ram 1500 Classic/New body 2010-2026 Dodge Ram 2500/3500 Only for fleetside 6.4ft bed without Rambox NOTE: Please measure your truck bed size or contact your dealer to confirm the correct model before ordering. Cab size does not matter as long as you have the correct model and bed size.
-- 规格：Bed size=6.4 ft；Brand=YITAMOTOR；Color=Black；Condition=100% brand new；Material=Double layer pvc on the top, solid alloy structured frame；Special features=Vehicle specific, us local shipping；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/rhczkmfage/SKU6276_Installation_Guide_1.pdf>)
-
 #### OE-YTEPTC-6032｜YITAMOTOR Soft Quad-Fold Truck Bed Tonneau Cover Compatible with 2004-2014 Ford F-150 F150, 5.5 ft Bed (Excl. Raptor Series)
 
 - 链接：https://www.oedro.com/products/-p-7097.html
@@ -9701,14 +9051,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 商品页质保：1 Year
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/onoylbwret/SKU6219_Installation_Guide_1.pdf>)
 
-#### OE-YTEPTW-0173｜YITAMOTOR Right Passenger Side Mirror Towing Mirror Compatible with 2003-2019 Chevy Express GMC Savana 1500 2500 3500 Manual Folding Manual Adjustment Door Mirror Tow Mirror Black
-
-- 链接：https://www.oedro.com/products/yitamotor-right-passenger-side-mirror-towing-mirror-compatible-with-2003-2019-chevy-express-gmc-savana-1500-2500-3500-manual-folding-manual-adjustment-door-mirror-tow-mirror-black-p-7845.html
-- 售价：139.99 USD（标示原价 299.99）；In Stock. Delivery in 3–5 Days
-- 适配：For 2003-2014 Chevrolet Express GMC Savana 1500 For 2003-2019 Chevrolet Express GMC Savana 2500 3500 Professional installation would be highly recommended
-- 规格：Automotive Fit Type=Vehicle Specific Fit；Brand=YITAMOTOR；Color=Black；Exterior=‎Textured；Item weight=‎11.46 pounds；Lens Curvature Description=‎Convex; Flat；Material=Glass; Acrylonitrile Butadiene Styrene (ABS)；Mounting type=Door Mount；Operation Mode=Manual；Package dimension=25.98 x 6.5 x 17.52 inches；Placement on vehicle=Front; Right；Special features=Adjustable; Foldable；Warranty=1 Year
-- 商品页质保：1 Year
-
 #### OE-YTEPTW-0261｜YITAMOTOR Right Side Towing Mirror Compatible with 1999-2007 F250 F350 F450 F550 Super Duty, 2001-2005 Excursion Power Heated Manual Telescoping Folding Passenger Mirror with Turn Signal
 
 - 链接：https://www.oedro.com/products/yitamotor-right-side-towing-mirror-compatible-with-1999-2007-f250-f350-f450-f550-super-duty-2001-2005-excursion-power-heated-manual-telescoping-folding-passenger-mirror-with-turn-signal-p-9397.html
@@ -9939,14 +9281,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 规格：Automotive Fit Type=Vehicle Specific Fit；Brand=YITAMOTOR；Color=Black；Exterior=Textured；Item weight=‎17.56 pounds；Lens Curvature Description=‎Convex；Material=Glass; Acrylonitrile Butadiene Styrene (ABS)；Mounting type=Door Mount；Operation Mode=Power；Package dimension=‎25.2 x 15.04 x 14.76 inches；Placement on vehicle=Front; Right; Left；Special features=Adjustable; Foldable; Extendable; Lighted；Warranty=1 Year
 - 商品页质保：1 Year
 
-#### OE-YTEPTW-0216｜YITAMOTOR Towing Mirrors Compatible with 2014-2018 Silverado Sierra 1500, 2015-2019 Silverado Sierra 2500 HD 3500 HD, Power Heated Manually Folding Switchback LED Turn Signal Light (Black Inside)
-
-- 链接：https://www.oedro.com/products/yitamotor-towing-mirrors-compatible-with-2014-2018-silverado-sierra-1500-2015-2019-silverado-sierra-2500-hd-3500-hd-power-heated-manually-folding-switchback-led-turn-signal-light-black-inside-p-7859.html
-- 售价：180.99 USD（标示原价 299.99）；In Stock. Delivery in 3–5 Days
-- 适配：for 2014-2018 Chevrolet Silverado 1500 for 2014-2018 GMC Sierra 1500 for 2015-2019 Chevrolet Silverado 2500HD 3500 HD for 2015-2019 GMC Sierra 2500 HD 3500 HD for 2019 Chevrolet Silverado 1500 Legacy for 2019 GMC Sierra 1500 Limited Do not fit for 2014 Silverado/ Sierra 2500 HD 3500 HD Professional installation would be highly recommended
-- 规格：Automotive Fit Type=Vehicle Specific Fit；Brand=YITAMOTOR；Color=Black；Exterior=Textured；Item weight=22 pounds；Lens Curvature Description=‎Convex；Material=Glass; Acrylonitrile Butadiene Styrene (ABS)；Mounting type=Door Mount；Operation Mode=Power；Package dimension=25.2 x 15.04 x 14.76 inches；Placement on vehicle=Front; Right; Left；Special features=Adjustable; Foldable; Extendable; Lighted；Warranty=1 Year
-- 商品页质保：1 Year
-
 #### OE-MR-004_XS1Y｜YITAMOTOR Towing Mirrors Compatible with Chevy GMC 1999-2006 Silverado Sierra (2007 Classic Only) , 2000-2006 Chevy Tahoe Suburban 1500 2500 GMC Yukon XL Truck
 
 - 链接：https://www.oedro.com/products/yitamotor-chevy-tahoe-black-towing-mirrors-0004-p-6335.html
@@ -10063,3 +9397,549 @@ Saturday 8:00 AM-12:00 PM PST
 - 适配：Please make sure that the length of this Radiator core (Between Tanks) is 34 inches (NOT FOR 28"). FIT Models W/O Engine Oil Cooler (ONLY one side have Oil Cooler) For 2002 - 2013 Cadillac Escalade Base 5.3L, 6.0L & 6.2L For 2011 - 2013 Cadillac Escalade Luxury 6.2L For 2008 - 2013 Cadillac Escalade Platinum 6.2L For 2012 Cadillac Escalade Special Edition 6.2L For 2005 - 2013 Cadillac Escalade ESV 6.0L & 6.2L For 2005 - 2008 Cadillac Escalade EXT 6.0L & 6.2L For 2007 - 2013 Chevrolet Avalanche 5.3L & 6.0L For 2002 - 2006 Chevrolet Avalanche 1500 5.3L All Trims For 2005 - 2012 Chevrolet Silverado 1500 Base 4.3L For 2003 - 2005 Chevrolet Silverado 1500 Base 4.8L For 1999 - 2008 Chevrolet Silverado 1500 Base 5.3L For 2002 Chevrolet Silverado Custom 4.3L For 2004 - 2006 Chevrolet Silverado 1500 Hybrid 5.3L For 2005 - 2011 Chevrolet Silverado 1500 LS 4.3L For 2003 - 2013 Chevrolet Silverado 1500 LS 4.8L For 1999 - 2013 Chevrolet Silverado 1500 LS 5.3L For 2005 Chevrolet Silverado 1500 LS 6.0L For 2005 Chevrolet Silverado 1500 LT 4.3L For 2003 - 2013 Chevrolet Silverado 1500 LT 4.8 For 1999 - 2013 Chevrolet Silverado 1500 LT 5.3L For 2005 - 2009 Chevrolet Silverado 1500 LT 6.0L For 2010 - 2013 Chevrolet Silverado 1500 LT 6.2L For 2007 - 2013 Chevrolet Silverado 1500 LTZ 5.3L, 6.0L & 6.2L For 2005 - 2006 Chevrolet Silverado 1500 SS 6.0L For 2005 - 2013 Chevrolet Silverado 1500 WT 4.3L For 2003 - 2013 Chevrolet Silverado 1500 WT 4.8L For 2002 - 2013 Chevrolet Silverado 1500 WT 5.3L For 2010 - 2013 Chevrolet Silverado 1500 XFE 5.3L For 2004 Chevrolet Silverado 1500 Z71 4.3L, 4.8L & 5.3L For 2007 Chevrolet Silverado 1500 Classic 4.3L, 4.8L, 5.3L & 6.0L For 2001 - 2006 Chevrolet Silverado 1500 HD 6.0L For 2007 Chevrolet Silverado 1500 HD Classic 6.0L For 2003 - 2005 Chevrolet Silverado 2500 400 SS 5.3L For 2011 - 2012 Chevrolet Silverado 2500 Base 4.8L For 1999 - 2012 Chevrolet Silverado 2500 Base 5.3L For 1999 - 2000 Chevrolet Silverado 2500 Base 6.0L For 2007 Chevrolet Silverado 2500 Cheyenne 5.3L For 2013 Chevrolet Silverado 2500 LS 4.8L For 1999 - 2013 Chevrolet Silverado 2500 LS V8 5.3L For 1999 - 2000 Chevrolet Silverado 2500 LS 6.0L For 1999 - 2000 Chevrolet Silverado 2500 LT 5.3L For 1999 - 2000 Chevrolet Silverado 2500 LT 6.0L For 2000 - 2014 Chevrolet Suburban 1500 5.3L All Trims For 2000 Chevrolet Suburban 2500 6.0L All Trims For 2000 - 2014 Chevrolet Tahoe 4.8L, 5.3L & 6.2L All Trims For 2005 GMC Sierra 1500 Base 4.3L & 4.8L For 2002 - 2005 GMC Sierra 1500 Base 5.3L For 2005 - 2013 GMC Sierra 1500 Denali 6.0L & 6.2L For 2005 - 2006 GMC Sierra 1500 Hybrid 5.3L For 2006 GMC Sierra 1500 SL 4.3L For 2006 - 2013 GMC Sierra 1500 SL 4.8L For 2003 - 2013 GMC Sierra 1500 SL 5.3L For 2005 - 2013 GMC Sierra 1500 SLE 4.8L For 2003 - 2013 GMC Sierra 1500 SLE 5.3L For 2005 - 2009 GMC Sierra 1500 SLE 6.0L For 2010 - 2013 GMC Sierra 1500 SLE 6.2L For 2003 - 2013 GMC Sierra 1500 SLT 5.3L For 2005 - 2009 GMC Sierra 1500 SLT 6.0L For 2009 - 2013 GMC Sierra 1500 SLT 6.2L For 2005 - 2013 GMC Sierra 1500 WT 4.3L & 4.8L For 2003 - 2013 GMC Sierra 1500 WT 5.3L For 2010 - 2013 GMC Sierra 1500 XFE V8 5.3L For 2007 GMC Sierra 1500 Classic 4.3L, 4.8L, 5.3L & 6.0L All Trims For 2001 - 2006 GMC Sierra 1500 HD 6.0L All Trims For 2007 GMC Sierra 1500 HD Classic 6.0L All Trims For 1999 - 2000 GMC Sierra 2500 5.3L & 6.0L All Trims For 2007 - 2012 GMC Yukon Base 5.3L & 6.2L For 2001 - 2014 GMC Yukon Denali 6.0L & 6.2L For 2006 GMC Yukon SL 4.8L & 5.3L For 2000 - 2014 GMC Yukon SLE & SLT 4.8L & 5.3L For 2000 - 2014 GMC Yukon XL 1500 5.3L & 6.2L All Trims For 2000 GMC Yukon XL 2500 6.0L All Trims For 2008 - 2009 Hummer H2 Adventure, Base, Luxury 6.2L Details Core Material: Aluminum Tank Material: Plastic Core Dimension: 34'' (Core length) x 17'' (NOT FOR 28 inch) Core Thickness: 1" Inlet Diameter: 1.6'' Outlet Diameter: 1.3'' Row: 1 Transmission Oil Cooler: Include ( Notes: Only one side has oil cooler, Engine Oil Cooler is not included) Type of Transmission: Automatic or Manual Transmission Interchange Part Number: CU2423, GM3010275, GM3010475, Q2423, RAD2423, 15193108, 15252638, 15841571, 2423, 52486595, 52487604 Color: Black
 - 规格：Brand=YITAMOTOR；Color=Black；Core dimension=34" x 17"；Core material=Aluminum；Core thickness=1"；Inlet diameter=1.6"；Interchange part number=CU2423; GM3010275; GM3010475; Q2423; RAD2423; 15193108; 15252638; 15841571; 2423; 52486595; 52487604；Outlet diameter=1.3"；Row=1；Tank material=Plastic；Transmission oil cooler=Include ( Notes
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mjthkncmxx/SKU6392_Installation_Guide_1.pdf>)
+
+### YITAMOTOR · 农机与通用工具
+
+#### OE-FRSSPF-0137-YITA｜YITAMOTOR 10 Cubic Feet Dump Cart Steel Dump Trailer
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0137-p-6835.html
+- 售价：230.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 规格：Brand=YITAMOTOR；Capacity=500 lbs / 10 Cu. Ft.；Color=Black；Hopper Height=26.8 inches；Hopper Length=40.5 inches；Hopper Width=30.7 inches；Material=Steel；Warranty=1 Year；Weight=90.6 lbs
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/iicnabnrwy/SKU6835_Installation_Guide_1.pdf>)
+
+#### OE-AGAPPA-0006｜YITAMOTOR 15x6.00-6 Flat Free Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits John Deere, Lawn Tractors, More Riding Mowers | 3" Offset Hub, 3/4" Bearings (2 Pack)
+
+- 链接：https://www.oedro.com/products/yitamotor-15x600-6-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-john-deere-lawn-tractors-more-riding-mowers-3-inch-offset-hub-34-inch-bearings-2-pack-p-9611.html
+- 售价：99.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
+- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=19.26 Pounds；Load capacity=570 Pounds；Rim width=4.5 Inches；Section width=6 Inches；Size=15x6.00-6；Tread depth=4 Millimeters；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-AGAPPA-0005｜YITAMOTOR 15x6.00-6 Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits John Deere, Lawn Tractors, More Riding Mowers | 3" Centered Hub, 3/4" Bearings (2 Pack)
+
+- 链接：https://www.oedro.com/products/yitamotor-15x600-6-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-john-deere-lawn-tractors-more-riding-mowers-3-inch-centered-hub-34-inch-bearings-2-pack-p-9610.html
+- 售价：89.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
+- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=18.51 Pounds；Load capacity=570 Pounds；Rim width=4.5 Inches；Section width=6 Inches；Size=15x6.00-6；Tread depth=4 Millimeters；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-AGAPPA-0003｜YITAMOTOR 15x6.00-6 Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits John Deere, Lawn Tractors, More Riding Mowers | 3" Centered Hub, 3/4" Bearings, 570LBS (Set of 2)
+
+- 链接：https://www.oedro.com/products/yitamotor-15x600-6-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-john-deere-lawn-tractors-more-riding-mowers-3-inch-centered-hub-34-inch-bearings-570lbs-set-of-2-p-9608.html
+- 售价：79.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
+- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=18 pounds；Load capacity=570 Pounds；Rim width=4.5 Inches；Section width=6 Inches；Size=15x6.00-6；Tread depth=4 Millimeters；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-AGAPPA-0010｜YITAMOTOR 16x6.50-8 Flat Free Lawn Mower Tires & Wheel Assemblies, 4 Ply Tubeless Front Tires Replacement Fits Lawn Tractors, More Riding Mowers | 3" Offset Hub, 3/4" Bushings, 620LBS (2 Pack)
+
+- 链接：https://www.oedro.com/products/yitamotor-16x650-8-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-3-inch-offset-hub-34-inch-bushings-620lbs-2-pack-p-9614.html
+- 售价：109.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
+- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=28 Pounds；Load capacity=620 Pounds；Rim width=8 Inches；Section width=6.5 Inches；Size=16x6.50-8；Tread depth=‎6 Millimeters；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-AGAPPA-0008｜YITAMOTOR 16x6.50-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits Lawn Tractors, More Riding Mowers & Garden Vehicle | 3" Offset Hub, 3/4" Bushings, 620LBS (2 Pack)
+
+- 链接：https://www.oedro.com/products/yitamotor-16x650-8-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-3-inch-offset-hub-34-inch-bushings-620lbs-2-pack-p-9628.html
+- 售价：99.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
+- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=23.7 Pounds；Load capacity=620 Pounds；Rim width=8 Inches；Section width=6.5 Inches；Size=16x6.50-8；Tread depth=‎6 Millimeters；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-AGAPPA-0007｜YITAMOTOR 16x6.50-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits Lawn Tractors, More Riding Mowers & Garden Vehicle | 4" Centered Hub, 0.984" Bushings,620LBS(2 Pack)
+
+- 链接：https://www.oedro.com/products/yitamotor-16x650-8-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-3-inch-centered-hub-34-inch-bushings620lbs2-pack-p-9627.html
+- 售价：99.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
+- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=23.7 Pounds；Load capacity=620 Pounds；Rim width=8 Inches；Section width=6.5 Inches；Size=16x6.50-8；Tread depth=‎6 Millimeters；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-AGAPPA-0009｜YITAMOTOR 16x6.50-8 Lawn Mower Tires & Wheels Assemblies, 4-Ply Tubeless Pneumatic Tires, 4" Centered Hub, 0.98" Bearing Bore, 620 lb Load Capacity
+
+- 链接：https://www.oedro.com/products/yitamotor-16x650-8-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-3-inch-centered-hub-34-inch-bushings-620lbs-2-pack-p-9613.html
+- 售价：109.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
+- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=28 Pounds；Load capacity=620 Pounds；Rim width=8 Inches；Section width=6.5 Inches；Size=16x6.50-8；Tread depth=‎6 Millimeters；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-FRSSPF-0039-YITA｜YITAMOTOR 2'' Forklift Trailer Hitch Receiver for Dual Pallet Forks, 6500lbs Towing Capacity Forklift Tow Hitch Attachment Adapter for 2'' Class III & IV Inserts
+
+- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0039-p-6774.html
+- 售价：129.99 USD（标示原价 299.99）；In Stock. Delivery in 3–5 Days
+- 适配：Widely used in heavy-duty work of industrial, agriculture, and construction business. it can be used for various occasions, such as a boat, RV, trailer, camping accessories, etc. For your safety, professional installation recommended.
+- 规格：Brand=YITAMOTOR；Capacity=6500 LBS；Finish type=Powder coated；Fits forks=Up to 5.55" Width；Height=5.12"；Length=14.02"；Material=1/2" thick Steel；Trailer hitch receiver=2"*2"；Warranty=1 Year；Weight=47.18 LBS；Width=11"
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/enegkbgvlr/SKU6774_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0271｜YITAMOTOR 2000 LBS Heavy Duty Platform Truck Push Cart Dolly, Foldable Large Flatbed Cart with 6" Swivel Wheels, Steel Platform Dolly Moving Cart Hand Truck for Groceries, Garage (36" x 24")
+
+- 链接：https://www.oedro.com/products/yitamotor-2000-lbs-heavy-duty-platform-truck-push-cart-dolly-foldable-large-flatbed-cart-with-6-inch-swivel-wheels-steel-platform-dolly-moving-cart-hand-truck-for-groceries-garage-36-inch-x-24-inch-p-7386.html
+- 售价：199.99 USD（标示原价 309.99）；In Stock. Delivery in 3–5 Days
+- 规格：Brand=YITAMOTOR；Color=Silver；Item weight=62.8 Pounds；Load capacity=2000 Pounds；Material=Alloy steel；Package Dimensions=37.4 x 26.3 x 5.9 inches；Warranty=1 Year
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bccxhzceaj/SKU7386_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0272｜YITAMOTOR 2000lbs Platform Truck Cart with Cage, 6-in-1 Foldable Heavy Duty Hand Truck Flatbed Cart with 6" Swivel Casters, Multi-Functional Push Dolly for Grocery, Laundry, Warehouse, Storage
+
+- 链接：https://www.oedro.com/products/yitamotor-2000lbs-platform-truck-cart-with-cage-6-in-1-foldable-heavy-duty-hand-truck-flatbed-cart-with-6-inch-swivel-casters-multi-functional-push-dolly-for-grocery-laundry-warehouse-storage-p-7387.html
+- 售价：209.99 USD（标示原价 409.99）；In Stock. Delivery in 3–5 Days
+- 规格：Brand=YITAMOTOR；Color=Silver；Item weight=76 pounds；Load capacity=2000 Pounds；Material=Steel；Package dimension=39 x 26 x 42 inches；Warranty=1 Year
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/eihshkirud/SKU7387_Installation_Guide_1.pdf>)
+
+#### OE-AGAPPA-0001｜YITAMOTOR 20x10.00-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Tubeless Front Tires Replacement Fits Lawn Tractors, More Riding Mowers & Garden Vehicle | 3/4" Bore Hole, 3/16" Keyway,1200LBS (2 Pack)
+
+- 链接：https://www.oedro.com/products/yitamotor-20x1000-8-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-34-inch-bore-hole-316-inch-keyway1200lbs-2-pack-p-9615.html
+- 售价：180.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
+- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=39.68 Pounds；Load capacity=1200 Pounds；Rim width=8 Inches；Section width=10 Inches；Size=20x10.00-8；Tread depth=7 Millimeters；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-AGAPPA-0002｜YITAMOTOR 20x8.00-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Tubeless Front Tires Replacement Fits Lawn Tractors, More Riding Mowers & Garden Vehicle | 3/4" Bore Hole, 3/16" Keyway, 960LBS (2 Pack)
+
+- 链接：https://www.oedro.com/products/yitamotor-20x800-8-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-34-inch-bore-hole-316-inch-keyway-960lbs-2-pack-p-9616.html
+- 售价：149.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
+- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Item weight=33.59 Pounds；Load capacity=960 Pounds；Rim width=8 Inches；Section width=8 Inches；Size=20x8.00-8；Tread depth=5 Millimeters；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-YTFRPF-0203｜YITAMOTOR 21 Pine Straw Rake with 2" Receiver for Lawn Tractors ATVs / UTVs Implement Lift
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0203-p-6856.html
+- 售价：269.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
+- 适配：21 Pine Straw Rake with 2" Receiver for Lawn Tractors ATVs / UTVs Implement Lift
+- 规格：Brand=YITAMOTOR；Material=Heavy duty steel；Quantity of steel tines=21；Weight=58lbs；Width=60"
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bxjhtkulyn/SKU6856_Installation_Guide_1.pdf>)
+
+#### OE-FRSSPF-0121-YITA｜YITAMOTOR 21" Fork Length Clamp-On Debris Forks Fit 60" Loader Buckets Skid Steers 4000LBS
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-skid-quick-tach-conversion-0121-p-6814.html
+- 售价：309.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
+- 适配：Compatible with 60" or Bigger size Tractor Buckets. Widely in farms, factories, and warehouses for highly efficient mechanical loading/unloading, stacking, and short-distance transportation, the pallet fork easily handles palletized loads. For your safety, professional installation is recommended.
+- 规格：Brand=YITAMOTOR；Fork Line Height=2"；Fork Line Length=21"；Fork Line Width=2"；Frame Width=60"；Material=50 structural steel；Max capacity=4000 LBS；Total length=31"；Warranty=1 Year；Weight=94 lbs
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fexqorcajw/SKU6814_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0295+0274X2｜YITAMOTOR 2500 lbs Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 42" Fork Blades for Loaders Tractors Quick Tach Mount
+
+- 链接：https://www.oedro.com/products/yitamotor-2500-lbs-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-42-inch-fork-blades-for-loaders-tractors-quick-tach-mount-p-9459.html
+- 售价：749.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
+- 适配：Suitable for most loaders and tractors; Compatible with Bobcat Skid Steer, New Holland and Kubota tractors; Ideal for handling most farm, warehouse and construction site work
+- 规格：Brand=YITAMOTOR；Color=Black；Material=Alloy steel；Package Dimensions=3.54 x 1.18 x 42.12 inches；Power Source=Hand_powered；Warranty=1 Year；Weight capacity=2500 lbs
+- 商品页质保：1 Year
+
+#### OE-FRSSPF-0117-YITA｜YITAMOTOR 28" Width Disc Plow Harrow with Universal 2" Receiver Mount for ATV UTV Black
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-disc-plow-harrow-mount-0117-p-6810.html
+- 售价：229.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
+- 适配：Compatible with any ATV or UTV model (not compatible with lawnmowers)
+- 规格：Brand=YITAMOTOR；Color=Black；Cut Width=28 inches；Material=Steel；Size=27.95*18.89*6.69 inches；Warranty=1 Year；Weight=50 lbs
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6810.pdf>)
+
+#### OE-FRSSPF-0040-YITA｜YITAMOTOR 3 Point Hitch Ballast Box, 800 lbs Tractor Ballast Box with 2'' Quick Hitch Receiver for 3 Point Category 1 Tractors, Loaders and Skid Steers, Red
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-ballast-box-0040-p-6780.html
+- 售价：199.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
+- 适配：Fits for 3 point category 1 tractors and skid steers. Fits for a 2" hitch ball receiver. (Hitch ball receiver is not included) Widely used in heavy-duty work of industrial, agricultural, and construction business. With 800lbs capacity, it can be used on various occasions. Please do not abuse, misuse or overload the use of this product. For your safety, professional installation recommended.
+- 规格：Bottom to the center of lower lift pin=8"；Box Dimensions=27" x 16" x 26"；Brand=YITAMOTOR；Fork Pocket=6"；Material=Coated welded steel；Max capacity=800 LBS；Tool holder pocket diameter=3"；Volume=5.3 cubic meters ft；Warranty=1 Year；Weight=83.78 LBS
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/jqmlwcmmui/SKU6780_Installation_Guide_1.pdf>)
+
+#### OE-FRSSPF-0047-YITA｜YITAMOTOR 3 Point Hitch Pallet Fork, 1500lbs Capacity Adjustable Pallet Fork Quick Hitch for Category 1
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0047-p-6793.html
+- 售价：309.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
+- 适配：Widely used in farms, factories, and warehouses for highly efficient mechanical loading/unloading, stacking, and short-distance. For your safety, professional installation recommended.
+- 规格：Adjustment size ranges=29" to 40”；Brand=YITAMOTOR；Fork Blades Spacing=20.86"；Fork Tine Size:=47" L x 3" W x 2" H；Material=Coated welded steel；Max capacity=1500 LBS；Overall Size=50" L x 55" W x 25.4" H；Warranty=1 Year；Weight=91.7 LBS
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vlycxbdnbi/SKU6793_Installation_Guide_1.pdf>)
+
+#### OE-FRSSPF-0082-yita｜YITAMOTOR 3 Point Quick Hitch for Category 1 Tractor, 3000 lbs 3-Pt Attachment with 2" Receiver Trailer Hitch Adaptation with 5 Level Adjustable Bolt
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0082-p-6800.html
+- 售价：169.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
+- 适配：Compatible with CAT 1 3-Pt Tractor
+- 规格：Brand=YITAMOTOR；Capacity=3000 LBS；Color=Black；Finish type=Powder coated；Material=Alloy steel；Overall Weight=61.73lb；Overall length=30.2"；Warranty=1 Year
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dyjdtzvboo/SKU6800_Installation_Guide_1.pdf>)
+
+#### OE-FRSSPF-0179-YITA｜YITAMOTOR 3 Point Quick Hitch for Category 1 Tractor, 3000 lbs 3-Pt Attachment with 2" Receiver Trailer Hitch Adaptation with 5 Level Adjustable Bolt
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0179-p-6826.html
+- 售价：159.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 适配：Compatible with CAT 1 3-Pt Tractor
+- 规格：Brand=YITAMOTOR；Capacity=3000 LBS；Color=Green；Finish type=Powder coated；Material=Alloy steel；Overall length=30.2"；Warranty=1 Year；Weight=61.73 LBS
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lrxupcajmp/SKU6826_Installation_Guide_1.pdf>)
+
+#### OE-AGAPPA-0044｜YITAMOTOR 3 Point Quick Hitch with Upgrade Versatile Adapter & 2" Receiver for Category 1 Tractors, 3000 lbs 3-Pt Trailer Hitch Attachment with 5 Level Adjustable Bolt (Green)
+
+- 链接：https://www.oedro.com/products/yitamotor-3-point-quick-hitch-with-upgrade-versatile-adapter-and-2-inch-receiver-for-category-1-tractors-3000-lbs-3-pt-trailer-hitch-attachment-with-5-level-adjustable-bolt-green-p-9498.html
+- 售价：169.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 适配：Compatible with CAT 1 3-Pt Tractor
+- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Capacity=3000 LBS；Color=Green；Finish type=Powder coated；Item weight=63.2 pounds；Material=Alloy steel；Package Dimensions=31.29 x 24.6 x 9.64 inches；Vehicle service type=Tractor；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-FRSSPF-0130-YITA｜YITAMOTOR 3 Point Tractor Ballast Box for Category 1 Tractors, 800 lbs Weight Ballast Height Box Attachment with 2'' Quick Trailer Hitch Receiver for Tractors, Loaders and Skid Steers, Green
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0130-p-6804.html
+- 售价：199.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
+- 适配：Fits 3-point category 1 tractor and skid steers. Fits for a 2" hitch ball receiver. (Hitch ball receiver is not included) Widely used in heavy-duty work of industrial, agricultural, and construction businesses. With 800 lbs capacity, it can be used on various occasions. Please do not abuse, misuse or overload the use of this product. For your safety, professional installation is recommended.
+- 规格：Box Dimensions=27.55*25.59*18.89 inches；Brand=YITAMOTOR；Material=Coated welded steel；Max capacity=800 LBS；Warranty=1 Year；Weight=83.78 LBS
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/gfxhanvzzp/SKU6804_Installation_Guide_1.pdf>)
+
+#### OE-FRSSPF-0051-YITA｜YITAMOTOR 3 Point Trailer Hitch with 2 Inch Receiver, 49" Hay Bale Spear & 2 Stabilizer Spears with Trailer Gooseneck Ball Drawbar for Category 1 Tractor, 3000 lbs Capacity
+
+- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0051-p-6763.html
+- 售价：220.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
+- 适配：Fit for Category 1 Tractor Widely used in heavy-duty work of industrial and construction. For your safety, professional installation recommended.
+- 规格：Bottom Hole Diameter=1.26"；Bottom receiver size=2"*2"；Brand=YITAMOTOR；Material=0.3" thick steel；Middle Hole Diameter=1.26"；Overall height=19"；Overall length=49"；Overall width=26"；Stabilizer spears=17"；Top receiver size=2.52"；Trailer Ball Size=1-7/8 trailer ball；Warranty=1 Year；Weight=68.34LBS
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/jhbdiukqqq/SKU6763_Installation_Guide_1.pdf>)
+
+#### OE-FRSSPF-0042-YITA｜YITAMOTOR 3 Point Trailer Hitch with 2" Receiver for Category 1 Tractors, 3000 lbs Capacity Tow Hitch with Trailer Gooseneck Ball Drawbar
+
+- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0042-p-6764.html
+- 售价：139.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 适配：Designed for category 1 tractors. With standard 2” receiver hitch and trailer ball. For your safety, professional installation recommended.
+- 规格：Bottom Hole Diameter=1.26"；Bottom receiver size=2"*2"；Brand=YITAMOTOR；Material=0.3" thick steel；Middle Hole Diameter=1.26"；Overall height=19"；Overall width=26"；Top receiver size=2.52"；Trailer Ball Size=1-7/8 trailer ball；Warranty=1 Year；Weight=35.71 LBS
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/cdpzmacnus/SKU6764_Installation_Guide_1.pdf>)
+
+#### OE-FRSSMP-0007-YITA｜YITAMOTOR 3/8" Skid Steer Attachment Plate Universal Quick Attach Mount Plate Compatible with Kubota, Bobcat Skid Steers and Tractors
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-quick-attach-mount-plate-0007-p-6772.html
+- 售价：169.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 适配：It is compatible with skid steers and tractors with a universal quick-attach mounting system, especially fitting Kubota and Bobcat skid steers and tractors. Mention: Please confirm your skid steer or tractor model and specs before purchase. For your safety, professional installation is recommended.
+- 规格：Brand=YITAMOTOR；Inside width=44.29；Length=16.81；Material=Grade 50 steel；Outside width=45.2；Thickness=3/8 inches；Warranty=1 Year；Weight=99.21 lbs
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/iqepezdhfv/SKU6772_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0270｜YITAMOTOR 39" Hay Spear Bale Spears Universal HD Front Skid Steer Tractor Loader Bucket Attachment, 3000 LB Capacity
+
+- 链接：https://www.oedro.com/products/yitamotor-39-inch-hay-spear-bale-spears-universal-hd-front-skid-steer-tractor-loader-bucket-attachment-3000-lb-capacity-p-7579.html
+- 售价：299.99 USD（标示原价 569.99）；In Stock. Delivery in 3–5 Days
+- 适配：Effortless handling of hay, greatly improving work efficiency and saving time and effort in agricultural, landscaping, yard, and pasture applications. For your safety, professional installation is recommended.
+- 规格：Brand=YITAMOTOR；Color=Black; Red；Item weight=93 pounds；Load capacity=3000 Pounds；Material=Steel；Package Dimensions=33.66 x 26.58 x 7.48 inches；Power Source=Hand_powered；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-YTFRPF-0296+0273x2｜YITAMOTOR 4000 lbs Skid Steer Pallet Fork Attachment, 45" Fork Frame with 48" Fork Blades for Kubota Bobcat Loaders, Tractors & Skid Steers
+
+- 链接：https://www.oedro.com/products/yitamotor-45-inch-skid-steer-pallet-fork-frame-pallet-forks-4000lbs-48-inch-fork-blades-for-kubota-bobcat-skid-steer-quick-tach-loaders-tractors-p-7891.html
+- 售价：759.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
+- 适配：This Pallet Fok Frame is compatible with a wide range of skid steers, loaders, and tractors, including models from New Holland, Bobcat, and Kubota. It features a universal skid steer-style quick connect system, allowing for easy and secure attachment. Compatible with Universal Skid Steer Quick Attach (SSQA) system.
+- 规格：Brand=YITAMOTOR；Color=Black；Material=Metal；Package Dimensions=‎47 x 37 x 7.8 inches；Power Source=Hand_powered；Warranty=1 Year；Weight capacity=4000lbs
+- 商品页质保：1 Year
+
+#### OE-FRSSPF-0071-YITA｜YITAMOTOR 4000lbs 46" Skid Steer Pallet Fork Frame with Bale Spear Sleeve Fits John Deere Loaders
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0071-p-6820.html
+- 售价：409.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
+- 适配：Fits JD loaders and tractors only.
+- 规格：Brand=YITAMOTOR；Material=Coated welded steel；Overall height=30 inches；Overall Length=50 inches；Weight=127.9 lbs
+
+#### OE-FRSSPF-0032-YITA｜YITAMOTOR 4000lbs Clamp on 60" Pallet Forks with Adjustable Stabilizer Bar
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0032-p-6767.html
+- 售价：189.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 适配：It is an essential piece of farm equipment. Compatible with most loader bucket skid steer tractors. Widely used to move fence posts, lumber, pallets, and logs around. For your safety, professional installation recommended.
+- 规格：Brand=YITAMOTOR；Bucket lip gap=2.48"；Fork height=1.97"；Fork length=43"；Fork width=3.7"；Material=Coated welded steel；Stabilizer bar=Adjusted from 18" to 34" W(inside the forks)；Total length=60"；Warranty=1 Year；Weight=89.2 LBS
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/pillrjjoms/SKU6767_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0298+0273x2｜YITAMOTOR 4000lbs HD Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 48" Fork Blades for Tractors Quick Tach Mount,Orange
+
+- 链接：https://www.oedro.com/products/yitamotor-4000lbs-hd-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-48-inch-fork-blades-for-tractors-quick-tach-mountorange-p-7738.html
+- 售价：749.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
+- 适配：Easily attach this Pallet Fork Frame to a wide range of skid steers, loaders, and tractors including popular models like New Holland, Bobcat Skid Steer, and Kubota tractors.
+- 规格：Brand=YITAMOTOR；Color=Orange; Black；Item weight=‎145 pounds；Material=Stainless Steel；Package dimension=41 x 7 x 47 inches；Power Source=Hand_powered；Warranty=1 Year；Weight capacity=4000lbs
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/hnolebgtxu/SKU7738_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0172｜YITAMOTOR 4000lbs Pallet Fork Frame Attachment, 45" Skid Steer Pallet Fork Frame with 2" Hitch Receiver & Spear Sleeves for Loaders Tractors Quick Tach Mount
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0172-p-6845.html
+- 售价：520.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
+- 适配：Suitable for most loaders and tractors; Compatible with Bobcat Skid Steer, New Holland, and Kubota tractors; Ideal for handling most farm, factory, warehouse, and construction site work
+- 规格：Brand=YITAMOTOR；Compatible with=This skid steer fork is suitable for skid steer, tractor, and loaders such as Bobcat, Kubota；Height=35"；Length=45"；Material=Steel；Pallet fork frame's total weight=136 lbs；Width=4"
+
+#### OE-YTFRPF-0215｜YITAMOTOR 4000lbs Pallet Fork Frame, 46" Skid Steer Pallet Fork Frame for Kubota Bobcat Skid Steer Loaders Tractors, Green Steel
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0215-p-6859.html
+- 售价：429.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
+- 适配：This Pallet Fork Frame is suitable for skid steer, tractor, and loaders such as Bobcat, Kubota and John Deere
+- 规格：Brand=YITAMOTOR；Color=Green；Condition=100% brand new；Dimension=47.05 x 39.96 x 8.07 inches；Frame length=45"；Material=Q235 steel；Overall Hight of Frame=37.8"；Warranty=1 Year；Weight=137.79lbs；Weight capacity=4000lbs
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/harssvgyqy/SKU6859_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0172+0273X2｜YITAMOTOR 4000lbs Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 48" Fork Blades for Loaders Tractors Quick Tach Mount
+
+- 链接：https://www.oedro.com/products/yitamotor-4000lbs-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-48-inch-fork-blades-for-loaders-tractors-quick-tach-mount-p-7261.html
+- 售价：729.99 USD（标示原价 1,099.99）；In Stock. Delivery in 3–5 Days
+- 适配：The frontier pallet fork compatible with Bobcat Skid Steer, New Holland and Kubota tractors; Ideal for handling most farm, factory, warehouse and construction site work . For your safety, professional installation is recommended.
+- 规格：Brand=YITAMOTOR；Color=Black；Material=Alloy steel；Max Load=4000Lbs；Package Dimensions=48 x 36 x 8 inches；Power Source=Hand_powered；Size=‎48 Inch; 45 Inch；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-YTFRPF-0125+0273X2｜YITAMOTOR 4000lbs Skid Steer Pallet Fork Attachment, 48" Fork Blades and 45" Pallet Fork Frame for Loaders Tractors Quick Tach Mount
+
+- 链接：https://www.oedro.com/products/yitamotor-4000lbs-skid-steer-pallet-fork-attachment-48-inch-fork-blades-and-45-inch-pallet-fork-frame-for-loaders-tractors-quick-tach-mount-p-7184.html
+- 售价：759.99 USD（标示原价 1,099.99）；In Stock. Delivery in 3–5 Days
+- 适配：The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors. Compatible with Universal Skid Steer Quick Attach (SSQA) system. For your safety, professional installation is recommended.
+- 规格：Brand=YITAMOTOR；Capacity=4000lbs；Color=Black；Condition=100% brand new；Package Dimensions=45 x 30 x 3 inches；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-YTFRPF-0293+0273x2｜YITAMOTOR 4000lbs Universal Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 48" Fork Blades, Quick Attach Pallet Fork for Tractors Loaders
+
+- 链接：https://www.oedro.com/products/yitamotor-4000lbs-universal-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-48-inch-fork-blades-quick-attach-pallet-fork-for-tractors-loaders-p-7890.html
+- 售价：709.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
+- 适配：This pallet fork frame is compatible with a wide range of loaders and tractors, including popular brands such as Bobcat Skid Steer, New Holland, and Kubota tractors. It is an ideal tool for various applications in farm, factory, warehouse, and construction site work. Professional installation would be highly recommended
+- 规格：Brand=YITAMOTOR；Color=Black；Material=Alloy steel；Package dimension=23.4 x 38 x 45.4 inches；Power Source=Hand_powered；Warranty=1 Year；Weight capacity=4000lbs
+- 商品页质保：1 Year
+
+#### OE-FRSSPF-0078X2-YITA｜YITAMOTOR 42" Pallet Fork Blades, 2500lbs Capacity Forklift Blades for Tractors Loaders Skid Steer Attachment, 2 Packs
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0078-p-6784.html
+- 售价：389.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
+- 适配：The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
+- 规格：Brand=YITAMOTOR；Material=Coated welded steel；Overall height=22"；Overall width=4"；Overall Length=42"；Warranty=1 Year；Weight=149.92 lbs
+- 商品页质保：1 Year
+
+#### OE-FRSSPF-0135-YITA｜YITAMOTOR 42" Tow Behind Lawn Sweeper Leaf Collector Sweeper for Lawn
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-tow-behind-lawn-sweeper-0135-p-6833.html
+- 售价：249.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
+- 规格：Brand=YITAMOTOR；Capacity=12.9 Cu. Ft.；Color=Black；Height=23.6 inches；Material=Steel；Warranty=1 Year；Weight=68.78 lbs；Width=42 inches
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/gydwyraezh/SKU6833_Installation_Guide_1.pdf>)
+
+#### OE-FRSSPF-0030-YITA｜YITAMOTOR 43" Clamp on Pallet Forks, 2000lbs Skid Steer Tractor Bucket Fork
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0030-p-6782.html
+- 售价：129.99 USD（标示原价 299.99）；In Stock. Delivery in 3–5 Days
+- 适配：It is an essential piece of farm equipment. Compatible with most loader bucket skid steer tractors. Widely used to move fence posts, lumber, pallets, and logs around. For your safety, professional installation recommended.
+- 规格：Brand=YITAMOTOR；Bucket lip gap=2.48"；Fork height=1.97"；Fork tine length=30"；Fork width=2.95"；Material=Coated welded steel；Total length=43"；Warranty=1 Year；Weight=51lb
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wvgnrlnomc/SKU6782_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0213｜YITAMOTOR 45" Pallet Fork Frame, 4000lbs Skid Steer Pallet Fork Frame for Kubota Bobcat Skid Steer Quick Tach Loaders Tractors, 2" Receiver Hitch
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0213-p-6883.html
+- 售价：509.99 USD（标示原价 609.99）；In Stock. Delivery in 3–5 Days
+- 适配：This Pallet Fork Frame is compatible with a wide range of skid steers, loaders, and tractors, including popular models such as New Holland, Bobcat Skid Steer, and Kubota tractors. It features a universal skid steer style quick connect for easy attachment.
+- 规格：Brand=YITAMOTOR；Color=Black；Dimension=46.85 x 35.43 x7.28 inches；Frame length=45.47"；Material=Q235 steel；Overall Hight of Frame=34.52"；Weight=123.46lbs；Weight capacity=4000lbs
+
+#### OE-FRSSPF-0036-YITA｜YITAMOTOR 46" Pallet Fork 2000lbs Attachments for Tractors and Loaders
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-5354-p-6868.html
+- 售价：469.99 USD（标示原价 599.99）；In Stock. Delivery in 3–5 Days
+- 适配：Widely used in heavy-duty work of industrial and construction business. Adapt to most tractors, loaders, and lawnmowers, such as Kubota, Deere, and other models. For your safety, professional installation recommended.
+- 规格：Automotive Fit Type=Universal Fit；Brand=YITAMOTOR；Color=Black；Finish type=Powder coated；Fork Blades Spacing=20.86"；Fork Tine Size:=46" L x 4" W x 2" H；Item weight=‎150 Pounds；Material=Coated welded steel；Max capacity=2000 Pounds；Package Dimensions=‎47 x 34.5 x 0.06 inches；Trailer Hitch Ball=1-7/8 diameter；Warranty=1 Year
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/suxrvrkzjw/SKU6868_Installation_Guide_1.pdf>)
+
+#### OE-FRSSMP-0009+FRSSPF-0077X2-YITA｜YITAMOTOR 48" 4000lbs Skid Steer Pallet Fork Quick Attach W/Receiver Hitch & Spear Sleeves
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-skid-steer-0077-p-6803.html
+- 售价：729.99 USD（标示原价 999.99）；In Stock. Delivery in 3–5 Days
+- 适配：The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
+- 规格：Brand=YITAMOTOR；Item weight=335.11lbs；Material=Coated welded steel；Overall height=22"；Overall width=4"；Overall Length=48"；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-FRSSPF-0043-YITA｜YITAMOTOR 48" Bucket Clamp-On Pallet Fork 2500 lbs Attachments
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0043-p-6779.html
+- 售价：209.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
+- 适配：Compatible with 48” or Bigger size Tractor Buckets. Widely in farms, factories, and warehouses for highly efficient mechanical loading/unloading, stacking, and short-distance transportation, the pallet fork easily handles palletized loads. Note: This Clamp on Debris Forks can withstand up to 2500 pounds. After testing, as long as it does not exceed the product's bearing range, the bucket will not bend. Before purchasing, please confirm whether the tractor bucket is suitable for installing this Clamp on Debris Forks. For your safety, professional installation is recommended.
+- 规格：Brand=YITAMOTOR；Fork Line Height=2"；Fork Line Length=21"；Fork Line Width=2"；Frame Width=42"；Material=50 structural steel；Max capacity=2500 LBS；Total length=31"；Warranty=1 Year；Weight=71 LBS
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bruuydvoeb/SKU6779_Installation_Guide_1.pdf>)
+
+#### OE-FRSSPF-0077X2-YITA｜YITAMOTOR 48" Pallet Fork Blades, 4000lbs Capacity Forklift Blades for Tractors Loaders Skid Steer Attachment, 2 Packs
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0077-p-6785.html
+- 售价：499.99 USD（标示原价 709.99）；In Stock. Delivery in 3–5 Days
+- 适配：The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
+- 规格：Brand=YITAMOTOR；Material=Coated welded steel；Overall height=22"；Overall width=4"；Overall Length=48"；Warranty=1 Year；Weight=198.42 lbs
+- 商品页质保：1 Year
+
+#### OE-FRSSPF-0125-YITA｜YITAMOTOR 48" Pallet Fork Frame 5000lbs Skid Steer Heavy-Duty Attachment Quick Tach Tractor
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0125-p-6811.html
+- 售价：369.99 USD（标示原价 699.99）；In Stock. Delivery in 3–5 Days
+- 适配：Fits almost all skid steers, loaders, and tractors such as the New Holland, Bobcat Skid Steer, and Kubota tractors.
+- 规格：Brand=YITAMOTOR；Color=Black；Dimension=49.8 x 41.73 x 7.87 inches；Material=Steel Steel；Warranty=1 Year；Weight=145.51 lbs；Weight capacity=5000 lbs；Width=48 inches
+- 商品页质保：1 Year
+
+#### OE-FRSSPF-0136-YITA｜YITAMOTOR 48" Tow Behind Lawn Sweeper Leaf Collector Sweeper for Lawn
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-tow-behind-lawn-sweeper-0136-p-6834.html
+- 售价：279.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
+- 规格：Brand=YITAMOTOR；Capacity=20 Cu. Ft.；Color=Black；Height=23.6 inches；Material=Steel；Warranty=1 Year；Weight=78.71 lbs；Width=48 inches
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/chbfqabifc/SKU6834_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0087｜YITAMOTOR 48.7" Adjustable Disc Bedder, Heavy Duty Garden Disc Plow Compatible for Category 1, 3 Point Quick Hitch for Tractor
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0087-p-6869.html
+- 售价：399.99 USD（标示原价 699.99）；In Stock. Delivery in 3–5 Days
+- 适配：3 POINT QUICK HITCH COMPATIBLE: The Category 1, 3 point disc bedder seamlessly integrates with tractor quick hitches.
+- 规格：Brand=YITAMOTOR；Color=Black；Item Package Quantity=1；Item weight=112.4 pounds；Material=Alloy steel；Package dimension=48.7 x 16 x 38 inches
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dixcyjussj/SKU6869_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0290｜YITAMOTOR 60 lb Walk Behind Lawn and Garden Spreader for Seeds and Fertilizer with Easy to Use Flow Control
+
+- 链接：https://www.oedro.com/products/yitamotor-60-lb-walk-behind-lawn-and-garden-spreader-for-seeds-and-fertilizer-with-easy-to-use-flow-control-p-7390.html
+- 售价：85.99 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
+- 规格：Brand=YITAMOTOR；Color=Black; Green；Item model number=60lb；Item weight=10.11 pounds；Material=Plastic; Steel；Package dimension=19 x 25 x 16 inches
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fzdizatigk/SKU7390_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0139｜YITAMOTOR 60" ATV Tow Behind Lawn Rake Durable Corrosion Resistant Steel Pine Straw Rake
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-tow-behind-lawn-sweeper-0139-p-6842.html
+- 售价：225.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
+- 适配：Ideal For Yard Debris: A landscape rake is ideal for pine needles, straw, leaves, grass, and other yard debris.
+- 规格：Brand=YITAMOTOR；Color=Black；Overall Weight=66.14lbs；Product dimension=60.63*14.56*6.69 in；Rake material=Durable steel；Weight=71.21 lbs；Wheel Material=Rubber；Working width=60"(5ft)
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wbvdcxwiso/SKU6842_Installation_Guide_1.pdf>)
+
+#### OE-FRSSPF-0045-YITA｜YITAMOTOR 60" Clamp on Pallet Forks 2000LB with Adjustable Stabilizer Bar
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0045-p-6794.html
+- 售价：169.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 适配：It is an essential piece of farm equipment. Compatible with most loader bucket skid steer tractors. Widely used to move fence posts, lumber, pallets, and logs around. For your safety, professional installation recommended.
+- 规格：Brand=YITAMOTOR；Bucket lip gap=2.48"；Fork height=1.97"；Fork width=2.95"；Material=Coated welded steel；Stabilizer bar=Adjusted from 18" to 34" W(inside the forks)；Total length=60"；Warranty=1 Year；Weight=62LB
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mqblctdkpr/SKU6794_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0208｜YITAMOTOR 72" Durable Powder Coated Steel Pine Straw Rake Steel Spring Landscape Rake Attaches to Cat 0 Cat 1,3 Point Hitch for Tractor, Yellow
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0208-p-6881.html
+- 售价：329.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
+- 适配：The rake conveniently attaches to a Class 0 or Class 1 3-point suspension, enabling easy connection to a trailer or tractor when working on larger areas. With its durable powder-coated steel construction, this 3-point, 72-inch pine rake enables you to accomplish yard work quickly and effectively.
+- 规格：Brand=YITAMOTOR；Color=Black; Yellow；Item dimension=39.76* 23.62* 5.12 inche；Item weight=76.26lb；Material=Heavy duty steel；Warranty=1 Year
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wmtldgnzlb/SKU6881_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0218｜YITAMOTOR Aluminum Tri-Fold Ramp with Treads, 1500 lbs ATV Ramp, Folding Loading Ramp with Load Strap for Motorcycle, Trailer, Tractor, Truck, ATV/UTV, Lawnmower, Snow Blower, 69" x 44", 1pc
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0218-p-6884.html
+- 售价：269.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
+- 适配：These portable ramps are versatile and essential for a wide range of outdoor activities. They can be used with ATVs, UTVs, pickup trucks, trailers, motorcycles, dirt bikes, lawn mowers, snow blowers, and more.
+- 规格：Brand=YITAMOTOR；Expanded size=69" x 44" /1752.6 x 1117.6mm；Material=Aluminum；Product dimension=69"L x 44"W x 2"H；Weight=31.2lb；Weight capacity=1500lbs
+
+#### OE-YTFRPF-0201｜YITAMOTOR ATV UTV 6 x 3 Feet Heavy Duty Durable Drag Mat Zinc and Steel Mesh Field Surface Leveling Drag Mat for Manual or Vehicle Pulling
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0201-p-6878.html
+- 售价：149.99 USD（标示原价 309.99）；In Stock. Delivery in 3–5 Days
+- 适配：This drag mat offers a wide range of uses, including leveling driveways, yards, and baseball diamonds, grading fine soil, creating food plots, maintaining parking lots, and handling infield jobs with ease.
+- 规格：Brand=YITAMOTOR；Item Width=3 FT；Item length=6 FT；Item weight=38 lbs；Material=Zinc; Steel；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-YTFRPF-0195｜YITAMOTOR ATV/UTV Scrape Blade Implement 42" Tow Behind Box Scraper 2" Inside Diameter Fits ATV/UTV Manual Implement Lift
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0195-p-6876.html
+- 售价：229.99 USD（标示原价 409.99）；In Stock. Delivery in 3–5 Days
+- 适配：42" Tow Behind Box Scraper Blade "2 ID Fits ATV/UTV Manual Implement Lift
+- 规格：Brand=YITAMOTOR；Color=Black；Inside diameter=2"；Length=42.9"；Material=Steel；Warranty=1 Year；Weight=49.8lbs
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/hgxnwkrnte/SKU6876_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0187｜YITAMOTOR Clamp on Debris Forks to 42" Bucket, Heavy Duty Pallet Fork 2500 lbs Capacity Fit for Loader Bucket Skidsteer Tractor
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0187-p-6850.html
+- 售价：239.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 适配：Used widely in farms, factories, and warehouses for highly efficient mechanical loading/unloading, stacking, and short-distance transportation, the pallet fork easily handles palletized loads.
+- 规格：Brand=YITAMOTOR；Fork length=21"；Number of forks=4；Total fork length=31"；Weight=77.03 lbs；Weight capacity=2500 lbs；Width=42"
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/rfjrupdbcc/SKU6850_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0196｜YITAMOTOR Detachable Cultivator Manual Implement 6 Scarifier Shanks Fit For ATV/UTV Steel
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0196-p-6852.html
+- 售价：249.99 USD（标示原价 509.99）；In Stock. Delivery in 3–5 Days
+- 适配：6 Scarifier Shank Fits ATV/UTV Manual Implement Lift ATV/UTV Plow Implement
+- 规格：Brand=YITAMOTOR；Color=Black；Material=High strength steel；Size=As the picture；Warranty=1 Year；Weight=66.87 lbs
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/rxshzqwcws/SKU6852_Installation_Guide_1.pdf>)
+
+#### OE-FRSSPF-0116-YITA｜YITAMOTOR Detachable Scarifier Cultivator W/ 6 Shank & Mount Brackets for CAT-0 & Cat 1
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0116-p-6809.html
+- 售价：320.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
+- 适配：Fits both CAT-0 and CAT-1 tractors;
+- 规格：Brand=YITAMOTOR；Color=Black；Material=Q235 steel；Overall height=7.5 inches；Overall length=48 inches；Overall width=38 inches；Size=50*9.05*20.86 inch；Warranty=1 Year；Weight=101.4 lbs
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/imqdiastqu/SKU6809_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0278+0279｜YITAMOTOR Fork Mounted Telescoping Crane Jib Boom 5500lb Lift Capacity, Manual Telescopes 31in-79in for Warehouse or Factories
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-2526-p-6887.html
+- 售价：899.99 USD（标示原价 1,099.99）；In Stock. Delivery in 3–5 Days
+- 适配：Made from heavy-duty steel with a thickness of 0.5", this crane attachment is built to withstand professional construction and industrial jobs. It is a durable piece of hardware that can handle tough tasks.
+- 规格：Brand=YITAMOTOR；Color=Yellow；Hooks positioned=From 47.25" to 77"；Jib Boom Length Telescopes=31"79"；Material=Heavy duty steel；Overall width=19.5"；Weight=154.11 LB；Weight capacity=5500lbs
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qfrpbbdekh/SKU6887_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0275+0276+0277｜YITAMOTOR Forklift Mobile Crane 6000lbs/3T Capacity,Adjustable Hoist Pivoting Forklift Jib Boom Crane Forklift Lifting Attachment 2 Hooks Hoisting Attachment for Forklift
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-14951-p-6872.html
+- 售价：1,249.99 USD（标示原价 2,099.99）；In Stock. Delivery in 3–5 Days
+- 适配：With this multifunctional forklift mobile crane, your forklift quickly transforms into a versatile lifting machine. It can handle an array of tasks, including hoisting, cargo loading and unloading, and debris clearing on construction sites.
+- 规格：Brand=YITAMOTOR；Color=Yellow；Item weight=311.069 lbs；Material=Heavy duty steel；Product dimension=130.5 x 19.5 x 17.5 inches；Weight capacity=6000lbs
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/whshdsovbu/SKU6872_Installation_Guide_1.pdf>)
+
+#### OE-FRSSPF-0118-YITA｜YITAMOTOR Middle Buster for Category 1, 3 Point Quick Hitch Tractors, Heavy Duty Steel Potato Plow
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0118-p-6818.html
+- 售价：199.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 适配：Suitable for Category 1 tractor, with 3 Point Quick Hitch.
+- 规格：Brand=YITAMOTOR；Material=Coated welded steel；Overall height=33.8 inches；Overall width=25.2 inches；Overall Length=32 inches；Warranty=1 Year
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dnbejpuapp/SKU6818_Installation_Guide_1.pdf>)
+
+#### OE-FRSSPF-0086-YITA｜YITAMOTOR Middle Buster Plow for Category 1, 3 Point Quick Hitch Tractors, Heavy Duty Steel Furrowing Plow
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0086-p-6806.html
+- 售价：169.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 适配：Suitable for Category 1 tractor, with 3 Point Quick Hitch.
+- 规格：Brand=YITAMOTOR；Material=Coated welded steel；Overall height=4.3 inches；Overall width=25.2 inches；Overall Length=18.1 inches；Weight=50.7 lbs
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ugqogfjwfg/SKU6806_Installation_Guide_1.pdf>)
+
+#### OE-FRSSMP-0010+FRSSPF-0078X2-YITA｜YITAMOTOR Skid Steer Pallet Fork Attachment, 45" Fork Frame with 42" Pallet Forks, Heavy Duty Loader Attachment
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-skid-steer-0010-p-6802.html
+- 售价：699.99 USD（标示原价 999.99）；In Stock. Delivery in 3–5 Days
+- 适配：The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
+- 规格：Brand=YITAMOTOR；Item weight=260.15lbs；Material=Coated welded steel；Overall height=22"；Overall width=4"；Overall Length=42"；Warranty=1 Year
+- 商品页质保：1 Year
+
+#### OE-YTFRPF-0307+0273x2｜YITAMOTOR Skid Steer Pallet Forks, 4000 Lbs Heavy-Duty Quick Attach Pallet Forks, 45" Pallet Fork Frame with 48" Fork Blades, Compatible with Bobcat, New Holland, Kubota
+
+- 链接：https://www.oedro.com/products/yitamotor-skid-steer-pallet-forks-4000-lbs-heavy-duty-quick-attach-pallet-forks-45-inch-pallet-fork-frame-with-48-inch-fork-blades-compatible-with-bobcat-new-holland-kubota-p-7892.html
+- 售价：729.99 USD（标示原价 899.99）；In Stock. Delivery in 3–5 Days
+- 适配：This Pallet Fork Frame is designed to fit most skid steers, loaders, and tractors, including popular brands like New Holland, Bobcat Skid Steer, and Kubota. It features a universal skid steer style quick connect for easy attachment.
+- 规格：Brand=YITAMOTOR；Color=Green；Material=Metal；Package Dimensions=40 x 8 x 47 inches；Power Source=Hand_powered；Warranty=1 Year；Weight capacity=4000lbs
+- 商品页质保：1 Year
+
+#### OE-YTFRPF-0178｜YITAMOTOR Skid Steer Quick Attach Adapter Universal Attachment Plate Quick Tach Conversion Adapter Mount Compatible for Kubota Bobcat
+
+- 链接：https://www.oedro.com/products/yitamotor-universal-quick-attach-mount-plate-0178-p-6849.html
+- 售价：315.99 USD（标示原价 499.99）；In Stock. Delivery in 3–5 Days
+- 适配：Universal Skid Steer Mount Quick Tach Conversion Adapter Plate is compatible with most Bobcats, Kubota tractors & loaders, and widely used in agriculture, industry, and construction.
+- 规格：Brand=YITAMOTOR；Capacity=4000lbs；Color=Red；Length=34.45"- 49.21"(9.84" Adjustable Cross Brace length）；Material=High Strength Spring Steel；Retractable Cross Brace Length=9.84"；Thickness=8mm；Weight=‎110.23lbs
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/coesqkdliu/SKU6849_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0291｜YITAMOTOR Tow Behind Lawn & Garden Broadcast Spreader for Seed Holds up to 130 lbs with 13" Pneumatic Tires and Adjustable Flow Control Lever,for Fertilizer, Grass Seed, Salt, Ice Melt, Lawn
+
+- 链接：https://www.oedro.com/products/yitamotor-tow-behind-lawn-and-garden-broadcast-spreader-for-seed-holds-up-to-130-lbs-with-13-inch-pneumatic-tires-and-adjustable-flow-control-leverfor-fertilizer-grass-seed-salt-ice-melt-lawn-p-7391.html
+- 售价：159.99 USD（标示原价 309.99）；In Stock. Delivery in 3–5 Days
+- 规格：Brand=YITAMOTOR；Color=Black；Item model number=130 lbs；Item weight=26.4 pounds；Material=Plastic; Steel；Package dimension=24 x 20 x 16 inches
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/zcyafaayrr/SKU7391_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0246｜YITAMOTOR® Double Folding Security Gate, 85" H x 150" W, Steel Accordion Design, 360° Rolling, Barricade Gate with Keys, Aluminium Mesh
+
+- 链接：https://www.oedro.com/products/-p-7155.html
+- 售价：239.99 USD（标示原价 699.99）；In Stock. Delivery in 3–5 Days
+- 规格：Brand=YITAMOTOR；Capacity=85" H x 150" W；Color=Black；Material=High-quality steel；Package dimension=85 x 8 x 6 inches；Warranty=1 Year；Weight=71 pounds
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qxxdfiaupi/SKU7155_Installation_Guide_1.pdf>)
+
+#### OE-YTFRPF-0263｜YITAMOTOR® Mini Skid Steer Receiver Hitch Mount Plate, 1/4" Thick, Toro Dingo Quick Tach Mount, 2" Receiver Hitch; Weld-On or Bolt Surface, for Lightweight Towing
+
+- 链接：https://www.oedro.com/products/-p-7157.html
+- 售价：129.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 适配：Users have found these skid steer attachments invaluable for farm tasks, from hauling chopped wood to towing logs and posts. With a durable paint finish, it withstands the rigors of tough outdoor work. For your safety, professional installation is recommended.
+- 规格：Brand=YITAMOTOR；Material=Grade 50 steel；Thickness=1/4”；Weight=33.07 lbs
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fyxzxyngcx/SKU7157_Installation_Guide_1.pdf>)
