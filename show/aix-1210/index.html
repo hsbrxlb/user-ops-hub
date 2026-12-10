@@ -285,6 +285,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .hint{left:auto;right:clamp(20px,5vw,96px)}
 
 /* plain work-report look */
+.sys{display:none!important}.figs{grid-template-columns:repeat(3,1fr)!important}.lede{max-width:none!important}
 .realshots{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:3vh}.realshots img{width:100%;max-height:44vh;object-fit:cover;object-position:top;border:1px solid rgba(0,0,0,.2);display:block}.realshots figcaption{font-size:clamp(14px,1vw,18px);color:#444;margin-top:8px}.take{margin-top:3vh!important}.take div{padding:16px 28px 10px 0!important}
 #cover{justify-content:center}.toc{align-self:center}
 :root{--paper:#ffffff;--paper-2:#f4f4f2;--ink:#1b1b1b;--mute:#555;--accent:#1a56b0;--serif:var(--sans);--line:rgba(0,0,0,.16)}
@@ -377,15 +378,15 @@ h2{font-size:clamp(28px,2.7vw,46px)}
     <div class="cover-mid">
       <div>
         <h1 class="cover-title reveal d1">海外用户运营<br>AI 用法和结果</h1>
-        <p class="cover-sub reveal d2">OEDRO 汽配和 Cozeware 家电两个品牌，1 个运营加一组 AI。后面 6 项都在实际使用，每页可以现场点开演示。数字截至 2026-12-10。</p>
+        <p class="cover-sub reveal d2">OEDRO 汽配与 Cozeware 家电两个品牌，1 名运营配合多个 AI 完成。数据截至 2026-12-10。</p>
       </div>
       <nav class="toc reveal d2" id="toc"></nav>
     </div>
     <div class="stats reveal d3">
-      <div class="stat"><span class="num" data-count="20">0</span><small>个定时任务每天自己跑</small></div>
-      <div class="stat"><span class="num" data-count="2169">0</span><small>位 OEDRO Discord 成员（今天的数）。11 月 24 日只有 63 位</small></div>
-      <div class="stat"><span class="num" data-count="1109">0</span><small>件在售商品，每天 09:00 自动对一遍官网</small></div>
-      <div class="stat"><span class="num" data-count="10">0</span><small>份 Skill 文件，同事可以直接拿去用</small></div>
+      <div class="stat"><span class="num" data-count="20">0</span><small>个定时任务自动运行</small></div>
+      <div class="stat"><span class="num" data-count="2169">0</span><small>位 OEDRO Discord 成员，11 月 24 日为 63 位</small></div>
+      <div class="stat"><span class="num" data-count="1109">0</span><small>件在售商品，每日 09:00 自动核对官网</small></div>
+      <div class="stat"><span class="num" data-count="10">0</span><small>份 Skill 文件可供下载复用</small></div>
     </div>
   </div>
   <div class="wrap ticker reveal d3" aria-hidden="true"><div id="tickerRow"></div></div>
@@ -395,18 +396,18 @@ h2{font-size:clamp(28px,2.7vw,46px)}
 <section class="scene light" id="org" data-name="分工">
   <div class="wrap two">
     <div>
-      <h2 class="reveal">分工方式</h2>
-      <p class="lede reveal d1">我定目标和做决定。总控 AI 拆任务、分派、验收，几个执行 AI 同时干活，需要点网页后台的操作交给屏幕操作 AI。每个决定记在事项卡里，换会话、换电脑能接着做。</p>
+      <h2 class="reveal">人与 AI 的分工</h2>
+      <p class="lede reveal d1">负责人定目标并决策；总控 AI 拆解、分派、验收；多个执行 AI 并行处理；决定记入事项卡。</p>
       <div class="playbar reveal d2">
-        <button class="btn solid" id="orgPlay">播放一个实际例子</button>
+        <button class="btn solid" id="orgPlay">演示实例</button>
       </div>
-      <div class="caption reveal d2" id="orgCap"><span class="step">例子：12 月的一次实际需求</span>“产品知识库能不能每天更新？”点上面的按钮，看它经过哪几步。</div>
+      <div class="caption reveal d2" id="orgCap"><span class="step">实例：12 月的一项需求</span>“产品知识库能不能每天更新？”</div>
     </div>
     <div class="org reveal d1" id="orgBox">
       <svg id="orgSvg"></svg>
       <div class="token" id="token"></div>
-      <div class="node" id="n-me" style="left:50%;top:7%"><b>我</b><small>定目标 · 拍板 · 对外和花钱只认我</small></div>
-      <div class="node" id="n-chief" style="left:50%;top:30%"><b>总控 AI <span style="font-weight:400;opacity:.6;font-size:.8em">Claude</span></b><small>拆活 · 派活 · 看真实结果验收</small></div>
+      <div class="node" id="n-me" style="left:50%;top:7%"><b>负责人</b><small>定目标、决策；对外发送与支出须其确认</small></div>
+      <div class="node" id="n-chief" style="left:50%;top:30%"><b>总控 AI <span style="font-weight:400;opacity:.6;font-size:.8em">Claude</span></b><small>拆解、分派、按实际结果验收</small></div>
       <div class="node exec" id="n-e1" style="left:9%;top:56%"><span class="busy"></span><b>社群值守</b><small>Discord 7×24</small></div>
       <div class="node exec" id="n-e2" style="left:29.5%;top:56%"><span class="busy"></span><b>知识库</b><small>商品 · 政策 · 讨论</small></div>
       <div class="node exec" id="n-e3" style="left:50%;top:56%"><span class="busy"></span><b>出图</b><small>Codex · ChatGPT</small></div>
@@ -422,8 +423,8 @@ h2{font-size:clamp(28px,2.7vw,46px)}
 <!-- 2 survey -->
 <section class="scene dark" id="survey" data-name="AI 问卷">
   <div class="wrap">
-    <h2 class="reveal">AI 访谈问卷</h2>
-    <p class="lede reveal d1">问卷做成对话：按用户的回答追问具体例子和原因，答完自动归纳，保留原话。下面是 Cozeware 新风机访谈的样例，内容是预先备好的，点选项代替用户作答。</p>
+    <h2 class="reveal">AI 调研问卷</h2>
+    <p class="lede reveal d1">以对话形式调研：按回答追问具体情形与原因，结束后自动归纳并保留原话。示例为 Cozeware 新风机访谈。</p>
   </div>
   <div class="wrap survey" style="margin-top:28px">
     <div class="chat reveal d1">
@@ -431,11 +432,11 @@ h2{font-size:clamp(28px,2.7vw,46px)}
       <div class="log" id="sLog"></div>
       <div class="opts" id="sOpts"></div>
     </div>
-    <div class="think reveal d2" id="sSide"><h6>AI 这一步在做什么</h6></div>
+    <div class="think reveal d2" id="sSide"><h6>AI 处理过程</h6></div>
     <div class="rules reveal d3">
-      <div class="rule"><span class="num" id="rFollow">0 / 2</span><small>次追问。每题最多 2 次、一次只问一个问题，由服务器限定，AI 跑不出题目范围</small></div>
-      <div class="rule"><span class="num" id="rQuotes">0</span><small>条用户原话已存档，导出时每条带出处</small></div>
-      <div class="rule"><span class="num">3</span><small>套问卷共用这个框架：新风机访谈、工作灯访谈（中文、英文、西班牙语）、下单体验问卷</small></div>
+      <div class="rule"><span class="num" id="rFollow">0 / 2</span><small>次追问；每题上限 2 次，由服务器限定</small></div>
+      <div class="rule"><span class="num" id="rQuotes">0</span><small>条用户原话已存档，导出附出处</small></div>
+      <div class="rule"><span class="num">3</span><small>套问卷在用：新风机访谈、工作灯访谈（中、英、西三语）、下单体验问卷</small></div>
     </div>
   </div>
 </section>
@@ -443,12 +444,12 @@ h2{font-size:clamp(28px,2.7vw,46px)}
 <!-- 3 persona -->
 <section class="scene light" id="persona" data-name="品牌口吻">
   <div class="wrap">
-    <h2 class="reveal">品牌口吻规则</h2>
-    <p class="lede reveal d1">两个品牌各有一份口吻规则文件。用户能看到的英文，AI 先按规则写，再逐条自检，有一条不合格就不发。下面 3 个例子，左边是通用 AI 的初稿，右边是按规则重写的结果。</p>
+    <h2 class="reveal">品牌口吻规范与自检</h2>
+    <p class="lede reveal d1">两个品牌各有一份口吻规范；对外英文内容由 AI 按规范撰写并逐条自检，全部通过后发出。</p>
     <div class="sys reveal d2"><span>两个品牌共用的规则 · 7 条自检</span><em>＋</em><span>本品牌的规则 · 10 条自检</span><em>→</em><span>全部通过才发出</span></div>
     <div class="tabs reveal d2" id="pTabs"></div>
     <div class="duo reveal d3">
-      <div class="pane" id="pRaw"><h5><span>通用 AI 初稿</span><span>波浪线是问题，鼠标放上去看原因</span></h5><div class="en" id="pRawEn"></div><div class="zhg" id="pRawZh"></div></div>
+      <div class="pane" id="pRaw"><h5><span>通用 AI 初稿（波浪线为问题）</span><span></span></h5><div class="en" id="pRawEn"></div><div class="zhg" id="pRawZh"></div></div>
       <div class="pane"><h5><span id="pBrandLbl">过口吻之后</span><span></span></h5><div class="en" id="pOutEn"></div><div class="zhg" id="pOutZh"></div></div>
     </div>
     <div class="checks reveal d3" id="pChecks"></div>
@@ -458,8 +459,8 @@ h2{font-size:clamp(28px,2.7vw,46px)}
 <!-- 4 visual -->
 <section class="scene dark" id="visual" data-name="出图质检">
   <div class="wrap">
-    <h2 class="reveal">出图和质检流程</h2>
-    <p class="lede reveal d1">12 月起社媒图全部改写实照片风。每张图先写剧本和提示词，出图后对着官方产品图和真车比例逐项量，不合格就退回重出。这是 Garage Partner 招募主图的两版。</p>
+    <h2 class="reveal">出图质检流程</h2>
+    <p class="lede reveal d1">社媒配图先定剧本与提示词，出图后对照官方产品图和实车比例逐项检查，不合格退回重出。示例为 Garage Partner 招募主图。</p>
   </div>
   <div class="wrap vis">
     <div class="reveal d1">
@@ -468,21 +469,21 @@ h2{font-size:clamp(28px,2.7vw,46px)}
         <img src="img/v1.jpg" alt="招募主图初版：人物近景，皮卡车身被压短" id="imgA">
         <img src="img/v2.jpg" alt="招募主图返修版：皮卡侧面完整，比例正常" id="imgB" class="off">
         <div class="scan" id="scan"></div><div class="stamp" id="stamp"></div>
-        <div class="pin" data-v="a" style="left:66%;top:56%"><i></i><span>车身被压短，和真车比例对不上</span></div>
-        <div class="pin left" data-v="a" style="left:34%;top:30%"><i></i><span>人挡住大半画面，踏板成了配角</span></div>
-        <div class="pin good" data-v="b" style="left:57%;top:36%"><i></i><span>车身长高比 2.3，真车 2.4，合格</span></div>
-        <div class="pin good" data-v="b" style="left:64%;top:57%"><i></i><span>踏板够长，OEDRO 字标清楚</span></div>
+        <div class="pin" data-v="a" style="left:66%;top:56%"><i></i><span>车身比例与实车不符</span></div>
+        <div class="pin left" data-v="a" style="left:34%;top:30%"><i></i><span>人物占比过大，产品不突出</span></div>
+        <div class="pin good" data-v="b" style="left:57%;top:36%"><i></i><span>车身长高比 2.3，实车 2.4，合格</span></div>
+        <div class="pin good" data-v="b" style="left:64%;top:57%"><i></i><span>踏板比例正确，字标清晰</span></div>
         <div class="pin good" data-v="b" style="left:37%;top:93%"><i></i><span>手指数量和形状正常</span></div>
       </div>
-      <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><div class="toggle" id="vToggle"><button class="on" data-v="a">初版</button><button data-v="b">返修版</button></div><span style="margin-top:16px;color:var(--mute-d);font-size:clamp(13px,.85vw,16px)">先看初版，跑一遍质检；再切到返修版跑一遍</span></div>
+      <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><div class="toggle" id="vToggle"><button class="on" data-v="a">初版</button><button data-v="b">返修版</button></div></div>
     </div>
     <div class="pipe reveal d2" id="pipe">
-      <button class="on"><span class="k">01</span><b>先写剧本</b><p>谁在什么处境、产品怎么让变化发生、图里只许出现哪几个字。剧本不过，不出图。</p></button>
-      <button><span class="k">02</span><b>提示词填满 10 个字段</b><p>主体、产品参考和保真锚点、因果动作、构图留白、光影、材质、颜色、图内文字逐字、尺寸、品牌约束。</p></button>
-      <button><span class="k">03</span><b>出图</b><p>Codex 有额度先用 Codex，没额度用 ChatGPT 网页版，附官方产品图和真车侧面照做参考。</p></button>
-      <button><span class="k">04</span><b>质检</b><p>遮住配文看原图；和参考车同尺寸并排量比例；缩到 640 宽和 200 宽再看；写实照片八项（像不像手机随手拍、手和脸、单一光源、多余文字等）逐条过。</p></button>
-      <button><span class="k">05</span><b>导出</b><p>最后一步统一：换格式、压到 2MB 以内、改成一看就懂的短文件名，只交这一个文件。</p></button>
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:16px"><div class="qc-h" style="margin:0">这张图的质检结果</div><button class="btn solid" id="vScan" style="padding:10px 22px;font-size:clamp(15px,1vw,19px)">给这张图跑质检</button></div>
+      <button class="on"><span class="k">01</span><b>撰写剧本</b><p>明确人物处境、产品带来的变化、图内允许出现的文字；剧本未通过不出图。</p></button>
+      <button><span class="k">02</span><b>提示词（10 个字段）</b><p>主体、产品参考和保真锚点、因果动作、构图留白、光影、材质、颜色、图内文字逐字、尺寸、品牌约束。</p></button>
+      <button><span class="k">03</span><b>出图</b><p>使用 Codex 或 ChatGPT 出图，附官方产品图和实车侧面照作参考。</p></button>
+      <button><span class="k">04</span><b>质检</b><p>遮去配文看原图；与参考车同尺寸并排核对比例；缩至 640 宽和 200 宽复看；写实照片八项逐条检查。</p></button>
+      <button><span class="k">05</span><b>导出</b><p>统一转换格式、压缩至 2MB 以内、规范文件名后交付。</p></button>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:16px"><div class="qc-h" style="margin:0">质检结果</div><button class="btn solid" id="vScan" style="padding:10px 22px;font-size:clamp(15px,1vw,19px)">运行质检</button></div>
       <div class="qc" id="qc"></div>
     </div>
   </div>
@@ -491,21 +492,20 @@ h2{font-size:clamp(28px,2.7vw,46px)}
 <!-- 5 discord -->
 <section class="scene light" id="discord" data-name="社群值守">
   <div class="wrap">
-    <h2 class="reveal">Discord 社群值守</h2>
-    <p class="lede reveal d1">机器人以吉祥物 Bruno 的身份发专属优惠码，AI 按时段巡查回复。四种常见情况，点一个看它怎么处理。</p>
+    <h2 class="reveal">Discord 全天值守</h2>
+    <p class="lede reveal d1">机器人以吉祥物 Bruno 身份发放专属优惠码，AI 分时段巡查回复；以下为四类常见情形的处理方式。</p>
     <div class="scen reveal d2" id="dScen"></div>
   </div>
   <div class="wrap dc">
     <div class="dwin reveal d2"><div class="top"># <span id="dChan">official-links</span> <em>· OEDRO</em></div><div class="dlog" id="dLog"></div></div>
     <div class="reveal d3">
       <div class="figs">
-        <div class="fig"><span class="num" data-count="2169">0</span><small>位 OEDRO 服务器成员（今天的数）。11 月 24 日只有 63 位，新人主要从官网的 Discord 优惠入口进来</small></div>
-        <div class="fig"><span class="num" data-count="10000">0</span><small>个专属优惠码装进机器人，一人一码，成员自己点按钮领</small></div>
-        <div class="fig"><span class="num" data-count="115">0</span><small>条回复，12 月 7 日到今天 13:10，两个品牌合计（前两天是事后补记的约数）</small></div>
-        <div class="fig"><span class="num" data-count="45">0</span><small>张工单跟进。同期接待新人 94 位，转给客服 10 次</small></div>
+        <div class="fig"><span class="num" data-count="2169">0</span><small>位 OEDRO 服务器成员，11 月 24 日为 63 位</small></div>
+        <div class="fig"><span class="num" data-count="115">0</span><small>条回复（12 月 7 日至 10 日 13:10，两品牌合计，含补记约数）</small></div>
+        <div class="fig"><span class="num" data-count="45">0</span><small>张工单跟进；接待新成员 94 位，转客服 10 次</small></div>
       </div>
-      <div class="day"><h6>今天的巡查（北京时间，每个点是一轮）</h6><div class="strip" id="strip"></div></div>
-      <p class="edge">AI 只接住三件事：领码、常见问题、转客服。每天开话题和陪聊由真人运营做，另外招募买过的车主当 Garage Partner 带真人互动。</p>
+      <div class="day"><h6>12 月 10 日巡查记录（北京时间）</h6><div class="strip" id="strip"></div></div>
+      <p class="edge">AI 负责领码、常见问题与转客服；话题发起与日常互动由运营人员负责。</p>
     </div>
   </div>
 </section>
@@ -513,8 +513,8 @@ h2{font-size:clamp(28px,2.7vw,46px)}
 <!-- 6 dial -->
 <section class="scene dark" id="dial" data-name="定时任务">
   <div class="wrap">
-    <h2 class="reveal">定时任务</h2>
-    <p class="lede reveal d1">20 个定时任务交给一个总调度统一管。转盘上的点是每天固定时刻跑的那 11 次，其余按间隔或每周跑；红线是现在。点一个看它干什么。</p>
+    <h2 class="reveal">自动任务总调度</h2>
+    <p class="lede reveal d1">20 个定时任务由总调度统一管理；图中为每日固定时刻运行的 11 次，红线为当前时间。</p>
   </div>
   <div class="wrap dialwrap">
     <div class="dial reveal d1">
@@ -522,11 +522,11 @@ h2{font-size:clamp(28px,2.7vw,46px)}
       <div class="center"><div><span class="num" data-count="20">0</span><small>个定时任务</small></div></div>
     </div>
     <div class="reveal d2">
-      <div class="jobcard" id="jobcard"><span class="t">09:00 · 每天</span><b>核对两个官网的商品</b><p>1,109 件在售商品逐件比对，改价、下架、新品当天出变化清单。纯脚本，不花模型额度。</p></div>
+      <div class="jobcard" id="jobcard"><span class="t">09:00 · 每天</span><b>核对两个官网的商品</b><p>1,109 件在售商品逐件比对，改价、下架、新品当日生成变化清单；纯脚本运行，不占用模型额度。</p></div>
       <div class="more">
-        <div><span class="num">1,081</span><small>条网上提到两个品牌的公开讨论已入库，每条能点回原帖</small></div>
-        <div><span class="num">222</span><small>件已下架的商品，在 12 月 8 日那次核对里被自动查出来，另有新上架 97 件、改价 37 件</small></div>
-        <div><span class="num">39</span><small>张事项卡，每件事的决定、出处和下一步都在卡上</small></div>
+        <div><span class="num">1,081</span><small>条品牌相关公开讨论已入库，可追溯原帖</small></div>
+        <div><span class="num">222</span><small>件下架商品于 12 月 8 日核对中自动识别，另有新增 97 件、改价 37 件</small></div>
+        <div><span class="num">39</span><small>张事项卡，记录决定、出处与下一步</small></div>
       </div>
     </div>
   </div>
@@ -535,15 +535,15 @@ h2{font-size:clamp(28px,2.7vw,46px)}
 <!-- 7 end -->
 <section class="scene light" id="end" data-name="可复用">
   <div class="wrap">
-    <h2 class="reveal">其他岗位可以直接用的</h2>
+    <h2 class="reveal">可供其他岗位复用的成果</h2>
     <div class="take reveal d1">
-      <div><b>Skill 文件</b><p>做法写成一个文件：品牌口吻、出图、漫画、社区回复、问卷搭建。丢给自己常用的 AI 就能照着干。10 份在 Hub「可复用 Skills」页，点开就能下载。</p></div>
-      <div><b>产品知识库总稿</b><p>一个文本文件，人能查，AI 能直接读。客服、运营、内容都用同一份，每天自动更新。在 Hub「产品知识库」页下载。</p></div>
-      <div><b>事项卡 + 总调度</b><p>每件事一张卡，定时任务一处管。和具体业务无关，换个岗位照样用。想要模板，会后找我拿。</p></div>
+      <div><b>Skill 文件</b><p>将做法写成文件，涵盖品牌口吻、出图、漫画、社区回复、问卷搭建；10 份可在 Hub「可复用 Skills」页下载。</p></div>
+      <div><b>产品知识库总稿</b><p>单一文本文件，供人工查询与 AI 读取，每日自动更新；可在 Hub「产品知识库」页下载。</p></div>
+      <div><b>事项卡 + 总调度</b><p>事项逐件建卡，定时任务集中管理；与具体业务无关，模板可会后提供。</p></div>
     </div>
     <div class="realshots">
       <figure><img src="img/hub-skills.jpg" alt="Hub 可复用 Skills 页面截图"><figcaption>Hub「可复用 Skills」页，10 份文件可下载</figcaption></figure>
-      <figure><img src="img/hub-products.jpg" alt="Hub 产品知识库页面截图"><figcaption>Hub「产品知识库」页，每天 09:00 自动更新</figcaption></figure>
+      <figure><img src="img/hub-products.jpg" alt="Hub 产品知识库页面截图"><figcaption>Hub「产品知识库」页，每日 09:00 自动更新</figcaption></figure>
     </div>
     <p class="endline reveal d2">做法写下来，<br>换谁都能接着做。</p>
   </div>
@@ -609,15 +609,15 @@ let playing=false;
 async function moveToken(a,b){const el=document.getElementById(`p-${a}-${b}`);if(!el)return;el.classList.add('hot');const L=el.getTotalLength(),tk=$('#token');tk.style.opacity=1;const t0=performance.now(),dur=reduce?1:900;
   await new Promise(res=>{const f=t=>{const p=Math.min(1,(t-t0)/dur),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2,pt=el.getPointAtLength(L*e);tk.style.left=pt.x+'px';tk.style.top=pt.y+'px';p<1?requestAnimationFrame(f):res()};requestAnimationFrame(f)});}
 const steps=[
-  ['n-me',null,'我在聊天里说一句','“产品知识库能不能每天更新？”'],
-  ['n-chief',['n-me','n-chief'],'总控 AI 拆活','拆成三件：改定时到每天 09:00、当场实跑一遍、把决定写进事项卡。派给知识库执行线。'],
-  ['n-e2',['n-chief','n-e2'],'执行线干活','改脚本、改定时，当场实跑：1,100 多件商品逐件比对，跑通。'],
-  ['n-chief',null,'总控 AI 验收','不看“已完成”三个字，打开真实结果看：变化清单出来了、页面上线了，才算过。'],
-  ['n-card',['n-e2','n-card'],'写进事项卡','决定、出处、下一步写进卡。明天换个会话接手，也知道为什么这么改。'],
-  ['n-sched',['n-e2','n-sched'],'交给总调度','从第二天起每天 09:00 自动跑，有变化才更新。我这边不用再管。']
+  ['n-me',null,'负责人提出需求','“产品知识库能不能每天更新？”'],
+  ['n-chief',['n-me','n-chief'],'总控 AI 拆解任务','拆为三项：定时改为每日 09:00、当场实测、决定记入事项卡；分派给知识库执行线。'],
+  ['n-e2',['n-chief','n-e2'],'执行线处理','修改脚本与定时，当场实测：1,100 余件商品逐件比对，运行通过。'],
+  ['n-chief',null,'总控 AI 验收','核对实际结果：变化清单已生成、页面已上线，方算通过。'],
+  ['n-card',['n-e2','n-card'],'记入事项卡','决定、出处、下一步记入事项卡，后续会话可据此接续。'],
+  ['n-sched',['n-e2','n-sched'],'交给总调度','次日起每日 09:00 自动运行，有变化才更新，无需人工干预。']
 ];
 $('#orgPlay').onclick=async()=>{
-  if(playing)return;playing=true;$('#orgPlay').textContent='播放中…';
+  if(playing)return;playing=true;$('#orgPlay').textContent='演示中';
   $$('.node').forEach(n=>n.classList.remove('lit','working'));$$('#orgSvg path').forEach(p=>p.classList.remove('hot'));
   const cap=$('#orgCap');
   for(let i=0;i<steps.length;i++){const [n,e,t,s]=steps[i];
@@ -627,7 +627,7 @@ $('#orgPlay').onclick=async()=>{
     cap.innerHTML=`<span class="step">${String(i+1).padStart(2,'0')} / ${String(steps.length).padStart(2,'0')} · ${t}</span>${s}`;
     await sleep(reduce?300:2300);
   }
-  $('#token').style.opacity=0;playing=false;$('#orgPlay').textContent='再放一遍';
+  $('#token').style.opacity=0;playing=false;$('#orgPlay').textContent='重新演示';
 };
 
 /* ---------- survey ---------- */
@@ -645,7 +645,7 @@ let sAns=[],sBusy=false,sStarted=false;
 const log=$('#sLog'),opts=$('#sOpts');
 function addMsg(cls,en,zh,tag){const d=document.createElement('div');d.className='msg '+cls;d.innerHTML=(tag?`<span class="tag">${tag}</span>`:'')+`<p></p>`+(zh?`<div class="zh">${zh}</div>`:'');log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
 async function typeInto(el,text,speed=16){if(reduce){el.textContent=text;return}for(let i=0;i<=text.length;i++){el.textContent=text.slice(0,i);if(i%3===0)log.scrollTop=log.scrollHeight;await sleep(speed)}}
-async function aiSay(i){const q=S[i];sBusy=true;opts.innerHTML='<div class="wait">AI 正在根据你的回答想下一句…</div>';
+async function aiSay(i){const q=S[i];sBusy=true;opts.innerHTML='<div class="wait">正在生成追问</div>';
   const dots=document.createElement('div');dots.className='dots';dots.innerHTML='<i></i><i></i><i></i>';log.appendChild(dots);log.scrollTop=log.scrollHeight;think(i+1,TH[i]);
   await sleep(reduce?100:1100);dots.remove();
   const m=addMsg('ai','',null,q.tag);const zh=m.querySelector('.zh');await typeInto(m.querySelector('p'),q.ai);
@@ -660,41 +660,41 @@ async function answer(i,en,zh){if(sBusy)return;sBusy=true;opts.innerHTML='';addM
 async function finish(){
   const dots=document.createElement('div');dots.className='dots';dots.innerHTML='<i></i><i></i><i></i>';log.appendChild(dots);await sleep(900);dots.remove();
   const m=addMsg('ai','',"谢谢，这些很有用。访谈结束。",'结束');await typeInto(m.querySelector('p'),"Thanks, that's really helpful. That's everything.");
-  opts.innerHTML='';const r=document.createElement('button');r.className='opt';r.style.textAlign='center';r.textContent='↻ 换一组回答重来';r.onclick=surveyReset;opts.appendChild(r);
+  opts.innerHTML='';const r=document.createElement('button');r.className='opt';r.style.textAlign='center';r.textContent='重新开始';r.onclick=surveyReset;opts.appendChild(r);
   const room=sAns[0][1],sit=sAns[1],act=sAns[2],want=sAns[3];
-  think(5,'四题答完。把原话按场景、经过、办法、期望归类，生成归纳。');const side=$('#sSide');const sd=document.createElement('div');side.appendChild(sd);sd.outerHTML=`<div class="sum"><h4>AI 自动归纳</h4><dl>
+  think(5,'访谈结束：按场景、经过、办法、期望归类原话，生成归纳。');const side=$('#sSide');const sd=document.createElement('div');side.appendChild(sd);sd.outerHTML=`<div class="sum"><h4>AI 自动归纳</h4><dl>
    <dt>场景</dt><dd>${room} · 冬天 · 门窗紧闭</dd>
    <dt>经过</dt><dd><q>${sit[0]}</q></dd>
    <dt>办法</dt><dd>${act[1]}。<q>${act[0]}</q></dd>
    <dt>期望</dt><dd>${want[1]}</dd>
    <dt>机会</dt><dd>关着窗也能进新风，不用拿冷风换新鲜空气</dd></dl>
-   <p style="font-size:12px;color:var(--mute);margin:12px 0 6px">导出时每条原话带出处，可直接贴进调研报告</p></div>`;
+   <p style="margin:0 0 8px"></p></div>`;
 }
-function surveyReset(){log.innerHTML='';sAns=[];$('#rQuotes').textContent=0;$('#rFollow').textContent='0 / 2';$('#sSide').innerHTML='<h6>AI 这一步在做什么</h6>';aiSay(0)}
-const TH=['开场题：先问出一个具体的房间，后面的问题都围着它问。','回答只有一个词，信息不够。追问 1：让对方讲出当时的具体情形。','拿到了情形，还缺“做了什么、为什么”。追问 2：问处理办法和原因。本题追问用完。','追问到上限，换下一题。最后一题问期望，不引导、不提产品。'];
+function surveyReset(){log.innerHTML='';sAns=[];$('#rQuotes').textContent=0;$('#rFollow').textContent='0 / 2';$('#sSide').innerHTML='<h6>AI 处理过程</h6>';aiSay(0)}
+const TH=['开场题：确定一个具体房间，后续问题围绕该房间。','回答信息不足，追问 1：了解当时的具体情形。','追问 2：了解处理办法及原因。本题追问达到上限。','进入下一题：询问期望，不引导、不提及产品。'];
 function think(i,txt){const side=$('#sSide');side.querySelectorAll('.th').forEach(x=>x.classList.add('old'));const d=document.createElement('div');d.className='th';d.innerHTML=`<i>${String(i).padStart(2,'0')}</i><span>${txt}</span>`;side.appendChild(d)}
 function surveyStart(){if(sStarted)return;sStarted=true;aiSay(0)}
 
 /* ---------- persona ---------- */
 const P=[
- {name:'OEDRO · Discord 领码',color:'var(--oedro)',brand:'OEDRO 口吻：说话像懂车的朋友',
+ {name:'OEDRO · Discord 领码',color:'var(--oedro)',brand:'OEDRO 口吻规范',
   raw:'Hello! <span class="bad" data-why="开头先夸自己的热情">We\'re thrilled to have you here!</span> To claim your <span class="bad" data-why="营销腔">exclusive</span> discount code, simply navigate to the #official-links channel <span class="bad" data-why="破折号">—</span> <span class="bad" data-why="三连排比，AI 味">it\'s quick, easy, and seamless</span>. <span class="bad" data-why="套话结尾">Let us know if you have any other questions!</span>',
   rawZh:'你好！我们非常激动你的到来！领取专属优惠码，只需前往 #official-links 频道——快捷、简单、流畅。有任何问题请告诉我们！',
   out:"Glad you made it in. Head to #official-links and tap Get my code. Bruno hands you one that only you can see, so copy it straight into checkout.",
   outZh:'欢迎进来。去 #official-links 点 Get my code，Bruno 会给你一个只有你看得到的码，直接复制到结账页就行。',
-  checks:['开头先说读者的处境','没有破折号、分号','没有夸张词和三连排比','码只给本人看，事实都对','读出来像朋友发消息','换个品牌发不了这句']},
- {name:'Cozeware · 窗户起雾帖',color:'var(--coze)',brand:'Cozeware 口吻：说话像关心家里冷暖的家人',
+  checks:['开头回应读者处境','无破折号、分号','无夸张用词和排比','事实准确','语气自然','内容具有品牌辨识度']},
+ {name:'Cozeware · 窗户起雾帖',color:'var(--coze)',brand:'Cozeware 口吻规范',
   raw:'<span class="bad" data-why="口号式开头">Say goodbye to condensation!</span> Our <span class="bad" data-why="夸张词">revolutionary</span> FreshFlow <span class="bad" data-why="事实错：FreshFlow 不是净化器">purifies your air</span>, eliminates moisture, and <span class="bad" data-why="健康承诺，不能说">creates a healthier home</span> <span class="bad" data-why="破折号">—</span> all with the window closed. <span class="bad" data-why="硬推销结尾">Experience the difference today!</span>',
   rawZh:'告别窗户凝露！革命性的 FreshFlow 净化空气、消除湿气、打造更健康的家——全程关窗。今天就来体验不同！',
   out:"Wiped the bedroom window again this morning? That fog is last night's air with nowhere to go. FreshFlow trades it for filtered outdoor air while the window stays shut. Your sleeve can retire from window duty.",
   outZh:'今早又擦卧室窗户了？那层雾是昨晚的空气没处去。FreshFlow 在关着窗的时候换进过滤过的室外空气。你的袖子可以不用再擦窗了。',
-  checks:['开头是屋里的一个瞬间','FreshFlow 说成新风，不说成净化器','不做健康承诺','没有破折号和硬推销','一个轻轻的笑点，说得出为什么好笑','换个家电品牌发不了这句']},
- {name:'OEDRO · 坏消息：订单没到',color:'var(--oedro)',brand:'OEDRO 口吻：坏消息说直白，给下一步',
+  checks:['开头为居家场景','FreshFlow 定位为新风，非净化器','不做健康承诺','无破折号、无硬性推销','幽默适度','内容具有品牌辨识度']},
+ {name:'OEDRO · 坏消息：订单没到',color:'var(--oedro)',brand:'OEDRO 口吻规范',
   raw:'<span class="bad" data-why="空洞道歉">We sincerely apologize for any inconvenience caused!</span> Your order will <span class="bad" data-why="承诺不了的时间">definitely arrive within 3 days</span>, and <span class="bad" data-why="擅自许诺补偿">we\'ll send you a coupon as compensation</span>.',
   rawZh:'对给您带来的不便深表歉意！您的订单 3 天内一定送到，我们还会送您一张优惠券作为补偿。',
   out:"Sorry it's still on the way, that's a long wait when you're itching to install it. Orders live with our support team, so I've passed yours on and asked them to take a look first. Open a ticket in our Discord and they'll reply right in the thread.",
   outZh:'抱歉还没到，等着装车的时候最难熬。订单归客服团队管，我已经转过去并请他们优先看。在 Discord 开个工单，他们会直接在里面回你。',
-  checks:['先回应对方的心情','不承诺到货时间','不暗示补偿','说清下一步去哪','没有官腔和套话','不在安全问题上开玩笑']}
+  checks:['先回应对方情绪','不承诺到货时间','不暗示补偿','说明下一步','无套话','安全问题不使用幽默']}
 ];
 let pIdx=0,pBusy=false;
 const tabs=$('#pTabs');P.forEach((p,i)=>{const b=document.createElement('button');b.className='tab';b.innerHTML=`<i style="background:${p.color}"></i>${p.name}`;b.onclick=()=>personaShow(i);tabs.appendChild(b)});
@@ -712,7 +712,7 @@ async function pRun(){if(pBusy)return;pBusy=true;const p=P[pIdx];
   pBusy=false}
 
 /* ---------- visual ---------- */
-const QC=['车身比例对得上真车','缩成小图还认得出','像手机随手拍','手、脸、小物件正常','光源只有一处、说得通','产品形状和字标对','没有多余文字和水印','图内文字逐字核对'];
+const QC=['车身比例与实车一致','缩略图可辨认','具备实拍质感','手、脸、小物件正常','光源单一合理','产品外形与字标准确','无多余文字和水印','图内文字逐字核对'];
 const qcEl=$('#qc');function qcReset(){qcEl.innerHTML=QC.map(q=>`<div><i>✓</i>${q}</div>`).join('');$('#stamp').className='stamp'}
 let vCur='a',vBusy=false;
 async function runScan(){if(vBusy)return;vBusy=true;qcReset();$$('.pin').forEach(p=>p.classList.remove('show'));const sc=$('#scan');sc.classList.remove('run');void sc.offsetWidth;sc.classList.add('run');
@@ -738,10 +738,10 @@ const D=[
  {name:'订单在哪',chan:'service-ticket',seq:[
   ['m','member','where is my order? it\'s been 2 weeks','成员：我的订单呢？都两周了'],
   ['o','OEDRO Team','That\'s a long wait, sorry. Orders live with our support team, so I\'ve passed yours on and asked them to look first. They\'ll reply right here in this ticket.','巡查 AI：等这么久真抱歉。订单归客服管，已经转过去并请他们优先看，他们会直接在这个工单里回你。'],
-  ['note-cs','','已在工单里 @ 客服同事，并记进值守记录']]},
+  ['note-cs','','已在工单中通知客服，并记入值守记录']]},
  {name:'安全问题',chan:'garage-talk',seq:[
   ['m','member','my tonneau cover came loose on the highway, is that normal??','成员：我的货箱盖在高速上松了，这正常吗？？'],
-  ['note','','涉及行车安全：AI 不自己回答。原文立刻报给负责人，由真人和客服判断怎么回。']]}
+  ['note','','涉及行车安全：AI 不作答，原文上报负责人，由人工与客服处理。']]}
 ];
 let dRun=0;
 async function discordPlay(i){const my=++dRun;$$('#dScen button').forEach((b,j)=>b.classList.toggle('on',i===j));const L=$('#dLog');L.innerHTML='';$('#dChan').textContent=D[i].chan;
@@ -763,17 +763,17 @@ nowLine();setInterval(nowLine,60000);
 
 /* ---------- dial ---------- */
 const J=[
- ['02:30','每晚补记录','各会话白天做的决定、进展，夜里自动对照写回事项卡，第二天任何会话接得上。'],
- ['03:30','备份 AI 对话记录','所有 AI 会话的记录每天备份两次（03:30、15:30），出了问题能翻回去查。'],
- ['04:30','冷数据备份','不常用的大文件备份到移动硬盘，插着就跑，没插就跳过。'],
- ['07:30','知识库两边核对','本机和云端的知识库逐文件比对，有差异就报。'],
- ['07:40','抓公开讨论','公开网页上提到两个品牌的帖子、评论、视频，每天抓一遍汇进讨论库，现在 1,081 条。'],
- ['08:00','知识库同步云端','每天 08:00、13:00、20:00 把本机知识库推到云端。'],
- ['09:00','核对两个官网的商品','1,109 件在售商品逐件比对，改价、下架、新品当天出变化清单。纯脚本，不花模型额度。'],
- ['12:00','清理残留窗口','AI 开了没关的浏览器标签、窗口，中午统一清掉。'],
- ['14:45','内容排期检查','看两品牌排期页今天该发的内容齐不齐。'],
- ['15:30','对话记录二次备份','下午再备份一次 AI 对话记录。'],
- ['20:00','知识库晚间同步','一天最后一次推到云端。']
+ ['02:30','夜间补记','各会话当日的决定与进展，夜间自动写回事项卡。'],
+ ['03:30','备份 AI 对话记录','AI 会话记录每日备份两次（03:30、15:30），便于追溯。'],
+ ['04:30','冷数据备份','低频大文件备份至移动硬盘。'],
+ ['07:30','知识库两边核对','本机与云端知识库逐文件比对，发现差异即报告。'],
+ ['07:40','抓公开讨论','每日抓取公开网页上提及两个品牌的帖子、评论与视频，现有 1,081 条。'],
+ ['08:00','知识库同步云端','每日 08:00、13:00、20:00 将本机知识库同步至云端。'],
+ ['09:00','核对两个官网的商品','1,109 件在售商品逐件比对，改价、下架、新品当日生成变化清单；纯脚本运行，不占用模型额度。'],
+ ['12:00','清理残留窗口','统一清理 AI 未关闭的浏览器标签和窗口。'],
+ ['14:45','内容排期检查','核对两品牌当日排期内容是否齐备。'],
+ ['15:30','对话记录二次备份','下午第二次备份 AI 对话记录。'],
+ ['20:00','知识库晚间同步','当日最后一次同步至云端。']
 ];
 const ds=$('#dialSvg');const R=230;let g='';
 g+=`<circle r="${R}" fill="none" stroke="rgba(238,234,226,.18)"/>`;
