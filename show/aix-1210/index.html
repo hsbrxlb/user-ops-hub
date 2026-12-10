@@ -27,7 +27,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .wrap{width:100%;max-width:1680px;margin:0 auto}
 h1,h2{font-family:var(--serif);font-weight:900;letter-spacing:-.01em;line-height:1.08}
 h2{font-size:clamp(34px,4.2vw,76px)}
-.lede{font-size:clamp(16px,1.3vw,24px);line-height:1.65;color:#4a463f;max-width:36em;margin-top:18px}
+.lede{font-size:clamp(17px,1.45vw,27px);line-height:1.65;color:#4a463f;max-width:36em;margin-top:18px}
 .dark .lede{color:#c4beb3}
 .num{font-family:var(--grot);font-variant-numeric:tabular-nums;font-weight:300;letter-spacing:-.03em}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
@@ -84,7 +84,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .btn.solid{background:var(--accent);border-color:var(--accent);color:#fff}
 .btn.solid:hover{background:var(--ink);border-color:var(--ink)}
 .dark .btn.solid:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
-.caption{min-height:4.8em;margin-top:22px;border-left:2px solid var(--accent);padding:2px 0 2px 16px;font-size:clamp(16px,1.15vw,20px);line-height:1.6}
+.caption{min-height:4.8em;margin-top:22px;border-left:2px solid var(--accent);padding:2px 0 2px 16px;font-size:clamp(17px,1.3vw,24px);line-height:1.6}
 .caption .step{font-family:var(--mono);font-size:12px;color:var(--accent);display:block;margin-bottom:4px}
 
 /* ---------- survey ---------- */
@@ -195,7 +195,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .fig .num{font-size:clamp(40px,3.6vw,68px);line-height:1;display:block}
 .fig small{display:block;font-size:13.5px;color:var(--mute);margin-top:8px;line-height:1.5}
 .day{margin-top:24px}
-.day h6{font-size:13px;font-weight:500;color:var(--mute);margin-bottom:10px}
+.day h6{font-size:clamp(14px,1vw,18px);font-weight:500;color:var(--mute);margin-bottom:10px}
 .strip{position:relative;height:42px;border-top:1px solid var(--ink)}
 .strip i{position:absolute;top:-5px;width:9px;height:9px;border-radius:50%;background:var(--accent);transform:translateX(-50%) scale(0);transition:transform .4s var(--ease)}
 .in .strip i{transform:translateX(-50%) scale(1)}
@@ -235,23 +235,23 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 /* projection sizes */
 .stat small{font-size:clamp(16px,1.2vw,23px);line-height:1.45;color:#c4beb3;max-width:15em}
 .ticker{font-size:clamp(13px,.8vw,16px)}
-.node b{font-size:clamp(15px,1vw,20px)}.node small{font-size:clamp(12px,.78vw,15px)}
+.node b{font-size:clamp(15px,1vw,20px)}.node small{font-size:clamp(12.5px,.9vw,16.5px)}
 .node.exec b{font-size:clamp(14px,.9vw,18px)}
-.rule small,.fig small,.more small{font-size:clamp(14px,.95vw,18px);line-height:1.55}
-.msg p{font-size:clamp(15px,.95vw,18px)}.msg .zh{font-size:clamp(13px,.85vw,16px)}
+.rule small,.fig small,.more small{font-size:clamp(15px,1.12vw,21px);line-height:1.5}
+.msg p{font-size:clamp(15px,.95vw,18px)}.msg .zh{font-size:clamp(13px,.95vw,17px)}
 .opt{font-size:clamp(14px,.9vw,17px)}.opt small{font-size:clamp(12px,.72vw,14px)}
-.pane .zhg{font-size:clamp(14px,.9vw,17px)}.pane h5{font-size:clamp(12px,.72vw,14px)}
-.chk{font-size:clamp(15px,.95vw,18.5px)}.tab{font-size:clamp(15px,1vw,19px)}
+.pane .zhg{font-size:clamp(15px,1.08vw,20px)}.pane h5{font-size:clamp(12px,.72vw,14px)}
+.chk{font-size:clamp(15px,1.1vw,21px)}.tab{font-size:clamp(15px,1vw,19px)}
 .sys{font-size:clamp(13px,.82vw,16px)}
-.pin span{font-size:clamp(13px,.85vw,16px)}
-.pipe>button b{font-size:clamp(18px,1.2vw,23px)}.pipe>button p{font-size:clamp(14px,.88vw,17px)}
-.dm .who,.dm .t{font-size:clamp(15px,.95vw,18px)}.dm .z{font-size:clamp(13px,.85vw,16px)}
+.pin span{font-size:clamp(14px,1vw,18px)}
+.pipe>button b{font-size:clamp(18px,1.2vw,23px)}.pipe>button p{font-size:clamp(15px,1.05vw,19px)}
+.dm .who,.dm .t{font-size:clamp(15px,.95vw,18px)}.dm .z{font-size:clamp(13px,.95vw,17px)}
 .eph{font-size:clamp(14px,.85vw,16px)}.note{font-size:clamp(13.5px,.85vw,16px)}
 .scen button{font-size:clamp(14px,.9vw,17px)}
-.edge{font-size:clamp(15px,.95vw,18px)}
-.jobcard p{font-size:clamp(15px,.95vw,18px)}.jobcard .t{font-size:clamp(14px,.85vw,16px)}
+.edge{font-size:clamp(16px,1.12vw,21px)}
+.jobcard p{font-size:clamp(16px,1.15vw,22px)}.jobcard .t{font-size:clamp(14px,.85vw,16px)}
 .take p{font-size:clamp(16px,1.1vw,21px)}
-.sum dl{font-size:clamp(14px,.85vw,16.5px)}
+.sum dl{font-size:clamp(14px,1vw,18.5px)}
 .toggle button{font-size:clamp(14px,.85vw,16px)}
 .caption .step{font-size:clamp(12px,.72vw,14px)}
 /* cover index */
@@ -264,7 +264,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 /* think stream */
 .think{display:flex;flex-direction:column;gap:12px;justify-content:flex-start}
 .think h6{font-size:clamp(12px,.75vw,14px);letter-spacing:.14em;color:var(--mute-d);font-weight:500;padding-bottom:10px;border-bottom:1px solid var(--line-d)}
-.th{display:grid;grid-template-columns:auto 1fr;gap:10px;font-size:clamp(14px,.9vw,17px);line-height:1.55;color:var(--paper);animation:pop .5s var(--ease)}
+.th{display:grid;grid-template-columns:auto 1fr;gap:10px;font-size:clamp(15px,1.08vw,20px);line-height:1.55;color:var(--paper);animation:pop .5s var(--ease)}
 .th i{font-style:normal;font-family:var(--mono);font-size:.8em;color:var(--accent);padding-top:.15em}
 .th.old{color:var(--mute-d)}
 /* scan + stamp */
@@ -276,7 +276,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .stamp.no{color:#ff6a3d;border-color:#ff6a3d;background:rgba(20,19,17,.55)}
 .stamp.yes{color:#59d39a;border-color:#59d39a;background:rgba(20,19,17,.55)}
 .qc{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;margin-top:14px}
-.qc div{display:flex;gap:10px;align-items:center;font-size:clamp(14px,.88vw,17px);color:var(--mute-d);transition:color .3s}
+.qc div{display:flex;gap:10px;align-items:center;font-size:clamp(15px,1.08vw,20px);color:var(--mute-d);transition:color .3s}
 .qc div i{flex:none;width:18px;height:18px;border:1.5px solid var(--mute-d);border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:700;color:transparent;transition:.3s}
 .qc div.ok{color:var(--paper)}.qc div.ok i{background:#2E7D5B;border-color:#2E7D5B;color:#fff}
 .qc div.fail{color:#ff6a3d}.qc div.fail i{background:#D9481E;border-color:#D9481E;color:#fff}
@@ -298,15 +298,18 @@ h2{font-size:clamp(34px,4.2vw,76px)}
   .rail{display:none}
   .org{height:760px}
 }
-@media (max-height:880px) and (min-width:1101px){
+@media (max-height:960px) and (min-width:1101px){
+  .qc{margin-top:8px;gap:3px 22px}.qc-h{margin-top:0}
+  .more div{padding:10px 14px 10px 0}.more{margin-top:18px}.jobcard{min-height:7em}
+
   .scene{padding-top:26px;padding-bottom:26px}
   h2{font-size:clamp(30px,3.4vw,56px)}
-  .lede{margin-top:10px;font-size:clamp(15px,1.15vw,20px);line-height:1.55}
+  .lede{margin-top:10px;font-size:clamp(16px,1.35vw,23px);line-height:1.5;max-width:40em}
   .cover-title{font-size:clamp(48px,7.2vw,130px)}
   .stats{margin-top:3vh}.stat{padding-top:14px}.ticker{margin-top:2.5vh;padding:9px 0}
   .tabs{margin-top:14px}.duo{margin-top:16px}.pane{min-height:220px}.checks{margin-top:12px}.chk{padding:9px 14px 9px 0}.sys{margin-top:14px}
   .vis,.dc,.dialwrap{margin-top:16px}
-  .frame{max-height:56vh;margin:0 auto}
+  .frame{max-height:52vh;margin:0 auto}
   .pipe>button{padding:10px 0}
   .dwin{height:min(46vh,480px);min-height:300px}
   .fig{padding:12px 16px 12px 0}.day{margin-top:14px}.edge{margin-top:12px}
@@ -335,7 +338,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
     </div>
     <div class="stats reveal d3">
       <div class="stat"><span class="num" data-count="20">0</span><small>个定时任务每天自己跑</small></div>
-      <div class="stat"><span class="num" data-count="2000" data-prefix="约 ">0</span><small>位 OEDRO Discord 成员。11 月 24 日只有 63 位</small></div>
+      <div class="stat"><span class="num" data-count="2169">0</span><small>位 OEDRO Discord 成员（今天的数）。11 月 24 日只有 63 位</small></div>
       <div class="stat"><span class="num" data-count="1109">0</span><small>件在售商品，每天 09:00 自动对一遍官网</small></div>
       <div class="stat"><span class="num" data-count="10">0</span><small>份 Skill 文件，同事可以直接拿去用</small></div>
     </div>
@@ -451,7 +454,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
     <div class="dwin reveal d2"><div class="top"># <span id="dChan">official-links</span> <em>· OEDRO</em></div><div class="dlog" id="dLog"></div></div>
     <div class="reveal d3">
       <div class="figs">
-        <div class="fig"><span class="num" data-count="2000" data-prefix="约 ">0</span><small>位服务器成员。11 月 24 日只有 63 位，新人主要从官网的 Discord 优惠入口进来</small></div>
+        <div class="fig"><span class="num" data-count="2169">0</span><small>位 OEDRO 服务器成员（今天的数）。11 月 24 日只有 63 位，新人主要从官网的 Discord 优惠入口进来</small></div>
         <div class="fig"><span class="num" data-count="10000">0</span><small>个专属优惠码装进机器人，一人一码，成员自己点按钮领</small></div>
         <div class="fig"><span class="num" data-count="115">0</span><small>条回复，12 月 7 日到今天 13:10，两个品牌合计（前两天是事后补记的约数）</small></div>
         <div class="fig"><span class="num" data-count="45">0</span><small>张工单跟进。同期接待新人 94 位，转给客服 10 次</small></div>
