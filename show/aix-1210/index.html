@@ -283,6 +283,50 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .qc-h{font-size:clamp(12px,.75vw,14px);letter-spacing:.14em;color:var(--mute-d);margin-top:26px}
 .dial .job text{display:none}
 .hint{left:auto;right:clamp(20px,5vw,96px)}
+
+/* plain work-report look */
+#cover{justify-content:center}.toc{align-self:center}
+:root{--paper:#ffffff;--paper-2:#f4f4f2;--ink:#1b1b1b;--mute:#555;--accent:#1a56b0;--serif:var(--sans);--line:rgba(0,0,0,.16)}
+html,body{background:#fff}
+.dark{--paper:#1b1b1b;--ink:#ffffff;--mute-d:#555;--line-d:rgba(0,0,0,.16);background:#fff;color:#1b1b1b}
+.dark:nth-of-type(even),.light:nth-of-type(even){background:#fff}
+h1,h2{font-weight:700;letter-spacing:0;line-height:1.25}
+h2{font-size:clamp(28px,2.7vw,46px)}
+.cover-title{font-size:clamp(36px,4vw,68px)!important;line-height:1.25;margin:0}
+.cover-title em{color:inherit}
+.cover-sub{color:#444!important;font-size:clamp(17px,1.4vw,25px)}
+.cover-top,.ticker,.hint,.toc a i,.pipe>button .k,.sys em{display:none!important}
+.toc a{grid-template-columns:1fr auto;color:#1b1b1b}
+.toc a:hover{color:var(--accent)}
+.lede,.dark .lede{color:#444!important}
+.stat small{color:#444!important}
+.num{font-weight:500;letter-spacing:-.01em}
+.reveal{opacity:1!important;transform:none!important;transition:none!important}
+.btn.solid{background:#1b1b1b;border-color:#1b1b1b;color:#fff}
+.btn.solid:hover,.dark .btn.solid:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.caption{border-left-color:#1b1b1b}.caption .step{font-family:var(--sans);color:#555}
+.node{background:#fff}.node.lit{background:#1b1b1b;color:#fff;box-shadow:0 0 0 5px rgba(26,86,176,.2)}
+.chat{background:#f6f6f4;color:#1b1b1b;border:1px solid rgba(0,0,0,.14)}
+.chat-head b{color:#1b1b1b}.msg.me p{background:#1b1b1b;color:#fff}.msg .tag{font-family:var(--sans);color:#555}
+.opt:hover{border-color:#1b1b1b}
+.sum{background:#f4f4f2;color:#1b1b1b;border:1px solid rgba(0,0,0,.14)}.sum h4{letter-spacing:0;color:#1b1b1b}.sum q{font-family:var(--sans)}
+.think h6,.qc-h,.pane h5{letter-spacing:0}
+.th{color:#1b1b1b}.th.old{color:#666}.th i{font-family:var(--sans);color:#555}
+.pane+.pane{background:#f6f6f4}.pane .en{font-family:Georgia,"Times New Roman",serif}
+.bad{text-decoration-color:#c0392b}.struck .bad{text-decoration-color:#c0392b}
+.tab i{display:none}
+.frame{background:#eee}
+.toggle{border-color:rgba(0,0,0,.3)}.toggle button{color:#555}.toggle button.on{background:#1b1b1b;color:#fff}
+.qc div{color:#666}.qc div.ok{color:#1b1b1b}
+.pipe>button{grid-template-columns:1fr}.pipe>button p{grid-column:1;color:#444}.pipe>button.on b{color:var(--accent)}
+.strip i{background:#1b1b1b}
+.dial svg line:not(#hand),.dial svg circle[fill="none"]{stroke:#aaa}
+.dial .job circle{fill:#1b1b1b}.dial .job:hover circle,.dial .job.on circle{fill:var(--accent)}
+#hand{stroke:#c0392b}
+.jobcard .t{font-family:var(--sans);color:#555}.jobcard b{font-family:var(--sans)}
+.take b{font-weight:700}.endline{display:none}
+.rail{mix-blend-mode:normal}.rail a{color:#1b1b1b}.rail a i{border-color:#1b1b1b}.rail a.on i{background:#1b1b1b}
+.stamp{font-family:var(--sans);font-weight:700}
 @media (max-width:1100px){.cover-mid{grid-template-columns:1fr}.toc{display:none}
 
   .two,.vis,.dc,.dialwrap{grid-template-columns:1fr}
@@ -331,8 +375,8 @@ h2{font-size:clamp(34px,4.2vw,76px)}
   <div class="wrap">
     <div class="cover-mid">
       <div>
-        <h1 class="cover-title reveal d1">一个人，<br>带着<em>一组 AI</em><br>做两个品牌</h1>
-        <p class="cover-sub reveal d2">社群接待、用户调研、出图、知识库，分给不同的 AI 干。每一屏都能点。</p>
+        <h1 class="cover-title reveal d1">海外用户运营<br>AI 用法和结果</h1>
+        <p class="cover-sub reveal d2">OEDRO 汽配和 Cozeware 家电两个品牌，1 个运营加一组 AI。后面 6 项都在实际使用，每页可以现场点开演示。数字截至 2026-12-10。</p>
       </div>
       <nav class="toc reveal d2" id="toc"></nav>
     </div>
@@ -350,12 +394,12 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 <section class="scene light" id="org" data-name="分工">
   <div class="wrap two">
     <div>
-      <h2 class="reveal">活怎么分</h2>
-      <p class="lede reveal d1">人只定目标和拍板。总控 AI 拆活、派活、验收；几条执行线同时干；要点网页后台的，交给专门的屏幕操作 AI。每个决定写进事项卡，换会话、换电脑都接得上。</p>
+      <h2 class="reveal">分工方式</h2>
+      <p class="lede reveal d1">我定目标和做决定。总控 AI 拆任务、分派、验收，几个执行 AI 同时干活，需要点网页后台的操作交给屏幕操作 AI。每个决定记在事项卡里，换会话、换电脑能接着做。</p>
       <div class="playbar reveal d2">
-        <button class="btn solid" id="orgPlay">▶ 派一件真事看看</button>
+        <button class="btn solid" id="orgPlay">播放一个实际例子</button>
       </div>
-      <div class="caption reveal d2" id="orgCap"><span class="step">示例 · 12 月真实发生过</span>“产品知识库能不能每天更新？”——点上面的按钮，看这句话怎么走完全程。</div>
+      <div class="caption reveal d2" id="orgCap"><span class="step">例子：12 月的一次实际需求</span>“产品知识库能不能每天更新？”点上面的按钮，看它经过哪几步。</div>
     </div>
     <div class="org reveal d1" id="orgBox">
       <svg id="orgSvg"></svg>
@@ -377,8 +421,8 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 <!-- 2 survey -->
 <section class="scene dark" id="survey" data-name="AI 问卷">
   <div class="wrap">
-    <h2 class="reveal">会追问的问卷</h2>
-    <p class="lede reveal d1">普通问卷只拿到选项。这个会顺着回答问“具体是什么时候”“为什么这么做”，最后自己归纳，带着用户原话。下面是 Cozeware 新风机访谈的样例，点灰色选项代替用户作答。</p>
+    <h2 class="reveal">AI 访谈问卷</h2>
+    <p class="lede reveal d1">问卷做成对话：按用户的回答追问具体例子和原因，答完自动归纳，保留原话。下面是 Cozeware 新风机访谈的样例，内容是预先备好的，点选项代替用户作答。</p>
   </div>
   <div class="wrap survey" style="margin-top:28px">
     <div class="chat reveal d1">
@@ -398,9 +442,9 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 <!-- 3 persona -->
 <section class="scene light" id="persona" data-name="品牌口吻">
   <div class="wrap">
-    <h2 class="reveal">同一件事，两种说话方式</h2>
-    <p class="lede reveal d1">每个品牌有一份口吻 Skill：OEDRO 像“懂车的朋友”，Cozeware 像“留意屋里冷暖的家人”。凡是用户能看到的英文，AI 先照它写，再逐条自检，有一条不合格就不发。</p>
-    <div class="sys reveal d2"><span>两个品牌共用的规则 · 7 条自检</span><em>＋</em><span>本品牌的规则 · 10 条自检</span><em>→</em><span>全过才发出去</span></div>
+    <h2 class="reveal">品牌口吻规则</h2>
+    <p class="lede reveal d1">两个品牌各有一份口吻规则文件。用户能看到的英文，AI 先按规则写，再逐条自检，有一条不合格就不发。下面 3 个例子，左边是通用 AI 的初稿，右边是按规则重写的结果。</p>
+    <div class="sys reveal d2"><span>两个品牌共用的规则 · 7 条自检</span><em>＋</em><span>本品牌的规则 · 10 条自检</span><em>→</em><span>全部通过才发出</span></div>
     <div class="tabs reveal d2" id="pTabs"></div>
     <div class="duo reveal d3">
       <div class="pane" id="pRaw"><h5><span>通用 AI 初稿</span><span>波浪线是问题，鼠标放上去看原因</span></h5><div class="en" id="pRawEn"></div><div class="zhg" id="pRawZh"></div></div>
@@ -413,7 +457,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 <!-- 4 visual -->
 <section class="scene dark" id="visual" data-name="出图质检">
   <div class="wrap">
-    <h2 class="reveal">图先过关，再见人</h2>
+    <h2 class="reveal">出图和质检流程</h2>
     <p class="lede reveal d1">12 月起社媒图全部改写实照片风。每张图先写剧本和提示词，出图后对着官方产品图和真车比例逐项量，不合格就退回重出。这是 Garage Partner 招募主图的两版。</p>
   </div>
   <div class="wrap vis">
@@ -446,7 +490,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 <!-- 5 discord -->
 <section class="scene light" id="discord" data-name="社群值守">
   <div class="wrap">
-    <h2 class="reveal">Discord 7×24 有人接</h2>
+    <h2 class="reveal">Discord 社群值守</h2>
     <p class="lede reveal d1">机器人以吉祥物 Bruno 的身份发专属优惠码，AI 按时段巡查回复。四种常见情况，点一个看它怎么处理。</p>
     <div class="scen reveal d2" id="dScen"></div>
   </div>
@@ -466,9 +510,9 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 </section>
 
 <!-- 6 dial -->
-<section class="scene dark" id="dial" data-name="自动在跑">
+<section class="scene dark" id="dial" data-name="定时任务">
   <div class="wrap">
-    <h2 class="reveal">我睡着时，它们还在跑</h2>
+    <h2 class="reveal">定时任务</h2>
     <p class="lede reveal d1">20 个定时任务交给一个总调度统一管。转盘上的点是每天固定时刻跑的那 11 次，其余按间隔或每周跑；红线是现在。点一个看它干什么。</p>
   </div>
   <div class="wrap dialwrap">
@@ -488,9 +532,9 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 </section>
 
 <!-- 7 end -->
-<section class="scene light" id="end" data-name="能拿走的">
+<section class="scene light" id="end" data-name="可复用">
   <div class="wrap">
-    <h2 class="reveal">别的岗位能直接拿走的</h2>
+    <h2 class="reveal">其他岗位可以直接用的</h2>
     <div class="take reveal d1">
       <div><b>Skill 文件</b><p>做法写成一个文件：品牌口吻、出图、漫画、社区回复、问卷搭建。丢给自己常用的 AI 就能照着干。10 份在 Hub「可复用 Skills」页，点开就能下载。</p></div>
       <div><b>产品知识库总稿</b><p>一个文本文件，人能查，AI 能直接读。客服、运营、内容都用同一份，每天自动更新。在 Hub「产品知识库」页下载。</p></div>
@@ -511,7 +555,7 @@ const scenes=$$('.scene'); const rail=$('#rail');
 scenes.forEach(s=>{const a=document.createElement('a');a.href='#'+s.id;a.innerHTML=`<span>${s.dataset.name}</span><i></i>`;rail.appendChild(a)});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');const i=scenes.indexOf(e.target);$$('.rail a').forEach((a,j)=>a.classList.toggle('on',i===j));onEnter(e.target.id)}}),{threshold:.35});
 scenes.forEach(s=>io.observe(s));
-const tocSub={org:'人、总控、执行线',survey:'点着答一遍',persona:'初稿变成稿',visual:'两版图对比',discord:'四种情况回放',dial:'24 小时转盘',end:'三样东西'};
+const tocSub={org:'人、总控、执行线',survey:'点着答一遍',persona:'初稿变成稿',visual:'两版图对比',discord:'四种情况回放',dial:'每天固定时刻',end:'3 样'};
 $('#toc').innerHTML=scenes.slice(1).map((s,i)=>`<a href="#${s.id}"><i>0${i+1}</i><span>${s.dataset.name}</span><em>${tocSub[s.id]||''}</em></a>`).join('');
 function cur(){let best=0,bd=1e9;scenes.forEach((s,i)=>{const d=Math.abs(s.getBoundingClientRect().top);if(d<bd){bd=d;best=i}});return best}
 let kTarget=null,kTime=0;
@@ -578,7 +622,7 @@ $('#orgPlay').onclick=async()=>{
     cap.innerHTML=`<span class="step">${String(i+1).padStart(2,'0')} / ${String(steps.length).padStart(2,'0')} · ${t}</span>${s}`;
     await sleep(reduce?300:2300);
   }
-  $('#token').style.opacity=0;playing=false;$('#orgPlay').textContent='↻ 再放一遍';
+  $('#token').style.opacity=0;playing=false;$('#orgPlay').textContent='再放一遍';
 };
 
 /* ---------- survey ---------- */
@@ -628,13 +672,13 @@ function surveyStart(){if(sStarted)return;sStarted=true;aiSay(0)}
 
 /* ---------- persona ---------- */
 const P=[
- {name:'OEDRO · Discord 领码',color:'var(--oedro)',brand:'OEDRO 口吻：懂车的朋友',
+ {name:'OEDRO · Discord 领码',color:'var(--oedro)',brand:'OEDRO 口吻：说话像懂车的朋友',
   raw:'Hello! <span class="bad" data-why="开头先夸自己的热情">We\'re thrilled to have you here!</span> To claim your <span class="bad" data-why="营销腔">exclusive</span> discount code, simply navigate to the #official-links channel <span class="bad" data-why="破折号">—</span> <span class="bad" data-why="三连排比，AI 味">it\'s quick, easy, and seamless</span>. <span class="bad" data-why="套话结尾">Let us know if you have any other questions!</span>',
   rawZh:'你好！我们非常激动你的到来！领取专属优惠码，只需前往 #official-links 频道——快捷、简单、流畅。有任何问题请告诉我们！',
   out:"Glad you made it in. Head to #official-links and tap Get my code. Bruno hands you one that only you can see, so copy it straight into checkout.",
   outZh:'欢迎进来。去 #official-links 点 Get my code，Bruno 会给你一个只有你看得到的码，直接复制到结账页就行。',
   checks:['开头先说读者的处境','没有破折号、分号','没有夸张词和三连排比','码只给本人看，事实都对','读出来像朋友发消息','换个品牌发不了这句']},
- {name:'Cozeware · 窗户起雾帖',color:'var(--coze)',brand:'Cozeware 口吻：留意屋里冷暖的家人',
+ {name:'Cozeware · 窗户起雾帖',color:'var(--coze)',brand:'Cozeware 口吻：说话像关心家里冷暖的家人',
   raw:'<span class="bad" data-why="口号式开头">Say goodbye to condensation!</span> Our <span class="bad" data-why="夸张词">revolutionary</span> FreshFlow <span class="bad" data-why="事实错：FreshFlow 不是净化器">purifies your air</span>, eliminates moisture, and <span class="bad" data-why="健康承诺，不能说">creates a healthier home</span> <span class="bad" data-why="破折号">—</span> all with the window closed. <span class="bad" data-why="硬推销结尾">Experience the difference today!</span>',
   rawZh:'告别窗户凝露！革命性的 FreshFlow 净化空气、消除湿气、打造更健康的家——全程关窗。今天就来体验不同！',
   out:"Wiped the bedroom window again this morning? That fog is last night's air with nowhere to go. FreshFlow trades it for filtered outdoor air while the window stays shut. Your sleeve can retire from window duty.",
@@ -652,7 +696,7 @@ const tabs=$('#pTabs');P.forEach((p,i)=>{const b=document.createElement('button'
 const tickSvg='<svg viewBox="0 0 14 14"><path d="M2 7.5l3 3 7-7"/></svg>';
 function personaShow(i,auto){if(pBusy)return;pIdx=i;const p=P[i];$$('.tab').forEach((t,j)=>t.classList.toggle('on',i===j));
   $('#pRaw').classList.remove('struck');$('#pRawEn').innerHTML=p.raw;$('#pRawZh').textContent=p.rawZh;
-  $('#pOutEn').innerHTML='<button class="btn solid" id="pGo" style="font-family:var(--sans);font-size:clamp(17px,1.25vw,24px);padding:.9em 1.6em;margin-top:1.2em">按品牌口吻重写 →</button>';$('#pGo').onclick=pRun;$('#pOutZh').textContent='';$('#pBrandLbl').textContent=p.brand;
+  $('#pOutEn').innerHTML='<button class="btn solid" id="pGo" style="font-family:var(--sans);font-size:clamp(17px,1.25vw,24px);padding:.9em 1.6em;margin-top:1.2em">按品牌口吻重写</button>';$('#pGo').onclick=pRun;$('#pOutZh').textContent='';$('#pBrandLbl').textContent=p.brand;
   $('#pChecks').innerHTML=p.checks.map(c=>`<div class="chk"><span class="box">${tickSvg}</span>${c}</div>`).join('')}
 async function pRun(){if(pBusy)return;pBusy=true;const p=P[pIdx];
   $('#pRaw').classList.add('struck');await sleep(500);
