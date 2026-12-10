@@ -59,34 +59,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .ticker span{margin-right:56px}
 @keyframes tick{to{transform:translateX(-50%)}}
 
-/* ---------- org ---------- */
-.two{display:grid;grid-template-columns:minmax(280px,.8fr) 1.6fr;gap:clamp(24px,4vw,80px);align-items:center}
-.org{position:relative;height:min(66vh,640px);min-height:460px}
-.org svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
-.org svg path{fill:none;stroke:var(--line);stroke-width:1.4}
-.org svg path.hot{stroke:var(--accent);stroke-width:2}
-.node{position:absolute;transform:translate(-50%,-50%);background:var(--paper);border:1px solid var(--ink);padding:12px 16px;min-width:150px;text-align:left;transition:background .35s,color .35s,box-shadow .35s}
-.node b{display:block;font-size:16px;font-weight:600}
-.node small{display:block;font-size:12.5px;color:var(--mute);margin-top:4px;line-height:1.45}
-.node.exec{min-width:118px;padding:9px 12px;border-color:var(--line)}
-.node.exec b{font-size:14px}
-.node.base{border-style:dashed;border-color:var(--mute);background:transparent}
-.node.lit{background:var(--ink);color:var(--paper);box-shadow:0 0 0 6px rgba(217,72,30,.18)}
-.node.lit small{color:var(--mute-d)}
-.node .busy{position:absolute;right:8px;top:8px;width:6px;height:6px;border-radius:50%;background:var(--ok);opacity:0}
-.node.working .busy{animation:blink 1.1s ease-in-out infinite}
-@keyframes blink{50%{opacity:1}}
-.token{position:absolute;width:14px;height:14px;border-radius:50%;background:var(--accent);transform:translate(-50%,-50%);opacity:0;z-index:5;box-shadow:0 0 0 6px rgba(217,72,30,.2)}
-.playbar{display:flex;align-items:center;gap:18px;margin-top:28px;flex-wrap:wrap}
-.btn{border:1px solid currentColor;padding:12px 22px;font-size:15px;letter-spacing:.02em;transition:background .25s,color .25s}
-.light .btn:hover{background:var(--ink);color:var(--paper)}
-.dark .btn:hover{background:var(--paper);color:var(--ink)}
-.btn.solid{background:var(--accent);border-color:var(--accent);color:#fff}
-.btn.solid:hover{background:var(--ink);border-color:var(--ink)}
-.dark .btn.solid:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
-.caption{min-height:4.8em;margin-top:22px;border-left:2px solid var(--accent);padding:2px 0 2px 16px;font-size:clamp(17px,1.3vw,24px);line-height:1.6}
-.caption .step{font-family:var(--mono);font-size:12px;color:var(--accent);display:block;margin-bottom:4px}
-
+function orgIdle(){}
 /* ---------- survey ---------- */
 .survey{display:grid;grid-template-columns:minmax(300px,.95fr) minmax(360px,1fr) minmax(220px,.55fr);gap:clamp(20px,3vw,56px);align-items:stretch}
 .chat{background:#F7F4EE;color:var(--ink);height:clamp(360px,calc(100vh - 372px),740px);display:flex;flex-direction:column;border-radius:4px;overflow:hidden}
@@ -378,7 +351,7 @@ h2{font-size:clamp(28px,2.7vw,46px)}
     <div class="cover-mid">
       <div>
         <h1 class="cover-title reveal d1">海外用户运营<br>AI 用法和结果</h1>
-        <p class="cover-sub reveal d2">OEDRO 汽配与 Cozeware 家电两个品牌，1 名运营配合多个 AI 完成。数据截至 2026-12-10。</p>
+        <p class="cover-sub reveal d2">OEDRO 汽配与 Cozeware 家电两个品牌的 AI 应用成果。数据截至 2026-12-10。</p>
       </div>
       <nav class="toc reveal d2" id="toc"></nav>
     </div>
@@ -390,34 +363,6 @@ h2{font-size:clamp(28px,2.7vw,46px)}
     </div>
   </div>
   <div class="wrap ticker reveal d3" aria-hidden="true"><div id="tickerRow"></div></div>
-</section>
-
-<!-- 1 org -->
-<section class="scene light" id="org" data-name="分工">
-  <div class="wrap two">
-    <div>
-      <h2 class="reveal">人与 AI 的分工</h2>
-      <p class="lede reveal d1">负责人定目标并决策；总控 AI 拆解、分派、验收；多个执行 AI 并行处理；决定记入事项卡。</p>
-      <div class="playbar reveal d2">
-        <button class="btn solid" id="orgPlay">演示实例</button>
-      </div>
-      <div class="caption reveal d2" id="orgCap"><span class="step">实例：12 月的一项需求</span>“产品知识库能不能每天更新？”</div>
-    </div>
-    <div class="org reveal d1" id="orgBox">
-      <svg id="orgSvg"></svg>
-      <div class="token" id="token"></div>
-      <div class="node" id="n-me" style="left:50%;top:7%"><b>负责人</b><small>定目标、决策；对外发送与支出须其确认</small></div>
-      <div class="node" id="n-chief" style="left:50%;top:30%"><b>总控 AI <span style="font-weight:400;opacity:.6;font-size:.8em">Claude</span></b><small>拆解、分派、按实际结果验收</small></div>
-      <div class="node exec" id="n-e1" style="left:9%;top:56%"><span class="busy"></span><b>社群值守</b><small>Discord 7×24</small></div>
-      <div class="node exec" id="n-e2" style="left:29.5%;top:56%"><span class="busy"></span><b>知识库</b><small>商品 · 政策 · 讨论</small></div>
-      <div class="node exec" id="n-e3" style="left:50%;top:56%"><span class="busy"></span><b>出图</b><small>Codex · ChatGPT</small></div>
-      <div class="node exec" id="n-e4" style="left:70.5%;top:56%"><span class="busy"></span><b>写代码</b><small>问卷 · 网页 · 脚本</small></div>
-      <div class="node exec" id="n-e5" style="left:91%;top:56%"><span class="busy"></span><b>屏幕操作</b><small>要点界面的活</small></div>
-      <div class="node base" id="n-card" style="left:17%;top:88%"><b>事项卡</b><small>每件事的决定和下一步</small></div>
-      <div class="node base" id="n-skill" style="left:50%;top:88%"><b>规则与 Skill</b><small>做法写一次，AI 都照着做</small></div>
-      <div class="node base" id="n-sched" style="left:83%;top:88%"><b>总调度</b><small>20 个定时任务</small></div>
-    </div>
-  </div>
 </section>
 
 <!-- 2 survey -->
@@ -560,7 +505,7 @@ const scenes=$$('.scene'); const rail=$('#rail');
 scenes.forEach(s=>{const a=document.createElement('a');a.href='#'+s.id;a.innerHTML=`<span>${s.dataset.name}</span><i></i>`;rail.appendChild(a)});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');const i=scenes.indexOf(e.target);$$('.rail a').forEach((a,j)=>a.classList.toggle('on',i===j));onEnter(e.target.id)}}),{threshold:.35});
 scenes.forEach(s=>io.observe(s));
-const tocSub={org:'人、总控、执行线',survey:'点着答一遍',persona:'初稿变成稿',visual:'两版图对比',discord:'四种情况回放',dial:'每天固定时刻',end:'3 样'};
+const tocSub={survey:'点着答一遍',persona:'初稿变成稿',visual:'两版图对比',discord:'四种情况回放',dial:'每天固定时刻',end:'3 样'};
 $('#toc').innerHTML=scenes.slice(1).map((s,i)=>`<a href="#${s.id}"><i>0${i+1}</i><span>${s.dataset.name}</span><em>${tocSub[s.id]||''}</em></a>`).join('');
 function cur(){let best=0,bd=1e9;scenes.forEach((s,i)=>{const d=Math.abs(s.getBoundingClientRect().top);if(d<bd){bd=d;best=i}});return best}
 let kTarget=null,kTime=0;
@@ -595,40 +540,6 @@ function onEnter(id){
 /* ticker */
 const tick=[['02:30','每晚补记录：各会话的决定和进展写回事项卡'],['03:30','备份所有 AI 对话记录'],['04:30','冷数据备份到移动硬盘'],['07:30','知识库本机与云端核对'],['07:40','抓取公开网页上的品牌讨论'],['08:00','知识库同步到云端'],['09:00','两个官网商品逐件核对'],['12:00','清理 AI 用完没关的标签和窗口'],['14:45','内容排期检查'],['每 5 分钟','规则文件自动存档']];
 const row=tick.map(([t,s])=>`<span><b>${t}</b>${s}</span>`).join('');$('#tickerRow').innerHTML=row+row;
-
-/* ---------- org ---------- */
-const box=$('#orgBox'),svg=$('#orgSvg');
-const edges=[['n-me','n-chief'],...['n-e1','n-e2','n-e3','n-e4','n-e5'].map(e=>['n-chief',e]),['n-e2','n-card'],['n-e2','n-skill'],['n-e2','n-sched'],['n-chief','n-card']];
-function center(id,side){const b=box.getBoundingClientRect(),r=document.getElementById(id).getBoundingClientRect();return{x:r.left-b.left+r.width/2,y:side==='top'?r.top-b.top:side==='bot'?r.bottom-b.top:r.top-b.top+r.height/2}}
-function pathFor(a,b){const p=center(a,'bot'),q=center(b,'top');const my=(p.y+q.y)/2;return `M${p.x},${p.y} C${p.x},${my} ${q.x},${my} ${q.x},${q.y}`}
-function drawEdges(){svg.innerHTML=edges.map(([a,b])=>`<path id="p-${a}-${b}" d="${pathFor(a,b)}"/>`).join('')}
-drawEdges();addEventListener('resize',drawEdges);
-let idleT;
-function orgIdle(){clearInterval(idleT);idleT=setInterval(()=>{if(playing)return;const ex=$$('.node.exec');ex.forEach(n=>n.classList.remove('working'));ex.sort(()=>Math.random()-.5).slice(0,3).forEach(n=>n.classList.add('working'))},1600)}
-let playing=false;
-async function moveToken(a,b){const el=document.getElementById(`p-${a}-${b}`);if(!el)return;el.classList.add('hot');const L=el.getTotalLength(),tk=$('#token');tk.style.opacity=1;const t0=performance.now(),dur=reduce?1:900;
-  await new Promise(res=>{const f=t=>{const p=Math.min(1,(t-t0)/dur),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2,pt=el.getPointAtLength(L*e);tk.style.left=pt.x+'px';tk.style.top=pt.y+'px';p<1?requestAnimationFrame(f):res()};requestAnimationFrame(f)});}
-const steps=[
-  ['n-me',null,'负责人提出需求','“产品知识库能不能每天更新？”'],
-  ['n-chief',['n-me','n-chief'],'总控 AI 拆解任务','拆为三项：定时改为每日 09:00、当场实测、决定记入事项卡；分派给知识库执行线。'],
-  ['n-e2',['n-chief','n-e2'],'执行线处理','修改脚本与定时，当场实测：1,100 余件商品逐件比对，运行通过。'],
-  ['n-chief',null,'总控 AI 验收','核对实际结果：变化清单已生成、页面已上线，方算通过。'],
-  ['n-card',['n-e2','n-card'],'记入事项卡','决定、出处、下一步记入事项卡，后续会话可据此接续。'],
-  ['n-sched',['n-e2','n-sched'],'交给总调度','次日起每日 09:00 自动运行，有变化才更新，无需人工干预。']
-];
-$('#orgPlay').onclick=async()=>{
-  if(playing)return;playing=true;$('#orgPlay').textContent='演示中';
-  $$('.node').forEach(n=>n.classList.remove('lit','working'));$$('#orgSvg path').forEach(p=>p.classList.remove('hot'));
-  const cap=$('#orgCap');
-  for(let i=0;i<steps.length;i++){const [n,e,t,s]=steps[i];
-    if(e)await moveToken(...e);
-    $$('.node').forEach(x=>x.classList.remove('lit'));document.getElementById(n).classList.add('lit');
-    if(n==='n-e2')document.getElementById(n).classList.add('working');
-    cap.innerHTML=`<span class="step">${String(i+1).padStart(2,'0')} / ${String(steps.length).padStart(2,'0')} · ${t}</span>${s}`;
-    await sleep(reduce?300:2300);
-  }
-  $('#token').style.opacity=0;playing=false;$('#orgPlay').textContent='重新演示';
-};
 
 /* ---------- survey ---------- */
 const S=[
