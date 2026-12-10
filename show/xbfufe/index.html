@@ -380,15 +380,15 @@ h2{font-size:clamp(28px,2.7vw,46px)}
 </section>
 
 <!-- 3 persona -->
-<section class="scene light" id="persona" data-name="品牌口吻">
+<section class="scene light" id="persona" data-name="品牌 Persona/人设">
   <div class="wrap">
-    <h2 class="reveal">品牌口吻规范与自检</h2>
-    <p class="lede reveal d1">两个品牌各有一份口吻规范；对外英文内容由 AI 按规范撰写并逐条自检，全部通过后发出。</p>
+    <h2 class="reveal">品牌 Persona/人设规范与自检</h2>
+    <p class="lede reveal d1">两个品牌各有一份 Persona/人设规范；对外英文内容由 AI 按规范撰写并逐条自检，全部通过后发出。</p>
     <div class="sys reveal d2"><span>两个品牌共用的规则 · 7 条自检</span><em>＋</em><span>本品牌的规则 · 10 条自检</span><em>→</em><span>全部通过才发出</span></div>
     <div class="tabs reveal d2" id="pTabs"></div>
     <div class="duo reveal d3">
       <div class="pane" id="pRaw"><h5><span>通用 AI 初稿</span><span></span></h5><div class="en" id="pRawEn"></div><div class="zhg" id="pRawZh"></div></div>
-      <div class="pane"><h5><span id="pBrandLbl">过口吻之后</span><span></span></h5><div class="en" id="pOutEn"></div><div class="zhg" id="pOutZh"></div></div>
+      <div class="pane"><h5><span id="pBrandLbl">重写结果</span><span></span></h5><div class="en" id="pOutEn"></div><div class="zhg" id="pOutZh"></div></div>
     </div>
     <div class="checks reveal d3" id="pChecks"></div>
   </div>
@@ -474,7 +474,7 @@ h2{font-size:clamp(28px,2.7vw,46px)}
   <div class="wrap">
     <h2 class="reveal">可供其他岗位复用的成果</h2>
     <div class="take reveal d1">
-      <div><b>Skill 文件</b><p>涵盖品牌口吻、出图、漫画、社区回复、问卷搭建，共 10 份，可直接下载。</p></div>
+      <div><b>Skill 文件</b><p>涵盖品牌 Persona/人设、出图、漫画、社区回复、问卷搭建，共 10 份，可直接下载。</p></div>
       <div><b>产品知识库总稿</b><p>单一文本文件，供人工查询与 AI 读取，每日自动更新。</p></div>
       <div><b>AI 调研问卷框架</b><p>更换题目即可用于新的调研，已用于 3 套问卷。</p></div>
     </div>
@@ -580,19 +580,19 @@ function surveyStart(){if(sStarted)return;sStarted=true;aiSay(0)}
 
 /* ---------- persona ---------- */
 const P=[
- {name:'OEDRO · Discord 领码',color:'var(--oedro)',brand:'OEDRO 口吻规范',
+ {name:'OEDRO · Discord 领码',color:'var(--oedro)',brand:'OEDRO Persona/人设规范',
   raw:'Hello! <span class="bad" data-why="开头先夸自己的热情">We\'re thrilled to have you here!</span> To claim your <span class="bad" data-why="营销腔">exclusive</span> discount code, simply navigate to the #official-links channel <span class="bad" data-why="破折号">—</span> <span class="bad" data-why="三连排比，AI 味">it\'s quick, easy, and seamless</span>. <span class="bad" data-why="套话结尾">Let us know if you have any other questions!</span>',
   rawZh:'你好！我们非常激动你的到来！领取专属优惠码，只需前往 #official-links 频道——快捷、简单、流畅。有任何问题请告诉我们！',
   out:"Glad you made it in. Head to #official-links and tap Get my code. Bruno hands you one that only you can see, so copy it straight into checkout.",
   outZh:'欢迎进来。去 #official-links 点 Get my code，Bruno 会给你一个只有你看得到的码，直接复制到结账页就行。',
   checks:['开头回应读者处境','无破折号、分号','无夸张用词和排比','事实准确','语气自然','内容具有品牌辨识度']},
- {name:'Cozeware · 窗户起雾帖',color:'var(--coze)',brand:'Cozeware 口吻规范',
+ {name:'Cozeware · 窗户起雾帖',color:'var(--coze)',brand:'Cozeware Persona/人设规范',
   raw:'<span class="bad" data-why="口号式开头">Say goodbye to condensation!</span> Our <span class="bad" data-why="夸张词">revolutionary</span> FreshFlow <span class="bad" data-why="事实错：FreshFlow 不是净化器">purifies your air</span>, eliminates moisture, and <span class="bad" data-why="健康承诺，不能说">creates a healthier home</span> <span class="bad" data-why="破折号">—</span> all with the window closed. <span class="bad" data-why="硬推销结尾">Experience the difference today!</span>',
   rawZh:'告别窗户凝露！革命性的 FreshFlow 净化空气、消除湿气、打造更健康的家——全程关窗。今天就来体验不同！',
   out:"Wiped the bedroom window again this morning? That fog is last night's air with nowhere to go. FreshFlow trades it for filtered outdoor air while the window stays shut. Your sleeve can retire from window duty.",
   outZh:'今早又擦卧室窗户了？那层雾是昨晚的空气没处去。FreshFlow 在关着窗的时候换进过滤过的室外空气。你的袖子可以不用再擦窗了。',
   checks:['开头为居家场景','FreshFlow 定位为新风，非净化器','不做健康承诺','无破折号、无硬性推销','幽默适度','内容具有品牌辨识度']},
- {name:'OEDRO · 坏消息：订单没到',color:'var(--oedro)',brand:'OEDRO 口吻规范',
+ {name:'OEDRO · 坏消息：订单没到',color:'var(--oedro)',brand:'OEDRO Persona/人设规范',
   raw:'<span class="bad" data-why="空洞道歉">We sincerely apologize for any inconvenience caused!</span> Your order will <span class="bad" data-why="承诺不了的时间">definitely arrive within 3 days</span>, and <span class="bad" data-why="擅自许诺补偿">we\'ll send you a coupon as compensation</span>.',
   rawZh:'对给您带来的不便深表歉意！您的订单 3 天内一定送到，我们还会送您一张优惠券作为补偿。',
   out:"Sorry it's still on the way, that's a long wait when you're itching to install it. Orders live with our support team, so I've passed yours on and asked them to take a look first. Open a ticket in our Discord and they'll reply right in the thread.",
@@ -604,7 +604,7 @@ const tabs=$('#pTabs');P.forEach((p,i)=>{const b=document.createElement('button'
 const tickSvg='<svg viewBox="0 0 14 14"><path d="M2 7.5l3 3 7-7"/></svg>';
 function personaShow(i,auto){if(pBusy)return;pIdx=i;const p=P[i];$$('.tab').forEach((t,j)=>t.classList.toggle('on',i===j));
   $('#pRaw').classList.remove('struck');$('#pRawEn').innerHTML=p.raw;$('#pRawZh').textContent=p.rawZh;
-  $('#pOutEn').innerHTML='<button class="btn solid" id="pGo" style="font-family:var(--sans);font-size:clamp(17px,1.25vw,24px);padding:.9em 1.6em;margin-top:1.2em">按品牌口吻重写</button>';$('#pGo').onclick=pRun;$('#pOutZh').textContent='';$('#pBrandLbl').textContent=p.brand;
+  $('#pOutEn').innerHTML='<button class="btn solid" id="pGo" style="font-family:var(--sans);font-size:clamp(17px,1.25vw,24px);padding:.9em 1.6em;margin-top:1.2em">按品牌 Persona/人设重写</button>';$('#pGo').onclick=pRun;$('#pOutZh').textContent='';$('#pBrandLbl').textContent=p.brand;
   $('#pChecks').innerHTML=p.checks.map(c=>`<div class="chk"><span class="box">${tickSvg}</span>${c}</div>`).join('')}
 async function pRun(){if(pBusy)return;pBusy=true;const p=P[pIdx];
   $('#pRaw').classList.add('struck');await sleep(500);
