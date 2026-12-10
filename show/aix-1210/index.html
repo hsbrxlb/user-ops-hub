@@ -8,7 +8,7 @@
 <link rel="icon" href="data:,">
 <style>
 :root{
-  --paper:#EEEAE2; --paper-2:#E4DFD4; --ink:#141311; --ink-2:#1D1C19; --mute:#77726A; --mute-d:#8F8A80;
+  --paper:#EEEAE2; --paper-2:#E4DFD4; --ink:#141311; --ink-2:#1D1C19; --mute:#77726A; --mute-d:#9d978c;
   --line:rgba(20,19,17,.14); --line-d:rgba(238,234,226,.14);
   --accent:#D9481E; --ok:#2E7D5B; --oedro:#2A55B0; --coze:#2F7D6D;
   --serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",serif;
@@ -27,21 +27,21 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .wrap{width:100%;max-width:1680px;margin:0 auto}
 h1,h2{font-family:var(--serif);font-weight:900;letter-spacing:-.01em;line-height:1.08}
 h2{font-size:clamp(34px,4.2vw,76px)}
-.lede{font-size:clamp(16px,1.25vw,22px);line-height:1.7;color:var(--mute);max-width:34em;margin-top:18px}
-.dark .lede{color:var(--mute-d)}
+.lede{font-size:clamp(16px,1.3vw,24px);line-height:1.65;color:#5d5952;max-width:36em;margin-top:18px}
+.dark .lede{color:#a9a399}
 .num{font-family:var(--grot);font-variant-numeric:tabular-nums;font-weight:300;letter-spacing:-.03em}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .in .reveal{opacity:1;transform:none}
 .in .reveal.d1{transition-delay:.12s}.in .reveal.d2{transition-delay:.24s}.in .reveal.d3{transition-delay:.36s}
 
 /* rail */
-.rail{position:fixed;right:clamp(10px,1.6vw,28px);top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;gap:14px;mix-blend-mode:difference}
-.rail a{display:flex;align-items:center;justify-content:flex-end;gap:10px;text-decoration:none;color:#EEEAE2;font-size:12px}
+.rail{position:fixed;right:clamp(8px,1vw,20px);top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;gap:14px;mix-blend-mode:difference}
+.rail a{display:flex;align-items:center;justify-content:flex-end;gap:10px;text-decoration:none;color:#EEEAE2;font-size:14px;padding:2px 0}
 .rail a span{opacity:0;transform:translateX(6px);transition:.3s var(--ease);white-space:nowrap}
-.rail a:hover span,.rail a.on span{opacity:.9;transform:none}
+.rail a:hover span{opacity:.9;transform:none}
 .rail a i{width:7px;height:7px;border-radius:50%;border:1px solid #EEEAE2;transition:.3s}
 .rail a.on i{background:#EEEAE2;transform:scale(1.3)}
-.hint{position:fixed;left:clamp(20px,5vw,96px);bottom:18px;font-size:12px;letter-spacing:.08em;color:#EEEAE2;mix-blend-mode:difference;opacity:.55;z-index:50}
+.hint{position:fixed;left:clamp(20px,5vw,96px);bottom:14px;font-size:13px;letter-spacing:.08em;color:#EEEAE2;mix-blend-mode:difference;opacity:.55;z-index:50}
 
 /* ---------- cover ---------- */
 #cover{justify-content:space-between;overflow:hidden}
@@ -51,9 +51,9 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .cover-sub{margin-top:3vh;font-size:clamp(17px,1.4vw,24px);color:var(--mute-d);max-width:40em;line-height:1.6}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-d);margin-top:6vh}
 .stat{padding:22px 24px 6px 0}
-.stat .num{font-size:clamp(44px,5vw,96px);display:block;line-height:1}
+.stat .num{font-size:clamp(40px,4.4vw,84px);display:block;line-height:1}
 .stat small{display:block;margin-top:10px;font-size:14px;color:var(--mute-d);line-height:1.5}
-.ticker{margin-top:4vh;border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d);overflow:hidden;white-space:nowrap;font-family:var(--mono);font-size:13px;color:var(--mute-d);padding:12px 0}
+.ticker{-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);margin-top:4vh;border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d);overflow:hidden;white-space:nowrap;font-family:var(--mono);font-size:13px;color:var(--mute-d);padding:12px 0}
 .ticker div{display:inline-block;animation:tick 70s linear infinite}
 .ticker b{color:var(--paper);font-weight:500;margin-right:8px}
 .ticker span{margin-right:56px}
@@ -83,12 +83,13 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .dark .btn:hover{background:var(--paper);color:var(--ink)}
 .btn.solid{background:var(--accent);border-color:var(--accent);color:#fff}
 .btn.solid:hover{background:var(--ink);border-color:var(--ink)}
+.dark .btn.solid:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
 .caption{min-height:4.8em;margin-top:22px;border-left:2px solid var(--accent);padding:2px 0 2px 16px;font-size:clamp(16px,1.15vw,20px);line-height:1.6}
 .caption .step{font-family:var(--mono);font-size:12px;color:var(--accent);display:block;margin-bottom:4px}
 
 /* ---------- survey ---------- */
 .survey{display:grid;grid-template-columns:minmax(300px,.95fr) minmax(360px,1fr) minmax(220px,.55fr);gap:clamp(20px,3vw,56px);align-items:stretch}
-.chat{background:#F7F4EE;color:var(--ink);height:min(68vh,740px);min-height:480px;display:flex;flex-direction:column;border-radius:4px;overflow:hidden}
+.chat{background:#F7F4EE;color:var(--ink);height:clamp(360px,calc(100vh - 372px),740px);display:flex;flex-direction:column;border-radius:4px;overflow:hidden}
 .chat-head{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
 .chat-head b{color:var(--ink);font-weight:600}
 .log{flex:1;overflow-y:auto;padding:22px 20px;display:flex;flex-direction:column;gap:16px;scroll-behavior:smooth}
@@ -115,7 +116,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .rule small{display:block;color:var(--mute-d);font-size:14px;margin-top:8px;line-height:1.5}
 .sum{background:var(--paper);color:var(--ink);padding:18px 18px 8px;border-radius:4px;animation:pop .6s var(--ease)}
 .sum h4{font-size:13px;letter-spacing:.1em;color:var(--accent);margin-bottom:10px;font-weight:600}
-.sum dl{display:grid;grid-template-columns:4.6em 1fr;gap:8px 10px;font-size:14px;line-height:1.5}
+.sum dl{display:grid;grid-template-columns:3em 1fr;gap:8px 10px;font-size:14px;line-height:1.5}
 .sum dt{color:var(--mute)}
 .sum q{font-family:var(--serif);font-style:italic}
 
@@ -161,16 +162,16 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .toggle button{padding:10px 20px;font-size:14px;color:var(--mute-d);transition:.25s}
 .toggle button.on{background:var(--paper);color:var(--ink)}
 .pipe{display:flex;flex-direction:column;border-top:1px solid var(--line-d)}
-.pipe button{display:grid;grid-template-columns:2.4em 1fr;text-align:left;padding:16px 0;border-bottom:1px solid var(--line-d);gap:6px 10px;transition:color .25s}
-.pipe button .k{font-family:var(--mono);font-size:12px;color:var(--mute-d);padding-top:5px}
-.pipe button b{font-size:19px;font-weight:500}
-.pipe button p{grid-column:2;font-size:14px;line-height:1.6;color:var(--mute-d);max-height:0;overflow:hidden;transition:max-height .5s var(--ease)}
-.pipe button.on b{color:var(--accent)}
-.pipe button.on p{max-height:12em}
+.pipe>button{display:grid;grid-template-columns:2.4em 1fr;text-align:left;padding:16px 0;border-bottom:1px solid var(--line-d);gap:6px 10px;transition:color .25s}
+.pipe>button .k{font-family:var(--mono);font-size:12px;color:var(--mute-d);padding-top:5px}
+.pipe>button b{font-size:19px;font-weight:500}
+.pipe>button p{grid-column:2;font-size:14px;line-height:1.6;color:var(--mute-d);max-height:0;overflow:hidden;transition:max-height .5s var(--ease)}
+.pipe>button.on b{color:var(--accent)}
+.pipe>button.on p{max-height:12em}
 
 /* ---------- discord ---------- */
 .dc{display:grid;grid-template-columns:minmax(380px,1.2fr) 1fr;gap:clamp(24px,3.5vw,64px);margin-top:28px;align-items:start}
-.dwin{background:#313338;color:#DBDEE1;border-radius:6px;overflow:hidden;font-family:"gg sans",var(--sans);height:min(62vh,600px);min-height:440px;display:flex;flex-direction:column}
+.dwin{background:#313338;color:#DBDEE1;border-radius:6px;overflow:hidden;font-family:"gg sans",var(--sans);height:min(52vh,520px);min-height:380px;display:flex;flex-direction:column}
 .dwin .top{padding:12px 16px;border-bottom:1px solid #26272b;font-weight:600;color:#F2F3F5;font-size:15px;display:flex;gap:8px;align-items:center}
 .dwin .top em{font-style:normal;color:#80848E;font-weight:400}
 .dlog{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:14px}
@@ -220,15 +221,15 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .jobcard p{color:var(--mute-d);margin-top:10px;line-height:1.6;font-size:15px}
 .more{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid var(--line-d)}
 .more div{padding:16px 14px 14px 0;border-bottom:1px solid var(--line-d)}
-.more .num{font-size:clamp(30px,2.6vw,48px);display:block;line-height:1}
+.more .num{font-size:clamp(36px,3.4vw,64px);display:block;line-height:1}
 .more small{display:block;font-size:13px;color:var(--mute-d);margin-top:8px;line-height:1.5}
 
 /* ---------- end ---------- */
 .take{display:grid;grid-template-columns:repeat(3,1fr);margin-top:6vh;border-top:1px solid var(--ink)}
 .take div{padding:26px 28px 26px 0}
 .take b{font-family:var(--serif);font-size:clamp(22px,2vw,34px);display:block}
-.take p{font-size:15px;line-height:1.65;color:var(--mute);margin-top:10px;max-width:24em}
-.endline{font-family:var(--serif);font-weight:900;font-size:clamp(40px,6vw,112px);line-height:1.05;margin-top:2vh}
+.take p{font-size:17px;line-height:1.65;color:var(--mute);margin-top:10px;max-width:24em}
+.endline{font-family:var(--serif);font-weight:900;font-size:clamp(40px,6vw,112px);line-height:1.05;margin-top:7vh}
 
 
 /* projection sizes */
@@ -236,20 +237,20 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .ticker{font-size:clamp(13px,.8vw,16px)}
 .node b{font-size:clamp(15px,1vw,20px)}.node small{font-size:clamp(12px,.78vw,15px)}
 .node.exec b{font-size:clamp(14px,.9vw,18px)}
-.rule small,.fig small,.more small{font-size:clamp(13px,.85vw,16.5px)}
-.msg p{font-size:clamp(15px,.95vw,18px)}.msg .zh{font-size:clamp(12px,.75vw,14.5px)}
+.rule small,.fig small,.more small{font-size:clamp(14px,.95vw,18px);line-height:1.55}
+.msg p{font-size:clamp(15px,.95vw,18px)}.msg .zh{font-size:clamp(13px,.85vw,16px)}
 .opt{font-size:clamp(14px,.9vw,17px)}.opt small{font-size:clamp(12px,.72vw,14px)}
 .pane .zhg{font-size:clamp(14px,.9vw,17px)}.pane h5{font-size:clamp(12px,.72vw,14px)}
 .chk{font-size:clamp(15px,.95vw,18.5px)}.tab{font-size:clamp(15px,1vw,19px)}
 .sys{font-size:clamp(13px,.82vw,16px)}
 .pin span{font-size:clamp(13px,.85vw,16px)}
-.pipe button b{font-size:clamp(18px,1.2vw,23px)}.pipe button p{font-size:clamp(14px,.88vw,17px)}
-.dm .who,.dm .t{font-size:clamp(15px,.95vw,18px)}.dm .z{font-size:clamp(12.5px,.75vw,14.5px)}
+.pipe>button b{font-size:clamp(18px,1.2vw,23px)}.pipe>button p{font-size:clamp(14px,.88vw,17px)}
+.dm .who,.dm .t{font-size:clamp(15px,.95vw,18px)}.dm .z{font-size:clamp(13px,.85vw,16px)}
 .eph{font-size:clamp(14px,.85vw,16px)}.note{font-size:clamp(13.5px,.85vw,16px)}
 .scen button{font-size:clamp(14px,.9vw,17px)}
 .edge{font-size:clamp(15px,.95vw,18px)}
 .jobcard p{font-size:clamp(15px,.95vw,18px)}.jobcard .t{font-size:clamp(14px,.85vw,16px)}
-.take p{font-size:clamp(15px,.95vw,18px)}
+.take p{font-size:clamp(16px,1.1vw,21px)}
 .sum dl{font-size:clamp(14px,.85vw,16.5px)}
 .toggle button{font-size:clamp(14px,.85vw,16px)}
 .caption .step{font-size:clamp(12px,.72vw,14px)}
@@ -278,9 +279,9 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 .qc div{display:flex;gap:10px;align-items:center;font-size:clamp(14px,.88vw,17px);color:var(--mute-d);transition:color .3s}
 .qc div i{flex:none;width:18px;height:18px;border:1.5px solid var(--mute-d);border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:700;color:transparent;transition:.3s}
 .qc div.ok{color:var(--paper)}.qc div.ok i{background:#2E7D5B;border-color:#2E7D5B;color:#fff}
-.qc div.bad{color:#ff6a3d}.qc div.bad i{background:#D9481E;border-color:#D9481E;color:#fff}
+.qc div.fail{color:#ff6a3d}.qc div.fail i{background:#D9481E;border-color:#D9481E;color:#fff}
 .qc-h{font-size:clamp(12px,.75vw,14px);letter-spacing:.14em;color:var(--mute-d);margin-top:26px}
-.dial .job text{opacity:0;transition:opacity .25s}.dial .job.on text{opacity:1;fill:var(--paper)}
+.dial .job text{display:none}
 .hint{left:auto;right:clamp(20px,5vw,96px)}
 @media (max-width:1100px){.cover-mid{grid-template-columns:1fr}.toc{display:none}
 
@@ -297,6 +298,22 @@ h2{font-size:clamp(34px,4.2vw,76px)}
   .rail{display:none}
   .org{height:760px}
 }
+@media (max-height:880px) and (min-width:1101px){
+  .scene{padding-top:26px;padding-bottom:26px}
+  h2{font-size:clamp(30px,3.4vw,56px)}
+  .lede{margin-top:10px;font-size:clamp(15px,1.15vw,20px);line-height:1.55}
+  .cover-title{font-size:clamp(48px,7.2vw,130px)}
+  .stats{margin-top:3vh}.stat{padding-top:14px}.ticker{margin-top:2.5vh;padding:9px 0}
+  .tabs{margin-top:14px}.duo{margin-top:16px}.pane{min-height:220px}.checks{margin-top:12px}.chk{padding:9px 14px 9px 0}.sys{margin-top:14px}
+  .vis,.dc,.dialwrap{margin-top:16px}
+  .frame{max-height:56vh;margin:0 auto}
+  .pipe>button{padding:10px 0}
+  .dwin{height:min(46vh,480px);min-height:300px}
+  .fig{padding:12px 16px 12px 0}.day{margin-top:14px}.edge{margin-top:12px}
+  .org{height:min(70vh,560px);min-height:400px}
+  .dial{width:min(54vh,520px)}
+  .take{margin-top:4vh}.endline{margin-top:4vh}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -312,13 +329,13 @@ h2{font-size:clamp(34px,4.2vw,76px)}
     <div class="cover-mid">
       <div>
         <h1 class="cover-title reveal d1">一个人，<br>带着<em>一组 AI</em><br>做两个品牌</h1>
-        <p class="cover-sub reveal d2">社群接待、用户调研、内容出图、知识库和日常杂务，分给不同的 AI 干。下面每一屏都能点。</p>
+        <p class="cover-sub reveal d2">社群接待、用户调研、出图、知识库，分给不同的 AI 干。每一屏都能点。</p>
       </div>
       <nav class="toc reveal d2" id="toc"></nav>
     </div>
     <div class="stats reveal d3">
       <div class="stat"><span class="num" data-count="20">0</span><small>个定时任务每天自己跑</small></div>
-      <div class="stat"><span class="num" data-count="2000" data-prefix="约 ">0</span><small>人在 OEDRO Discord，11-24 时 63 人</small></div>
+      <div class="stat"><span class="num" data-count="2000" data-prefix="约 ">0</span><small>位 OEDRO Discord 成员。11 月 24 日只有 63 位</small></div>
       <div class="stat"><span class="num" data-count="1130">0</span><small>件在售商品，每天 09:00 自动对一遍官网</small></div>
       <div class="stat"><span class="num" data-count="10">0</span><small>份 Skill 文件，同事可以直接拿去用</small></div>
     </div>
@@ -368,9 +385,9 @@ h2{font-size:clamp(34px,4.2vw,76px)}
     </div>
     <div class="think reveal d2" id="sSide"><h6>AI 这一步在做什么</h6></div>
     <div class="rules reveal d3">
-      <div class="rule"><span class="num" id="rFollow">0 / 2</span><small>本题已追问次数。上限由服务器定死，AI 问不出范围</small></div>
+      <div class="rule"><span class="num" id="rFollow">0 / 2</span><small>次追问。每题最多 2 次、一次只问一个问题，由服务器限定，AI 跑不出题目范围</small></div>
       <div class="rule"><span class="num" id="rQuotes">0</span><small>条用户原话已存档，导出时每条带出处</small></div>
-      <div class="rule"><span class="num">3</span><small>套在用：新风机访谈、工作灯访谈（中英西三语）、下单体验问卷</small></div>
+      <div class="rule"><span class="num">3</span><small>套问卷共用这个框架：新风机访谈、工作灯访谈（中文、英文、西班牙语）、下单体验问卷</small></div>
     </div>
   </div>
 </section>
@@ -379,12 +396,12 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 <section class="scene light" id="persona" data-name="品牌口吻">
   <div class="wrap">
     <h2 class="reveal">同一件事，两种说话方式</h2>
-    <p class="lede reveal d1">每个品牌有一份口吻 Skill：OEDRO 像“懂车的朋友”，Cozeware 像“留意屋里冷暖的家人”。凡是用户能看到的英文，AI 先过它，再逐条自检，不过不发。</p>
-    <div class="sys reveal d2"><span>共用规则 · 7 条自检</span><em>＋</em><span>品牌规则 · 10 条自检</span><em>→</em><span>能发</span></div>
+    <p class="lede reveal d1">每个品牌有一份口吻 Skill：OEDRO 像“懂车的朋友”，Cozeware 像“留意屋里冷暖的家人”。凡是用户能看到的英文，AI 先照它写，再逐条自检，有一条不合格就不发。</p>
+    <div class="sys reveal d2"><span>两个品牌共用的规则 · 7 条自检</span><em>＋</em><span>本品牌的规则 · 10 条自检</span><em>→</em><span>全过才发出去</span></div>
     <div class="tabs reveal d2" id="pTabs"></div>
     <div class="duo reveal d3">
-      <div class="pane" id="pRaw"><h5><span>通用 AI 初稿</span><span>波浪线是问题，悬停看原因</span></h5><div class="en" id="pRawEn"></div><div class="zhg" id="pRawZh"></div></div>
-      <div class="pane"><h5><span id="pBrandLbl">过口吻之后</span><button class="btn solid" id="pGo" style="padding:8px 16px;font-size:clamp(13px,.85vw,16px);letter-spacing:0">过一遍口吻 →</button></h5><div class="en" id="pOutEn"></div><div class="zhg" id="pOutZh"></div></div>
+      <div class="pane" id="pRaw"><h5><span>通用 AI 初稿</span><span>波浪线是问题，鼠标放上去看原因</span></h5><div class="en" id="pRawEn"></div><div class="zhg" id="pRawZh"></div></div>
+      <div class="pane"><h5><span id="pBrandLbl">过口吻之后</span><span></span></h5><div class="en" id="pOutEn"></div><div class="zhg" id="pOutZh"></div></div>
     </div>
     <div class="checks reveal d3" id="pChecks"></div>
   </div>
@@ -394,7 +411,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 <section class="scene dark" id="visual" data-name="出图质检">
   <div class="wrap">
     <h2 class="reveal">图先过关，再见人</h2>
-    <p class="lede reveal d1">12 月起社媒图全部改写实照片风。每张图先写剧本和提示词，出图后对着官方产品图和真车比例逐项量，不过就退回重出。这是 Garage Partner 招募主图的两版。</p>
+    <p class="lede reveal d1">12 月起社媒图全部改写实照片风。每张图先写剧本和提示词，出图后对着官方产品图和真车比例逐项量，不合格就退回重出。这是 Garage Partner 招募主图的两版。</p>
   </div>
   <div class="wrap vis">
     <div class="reveal d1">
@@ -405,11 +422,11 @@ h2{font-size:clamp(34px,4.2vw,76px)}
         <div class="scan" id="scan"></div><div class="stamp" id="stamp"></div>
         <div class="pin" data-v="a" style="left:66%;top:56%"><i></i><span>车身被压短，和真车比例对不上</span></div>
         <div class="pin left" data-v="a" style="left:34%;top:30%"><i></i><span>人挡住大半画面，踏板成了配角</span></div>
-        <div class="pin good" data-v="b" style="left:57%;top:36%"><i></i><span>长高比 2.3，参考真车 2.4</span></div>
-        <div class="pin good" data-v="b" style="left:64%;top:57%"><i></i><span>踏板占两轮间距 83%，字标清楚</span></div>
-        <div class="pin good left" data-v="b" style="left:30%;top:80%"><i></i><span>手：拇指加 3 根手指，形状正常</span></div>
+        <div class="pin good" data-v="b" style="left:57%;top:36%"><i></i><span>车身长高比 2.3，真车 2.4，合格</span></div>
+        <div class="pin good" data-v="b" style="left:64%;top:57%"><i></i><span>踏板够长，OEDRO 字标清楚</span></div>
+        <div class="pin good" data-v="b" style="left:37%;top:93%"><i></i><span>手指数量和形状正常</span></div>
       </div>
-      <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><div class="toggle" id="vToggle"><button class="on" data-v="a">初版</button><button data-v="b">返修版</button></div><button class="btn solid" id="vScan" style="margin-top:16px;padding:10px 20px">跑一遍质检</button></div>
+      <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><div class="toggle" id="vToggle"><button class="on" data-v="a">初版</button><button data-v="b">返修版</button></div><span style="margin-top:16px;color:var(--mute-d);font-size:clamp(13px,.85vw,16px)">先看初版，跑一遍质检；再切到返修版跑一遍</span></div>
     </div>
     <div class="pipe reveal d2" id="pipe">
       <button class="on"><span class="k">01</span><b>先写剧本</b><p>谁在什么处境、产品怎么让变化发生、图里只许出现哪几个字。剧本不过，不出图。</p></button>
@@ -417,7 +434,7 @@ h2{font-size:clamp(34px,4.2vw,76px)}
       <button><span class="k">03</span><b>出图</b><p>Codex 有额度先用 Codex，没额度用 ChatGPT 网页版，附官方产品图和真车侧面照做参考。</p></button>
       <button><span class="k">04</span><b>质检</b><p>遮住配文看原图；和参考车同尺寸并排量比例；缩到 640 宽和 200 宽再看；写实照片八项（像不像手机随手拍、手和脸、单一光源、多余文字等）逐条过。</p></button>
       <button><span class="k">05</span><b>导出</b><p>最后一步统一：换格式、压到 2MB 以内、改成一看就懂的短文件名，只交这一个文件。</p></button>
-      <div class="qc-h">这张图的质检结果</div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:16px"><div class="qc-h" style="margin:0">这张图的质检结果</div><button class="btn solid" id="vScan" style="padding:10px 22px;font-size:clamp(15px,1vw,19px)">给这张图跑质检</button></div>
       <div class="qc" id="qc"></div>
     </div>
   </div>
@@ -434,10 +451,10 @@ h2{font-size:clamp(34px,4.2vw,76px)}
     <div class="dwin reveal d2"><div class="top"># <span id="dChan">official-links</span> <em>· OEDRO</em></div><div class="dlog" id="dLog"></div></div>
     <div class="reveal d3">
       <div class="figs">
-        <div class="fig"><span class="num" data-count="2000" data-prefix="约 ">0</span><small>服务器成员，11-24 时 63 人。新人多从官网“加入 Discord 减 $80”入口来</small></div>
-        <div class="fig"><span class="num" data-count="10000">0</span><small>个一人一码的专属优惠码装进机器人，12-03 起成员自助领</small></div>
-        <div class="fig"><span class="num" data-count="115">0</span><small>条回复，12-07 至今天 13:10（两品牌合计，前两天为补记约数）</small></div>
-        <div class="fig"><span class="num" data-count="45">0</span><small>张工单跟进；接待新人 94 位，转客服 10 次</small></div>
+        <div class="fig"><span class="num" data-count="2000" data-prefix="约 ">0</span><small>位服务器成员。11 月 24 日只有 63 位，新人主要从官网的 Discord 优惠入口进来</small></div>
+        <div class="fig"><span class="num" data-count="10000">0</span><small>个专属优惠码装进机器人，一人一码，成员自己点按钮领</small></div>
+        <div class="fig"><span class="num" data-count="115">0</span><small>条回复，12 月 7 日到今天 13:10，两个品牌合计（前两天是事后补记的约数）</small></div>
+        <div class="fig"><span class="num" data-count="45">0</span><small>张工单跟进。同期接待新人 94 位，转给客服 10 次</small></div>
       </div>
       <div class="day"><h6>今天的巡查（北京时间，每个点是一轮）</h6><div class="strip" id="strip"></div></div>
       <p class="edge">AI 只接住三件事：领码、常见问题、转客服。每天开话题和陪聊由真人运营做，另外招募买过的车主当 Garage Partner 带真人互动。</p>
@@ -448,8 +465,8 @@ h2{font-size:clamp(34px,4.2vw,76px)}
 <!-- 6 dial -->
 <section class="scene dark" id="dial" data-name="自动在跑">
   <div class="wrap">
-    <h2 class="reveal">我睡觉时也在跑的</h2>
-    <p class="lede reveal d1">所有定时任务交给一个总调度统一管。转盘上每个点是一个每天固定时刻的任务，红线是现在。点一个看它干什么。</p>
+    <h2 class="reveal">我睡着时，它们还在跑</h2>
+    <p class="lede reveal d1">20 个定时任务交给一个总调度统一管。转盘上的点是每天固定时刻跑的那 11 次，其余按间隔或每周跑；红线是现在。点一个看它干什么。</p>
   </div>
   <div class="wrap dialwrap">
     <div class="dial reveal d1">
@@ -459,12 +476,9 @@ h2{font-size:clamp(34px,4.2vw,76px)}
     <div class="reveal d2">
       <div class="jobcard" id="jobcard"><span class="t">09:00 · 每天</span><b>核对两个官网的商品</b><p>1,130 件在售商品逐件比对，改价、下架、新品当天出变化清单。纯脚本，不花模型额度。</p></div>
       <div class="more">
-        <div><span class="num">1,081</span><small>条公开网页上的品牌讨论，每条能点回原帖</small></div>
-        <div><span class="num">222</span><small>件已下架商品被查出来（对比 10-19 版）；另有新增 97 件、改价 37 件</small></div>
-        <div><span class="num">39</span><small>张事项卡，每件事的决定都带原话出处</small></div>
-        <div><span class="num">60+</span><small>个 Hub 页面，免费托管</small></div>
-        <div><span class="num">80</span><small>条带图带配文的帖子排进两品牌排期（11-17 至 12-08）</small></div>
-        <div><span class="num">93</span><small>人合格参与两品牌第 1 轮抽奖，Instagram 新关注 92 个</small></div>
+        <div><span class="num">1,081</span><small>条网上提到两个品牌的公开讨论已入库，每条能点回原帖</small></div>
+        <div><span class="num">222</span><small>件已下架的商品被自动查出来，另有新上架 97 件、改价 37 件</small></div>
+        <div><span class="num">39</span><small>张事项卡，每件事的决定、出处和下一步都在卡上</small></div>
       </div>
     </div>
   </div>
@@ -475,9 +489,9 @@ h2{font-size:clamp(34px,4.2vw,76px)}
   <div class="wrap">
     <h2 class="reveal">别的岗位能直接拿走的</h2>
     <div class="take reveal d1">
-      <div><b>Skill 文件</b><p>做法写成一个文件：品牌口吻、出图、漫画、社区回复、问卷搭建。丢给自己常用的 AI 就能照着干。</p></div>
-      <div><b>产品知识库总稿</b><p>一个文本文件，人能查，AI 能直接读。客服、运营、内容都用同一份，每天自动更新。</p></div>
-      <div><b>事项卡 + 总调度</b><p>每件事一张卡，定时任务一处管。和具体业务无关，换个岗位照样用。</p></div>
+      <div><b>Skill 文件</b><p>做法写成一个文件：品牌口吻、出图、漫画、社区回复、问卷搭建。丢给自己常用的 AI 就能照着干。10 份在 Hub「可复用 Skills」页，点开就能下载。</p></div>
+      <div><b>产品知识库总稿</b><p>一个文本文件，人能查，AI 能直接读。客服、运营、内容都用同一份，每天自动更新。在 Hub「产品知识库」页下载。</p></div>
+      <div><b>事项卡 + 总调度</b><p>每件事一张卡，定时任务一处管。和具体业务无关，换个岗位照样用。想要模板，会后找我拿。</p></div>
     </div>
     <p class="endline reveal d2">做法写下来，<br>换谁都能接着做。</p>
   </div>
@@ -575,7 +589,7 @@ async function aiSay(i){const q=S[i];sBusy=true;opts.innerHTML='<div class="wait
   const m=addMsg('ai','',null,q.tag);const zh=m.querySelector('.zh');await typeInto(m.querySelector('p'),q.ai);
   const z=document.createElement('div');z.className='zh';z.textContent=q.zh;m.appendChild(z);
   $('#qPos').textContent=`Question ${Math.min(i+1,4)} of 4`;
-  $('#rFollow').textContent=`${q.follow||0} / 2`;
+  if(q.follow)$('#rFollow').textContent=`${q.follow} / 2`;
   opts.innerHTML='';q.opts.forEach(([en,zh])=>{const b=document.createElement('button');b.className='opt';b.innerHTML=`${en}<small>${zh}</small>`;b.onclick=()=>answer(i,en,zh);opts.appendChild(b)});
   sBusy=false;log.scrollTop=log.scrollHeight}
 async function answer(i,en,zh){if(sBusy)return;sBusy=true;opts.innerHTML='';addMsg('me','',zh).querySelector('p').textContent=en;sAns.push([en,zh]);
@@ -588,13 +602,13 @@ async function finish(){
   const room=sAns[0][1],sit=sAns[1],act=sAns[2],want=sAns[3];
   think(5,'四题答完。把原话按场景、经过、办法、期望归类，生成归纳。');const side=$('#sSide');const sd=document.createElement('div');side.appendChild(sd);sd.outerHTML=`<div class="sum"><h4>AI 自动归纳</h4><dl>
    <dt>场景</dt><dd>${room} · 冬天 · 门窗紧闭</dd>
-   <dt>发生了什么</dt><dd><q>${sit[0]}</q></dd>
-   <dt>试过的办法</dt><dd>${act[1]}。<q>${act[0]}</q></dd>
-   <dt>真正想要</dt><dd>${want[1]}</dd>
+   <dt>经过</dt><dd><q>${sit[0]}</q></dd>
+   <dt>办法</dt><dd>${act[1]}。<q>${act[0]}</q></dd>
+   <dt>期望</dt><dd>${want[1]}</dd>
    <dt>机会</dt><dd>关着窗也能进新风，不用拿冷风换新鲜空气</dd></dl>
    <p style="font-size:12px;color:var(--mute);margin:12px 0 6px">导出时每条原话带出处，可直接贴进调研报告</p></div>`;
 }
-function surveyReset(){log.innerHTML='';sAns=[];$('#rQuotes').textContent=0;$('#sSide').innerHTML='<h6>AI 这一步在做什么</h6>';aiSay(0)}
+function surveyReset(){log.innerHTML='';sAns=[];$('#rQuotes').textContent=0;$('#rFollow').textContent='0 / 2';$('#sSide').innerHTML='<h6>AI 这一步在做什么</h6>';aiSay(0)}
 const TH=['开场题：先问出一个具体的房间，后面的问题都围着它问。','回答只有一个词，信息不够。追问 1：让对方讲出当时的具体情形。','拿到了情形，还缺“做了什么、为什么”。追问 2：问处理办法和原因。本题追问用完。','追问到上限，换下一题。最后一题问期望，不引导、不提产品。'];
 function think(i,txt){const side=$('#sSide');side.querySelectorAll('.th').forEach(x=>x.classList.add('old'));const d=document.createElement('div');d.className='th';d.innerHTML=`<i>${String(i).padStart(2,'0')}</i><span>${txt}</span>`;side.appendChild(d)}
 function surveyStart(){if(sStarted)return;sStarted=true;aiSay(0)}
@@ -625,30 +639,30 @@ const tabs=$('#pTabs');P.forEach((p,i)=>{const b=document.createElement('button'
 const tickSvg='<svg viewBox="0 0 14 14"><path d="M2 7.5l3 3 7-7"/></svg>';
 function personaShow(i,auto){if(pBusy)return;pIdx=i;const p=P[i];$$('.tab').forEach((t,j)=>t.classList.toggle('on',i===j));
   $('#pRaw').classList.remove('struck');$('#pRawEn').innerHTML=p.raw;$('#pRawZh').textContent=p.rawZh;
-  $('#pOutEn').innerHTML='<span style="color:var(--mute)">点右上角按钮，看 AI 按口吻 Skill 重写。</span>';$('#pOutZh').textContent='';$('#pBrandLbl').textContent=p.brand;
-  $('#pChecks').innerHTML=p.checks.map(c=>`<div class="chk"><span class="box">${tickSvg}</span>${c}</div>`).join('');$('#pGo').disabled=false;$('#pGo').style.opacity=1}
-$('#pGo').onclick=async()=>{if(pBusy)return;pBusy=true;$('#pGo').disabled=true;$('#pGo').style.opacity=.4;const p=P[pIdx];
+  $('#pOutEn').innerHTML='<button class="btn solid" id="pGo" style="font-family:var(--sans);font-size:clamp(17px,1.25vw,24px);padding:.9em 1.6em;margin-top:1.2em">按品牌口吻重写 →</button>';$('#pGo').onclick=pRun;$('#pOutZh').textContent='';$('#pBrandLbl').textContent=p.brand;
+  $('#pChecks').innerHTML=p.checks.map(c=>`<div class="chk"><span class="box">${tickSvg}</span>${c}</div>`).join('')}
+async function pRun(){if(pBusy)return;pBusy=true;const p=P[pIdx];
   $('#pRaw').classList.add('struck');await sleep(500);
   const en=$('#pOutEn');en.innerHTML='<span></span><span class="caret"></span>';const sp=en.firstChild;
   for(let k=0;k<=p.out.length;k++){sp.textContent=p.out.slice(0,k);if(!reduce)await sleep(14)}
   en.querySelector('.caret').remove();$('#pOutZh').textContent=p.outZh;
   for(const c of $$('#pChecks .chk')){await sleep(reduce?0:260);c.classList.add('ok')}
-  pBusy=false};
+  pBusy=false}
 
 /* ---------- visual ---------- */
 const QC=['车身比例对得上真车','缩成小图还认得出','像手机随手拍','手、脸、小物件正常','光源只有一处、说得通','产品形状和字标对','没有多余文字和水印','图内文字逐字核对'];
 const qcEl=$('#qc');function qcReset(){qcEl.innerHTML=QC.map(q=>`<div><i>✓</i>${q}</div>`).join('');$('#stamp').className='stamp'}
 let vCur='a',vBusy=false;
 async function runScan(){if(vBusy)return;vBusy=true;qcReset();$$('.pin').forEach(p=>p.classList.remove('show'));const sc=$('#scan');sc.classList.remove('run');void sc.offsetWidth;sc.classList.add('run');
-  const rows=[...qcEl.children];const v=vCur;
-  for(let i=0;i<rows.length;i++){await sleep(reduce?0:230);if(v==='a'&&i===0){rows[i].classList.add('bad');rows[i].firstChild.textContent='×'}else rows[i].classList.add('ok')}
+  const rows=[...qcEl.children];const v=vCur;$$('#pipe>button').forEach((x,i)=>x.classList.toggle('on',i===3));
+  for(let i=0;i<rows.length;i++){await sleep(reduce?0:230);if(v==='a'&&i===0){rows[i].classList.add('fail');rows[i].firstChild.textContent='×'}else rows[i].classList.add('ok')}
   $$('.pin').forEach(p=>p.classList.toggle('show',p.dataset.v===v));await sleep(300);
   const st=$('#stamp');st.textContent=v==='a'?'退回重出':'通过';st.className='stamp show '+(v==='a'?'no':'yes');vBusy=false}
 function vShow(v){vCur=v;qcReset();$$('#vToggle button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));$('#imgA').classList.toggle('off',v!=='a');$('#imgBg').style.opacity=v==='a'?1:0;$('#imgB').classList.toggle('off',v!=='b');$$('.pin').forEach(p=>p.classList.remove('show'))}
 $$('#vToggle button').forEach(b=>b.onclick=()=>vShow(b.dataset.v));
 $('#vScan').onclick=runScan;qcReset();
 
-$$('#pipe button').forEach(b=>b.onclick=()=>{$$('#pipe button').forEach(x=>x.classList.toggle('on',x===b))});
+$$('#pipe>button').forEach(b=>b.onclick=()=>{$$('#pipe>button').forEach(x=>x.classList.toggle('on',x===b))});
 
 /* ---------- discord ---------- */
 const AV={m:['#C27C0E','M'],b:['#2A55B0','B'],o:['#1D1C19','O']};
@@ -703,8 +717,8 @@ const ds=$('#dialSvg');const R=230;let g='';
 g+=`<circle r="${R}" fill="none" stroke="rgba(238,234,226,.18)"/>`;
 for(let h=0;h<24;h++){const a=h/24*2*Math.PI-Math.PI/2,r1=R-(h%6?6:14),x1=Math.cos(a)*r1,y1=Math.sin(a)*r1,x2=Math.cos(a)*R,y2=Math.sin(a)*R;g+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="rgba(238,234,226,.35)"/>`;
   if(h%6===0){const lx=Math.cos(a)*(R+26),ly=Math.sin(a)*(R+26)+4;g+=`<text class="lbl" x="${lx}" y="${ly}" text-anchor="middle">${String(h).padStart(2,'0')}</text>`}}
-J.forEach((j,i)=>{const[h,m]=j[0].split(':').map(Number),a=(h*60+m)/1440*2*Math.PI-Math.PI/2,rr=R-34-(i%3)*30;g+=`<g class="job" data-i="${i}" transform="translate(${Math.cos(a)*rr},${Math.sin(a)*rr})"><circle r="9"/><text class="lbl" x="${Math.cos(a)>0?14:-14}" y="4" text-anchor="${Math.cos(a)>0?'start':'end'}" style="font-size:11px">${j[0]}</text></g>`});
-g+=`<line id="hand" x1="0" y1="0" x2="0" y2="${-R+4}" stroke="#D9481E" stroke-width="2"/><circle r="4" fill="#D9481E"/>`;
+J.forEach((j,i)=>{const[h,m]=j[0].split(':').map(Number),a=(h*60+m)/1440*2*Math.PI-Math.PI/2,rr=R-22-(i%3)*18;g+=`<g class="job" data-i="${i}" transform="translate(${Math.cos(a)*rr},${Math.sin(a)*rr})"><circle r="9"/><text class="lbl" x="${Math.cos(a)>0?14:-14}" y="4" text-anchor="${Math.cos(a)>0?'start':'end'}" style="font-size:11px">${j[0]}</text></g>`});
+g+=`<line id="hand" x1="0" y1="${-R+78}" x2="0" y2="${-R-10}" stroke="#D9481E" stroke-width="2.5"/>`;
 ds.innerHTML=g;
 function hand(){const n=new Date(Date.now()+(480+new Date().getTimezoneOffset())*60000);const deg=(n.getHours()*60+n.getMinutes())/1440*360;$('#hand').setAttribute('transform',`rotate(${deg})`)}
 hand();setInterval(hand,30000);
