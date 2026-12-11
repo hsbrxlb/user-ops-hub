@@ -378,4 +378,5 @@ tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.b)));show('OEDRO')
 document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{const t=document.getElementById('pr-'+b.dataset.copy).textContent;
 navigator.clipboard.writeText(t).then(()=>{b.textContent='已复制';setTimeout(()=>b.textContent='复制',1500)})}));
 </script><script src="../../page-toc.js?v=toc4" defer></script>
+<script src="../../lightbox.js?v=lb2" defer></script>
 </body></html>
