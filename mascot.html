@@ -759,17 +759,20 @@ a, button { transition: color var(--motion-standard) var(--ease-out), background
 .nav-list { align-content: start; gap: 2px; padding: 6px 14px 40px; }
 .nav-list > .nav-group,
 .nav-list .nav-group {
-  margin: 26px 10px 8px; padding: 0; border: 0;
-  color: var(--text-muted); font-size: 14px; font-weight: 600; letter-spacing: .02em; line-height: 1.5; cursor: default;
+  margin: 20px 10px 6px; padding: 20px 0 0; border: 0; border-top: 1px solid rgba(28, 31, 39, .08);
+  color: #8a8580; font-size: 12px; font-weight: 700; letter-spacing: .08em; line-height: 1.5; cursor: default;
 }
+.nav-list > .nav-group:first-child { margin-top: 8px; padding-top: 0; border-top: 0; }
 .nav-group-title, .nav-section-title { margin: 12px 10px 6px; color: var(--text-muted); font-size: 14px; font-weight: 600; }
 .nav-list a,
 .nav-list .nav-branch > a,
 .nav-children > a.nav-child {
   position: relative; min-height: 40px; display: flex; align-items: center;
   padding: 8px 12px; border-radius: var(--radius-control);
-  color: var(--text-secondary); font-size: 14px; font-weight: 450; line-height: 1.45;
+  color: #222; font-size: 15px; font-weight: 400; line-height: 1.45;
 }
+.nav-list > a, .nav-list .nav-branch > a { padding-left: 18px; }
+.nav-children > a.nav-child { color: #5a5a5a; font-size: 14px; }
 .nav-list a:hover { color: var(--text); background: var(--nav-hover); }
 .sidebar .nav-list a.active,
 .sidebar .nav-list a.active:hover,
@@ -778,7 +781,7 @@ a, button { transition: color var(--motion-standard) var(--ease-out), background
 .nav-list a.active::before,
 .nav-list .nav-branch a.active::before { content: ''; position: absolute; inset: 11px auto 11px 0; width: 3px; border-radius: 0 3px 3px 0; background: var(--accent); }
 .nav-list a span { min-width: 0; overflow-wrap: anywhere; }
-.nav-list a.nav-ancestor { color: var(--text); font-weight: 600; }
+.nav-list a.nav-ancestor { color: #222; font-weight: 400; }
 .nav-list .nav-branch { position: relative; display: grid; min-width: 0; }
 .nav-list .nav-branch > a { padding-right: 44px; }
 .nav-children { display: grid; gap: 2px; min-width: 0; }
@@ -793,7 +796,7 @@ a, button { transition: color var(--motion-standard) var(--ease-out), background
 .nav-children > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .nav-chevron { width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-1px) rotate(-45deg); transition: transform var(--motion-standard) var(--ease-out); }
 .nav-children[open] > summary .nav-chevron { transform: translateY(-3px) rotate(45deg); }
-.nav-children > a.nav-child { margin-left: 18px; padding-left: 14px; border-radius: 0 var(--radius-control) var(--radius-control) 0; box-shadow: inset 1px 0 0 var(--border); }
+.nav-children > a.nav-child { margin-left: 12px; padding-left: 18px; border-radius: 0 var(--radius-control) var(--radius-control) 0; box-shadow: inset 1px 0 0 var(--border); }
 .nav-children > a.nav-child.active { box-shadow: none; }
 .nav-reserved { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--space-2); min-height: 40px; padding: 8px 12px; color: var(--text-muted); font-size: var(--type-nav); }
 .nav-reserved-note { font-size: var(--type-meta); color: var(--text-muted); }
