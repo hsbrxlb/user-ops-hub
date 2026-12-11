@@ -128,3 +128,8 @@
   .pool-card { scroll-margin-top: 170px; }
 }
 #content .pool-card .pool-note { margin: 0; padding: 8px 12px; border-left: 3px solid var(--accent, #c2410c); background: rgba(194, 65, 12, 0.08); color: var(--text-primary, inherit); font-size: 15px; line-height: 1.55; }
+
+.pool-video { display: grid; justify-items: center; padding: 14px; border-radius: var(--radius-media); background: var(--surface-sunken); box-shadow: var(--shadow-media); }
+.pool-video video { display: block; inline-size: auto; max-inline-size: 100%; block-size: min(640px, 72vh); aspect-ratio: var(--feed-ratio, .5625); border-radius: 10px; background: #000; object-fit: contain; }
+#content .pool-card .pool-product { margin: 0; font-size: 15px; color: var(--text-secondary); }
+@media (max-width: 760px) { .pool-video video { block-size: min(560px, 68vh); } }
