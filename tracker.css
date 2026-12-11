@@ -17,6 +17,7 @@
 .tk-card .pc-avatar { overflow: hidden; background: #fff; border: 1px solid #e6e6e6; }
 .tk-card .pc-avatar img { inline-size: 100%; block-size: 100%; object-fit: contain; padding: 4px; }
 .tk-card .pc-media { background: #f2f2f2; }
+#content .tk-card .pc-track img { object-fit: cover; background: #f2f2f2; border-radius: 0; max-block-size: none; }
 .tk-card .pc-nav { inline-size: 30px; block-size: 30px; }
 .tk-card .pc-pager i.on { background: #1c1f27; }
 .tk-play { position: absolute; inset: 0; margin: auto; inline-size: 56px; block-size: 56px; border-radius: 50%; background: rgba(0, 0, 0, .5); pointer-events: none; }
@@ -58,3 +59,4 @@
 .tk-warn { margin: 6px 0 0; color: #c0261d; font-size: 13px; line-height: 1.5; }
 
 @media (max-width: 760px) { .main-content.tracker-main { padding-top: 24px; } .tracker-day { margin-top: 32px; } }
+.tk-vtag { margin: 0; padding: 2px 14px 6px; color: #8a8f99; font-size: 13px; }
