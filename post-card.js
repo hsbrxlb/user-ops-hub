@@ -1,6 +1,8 @@
 /* Carousel for the simulated post cards (post-card.css): swipe or scroll, arrow buttons, count and dots. Picture clicks open lightbox.js. */
 (() => {
   const init = (media) => {
+    if (media.dataset.pcReady) return;
+    media.dataset.pcReady = '1';
     const track = media.querySelector('.pc-track');
     const imgs = [...track.querySelectorAll('img')];
     const prev = media.querySelector('.pc-prev');
@@ -28,5 +30,6 @@
     sync();
   };
   const start = () => document.querySelectorAll('.pc-media').forEach(init);
+  document.addEventListener('hub:content-updated', start);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

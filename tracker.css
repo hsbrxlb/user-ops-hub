@@ -12,28 +12,46 @@
 @media (max-width: 420px) { .tracker-grid { grid-template-columns: minmax(0, 1fr); } }
 
 .tk-card { background: #fff; border: 1px solid #e6e6e6; border-radius: 8px; overflow: hidden; font-family: var(--font-body); color: #1c1f27; }
-.tk-head { display: flex; align-items: center; gap: 10px; padding: 12px 14px; }
-.tk-avatar { inline-size: 32px; block-size: 32px; border: 1px solid #e6e6e6; border-radius: 50%; background: #fff; object-fit: contain; padding: 4px; }
-.tk-name { font-size: 14px; font-weight: 600; }
-.tk-time { margin-left: auto; white-space: nowrap; color: #8a8f99; font-size: 13px; font-variant-numeric: tabular-nums; }
-.tk-media { position: relative; inline-size: 100%; background: #f2f2f2; overflow: hidden; }
-.tk-track { display: flex; block-size: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
-.tk-track::-webkit-scrollbar { display: none; }
-.tk-track img { flex: 0 0 100%; inline-size: 100%; block-size: 100%; object-fit: cover; scroll-snap-align: start; cursor: zoom-in; }
+/* simulated platform post (post-card.css) sitting flat inside the card */
+.tk-card .pc { border-radius: 0; box-shadow: none; font-size: 15px; line-height: 1.5; }
+.tk-card .pc-avatar { overflow: hidden; background: #fff; border: 1px solid #e6e6e6; }
+.tk-card .pc-avatar img { inline-size: 100%; block-size: 100%; object-fit: contain; padding: 4px; }
+.tk-card .pc-media { background: #f2f2f2; }
+.tk-card .pc-nav { inline-size: 30px; block-size: 30px; }
+.tk-card .pc-pager i.on { background: #1c1f27; }
 .tk-play { position: absolute; inset: 0; margin: auto; inline-size: 56px; block-size: 56px; border-radius: 50%; background: rgba(0, 0, 0, .5); pointer-events: none; }
 .tk-play::after { content: ""; position: absolute; left: 22px; top: 17px; border: solid transparent; border-width: 11px 0 11px 18px; border-left-color: #fff; }
-.tk-arrow { position: absolute; top: 50%; inline-size: 30px; block-size: 30px; margin-top: -15px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .85); color: #1c1f27; cursor: pointer; }
-.tk-arrow::after { content: ""; position: absolute; inset: 0; margin: auto; inline-size: 8px; block-size: 8px; border: solid currentColor; border-width: 2px 2px 0 0; }
-.tk-prev { left: 8px; } .tk-prev::after { transform: translateX(2px) rotate(-135deg); }
-.tk-next { right: 8px; } .tk-next::after { transform: translateX(-2px) rotate(45deg); }
-.tk-prev[hidden], .tk-next[hidden] { display: none; }
-.tk-dots { position: absolute; left: 0; right: 0; bottom: 10px; display: flex; justify-content: center; gap: 5px; pointer-events: none; }
-.tk-dots i { inline-size: 6px; block-size: 6px; border-radius: 50%; background: rgba(255, 255, 255, .6); }
-.tk-dots i.on { background: #fff; }
-.tk-body { padding: 12px 14px 0; }
-.tk-cap { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; margin: 0; font-size: 15px; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
-.tk-cap.open { display: block; }
+.tk-card .pc-caption { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.tk-card .pc-caption.open { display: block; }
 .tk-more { margin: 4px 0 0; padding: 0; border: 0; background: none; color: #5e6372; font: inherit; font-size: 13px; cursor: pointer; }
+
+/* Instagram: name over time, picture first, caption below */
+.pc-ig .pc-actions { padding-bottom: 4px; }
+.pc-ig .pc-body { padding: 4px 14px 8px; }
+/* Facebook: page name over time, text first, picture, then the Like / Comment / Share bar */
+.pc-fb { display: flex; flex-direction: column; }
+.pc-fb .pc-head { order: 1; }
+.pc-fb .pc-body { order: 2; padding: 0 14px 10px; }
+.pc-fb .pc-media { order: 3; }
+.pc-fb .pc-pager { order: 4; }
+.pc-fb .pc-fbbar { order: 5; margin-top: 4px; }
+.pc-fb.pc-big .pc-caption { font-size: 24px; line-height: 1.3; }
+.pc-fb.pc-big .pc-body { padding: 6px 14px 22px; }
+/* X and Threads: avatar on the left, name and time on one line, text under the name, icon row at the bottom */
+.pc-x, .pc-th { display: grid; grid-template-columns: 52px minmax(0, 1fr); padding: 12px 14px 4px 14px; }
+.pc-x .pc-head, .pc-th .pc-head { display: contents; }
+.pc-x .pc-avatar, .pc-th .pc-avatar { grid-column: 1; grid-row: 1 / span 6; align-self: start; }
+.pc-x .pc-id, .pc-th .pc-id { grid-column: 2; grid-row: 1; display: flex; align-items: baseline; gap: 6px; padding-right: 20px; }
+.pc-x .pc-more, .pc-th .pc-more { position: absolute; top: 12px; right: 14px; }
+.pc-x .pc-body, .pc-th .pc-body { grid-column: 2; grid-row: 2; padding: 2px 0 8px; order: 0; }
+.pc-x .pc-media, .pc-th .pc-media { grid-column: 2; grid-row: 3; margin: 0 0 6px; }
+.pc-x .pc-pager, .pc-th .pc-pager { grid-column: 2; grid-row: 4; padding: 0 0 4px; }
+.pc-x .pc-actions, .pc-th .pc-actions { grid-column: 2; grid-row: 5; padding: 4px 0 8px; gap: 0; justify-content: space-between; max-inline-size: 320px; }
+.pc-th .pc-actions { justify-content: flex-start; gap: 18px; }
+.pc-x .pc-actions svg, .pc-th .pc-actions svg { inline-size: 19px; block-size: 19px; }
+.pc-x .pc-id b, .pc-th .pc-id b { font-size: 15px; }
+.pc-x .pc-id small, .pc-th .pc-id small { font-size: 14px; }
+
 .tk-foot { padding: 10px 14px 14px; }
 .tk-line { margin: 0; color: #6b707c; font-size: 13px; line-height: 1.7; }
 .tk-line a::after { content: none; }
