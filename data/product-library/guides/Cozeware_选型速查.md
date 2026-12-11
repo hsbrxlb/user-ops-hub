@@ -191,7 +191,7 @@ Professional installation by a qualified HVAC technician is recommended to ensur
 - 官网博客 Best 115V Mini Split（https://www.cozeware.com/blog-detail/best-115v-mini-split--complete-guide-for-homeowners-b-187.html）：“even when operating at 115V, most systems still require a dedicated circuit instead of direct plug-in use.”
 - 规格表里 115V（及 110V）型号列的电流：HAHEAC-DT9K、HAHEAC-DC9K 为 MCA 14A、MOP 20A；HAHEAC-CZ0018、TS12K115V、DT12K115V 为 MCA 16.7A、MOP 25A；HAHEAC-ZA12K115V 为 MCA 17A、MOP 25A；MultiCoze 110V 型号 MCA 10～17A、MOP 15～25A。规格表没有写“带不带插头”。
 - 官网安装指南：套装内含 11.5 ft 电源线（14AWG，3 芯），E-Save 系列不含。
-- 说明书的通用安全条款里有“insert the power plug correctly and firmly into the socket”这类插头的通用句子，没有针对 115V 型号的接线专页。
+- 官网附的说明书，其通用安全条款里有“insert the power plug correctly and firmly into the socket”这类关于插头的通用句子；说明书里另无 115V 型号的接线说明页。
 读法：官网明确写了 115V 型号是“硬接线到断路器、不是插头式”（商品页问答，26 个型号页相同），博客和问答也都说要专用回路和断路器。官网没有在规格表或说明书专页把它逐个型号写成“不带插头”，所以对客户可以引用问答原句，同时请客户让持证电工或安装师确认；不要代客户判断具体型号能不能插墙上的插座。
 
 ## 各型号资料
