@@ -129,6 +129,60 @@
    "video": "assets/pool/oedro-2001-install-1211.mp4",
    "w": 1080,
    "h": 1920
+  },
+  {
+   "id": "OE-L02",
+   "brand": "OEDRO",
+   "type": "product",
+   "status": "review",
+   "title": "Install Day, 4 Inch Light Pair",
+   "zh": "4 寸工作灯（OEORL-2001）一步步装好，5 张一组：封面是商品页实拍图，后 4 张是安装视频里的真实画面（装支架、接线、紧固、调光束），每张一行很短的英文。全是真实素材，没有 AI 生图。",
+   "note": "每张按主体裁成 4:5，不加虚化边；图上不写价格、日期、适配。发帖用的 PNG 终版在 Drive 的 OEDRO 共享内容文件夹（oedro-light4-a1 到 a5）。视频画面放大了约 1.8 倍，细节偏软，封面最清楚。",
+   "product": {
+    "name": "OEDRO 4 Inch Square LED Off Road Light Pods, 2 Pack (OEORL-2001)",
+    "url": "https://www.oedro.com/products/4-inch-off-road-light-pair-oedro-p-10552.html"
+   },
+   "captions": {
+    "Instagram": "Install day for the OEDRO 4 inch light pair. Mount it, wire it, tighten it, aim it.\n\nSeat the light on its bracket and leave the pivot loose, push the connectors together until they're fully seated, then dial in the beam and lock the pivot. Before you switch on, follow the kit's wiring guide and use a properly fused circuit. The full walkthrough is on our YouTube channel.\n\nIt's a 2 pack of 4 inch square pods with high and low beam, IP68 rated, 9 to 36V. Put your vehicle in on the product page to confirm fitment.\n\nWhich step do you save for last, tightening or aiming?\n\n#OEDRO #TruckAccessories #TruckMods",
+    "Facebook": "Install day for the OEDRO 4 inch light pair: mount it, wire it, tighten it, aim it. Seat the light on its bracket with the pivot loose, push the connectors in until they're fully seated, then set the beam and lock the pivot. Before you switch on, follow the kit's wiring guide and use a properly fused circuit.\n\nThe pair has high and low beam, an IP68 rating and takes 9 to 36V. Put your vehicle in on the product page to confirm fitment. The full walkthrough is on our YouTube channel.\n\nWhich step do you save for last?\n\n#OEDRO #TruckAccessories",
+    "X": "install day for OEDRO's 4 inch light pair: mount it, wire it, tighten it, aim it. pivot loose until the beam is set, then lock it. use the kit's wiring guide and a fused circuit. full walkthrough on our YouTube. 🔧\n#OEDRO #TruckAccessories",
+    "Threads": "which step do you save for last, tightening or aiming? mount it, wire it, tighten it, aim it. that's the whole install on the OEDRO 4 inch light pair, high and low beam, IP68. the full walkthrough is on our YouTube channel.\n#TruckAccessories"
+   },
+   "image": [
+    "assets/pool/oedro-light4-a1.jpg",
+    "assets/pool/oedro-light4-a2.jpg",
+    "assets/pool/oedro-light4-a3.jpg",
+    "assets/pool/oedro-light4-a4.jpg",
+    "assets/pool/oedro-light4-a5.jpg"
+   ],
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "id": "OE-L03",
+   "brand": "OEDRO",
+   "type": "product",
+   "status": "review",
+   "title": "White Or Amber, 5 Inch Pair",
+   "zh": "5 寸灯（OEORL-2002）白光还是黄光，3 张一组：封面是灯本身，第 2、3 张分别是白光低光束和黄光高光束，数字都取自商品页规格。用的都是 oedro.com 商品页的实拍产品图，没有 AI 生图。",
+   "note": "商品页只写了色温（低光束 6000K、高光束 3200K）和功率，没有写「白光适合什么场景、黄光适合什么场景」，所以图和配文没写场景说法；要写场景，需要先有商品页或厂家的说明。发帖用的 PNG 终版在 Drive 的 OEDRO 共享内容文件夹（oedro-light5-b1 到 b3）。",
+   "product": {
+    "name": "OEDRO 5 Inch Amber/White LED Off Road Light Pods, 2 Pack (OEORL-2002)",
+    "url": "https://www.oedro.com/products/5-inch-amberwhite-off-road-driving-light-led-pods-pair-oedro-p-10554.html"
+   },
+   "captions": {
+    "Instagram": "White or amber? The OEDRO 5 inch pair brings both.\n\nThe low beam is 6000K white and the high beam is 3200K amber, in a 2 pack of reflector-and-lens pods with IP68 weather protection and 9 to 36V input. Put your vehicle in on the product page to confirm fitment.\n\nWhich color do you reach for first?\n\n#OEDRO #TruckAccessories #TruckMods",
+    "Facebook": "White or amber? The OEDRO 5 inch pair has a 6000K white low beam and a 3200K amber high beam, with IP68 weather protection and 9 to 36V input. Put your vehicle in on the product page to confirm fitment.\n\nWhich color do you reach for first?\n\n#OEDRO #TruckAccessories",
+    "X": "white or amber? OEDRO's 5 inch pair has a 6000K white low beam and a 3200K amber high beam. IP68, 9 to 36V. which one do you reach for first?\n#OEDRO #TruckAccessories",
+    "Threads": "white or amber? the OEDRO 5 inch pair has a 6000K white low beam and a 3200K amber high beam. which one do you reach for first?\n#TruckAccessories"
+   },
+   "image": [
+    "assets/pool/oedro-light5-b1.jpg",
+    "assets/pool/oedro-light5-b2.jpg",
+    "assets/pool/oedro-light5-b3.jpg"
+   ],
+   "w": 1080,
+   "h": 1350
   }
  ]
 }
