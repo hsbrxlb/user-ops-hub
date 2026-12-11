@@ -1,6 +1,6 @@
 # Cozeware 产品与官方资料汇总
 
-更新于 2026-12-08。来源：https://www.cozeware.com/。
+更新于 2026-12-11。来源：https://www.cozeware.com/。
 每天北京时间 09:00 自动核对官网，有变化才更新；每周一整站重抓。
 价格、库存、活动是抓取当天的官网快照，引用前打开链接核一眼。官网各页写法不一致的地方照原样保留。
 商品数：COZEWARE 27。
@@ -11,7 +11,7 @@
 
 #### Cart Return & Delivery
 
-https://www.cozeware.com/article/cart-return-delivery.html?aid=156（2026-12-08 抓取）
+https://www.cozeware.com/article/cart-return-delivery.html?aid=156（2026-12-11 抓取）
 
 30-Day Easy Returns
 Not satisfied? Return eligible items in new, unused condition within 30 days for a refund or exchange. Exclusions apply: clearance, final sale, or used items.
@@ -22,7 +22,7 @@ An order confirmation email with the Estimated Delivery Date will be sent to you
 
 #### RETURNS & REFUNDS
 
-https://www.cozeware.com/article/returns-refunds.html?aid=144（2026-12-08 抓取）
+https://www.cozeware.com/article/returns-refunds.html?aid=144（2026-12-11 抓取）
 
 Last updated Dec 01, 2025
 OUR PROMISE TO YOU
@@ -76,7 +76,7 @@ Accepting returned items places a substantial burden on our operations. The proc
 
 #### SHIPPING & DELIVERY POLICY
 
-https://www.cozeware.com/article/shipping-delivery-policy.html?aid=148（2026-12-08 抓取）
+https://www.cozeware.com/article/shipping-delivery-policy.html?aid=148（2026-12-11 抓取）
 
 At Cozeware, we are dedicated to providing a seamless and reliable shopping experience for every customer. To ensure faster delivery and higher satisfaction, we operate eight strategically located warehouses across the United States, enabling us to process and ship orders efficiently nationwide. Most regions within the U.S. enjoy Free Shipping, with the exception of the following locations: HI, PR, AK, GU, AE, VI, FM, MP and APO/FPO.
 Notice: All orders are fulfilled by FedEx. Please note that deliveries may be subject to delays during holidays. We kindly ask customers not to provide P.O. Box addresses or locations classified as remote areas (including HI, PR, AK, GU, APO/FPO/AE, VI, FM, MP).
@@ -99,7 +99,7 @@ Note 2: We would like to inform you that shipment dates provided for all orders 
 
 #### Cart Warranty
 
-https://www.cozeware.com/article/cart-warranty.html?aid=157（2026-12-08 抓取）
+https://www.cozeware.com/article/cart-warranty.html?aid=157（2026-12-11 抓取）
 
 5 Year Comprehensive Warranty
 COZEWARE warrants that all our products is free from defects in materials and workmanship. We offer warranties of up to 5 years against manufacturing defects. Learn More
@@ -110,7 +110,7 @@ Your satisfaction is our priority. Our dedicated team will try our best to proce
 
 #### WARRANTY
 
-https://www.cozeware.com/article/warranty.html?aid=145（2026-12-08 抓取）
+https://www.cozeware.com/article/warranty.html?aid=145（2026-12-11 抓取）
 
 Last updated Dec 01, 2025
 Cozeware warrants that all our Air Conditioners is free from defective materials and workmanship. The warranty periods vary by product and begin from the date of delivery. Within the first 30 days after receipt, you will enjoy our Worry-Free Return Policy. Beyond that, we will still provide effective service within the warranty period.
@@ -139,7 +139,7 @@ Visit our Contact Us Page.
 
 #### TERMS & CONDITIONS
 
-https://www.cozeware.com/article/Terms-And-Conditions.html?aid=137（2026-12-08 抓取）
+https://www.cozeware.com/article/Terms-And-Conditions.html?aid=137（2026-12-11 抓取）
 
 Welcome to the official website of Cozeware. By accessing, browsing, or otherwise using this site, you agree to be bound by the following Terms and Conditions (the "Agreement"). This Agreement is entered into between you (whether individually or on behalf of an entity) and Cozeware ("we," "us," or "our").
 These terms govern your use of the Cozeware website, including all subdomains, mobile applications, services, tools, APIs, platforms, and any related features where these terms are referenced or incorporated (collectively, the "Site" or "Services"). Your access to and use of the Services—including but not limited to interactive features such as customer reviews, notifications, and widgets—are subject to the rules, guidelines, policies, and terms applicable to such services, which are incorporated into this Agreement by reference.
@@ -210,7 +210,7 @@ You can reply HELP for assistance at any time. For additional help, please call 
 
 #### PRICE MATCH GUARANTEE
 
-https://www.cozeware.com/article/price-match-guarantee.html?aid=146（2026-12-08 抓取）
+https://www.cozeware.com/article/price-match-guarantee.html?aid=146（2026-12-11 抓取）
 
 At COZEWARE, we believe that quality and price should go hand in hand. Our philosophy is to transform the air in your life with smarter technology, cleaner air and thoughtful design, reflecting our commitment to providing outstanding quality and value.
 If you find the same item (must be identical in brand name, size, appearance, weight, color, and model number) at a lower price on another platform or sales channel, we'll be more than happy to match the price. Additionally, If our prices drop within 30 days of your purchase with us, we'll refund you the difference.
@@ -230,7 +230,7 @@ Prices that only display on a website after guests log in.
 
 #### PROMOTION TERMS & CONDITIONS
 
-https://www.cozeware.com/article/promotion-terms-and-conditions.html?aid=149（2026-12-08 抓取）
+https://www.cozeware.com/article/promotion-terms-and-conditions.html?aid=149（2026-12-11 抓取）
 
 LIMITED TIME OFFER
 Prices shown reflect the Limited Time Offer price.
@@ -266,7 +266,7 @@ Additional conditions of use may apply and will be communicated by COZEWARE.
 
 #### Contact Us / Help Center
 
-https://www.cozeware.com/help（2026-12-08 抓取）
+https://www.cozeware.com/help（2026-12-11 抓取）
 
 Chat with Us
 MON - FRI: 9:00AM-6:00PM EDT (Except Holidays)
@@ -346,27 +346,9 @@ Reply Within 24 Hours-Except Holidays
 - MON - FRI: 9:00AM-4:00PM EDT (Except Holidays)（[Contact Us / Help Center](<https://www.cozeware.com/help>)）
 - +1 877-801-8599 (TOLL FREE)（[Contact Us / Help Center](<https://www.cozeware.com/help>)）
 
-## 和上一版（2026-10-19）比
+## 和上一版（2026-12-08）比
 
-新增 0，下架 0，换链接 0，改价 11，适配或质保改动 0，供货状态改动 0，政策改动 1。
-
-### 改价
-
-- COZEWARE HAHEAC-ZA12K115V｜[COZEWARE E-Save Series 12000 BTU 20 SEER2 & 10 HSPF2 Mini Split with AI Chip, 115V](<https://www.cozeware.com/products/cozeware-e-save-series-12000-btu-20-seer2-mini-split-air-conditioner-with-ai-chip-115v-p-9529.html>)｜559.99 → 549.99
-- COZEWARE HAHEAC-DT24K｜[COZEWARE Enduring Series 24000 BTU 20 SEER2 Mini Split Air Conditioner, 230V](<https://www.cozeware.com/products/cozeware-enduring-series-24000-btu-20-seer2-mini-split-air-conditioner-230v-p-9581.html>)｜919.99 → 949.99
-- COZEWARE HAHEAC-DT9K｜[COZEWARE Enduring Series 9000 BTU 18 SEER2 Mini Split Air Conditioner, 115V](<https://www.cozeware.com/products/cozeware-enduring-series-9000-btu-20-seer2-mini-split-air-conditioner-115v-p-9582.html>)｜399.99 → 389.99
-- COZEWARE HAHEAC-TP3Z27K｜[COZEWARE MultiCoze Pro Series 27000 BTU 3-Zone Mini Split AC (9K+9K+9K), 22 SEER2 & 9.5 HSPF2](<https://www.cozeware.com/products/cozeware-multicoze-pro-series-27000-btu-3-zone-mini-split-ac-9k9k9k-22-seer2-p-10286.html>)｜1,799.99 → 1,749.99
-- COZEWARE HAHEAC-TP3Z30K｜[COZEWARE MultiCoze Pro Series 28000 BTU 3-Zone Mini Split AC (9K+9K+12K), 22 SEER2 & 9.5 HSPF2](<https://www.cozeware.com/products/cozeware-multicoze-pro-series-28000-btu-3-zone-mini-split-ac-9k9k12k-22-seer2-p-10288.html>)｜1,849.99 → 1,799.99
-- COZEWARE HAHEAC-TP4Z42K｜[COZEWARE MultiCoze Pro Series 38000 BTU 4-Zone Mini Split AC (9K+9K+12K+12K), 23 SEER2 & 9.5 HSPF2](<https://www.cozeware.com/products/cozeware-multicoze-pro-series-38000-btu-4-zone-mini-split-ac-9k9k12k12k-23-seer2-p-10289.html>)｜2,699.99 → 2,599.99
-- COZEWARE HAHEAC-TP18K｜[COZEWARE MultiCoze Series 18000 BTU 24 SEER2 & 10 HSPF2 Mini Split, 230V](<https://www.cozeware.com/products/cozeware-multicoze-series-18000-btu-24-seer2-and-10-hspf2-mini-split-air-conditioner-230v-p-10461.html>)｜999.99 → 949.99
-- COZEWARE HAHEAC-TP24K｜[COZEWARE MultiCoze Series 24000 BTU 23 SEER2 & 10 HSPF2 Mini Split, 230V](<https://www.cozeware.com/products/cozeware-multicoze-series-24000-btu-23-seer2-and-10-hspf2-mini-split-air-conditioner-230v-p-10462.html>)｜1,299.99 → 1,199.99
-- COZEWARE HAHEAC-TP9K230V｜[COZEWARE MultiCoze Series 9000 BTU 23 SEER2 & 9.5 HSPF2 Mini Split, 230V](<https://www.cozeware.com/products/cozeware-multicoze-series-9000-btu-23-seer2-and-95-hspf2-mini-split-air-conditioner-230v-p-10458.html>)｜639.99 → 619.99
-- COZEWARE HAHEAC-TP9K110V｜[COZEWARE MultiCoze Series 9000 BTU 23 SEER2 & 10 HSPF2 Mini Split, 110V](<https://www.cozeware.com/products/cozeware-multicoze-series-9000-btu-23-seer2-mini-split-air-conditioner-115v-p-10456.html>)｜659.99 → 639.99
-- COZEWARE HAHEAC-DC24K｜[COZEWARE Visio Series 24000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump, 230V](<https://www.cozeware.com/products/cozeware-visio-series-24000-btu-20-seer2-ductless-mini-split-ac-with-heat-pump-230v-p-9607.html>)｜899.99 → 859.99
-
-### 政策改动
-
-- 本版新收录：[Contact Us / Help Center](<https://www.cozeware.com/help>)
+新增 0，下架 0，换链接 0，改价 0，适配或质保改动 0，供货状态改动 0，其他资料改动 0，政策改动 0。
 
 
 ## COZEWARE 商品（27）
@@ -389,7 +371,7 @@ Reply Within 24 Hours-Except Holidays
 - 商品页质保：5-Year Full Warranty; 7-Year Warranty on Compressor
 - 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/rovqzkaduu/COZEWARE_User_Manual.pdf>)；[COZEWARE_WiFi_App_Guide.pdf](<https://img.yitashop.com/doc_sku/iplmydvwav/COZEWARE_WiFi_App_Guide.pdf>)；[AHRI_Certification.pdf](<https://img.yitashop.com/doc_sku/sukopmulct/AHRI_Certification.pdf>)；[ETL_Certification.pdf](<https://img.yitashop.com/doc_sku/srpcakyucq/ETL_Certification.pdf>)
 
-#### HAHEAC-ZA12K115V｜COZEWARE E-Save Series 12000 BTU 20 SEER2 & 10 HSPF2 Mini Split with AI Chip, 115V
+#### HAHEAC-ZA12K115V｜COZEWARE E-Save Series 12000 BTU 20 SEER2 & 10 HSPF2 Mini Split with AI, 115V
 
 - 链接：https://www.cozeware.com/products/cozeware-e-save-series-12000-btu-20-seer2-mini-split-air-conditioner-with-ai-chip-115v-p-9529.html
 - 售价：549.99 USD（标示原价 740）；Estimated Delivery in 3-5 Days
@@ -397,7 +379,7 @@ Reply Within 24 Hours-Except Holidays
 - 商品页质保：5-Year Full Warranty; 7-Year Warranty on Compressor
 - 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/zvgreufzvy/COZEWARE_User_Manual.pdf>)；[COZEWARE_WiFi_App_Guide.pdf](<https://img.yitashop.com/doc_sku/pbucbviqto/COZEWARE_WiFi_App_Guide.pdf>)；[AHRI_Certification.pdf](<https://img.yitashop.com/doc_sku/mcrpfjtqnm/AHRI_Certification.pdf>)；[ETL_Certification.pdf](<https://img.yitashop.com/doc_sku/ltqzrfvmmq/ETL_Certification.pdf>)
 
-#### HAHEAC-ZA12K230V｜COZEWARE E-Save Series 12000 BTU 20 SEER2 & 10 HSPF2 Mini Split with AI Chip, 230V
+#### HAHEAC-ZA12K230V｜COZEWARE E-Save Series 12000 BTU 20 SEER2 & 10 HSPF2 Mini Split with AI, 230V
 
 - 链接：https://www.cozeware.com/products/cozeware-e-save-series-12000-btu-20-seer2-mini-split-air-conditioner-with-ai-chip-230v-p-9545.html
 - 售价：549.99 USD（标示原价 720）；Estimated Delivery in 3-5 Days
@@ -405,7 +387,7 @@ Reply Within 24 Hours-Except Holidays
 - 商品页质保：5-Year Full Warranty; 7-Year Warranty on Compressor
 - 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/sirtshzlbs/COZEWARE_User_Manual.pdf>)；[COZEWARE_WiFi_App_Guide.pdf](<https://img.yitashop.com/doc_sku/lvmlcxegtt/COZEWARE_WiFi_App_Guide.pdf>)；[AHRI_Certification.pdf](<https://img.yitashop.com/doc_sku/jvnmczhule/AHRI_Certification.pdf>)；[ETL_Certification.pdf](<https://img.yitashop.com/doc_sku/cnlwkzupcs/ETL_Certification.pdf>)
 
-#### HAHEAC-ZA18K｜COZEWARE E-Save Series 18000 BTU 20 SEER2 & 10 HSPF2 Mini Split with AI Chip, 230V
+#### HAHEAC-ZA18K｜COZEWARE E-Save Series 18000 BTU 20 SEER2 & 10 HSPF2 Mini Split with AI, 230V
 
 - 链接：https://www.cozeware.com/products/cozeware-e-save-series-18000-btu-20-seer2-mini-split-air-conditioner-with-ai-chip-230v-p-9547.html
 - 售价：729.99 USD（标示原价 1,000）；Estimated Delivery in 3-5 Days
@@ -413,7 +395,7 @@ Reply Within 24 Hours-Except Holidays
 - 商品页质保：5-Year Full Warranty; 7-Year Warranty on Compressor
 - 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/iwjafedyrn/COZEWARE_User_Manual.pdf>)；[COZEWARE_WiFi_App_Guide.pdf](<https://img.yitashop.com/doc_sku/yucqitizww/COZEWARE_WiFi_App_Guide.pdf>)；[AHRI_Certification.pdf](<https://img.yitashop.com/doc_sku/xlxjdhaxxt/AHRI_Certification.pdf>)；[ETL_Certification.pdf](<https://img.yitashop.com/doc_sku/deurgiaxma/ETL_Certification.pdf>)
 
-#### HAHEAC-ZA24K｜COZEWARE E-Save Series 24000 BTU 20 SEER2 & 9.5 HSPF2 Mini Split with AI Chip, 230V
+#### HAHEAC-ZA24K｜COZEWARE E-Save Series 24000 BTU 20 SEER2 & 9.5 HSPF2 Mini Split with AI, 230V
 
 - 链接：https://www.cozeware.com/products/cozeware-e-save-series-24000-btu-20-seer2-mini-split-air-conditioner-with-ai-chip-230v-p-9548.html
 - 售价：999.99 USD（标示原价 1,400）；Estimated Delivery in 3-5 Days
