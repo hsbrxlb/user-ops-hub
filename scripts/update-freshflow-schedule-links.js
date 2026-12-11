@@ -15,7 +15,7 @@ function publishedUrl(value) {
   return escape(value);
 }
 
-const file = path.join(__dirname, '..', 'feed-cozeware.html');
+const file = path.join(__dirname, '..', 'team-src', 'feed-cozeware.html');
 const original = fs.readFileSync(file, 'utf8');
 const rows = JSON.parse(fs.readFileSync(0, 'utf8'));
 const schedule = new Map();

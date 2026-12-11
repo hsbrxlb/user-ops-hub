@@ -109,8 +109,8 @@
       "href": "content-guides-cozeware.html"
     },
     {
-      "label": "Cozeware Post Schedule",
-      "href": "feed-cozeware.html"
+      "label": "发帖 Tracker",
+      "href": "tracker.html"
     }
   ],
   "version": "1.1.0"

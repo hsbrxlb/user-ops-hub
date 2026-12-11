@@ -1,1897 +1,4015 @@
 {
- "updated": "12-11 02:09 美东",
+ "updated": "12-11 04:16 美东",
  "brands": {
   "oedro": {
-   "posts": [
+   "cards": [
     {
-     "id": "Dgy8XNeRLF5",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dgy8XNeRLF5/",
-     "ts": "2026-12-11T05:08:47.893000+00:00",
+     "brand": "oedro",
+     "id": "e8b52a09e1",
      "et_date": "2026-12-11",
      "et_time": "00:08",
+     "ts": "2026-12-11T05:08:47.893000+00:00",
      "caption": "Adventure starts at the front! 🔥\nKeep your Jeep protected wherever the road takes you.\n\nGot fitment or installation questions? Join our Discord Community link in bio!",
-     "image": "assets/tracker/oedro/oedro_instagram_Dgy8XNeRLF5.jpg",
-     "kind": "post",
-     "likes": null,
-     "comments": null,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/oedro/oedro_threads_Dgy8YSGiSHG.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgy8XNeRLF5/",
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/Dgy8YSGiSHG"
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgwkCppid0b",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/DgwkCppid0b",
-     "ts": "2026-12-10T06:57:47.692000+00:00",
+     "brand": "oedro",
+     "id": "89a0fa3c71",
      "et_date": "2026-12-10",
-     "et_time": "01:57",
-     "caption": "Every car enthusiast's dream Christmas tree. 🎄\nWhat's on your automotive wishlist this year?",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": 16,
-     "flags": [
-      "配文称梦想圣诞树，与图标题「不存在」矛盾"
-     ]
-    },
-    {
-     "id": "DgwkBriyyTU",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgwkBriyyTU/",
-     "ts": "2026-12-10T06:57:39.742000+00:00",
-     "et_date": "2026-12-10",
-     "et_time": "01:57",
-     "caption": "Every car enthusiast's dream Christmas tree. 🎄\nWhat's on your automotive wishlist this year?",
-     "image": "assets/tracker/oedro/oedro_instagram_DgwkBriyyTU.jpg",
-     "kind": "post",
-     "likes": null,
-     "comments": null,
-     "shares": null,
-     "views": null,
-     "flags": [
-      "图上标题说圣诞树不存在，配文却说梦想圣诞树"
-     ]
-    },
-    {
-     "id": "DgwP52Zia-R",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/DgwP52Zia-R",
-     "ts": "2026-12-10T04:01:49.836000+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "23:01",
-     "caption": "Not sure if it fits your ride? You're not alone! 🚘\nSkip the guesswork and join the OEDRO Discord community. Let's figure it out together!\n\nLink in bio.",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": 6,
-     "flags": []
-    },
-    {
-     "id": "DgwP0HQSwUF",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgwP0HQSwUF/",
-     "ts": "2026-12-10T04:01:02.841000+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "23:01",
-     "caption": "Not sure if it fits your ride? You're not alone! 🚘\nSkip the guesswork and join the OEDRO Discord community. Let's figure it out together!\n\nLink in bio.",
-     "image": "assets/tracker/oedro/oedro_instagram_DgwP0HQSwUF.jpg",
-     "kind": "post",
-     "likes": null,
-     "comments": null,
-     "shares": null,
-     "views": null,
-     "flags": []
-    },
-    {
-     "id": "Dguq1FfI9BG",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dguq1FfI9BG/",
-     "ts": "2026-12-09T13:18:37.719000+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "08:18",
-     "caption": "Thank you for letting us ride along this year! As a small way of giving something back, Garage Stories has a brand new prize.\n\nShow us your truck or SUV with your OEDRO gear. Every month three of you each pick one item on OEDRO.com up to $150, and we ship it to your door.\n\nTo join December, post your shot with the OEDROBuilt hashtag, tag @oedroautoparts and write \"Garage Stories entry\". You can also drop it in the Garage Stories thread in our Discord. Entries close December 31 and winners are named in early January. Videos rank above photos, so hit record.\n\nWhat's the muddiest thing your floor mats have survived this winter? We've got more fun planned.\n\nFull rules are pinned in that thread, over at discord.gg/95JDW89pyG\n#OEDRO #OEDROBuilt #TruckLife #TruckBuild",
-     "image": "assets/tracker/oedro/oedro_instagram_Dguq1FfI9BG.jpg",
-     "kind": "post",
-     "likes": null,
-     "comments": null,
-     "shares": null,
-     "views": null,
-     "flags": []
-    },
-    {
-     "id": "DguoveWkxoZ",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/DguoveWkxoZ",
-     "ts": "2026-12-09T13:00:23.174000+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "08:00",
-     "caption": "garage stories has a new prize! show us your truck with your OEDRO gear, tag @oedroautoparts, add the OEDROBuilt topic and write \"Garage Stories entry\". three of you each pick one item up to $150, shipped. video ranks above photos. entries close Dec 31. rules are in our Discord, discord.gg/95JDW89pyG",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": 17,
-     "flags": []
-    },
-    {
-     "id": "2130648661088407880",
-     "platform": "x",
-     "url": "https://x.com/oedroautoparts/status/2130648661088407880",
-     "ts": "2026-12-09T13:00:00.998000+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "08:00",
-     "caption": "thanks for the miles this year! show your rig with your OEDRO gear, tag @oedroautoparts, add our OEDROBuilt hashtag and write \"Garage Stories entry\". 3 winners a month each pick 1 item up to $150, shipped. ends Dec 31. rules https://discord.gg/95JDW89pyG\n#OEDRO #OEDROBuilt",
-     "image": "assets/tracker/oedro/oedro_x_2130648661088407880.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 17,
-     "flags": []
-    },
-    {
-     "id": "DguAwmEGJ9p",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/DguAwmEGJ9p",
-     "ts": "2026-12-09T07:11:00.833000+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "02:11",
+     "et_time": "05:08",
+     "ts": "2026-12-10T10:08:38.386000+00:00",
      "caption": "Relationship status changes. Floor mats witness everything. 😂\nFrom spotless to coffee spills to ice cream disasters, OEDRO has seen it all.\n\nBe honest, which slide is your car right now? 👀",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": 19,
+     "images": [
+      "assets/tracker/oedro/oedro_x_2130967920553730539.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2130967920553730539",
+       "views": 17,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": [
+      "图和 12-09 的帖几乎一样（重复图）",
+      "配文和 12-09 的帖一字不差"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "e7aa573a39",
+     "et_date": "2026-12-10",
+     "et_time": "05:04",
+     "ts": "2026-12-10T10:04:21.651000+00:00",
+     "caption": "Not sure if it fits your ride? You're not alone! 🚘\nSkip the guesswork and join the OEDRO Discord community. Let's figure it out together!\n\nLink in bio.\nOr join through this link: https://discord.gg/95JDW89pyG",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2130966843729010952.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2130966843729010952",
+       "views": 34,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DguAvRxGF25",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DguAvRxGF25/",
-     "ts": "2026-12-09T07:10:50.043000+00:00",
+     "brand": "oedro",
+     "id": "0760f75197",
+     "et_date": "2026-12-10",
+     "et_time": "01:57",
+     "ts": "2026-12-10T06:57:39.742000+00:00",
+     "caption": "Every car enthusiast's dream Christmas tree. 🎄\nWhat's on your automotive wishlist this year?",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2130967196956606902.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgwkBriyyTU/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2130967196956606902",
+       "views": 17,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DgwkCppid0b"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "4db2e2eec3",
+     "et_date": "2026-12-09",
+     "et_time": "23:01",
+     "ts": "2026-12-10T04:01:02.841000+00:00",
+     "caption": "Not sure if it fits your ride? You're not alone! 🚘\nSkip the guesswork and join the OEDRO Discord community. Let's figure it out together!\n\nLink in bio.",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_DgwP52Zia-R.jpg"
+     ],
+     "ratio": 0.564,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgwP0HQSwUF/"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DgwP52Zia-R"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "261271e73e",
+     "et_date": "2026-12-09",
+     "et_time": "08:00",
+     "ts": "2026-12-09T13:00:00.998000+00:00",
+     "caption": "Thank you for letting us ride along this year! As a small way of giving something back, Garage Stories has a brand new prize.\n\nShow us your truck or SUV with your OEDRO gear. Every month three of you each pick one item on OEDRO.com up to $150, and we ship it to your door.\n\nTo join December, post your shot with the OEDROBuilt hashtag, tag @oedroautoparts and write \"Garage Stories entry\". You can also drop it in the Garage Stories thread in our Discord. Entries close December 31 and winners are named in early January. Videos rank above photos, so hit record.\n\nWhat's the muddiest thing your floor mats have survived this winter? We've got more fun planned.\n\nFull rules are pinned in that thread, over at discord.gg/95JDW89pyG\n#OEDRO #OEDROBuilt #TruckLife #TruckBuild",
+     "images": [
+      "assets/tracker/oedro/oedro_instagram_Dguq1FfI9BG.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dguq1FfI9BG/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid08uarSSMuzyzFGxfAthkqchd8cWgqucvL7iaQpV9o4WwkMEpaL9RgNNwmo2wbdddxl&id=61560226375409"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2130648661088407880",
+       "views": 19,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DguoveWkxoZ",
+       "views": 17,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "36866b9295",
      "et_date": "2026-12-09",
      "et_time": "02:10",
+     "ts": "2026-12-09T07:10:50.043000+00:00",
      "caption": "Relationship status changes. Floor mats witness everything. 😂\nFrom spotless to coffee spills to ice cream disasters, OEDRO has seen it all.\n\nBe honest, which slide is your car right now? 👀",
-     "image": "assets/tracker/oedro/oedro_instagram_DguAvRxGF25.jpg",
-     "kind": "post",
-     "likes": null,
-     "comments": null,
-     "shares": null,
-     "views": null,
-     "flags": []
+     "images": [
+      "assets/tracker/oedro/oedro_threads_DguAwmEGJ9p.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DguAvRxGF25/"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DguAwmEGJ9p",
+       "views": 19,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-10 的帖几乎一样（重复图）",
+      "配文和 12-10 的帖一字不差"
+     ]
     },
     {
-     "id": "DgtInneEyz1",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/DgtInneEyz1",
-     "ts": "2026-12-08T23:00:27.157000+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "18:00",
-     "caption": "Friday night, you crack the box just to have a look. Five minutes later you’re hunting for your ratchet.\nThis OEDRO bumper fits 2007 to 2018 Jeep Wrangler JKs, including the Unlimited. Where’s yours headed for lunch?",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": 68,
-     "flags": []
-    },
-    {
-     "id": "DgtIldPEyBM",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgtIldPEyBM/",
-     "ts": "2026-12-08T23:00:09.463000+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "18:00",
-     "caption": "Friday night, you crack the box just to have a look. Five minutes later you’re hunting for your ratchet.\nThis OEDRO bumper fits 2007 to 2018 Jeep Wrangler JKs, including the Unlimited. Where’s yours headed for lunch?\n#OEDRO #SUVAccessories #Wrangler #WeekendProjects",
-     "image": "assets/tracker/oedro/oedro_instagram_DgtIldPEyBM.jpg",
-     "kind": "post",
-     "likes": null,
-     "comments": null,
-     "shares": null,
-     "views": null,
-     "flags": []
-    },
-    {
-     "id": "2130437272294035573",
-     "platform": "x",
-     "url": "https://x.com/oedroautoparts/status/2130437272294035573",
-     "ts": "2026-12-08T23:00:01.982000+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "18:00",
-     "caption": "Friday night, you crack the box just to have a look. Five minutes later you’re hunting for your ratchet.\nThis OEDRO bumper fits 2007 to 2018 Jeep Wrangler JKs, including the Unlimited. Where’s yours headed for lunch?\n#OEDRO #SUVAccessories",
-     "image": "assets/tracker/oedro/oedro_x_2130437272294035573.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 24,
-     "flags": []
-    },
-    {
-     "id": "Dgsfdm9Apzf",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/Dgsfdm9Apzf",
-     "ts": "2026-12-08T17:00:49.363000+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "12:00",
-     "caption": "The climb into a tall truck on a wet night is easier with a real step. OEDRO's running boards for the F-150 SuperCrew have a perforated tread that drains water and slush. No drilling to install. How often do you use yours?",
-     "image": null,
-     "kind": "post",
-     "likes": 24,
-     "comments": 0,
-     "shares": null,
-     "views": 24,
-     "flags": []
-    },
-    {
-     "id": "DgsfYUujA8A",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgsfYUujA8A/",
-     "ts": "2026-12-08T17:00:06.070000+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "12:00",
-     "caption": "Wet road, late night, big truck. The step is the part you actually use every single time. 🌧️\n\nOEDRO running boards for the 2015-2026 F-150 SuperCrew and 2017-2026 F-250/F-350 Crew Cab have a 3.5-inch drop step and a wide 6.8-inch tread. The perforated surface lets water and slush drain, and they bolt on with no drilling.\n\nHow many times a day do you use your step?\n#OEDRO #TruckAccessories #RunningBoards #F150",
-     "image": "assets/tracker/oedro/oedro_instagram_DgsfYUujA8A.jpg",
-     "kind": "post",
-     "likes": null,
-     "comments": null,
-     "shares": null,
-     "views": null,
-     "flags": []
-    },
-    {
-     "id": "2130346684983185848",
-     "platform": "x",
-     "url": "https://x.com/oedroautoparts/status/2130346684983185848",
-     "ts": "2026-12-08T17:00:04.284000+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "12:00",
-     "caption": "wet road, late night, tall truck. OEDRO running boards for the 2015-2026 F-150 SuperCrew have a 3.5-inch drop step and a perforated tread, and bolt on with no drilling. how many times a day do you climb in?\n#OEDRO #TruckAccessories",
-     "image": "assets/tracker/oedro/oedro_x_2130346684983185848.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 19,
-     "flags": []
-    },
-    {
-     "id": "DgsK1bhkqHQ",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/DgsK1bhkqHQ",
-     "ts": "2026-12-08T14:00:34.460000+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "09:00",
-     "caption": "he said his truck could haul his paper towels. technically true. hers rode under an OEDRO cover and stayed dry. ever had to borrow one right after bragging?",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": 2600,
-     "flags": []
-    },
-    {
-     "id": "DgsKyCojOJQ",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgsKyCojOJQ/",
-     "ts": "2026-12-08T14:00:06.698000+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "09:00",
-     "caption": "He said his truck could haul it. Technically it did. 🧻\nHis roll rode in the open bed and came out dripping. Hers rode under an OEDRO bed cover and didn't.\nEver had to borrow a paper towel right after saying you had it handled?\n#OEDRO #TruckLife #TruckHumor #TruckMemes",
-     "image": "assets/tracker/oedro/oedro_instagram_DgsKyCojOJQ.jpg",
-     "kind": "post",
-     "likes": null,
-     "comments": null,
-     "shares": null,
-     "views": null,
-     "flags": []
-    },
-    {
-     "id": "2130301388072612093",
-     "platform": "x",
-     "url": "https://x.com/oedroautoparts/status/2130301388072612093",
-     "ts": "2026-12-08T14:00:04.659000+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "09:00",
-     "caption": "he said his truck could haul his paper towels. technically true. hers rode under an OEDRO cover and stayed dry. ever had to borrow one right after bragging? tell us on Discord https://discord.gg/CXM9tuFqG7\n#OEDRO #TruckLife",
-     "image": "assets/tracker/oedro/oedro_x_2130301388072612093.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 20,
-     "flags": []
-    },
-    {
-     "id": "Dgr99__GE5k",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/Dgr99__GE5k",
-     "ts": "2026-12-08T12:08:08.919000+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "07:08",
-     "caption": "Your car feels the winter chill, even when it's parked. ❄️\nFrom rust to battery trouble, cold weather can take a toll on your ride.\n\nSwipe to see what to watch out for!\n\nDo you park outside or in a garage during winter?",
-     "image": null,
-     "kind": "post",
-     "likes": null,
-     "comments": 0,
-     "shares": null,
-     "views": 19,
-     "flags": []
-    },
-    {
-     "id": "Dgr9802mLDh",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dgr9802mLDh/",
-     "ts": "2026-12-08T12:07:59.302000+00:00",
+     "brand": "oedro",
+     "id": "1ef3939ead",
      "et_date": "2026-12-08",
      "et_time": "07:07",
+     "ts": "2026-12-08T12:07:59.302000+00:00",
      "caption": "Your car feels the winter chill, even when it's parked. ❄️\nFrom rust to battery trouble, cold weather can take a toll on your ride.\n\nSwipe to see what to watch out for!\n\nDo you park outside or in a garage during winter?",
-     "image": "assets/tracker/oedro/oedro_instagram_Dgr9802mLDh.jpg",
-     "kind": "post",
-     "likes": null,
-     "comments": null,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/oedro/oedro_instagram_Dgr9802mLDh.jpg"
+     ],
+     "ratio": 0.799,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgr9802mLDh/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/photo/?fbid=122232788312340879"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/Dgr99__GE5k",
+       "views": 19,
+       "likes": 19,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2129961631287300278",
-     "platform": "x",
-     "url": "https://x.com/oedroautoparts/status/2129961631287300278",
-     "ts": "2026-12-07T15:30:00.329000+00:00",
-     "et_date": "2026-12-07",
-     "et_time": "10:30",
-     "caption": "the good stuff always slides to the back of the bed. boot on the hitch step, hand on the rail, got it. fits any 2 inch receiver. what's hiding back there? tell us on Discord https://discord.gg/CXM9tuFqG7\n#OEDRO #TruckLife",
-     "image": "assets/tracker/oedro/oedro_x_2129961631287300278.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 29,
-     "flags": []
-    },
-    {
-     "id": "DgpuCPiDzL8",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/DgpuCPiDzL8",
-     "ts": "2026-12-07T15:10:26.205000+00:00",
-     "et_date": "2026-12-07",
-     "et_time": "10:10",
-     "caption": "Snow from the boots turns into a puddle in the footwell by the second stop. These OEDRO TPE liners hold it with raised edges and Y-shaped grooves, then it's lift, shake or rinse. Listed for the 2015-2026 Ford F-150 SuperCrew Cab, 1st-row bench seat. Check your seat layout on the listing. Where does your slush collect?",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": 19,
-     "flags": []
-    },
-    {
-     "id": "2129950307279151135",
-     "platform": "x",
-     "url": "https://x.com/oedroautoparts/status/2129950307279151135",
-     "ts": "2026-12-07T14:45:00.475000+00:00",
-     "et_date": "2026-12-07",
-     "et_time": "09:45",
-     "caption": "snow packed in your boot treads again? OEDRO TPE liners hold the melt with raised edges and Y-shaped grooves, then lift, shake or rinse. for the 2015-2026 F-150 SuperCrew with a 1st-row bench seat, so check your seat layout. #OEDRO #F150",
-     "image": "assets/tracker/oedro/oedro_x_2129950307279151135.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 17,
-     "flags": []
-    },
-    {
-     "id": "DgpnJG0D-OP",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/DgpnJG0D-OP",
-     "ts": "2026-12-07T14:10:12.417000+00:00",
-     "et_date": "2026-12-07",
-     "et_time": "09:10",
-     "caption": "she's checked every closet. she hasn't checked under her own seat. 🎁 OEDRO under-seat box for the 2014-2018 Silverado and Sierra 1500 and 2015-2019 HD, in Crew Cab. where do you hide the good presents?",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": 29,
-     "flags": []
-    },
-    {
-     "id": "DgpmjsLnLrK",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgpmjsLnLrK/",
-     "ts": "2026-12-07T14:05:05.904000+00:00",
-     "et_date": "2026-12-07",
-     "et_time": "09:05",
-     "caption": "She's checked the hall closet twice. She hasn't thought to check under her own seat. 🎁\nThe OEDRO under-seat storage box gives you a big box and a small one under the rear seat. It fits the 2014-2018 Silverado and Sierra 1500 and the 2015-2019 2500 and 3500 HD, in Crew Cab.\nWhere's your best hiding spot this year? We won't tell.\n#OEDRO #Silverado #GMCSierra #HolidayGifts",
-     "image": "assets/tracker/oedro/oedro_instagram_DgpmjsLnLrK.jpg",
-     "kind": "post",
-     "likes": null,
-     "comments": null,
-     "shares": null,
-     "views": null,
-     "flags": []
-    },
-    {
-     "id": "2129939001696010591",
-     "platform": "x",
-     "url": "https://x.com/oedroautoparts/status/2129939001696010591",
-     "ts": "2026-12-07T14:00:05.014000+00:00",
-     "et_date": "2026-12-07",
-     "et_time": "09:00",
-     "caption": "she's checked every closet. she hasn't checked under her own seat. 🎁 OEDRO under-seat box for the 2014-2018 Silverado and Sierra 1500 and 2015-2019 HD, in Crew Cab. where do you hide the good presents? #OEDRO #Silverado",
-     "image": "assets/tracker/oedro/oedro_x_2129939001696010591.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 44,
-     "flags": []
-    },
-    {
-     "id": "DgplIiuiUSo",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/DgplIiuiUSo",
-     "ts": "2026-12-07T13:52:39.222000+00:00",
-     "et_date": "2026-12-07",
-     "et_time": "08:52",
-     "caption": "Casting update, filed from a Thanksgiving parking lot. This week the tonneau cover has been the dinner table, the bench and the stage. It still does the day job: rain, snow and dust stay out of the bed.\n\nFits the 2016-2023 Tacoma with the 5 ft bed (not the Trail Edition).\n\nWhat's the strangest thing your tailgate has been cast as?",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": 189,
-     "flags": []
-    },
-    {
-     "id": "DgookmSCdhL",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/DgookmSCdhL",
-     "ts": "2026-12-07T05:03:27.485000+00:00",
+     "brand": "oedro",
+     "id": "2032f247bf",
      "et_date": "2026-12-07",
      "et_time": "00:03",
+     "ts": "2026-12-07T05:03:16.170000+00:00",
      "caption": "Good rides, great conversations, and a little something extra!\n\nJoin our OEDRO Discord community and unlock up to $80 in discount coupons.\n\nSee you there! Link in bio.",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": 9,
+     "images": [
+      "assets/tracker/oedro/oedro_threads_DgookmSCdhL.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgoojN4p1HR/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/photo/?fbid=122232654014340879"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DgookmSCdhL",
+       "views": 9,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgmtElYmOYS",
-     "platform": "threads",
-     "url": "https://www.threads.com/@oedroautoparts/post/DgmtElYmOYS",
-     "ts": "2026-12-06T11:04:17.802000+00:00",
+     "brand": "oedro",
+     "id": "2af57fa0a7",
+     "et_date": "2026-12-06",
+     "et_time": "21:47",
+     "ts": "2026-12-07T02:47:32.873000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgoZBKYGE5Q/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "e514d962ef",
      "et_date": "2026-12-06",
      "et_time": "06:04",
+     "ts": "2026-12-06T11:04:17.802000+00:00",
      "caption": "You hose off the Jeep and there’s still half a trail in the wheel wells.\nWhich tires would you pair with these OEDRO flares on your 2007-2018 Jeep Wrangler JK or JK Unlimited?",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": 18,
+     "images": [
+      "assets/tracker/oedro/oedro_threads_DgmtElYmOYS.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DgmtElYmOYS",
+       "views": 18,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "49a34976cd",
+     "et_date": "2026-12-06",
+     "et_time": "06:03",
+     "ts": "2026-12-06T11:03:12.469000+00:00",
+     "caption": "Visit one: \"That's a big step up.\" Visit two, same line. Then the running boards went on, and grandma finally got a new line.\n\nFits the 2015-2026 F-150 SuperCrew and the 2017-2026 F-250/F-350 Crew Cab. Bolts on, no drilling.\n\nWho in your family needs the step most?",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_Dgms8m-CYwm.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/Dgms8m-CYwm",
+       "views": 58,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "af624ca6f1",
+     "et_date": "2026-12-05",
+     "et_time": "09:16",
+     "ts": "2026-12-05T14:16:25.077000+00:00",
+     "caption": "Funny how the jumper cables are always wherever the truck isn't. 🥶\nFive things that earn a spot behind your back seat, and the last slide is yours to screenshot.\nWhat's rolling around back there right now?\n#OEDRO",
+     "images": [
+      "assets/tracker/oedro/1.webp",
+      "assets/tracker/oedro/2.webp",
+      "assets/tracker/oedro/3.webp",
+      "assets/tracker/oedro/4.webp",
+      "assets/tracker/oedro/5.webp"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgpmjsLnLrK/"
+      },
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgsKyCojOJQ/"
+      },
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgsfYUujA8A/"
+      },
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgtIldPEyBM/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02MEMvFW1BYunRkmMRNz5VPcjkdztvknvW5DrmhgBBeyQMkPVhd6JCKLPvtEqbQNXUl&id=61560226375409"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/photo/?fbid=122232699266340879"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/photo/?fbid=122232701480340879"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/photo/?fbid=122232708374340879"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/photo/?fbid=122232797018340879"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/photo/?fbid=122232813758340879"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/photo/?fbid=122232834182340879"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2129939001696010591",
+       "views": 44,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2129950307279151135",
+       "views": 17,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2129961631287300278",
+       "views": 29,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2130301388072612093",
+       "views": 21,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2130346684983185848",
+       "views": 19,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2130437272294035573",
+       "views": 24,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DgplIiuiUSo",
+       "views": 189,
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DgpnJG0D-OP",
+       "views": 29,
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DgpuCPiDzL8",
+       "views": 19,
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DgsK1bhkqHQ",
+       "views": 2600,
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/Dgsfdm9Apzf",
+       "views": 24,
+       "likes": 24,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DgtInneEyz1",
+       "views": 68,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "be43dee0e0",
+     "et_date": "2026-12-03",
+     "et_time": "01:49",
+     "ts": "2026-12-03T06:49:54.937000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgehk0QJI84/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "57696f6ac9",
+     "et_date": "2026-12-02",
+     "et_time": "22:19",
+     "ts": "2026-12-03T03:19:34.203000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgeJgMxJwOb/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "e82e8d6aaa",
+     "et_date": "2026-12-01",
+     "et_time": "22:51",
+     "ts": "2026-12-02T03:51:49.406000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgboZjimOEk/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "f967952d2b",
+     "et_date": "2026-12-01",
+     "et_time": "20:09",
+     "ts": "2026-12-02T01:09:42.715000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgbV2NxGOZx/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "e20ab59751",
+     "et_date": "2026-12-01",
+     "et_time": "01:38",
+     "ts": "2026-12-01T06:38:58.049000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgZWu4UGNC2/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "9bb6496aa4",
+     "et_date": "2026-11-30",
+     "et_time": "23:26",
+     "ts": "2026-12-01T04:26:54.807000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgZHnr_GM-x/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "9ce3c286fb",
+     "et_date": "2026-11-30",
+     "et_time": "02:59",
+     "ts": "2026-11-30T07:59:00.664000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgW7GQvmHMk/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "c99b5403f7",
+     "et_date": "2026-11-30",
+     "et_time": "02:37",
+     "ts": "2026-11-30T07:37:50.913000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgW4rQ0Bhuo/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "6d02ff9699",
+     "et_date": "2026-11-28",
+     "et_time": "17:40",
+     "ts": "2026-11-28T22:40:38.894000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgTWZ0Kk9hc/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "ecaf75a8c9",
+     "et_date": "2026-11-28",
+     "et_time": "17:39",
+     "ts": "2026-11-28T22:39:34.335000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgTWR7zTc_g/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "353c4f41c8",
+     "et_date": "2026-11-28",
+     "et_time": "09:34",
+     "ts": "2026-11-28T14:34:59.446000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgSe0wOmNIn/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "c03d4fdaef",
+     "et_date": "2026-11-28",
+     "et_time": "09:00",
+     "ts": "2026-11-28T14:00:34.663000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgSa4tHBY6_/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "4996b4683a",
+     "et_date": "2026-11-27",
+     "et_time": "22:22",
+     "ts": "2026-11-28T03:22:50.288000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgRR5wrmG5I/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "647bc8dc8a",
+     "et_date": "2026-11-27",
+     "et_time": "06:03",
+     "ts": "2026-11-27T11:03:40.383000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgPh2JDBP9s/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "e485e831c6",
+     "et_date": "2026-11-27",
+     "et_time": "02:17",
+     "ts": "2026-11-27T07:17:04.040000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgPH6bnhKYW/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "f91c755ae1",
+     "et_date": "2026-11-27",
+     "et_time": "02:14",
+     "ts": "2026-11-27T07:14:50.166000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgPHqFuhTW_/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "8c9ffb227c",
+     "et_date": "2026-11-27",
+     "et_time": "02:12",
+     "ts": "2026-11-27T07:12:35.332000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgPHZoVh6pG/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "4d1cc83125",
+     "et_date": "2026-11-27",
+     "et_time": "00:20",
+     "ts": "2026-11-27T05:20:53.826000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgO6nk0mOr6/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "b4a56e68bd",
+     "et_date": "2026-11-26",
+     "et_time": "09:25",
+     "ts": "2026-11-26T14:25:35.782000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgNUKMmmD2n/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "2e3f14d8ae",
+     "et_date": "2026-11-26",
+     "et_time": "08:53",
+     "ts": "2026-11-26T13:53:36.357000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgNQf5GBYos/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "53d6062a51",
+     "et_date": "2026-11-25",
+     "et_time": "08:36",
+     "ts": "2026-11-25T13:36:37.057000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgKpwl0BCv6/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "a0b8fb5885",
+     "et_date": "2026-11-25",
+     "et_time": "03:28",
+     "ts": "2026-11-25T08:28:43.204000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgKGhe1hggb/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "8476829791",
+     "et_date": "2026-11-24",
+     "et_time": "17:28",
+     "ts": "2026-11-24T22:28:11.331000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgJBzD1E9lW/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "e3267a14c7",
+     "et_date": "2026-11-24",
+     "et_time": "02:00",
+     "ts": "2026-11-24T07:00:05.887000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgHXlhTGI_T/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "1d378f5134",
+     "et_date": "2026-11-23",
+     "et_time": "22:31",
+     "ts": "2026-11-24T03:31:32.270000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgG_t-qhHWI/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "2a340b6fef",
+     "et_date": "2026-11-23",
+     "et_time": "08:34",
+     "ts": "2026-11-23T13:34:44.616000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgFf9HXhdCn/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "afab1122c3",
+     "et_date": "2026-11-23",
+     "et_time": "07:54",
+     "ts": "2026-11-23T12:54:16.966000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgFbUxWmNUI/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "f2dd0bcc32",
+     "et_date": "2026-11-23",
+     "et_time": "07:54",
+     "ts": "2026-11-23T12:54:59.583000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgFbZ-TB51y/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "e0067f7413",
+     "et_date": "2026-11-22",
+     "et_time": "06:43",
+     "ts": "2026-11-22T11:43:18.443000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgCuaDpBHwa/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "4632118084",
+     "et_date": "2026-11-21",
+     "et_time": "07:28",
+     "ts": "2026-11-21T12:28:18.593000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgAOwykBHV4/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "4c8d66c757",
+     "et_date": "2026-11-21",
+     "et_time": "07:27",
+     "ts": "2026-11-21T12:27:38.667000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgAOr6pBONS/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "1c71986ac0",
+     "et_date": "2026-11-20",
+     "et_time": "07:34",
+     "ts": "2026-11-20T12:34:40.369000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df9qshMB77z/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "d5152f7eea",
+     "et_date": "2026-11-20",
+     "et_time": "02:26",
+     "ts": "2026-11-20T07:26:53.906000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df9HeT8hCAE/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "1f9a9dcbf4",
+     "et_date": "2026-11-19",
+     "et_time": "09:12",
+     "ts": "2026-11-19T14:12:08.585000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df7RDiYRoJd/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "a05e58cc3e",
+     "et_date": "2026-11-19",
+     "et_time": "03:47",
+     "ts": "2026-11-19T08:47:14.733000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df6r36qRCDG/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "42874cd0ff",
+     "et_date": "2026-11-18",
+     "et_time": "07:16",
+     "ts": "2026-11-18T12:16:20.756000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df4fAidxHqy/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "3267a371fd",
+     "et_date": "2026-11-18",
+     "et_time": "07:15",
+     "ts": "2026-11-18T12:15:13.225000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df4e4S4RB8R/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "3325782b8e",
+     "et_date": "2026-11-17",
+     "et_time": "21:09",
+     "ts": "2026-11-18T02:09:17.122000+00:00",
+     "caption": "Salt rings come back because the salt in slush dissolves in the meltwater, the salty water soaks into the carpet fibers, and the salt stays behind when that water dries. To lift it, lightly moisten compatible carpet, pull the liquid out with extraction or blotting, and let the carpet dry completely. Once the footwell is clean and dry, a single-piece, high-walled liner gives melting slush a place to land first. #WinterDriving #CarCare",
+     "images": [
+      "assets/tracker/oedro/1-318e503ef987.webp"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df3ZiS0gn1F/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "e1355ff682",
+     "et_date": "2026-11-17",
+     "et_time": "04:07",
+     "ts": "2026-11-17T09:07:09.487000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df1kkArRG2D/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "f5142b059a",
+     "et_date": "2026-11-16",
+     "et_time": "23:04",
+     "ts": "2026-11-17T04:04:51.672000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df1B96_xv8-/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "2f838a8cab",
+     "et_date": "2026-11-16",
+     "et_time": "03:18",
+     "ts": "2026-11-16T08:18:21.996000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dfy6LxpxPPW/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "cc06a51228",
+     "et_date": "2026-11-15",
+     "et_time": "05:54",
+     "ts": "2026-11-15T10:54:04.631000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DfwnNW_ReaV/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "4845291abc",
+     "et_date": "2026-11-15",
+     "et_time": "05:53",
+     "ts": "2026-11-15T10:53:32.410000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DfwnJbQx5Pe/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "8912c7925b",
+     "et_date": "2026-11-13",
+     "et_time": "03:32",
+     "ts": "2026-11-13T08:32:37.312000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DfrNbjzxsRs/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "05aa8a1866",
+     "et_date": "2026-11-12",
+     "et_time": "23:19",
+     "ts": "2026-11-13T04:19:03.251000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DfqwaX9RyUP/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "33a0d0bc97",
+     "et_date": "2026-11-12",
+     "et_time": "23:19",
+     "ts": "2026-11-13T04:19:51.680000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DfqwgSTxmtf/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "5b4e277698",
+     "et_date": "2026-11-12",
+     "et_time": "02:05",
+     "ts": "2026-11-12T07:05:24.254000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dfoep4ixoNY/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "a9236d8262",
+     "et_date": "2026-11-11",
+     "et_time": "03:09",
+     "ts": "2026-11-11T08:09:00.205000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DfmBI0qRhNi/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "bcab465296",
+     "et_date": "2026-11-11",
+     "et_time": "00:20",
+     "ts": "2026-11-11T05:20:10.137000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dflt0PgR9Y4/"
+      }
+     ],
      "flags": []
     }
    ]
   },
   "cozeware": {
-   "posts": [
+   "cards": [
     {
-     "id": "2337b3cccf",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-11T04:55:00+00:00",
+     "brand": "cozeware",
+     "id": "fe096b3e1f",
      "et_date": "2026-12-10",
-     "et_time": "23:55",
-     "caption": "Home gym corner, mid-set, and the room can't decide what season it is. The Visio mini split with heat pump heats and cools up to about 750 sq ft, and you can set it from the remote, the app or your voice. What's the first thing you do when a room is too warm? 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgxBNvopTjJ.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 2,
+     "et_time": "06:14",
+     "ts": "2026-12-10T11:14:06.340000+00:00",
+     "caption": "Home gym, mid-set, wrong temperature. The Visio mini split heats and cools up to about 750 sq ft. Remote, app or voice, no getting up.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2130984395586867578.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2130984395586867578",
+       "views": 6,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgxBNvopTjJ",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgxBNvopTjJ/",
-     "ts": "2026-12-10T11:12:42.922000+00:00",
+     "brand": "cozeware",
+     "id": "217b8defe9",
      "et_date": "2026-12-10",
      "et_time": "06:12",
+     "ts": "2026-12-10T11:12:42.922000+00:00",
      "caption": "Home gym corner, mid-set, and the room can't decide what season it is.\n\nThe Visio mini split heats and cools a room up to about 750 sq ft, and you can set it from the remote, the app or your voice, so you never lose your spot on the mat.\n\nWhat's the first thing you do when a room is too warm?",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgxBNvopTjJ.jpg",
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DgxBNvopTjJ.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgxBNvopTjJ/",
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 2,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2130983834032406644",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2130983834032406644",
+     "brand": "cozeware",
+     "id": "5905e8d493",
+     "et_date": "2026-12-10",
+     "et_time": "06:11",
      "ts": "2026-12-10T11:11:52.455000+00:00",
-     "et_date": "2026-12-10",
-     "et_time": "06:11",
      "caption": "Window check: does it slide up and down, single or double hung? That's the kind FreshFlow Pro fits. Swings out like a door? Different window.",
-     "image": "assets/tracker/cozeware/cozeware_x_2130983834032406644.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 7,
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2130983834032406644.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2130983834032406644",
+       "views": 8,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "5c75e604ac",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-10T11:11:00+00:00",
+     "brand": "cozeware",
+     "id": "475c1bb011",
      "et_date": "2026-12-10",
      "et_time": "06:11",
-     "caption": "Quick window check before you order. Push the bottom half up. If it slides up and down, single hung or double hung, FreshFlow Pro is made for it. If it swings out like a door, it's a different window. Which kind of window do you have? 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_5c75e604ac.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 75,
+     "ts": "2026-12-10T11:11:00+00:00",
+     "caption": "Quick window check before you order. Push the bottom half up. If it slides up and down, single hung or double hung, FreshFlow Pro is made for it. If it swings out like a door, it's a different window. Which kind of window do you have?",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 75,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgxBBDYAQ51",
-     "platform": "threads",
-     "url": "https://www.threads.com/@cozeware/post/DgxBBDYAQ51",
-     "ts": "2026-12-10T11:10:58.953000+00:00",
+     "brand": "cozeware",
+     "id": "2154c1a736",
      "et_date": "2026-12-10",
      "et_time": "06:10",
-     "caption": "Quick window check before you order. Push the bottom half of your window up. If it slides up and down, single hung or double hung, that's the kind FreshFlow Pro is made for. If it swings out like a door, it's a different window.\n\nFreshFlow brings filtered outdoor air in while the window stays closed.\n\nWhich kind of window do you have?",
-     "image": null,
-     "kind": "post",
-     "likes": 2,
-     "comments": 0,
-     "shares": null,
-     "views": 2,
-     "flags": []
-    },
-    {
-     "id": "DgxBACmpfKX",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgxBACmpfKX/",
      "ts": "2026-12-10T11:10:50.662000+00:00",
-     "et_date": "2026-12-10",
-     "et_time": "06:10",
      "caption": "Quick window check before you order. Push the bottom half of your window up. If it slides up and down, single hung or double hung, that's the kind FreshFlow Pro is made for. If it swings out like a door, it's a different window.\n\nFreshFlow brings filtered outdoor air in while the window stays closed.\n\nWhich kind of window do you have?",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgxBACmpfKX.jpg",
-     "kind": "post",
-     "likes": 1,
-     "comments": 1,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DgxBBDYAQ51.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgxBACmpfKX/",
+       "likes": 1,
+       "comments": 1
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DgxBBDYAQ51",
+       "views": 2,
+       "likes": 2,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2130679948700709268",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2130679948700709268",
+     "brand": "cozeware",
+     "id": "8200af6f59",
+     "et_date": "2026-12-09",
+     "et_time": "10:04",
      "ts": "2026-12-09T15:04:20.546000+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "10:04",
      "caption": "no holes in the wall. the support goes on your up-and-down window's frame, FreshFlow Pro sits on it, gaps get sealed. if the clamp won't hold, it takes screws. which window gets it?\n#Cozeware #CozewareFreshFlow",
-     "image": "assets/tracker/cozeware/cozeware_x_2130679948700709268.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 4,
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2130679948700709268.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2130679948700709268",
+       "views": 5,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "f2b006cbdb",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-09T15:04:00+00:00",
+     "brand": "cozeware",
+     "id": "1aaa99283d",
      "et_date": "2026-12-09",
      "et_time": "10:04",
+     "ts": "2026-12-09T15:04:00+00:00",
      "caption": "0:22 First question about a window unit is usually about holes. The wall stays whole. The support goes on the window frame, FreshFlow Pro sits on it, and the gaps get sealed. If the clamp won't hold, it takes screws in the frame. Which window would you give it? #Cozeware #CozewareFreshFlow Reels Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_f2b006cbdb.jpg",
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "views": 82,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 82,
+       "likes": 1,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "Dgu2sxdEpHU",
-     "platform": "threads",
-     "url": "https://www.threads.com/@cozeware/post/Dgu2sxdEpHU",
+     "brand": "cozeware",
+     "id": "9d96034339",
+     "et_date": "2026-12-09",
+     "et_time": "10:02",
      "ts": "2026-12-09T15:02:21.075000+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "10:02",
      "caption": "renters are protective of their walls, fair. this one goes on the window frame. support, then FreshFlow Pro, then seal the gaps. which window would you give it?\n#WindowVentilation",
-     "image": null,
-     "kind": "post",
-     "likes": 3,
-     "comments": 0,
-     "shares": null,
-     "views": 3,
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_Dgu2sxdEpHU.jpg"
+     ],
+     "ratio": 0.563,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/Dgu2sxdEpHU",
+       "views": 3,
+       "likes": 3,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "Dgu2sAxJTs4",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dgu2sAxJTs4/",
+     "brand": "cozeware",
+     "id": "66fe55d805",
+     "et_date": "2026-12-09",
+     "et_time": "10:02",
      "ts": "2026-12-09T15:02:14.843000+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "10:02",
      "caption": "Renting, and giving the drill a nervous look? 🪟\nHere's the whole setup. Check that your window slides up and down, fix the support to the frame, set FreshFlow Pro on it and seal the gaps.\nThe wall stays whole. If the clamp won't hold on your frame, it takes screws there, so have a look before you order.\nIs your window easygoing or stubborn?\n\n#Cozeware #CozewareFreshFlow #ApartmentLiving #RenterFriendly",
-     "image": "assets/tracker/cozeware/cozeware_instagram_Dgu2sAxJTs4.jpg",
-     "kind": "post",
-     "likes": 3,
-     "comments": 1,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_Dgu2sAxJTs4.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgu2sAxJTs4/",
+       "likes": 3,
+       "comments": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "30beec9443",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-09T15:02:00+00:00",
+     "brand": "cozeware",
+     "id": "0479a3b3c9",
      "et_date": "2026-12-09",
      "et_time": "10:02",
-     "caption": "Every family has one person who cracks the window every twenty minutes. This winter, FreshFlow took the shift. Filtered outdoor air comes in, the window stays shut, and the blanket stays on. Who's your window cracker? 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_30beec9443.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 90,
+     "ts": "2026-12-09T15:02:00+00:00",
+     "caption": "Every family has one person who cracks the window every twenty minutes. This winter, FreshFlow took the shift. Filtered outdoor air comes in, the window stays shut, and the blanket stays on. Who's your window cracker?",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 90,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2130679003539558419",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2130679003539558419",
-     "ts": "2026-12-09T15:00:35.202000+00:00",
+     "brand": "cozeware",
+     "id": "358599adb8",
      "et_date": "2026-12-09",
      "et_time": "10:00",
+     "ts": "2026-12-09T15:00:35.202000+00:00",
      "caption": "Job opening: family window cracker, every twenty minutes. Position filled by FreshFlow. Filtered outdoor air in, window stays shut.",
-     "image": "assets/tracker/cozeware/cozeware_x_2130679003539558419.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 5,
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2130679003539558419.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2130679003539558419",
+       "views": 6,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "Dgu2bCcgSKO",
-     "platform": "threads",
-     "url": "https://www.threads.com/@cozeware/post/Dgu2bCcgSKO",
-     "ts": "2026-12-09T14:59:55.794000+00:00",
+     "brand": "cozeware",
+     "id": "6c56263f57",
      "et_date": "2026-12-09",
      "et_time": "09:59",
-     "caption": "Job opening filled. The family window cracker, on duty every twenty minutes, has been replaced. FreshFlow brings filtered outdoor air in while the window stays shut, so she finally gets the couch.\n\nFits compatible vertical sliding windows.\n\nWho's the window cracker at your house? #Cozeware #CozewareFreshFlow",
-     "image": null,
-     "kind": "post",
-     "likes": null,
-     "comments": 0,
-     "shares": null,
-     "views": null,
-     "flags": []
-    },
-    {
-     "id": "Dgu2aAhJ9k0",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dgu2aAhJ9k0/",
      "ts": "2026-12-09T14:59:47.355000+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "09:59",
      "caption": "Job opening filled. The family window cracker, on duty every twenty minutes, has been replaced. FreshFlow brings filtered outdoor air in while the window stays shut, so she finally gets the couch.\n\nFits compatible vertical sliding windows.\n\nWho's the window cracker at your house? #Cozeware #CozewareFreshFlow",
-     "image": "assets/tracker/cozeware/cozeware_instagram_Dgu2aAhJ9k0.jpg",
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_Dgu2bCcgSKO.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgu2aAhJ9k0/",
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/Dgu2bCcgSKO",
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DguovHeDNfg",
-     "platform": "threads",
-     "url": "https://www.threads.com/@cozeware/post/DguovHeDNfg",
-     "ts": "2026-12-09T13:00:20.245000+00:00",
+     "brand": "cozeware",
+     "id": "a63836d062",
      "et_date": "2026-12-09",
      "et_time": "08:00",
-     "caption": "home stories is open! show us the room your Cozeware looks after, tag @cozeware, add the CozewareHome topic and write \"Home Stories entry\". one of you gets a $100 Amazon gift card. video ranks above photos. entries close Dec 31. rules are in our Discord after verify, discord.gg/2Uk6dV3teP",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": null,
-     "flags": []
-    },
-    {
-     "id": "2130648667765768678",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2130648667765768678",
-     "ts": "2026-12-09T13:00:02.590000+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "08:00",
-     "caption": "thanks for having us in your home this year! show the room your Cozeware looks after, tag @cozewareac, add our CozewareHome hashtag and write \"Home Stories entry\". one $100 Amazon gift card a month. ends Dec 31. rules after verify https://discord.gg/2Uk6dV3teP\n#Cozeware #CozewareHome",
-     "image": "assets/tracker/cozeware/cozeware_x_2130648667765768678.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 3,
-     "flags": [
-      "图和 12-08 的帖几乎一样（重复图）"
-     ]
-    },
-    {
-     "id": "3144309cb0",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
      "ts": "2026-12-09T13:00:00+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "08:00",
-     "caption": "这篇帖子没有文字内容 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_3144309cb0.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 103,
+     "caption": "这篇帖子没有文字内容",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 103,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": [
       "图和 12-08 的帖几乎一样（重复图）"
      ]
     },
     {
-     "id": "4f51d2bad1",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
+     "brand": "cozeware",
+     "id": "86e6b331ff",
+     "et_date": "2026-12-09",
+     "et_time": "08:00",
      "ts": "2026-12-09T13:00:00+00:00",
-     "et_date": "2026-12-09",
-     "et_time": "08:00",
-     "caption": "Thanks for having us in your home this year! As a small way of giving something back, we're opening Home Stories. Post the room your Cozeware looks after in December, add #CozewareHome, tag Cozeware and write \"Home Stories entry\". One winner gets a $100 Amazon gift card, and a 10 second video ranks above a photo. We'll share the name in early January, and this won't be the last treat. Which chair in your house is officially a coat rack by now? Full rules are pinned in show-off on the Cozeware Discord. #Cozeware #CozewareHome 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_4f51d2bad1.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 103,
+     "caption": "Thanks for having us in your home this year! As a small way of giving something back, we're opening Home Stories. Post the room your Cozeware looks after in December, add #CozewareHome, tag Cozeware and write \"Home Stories entry\". One winner gets a $100 Amazon gift card, and a 10 second video ranks above a photo. We'll share the name in early January, and this won't be the last treat. Which chair in your house is officially a coat rack by now? Full rules are pinned in show-off on the Cozeware Discord. #Cozeware #CozewareHome",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 103,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": [
       "图和 12-08 的帖几乎一样（重复图）"
      ]
     },
     {
-     "id": "Dgr7bXMpLVS",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dgr7bXMpLVS/",
-     "ts": "2026-12-08T11:45:56.594000+00:00",
+     "brand": "cozeware",
+     "id": "4d6ca6d265",
      "et_date": "2026-12-08",
      "et_time": "06:45",
+     "ts": "2026-12-08T11:45:56.594000+00:00",
      "caption": "Thank you for letting us into your rooms this year! As a small way of giving something back, we're opening Home Stories.\n\nShow us the spot your Cozeware looks after. Every month one of you gets a $100 Amazon gift card for whatever that room is missing next.\n\nTo join December, post your shot with the CozewareHome hashtag, tag @cozeware and write \"Home Stories entry\". You can also share it in show-off in our Discord. Entries close December 31 and the winner is named in early January. Videos rank above photos, so give us a little tour.\n\nWho has claimed the comfiest seat at your place? We've got more cozy plans.\n\nFull rules are pinned in show-off. New here? Tap verify first, over at discord.gg/2Uk6dV3teP\n#Cozeware #CozewareHome #HomeComfort #CozyCorner",
-     "image": "assets/tracker/cozeware/cozeware_instagram_Dgr7bXMpLVS.jpg",
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_Dgr7bXMpLVS.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgr7bXMpLVS/",
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0ukyAqz9XmHr7u6ki41eWmqTM6aYD41mn882Rzd3niRXDBBNaZgj6gA9ZZG3qCv79l&id=61584247498045"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2130648667765768678",
+       "views": 3,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DguovHeDNfg",
+       "likes": 1,
+       "comments": 0
+      }
+     ],
      "flags": [
-      "图和 12-09 的帖几乎一样（重复图）"
+      "图和 12-09 的帖几乎一样（重复图）",
+      "图和 12-08 的帖几乎一样（重复图）"
      ]
     },
     {
-     "id": "2130257395108782244",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2130257395108782244",
-     "ts": "2026-12-08T11:05:15.919000+00:00",
+     "brand": "cozeware",
+     "id": "85c4526b51",
      "et_date": "2026-12-08",
      "et_time": "06:05",
-     "caption": "very old Brooklyn apartment. FreshFlow Pro brings filtered outdoor air in through the window, and the cat supervises. stuffy or drafty at your place today?\n#Cozeware #CozewareFreshFlow",
-     "image": "assets/tracker/cozeware/cozeware_x_2130257395108782244.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 5,
-     "flags": []
-    },
-    {
-     "id": "2ea11f5060",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
      "ts": "2026-12-08T11:05:00+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "06:05",
      "caption": "0:23 这篇帖子没有文字内容 Reels Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_2ea11f5060.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 102,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 102,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "d889d2eafe",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-08T11:05:00+00:00",
+     "brand": "cozeware",
+     "id": "2a639ed1ac",
      "et_date": "2026-12-08",
      "et_time": "06:05",
+     "ts": "2026-12-08T11:05:00+00:00",
      "caption": "0:23 Old building, tall window, air that can't make up its mind. Here's FreshFlow Pro in a Brooklyn apartment, bringing filtered outdoor air in through the window. The screen keeps an eye on CO2 and fine particles. What does your oldest window get up to? #Cozeware #CozewareFreshFlow Reels Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_d889d2eafe.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 102,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 102,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "Dgr2lbPJ0aj",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dgr2lbPJ0aj/",
-     "ts": "2026-12-08T11:03:37.591000+00:00",
+     "brand": "cozeware",
+     "id": "6415bfdb22",
      "et_date": "2026-12-08",
-     "et_time": "06:03",
+     "et_time": "06:00",
+     "ts": "2026-12-08T11:00:11.446000+00:00",
      "caption": "Stuffy one day, drafty the next. Very old apartments like to keep you guessing. 😄\nCome see FreshFlow Pro in a Brooklyn one. It brings filtered outdoor air in through the window and shows CO2 and fine particle readings right on the front.\nAnd yes, there's a cat cameo.\nWhich is your place today, stuffy or drafty?\n\n#Cozeware #CozewareFreshFlow #ApartmentLiving #RenterLife",
-     "image": "assets/tracker/cozeware/cozeware_instagram_Dgr2lbPJ0aj.jpg",
-     "kind": "post",
-     "likes": 4,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_Dgr2lbPJ0aj.jpg"
+     ],
+     "ratio": 0.562,
+     "video": true,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgr2lbPJ0aj/",
+       "likes": 4,
+       "comments": 0
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/reel/1177955678073752/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2130257395108782244",
+       "views": 5,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/Dgr2MQuksfA",
+       "views": 4,
+       "likes": 4,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2130255589838299507",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2130255589838299507",
-     "ts": "2026-12-08T10:58:05.509000+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "05:58",
-     "caption": "does it fit my window? holes in the wall? is it a purifier? short answers on FreshFlow in the pics. what else would you check first?\n#Cozeware #CozewareFreshFlow",
-     "image": "assets/tracker/cozeware/cozeware_x_2130255589838299507.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 3,
-     "flags": []
-    },
-    {
-     "id": "Dgr13POm4sG",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dgr13POm4sG/",
-     "ts": "2026-12-08T10:57:19.222000+00:00",
+     "brand": "cozeware",
+     "id": "c3d79273bc",
      "et_date": "2026-12-08",
      "et_time": "05:57",
-     "caption": "Good questions come before a window unit moves in. 🪟\nSwipe for short answers on fit, wall holes, purifying, heat and smoke days.\nWhat else would you check? Ask below.\n\n#Cozeware #CozewareFreshFlow #ApartmentLiving #RenterFriendly",
-     "image": "assets/tracker/cozeware/cozeware_instagram_Dgr13POm4sG.jpg",
-     "kind": "post",
-     "likes": 2,
-     "comments": 0,
-     "shares": null,
-     "views": null,
-     "flags": []
-    },
-    {
-     "id": "655dbd168c",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
      "ts": "2026-12-08T10:57:00+00:00",
-     "et_date": "2026-12-08",
-     "et_time": "05:57",
      "caption": "这篇帖子没有文字内容 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_655dbd168c.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 112,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 112,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "95c0c9683d",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-08T10:57:00+00:00",
+     "brand": "cozeware",
+     "id": "602ff67751",
      "et_date": "2026-12-08",
      "et_time": "05:57",
+     "ts": "2026-12-08T10:57:00+00:00",
      "caption": "Thinking about FreshFlow for your window? Here are short answers on fit, wall holes, purifying, heat and smoke days. What's the one thing you'd ask first? #Cozeware #CozewareFreshFlow 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_95c0c9683d.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 112,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 112,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "1a9b928000",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-07T14:30:00+00:00",
+     "brand": "cozeware",
+     "id": "8dc1405a14",
      "et_date": "2026-12-07",
      "et_time": "09:30",
-     "caption": "这篇帖子没有文字内容 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_1a9b928000.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 190,
+     "ts": "2026-12-07T14:30:00+00:00",
+     "caption": "这篇帖子没有文字内容",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 190,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "8af6823afc",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-07T14:30:00+00:00",
+     "brand": "cozeware",
+     "id": "8bba723240",
      "et_date": "2026-12-07",
      "et_time": "09:30",
-     "caption": "Cold evening, favorite chair, and a corner that feels a little stuffy. Opening the window isn't the plan. FreshFlow Pro sits in a compatible vertical sliding window and brings filtered outdoor air in while it stays closed. Where's the coziest corner in your place? 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_8af6823afc.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 190,
+     "ts": "2026-12-07T14:30:00+00:00",
+     "caption": "Cold evening, favorite chair, and a corner that feels a little stuffy. Opening the window isn't the plan. FreshFlow Pro sits in a compatible vertical sliding window and brings filtered outdoor air in while it stays closed. Where's the coziest corner in your place?",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 190,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgppP0gkqek",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgppP0gkqek/",
-     "ts": "2026-12-07T14:28:35.994000+00:00",
-     "et_date": "2026-12-07",
-     "et_time": "09:28",
-     "caption": "Cold evening, favorite chair, and the corner of the room feels a little stuffy. Opening the window isn't the plan tonight.\n\nFreshFlow Pro sits in a compatible vertical sliding window and brings filtered outdoor air in while the window stays closed. Pause it on smoky days.\n\nWhere's the coziest corner in your place?",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgppP0gkqek.jpg",
-     "kind": "post",
-     "likes": 1,
-     "comments": 1,
-     "shares": null,
-     "views": null,
-     "flags": []
-    },
-    {
-     "id": "2129946146328260953",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2129946146328260953",
-     "ts": "2026-12-07T14:28:28.427000+00:00",
-     "et_date": "2026-12-07",
-     "et_time": "09:28",
-     "caption": "Cold evening, stuffy corner, window staying shut. FreshFlow Pro brings filtered outdoor air in through a compatible vertical sliding window.",
-     "image": "assets/tracker/cozeware/cozeware_x_2129946146328260953.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 7,
-     "flags": []
-    },
-    {
-     "id": "2129945519204262322",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2129945519204262322",
-     "ts": "2026-12-07T14:25:58.909000+00:00",
+     "brand": "cozeware",
+     "id": "bd673a765b",
      "et_date": "2026-12-07",
      "et_time": "09:25",
-     "caption": "can you find the machine in this box? 👀 small test chamber, lots of smoke, FreshFlow Pro switched on. one take at 2x, so watch the timer. your living room is a bigger job, to be fair. what second did you spot it?\n#Cozeware #CozewareFreshFlow",
-     "image": "assets/tracker/cozeware/cozeware_x_2129945519204262322.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 7,
+     "ts": "2026-12-07T14:25:14.877000+00:00",
+     "caption": "we put a FreshFlow Pro in a box of smoke and it played hide and seek 😄 little test box, one take, 2x speed. your living room is a bigger job. what second did you find it?\n#HomeVentilation",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_Dgpo3RSEuJh.jpg"
+     ],
+     "ratio": 0.563,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/Dgpo3RSEuJh",
+       "views": 10,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "e8901e2a29",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
+     "brand": "cozeware",
+     "id": "2befcb98de",
+     "et_date": "2026-12-07",
+     "et_time": "09:25",
      "ts": "2026-12-07T14:25:00+00:00",
-     "et_date": "2026-12-07",
-     "et_time": "09:25",
      "caption": "0:25 Hide and seek, FreshFlow Pro edition. The smoke takes an early lead. 😄 We filled a small test box with smoke and turned the unit on. It's one take at 2x speed, and you can follow the timer all the way through. Your room is a lot bigger than this box. At home FreshFlow Pro brings filtered outdoor air in through a compatible window that slides up and down, with the window shut. Which room at your place gets stuffy first? #Cozeware #CozewareFreshFlow Reels Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_e8901e2a29.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 95,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 95,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "fef0389c4e",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-07T14:25:00+00:00",
+     "brand": "cozeware",
+     "id": "a8c6b8866d",
      "et_date": "2026-12-07",
      "et_time": "09:25",
+     "ts": "2026-12-07T14:25:00+00:00",
      "caption": "0:25 这篇帖子没有文字内容 Reels Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_fef0389c4e.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 95,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 95,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "Dgpoz1UJwKH",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dgpoz1UJwKH/",
-     "ts": "2026-12-07T14:24:46.721000+00:00",
+     "brand": "cozeware",
+     "id": "4b7fd7786c",
      "et_date": "2026-12-07",
      "et_time": "09:24",
+     "ts": "2026-12-07T14:24:46.721000+00:00",
      "caption": "There's a whole machine in this box. Can you find it? 👀\nWe filled a small test chamber with smoke and switched on FreshFlow Pro. It's one take at 2x speed, with the timer on screen the whole way.\nIt's a little box, so your living room is a bigger job. At home FreshFlow Pro can bring filtered outdoor air in while your window stays shut, or filter the air that's already inside. It fits compatible windows that slide up and down.\nWhat second did you spot it?\n\n#Cozeware #CozewareFreshFlow #ApartmentLiving #RenterFriendly",
-     "image": "assets/tracker/cozeware/cozeware_instagram_Dgpoz1UJwKH.jpg",
-     "kind": "post",
-     "likes": 5,
-     "comments": 2,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_Dgpoz1UJwKH.jpg"
+     ],
+     "ratio": 0.562,
+     "video": true,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgpoz1UJwKH/",
+       "likes": 5,
+       "comments": 2
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/reel/2087423165295264/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2129945519204262322",
+       "views": 7,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgoZWi_Eil2",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgoZWi_Eil2/",
-     "ts": "2026-12-07T02:50:28.055000+00:00",
+     "brand": "cozeware",
+     "id": "96c6ae0833",
      "et_date": "2026-12-06",
      "et_time": "21:50",
+     "ts": "2026-12-07T02:50:28.055000+00:00",
      "caption": "Thank you for curling up with us this week!\n\nThree Stanley Quencher H2.0 FlowState 40 oz tumblers are heading to\n@johnallenengelhardt on Instagram\n@bdoerfler2 on Instagram\n@fishbbq on Instagram\n\nCongratulations! Check your messages from us for the next step. Your sofa arm may want to start saving a spot. More cozy things are on the way ☕\n#CozewareHome #CozyHome",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgoZWi_Eil2.jpg",
-     "kind": "post",
-     "likes": 3,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DgoZWi_Eil2.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgoZWi_Eil2/",
+       "likes": 3,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "b07342e81e",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-05T15:33:00+00:00",
-     "et_date": "2026-12-05",
-     "et_time": "10:33",
-     "caption": "Morning. The window's dripping again and the hand towel just got a second job. That's warm room air meeting cold glass. Flip through for what helps, and save the last picture for next time. Who's on sill-wiping duty at your place? 🫖 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_instagram_Dgkj-HokZgK.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 279,
-     "flags": []
-    },
-    {
-     "id": "Dgkj-HokZgK",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dgkj-HokZgK/",
-     "ts": "2026-12-05T15:06:17.386000+00:00",
+     "brand": "cozeware",
+     "id": "c4d28303df",
      "et_date": "2026-12-05",
      "et_time": "10:06",
+     "ts": "2026-12-05T15:06:17.386000+00:00",
      "caption": "Morning. The window's dripping again and the hand towel just got a second job.\nThat's warm room air meeting cold glass. Swipe for what helps, and keep the last slide for next time.\nWho's on sill-wiping duty at your place? 🫖\n#Cozeware",
-     "image": "assets/tracker/cozeware/cozeware_instagram_Dgkj-HokZgK.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 3,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/1.webp",
+      "assets/tracker/cozeware/2.webp",
+      "assets/tracker/cozeware/3.webp",
+      "assets/tracker/cozeware/4.webp",
+      "assets/tracker/cozeware/5.webp"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgkj-HokZgK/",
+       "likes": 0,
+       "comments": 3
+      },
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgppP0gkqek/",
+       "likes": 1,
+       "comments": 1
+      },
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgr13POm4sG/",
+       "likes": 2,
+       "comments": 0
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 279,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2129946146328260953",
+       "views": 7,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2130255589838299507",
+       "views": 3,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DgklprsEZGl",
+       "views": 6,
+       "likes": 6,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DgppQaVEk7S",
+       "views": 5,
+       "likes": 5,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/Dgr2E4DkaGY",
+       "views": 4,
+       "likes": 4,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgjLesTFXFo",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgjLesTFXFo/",
-     "ts": "2026-12-05T02:13:02.591000+00:00",
+     "brand": "cozeware",
+     "id": "1c41b55828",
      "et_date": "2026-12-04",
-     "et_time": "21:13",
-     "caption": "Window stays shut, because somebody with whiskers would be through it in a second. Thank you for keeping us company, Cozeware family!\n\nFreshFlow sits in a compatible vertical sliding window and brings filtered outdoor air in while it stays closed. Your drink is on its own.\n\nThree of you will each win a Stanley Quencher H2.0 FlowState 40 oz tumbler. Follow @cozeware and comment on this post with who keeps going after your drink. Or join our Discord at discord.gg/jSNeFnDmpy, tap the Cozeware logo in #verify and send a message in #general-chat.\n\nEntries close soon! Full rules are posted in our Discord announcements. More cozy things are on the way ☕\n#CozewareHome #CozyHome",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgjLesTFXFo.jpg",
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "et_time": "21:18",
+     "ts": "2026-12-05T02:18:00.050000+00:00",
+     "caption": "so glad you're here. the window stays shut so the cat stays in, and FreshFlow still brings filtered outdoor air inside. three of you will each win a Stanley 40 oz tumbler.\nfollow @cozeware and reply with who goes after your drink, or join discord.gg/jSNeFnDmpy, tap our logo in #verify and drop a hello in #general-chat. closing soon ☕ rules are in the link\nhttps://docs.google.com/document/d/e/2PACX-1vSwZRbZrCTI3KDqqRJoG4kTua6yApjQf0kZZ59c3eEgL8usKZe7TcieI41_sW6fOPFJgLnOfmfHs7OM/pub",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DgjMDAMmaWr.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DgjMDAMmaWr",
+       "views": 8,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "a32d5a6d9c",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-05T01:40:00+00:00",
+     "brand": "cozeware",
+     "id": "bab929ff9e",
      "et_date": "2026-12-04",
      "et_time": "20:40",
-     "caption": "Window stays shut, because somebody with whiskers would be through it in a second. Thank you for keeping us company, Cozeware family! FreshFlow sits in a compatible vertical sliding window and brings filtered outdoor air in while it stays closed. Your drink is on its own. Three of you will each win a Stanley Quencher H2.0 FlowState 40 oz tumbler. Follow our Cozeware page and comment on this post with who keeps going after your drink. Entries close soon, and more cozy things are coming ☕ Full rules are posted in the announcements channel of our Discord. 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgjLesTFXFo.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 235,
+     "ts": "2026-12-05T01:40:00+00:00",
+     "caption": "Window stays shut, because somebody with whiskers would be through it in a second. Thank you for keeping us company, Cozeware family!\n\nFreshFlow sits in a compatible vertical sliding window and brings filtered outdoor air in while it stays closed. Your drink is on its own.\n\nThree of you will each win a Stanley Quencher H2.0 FlowState 40 oz tumbler. Follow @cozeware and comment on this post with who keeps going after your drink. Or join our Discord at discord.gg/jSNeFnDmpy, tap the Cozeware logo in #verify and send a message in #general-chat.\n\nEntries close soon! Full rules are posted in our Discord announcements. More cozy things are on the way ☕\n#CozewareHome #CozyHome",
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DgjLesTFXFo.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgjLesTFXFo/",
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 235,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgiGhwwklX6",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgiGhwwklX6/",
+     "brand": "cozeware",
+     "id": "ab0ae0ec24",
+     "et_date": "2026-12-04",
+     "et_time": "11:11",
+     "ts": "2026-12-04T16:11:21.437000+00:00",
+     "caption": "Ever wake up feeling exhausted even after a full night's sleep?\n\nWe often think about our mattress, pillows, and bedtime routine. But what about the air we breathe all night?\n\nWith COZEWARE FreshFlow, fresh air doesn't have to stop when you go to sleep.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DgiGn0CI7fh.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DgiGn0CI7fh",
+       "views": 3,
+       "likes": 3,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "7a63e7c033",
+     "et_date": "2026-12-04",
+     "et_time": "11:10",
      "ts": "2026-12-04T16:10:31.866000+00:00",
-     "et_date": "2026-12-04",
-     "et_time": "11:10",
      "caption": "Tired of waking up tired? Your bedroom air might be part of the problem.\n\nPoor ventilation can lead to stale air and CO₂ buildup while you sleep.\n\nCOZEWARE FreshFlow brings filtered outdoor air into your bedroom, helping create a fresher, more comfortable sleeping environment.\n\nGive your nights a breath of fresh air.",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgiGhwwklX6.jpg",
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DgiGhwwklX6.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgiGhwwklX6/",
+       "likes": 1,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "e5d2714837",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-04T16:10:00+00:00",
+     "brand": "cozeware",
+     "id": "15fb38b7a8",
      "et_date": "2026-12-04",
      "et_time": "11:10",
-     "caption": "Getting enough sleep is important, but so is the air you breathe throughout the night. COZEWARE FreshFlow brings in filtered outdoor air and helps reduce indoor CO₂ buildup without opening your window. Discover a fresher way to end your day and start your morning. 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_e5d2714837.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 236,
+     "ts": "2026-12-04T16:10:00+00:00",
+     "caption": "Getting enough sleep is important, but so is the air you breathe throughout the night. COZEWARE FreshFlow brings in filtered outdoor air and helps reduce indoor CO₂ buildup without opening your window. Discover a fresher way to end your day and start your morning.",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 236,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "64536c5cf1",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-04T16:01:00+00:00",
+     "brand": "cozeware",
+     "id": "afc6d04b56",
      "et_date": "2026-12-04",
      "et_time": "11:01",
+     "ts": "2026-12-04T16:01:00+00:00",
      "caption": "0:26 Comfort doesn't have to be complicated. From the indoor unit to the outdoor setup, here's how COZEWARE fits into a real space. Have questions about your own setup? Connect with our community, get helpful tips, and stay updated on upcoming events. Join us on Discord Reels Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_64536c5cf1.jpg",
-     "kind": "post",
-     "likes": 1,
-     "comments": 2,
-     "shares": 0,
-     "views": 249,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 249,
+       "likes": 1,
+       "comments": 2,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgiDxRLJjzF",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgiDxRLJjzF/",
-     "ts": "2026-12-04T15:46:26.031000+00:00",
+     "brand": "cozeware",
+     "id": "dff7535c7a",
+     "et_date": "2026-12-04",
+     "et_time": "10:47",
+     "ts": "2026-12-04T15:47:21.707000+00:00",
+     "caption": "Upgrading your comfort shouldn't feel like another complicated home project.\n\nSimple setup, less hassle, and a more comfortable space. That's what we're here for.\n\nThinking about getting a mini-split? Let's talk on Discord: https://discord.com/invite/XZZgwJ2DRr",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DgiD4EJEqJk.jpg"
+     ],
+     "ratio": 0.563,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DgiD4EJEqJk",
+       "views": 10,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "87bf5d013c",
      "et_date": "2026-12-04",
      "et_time": "10:46",
+     "ts": "2026-12-04T15:46:26.031000+00:00",
      "caption": "More comfort, less hassle. Who says upgrading your space has to be complicated?\n\nHere's a closer look at a real COZEWARE mini-split setup, designed to make everyday comfort simpler.\n\nPlanning your own setup? Join our Discord community for tips, support, and exclusive updates. Link in bio!",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgiDxRLJjzF.jpg",
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DgiDxRLJjzF.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgiDxRLJjzF/",
+       "likes": 1,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "19dca898f5",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-04T13:04:00+00:00",
+     "brand": "cozeware",
+     "id": "2db19b9215",
      "et_date": "2026-12-04",
      "et_time": "08:04",
-     "caption": "Thank you for being here with us, Cozeware family! Blanket found, spot on the sofa claimed, and now you just need something to sip. Three of you will each win a Stanley Quencher H2.0 FlowState 40 oz tumbler. Here are two easy ways to enter. Follow our Cozeware page and comment on this post with your go-to sofa drink. Or join our Discord at https://discord.gg/jSNeFnDmpy, tap the Cozeware logo in #verify and send a message in #general-chat. Entries close soon, and more cozy treats are coming. Full rules here https://docs.google.com/document/d/e/2PACX-1vSwZRbZrCTI3KDqqRJoG4kTua6yApjQf0kZZ59c3eEgL8usKZe7TcieI41_sW6fOPFJgLnOfmfHs7OM/pub 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_19dca898f5.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 247,
+     "ts": "2026-12-04T13:04:00+00:00",
+     "caption": "Thank you for being here with us, Cozeware family! Blanket found, spot on the sofa claimed, and now you just need something to sip. Three of you will each win a Stanley Quencher H2.0 FlowState 40 oz tumbler. Here are two easy ways to enter. Follow our Cozeware page and comment on this post with your go-to sofa drink. Or join our Discord at https://discord.gg/jSNeFnDmpy, tap the Cozeware logo in #verify and send a message in #general-chat. Entries close soon, and more cozy treats are coming. Full rules here https://docs.google.com/document/d/e/2PACX-1vSwZRbZrCTI3KDqqRJoG4kTua6yApjQf0kZZ59c3eEgL8usKZe7TcieI41_sW6fOPFJgLnOfmfHs7OM/pub",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 247,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DghwqpDG8cs",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DghwqpDG8cs/",
-     "ts": "2026-12-04T12:59:30.271000+00:00",
+     "brand": "cozeware",
+     "id": "73e7c235de",
      "et_date": "2026-12-04",
      "et_time": "07:59",
+     "ts": "2026-12-04T12:59:30.271000+00:00",
      "caption": "Thank you for keeping us company, Cozeware family! We spend our days fussing over how your room feels, so it's only fair we fuss over the drink in your hand too. Three of you will each win a Stanley Quencher H2.0 FlowState 40 oz tumbler.\n\nPick either way to enter. Follow @cozeware and comment on this post with what's in your cup right now. Or join our Discord at discord.gg/jSNeFnDmpy, tap the Cozeware logo in #verify and send a message in #general-chat.\n\nEntries close soon! Full rules are posted in our Discord announcements. More cozy things are on the way, so stay close ☕\n#CozewareHome #CozyHome",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DghwqpDG8cs.jpg",
-     "kind": "post",
-     "likes": 5,
-     "comments": 8,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DghwqpDG8cs.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DghwqpDG8cs/",
+       "likes": 5,
+       "comments": 8
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2128800225670398273",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2128800225670398273",
-     "ts": "2026-12-04T10:34:59.652000+00:00",
+     "brand": "cozeware",
+     "id": "6abac3b139",
      "et_date": "2026-12-04",
      "et_time": "05:34",
+     "ts": "2026-12-04T10:34:59.652000+00:00",
      "caption": "quick fix: we're @cozewareac on here. follow that one to count 🙃",
-     "image": null,
-     "kind": "reply",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 6,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2128800225670398273",
+       "views": 6,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2128509228205912299",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2128509228205912299",
-     "ts": "2026-12-03T15:18:40.450000+00:00",
+     "brand": "cozeware",
+     "id": "6637e991a4",
+     "et_date": "2026-12-04",
+     "et_time": "05:33",
+     "ts": "2026-12-04T10:33:20.029000+00:00",
+     "caption": "three Stanley Quencher 40 oz cups are still up for grabs, and the giveaway closes soon. big enough that the couch never has to give up your seat. to enter on X, follow @cozewareac, like and repost this post. full rules: https://docs.google.com/document/d/e/2PACX-1vSwZRbZrCTI3KDqqRJoG4kTua6yApjQf0kZZ59c3eEgL8usKZe7TcieI41_sW6fOPFJgLnOfmfHs7OM/pub more of these coming, so stay tuned!",
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2128799807821242808.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2128799807821242808",
+       "views": 53,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "515e0924b1",
      "et_date": "2026-12-03",
      "et_time": "10:18",
-     "caption": "Fresh air shouldn't come with pollen, dust, and street noise.\n\nKeep your window closed and let filtered outdoor air in with COZEWARE FreshFlow.",
-     "image": "assets/tracker/cozeware/cozeware_x_2128509228205912299.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 11,
-     "flags": []
-    },
-    {
-     "id": "05db16a611",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
      "ts": "2026-12-03T15:18:00+00:00",
-     "et_date": "2026-12-03",
-     "et_time": "10:18",
-     "caption": "Opening your window shouldn't mean inviting more problems into your home. From outdoor allergens to noisy streets, getting fresh air isn't always as simple as it sounds. COZEWARE FreshFlow brings in filtered outdoor air while keeping your window closed. Discover a smarter way to ventilate your home. 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_05db16a611.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 209,
+     "caption": "Opening your window shouldn't mean inviting more problems into your home. From outdoor allergens to noisy streets, getting fresh air isn't always as simple as it sounds. COZEWARE FreshFlow brings in filtered outdoor air while keeping your window closed. Discover a smarter way to ventilate your home.",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 209,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgfbuIFm6Y3",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgfbuIFm6Y3/",
-     "ts": "2026-12-03T15:17:59.908000+00:00",
+     "brand": "cozeware",
+     "id": "5329145aa4",
      "et_date": "2026-12-03",
      "et_time": "10:17",
+     "ts": "2026-12-03T15:17:59.908000+00:00",
      "caption": "You open your window for fresh air. But pollen, dust, noise, and uncomfortable temperatures come with it.\n\nWhat if there was a better way?\n\nCOZEWARE FreshFlow brings filtered outdoor air into your home while helping reduce indoor CO₂ buildup, all without opening your window.\n\nFresh air without the compromise.",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgfbuIFm6Y3.jpg",
-     "kind": "post",
-     "likes": 2,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DgfbuIFm6Y3.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgfbuIFm6Y3/",
+       "likes": 2,
+       "comments": 0
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1EEoragntD/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2128509228205912299",
+       "views": 11,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/GohKNI0ZJ"
+      }
+     ],
      "flags": []
     },
     {
-     "id": "82c98fdbab",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-03T15:15:00+00:00",
+     "brand": "cozeware",
+     "id": "7e6c362a8c",
      "et_date": "2026-12-03",
      "et_time": "10:15",
-     "caption": "Design matters when something lives in your window. Yanko Design wrote that FreshFlow “avoids looking like ventilation hardware bolted onto a window.” Read the full piece on Yanko Design: https://www.yankodesign.com/2026/09/05/cozeware-finally-solved-the-one-thing-every-open-window-gets-wrong/ 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_82c98fdbab.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 172,
+     "ts": "2026-12-03T15:15:00+00:00",
+     "caption": "Design matters when something lives in your window. Yanko Design wrote that FreshFlow “avoids looking like ventilation hardware bolted onto a window.” Read the full piece on Yanko Design: https://www.yankodesign.com/2026/09/05/cozeware-finally-solved-the-one-thing-every-open-window-gets-wrong/",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 172,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgfbV8PG3h3",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgfbV8PG3h3/",
-     "ts": "2026-12-03T15:14:41.783000+00:00",
+     "brand": "cozeware",
+     "id": "3a95724d57",
      "et_date": "2026-12-03",
      "et_time": "10:14",
+     "ts": "2026-12-03T15:14:41.783000+00:00",
      "caption": "We care a lot about how FreshFlow looks sitting in your window, so this one made our day. Yanko Design wrote that it “avoids looking like ventilation hardware bolted onto a window.”\n\nThe full piece is linked in our bio.\n\n#Cozeware #FreshFlow #HomeDesign #WindowStyle",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgfbV8PG3h3.jpg",
-     "kind": "post",
-     "likes": 2,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DgfbV8PG3h3.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgfbV8PG3h3/",
+       "likes": 2,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "63aa213210",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-03T15:13:00+00:00",
+     "brand": "cozeware",
+     "id": "83e119b60b",
      "et_date": "2026-12-03",
      "et_time": "10:13",
-     "caption": "Work-from-home reality: a long video call ends and the office feels stuffier than when you started. FreshFlow Pro mounts in the window and brings in filtered outdoor air in Fresh Air mode. Your next call can start with a fresher room. 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_63aa213210.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 177,
+     "ts": "2026-12-03T15:13:00+00:00",
+     "caption": "Work-from-home reality: a long video call ends and the office feels stuffier than when you started. FreshFlow Pro mounts in the window and brings in filtered outdoor air in Fresh Air mode. Your next call can start with a fresher room.",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 177,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgfbI42m9Kl",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgfbI42m9Kl/",
-     "ts": "2026-12-03T15:12:54.854000+00:00",
+     "brand": "cozeware",
+     "id": "e520ae4efa",
      "et_date": "2026-12-03",
      "et_time": "10:12",
+     "ts": "2026-12-03T15:12:54.854000+00:00",
      "caption": "Anyone who works from home knows the walk back into the office after a long call. Fresh Air mode on a window-mounted FreshFlow Pro brings filtered outdoor air into the room. Settle in for the next one.",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgfbI42m9Kl.jpg",
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DgfbI42m9Kl.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgfbI42m9Kl/",
+       "likes": 1,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2128148744516616660",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2128148744516616660",
-     "ts": "2026-12-02T15:26:14.441000+00:00",
+     "brand": "cozeware",
+     "id": "5539475432",
      "et_date": "2026-12-02",
      "et_time": "10:26",
-     "caption": "Stuffy rooms? Outdoor pollen? Windows you can't open?\n\nFreshFlow brings filtered outdoor air into your home without opening your window.",
-     "image": "assets/tracker/cozeware/cozeware_x_2128148744516616660.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 11,
-     "flags": []
-    },
-    {
-     "id": "7d737086d6",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
      "ts": "2026-12-02T15:26:00+00:00",
-     "et_date": "2026-12-02",
-     "et_time": "10:26",
-     "caption": "You shouldn't have to choose between fresh air and everyday comfort. Whether it's a stuffy bedroom, outdoor pollen, or noisy streets keeping your windows closed, COZEWARE FreshFlow offers a better way to bring filtered outdoor air into your home. Discover a fresher way to live. 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_7d737086d6.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 204,
+     "caption": "You shouldn't have to choose between fresh air and everyday comfort. Whether it's a stuffy bedroom, outdoor pollen, or noisy streets keeping your windows closed, COZEWARE FreshFlow offers a better way to bring filtered outdoor air into your home. Discover a fresher way to live.",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 204,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "Dgc3zCtG9EQ",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dgc3zCtG9EQ/",
-     "ts": "2026-12-02T15:25:36.947000+00:00",
+     "brand": "cozeware",
+     "id": "d7ea5952ee",
      "et_date": "2026-12-02",
      "et_time": "10:25",
+     "ts": "2026-12-02T15:25:36.947000+00:00",
      "caption": "Stuffy rooms, seasonal allergies, restless nights, and windows you wish you could open. Sound familiar?\n\nCOZEWARE FreshFlow brings filtered outdoor air into your home without opening your window, helping create a fresher, more comfortable living space.\n\nYour home deserves better air.",
-     "image": "assets/tracker/cozeware/cozeware_instagram_Dgc3zCtG9EQ.jpg",
-     "kind": "post",
-     "likes": 2,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_Dgc3zCtG9EQ.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgc3zCtG9EQ/",
+       "likes": 2,
+       "comments": 0
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1G6bBnqtfw/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2128148744516616660",
+       "views": 11,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/IaWAYMWuK"
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2128146155238551553",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2128146155238551553",
+     "brand": "cozeware",
+     "id": "a09caa09b2",
+     "et_date": "2026-12-02",
+     "et_time": "10:15",
      "ts": "2026-12-02T15:15:57.109000+00:00",
-     "et_date": "2026-12-02",
-     "et_time": "10:15",
      "caption": "The purifier’s on. The bedroom still feels stuffy. In Fresh Air mode, Cozeware FreshFlow Pro can bring in filtered outdoor air through a compatible vertical sliding window. Check which way your sash moves.",
-     "image": "assets/tracker/cozeware/cozeware_x_2128146155238551553.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 10,
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2128146155238551553.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2128146155238551553",
+       "views": 10,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "Dgc2oPeG5jn",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dgc2oPeG5jn/",
+     "brand": "cozeware",
+     "id": "dd57a4a6ad",
+     "et_date": "2026-12-02",
+     "et_time": "10:15",
      "ts": "2026-12-02T15:15:24.181000+00:00",
-     "et_date": "2026-12-02",
-     "et_time": "10:15",
      "caption": "The purifier ran all night, and you still want to open the window. Air circulating in the room and outdoor air coming in are two different jobs. Swipe to see the window route. Cozeware FreshFlow Pro can bring in filtered outdoor air in Fresh Air mode through a compatible vertical sliding window.",
-     "image": "assets/tracker/cozeware/cozeware_instagram_Dgc2oPeG5jn.jpg",
-     "kind": "post",
-     "likes": 2,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_Dgc2oPeG5jn.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgc2oPeG5jn/",
+       "likes": 2,
+       "comments": 0
+      }
+     ],
      "flags": []
     },
     {
-     "id": "6172f6993a",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-02T15:15:00+00:00",
+     "brand": "cozeware",
+     "id": "fa0da5c780",
      "et_date": "2026-12-02",
      "et_time": "10:15",
+     "ts": "2026-12-02T15:15:00+00:00",
      "caption": "Ever walk back into the bedroom and want to open a window even though the purifier is on? If you’re looking for outdoor air, Cozeware FreshFlow Pro can bring it in through a filter in Fresh Air mode when installed in a compatible single- or double-hung window. Which room makes you reach for the window first? 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_6172f6993a.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 198,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 198,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2128145524884930845",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2128145524884930845",
-     "ts": "2026-12-02T15:13:26.821000+00:00",
-     "et_date": "2026-12-02",
-     "et_time": "10:13",
-     "caption": "Homecrux on FreshFlow: it “can be installed neatly without drilling, tools, or permanent changes.” Renters, take note. Full article: https://www.homecrux.com/cozeware-freshflow-window-mounted-fresh-air-system-kickstarter/410480/",
-     "image": "assets/tracker/cozeware/cozeware_x_2128145524884930845.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 9,
-     "flags": []
-    },
-    {
-     "id": "b178a2a10f",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-02T15:13:00+00:00",
-     "et_date": "2026-12-02",
-     "et_time": "10:13",
-     "caption": "Renters, this one is for you. Homecrux wrote that FreshFlow “can be installed neatly without drilling, tools, or permanent changes.” No holes in the wall, no landlord headaches. Their full article is linked in our bio. #Cozeware #FreshFlow #RenterFriendly #NoDrilling 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_instagram_Dgc2WkGG7sL.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 207,
-     "flags": []
-    },
-    {
-     "id": "Dgc2WkGG7sL",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/Dgc2WkGG7sL/",
-     "ts": "2026-12-02T15:12:59.365000+00:00",
+     "brand": "cozeware",
+     "id": "6214b2e51d",
      "et_date": "2026-12-02",
      "et_time": "10:12",
+     "ts": "2026-12-02T15:12:59.365000+00:00",
      "caption": "Renters, this one is for you. Homecrux wrote that FreshFlow “can be installed neatly without drilling, tools, or permanent changes.”\n\nNo holes in the wall, no landlord headaches. Their full article is linked in our bio.\n\n#Cozeware #FreshFlow #RenterFriendly #NoDrilling",
-     "image": "assets/tracker/cozeware/cozeware_instagram_Dgc2WkGG7sL.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_Dgc2WkGG7sL.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dgc2WkGG7sL/",
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 207,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2128145524884930845",
+       "views": 9,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/Fi--ZT9Dx"
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2127731564947923455",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2127731564947923455",
-     "ts": "2026-12-01T11:48:31.081000+00:00",
+     "brand": "cozeware",
+     "id": "9f9a5bc20d",
      "et_date": "2026-12-01",
      "et_time": "06:48",
-     "caption": "Thanksgiving guests in the guest room, window shut because it's cold. FreshFlow Pro brings filtered outdoor air in without opening it. 🦃",
-     "image": "assets/tracker/cozeware/cozeware_x_2127731564947923455.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 10,
-     "flags": []
-    },
-    {
-     "id": "2127731514490388608",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2127731514490388608",
-     "ts": "2026-12-01T11:48:19.051000+00:00",
-     "et_date": "2026-12-01",
-     "et_time": "06:48",
-     "caption": "Opened the window for air. Got the neighborhood update. Cozeware FreshFlow Pro brings in filtered outdoor air in Fresh Air mode. For fit, start by checking whether your window slides up and down.",
-     "image": "assets/tracker/cozeware/cozeware_x_2127731514490388608.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 9,
-     "flags": []
-    },
-    {
-     "id": "ba07ba04f6",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
      "ts": "2026-12-01T11:48:00+00:00",
-     "et_date": "2026-12-01",
-     "et_time": "06:48",
-     "caption": "Eleven people, one house, one window that has to stay shut because it's cold out. 🦃 Cozeware FreshFlow Pro mounts in the window and brings filtered outdoor air into the room while the window stays closed around it. How many guests are sleeping at your place this weekend? 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_ba07ba04f6.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 219,
+     "caption": "Eleven people, one house, one window that has to stay shut because it's cold out. 🦃 Cozeware FreshFlow Pro mounts in the window and brings filtered outdoor air into the room while the window stays closed around it. How many guests are sleeping at your place this weekend?",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 219,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "8202ecd8fb",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-01T11:47:00+00:00",
+     "brand": "cozeware",
+     "id": "aa71c13c3e",
      "et_date": "2026-12-01",
      "et_time": "06:47",
-     "caption": "If your first-floor window opens onto the sidewalk, a quick hello can turn into a whole conversation. In a compatible window, Cozeware FreshFlow Pro draws in filtered outdoor air in Fresh Air mode. What does your window open onto? 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_8202ecd8fb.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 195,
+     "ts": "2026-12-01T11:47:00+00:00",
+     "caption": "If your first-floor window opens onto the sidewalk, a quick hello can turn into a whole conversation. In a compatible window, Cozeware FreshFlow Pro draws in filtered outdoor air in Fresh Air mode. What does your window open onto?",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 195,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgZ56Qfm9G3",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgZ56Qfm9G3/",
-     "ts": "2026-12-01T11:46:21.336000+00:00",
+     "brand": "cozeware",
+     "id": "1b174390d2",
      "et_date": "2026-12-01",
      "et_time": "06:46",
+     "ts": "2026-12-01T11:46:21.336000+00:00",
      "caption": "Thanksgiving night: eleven people, one house, one cold window that has to stay shut. 🦃\n\nFreshFlow Pro sits in the window and brings filtered outdoor air into the room without opening it, so morning in the guest room doesn't feel like a packed elevator.\n\nHow many people are sleeping at your place this weekend?",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgZ56Qfm9G3.jpg",
-     "kind": "post",
-     "likes": 1,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DgZ56Qfm9G3.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgZ56Qfm9G3/",
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1ExH8c7E8P/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2127731564947923455",
+       "views": 10,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/EDRI_Qh5J"
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgZ5sUNG1K-",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgZ5sUNG1K-/",
-     "ts": "2026-12-01T11:44:27.123000+00:00",
+     "brand": "cozeware",
+     "id": "6739bb28d9",
      "et_date": "2026-12-01",
      "et_time": "06:44",
+     "ts": "2026-12-01T11:44:27.123000+00:00",
      "caption": "POV: You open your first-floor window and get the neighborhood news before coffee. Cozeware FreshFlow Pro brings in filtered outdoor air in Fresh Air mode when it’s fitted in a compatible window. Tag the neighbor who knows everything.",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgZ5sUNG1K-.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DgZ5sUNG1K-.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgZ5sUNG1K-/",
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1FPKymN9M4/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2127731514490388608",
+       "views": 9,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/DkeuGCP3G"
+      }
+     ],
      "flags": []
     },
     {
-     "id": "fe5d65e856",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-12-01T03:53:00+00:00",
+     "brand": "cozeware",
+     "id": "a1f89c7b65",
      "et_date": "2026-11-30",
      "et_time": "22:53",
-     "caption": "Home comfort is better together! 💙 Join the COZEWARE Discord community to exchange comfort tips, get priority for your questions, and be the first to hear about upcoming events and giveaways. 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_fe5d65e856.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 206,
+     "ts": "2026-12-01T03:53:00+00:00",
+     "caption": "Home comfort is better together! 💙 Join the COZEWARE Discord community to exchange comfort tips, get priority for your questions, and be the first to hear about upcoming events and giveaways.",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 206,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2127609425552977952",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2127609425552977952",
-     "ts": "2026-12-01T03:43:10.780000+00:00",
+     "brand": "cozeware",
+     "id": "91855cdf6b",
      "et_date": "2026-11-30",
-     "et_time": "22:43",
+     "et_time": "22:41",
+     "ts": "2026-12-01T03:41:54.552000+00:00",
      "caption": "Comfort tips, real conversations, giveaways, and more. 💙\n\nYour comfort people are waiting!\n\nJoin the COZEWARE Discord:\nhttps://discord.com/invite/XZZgwJ2DRr",
-     "image": "assets/tracker/cozeware/cozeware_x_2127609425552977952.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 10,
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2127609425552977952.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgZCeEPkvL3/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1FV3tswtda/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2127609425552977952",
+       "views": 10,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/EDCHEa7v_"
+      }
+     ],
      "flags": []
     },
     {
-     "id": "61a646b690",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-11-30T12:02:00+00:00",
+     "brand": "cozeware",
+     "id": "2136660716",
      "et_date": "2026-11-30",
      "et_time": "07:02",
-     "caption": "Rivalry Saturday, eleven fans, one living room. Somebody always opens the window at halftime. 🏈 Cozeware FreshFlow Pro mounts in the window and brings filtered outdoor air in without opening it. What's the snack that disappears first at your watch party? 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_61a646b690.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 214,
+     "ts": "2026-11-30T12:02:00+00:00",
+     "caption": "Rivalry Saturday, eleven fans, one living room. Somebody always opens the window at halftime. 🏈 Cozeware FreshFlow Pro mounts in the window and brings filtered outdoor air in without opening it. What's the snack that disappears first at your watch party?",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 214,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "7425506077",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-11-30T12:02:00+00:00",
+     "brand": "cozeware",
+     "id": "67ac95286f",
      "et_date": "2026-11-30",
      "et_time": "07:02",
+     "ts": "2026-11-30T12:02:00+00:00",
      "caption": "Ever feel uncomfortable at home, even when everything looks perfectly clean? Your indoor air might be missing something: fresh air. COZEWARE FreshFlow brings filtered outdoor air inside, even with your windows closed. 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_7425506077.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 202,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 202,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2127372349695754606",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2127372349695754606",
-     "ts": "2026-11-30T12:01:07.491000+00:00",
+     "brand": "cozeware",
+     "id": "934c0e8ac9",
      "et_date": "2026-11-30",
      "et_time": "07:01",
+     "ts": "2026-11-30T12:01:07.491000+00:00",
      "caption": "Clean room. Closed windows. Stale air. Sound familiar?\n\nFresh air shouldn't be complicated. 💙",
-     "image": "assets/tracker/cozeware/cozeware_x_2127372349695754606.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 10,
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2127372349695754606.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgY-FEfkq4y/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1FGCg6k3iR/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2127372349695754606",
+       "views": 10,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/IbfBWoDX2"
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2127369444737630581",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2127369444737630581",
-     "ts": "2026-11-30T11:49:34.895000+00:00",
+     "brand": "cozeware",
+     "id": "ad82bbc90f",
      "et_date": "2026-11-30",
      "et_time": "06:49",
+     "ts": "2026-11-30T11:49:34.895000+00:00",
      "caption": "Every watch party has a halftime window person. FreshFlow Pro brings filtered outdoor air in without opening it. 🏈",
-     "image": "assets/tracker/cozeware/cozeware_x_2127369444737630581.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 11,
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2127369444737630581.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgY96dxErB6/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/192HcLTef9/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2127369444737630581",
+       "views": 11,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/Fr78LaBqz"
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2127369203137323045",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2127369203137323045",
-     "ts": "2026-11-30T11:48:37.293000+00:00",
+     "brand": "cozeware",
+     "id": "9d3c8a1ef9",
      "et_date": "2026-11-30",
      "et_time": "06:48",
+     "ts": "2026-11-30T11:48:37.293000+00:00",
      "caption": "He found a FreshFlow charge on the card. Her answer took two sentences: a purifier cleans the air already in the room, FreshFlow brings filtered outdoor air in with the window shut. Charge approved. Who does the explaining at your place? #BlackFriday",
-     "image": "assets/tracker/cozeware/cozeware_x_2127369203137323045.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 11,
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2127369203137323045.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgY9ljQJLGi/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2127369203137323045",
+       "views": 11,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/F_fhfGuWG"
+      }
+     ],
      "flags": []
     },
     {
-     "id": "11dae2f18c",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-11-29T01:36:00+00:00",
+     "brand": "cozeware",
+     "id": "21a371383f",
      "et_date": "2026-11-28",
      "et_time": "20:36",
-     "caption": "The spare-room office problem in winter: crack the window and it's freezing, close it and it feels stuffy. FreshFlow Pro mounts in the window and brings filtered outdoor air into the room in Fresh Air mode, so the window stays shut and nobody wears a coat at their desk. It installs on the window without any wall changes.Happy Black Friday. Our Black Friday Flash Sale on select air conditioners is on at cozeware.com. Which one are you, window-cracker or window-closer? #BlackFriday #CozewareHome 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_11dae2f18c.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 232,
+     "ts": "2026-11-29T01:36:00+00:00",
+     "caption": "The spare-room office problem in winter: crack the window and it's freezing, close it and it feels stuffy. FreshFlow Pro mounts in the window and brings filtered outdoor air into the room in Fresh Air mode, so the window stays shut and nobody wears a coat at their desk. It installs on the window without any wall changes.Happy Black Friday. Our Black Friday Flash Sale on select air conditioners is on at cozeware.com. Which one are you, window-cracker or window-closer? #BlackFriday #CozewareHome",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 232,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "6b317595d8",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-11-29T00:34:00+00:00",
+     "brand": "cozeware",
+     "id": "61590b0ed7",
      "et_date": "2026-11-28",
      "et_time": "19:34",
-     "caption": "优质创意 优质创意 If you share a home with a cat, you've probably lunged at the window the second you touched the latch. A window-mounted FreshFlow Pro brings in filtered outdoor air in Fresh Air mode, so you aren't opening the sash to get it. 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_6b317595d8.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 217,
+     "ts": "2026-11-29T00:34:00+00:00",
+     "caption": "优质创意 优质创意 If you share a home with a cat, you've probably lunged at the window the second you touched the latch. A window-mounted FreshFlow Pro brings in filtered outdoor air in Fresh Air mode, so you aren't opening the sash to get it.",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 217,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "2126594446322028747",
-     "platform": "x",
-     "url": "https://x.com/cozewareac/status/2126594446322028747",
-     "ts": "2026-11-28T08:30:00.874000+00:00",
-     "et_date": "2026-11-28",
-     "et_time": "03:30",
-     "caption": "Hour 1 and hour 17 should feel the same from the couch. Cozeware's Visio 12,000 BTU mini split with heat pump: remote, app and voice control, up to 750 sq ft. 🎮",
-     "image": "assets/tracker/cozeware/cozeware_x_2126594446322028747.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "views": 9,
-     "flags": []
-    },
-    {
-     "id": "9f69fb4681",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-11-28T08:00:00+00:00",
+     "brand": "cozeware",
+     "id": "af873d896e",
      "et_date": "2026-11-28",
      "et_time": "03:00",
-     "caption": "Took the day off for the big game launch? No judgment. 🎮 The Cozeware Visio 12,000 BTU mini split with heat pump handles a room up to 750 sq ft, and you can set it from the remote, the app or by voice, so you never have to leave the couch to fix the temperature. How many hours was your longest session? 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_9f69fb4681.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 219,
+     "ts": "2026-11-28T08:00:00+00:00",
+     "caption": "Took the day off for the big game launch? No judgment. 🎮 The Cozeware Visio 12,000 BTU mini split with heat pump handles a room up to 750 sq ft, and you can set it from the remote, the app or by voice, so you never have to leave the couch to fix the temperature. How many hours was your longest session?",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 219,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "d6faaf2eab",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-11-28T02:00:00+00:00",
+     "brand": "cozeware",
+     "id": "d4753ab32e",
+     "et_date": "2026-11-27",
+     "et_time": "23:00",
+     "ts": "2026-11-28T04:00:26.994000+00:00",
+     "caption": "Hour 1 and hour 17 should feel the same from the couch. Cozeware's Visio 12,000 BTU mini split with heat pump: remote, app and voice control, up to 750 sq ft. 🎮",
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2126594446322028747.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgRWNPMmzzb/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0wWe2T5mbqugbgEkVcF6AWLNqfTz5jzoFCwuuCKsYdhDVBvwUkmGK3pTWeZHeMS3il&id=61584247498045"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2126594446322028747",
+       "views": 9,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/Ig6T9sKsU"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "7b92648479",
      "et_date": "2026-11-27",
      "et_time": "21:00",
+     "ts": "2026-11-28T02:00:00+00:00",
      "caption": "Opening your window shouldn't mean inviting the entire city inside. Traffic noise, construction, cold drafts… no thanks. FreshFlow brings filtered outdoor air inside while your window stays closed. Follow COZEWARE for smarter indoor comfort. 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_d6faaf2eab.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 216,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 216,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "6ce53b25df",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-11-27T10:04:00+00:00",
+     "brand": "cozeware",
+     "id": "143eaf726d",
      "et_date": "2026-11-27",
      "et_time": "05:04",
+     "ts": "2026-11-27T10:04:00+00:00",
      "caption": "Fresh air shouldn't come with an unwanted pollen delivery. 🤧 Keep your windows closed while FreshFlow brings filtered outdoor air inside. Follow COZEWARE for smarter indoor comfort. 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_6ce53b25df.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 192,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 192,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "9b80cc6183",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-11-27T10:04:00+00:00",
+     "brand": "cozeware",
+     "id": "e7a0ad6d31",
      "et_date": "2026-11-27",
      "et_time": "05:04",
+     "ts": "2026-11-27T10:04:00+00:00",
      "caption": "8 hours of sleep, but still waking up groggy? Your bedroom air might be worth checking. FreshFlow brings filtered outdoor air inside, even while your window stays closed. Follow COZEWARE for smarter indoor comfort. 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_facebook_9b80cc6183.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 0,
-     "shares": 1,
-     "views": 208,
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 208,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgPZRa2myPR",
-     "platform": "threads",
-     "url": "https://www.threads.com/@cozeware/post/DgPZRa2myPR",
+     "brand": "cozeware",
+     "id": "a3b3c05168",
+     "et_date": "2026-11-27",
+     "et_time": "04:48",
      "ts": "2026-11-27T09:48:45.254000+00:00",
-     "et_date": "2026-11-27",
-     "et_time": "04:48",
      "caption": "We draw winners live in our Discord (discord.gg/jSNeFnDmpy) and announce them on Instagram. You don't need Discord to enter.\n\nNo purchase necessary. One entry per person. Open to the 48 contiguous states and DC, 18 or older. Ends Dec 4, 11:59 p.m. ET. Not sponsored by Threads/Meta or Stanley. \n\nOfficial rules: https://docs.google.com/document/d/e/2PACX-1vSwZRbZrCTI3KDqqRJoG4kTua6yApjQf0kZZ59c3eEgL8usKZe7TcieI41_sW6fOPFJgLnOfmfHs7OM/pub",
-     "image": null,
-     "kind": "post",
-     "likes": 2,
-     "comments": 3,
-     "shares": null,
-     "views": 21,
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DgPZRa2myPR.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DgPZRa2myPR",
+       "views": 21,
+       "likes": 2,
+       "comments": 3
+      }
+     ],
      "flags": []
     },
     {
-     "id": "DgPZQvwGy5N",
-     "platform": "threads",
-     "url": "https://www.threads.com/@cozeware/post/DgPZQvwGy5N",
-     "ts": "2026-11-27T09:48:39.737000+00:00",
-     "et_date": "2026-11-27",
-     "et_time": "04:48",
-     "caption": "Blanket on, lamp on, room at exactly the temperature you like. Your drink is the only one still on the fence. ☕ Cozeware keeps the room just right, and this Stanley keeps your drink just right.\n\nThree of you will each win a Stanley Quencher H2.0 FlowState 40 oz! Follow @cozeware, like this post and reply with your go-to sofa drink.\n\nHappy Black Friday from all of us at Cozeware. Our Black Friday Flash Sale on select air conditioners is on at cozeware.com too.\n#CozewareHome #CozyHome #BlackFriday",
-     "image": null,
-     "kind": "post",
-     "likes": 1,
-     "comments": 3,
-     "shares": null,
-     "views": 57,
-     "flags": []
-    },
-    {
-     "id": "bc9ad0b702",
-     "platform": "facebook",
-     "url": "https://www.facebook.com/859351733932879",
-     "ts": "2026-11-27T09:46:00+00:00",
-     "et_date": "2026-11-27",
-     "et_time": "04:46",
-     "caption": "Blanket on, lamp on, room at exactly the temperature you like. Your drink is the only one still on the fence. Cozeware keeps the room just right. Stanley keeps your drink just right. And three of you will each win a Stanley Quencher H2.0 FlowState Tumbler, 40 oz! Happy Black Friday from all of us at Cozeware. Our Black Friday Flash Sale on select air conditioners is on at cozeware.com too. How to enter: 1. Follow our Cozeware page 2. Like this post 3. Comment: what's your go-to sofa drink? We draw winners live in our Discord (discord.gg/jSNeFnDmpy) and announce them on Instagram. You don't need Discord to enter. No purchase necessary. One entry per person. Open to the 48 contiguous states and DC, 18 or older. Ends Dec 4, 11:59 p.m. ET. Not sponsored by Facebook/Meta or Stanley. Official rules: cek on the comment! #CozewareHome #CozyHome #BlackFriday 照片 Cozeware 速推 打开下拉菜单 ​",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgPYwvGm3YT.jpg",
-     "kind": "post",
-     "likes": 0,
-     "comments": 2,
-     "shares": 1,
-     "views": 1923,
-     "flags": []
-    },
-    {
-     "id": "DgPYwvGm3YT",
-     "platform": "instagram",
-     "url": "https://www.instagram.com/p/DgPYwvGm3YT/",
-     "ts": "2026-11-27T09:44:17.510000+00:00",
+     "brand": "cozeware",
+     "id": "ba540b3c27",
      "et_date": "2026-11-27",
      "et_time": "04:44",
+     "ts": "2026-11-27T09:44:17.510000+00:00",
      "caption": "Blanket on, lamp on, room at exactly the temperature you like. Your drink is the only one still on the fence. ☕\n\nCozeware keeps the room just right. Stanley keeps your drink just right. And three of you will each win a Stanley Quencher H2.0 FlowState Tumbler, 40 oz!\n\nHappy Black Friday from all of us at Cozeware. Our Black Friday Flash Sale on select air conditioners is on at cozeware.com too.\n\nHow to enter:\n1. Follow @cozeware\n2. Like this post\n3. Comment tagging one friend who never leaves the house without a drink\nWe draw winners live in our Discord (discord.gg/jSNeFnDmpy) and announce them on Instagram. You don't need Discord to enter.\n\nNo purchase necessary. \nOne entry per person. \nOpen to the 48 contiguous states and DC, 18 or older. \nEnds Dec 4, 11:59 p.m. ET. \n\nNot sponsored by Instagram/Meta or Stanley.\n\nOfficial rules: link in bio\n\n#CozewareHome #CozyHome #BlackFriday #Giveaway #BlackFridayGiveAway",
-     "image": "assets/tracker/cozeware/cozeware_instagram_DgPYwvGm3YT.jpg",
-     "kind": "post",
-     "likes": 45,
-     "comments": 86,
-     "shares": null,
-     "views": null,
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DgPZQvwGy5N.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgPYwvGm3YT/",
+       "likes": 45,
+       "comments": 86
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 1923,
+       "likes": 0,
+       "comments": 2,
+       "shares": 1
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DgPZQvwGy5N",
+       "views": 57,
+       "likes": 1,
+       "comments": 3
+      }
+     ],
      "flags": [
       "用了 #Giveaway 一类标签（品牌口吻不用）"
      ]
+    },
+    {
+     "brand": "cozeware",
+     "id": "e420a0459e",
+     "et_date": "2026-11-25",
+     "et_time": "11:00",
+     "ts": "2026-11-25T16:00:00.419000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgK6Ohlm0qb/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1CzYREYMk7/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2125620527025049796"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "bd79bd672d",
+     "et_date": "2026-11-25",
+     "et_time": "06:27",
+     "ts": "2026-11-25T11:27:04.715000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgKa70ZGzfG/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/19vJM9TZ3W/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2125552302639718553"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/EHUfoDZVj"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "e461e1e080",
+     "et_date": "2026-11-24",
+     "et_time": "19:00",
+     "ts": "2026-11-25T00:00:38.445000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgJMYMqBDVp/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "9d0d9db850",
+     "et_date": "2026-11-24",
+     "et_time": "11:00",
+     "ts": "2026-11-24T16:00:10.774000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgIVZMemwu5/"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DgIVcj8ikMM"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "2da2325e6d",
+     "et_date": "2026-11-24",
+     "et_time": "09:00",
+     "ts": "2026-11-24T14:00:01.982000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgIHpNyhLf5/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "62ecc4c231",
+     "et_date": "2026-11-24",
+     "et_time": "04:49",
+     "ts": "2026-11-24T09:49:42.752000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgHq_0Dm1D7/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1JJZu2nhn3/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2125165113707770058"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DgHrYEXG6hq"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "9230ad5d3f",
+     "et_date": "2026-11-23",
+     "et_time": "06:50",
+     "ts": "2026-11-23T11:50:02.785000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgFT-SkG1Nh/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1E7wQYGorv/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2124833560897130532"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DgFT-yrm6tF"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "886cafbcc1",
+     "et_date": "2026-11-22",
+     "et_time": "00:00",
+     "ts": "2026-11-22T05:00:00.022000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgCARONFPcq/"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DgCAQJegW83"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "9d0e88b4a4",
+     "et_date": "2026-11-21",
+     "et_time": "19:00",
+     "ts": "2026-11-22T00:00:53.678000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DgBeBbqlDCu/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "b0d2e653fb",
+     "et_date": "2026-11-21",
+     "et_time": "02:00",
+     "ts": "2026-11-21T07:00:24.803000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df_pPNFFB9B/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "5012d72d87",
+     "et_date": "2026-11-20",
+     "et_time": "20:00",
+     "ts": "2026-11-21T01:00:37.673000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df_AEDoFCO-/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "db0f54c9e4",
+     "et_date": "2026-11-20",
+     "et_time": "11:17",
+     "ts": "2026-11-20T16:17:20.754000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df-ELbMlFkV/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "f30348d0f8",
+     "et_date": "2026-11-20",
+     "et_time": "10:16",
+     "ts": "2026-11-20T15:16:34.427000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df99OURG4vq/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "9ece738c0f",
+     "et_date": "2026-11-19",
+     "et_time": "22:05",
+     "ts": "2026-11-20T03:05:10.940000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df8phchkm57/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "8e34fa6c05",
+     "et_date": "2026-11-19",
+     "et_time": "22:03",
+     "ts": "2026-11-20T03:03:08.742000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df8pSh2kiNW/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "9e3d3a8967",
+     "et_date": "2026-11-18",
+     "et_time": "05:46",
+     "ts": "2026-11-18T10:46:04.601000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df4UrYwFIDv/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "498c4c908b",
+     "et_date": "2026-11-18",
+     "et_time": "00:00",
+     "ts": "2026-11-18T05:00:44.662000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df3tKGOlBf2/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "89088423f9",
+     "et_date": "2026-11-17",
+     "et_time": "05:00",
+     "ts": "2026-11-17T10:00:01.863000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Df1sfvoEtyI/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1EWy1Gnta5/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2122630833190379572"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/FOwbTu5SF"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "28f79d0b5f",
+     "et_date": "2026-11-16",
+     "et_time": "11:25",
+     "ts": "2026-11-16T16:25:00.217000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dfzz6CMG3WM/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1P2uHm7dQc/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2122365326843163137"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/FZyq5YcuN"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "f554042e11",
+     "et_date": "2026-11-16",
+     "et_time": "07:22",
+     "ts": "2026-11-16T12:22:04.147000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DfzWEtNG64A/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/19vt2VdWCo/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2122304883324031367"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/EIQZOESI3"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "d1187ddf0e",
+     "et_date": "2026-11-15",
+     "et_time": "06:00",
+     "ts": "2026-11-15T11:00:18.934000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dfwn7DOhvxT/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "68da54f515",
+     "et_date": "2026-11-14",
+     "et_time": "21:22",
+     "ts": "2026-11-15T02:22:00.202000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DfvuxmUG3eR/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1CFxUfz5g2/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2121790791018492276"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/GEhWCwGoO"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "7bbc44d413",
+     "et_date": "2026-11-14",
+     "et_time": "05:32",
+     "ts": "2026-11-14T10:32:21.271000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dft_7YfG3_-/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1DnE5uoNEj/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2121956433290019252"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/DoDl5ACkL"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "3ed994e7d3",
+     "et_date": "2026-11-13",
+     "et_time": "23:31",
+     "ts": "2026-11-14T04:31:32.878000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DftWowam62I/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1H2WCPqdVc/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2121956522838438103"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/ERIgqFuTk"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "01afcc489f",
+     "et_date": "2026-11-13",
+     "et_time": "10:02",
+     "ts": "2026-11-13T15:02:00.383000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dfr6oU9m3Jn/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/19nR8xdCzk/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2121257276308951218"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/Bnmz-H6peW"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "8edbcc34ce",
+     "et_date": "2026-11-13",
+     "et_time": "05:33",
+     "ts": "2026-11-13T10:33:21.021000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DfrbPzSSVpD/"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "3795ddf6fe",
+     "et_date": "2026-11-12",
+     "et_time": "11:47",
+     "ts": "2026-11-12T16:47:00.211000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dfph1vNm_gI/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1ELzAvbD91/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2120921311837139113"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/GplZ4k_wR"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "420c3a1417",
+     "et_date": "2026-11-12",
+     "et_time": "08:30",
+     "ts": "2026-11-12T13:30:11.808000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DfpKsMDm4QH/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/18tX6zqNz9/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2120876083205783715"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/PfTBA3tN3"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "8367904813",
+     "et_date": "2026-11-11",
+     "et_time": "10:00",
+     "ts": "2026-11-11T15:00:01.834000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dfm336wG555/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/14vpviTwbnM/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2120544831575650753"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DfmwLRoium_"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "e1084ec36d",
+     "et_date": "2026-11-11",
+     "et_time": "05:46",
+     "ts": "2026-11-11T10:46:12.033000+00:00",
+     "caption": "",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DfmTIK0G81a/"
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/share/p/1HVpJ5Hzwa/"
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2120469287748202650"
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/share/F8KiJoHFW"
+      }
+     ],
+     "flags": []
     }
    ]
   }
