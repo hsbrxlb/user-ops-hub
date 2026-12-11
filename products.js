@@ -46,6 +46,7 @@
       </header>
       <nav class="catalog-downloads" aria-label="品牌资料总稿">
         <a href="data/product-library/brand-summaries/${encodeURIComponent(doc.name)}" download="${h(doc.name)}" data-download-bytes="${doc.byteSize}"><span class="download-icon" aria-hidden="true">⤓</span> 下载 ${brand} 总稿（MD，${docSize}）</a>
+        ${(state.guides || []).map((guide) => `<a href="${h(guide.file)}" download="${h(guide.name)}" title="${h(guide.description)}"><span class="download-icon" aria-hidden="true">⤓</span> ${h(guide.title)}（MD，${guide.byteSize >= 1e6 ? (guide.byteSize / 1e6).toFixed(2) + ' MB' : Math.round(guide.byteSize / 1000) + ' KB'}）</a>`).join('')}
         <a href="#policies">售后政策</a>
         ${cozeware ? '<a href="freshflow.html">FreshFlow 新风机</a>' : ''}
       </nav>
@@ -351,6 +352,10 @@
     const response = await fetch(family === 'cozeware' ? 'data/cozeware-products/manifest.json' : 'data/products/manifest.json', {cache:'no-store'});
     if (!response.ok) throw new Error('产品资料库清单加载失败');
     const manifest = await response.json();
+    if (familyRequestId !== state.familyRequestId) return;
+    // 速查指南清单读不到不影响页面
+    state.guides = await fetch('data/product-library/guides/manifest.json', {cache:'no-store'})
+      .then((result) => result.ok ? result.json() : null).then((data) => (data?.guides || []).filter((guide) => guide.family === family)).catch(() => []);
     if (familyRequestId !== state.familyRequestId) return;
     state.manifest = manifest; state.category = null;
     document.title = `${manifest.title}｜产品资料库`;
