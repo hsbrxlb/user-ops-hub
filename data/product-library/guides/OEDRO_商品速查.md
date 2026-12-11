@@ -54,7 +54,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fwaerdyhgt/SKU9943_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：How much do they weigh?（2026-07-07）
     答：Package Size: 85.82 x 11.81 x 8.26Inches Package Weight: 69.88lbs
 
@@ -203,7 +203,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards (driver & passenger side) ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Is the company name painted on these running boards? Or is it just cut out and looks like white paint?（2026-08-04）
     答：cut out
 
@@ -242,7 +242,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards (driver & passenger side) ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：What are the measurements of the running board?（2026-08-26）
     答：Please refer to our list details: package size: 85.82 x 11.81 x 8.07INCHES Package weight: 71.65 lbs
 
@@ -284,7 +284,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards (driver & passenger side) ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Is your running boards have your company logo painted or cut outs? Some photos show it cut out some show it painted. We are interested in the three step running boards for our new 2026 tundra. I wait for your response. this is the 5th time i send a message, that is concerned ....Thank you.（2026-08-25）
     答：all of cut out
 
@@ -348,6 +348,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards (driver & passenger side) ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
+- 官网问答（1 条，抓取 2026-12-11）：
+  - 问：Will these fit a 2021 Wrangler Rubicon with factory Rock Rails? If not what do you recommend? Thank you（2026-11-15）
+    答：Not comptible with factory Rock Rails, need to be removed it
 
 #### OEATRB-4019｜OEDRO 6" Running Boards Two-Stair Fits 1999-2016 Ford F250 F-250 SuperDuty Crew Cab | Heavy-Duty Steel Dide steps, 550lbs Nerf Bars, Anti-slip Truck Rails
 
@@ -412,7 +415,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards ×1；Installation manual ×1；Set of mounting brackets ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Will these work with the stock rock rails on my ‘26 Willy’s or do I have to choose one or the other?（2026-09-28）
     答：Thank you for your interest in OEDRO running boards. These running boards are not compatible with the factory rock rails on your 2026 Jeep Gladiator Willys when installed together. You will need to remove the factory rock rails to install our running boards.
 
@@ -477,6 +480,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/byszpystks/SKU10261_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
+- 官网问答（1 条，抓取 2026-12-11）：
+  - 问：How do these running boards hold up to winter salt?（2026-07-21）
+    答：Hello,Thank you for your interest! These running boards are designed to handle harsh weather conditions, including winter environments with snow, rain, and road salt exposure. They are made from heavy-duty carbon steel and finished with a corrosion-resistant powder coating, which helps protect the surface against rust and daily wear. The durable coating provides an extra layer of protection when driving in areas where road salt is commonly used. For the best long-term performance in heavy salt environments, we recommend regularly rinsing off salt, dirt, and debris—especially after winter driving—to help maintain the finish and extend the service life of the running boards.
 
 #### OEATRB-6014｜OEDRO Two-Step Running Boards Fit 2022-2026 Toyota Tundra Double Cab, Dual-Level Drop Step Nerf Bars, Heavy Duty Carbon Steel Side Steps, Anti-Slip Truck Rails, 550 lbs Capacity
 
@@ -706,7 +712,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item dimensions＝26.6 x 6.5 x 1.9 inches；Material＝Carbon steel
 - 包装清单：Towing hitch steps ×1
 - 说明书：[OETESS-0082.pdf](<https://img.yitashop.com/product_pdf/SKU5721.pdf>)
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：I have a honda pilot 2025 trailsport is this can fit?（2026-04-21）
     答：Universal Fitment, but need to connect the 2\" Hitch Receiver
   - 问：Do they make this in 2 1/2 in receiver?（2024-04-07）
@@ -732,7 +738,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fgpmopcaly/SKU7040_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：I have rock rails currently on my 2026 Colorado ZR2 I will need to take theses off correct?（2026-08-08）
     答：Yes, the factory rock rails on the 2026 Colorado ZR2 need to be removed before installing these running boards. The rock rails may interfere with the mounting brackets and installation points.
   - 问：What is the step up height on a stock 2023 Colorado（2025-09-23）
@@ -787,7 +793,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ocepdndosw/SKU5734_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：do you have a video or instructions to assist removing the factory rock rails on 2022 ford bronco 4 door badlands ? does your step bolt in the same factory holes where the factory rails will be removed?（2026-04-26）
     答：Please refer to the User Manual, and the factory rails need to be removed.
   - 问：would this fit a 2025 Heritage edition Bronco?（2026-03-09）
@@ -818,7 +824,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/tirmnltpzx/SKU5762_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Will these fit a 2026 Tundra TRD Pro?（2025-10-02）
     答：Probly fits to, We suggest to check whether your truck has a factory lift or power running boards (yes/no). If yes → likely incompatibility or need for a different mount..
   - 问：I just received these steps and they look amazing. Except all the hardware is not black and is completely visible. Are there black bolts at least for the ones that mount the steps to the brackets??（2025-08-29）
@@ -849,11 +855,11 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black; Red；Condition＝New；Item dimensions＝83 x 6.5 x 2 inches；Item weight＝63 pounds；Material＝Carbon Steel
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[OETESS-0135.pdf](<https://img.yitashop.com/product_pdf/SKU5781.pdf>)
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Can the red accent be taken off to be painted a different color.（2025-08-21）
     答：The red part can be painted other color, we don\'t suggest to take it off.
   - 问：I ordered these running boards, I lost the instruction sheet to go along with them, is there somewhere online a scan for them? Thank you.（2024-03-04）
-    答：Please refer to this user manual link：\[链接\]
+    答：Please refer to this user manual link：<a href="https://oedro.com/media/finderex/OETESS-0135.pdf">https://oedro.com/media/finderex/OETESS-0135.pdf</a>
   - 问：When purchasing these running boards.It states that for 1 running board is that mean 1 as one set or individual for 229.00（2024-03-11）
     答：One Set/Price, dear customer
   - 问：i have these running borads but niether way they have to mount the brackets to the truck work. Is there a unut or anything like that that you offer（2024-08-23）
@@ -881,17 +887,17 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/pijzmhmush/SKU5782_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：I don\'t interact disease, fit what they call cab and a half, not crew cab（2026-04-19）
-    答：You should refer to this product link: \[链接\]
+    答：You should refer to this product link: <a href="https://www.oedro.com/products/2007-2019-silverado-sierra-double-extd-cab-running-boards-p-5800.html">https://www.oedro.com/products/2007-2019-silverado-sierra-double-extd-cab-running-boards-p-5800.html</a>
   - 问：I really like you running boards with an SKU of 5782. Do you have it available or similar to for a 2012 Chevy Silverado 1500 LT extended cab with standard 6.5 bed thank you.（2025-12-10）
     答：Sorry， we checked that your pickup is Quad Cab. but we don\'t have this type running boards.
   - 问：I bought some for Christmas and the brackets don’t fit my 2016 Chevy 2500（2024-03-18）
-    答：Please contact our after-sale service supporting to sovle this problem via email: \[个人信息\], attched your order number please, thanks & best regards
+    答：Please contact our after-sale service supporting to sovle this problem via email: service@oedro.com, attched your order number please, thanks & best regards
   - 问：Will these fit the 2019 chevrolet 2500 crew cab diesel model（2024-03-18）
     答：Not, it doesn't fit to the diesel engine.
   - 问：LOST IN STALLATION INSTRUCTIONS.FOR BOARDS OEEPBR-0136. HOW TO TELL WHICH MOUNTING BRACKET IS DRIVERS SIDE OR PASSENGER SIDE.（2024-09-19）
-    答：Please check this link to reference: \[链接\]
+    答：Please check this link to reference: <a href="https://oedro.com/media/finderex/OETESS-0136.pdf">https://oedro.com/media/finderex/OETESS-0136.pdf</a>
 
 #### OEEPRB-0137｜6" Running Boards Side Steps for 2019-2026 Dodge RAM 1500 New Body Crew Cab
 
@@ -913,7 +919,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[OETESS-0137.pdf](<https://img.yitashop.com/product_pdf/SKU5835.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Are the red end pieces removable? I would like it to be straight black（2026-08-11）
     答：Yes, the red end pieces can be painted black. You can customize the color to match your preference and achieve an all-black look.
   - 问：How do they go on track?（2024-04-01）
@@ -939,7 +945,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；All accessories package kit ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lnyeuujxwl/SKU5772_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（8 条，抓取 2026-11-27）：
+- 官网问答（8 条，抓取 2026-12-11）：
   - 问：Will these fit a 2026 Chevy Silverado 1500?（2026-06-11）
     答：Fits to 2026 Chevy Silverado 1500 Crew Cab.
   - 问：My Chevrolet 1500 4x4 is called a dual cab. But I did not see it listed（2025-04-04）
@@ -949,7 +955,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - 问：Does the colored part that’s red come in blue too match my truck and if so how do I order the blue（2024-03-11）
     答：It need to be changed via yourself DIY painted.
   - 问：Need installation instructions, I have rock guard on it now 2023 ZR2 bison package AEV（2024-04-07）
-    答：Please check the Manual User link as below: \[链接\]
+    答：Please check the Manual User link as below: <a href="https://oedro.com/media/finderex/OETESS-0143.pdf">https://oedro.com/media/finderex/OETESS-0143.pdf</a>
   - 问：I am interested in these and the site says they are compatible with my 2020 Trail Boss, but my current boards have three mounting points and the picture here shows four. Will these fit?（2024-05-09）
     答：If your pickup information is compatible to the vehicle fitment, it will fit to.
 
@@ -969,7 +975,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black; Red；Material＝Carbon stainless steel
 - 包装清单：Pair of running boards(driver & passenger side) ×1；All accessories package kit ×1；Installation manual ×1
 - 说明书：[OETESS-0144.pdf](<https://img.yitashop.com/product_pdf/SKU5773.pdf>)
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：I would like to know, what color red that? Or do you have a paint code number?（2026-04-08）
     答：Thanks for your question! The red accent on these running boards is a powder-coated finish, not an OEM automotive paint color. Because of that, there isn’t an official paint code available for an exact match.
   - 问：What is the finish of the red step? It appears that it could be slippery when wet.（2026-03-29）
@@ -997,7 +1003,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；All accessories package kit ×1；Installation manual ×1
 - 说明书：[OETESS-0145.pdf](<https://img.yitashop.com/product_pdf/SKU5774.pdf>)
 - 商品页质保：1 Year
-- 官网问答（10 条，抓取 2026-11-27）：
+- 官网问答（10 条，抓取 2026-12-11）：
   - 问：Can I get this in the etorque blue instead of red?（2026-05-20）
     答：It can be painted DIY other color.
   - 问：When painting the plates, what kind of paint should be used to ensure they hold up to the foot traffic?（2025-10-10）
@@ -1005,7 +1011,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - 问：Does this step come with a black step plate instead of red for the 2025 RAM 1500 Rebel 4 door Crew Cab? I know the plate can be removed and painted, but that will never be as good as the factory paint & powder coat.I am about to order these and Just want to know before I but. I see it available on the Jeep wrangler with black step plates.（2025-09-15）
     答：It can be painted to Black DIY. this type running boards doesn\'t have all-black one style on sale.
   - 问：Do you have this running board completely black? With out the red steps?（2025-05-21）
-    答：Yes, you can refer to this link: \[链接\]
+    答：Yes, you can refer to this link: <a href="https://www.oedro.com/products/2019-2025-dodge-ram-1500-crew-cab-running-boards-1003-p-6863.html">https://www.oedro.com/products/2019-2025-dodge-ram-1500-crew-cab-running-boards-1003-p-6863.html</a>
   - 问：Is there a space between the rocker panels and the running boards?（2024-03-11）
     答：Yes, it has a small gap between the panel and the running boards.
   - 问：Is there a space between the rocker panels and the running boards?（2024-03-11）
@@ -1033,7 +1039,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[OETESS-0146.pdf](<https://img.yitashop.com/product_pdf/SKU5775.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Can I get the step in white instead of red?（2025-05-12）
     答：DIY Painting is OK.
   - 问：When I purchase these do they come in a pair or is it 379.99 per step?（2024-02-20）
@@ -1062,7 +1068,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bsuxujtfim/SKU5776_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I bought this running board from an auction and the brackets were different and does not fit my truck. How can I get the mounting brackets?（2024-10-18）
     答：Please get in touch with our after-sales support to solve this problem. thanks
 
@@ -1081,7 +1087,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item weight＝78.04 pounds；Material＝Carbon steel
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/jkdgdlsylf/SKU5798_Installation_Guide_1.pdf>)
-- 官网问答（6 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
   - 问：I didn’t see weight capacity for this model. What would be the capacity for each side if installed correctly?（2026-05-14）
     答：about 450lbs for each side running boards
   - 问：Are these the ones that are needed for a 22 ram 1500 quad cab（2026-03-23）
@@ -1112,7 +1118,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item weight＝73.02 pounds；Material＝Carbon steel
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lwwhyfstap/SKU5799_Installation_Guide_1.pdf>)
-- 官网问答（7 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
   - 问：are these runnin boards fit a 2500 chevy 2024 custom（2026-04-21）
     答：If your truck is 2024 chevy 2500HD Double Cab(extended cab)--it fits to.
   - 问：Will this fit a 21 Chevy 3500hd z71 4 door（2025-11-29）
@@ -1145,7 +1151,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vglcsachfi/SKU5788_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：How many inches from the ground are these steps?（2025-05-22）
     答：about 5 Inches
   - 问：Do these fit both the 8\' and 6.5\' bed for a 2025 Tundra Double Cab?（2025-03-13）
@@ -1172,7 +1178,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item dimensions＝77 x 7 x 8 inches；Item weight＝68 pounds；Material＝Carbon steel
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/zktuvjikpf/SKU5789_Installation_Guide_1.pdf>)
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：would like to see a better side view of the running board on the truck. The photo on the website is a crappy photo and does not give a good representation of what it looks like from the side（2024-03-04）
     答：Sorry for the so so photo display. we will update the picture once we have more picture for it. best regards.
   - 问：I have 18 inch rims and stock hight no lift will these be ok for my tundra double cab or hang down too low I am very interested thy look great（2024-04-12）
@@ -1200,7 +1206,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/pdeavlibec/SKU5800_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（6 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
   - 问：Will these fit a 2008 Chevy Silverado 2500 HD Crew Cab if not what one do I need（2025-11-04）
     答：Please refet to the sku# SKU5622
   - 问：Will these work for 2015 sierra 1500 double cab?（2025-07-14）
@@ -1210,9 +1216,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - 问：Does this fit a 2010 silverado 1500 crew cab（2025-02-24）
     答：maybe you need to consider the #sku=OETESS-0103
   - 问：Do they come to fit a 2017 dodge ram truck crew cab（2024-03-11）
-    答：We suggest you to refer this suitable Running Boards for your truck #SKU：OETESS-0103 \[链接\]
+    答：We suggest you to refer this suitable Running Boards for your truck #SKU：OETESS-0103 <a href="https://www.oedro.com/oedro-2009-2022-dodge-ram-1500-2500-3500-running-boards">https://www.oedro.com/oedro-2009-2022-dodge-ram-1500-2500-3500-running-boards</a>
   - 问：Does this fit a 2017 chevy 2500 crew cab 4 door 6.6 duramax with the LTZ package（2024-03-22）
-    答：This link doesn't fit to, dear. but you can refer to the #SKU=OETESS-0106 ,LINK: \[链接\]
+    答：This link doesn't fit to, dear. but you can refer to the #SKU=OETESS-0106 ,LINK: <a href="https://www.oedro.com/oedro-2007-2018-chevy-silverado-gmc-sierra-1500-crew-cab-running-boards">https://www.oedro.com/oedro-2007-2018-chevy-silverado-gmc-sierra-1500-crew-cab-running-boards</a>
 
 #### OEEPRB-0154｜OEDRO 6" Running Boards 2-Stair Fit for 2007-2021 Toyota Tundra Crewmax Cab Bolt-on Heavy-Duty Steel Side Steps, 550Lbs Nerf Bars, Anti-Slip Truck Rails
 
@@ -1230,7 +1236,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item weight＝78.04 pounds；Material＝Carbon steel
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vcvraybjbv/SKU5801_Installation_Guide_1.pdf>)
-- 官网问答（6 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
   - 问：Does this item fit the 2014 toyota tundra SR5 crewmax（2026-04-22）
     答：Yes, it fits to.
   - 问：Will the running boards for a tundra fit a sequoia ?（2026-04-06）
@@ -1265,7 +1271,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_2.pdf](<https://img.yitashop.com/doc_sku/lcbjathtdm/SKU5794_Installation_Guide_2.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：I wanna make sure this will fit in Toyota tundra 2022 Trd pro 4 full doors（2025-08-14）
     答：Yes, it fits to.
   - 问：I will be honest I have never had much luck buying powder coated bumpers and side steps and they turn to rust in 2 years. I live in Michigan and even though I wash my vehicles weekly the rust finds its way. One part of the description states stainless steel and other parts on the listing state carbon steel so can you explain what the sidesteps are made of and what assurances so I have rust will not be an issue? Thank you,（2024-03-07）
@@ -1297,7 +1303,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；All accessories package kit ×1；Installation manual ×1
 - 说明书：[OETESS-0157.pdf](<https://img.yitashop.com/product_pdf/SKU5796.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：I\'m not sure about what to order. I have a 2021 Silverado custom trail boss with 5.3 Liter V-8. Are the double cab and the crew cab the same thing? Pretty sure the bed is a short bed.（2025-06-15）
     答：We check your vehicles information, but we can\'t get what is it cab type. this is a reference for you: If the 4 Door size is 1: 1， it is crew cab, if the 4 door size=1:0.75, it is double cab.
   - 问：Is this price per pair（2025-06-09）
@@ -1326,7 +1332,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5808.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：How much lower are they compared to the stock floor boards on there now（2024-04-01）
     答：about 4.8" height.
 
@@ -1348,7 +1354,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[OETESS-0159.pdf](<https://img.yitashop.com/product_pdf/SKU5812.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：I just wanna know if these will fit on a 22 Chevy Colorado bison version.（2026-10-13）
     答：if your pickup is 22 Chevy Colorado bison version crew cab without the rock sliders, they will fit to.
   - 问：Would these replace the rock rails on my 2023 Colorado ZR2 or would they attach to them? I have been struggling to find a solution to that with the truck having a 3\" lift and no step.（2025-03-23）
@@ -1371,7 +1377,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - The black + red design of the running board has a 3.5-inch drop, which provides better convenience for the elderly and children.
 - 规格：Brand＝OEDRO；Color＝Black; Red；Item weight＝61.07 pounds；Material＝Carbon steel
 - 包装清单：Pair of running boards(driver & passenger side) ×1；All accessories package kit ×1；Installation manual ×1
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do you make white or gray color, not red because my truck is white?（2024-03-07）
     答：you can IDIY Painting change the color by yourself
 
@@ -1396,7 +1402,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards (driver & passenger side) ×1；All accessories package kit ×1；Installation manual ×1
 - 安装：安装方式 No cutting
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/uhydeioamf/SKU5853_Installation_Guide_1.pdf>)
-- 官网问答（18 条，抓取 2026-11-27）：
+- 官网问答（18 条，抓取 2026-12-11）：
   - 问：Does it come with both side or I got to nuy it separately（2026-05-30）
     答：Comes with a pair of Running Boards
   - 问：Will these running boards fit a 2023 trs sport with the side skirts on the 4runner?（2026-04-29）
@@ -1426,7 +1432,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item weight＝67.02 pounds；Material＝Carbon steel；Vehicle service type＝Truck
 - 包装清单：Pair of running boards(driver & passenger side) ×1；All accessories package kit ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5854.pdf>)
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：How do how easy do it hook up to my nissan?For tura（2026-05-03）
     答：Yes, it’s very easy to install. It’s a bolt-on design using factory holes, no drilling needed. Most people finish it in about an hour or two with basic tools.
   - 问：How much is the shipping cost to Puerto Rico to zip code 00777 for this article?（2024-03-28）
@@ -1452,7 +1458,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Towing hitch steps ×1
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5885.pdf>)
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Will this fit my 2025 4Runner SR5（2026-09-18）
     答：It compatible with 2\" Hitch Tow connected with.
   - 问：Does it come off easy if necessary??（2026-09-17）
@@ -1474,11 +1480,11 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item dimensions＝88.1 x 13.78 x 8.26 inches；Item weight＝71 pounds；Material＝Carbon steel
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6761.pdf>)
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：IsThis compatible with a 2024 Jeep Gladiator sport.（2025-07-29）
     答：Yes, it fits to.
   - 问：Do you make this running board for a 2024 four door Rubicon?（2024-10-18）
-    答：This Running Boards fits to your Vehicle fitment: \[链接\]
+    答：This Running Boards fits to your Vehicle fitment: <a href="https://www.oedro.com/oedro-2018-2023-jeep-wrangler-jl-4-door-running-%20boards-0031">https://www.oedro.com/oedro-2018-2023-jeep-wrangler-jl-4-door-running-%20boards-0031</a>
   - 问：These look fantastic! Could you let me know the drop from the Gladiator threshold to the steps? Also, since the Gladiator has a slight curve in its body, do these steps follow that curve or are they straight?（2024-10-18）
     答：About 2" distance from Gladiator threshold to the steps. It is straight about the side supporting, the angle side is curved.
   - 问：Will these running boards work with stock rock slide rails?（2024-10-18）
@@ -1504,7 +1510,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6752.pdf>)
 - 商品页质保：1 Year
-- 官网问答（10 条，抓取 2026-11-27）：
+- 官网问答（10 条，抓取 2026-12-11）：
   - 问：How long would you estimate it would take to install these using a professional?（2026-04-10）
     答：Totally time within 30 minutes to 1 hours.
   - 问：Will this fit 2026 Jeep Gladiator（2026-03-29）
@@ -1534,7 +1540,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item dimensions＝84.65 x 12.01 x 9.06 inches；Item weight＝52.4 pounds；Material＝Carbon steel；Vehicle service type＝Passenger car
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dgesveywiz/SKU6991_Installation_Guide_1.pdf>)
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Can they be installed by only one person and does the car need to be jacked up to install?（2026-08-11）
     答：Yes, one person can install these running boards, although a second person can make the process easier when positioning the boards. The truck does not need to be lifted or jacked up. They install using the factory mounting points with a bolt-on design, requiring no drilling or cutting.
   - 问：Hi! Would it fit my 2026 Toyota Tacoma’s Ted pro max??（2026-07-19）
@@ -1542,7 +1548,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - 问：what is the load capacity（2025-09-07）
     答：Proven to withstand up to 550 pounds without bending, these rock sliders are built to last.
   - 问：Is this compatible for 2021?（2024-11-08）
-    答：No, please refer this #SKU=OETESS-0109 Link: \[链接\]
+    答：No, please refer this #SKU=OETESS-0109 Link: <a href="https://www.oedro.com/2005-2022-toyota-tacoma-double-cab-running-boards-0109">https://www.oedro.com/2005-2022-toyota-tacoma-double-cab-running-boards-0109</a>
 
 #### OEEPRB-0174｜6" Running Boards Dual Convex Platform for 2015-2026 Chevy Colorado/GMC Canyon Crew Cab, Bolt-on Side Steps Steel Nerf Bars
 
@@ -1586,7 +1592,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU7188.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Will these fit a 2026 Ram 2500 Power Wagon?（2026-08-13）
     答：Yes, these running boards are compatible with the 2026 Ram 2500 Power Wagon Crew Cab. They are designed to fit the 2010–2026 Ram 2500/3500 Crew Cab models with bolt-on installation and no drilling required.
   - 问：Will these running boards fit my truck. Here is the vin #3C6URCl1MG590713 2021 Dodge RAM 2500（2026-05-19）
@@ -1619,7 +1625,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU7189.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Anything special I would have to do to install on my 2024 2500 Custom crew with the duramax（2025-09-15）
     答：No, just refer to the installation manual to finish the running boards install is ok.
   - 问：Will these running boards fit on a 2025 Cheverolet LT Trail Boss with a 3.0 Duromax diesel engine. I ask as there is a reservoir for the DEF fuel tank.（2025-06-04）
@@ -1645,7 +1651,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/aogqjbecss/SKU7474_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：How much do these rails weigh individually? Can they be used as rock sliders?（2026-08-30）
     答：Each running board weighs approximately 35 lbs individually. They are made of durable carbon steel with a three-tube design and can support up to 550 lbs per side. However, these are designed as running boards/nerf bars rather than dedicated rock sliders. They provide good protection against road debris and minor obstacles, but we do not recommend using them to support the vehicle\'s weight or for heavy rock-crawling impacts.
   - 问：How much weight do these safely support while using?（2026-04-08）
@@ -1669,7 +1675,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU7361.pdf>)
 - 商品页质保：1 Year
-- 官网问答（7 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
   - 问：Are they easy to install and what tools you need（2026-10-22）
     答：Yes, installation is straightforward with the included mounting hardware and instructions. Basic hand tools, such as a socket wrench and a ratchet, are typically needed. We recommend having a helper hold the running boards in place during installation.
   - 问：Do these mount to the frame or the body?（2026-09-18）
@@ -1718,7 +1724,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards (driver & passenger side) ×1；Set of mounting brackets ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I am ready to buy this item, but I don\'t want to lose any ground clearance. If I install this on my 2025 4 Runner Trailhunter, will it reduce my ground clearance?（2026-03-07）
     答：Installing these running boards will not significantly reduce your vehicle’s ground clearance. They are designed to mount along the factory rocker panel mounting points, so they sit close to the body rather than hanging far below the frame. Your 2025 Toyota 4Runner Trailhunter already has about 9–10 inches of ground clearance depending on configuration, and these boards are designed to work with lifted or off-road-style vehicles without drastically affecting that clearance
 
@@ -1758,7 +1764,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
+  - 问：Will these work for my 2026 Chevy Colorado zr2 with rock rails on it all ready?（2026-12-06）
+    答：Sorry, these running boards are not compatible with the 2026 Chevy Colorado ZR2 equipped with factory rock rails. Both products use the same factory mounting points, so the rock rails will interfere with the installation of our running boards.
   - 问：Will they fit my 2021 Colorado that has mud flaps as well?（2026-01-25）
     答：the mud flaps doesn\'t effect the running boards installation.
   - 问：Will these fit a 2026?（2025-08-10）
@@ -1781,7 +1789,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Will it fit my 2020 ram classic with the factory lift（2025-10-15）
     答：Neither for classic not fit to factor lift.
 
@@ -1822,7 +1830,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards ×1；User manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：can i leave my rock rails on（2026-04-09）
     答：Sorry, it can\'t.
 
@@ -1846,11 +1854,11 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards (driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（6 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
   - 问：I have a 2026 ram 1500 Laramie 4 door night edition. What are my running board options?（2026-09-05）
     答：Your 2026 Ram 1500 Laramie 4-door Night Edition is compatible with these OEDRO Tri Convex Platform Running Boards, as long as it is the Crew Cab with the 5\'7\" or 6\'4\" bed configuration. This model is designed for the 2019–2026 Ram 1500 New Body Crew Cab and is not compatible with the Ram 1500 Classic.
   - 问：Yes can you tell me which set of running boards will fit a dodge 2500 diesel crew cab the year is a 2024（2026-05-10）
-    答：This running boards listed on this page fit your 2024 Dodge 2500 Diesel Crew Cab. They are designed specifically for 2010–2026 Dodge Ram 2500/3500 Crew Cab models and will install directly using the factory mounting points. Product Link: \[链接\]
+    答：This running boards listed on this page fit your 2024 Dodge 2500 Diesel Crew Cab. They are designed specifically for 2010–2026 Dodge Ram 2500/3500 Crew Cab models and will install directly using the factory mounting points. Product Link: <a href="https://www.oedro.com/products/running-boards-fits-2009-2018-dodge-ram-1500-crew-cab-2019-2024-dodge-ram-1500-classic-crew-cab-2010-2024-dodge-ram-25003500-crew-cab-side-steps-nerf-bar-p-7188.html">https://www.oedro.com/products/running-boards-fits-2009-2018-dodge-ram-1500-crew-cab-2019-2024-dodge-ram-1500-classic-crew-cab-2010-2024-dodge-ram-25003500-crew-cab-side-steps-nerf-bar-p-7188.html</a>
   - 问：Do these fit the RAM RHO trim level it is a wide body ram 1500 not sure if it’s the same underneath as a regular ram 1500. It shares a body with the ram TRX.（2026-05-07）
     答：Our running boards are not guaranteed to fit a wide-body RAM 1500 like RHO/TRX. They are designed for standard-width 2019–2026 RAM 1500 Crew Cab. If your RHO has the wide-body fenders, it likely won’t fit correctly.
   - 问：What is the total length of the running board? Thank you.（2026-04-11）
@@ -1881,7 +1889,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards (driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（8 条，抓取 2026-11-27）：
+- 官网问答（8 条，抓取 2026-12-11）：
   - 问：Do these running boards ship with black hardware? Would like to have black bolts（2026-08-16）
     答：Now almost always come with black bolts.
   - 问：What does the tube size measure? It looks large in the stock photos. Also what gauge of tubing?（2026-05-14）
@@ -1916,7 +1924,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/odxwslpxnn/SKU8431_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：something was mentioned about trimming around DEF tank. could you show a picture?（2026-04-08）
     答：We don\'t have this photo, but as long as you ensure that the Running Boards installation position is not occupied by the DEF tank and the vehicle model is consistent, it can generally be adapted
   - 问：How low is the drop from the door sill to the bottom step?（2026-04-08）
@@ -1944,7 +1952,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mewwhiyglv/SKU8433_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：How far do they hang down?（2025-10-25）
     答：The drop down is about 5\"
 
@@ -1967,7 +1975,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - 1-year warranty.
 - 规格：Brand＝OEDRO；Color＝Black；Condition＝New；Material＝Carbon Steel；Placement＝Driver side & passenger side；Warranty＝1 Year
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：Will these fit 2027 F250 SRW XLT Crew Cab（2026-09-23）
     答：Yes, it fits to 2027 F250 SRW XLT Crew Cab.
   - 问：When it says one, does that mean I am buying one running board or a set of two boards one for each side?（2026-08-30）
@@ -2022,7 +2030,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards ×1；Installation manual ×1；Set of mounting brackets ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Whats the drop on these running boards. A picture with measurements would be very helpful. Trying to figure out how low these will hang down from the cab. What can you tell me?（2026-01-12）
     答：about 5\" Drop down
 
@@ -2040,7 +2048,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - Superior Grip & Safety： Precision laser-cut tread surfaces enhance traction, delivering a non-slip, secure footing for safer access in any weather.
   - 1-year warranty: For your safety, professional installation is highly recommended.
 - 规格：Brand＝OEDRO
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：would I have to remove the rock rails on my 26 Jeep（2026-07-13）
     答：Hi, thank you for reaching out. For the 2026 Jeep Gladiator JT 4 Door, these OEDRO running boards are designed for a direct bolt-on installation and do not require cutting or drilling. In most cases, the factory rock rails will need to be removed before installation, as the running boards use the original mounting locations along the vehicle frame. Please check your vehicle configuration before installation, and feel free to contact us if you need any further assistance.
   - 问：What is the weight（2026-06-23）
@@ -2104,7 +2112,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：What is the overall length of the running board? Does rear step actually go past back door for bed access?（2026-08-03）
     答：Thanks for your interest. These running boards are designed specifically for the 2019-2026 Ram 1500 New Body Crew Cab and feature an extended dual convex platform design. The rear step does extend toward the rear of the cab to provide easier access to the area behind the rear door and assist with bed access. The overall length is optimized for the Crew Cab configuration, providing full-length coverage along the cab area. Please note that it is not designed to extend all the way to the end of the truck bed like a wheel-to-wheel step.
   - 问：Are these running boards reversable? I would like to mount the additional step towards the front versus the back.（2026-05-26）
@@ -2131,7 +2139,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do you have to remove the factory rails to install the oedro running boards?（2025-11-16）
     答：Probly need to be removed.
 
@@ -2156,7 +2164,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qggtjwtflo/SKU8719_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：I’m looking but can’t find running boards for my 2018 Chevy Silverado 3500 full crew cab with DEF tank under passenger side door（2026-04-27）
     答：No — it will NOT fit your 2018 Silverado 3500, and yes, your DEF tank can affect fitment depending on the design.
   - 问：How much weight are the bolt on brackets rated for?（2026-04-25）
@@ -2181,7 +2189,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：on a 2026 ranger 4x4 , whats the measurement from the step to the ground on stock vehicle height（2026-04-24）
     答：There isn’t a fixed ground-to-step measurement, as it depends on your truck setup. The two-step design is made to provide a lower, easier step compared to standard running boards.
 
@@ -2206,7 +2214,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：what is the overall length of this model of board?（2026-11-23）
     答：The length is about 71\"
   - 问：How far do they drop down（2026-11-17）
@@ -2235,7 +2243,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Brand＝OEDRO；Color＝Black；Condition＝New；Material＝Carbon Steel；Placement＝Driver side & passenger side；Warranty＝1 Year
 - 包装清单：Pair of Running Boards ×1；User Manual ×1
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Will this fit the 22 Colorado ZR2 Bison edition?（2026-04-20）
     答：Yes — this running board is compatible with your 2022 Chevy Colorado ZR2 Bison Crew Cab, as it uses the same factory mounting points as other 2015–2026 Colorado Crew Cab models.
   - 问：My ZR2 has rocker guards installed. Will this work with this attachment?（2026-03-22）
@@ -2264,7 +2272,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Just order these but wanted to confirm the length?（2026-04-20）
     答：As the third size photo show: 71\"
 
@@ -2286,7 +2294,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of Running Boards ×1；User Manual ×1
 - 安装：安装方式 Bolt-on
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Witch running board/steps fit my 2018 2500hd crew cab 6.6duramax（2026-02-26）
     答：Yes, it fits to your pickup, please nake sure that your cab is 4 full size doors( crew cab)
 
@@ -2380,7 +2388,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/rstfwbmhne/SKU5496_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（37 条，抓取 2026-11-27）：
+- 官网问答（38 条，抓取 2026-12-11）：
+  - 问：Hi, I asked you about fit, before, you said no because of the Tire Deflector Bracketts. All 2027 Wranglers Sports have Tire Deflector Bracketts. So they will fit my 2026 Wrangler Sport w/ TDB?（2026-12-04）
+    答：Thank you for clarifying! Unfortunately, if your 2026 Wrangler Sport is equipped with the factory Tire Deflector Brackets (TDB), these running boards are not compatible due to potential interference with the front mounting brackets. We apologize for the confusion and appreciate your understanding.
   - 问：Does this fit length of a 2027 willys 392 jeep?（2026-11-19）
     答：The 2027 Jeep Wrangler Willys 392 is a 4-door JL model. Our running boards are designed for the 4-door Wrangler JL.
   - 问：I have a 2019 Unlimited Jeep Wrangler Rubicon JL, do these steps mount to the rock rail bolts or the body mount bolts?（2026-09-27）
@@ -2391,8 +2401,6 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
     答：Yes, these running boards are compatible with the 2018–2026 Jeep Wrangler JL 4‑door, including the 2026 Wrangler MOAB 392. They feature a bolt-on all-steel design with two-step side stairs and a black powder-coated finish for durability.
   - 问：I just purchased a 2026 4 door Jeep Wrangler Rubicon X. I am wanting to verify that these will fit that vehicle before i purchase?（2026-05-13）
     答：Thank you for your interest! This running board is designed for 2018–2026 Jeep Wrangler JL 4-door and will fit your 2026 Wrangler JL Rubicon.
-  - 问：I have a jeep rubicon 4xe 2023 will this fit（2026-04-18）
-    答：Yes, it fits to.
 
 #### OETESS-0034｜OEDRO Running Boards,6inch Side Steps Compatible with 2007-2018 Jeep Wrangler JK JKU Unlimited 4 Doors,Black Powder Coated Steel Nerf Bar,Two Stairs
 
@@ -2409,7 +2417,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item dimensions＝72.44 x 14.17 x 12.59 inches；Item weight＝63.9 pounds；Material＝Carbon steel
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/igldmfztul/SKU5523_Installation_Guide_1.pdf>)
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：How far do these drop down? Do they come with all the hardware to install?（2025-06-16）
     答：about 5 Inches
   - 问：How far is the drop down ,compared to stock ?（2024-10-28）
@@ -2436,7 +2444,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wzncskbaue/SKU5524_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Will they fit 2012 wrangler unlimited 4 door（2026-03-14）
     答：Yes, these running boards are compatible with the 2012 Jeep Wrangler Unlimited 4-Door (JK) and will fit your vehicle. They are designed for 2007–2018 Wrangler JK 4-door models and install using a bolt-on design with no drilling required.
   - 问：How much of a drop is there with these steps（2025-05-19）
@@ -2459,7 +2467,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wtqjejotod/SKU5525_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：website says they fill not fit my 2025 jeep wrangler 4 door jl sport wondering if that\'s true（2026-07-30）
     答：Thanks for your question! These running boards are compatible with the 2025 Jeep Wrangler JL Sport 4 Door. The fitment is based on the JL 4-door body style, and the Sport trim does not affect installation. Please make sure your Jeep is a 4-door JL model (not the 2-door version or other configurations). If you have any special factory accessories that may cover the mounting points, please check the installation area before purchase.
   - 问：Are these rock sliders or just steps?（2024-02-28）
@@ -2503,7 +2511,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；All accessories package kit ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/azuupwexpz/SKU5533_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（7 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
   - 问：What is the total drop from the bottom of the 4dr rubicon（2026-08-30）
     答：about 5.68\" drop
   - 问：the top rocker panel bracket . the top bar lower so it will drop lower? What is the dimensions of the rocker panel to the bottom of the step. This is for sku 5533 2025 jeep rubicon Unlimited.（2026-05-09）
@@ -2537,7 +2545,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Mounting hardware washers ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/jyuyxdqfzo/SKU5548_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（6 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
   - 问：Will these running boards fit a 2022 jeep wrangler JL high tide if the rock sliders are removed?（2026-04-18）
     答：Yes, it will fit a 2022 Jeep Wrangler JL High Tide as long as the vehicle is a 4-door JL model, but any factory or aftermarket rock sliders must be removed because they use the same mounting points as the running boards.
   - 问：Will this side step fit a 2025 wrangler Willy（2025-11-06）
@@ -2569,7 +2577,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black; Silver；Fitment type＝Direct replacement；Material＝Steel
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Mounting hardware washers ×1；Installation manual ×1
 - 说明书：[OETESS-0053.pdf](<https://img.yitashop.com/product_pdf/SKU5549.pdf>)
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：It appears you have to drill into the rocker panel to install these. If so, do you have a black rocker cover to hide the screws?（2024-03-25）
     答：No other type screw for installation, it is a full set for this running boards.Thanks for undrestanding and waiting.
   - 问：My jk wrangler has mopar splash guards. Would they interfere with these steps（2024-08-30）
@@ -2594,7 +2602,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ciopqyjjxl/SKU5616_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（14 条，抓取 2026-11-27）：
+- 官网问答（14 条，抓取 2026-12-11）：
   - 问：Do these running boards affect ground clearance?（2026-07-23）
     答：Hi, these running boards are mounted on the side of the vehicle and have minimal impact on ground clearance. They are designed for daily driving and easy access while maintaining your vehicle’s clearance.
   - 问：Would this fit a 2021 Jeep wrangler unlimited diseal engine? And which one do I select to make sure I buy right one?（2026-06-01）
@@ -2626,7 +2634,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black; Red；Material＝Carbon steel
 - 包装清单：Pair of running boards(driver & passenger side) ×1；All accessories package kit ×1；Installation manual ×1
 - 说明书：[OETESS-0102.pdf](<https://img.yitashop.com/product_pdf/SKU5699.pdf>)
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Could you please tell me the weight of these running boards.（2026-04-20）
     答：The Running Boards weight is about 57.76lbs
   - 问：Hello - I recently purchased a 2017 4-Dr Jeep Wrangler that has these running boards installed. The Jeep has been lifted (35” off-road tires). I’m wondering if there are any drop steps available to go with these running boards to make it easier for getting in/out of the vehicle. It’s a pretty high first step right now. If you don’t sell drop steps, are there some you can recommend that would be compatible? Thank you.（2025-04-04）
@@ -2659,7 +2667,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fcfvlsulef/SKU5619_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（9 条，抓取 2026-11-27）：
+- 官网问答（9 条，抓取 2026-12-11）：
   - 问：Would the SKU5619 fit 2026 Ram Laramie 3500 Mega Cab（2026-08-09）
     答：Sorry, not fit to Mega Cab( Extended crew cab)
   - 问：My 2022 Ram 2500 Crew Cab, how do I mount the bracket? I have 3 sets of holes in the rocker panel only.（2025-11-02）
@@ -2693,7 +2701,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Carbon steel；Placement＝Driver side & passenger side
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/knqmjdztqm/SKU5620_Installation_Guide_1.pdf>)
-- 官网问答（11 条，抓取 2026-11-27）：
+- 官网问答（11 条，抓取 2026-12-11）：
   - 问：Does this fit the Rebel trim 2026?（2026-08-31）
     答：Yes, if your cab type is crew cab, it will fits to 2026 Dodge Ram 1500 Rebel Crew Cab New Body
   - 问：Will these fit a 2025 Ram 1500 tradesman Quad Cab New body?（2025-12-16）
@@ -2731,7 +2739,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/yewxzpvkla/SKU5621_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（11 条，抓取 2026-11-27）：
+- 官网问答（11 条，抓取 2026-12-11）：
   - 问：Will these work on Diesel trucks with the DEF tank on the passenger side under the cab… 2019 Silverado HD 2500（2025-06-16）
     答：Yes, the DEF tank need to be removed
   - 问：How long are these steps from one end to the other?（2025-03-25）
@@ -2741,7 +2749,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - 问：Is there a version of these that extend rearward to the leading edge of the rear wheel-well for a 2021 Silverado 1500 crew cab 4X4 with Duramax engine?（2024-03-05）
     答：Unfortunately, we can't confirm this because we don't test it ever before, thanks for waiting and best regards.
   - 问：Is there an actual installation instructions for these runningboards on a 2024, 1500 Chevy Silverado（2024-03-11）
-    答：Please refer to the pdf link: \[链接\]
+    答：Please refer to the pdf link: <a href="https://oedro.com/media/finderex/OETESS-0105.pdf">https://oedro.com/media/finderex/OETESS-0105.pdf</a>
   - 问：Is this made in the USA?（2024-03-25）
     答：Made in Shanghai, stocking in our USA warehourse.
 
@@ -2762,7 +2770,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item dimensions＝84.85 x 12.01 x 9.06 inches；Item weight＝77.16 pounds；Material＝Carbon steel；Vehicle service type＝Passenger car
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[OETESS-0106.pdf](<https://img.yitashop.com/product_pdf/SKU5622.pdf>)
-- 官网问答（7 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
   - 问：Fitment says it doesn’t work with the duramax diesel engine because of the def tank but a question was answered that it does I have the 2015 Chevy Silverado 2500hd crew cab Liz with the duramax diesel（2026-03-30）
     答：This running board is designed to fit 2007–2019 Silverado 2500HD/3500HD Crew Cab models, including Duramax diesel trucks. However, due to the DEF tank location on diesel models, there may be slight differences in clearance around certain mounting brackets. In most cases, installation is still straightforward using factory mounting points, but minor adjustments may be required depending on the specific configuration. If you’d like, you can share a photo of your underbody and we can double-check the fitment for you.
   - 问：Do these nerf bars bolt to the frame or rockers?（2026-01-25）
@@ -2796,7 +2804,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item dimensions＝84.65 x 12.01 x 9.06 inches；Item weight＝80 pounds；Material＝Carbon steel；Vehicle service type＝Passenger car
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ipdgbbsqvr/SKU5693_Installation_Guide_1.pdf>)
-- 官网问答（13 条，抓取 2026-11-27）：
+- 官网问答（13 条，抓取 2026-12-11）：
   - 问：is there any wiggle room to adjust the brackets higher or lower?（2026-02-04）
     答：The brackets are fixed and do not have adjustable height.There is no wiggle room to raise or lower the running boards.
   - 问：I have a 2018 Chevy Lifted extended cab Colorado, will these running boards fit my truck?（2025-02-27）
@@ -2831,7 +2839,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item dimensions＝84.65 x 12.01 x 9.06 inches；Item weight＝77 pounds；Material＝Carbon steel；Vehicle service type＝Passenger car
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[OETESS-0108.pdf](<https://img.yitashop.com/product_pdf/SKU5694.pdf>)
-- 官网问答（8 条，抓取 2026-11-27）：
+- 官网问答（8 条，抓取 2026-12-11）：
   - 问：Do they fit 2023 ford 350 crew cab（2026-09-08）
     答：Yes, it fit to.
   - 问：What is the weight limit for the running boards. I am in the 280 lb range.（2025-11-06）
@@ -2863,7 +2871,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item dimensions＝84.65 x 12.01 x 9.06 inches；Item weight＝77 pounds；Material＝Carbon steel；Vehicle service type＝Passenger car
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wzebxbmwtd/SKU5695_Installation_Guide_1.pdf>)
-- 官网问答（15 条，抓取 2026-11-27）：
+- 官网问答（15 条，抓取 2026-12-11）：
   - 问：Do these bolt to the frame or the under body（2026-11-11）
     答：They mount using the factory pre-drilled mounting holes on your vehicle. No drilling into the frame or underbody is required.
   - 问：I am using a step stool to get in my truck...Will this be low enough to be about where step stool is?..I have bad knee issues（2026-05-19）
@@ -2936,7 +2944,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black; Red；Item dimensions＝87.01 x 12.01 x 8.07 inches；Item weight＝72.2 pounds；Material＝Carbon steel；Vehicle service type＝Passenger car
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/egoxcschlc/SKU5696_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Will these fit a 2026 Chevy 2500 z71（2025-09-12）
     答：We check the 2026 still have no great changes between with 2025, so we make sure that it probably fit to 2026.
 
@@ -2959,7 +2967,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Item dimensions＝83 x 7 x 5 inches；Item weight＝72 pounds；Material＝Carbon steel
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Set of mounting brackets ×1；Installation manual ×1
 - 说明书：[OETESS-0115.pdf](<https://img.yitashop.com/product_pdf/SKU5703.pdf>)
-- 官网问答（7 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
   - 问：How many inches below the rocker panel does this step go?（2026-07-16）
     答：The step pad sits approximately 4–6 inches lower than the rocker panel depending on the vehicle setup. Please note the exact measurement may vary slightly due to suspension and installation differences.
   - 问：I am looking for running boards that come down lower. I have Westinghouse on there now and they are way too high. Please let me know if you can help me. Thank you.（2026-02-23）
@@ -2994,7 +3002,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/hhnggoztcm/SKU5704_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：How much lower is the step from the bottom of the door?（2025-10-08）
     答：about 5\"
   - 问：I would like to purchase this but am I getting the tapered design or the square off look? I do not want the squared off look.（2024-06-26）
@@ -3139,6 +3147,13 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 No cutting
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mhcbsozesl/SKU5358_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
+- 官网问答（3 条，抓取 2026-12-11）：
+  - 问：Will these fit a 24 forerunner TRD Off-road ?（2024-02-15）
+    答：Please refer to This Link: <a href="https://www.oedro.com/oedro-2010-2023-toyota-4runner-running-boards-0164">https://www.oedro.com/oedro-2010-2023-toyota-4runner-running-boards-0164</a>
+  - 问：Will these fit onto a 2022 TRD OR Tacoma Access Cab Long Bed? Also how much do they weigh?（2024-03-04）
+    答：Not fit to.
+  - 问：Can you buy just the 4 mounting brackets?（2024-05-30）
+    答：Please contact our after-sales support to solve this problem, attached to your order number, we will follow it. thanks for waiting and best regards.
 
 #### YR0501W002｜Running Boards for 2009-2018 Dodge Ram 1500 Crew Cab & 2010-2024 Dodge Ram 2500 3500 Crew Cab & 2019-2024 Dodge Ram 1500 Classic Crew Cab
 
@@ -3183,6 +3198,11 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Pair of running boards(driver & passenger side) ×1；Mounting hardware washers ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/rvfnhldyid/SKU5475_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
+- 官网问答（2 条，抓取 2026-12-11）：
+  - 问：It says these are for 2007-2021 Toyota Tundra Crewmax. Why does it also say this will not fit my 2020 Tundra Crewmax?（2025-10-24）
+    答：Extended Crew Cab as call Crewmax Cab
+  - 问：Are they made of carbon steel or stainless steel?（2024-03-25）
+    答：Carbon steel
 
 #### YR0501W015｜OEDRO 6" Running Boards Replacement for 2007-2021 Toyota Tundra Double Cab(2 Half-Size Rear Doors), Textured Black Side Step Nerf Bars
 
@@ -3204,6 +3224,11 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xlmpnvdtjj/SKU5480_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
+- 官网问答（2 条，抓取 2026-12-11）：
+  - 问：I have a 2014 toyota tundra double cab 2 full front doors and 2 smaller back doors 4.6 v8 if Tay fit I will order them today（2024-04-16）
+    答：Yes, it fits to.
+  - 问：I have a 2016 toyota tundra double cab with 5.7 motor will these bars fit（2024-06-14）
+    答：Please make sure that it is double cab will fit to.
 
 ## 货箱盖（151）
 
@@ -3249,7 +3274,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Roll-up-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5356.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：I have a dodge 2007 mega cab 2500 hemi, will this cover my bed?（2026-11-01）
     答：if your pickup is 6.4ft Bed w/o Ram Box, it will fit to.
   - 问：Will this fit a 2021 ram classic 1500 quad cab（2026-09-14）
@@ -3318,7 +3343,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Roll-up-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5508.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
+  - 问：Will this fit with the factory roll bar on a 2019 Colorado zr2?（2026-11-30）
+    答：Thank you for your interest in OEDRO! This tonneau cover is not compatible with the factory-installed roll bar (sport bar) on your 2019 Chevrolet Colorado ZR2, as the roll bar may interfere with the installation of the cover\'s side rails and mounting hardware. The factory roll bar would need to be removed before installing this tonneau cover. We recommend confirming your bed configuration before placing an order.
   - 问：Can I get a soft roll up replacement cover for a 2021 colorado z71 crew cab? Thanks.（2026-05-12）
     答：This tonneau cover fits to.
   - 问：Will this cover work on a 2025 Trail Boss WITH a pre-installed sport bar, without modification?（2025-10-13）
@@ -3349,7 +3376,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Roll-up-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5514.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Does this cover have aluminum bars that go across the cover underneath or do they have a different kind（2026-03-16）
     答：with PVC Leather-Grain Fabric + 6063 Aluminum Alloy
 
@@ -3374,7 +3401,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5399.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：Does it fully open , all 3 pieces raise, so you can fit a laying large objects like boxed appliances that fit in the bed without the cover from the back door all the way to the rear end of the bed ( plus, minus 2,3 inches)? Or the 1st panel stays down like in the pictures?（2026-06-10）
     答：This soft tri-fold cover folds into three sections, but when fully opened, the folded panels rest near the cab and do not provide completely unobstructed bed access from the tailgate all the way to the front of the bed. The folded cover will still occupy some space near the cab. If you occasionally need to haul large boxed appliances or other long items, many customers simply remove the cover entirely, which only takes a few minutes and restores full bed access. For frequent oversized cargo, a roll-up cover may be a better option since it leaves more usable bed space when opened.
   - 问：I live in FL. Love my cover but am starting to see the sun taking its toll on it. What do you suggest I use to treat it? Thanks（2026-04-07）
@@ -3408,7 +3435,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5400.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：Will it fit with bed liner ?（2025-11-24）
     答：In general, it doesn\'t fit to bed liner.
   - 问：2015 sierra sle bed length is 79 inches with this fit（2025-09-27）
@@ -3439,7 +3466,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5398.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：How easy is it to remove as needed ??（2025-11-14）
     答：Just loose the clips is ok.
   - 问：Does the cover fit even the length of truck bed on 2022 f-150 5.5ft bed. Or does it have more bed side showing at tail gate end.（2025-08-12）
@@ -3486,7 +3513,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5371.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I just measured my truck 6'7" I'm doing something wrong?（2024-03-15）
     答：They are same, the unit is different. 7" is equal to 17.78cm, 1ft is equal to 30.48cm, so 7" is equal to 0.58ft. maybe have a little measurement error. we knew that Dodge Ram 1500 only have 3 size bed in there: 5.7FT/6.4FT/8FT.
 
@@ -3510,7 +3537,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5374.pdf>)
 - 商品页质保：1 Year
-- 官网问答（9 条，抓取 2026-11-27）：
+- 官网问答（9 条，抓取 2026-12-11）：
   - 问：Can it be folded up to expose whole bed?（2026-09-13）
     答：Unfortunately, the cover cannot be completely folded up to fully expose the entire truck bed. It can be folded toward the cab to provide partial bed access, but the folded cover will still occupy some space at the front of the bed.
   - 问：Will this fit my 2026 Trail boss Colorado?（2026-07-27）
@@ -3543,7 +3570,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5402.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：In the video it shows it has lights too. Does this model have lights?（2026-04-11）
     答：Complimentary LED Mini-Light Included
   - 问：Does it come with the rail system?（2025-08-04）
@@ -3570,7 +3597,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5403.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Will this be a good fit for a 2014 f150 svt raptor?（2026-04-21）
     答：Thanks for your question! This tonneau cover is designed for standard 2009–2014 Ford F-150 models with a 5.5ft bed, but it does not fit the SVT Raptor version due to differences in bed design and dimensions. We recommend choosing a cover specifically made for the Raptor to ensure proper fit and installation.
   - 问：Can you cut through this top with a knife?（2025-07-06）
@@ -3604,7 +3631,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5376.pdf>)
 - 商品页质保：1 Year
-- 官网问答（7 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
   - 问：Is there a lock at the tailgate?（2026-09-24）
     答：When the cover is fully closed, it seals against the tailgate to create an enclosed, secured truck-bed area. The tailgate helps secure the cover in the closed position, but it does not have a separate built-in lock directly on the tailgate.
   - 问：What is a track rail system? Is that something I need to buy separately?（2026-01-09）
@@ -3641,7 +3668,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Quad-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5441.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：Will this fit a 2014 Silverado 2door with a shot bed（2026-04-27）
     答：It deosn\' t fit to 2014 Silverado 2 doors with 5.8FT shot bed.
   - 问：So does this lock（2026-04-20）
@@ -3673,11 +3700,11 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Quad-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5442.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Will this fit 2019 Dodge Ram 1500 Big Horn（2025-08-24）
     答：Yes, it fits to 2019 Dodge Ram 1500 Big Horn crew cab.
   - 问：Hello, I bought this Tonneau cover a year or so ago and recently had one of the T-bolts snap. Do you offer replacement parts? Thanks, Jeremy（2024-06-14）
-    答：Please provide the order number and send it via email :\[个人信息\] to our after-sales support to solve this problem.
+    答：Please provide the order number and send it via email :service@oedro.com to our after-sales support to solve this problem.
 
 #### ER0301W013｜5.5ft Soft Quad Fold Truck Bed Tonneau Cover for 2014-2021 Toyota Tundra (Excl.Trail) with Deck Rail System
 
@@ -3705,7 +3732,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Quad-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5443.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Does it come with the bed rails（2026-02-24）
     答：Yes, the OEDRO 5.5ft Soft Quad Fold Tonneau Cover for 2014‑2019 Toyota Tundra is designed for trucks with a deck rail system, but the bed rails themselves are not included — it sits on top of your existing rails for installation.
   - 问：Does it have a lock?（2025-04-01）
@@ -3758,7 +3785,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Quad-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5445.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：How dies this (or does it) attach to the sides of the truck bed? Any info is greatly appreciated.（2025-09-28）
     答：Use the clamp to hold on.
   - 问：how will it hold up in speeds above eighty mph（2025-07-28）
@@ -3785,7 +3812,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5470.pdf>)
 - 商品页质保：1 Year
-- 官网问答（6 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
   - 问：Does it work with 2026 Chevrolet Silverado ZR2 with multi flex tailgate?（2026-08-09）
     答：Not compatible with multi flex tailgate.
   - 问：Will it work with sprayed bed and how much Of the bed is covered when folded up（2026-05-21）
@@ -3819,7 +3846,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Roll-up-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5469.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Is there a tension adjustment to keep the cover taught? If so, is it manual or auto-adjusting?（2026-04-28）
     答：No — this OEDRO soft roll-up cover does not have a manual or auto tension adjustment system. It is designed to stay tight using: Side Velcro sealing strips Rail clamping system Tailgate latch tension when closed Once installed and properly tightened during setup, the cover is fixed-tension (drum-tight by installation, not adjustable during use) — there is no built-in auto-adjusting mechanism or tension knob.
   - 问：Does this bed cover have any issues with a flex tailgate on a 2025 Chevy Silverado custom（2026-04-26）
@@ -3850,7 +3877,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5471.pdf>)
 - 商品页质保：1 Year
-- 官网问答（7 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
   - 问：Does the cross members have bow in them to keep water off（2026-07-23）
     答：Hi, yes. The crossbars are designed with slight tension to support the cover surface and help reduce water pooling. However, like most soft tonneau covers, some water accumulation may occur during heavy rain or prolonged exposure.
   - 问：Will this cover work on my truck with a factory bed liner（2026-04-27）
@@ -3884,7 +3911,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5489.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Does it fold up fully against the cab or does the last panel not fold?（2026-02-06）
     答：It does not fold up fully against the cab. The last panel does not fold all the way up.
   - 问：Are these tonneau covers compatible with rack system? I’d like to have both if possible.（2025-07-18）
@@ -3910,7 +3937,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5849.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I want a cover that locks（2025-09-08）
     答：While the Tailgate locked, the tonneau cover also locked.
 
@@ -4008,7 +4035,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝5 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Lock type＝Tailgate；Material＝Vinyl Tarp, Aluminum Frame and Crossbars；Tonneau cover style＝Soft Roll up；Warranty＝1 Year
 - 包装清单：Soft Roll Up Tonneau Cover ×1；User Manual ×1
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Will I be able to open the in bed trunk all the way?（2026-05-03）
     答：No — you will not be able to open the in-bed trunk all the way with this cover installed.
 
@@ -4031,7 +4058,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Installation manual ×1
 - 说明书：[Soft-Quad-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5726.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Will this work for a milti flex tailgate? why?（2026-04-15）
     答：Thanks for your question! This cover is not compatible with trucks equipped with the Multi-Flex tailgate. Here’s why: The cover is designed to seal and latch against a standard tailgate structure. The Multi-Flex tailgate has a different top edge design and split-opening function, which changes the alignment and support points at the rear of the bed. Because of that: The cover cannot sit flush or seal properly The latching system may not engage correctly It may lead to fitment issues or water leakage For example, this model (like OEDRO Soft Quad-Fold Tonneau Cover 2020–2024 Silverado/Sierra 2500/3500) is specifically engineered for trucks without Multi-Flex tailgate, so compatibility is restricted by design. So it’s not just about losing access to the tailgate functions — the cover itself won’t install or perform as intended. If your truck does have Multi-Flex, I’d recommend choosing a cover specifically designed for that setup to ensure proper fit and sealing.
   - 问：What do You have for a 8 foot bed（2025-11-05）
@@ -4082,7 +4109,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5728.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do I need to use the weather stripping that comes with the Oedro tri fold cover when installing on a 2021 Nissan Titan Pro 4X?（2024-06-11）
     答：Yes, we suggest to do that.
 
@@ -4142,7 +4169,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5829.pdf>)
 - 商品页质保：1 Year
-- 官网问答（7 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
   - 问：Will this work on my 2026 tundra with the factory rails（2026-08-25）
     答：Yes, this tonneau cover will work with your 2026 Toyota Tundra as long as it has the 5.5 ft bed and factory Deck Rail System. It is designed to fit Tundra models with the OEM bed rails. Please note it is not compatible with the Tundra Trail edition.
   - 问：How much does the tri fold cover weigh?（2026-05-30）
@@ -4173,7 +4200,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5830.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：My 2024 tundra bed lento is 6\' 5\" long will this 6\' 5\" fit my sr5 4 door extended cab fit it（2026-02-25）
     答：Yes, it fits to.
 
@@ -4197,7 +4224,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6987.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：How durable is the cover going through a car wash? Is there a chance of leakage into the bed?（2026-04-15）
     答：Thanks for your question! For soft tonneau covers, we generally do not recommend going through automatic car washes, especially those with high-pressure jets or rotating brushes. These can put excessive force on the cover and seals, which may lead to water intrusion or reduce the lifespan of the material over time. In terms of water resistance, the cover is designed to be weather-resistant for normal conditions like rain and light washing, but it’s not completely waterproof. During high-pressure washing (like in a car wash), there is a chance that some water may get into the truck bed. For best results, we recommend hand washing your vehicle or using a touchless wash with lower pressure settings.
   - 问：What\'s the weight of the whole cover?（2025-06-26）
@@ -4263,7 +4290,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝5.8 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Lock type＝Tailgate；Material＝Abs plastic; Aluminum base；Tonneau cover style＝Soft Quad fold；Warranty＝1 Year
 - 包装清单：Quad Fold Tonneau Cover ×1；User Manual ×1
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Does your soft top flutter in the wind when going down the road（2026-05-11）
     答：No, our soft quad-fold tonneau cover is designed to fit snugly and stay secure, so it does not flutter or flap while driving, even at highway speeds.
 
@@ -4284,7 +4311,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝5 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Lock type＝Tailgate；Material＝6063 aluminum alloy bracket; ABS plastic shell case；Tonneau cover style＝Soft Tri-fold；Warranty＝1 Year
 - 包装清单：Soft Tri-fold Tonneau Cover ×1；User Manual ×1
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Will it fit a 2014 Honda Ridgeline（2026-06-14）
     答：Yes, it fit to 2014 Honda Ridgeline 5FT Bed Crew Cab
   - 问：Does this cover allow the for use of the dual gate on a 2024 Honda Ridgeline?（2026-04-12）
@@ -4313,7 +4340,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5884.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；OEDRO FRP Hard Tri-fold Tonneau Cover Fits for Dodge Ram 1500 2009-2026 (Classic & New Body) 5.7ft Bed w/o Ram Box,Weather-Resistant（identity.product_name）；Quick & Hassle-Free Instaionation：this FRP hard tri-fold tonneau cover mounts securely with no drilling needed. Detailed instructions help you get it installed fast and ready to go. (Cargo racks must be removed before installation.)（description_text）
-- 官网问答（14 条，抓取 2026-11-27）：
+- 官网问答（14 条，抓取 2026-12-11）：
   - 问：Will this cover work with a split tailgate and the bed utility group package that has the cargo tie down hooks? Also what kind of fitment issues might there be if it\'s not designed for it?（2026-09-28）
     答：This cover is not compatible with trucks equipped with a split tailgate. The Bed Utility Group cargo tie-down hooks may also interfere with the cover’s mounting hardware, so we recommend confirming the bed configuration before ordering.
   - 问：Do you sell or offer replacement latches? I can see with time the plastic becoming brittle in the cold.（2026-04-22）
@@ -4347,7 +4374,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dexdgcrwsc/SKU5876_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；OEDRO FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Fits for Ford F150 F-150 2015-2026 with 5.5 Feet Bed（identity.product_name）；Protect your cargo with a heavy-duty FRP hard tri-fold tonneau cover. Built for durability, easy no-drill installation, and everyday weather protection, its folding design provides convenient bed access.（description_text）；Heavy-Duty FRP Construction: Built with reinforced fiberglass (FRP) panels, this hard tri-fold tonneau cover delivers durable strength and reliable load-bearing performance for everyday truck bed use.（description_text）；Quick No-Drill Installation: Designed for a hassle-free setup, the FRP truck bed cover installs with included hardware and clear instructions—no drilling required. Note: Cargo racks must be removed before installation.（description_text）
-- 官网问答（18 条，抓取 2026-11-27）：
+- 官网问答（18 条，抓取 2026-12-11）：
   - 问：Does it have a lock on it?（2026-09-16）
     答：It does not have a built-in lock. However, when installed with your truck’s tailgate closed, it helps create a secure, enclosed storage space in the truck bed.
   - 问：2025 F150 STX, is this cover compatible with a hard plastic bed liner?（2026-07-31）
@@ -4381,7 +4408,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qtjwxxqfym/SKU5877_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；OEDRO FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Compatible with 2002-2026 Dodge Ram 1500 (Inclu. Classic & New),2003-2026 Dodge Ram 2500 3500 with 6.4 Feet Bed w/o Ram Box（identity.product_name）；Protect your cargo with a heavy-duty FRP hard tri-fold tonneau cover. Built for durability, easy no-drill installation, and everyday weather protection, its folding design provides convenient bed access.（description_text）；Heavy-Duty FRP Construction: Built with reinforced fiberglass (FRP) panels, this hard tri-fold tonneau cover delivers durable strength and reliable load-bearing performance for everyday truck bed use.（description_text）；Quick No-Drill Installation: Designed for a hassle-free setup, the FRP truck bed cover installs with included hardware and clear instructions—no drilling required. Note: Cargo racks must be removed before installation.（description_text）
-- 官网问答（7 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
   - 问：does this fit doge 2500 2026（2026-10-16）
     答：Yes, this tonneau cover fits the 2026 Dodge Ram 2500 with a 6.4-ft bed, provided your truck does not have RamBox storage. Please confirm your bed length and RamBox configuration before ordering.
   - 问：Is this lockable?（2026-10-13）
@@ -4389,7 +4416,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - 问：How thick is the material ? And what\'s the total weight ?（2025-04-24）
     答：The thickness is about 15mm Material: Polyvinyl chloride (pvc); 6063 aluminum alloy bracket Weight: 61.95LBS
   - 问：Need this tanto cover for Dodge. Ram fifteen hundred new body style for a five foot seven inch long bed（2024-02-19）
-    答：We thought the SKU#=OEEPTC-3008 fit to your pickup. Link: \[链接\]
+    答：We thought the SKU#=OEEPTC-3008 fit to your pickup. Link: <a href="https://www.oedro.com/oedro-5.6ft-2009-2024-dodge-ram-1500-tonneau-cover-3008">https://www.oedro.com/oedro-5.6ft-2009-2024-dodge-ram-1500-tonneau-cover-3008</a>
   - 问：I have a 2012 Dodge Ram 1500 extended cab . The inside length of my bed measures 6'2". Will this cover fit. It says for a 6'4" bed I'm not sure where this measurement is taken（2024-07-02）
     答：It fits to. Just make sure that your cab is 2012 Dodge Ram 1500 extended cab, we make sure that this cab only have three sizes cab: 5.7FT /6.4FT /8FT
   - 问：Will this work on my 2025 ram bighorn 6 4 bed（2024-10-11）
@@ -4415,7 +4442,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/gkehyoofwb/SKU5878_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（6 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
   - 问：This is the first cover I have purchased. What are the recommendation for car washes? Is it safe to take through a car wash?（2026-06-29）
     答：Hard tri-fold tonneau covers are not fully waterproof. They use rubber seals along the panels and clamps to secure the cover to the truck bed, which helps reduce water intrusion. However, due to the folding structure and multiple connection points, a 100% watertight seal cannot be guaranteed. In normal conditions (rain, car wash spray), the cover provides strong protection against most water and debris. For heavy rain or high-pressure car washes, a small amount of moisture may still enter through seams or edges, which is considered normal for this type of design.
   - 问：Why doesn’t it fit the trail edition Tacoma（2026-06-19）
@@ -4450,7 +4477,11 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5882.pdf>)
 - 商品页质保：1 Year
-- 官网问答（8 条，抓取 2026-11-27）：
+- 官网问答（10 条，抓取 2026-12-11）：
+  - 问：Will this fit a 2027 Nissan Frontier Pro-4x with 5 foot bed and utility tracks? If not could you provide a link to a Tonneau cover that does?（2026-12-03）
+    答：it compatible with the 2027 Nissan Frontier Pro-4x, but does not compatible with the utility tracks.
+  - 问：I bought a Bed cover before and after a couple of years it rusted out how is this one on rusting?（2026-12-01）
+    答：Thank you for sharing your experience! We understand your concern about rust. This OEDRO hard tri-fold tonneau cover features aluminum alloy clamps and durable PP honeycomb aluminum composite panels, which offer good resistance to rust and corrosion. Unlike components made primarily of untreated steel, these materials are less prone to rust under normal conditions. With proper care and maintenance, this cover is designed to provide long-lasting durability and protection for your truck bed.
   - 问：I recently asked a question about how \"secure\" the cover was, and I think I found the answer, especially secure from theft. You can still answer.（2026-07-31）
     答：Thanks for your question! You’re right — the cover provides an added layer of security when the tailgate is closed and locked, as the tonneau cover cannot be opened separately. It helps protect your cargo from unauthorized access while also keeping it covered from weather conditions. Please note that no truck bed cover can guarantee 100% theft prevention, but this hard FRP design offers strong protection and peace of mind for your daily use.
   - 问：I purchased the cover via Amazon for my 2026 Frontier Pro4X which had the utili-trac system. Can you comment whether the Amazon versions have hardware included for the install for this application?（2026-04-27）
@@ -4459,10 +4490,6 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
     答：Yes, it is compatible with both Utili-Track and non-Utili-Track Frontier 5ft beds, but it uses different mounting methods depending on whether the bed rail system is present.
   - 问：Can I go through the car wash with the hard trifold cover?（2026-03-11）
     答：Yes, you can go through a car wash with the hard tri-fold cover installed and fully closed. However, like most tonneau covers on the market, it is weather-resistant but not completely waterproof. High-pressure water from automatic car washes may allow a small amount of water to enter the truck bed. For best results, make sure the cover is properly installed, fully latched, and all seals are aligned before entering the car wash
-  - 问：I have a 2021 Nissan frontier SV 3.8L 4x4 short bed. I’m wondering whether that product can fit my truck ?（2026-01-05）
-    答：2021 Frontier SV 3.8L 4×4 short bed 5FT compatible with this product.
-  - 问：2025 Nissan pro4x. The pickup has the utiliti trac system. Will this cover work on the vehicle. I don’t care if it attaches to the utili trac system or not.（2025-09-19）
-    答：Probly fit to, but still has does not compatibility risk.
 
 #### OEEPTC-3013｜OEDRO Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Compatible with 2022 2023 2024 2025 2026 Ford Maverick with 4.5 Feet Bed
 
@@ -4482,7 +4509,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5883.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；This durable hard tri-fold tonneau cover offers a perfect balance of durability, security, and convenience. Built with a tough FRP surface, it resists wear, water, and harsh weather conditions. The reinforced polypropylene honeycomb structure supports up to 400 lbs, ensuring strength without adding excess weight. Its sleek, precise fit enhances your truck’s appearance while providing reliable protection against rain, snow, and dust.（description_text）；Quick & Hassle-Free Instaionation：this FRP hard tri-fold tonneau cover mounts securely with no drilling needed. Detailed instructions help you get it installed fast and ready to go. (Cargo racks must be removed before installation.)（description_text）
-- 官网问答（15 条，抓取 2026-11-27）：
+- 官网问答（15 条，抓取 2026-12-11）：
   - 问：Does the tri-fold completely fold up virtually again the rear cab/rear window or does the third section remain flat and the other two stack on top?（2026-09-11）
     答：The cover does not fully fold up against the cab. The front two panels fold upward, while the third panel remains fixed in place over the bed.
   - 问：How much does the cover weigh?（2026-06-30）
@@ -4515,7 +4542,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[OETETC-3014.pdf](<https://img.yitashop.com/product_pdf/SKU5879.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；OEDRO FRP Hard Tri-fold Tonneau Cover Folding Truck Bed Covers Compatible with 2016-2023 Toyota Tacoma with 6 Feet Bed（identity.product_name）；Quick & Hassle-Free Instaionation：this FRP hard tri-fold tonneau cover mounts securely with no drilling needed. Detailed instructions help you get it installed fast and ready to go. (Cargo racks must be removed before installation.)（description_text）
-- 官网问答（6 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
+  - 问：I’m looking to buy this bed cover for my 2023 Toyota Tacoma SR5 (6foot bed). When I look at the specifications for each trim it says 6 foot bed for all of them so I’m not sure how accurate the specification is. Do I select the regular crew cab trim or extended crew cab trim.（2026-12-01）
+    答：As long as your vehicle is a 2023 Toyota Tacoma SR5 equipped with a 6-foot bed, it will be compatible.
   - 问：Will this fit my 22 Tacoma trd sport access cab ?（2026-06-21）
     答：Yes, this tonneau cover will fit your 2022 Tacoma TRD Sport Access Cab as long as it has the 6 ft bed. The fitment is based on bed length, not cab type, and this model is compatible with both Access Cab and Double Cab 6 ft beds.
   - 问：Tengo está cubierta en el carrito de compra quiero saber si encaja o es compatible para mi Toyota Tacoma 2022 TRD sport 4x4 cama de 6 pies（2026-06-09）
@@ -4526,8 +4555,6 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
     答：It will be locked while the railgate is locked.
   - 问：How much does the cover weigh? Want to confirm this works with the Tacoma bed rail system.（2025-07-08）
     答：about 60.6 Lbs, Yes, it fits to bed rail system.
-  - 问：I have the Toyota Tacoma 2018 SR extended cab . I measured and the bed and it is 6’ 2” long x 4’ 9”. I wanted to make sure I order the right one. I have the hard 3 fold in the cart. Please confirm! Thanks!（2024-09-09）
-    答：The size is corrected to fitment, but NOTE that it doesn't fit to Excl. Trail Edition. Best regards.
 
 #### OEEPTC-3015｜OEDRO FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Compatible with 2015-2026 Chevy Colorado/GMC Canyon with 5 Feet Bed
 
@@ -4548,7 +4575,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5931.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；OEDRO FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Compatible with 2015-2026 Chevy Colorado/GMC Canyon with 5 Feet Bed（identity.product_name）；Protect your cargo with a heavy-duty FRP hard tri-fold tonneau cover. Built for durability, easy no-drill installation, and everyday weather protection, its folding design provides convenient bed access.（description_text）；Heavy-Duty FRP Construction: Built with reinforced fiberglass (FRP) panels, this hard tri-fold tonneau cover delivers durable strength and reliable load-bearing performance for everyday truck bed use.（description_text）；Quick No-Drill Installation: Designed for a hassle-free setup, the FRP truck bed cover installs with included hardware and clear instructions—no drilling required. Note: Cargo racks must be removed before installation.（description_text）
-- 官网问答（8 条，抓取 2026-11-27）：
+- 官网问答（8 条，抓取 2026-12-11）：
   - 问：does the trifold cover fold all the way to the back window（2026-06-23）
     答：Sorry, it can\'t do that.
   - 问：Does the cover fit with the installation of the OEM BED-MOUNTED SPORT BAR ?（2026-04-23）
@@ -4582,7 +4609,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5933.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；6.9FT FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Compatible with 2020-2026 Chevy Silverado/GMC Sierra 2500 3500HD with 6.9 Feet Bed Without Multi-flex tailgate（identity.product_name）；Quick & Hassle-Free Instaionation：this FRP hard tri-fold tonneau cover mounts securely with no drilling needed. Detailed instructions help you get it installed fast and ready to go. (Cargo racks must be removed before installation.)（description_text）
-- 官网问答（6 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
   - 问：I have a 2022 GMC 2500 HD Denali with the multi-flex tailgate. What type of cover can I use?（2026-09-14）
     答：not compatible with the multi-flex tailgate
   - 问：Does this lock?（2026-09-07）
@@ -4615,7 +4642,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Hard Tri-fold Tonneau Cover.pdf](<https://img.yitashop.com/product_pdf/SKU6326.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；OEDRO FRP Hard Tri-fold Truck Bed Tonneau Cover Compatible with 2019-2026 Chevy Silverado 1500 / GMC Sierra 1500 New Body Style,5.8 Feet Bed w/o Multi-Flex Tailgate（identity.product_name）；Quick & Hassle-Free Instaionation：this FRP hard Tri-fold tonneau cover mounts securely with no drilling needed. Detailed instructions help you get it installed fast and ready to go. (Cargo racks must be removed before installation.)（description_text）
-- 官网问答（17 条，抓取 2026-11-27）：
+- 官网问答（17 条，抓取 2026-12-11）：
   - 问：Is this cover compatible with a factory carbon pro bedliner?（2026-11-23）
     答：Thank you for your question! Unfortunately, we cannot guarantee compatibility with the factory CarbonPro bed. This cover is designed for the standard 5.8-ft bed, and we do not recommend purchasing it for a CarbonPro bed.
   - 问：Do you have any covers for GMC Sierra 1500 with multi pro tailgate?（2026-06-28）
@@ -4649,7 +4676,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6700.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；OEDRO FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Compatible with Jeep Gladiator 2020-2027,Fleetside 5 Feet Bed（identity.product_name）；Superior Cargo Protection: Built with high-strength fiberglass (FRP) panels, this hard tri-fold tonneau cover offers exceptional protection against rain, snow, and road debris. It also resists impact and sharp objects, keeping your cargo safe and secure in all conditions.（description_text）；Quick, No-Drill Installation: Designed for hassle-free setup, this FRP hard tri-fold tonneau cover installs easily with clear instructions and requires no drilling. Get it mounted quickly and ready to use. (Note: Cargo racks must be removed prior to installation.)（description_text）；Heavy-Duty Durability You Can Trust: Reinforced fiberglass panels deliver long-lasting strength and impressive load-bearing capacity. A robust locking system keeps the cover firmly closed while driving, giving you confidence on every trip.（description_text）
-- 官网问答（6 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
   - 问：How much does the cover weigh? What are the dimensions of the delivery package?（2026-05-04）
     答：The package weight is about 52.69lbs, Package size :63.38 x 24.80 x 6.10 inches
   - 问：What is the actully size to ensure it fits and how do I measur my truck bed to check this? How much weight.will it hold? Is it lockable?（2026-04-29）
@@ -4682,7 +4709,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6762.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；OEDRO FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Compatible with Toyota Tacoma 2024-2026 (Excl. Trail Edition) with 5 Feet Bed with Tacoma Bed Rail（identity.product_name）；Superior Cargo Protection: Built with high-strength fiberglass (FRP) panels, this hard tri-fold tonneau cover offers exceptional protection against rain, snow, and road debris. It also resists impact and sharp objects, keeping your cargo safe and secure in all conditions.（description_text）；Quick, No-Drill Installation: Designed for hassle-free setup, this FRP hard tri-fold tonneau cover installs easily with clear instructions and requires no drilling. Get it mounted quickly and ready to use. (Note: Cargo racks must be removed prior to installation.)（description_text）；Heavy-Duty Durability You Can Trust: Reinforced fiberglass panels deliver long-lasting strength and impressive load-bearing capacity. A robust locking system keeps the cover firmly closed while driving, giving you confidence on every trip.（description_text）
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：How much do the individual panels weigh?（2026-07-18）
     答：about 45.19lbs
   - 问：Is this a 3 fold system that can provide full bed access or will the last sections stay secured（2025-09-21）
@@ -4714,7 +4741,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6992.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；5.5FT FRP Hard Tri-Fold Tonneau Cover Fits for 2022-2026 Toyota Tundra (Excl. Trail) - Fits 5.5' Bed CrewMax Cab with Deck Rail System（identity.product_name）；Upgrade your 2022-2026 Toyota Tundra with this FRP Hard Tri-Fold Tonneau Cover, designed exclusively for models with a 5.5 ft bed and Deck Rail System (excluding Trail Edition). Built with high-strength fiberglass panels, this cover offers superior protection from the elements and sharp objects, ensuring your cargo stays safe. Installation is quick and easy—no drilling needed—thanks to the included embedded clamps and bulletproof wrench clamp. Plus, with added features like a nylon strap for securing the cover and a complimentary LED light for enhanced visibility, this tonneau cover is both practical and durable. Whether you're hauling gear or hitting the road, you’ll have peace of mind knowing your truck bed is secure.（description_text）；Superior Cargo Protection: Built with high-strength fiberglass (FRP) panels, this hard tri-fold tonneau cover offers exceptional protection against rain, snow, and road debris. It also resists impact and sharp objects, keeping your cargo safe and secure in all conditions.（description_text）；Quick, No-Drill Installation: Designed for hassle-free setup, this FRP hard tri-fold tonneau cover installs easily with clear instructions and requires no drilling. Get it mounted quickly and ready to use. (Note: Cargo racks must be removed prior to installation.)（description_text）；Heavy-Duty Durability You Can Trust: Reinforced fiberglass panels deliver long-lasting strength and impressive load-bearing capacity. A robust locking system keeps the cover firmly closed while driving, giving you confidence on every trip.（description_text）
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Will this cover work with auto tailgate（2026-05-10）
     答：This OEDRO 5.5FT soft tonneau cover works with the Toyota Tundra CrewMax equipped with a standard Power (automatic) Tailgate. Its rail-mounted design and secure clamps allow the tailgate to open and close normally without interference. Important: It is not compatible with Multi-Function Tailgates, as their folding mechanisms may be blocked by the cover. On trucks with Multi-Function Tailgates, the cover may not fit properly or could obstruct tailgate operation.
   - 问：Do I have to drill any holes in my truck? Does this cover need tubes for channeling water? Will this keep water out of my truck bed? How many lbs can the tonneau cover hold on top? Can a grown man stand or sit on top of the cover without damaging it?（2026-04-20）
@@ -4740,7 +4767,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝5 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Lock type＝Tailgate；Material＝Fiber Reinforced Plastic (FRP Fiberglass）)& Aluminum Frame；Placement on vehicle＝Upper；Tonneau cover style＝Hard Tri-fold；Warranty＝1 Year
 - 包装清单：Hard Tri -Fold Tonneau Cover ×1；User Manual ×1
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Will this fit 2025 Ranger（2026-04-19）
     答：Sorry, it doesn\'t fit to.
   - 问：Can this cover be driven with the cover back 1/3 or 2/3? Thank you（2025-08-10）
@@ -4762,7 +4789,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝5 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Lock type＝Tailgate；Material＝Fiber Reinforced Plastic (FRP Fiberglass）)& Aluminum Frame；Placement on vehicle＝Upper；Tonneau cover style＝Hard Tri-fold；Warranty＝1 Year
 - 包装清单：Hard Tri-fold Tonneau Cover ×1；User Manual ×1
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Is it compatible with any rack system?（2026-05-28）
     答：Works with the original Tacoma bed rails.Not generally compatible with added rack systems unless specifically tested.
   - 问：Does the cover fold all the way to the back windows so the bed can be open completely?（2026-05-26）
@@ -4786,7 +4813,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝5 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Lock type＝Tailgate；Material＝Fiber Reinforced Plastic (FRP Fiberglass）)& Aluminum Frame；Placement on vehicle＝Upper；Tonneau cover style＝Hard Tri-fold；Warranty＝1 Year
 - 包装清单：Hard Tri Fold Tonneau Cover ×1；User Manual Installation ×1
 - 商品页质保：1 Year
-- 官网问答（8 条，抓取 2026-11-27）：
+- 官网问答（8 条，抓取 2026-12-11）：
   - 问：Does the panel close to the back window flip up?（2026-07-02）
     答：No, the cover is designed for one-direction folding only. It folds sequentially from the tailgate toward the cab (rear window side). The panel near the cab does not open independently and will not flip upward on its own. This design ensures stability and secure locking during use while allowing easy access when folding the cover section by section from the rear.
   - 问：How much does the cover weigh?（2026-06-25）
@@ -4821,7 +4848,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Hard Quad Tonneau Cover ×1；Installation User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fxzyezedcp/SKU7678_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（13 条，抓取 2026-11-27）：
+- 官网问答（13 条，抓取 2026-12-11）：
   - 问：Does it fit 2027 ram 5 foot 7 inch bed?（2026-11-24）
     答：Yes, it fits to.
   - 问：Can I add an elevated truck rack after installing this cover on a 2025 ram 15000?（2026-04-19）
@@ -4857,7 +4884,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Hard Quad Fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xusndlpfyk/SKU7709_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Can u run it open down the road.i have a goose neck camper（2026-08-18）
     答：Yes, the cover can be folded open for hauling larger items, but we do not recommend driving at highway speeds with the cover left partially folded/open. The cover should be properly secured with the included straps when folded, and for towing a gooseneck camper, please make sure the folded cover does not interfere with the trailer or hitch. For the safest setup, we recommend completely removing the cover when you need maximum bed access or when towing your gooseneck camper.
   - 问：Will it install with a bed liner?（2026-04-13）
@@ -4890,7 +4917,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Hard Quad Fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/zvwhuxmrtd/SKU7761_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（8 条，抓取 2026-11-27）：
+- 官网问答（8 条，抓取 2026-12-11）：
   - 问：Can it hold up a person?（2026-09-16）
     答：Yes, it can support up to 400 lbs of evenly distributed weight.
   - 问：When folded up, does this cover rest against the back glass or is it always 1 fold covering the front bed?（2026-08-26）
@@ -4921,7 +4948,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：A Quad Fold Hard Truck tonneau cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lzbdcuhwte/SKU7771_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Does this bed cover come with the LED lighting?（2026-05-03）
     答：with LED Lighting, except low-profile tonneau cover.
   - 问：Will it fit a 2008 ford 150 4dopr short bed.（2026-04-10）
@@ -4944,7 +4971,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Hard Quad-fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/tnxqktzvoz/SKU7809_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：I have a toolbox on my truck. Can this cover be modified to fit my truck.（2026-06-05）
     答：This OEDRO Quad-Fold Hard Tonneau Cover is designed to fit the truck bed as originally configured and is not designed to be used with a toolbox that occupies bed rail space near the cab. We do not recommend modifying the cover, rails, or clamps, as doing so may affect fitment, performance, and warranty coverage. If your toolbox is mounted below the bed rails and does not interfere with the cover\'s mounting area, compatibility may be possible. We recommend sending photos of your toolbox setup for fitment verification before purchasing.
   - 问：I sent the wrong email for my quest about the last panel can it fold to the back window for full bed usage（2026-05-01）
@@ -4974,7 +5001,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Hard Quad Fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/weuvtsihwg/SKU7810_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：What is the final fold up size? Depth and Height?（2026-07-31）
     答：Please refer to the package size: 69.88 x 22.83 x 6.29Inches; Package Weight: 54.45Lbs
   - 问：Will this fit a 2026 GMC SIERRA EV?（2026-04-26）
@@ -5006,7 +5033,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Quad Fold Hard Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ytutdbrnfp/SKU7811_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Does this product come with an installation video? I would be interested in buying it if you had the installation video. Thx（2026-03-04）
     答：Please refer to the video and instructions in the linked link to complete the installation. It\'s not difficult, and hopefully it won\'t affect your liking for it.
 
@@ -5031,7 +5058,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Quad Fold Hard Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/rxlymdcwan/SKU7814_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Will this work for a 2026 2500 Silverado with a multi tailgate?（2026-09-01）
     答：Not compatible with a multi tailgate
   - 问：Does this one lock with a key for security or is there another that you offer for a 2026 chevy 2500 hd that offers a locking mechanism so people cant steal out of the back of your truck?（2026-08-25）
@@ -5055,7 +5082,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝6.5 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Material＝Fiberglass Reinforced Polymer；Placement on vehicle＝Upper；Tonneau cover style＝Hard Tri-fold；Warranty＝1 Year
 - 包装清单：Hard Tri Fold Tonneau Cover ×1；User Manual ×1
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Does it come with rails and all attachments hardware（2026-07-27）
     答：No, it only includes the truck bed cover and the necessary clamps for installation. Rails and other mounting hardware are not included.
   - 问：How much weight can this cover support on top of it when fully closed?（2026-04-09）
@@ -5100,7 +5127,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝6.6 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Lock type＝Tailgate；Material＝Fiber Reinforced Plastic (FRP Fiberglass）)& Aluminum Frame；Tonneau cover style＝Hard Tri-fold；Warranty＝1 Year
 - 包装清单：Hard Tonneau Cover ×1；User Manual ×1
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：What is the weight capacity?（2026-10-25）
     答：No more than 400lbs
   - 问：How difficult is it to remove the cover when the full bed is needed for hauling?（2026-05-14）
@@ -5148,7 +5175,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝6 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Lock type＝Tailgate；Material＝PP Honeycomb Aluminum；Placement on vehicle＝Upper；Tonneau cover style＝Hard Tri-fold；Warranty＝1 Year
 - 包装清单：Hard Tri-fold Tonneau Cover ×1；User Manual ×1
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Will this work with the utility track?（2026-08-26）
     答：The factory Utility Track can stay on the truck. However, any cargo racks or bed rail accessories installed on the track may need to be removed before installing the tonneau cover to avoid interference.
   - 问：how do you know if you have a mexico model nissan frontier?（2026-02-11）
@@ -5170,7 +5197,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝5.5 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Lock type＝Tailgate；Material＝Fiber Reinforced Plastic (FRP Fiberglass）)& Aluminum Frame；Tonneau cover style＝Hard Tri-fold；Warranty＝1 Year
 - 包装清单：Hard Tri Fold Tonneau Cover ×1；User Manual ×1
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：If I want full access to the bed, can I open it all the way, and if so, is it secured in the upright position? Are there drain tubes, (if necessary)（2026-07-21）
     答：Thank you for your questions. This hard tri-fold tonneau cover can be folded up to provide more access to the truck bed. However, it is designed as a tri-fold cover, so it can be folded toward the cab and secured in the folded position using the included front strap. It is not designed to stand fully upright vertically like a roll-up cover, so the bed cannot be completely opened with the cover removed from the truck. Regarding drainage, the cover is designed with a weather-resistant sealing system. Drain tubes are not included with this model. Proper installation of the rails and seals helps direct water away from the bed, and the cover provides protection against rain, snow, and debris under normal conditions. Thank you!
   - 问：Is it compatible with roll bars or sport bar?（2026-05-30）
@@ -5222,7 +5249,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6749.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；5.7FT Truck Bed Tonneau Cover FRP Hard Tri-Fold 3-fold Fit for 2009-2026 Dodge Ram 1500 (Classic & New Body) Bed w/o Ram Box（identity.product_name）；Protect your cargo with a heavy-duty FRP hard tri-fold tonneau cover. Built for durability, easy no-drill installation, and everyday weather protection, its folding design provides convenient bed access.（description_text）；Heavy-Duty FRP Construction: Built with reinforced fiberglass (FRP) panels, this hard tri-fold tonneau cover delivers durable strength and reliable load-bearing performance for everyday truck bed use.（description_text）；Quick No-Drill Installation: Designed for a hassle-free setup, the FRP truck bed cover installs with included hardware and clear instructions—no drilling required. Note: Cargo racks must be removed before installation.（description_text）
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：5ft 7 in. Does cover open “all the way. “?（2026-05-04）
     答：No, this is a tri-fold cover and cannot be folded upright against the cab. It also does not open completely flat for full bed access.
   - 问：Do I have to remove it before I go through the car wash?（2025-07-18）
@@ -5257,7 +5284,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6750.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；6.4FT Truck Bed Tonneau Cover FRP Hard Folding For 2002-2026 Dodge Ram 1500 (Classic & New), for 2003-2026 Dodge Ram 2500 3500 Bed w/o Rambox（identity.product_name）；Protect your cargo with a heavy-duty FRP hard tri-fold tonneau cover. Built for durability, easy no-drill installation, and everyday weather protection, its folding design provides convenient bed access.（description_text）；Heavy-Duty FRP Construction: Built with reinforced fiberglass (FRP) panels, this hard tri-fold tonneau cover delivers durable strength and reliable load-bearing performance for everyday truck bed use.（description_text）；Quick No-Drill Installation: Designed for a hassle-free setup, the FRP truck bed cover installs with included hardware and clear instructions—no drilling required. Note: Cargo racks must be removed before installation.（description_text）
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：What is the difference between this cover, the SKU6750, and the SKU 5877?（2026-04-15）
     答：They are the same type of tonneau cover with the same function and structure. The main differences are only in appearance details and minor manufacturing process variations between production batches, which may also result in slight cost differences. You can choose based on your personal preference.
   - 问：Do you have this in stock for a 2024 Ram 2500 6.4 bed on a longhorn limited（2024-10-21）
@@ -5302,7 +5329,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6753.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：What is the difference between SKU OEEPTC-3020 and SKU OEEPTC-4004（2024-08-12）
     答：Different package and factory manufactured technoly, but the appearance and compatibility are same.
   - 问：Does this secure to the existing bed rail system or does this have a separate rail that gets installed and the cover secures to that ?（2024-08-12）
@@ -5310,7 +5337,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - 问：Are the interior and exterior panels made of aluminum or FRP? The photos indicate FRP while the narrative suggests they are aluminum. Which is it?（2024-09-26）
     答：Main Material FRP, aluminum frame.
   - 问：Just received my Oedro cover for my 2024 Toyota Tacoma Off Road, and had a quick question. I noticed after the install how tapered my bed is, and how perfectly square the cover is. Is this normal for these covers? Thanks（2024-10-11）
-    答：Maybe the installed location part has error operation, please check again and refer to our intallation manual : \[链接\] Tri-fold Tonneau Cover.pdf
+    答：Maybe the installed location part has error operation, please check again and refer to our intallation manual : <a href="https://oedro.com/media/finderex/Hard">https://oedro.com/media/finderex/Hard</a> Tri-fold Tonneau Cover.pdf
 
 #### OEEPTC-4005｜5.8FT Truck Bed Tonneau Cover FRP Hard Tri-fold for 2019-2026 Chevy Silverado/GMC Sierra 1500 New Body Style w/o Multi-Flex Tailgate
 
@@ -5334,7 +5361,11 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6754.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；5.8FT Truck Bed Tonneau Cover FRP Hard Tri-fold for 2019-2026 Chevy Silverado/GMC Sierra 1500 New Body Style w/o Multi-Flex Tailgate（identity.product_name）
-- 官网问答（15 条，抓取 2026-11-27）：
+- 官网问答（17 条，抓取 2026-12-11）：
+  - 问：Is it compatible with GMC Sierra SLT this item 5.8FT Truck Bed Tonneau Cover FRP Hard Tri-fold for 2019-2026 Chevy Silverado/GMC Sierra 1500 New Body Style w/o Multi-Flex Tailgate（2026-12-05）
+    答：Yes! This tonneau cover is compatible with the GMC Sierra 1500 SLT, provided your truck has the 5.8FT (5\'8\") standard bed, New Body Style, and does not have the Multi-Flex tailgate or CarbonPro bed. Cab configuration does not affect fitment.
+  - 问：Why does the cover not fit the Chevy carbon pro bed?（2026-11-29）
+    答：Thank you for your question! The GMC CarbonPro bed features a factory-integrated carbon-fiber composite construction with a different inner-wall profile and mounting configuration compared to the standard steel bed. Although both beds may have the same advertised 5.8FT length, their bed rail structures and mounting surfaces are different. Our OEDRO FRP hard tri-fold tonneau cover is specifically designed for the standard bed configuration. Its side rails, mounting clamps, and sealing system are engineered around the standard bed\'s dimensions and contours. Therefore, it is not compatible with the factory CarbonPro bed, as proper installation and secure fastening cannot be guaranteed. We recommend choosing a tonneau cover specifically designed for the CarbonPro bed. We appreciate your understanding!
   - 问：Why does the 5’8” quad or trifold hard tonneau fit the truck bed for a Sierra 1500 but not the multiflex tailgate. Is it because of the assist handle? Can there be adjustments by the consumer that will allow it to fit? I’d really like to order your product but am curious as to why it would not fit.（2026-06-04）
     答：Thank you for your question! The issue is not simply the assist handle itself. Trucks equipped with the MultiPro/Multi-Flex tailgate have a different tailgate design and geometry compared to the standard tailgate. While the bed dimensions are generally the same, the tailgate\'s top cap, hinge area, clearances, and the way the tailgate operates can differ. Our hard tri-fold and quad-fold covers are engineered with very specific clearances around the tailgate and locking points. On MultiPro/Multi-Flex-equipped trucks, these differences may interfere with proper sealing, panel alignment, latching, or full tailgate operation. Because of these design differences, we have not validated fitment on MultiPro/Multi-Flex tailgates and therefore cannot guarantee proper performance or weather sealing. Some customers may attempt adjustments during installation, but we do not recommend modifying the cover or relying on custom adjustments to achieve fitment. Even if the cover can be physically mounted, issues such as improper sealing, restricted tailgate function, increased wear, or latch misalignment may occur over time. For that reason, we only recommend installation on vehicles specifically listed as compatible.
   - 问：Which Odero tonneau cover can be used on a GMC Sierra 1500 SLE with the multi flex tailgate❓（2026-04-13）
@@ -5343,10 +5374,6 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
     答：Yes—if your truck is a 2025 Silverado 1500 with the standard short bed (5’8”), this cover is designed to fit that exact bed size. This model is specifically made for 5.8 ft beds on 2019–2026 Silverado/Sierra 1500 trucks. However, with a Duraliner (or any drop-in bed liner), fitment can vary slightly. In most cases, it will still work, but you may need to make minor adjustments—such as trimming around the clamps—depending on how the liner sits on the bed rails. Spray-in liners typically have no issues, while drop-in liners may require slight modification.
   - 问：Will this fit my truck with 2 pieces tail gate?（2026-03-09）
     答：No — it will NOT fit if your truck has the 2-piece tailgate (Multi-Flex / MultiPro tailgate).
-  - 问：Will this cover prevent break in? Is there an easy latch to open tri fold?（2026-03-04）
-    答：When the tailgate is closed and locked, the cover helps prevent casual theft because the clamps cannot be accessed. However, the cover itself does not have a built-in lock. The tri-fold design also allows for quick and easy opening from inside the truck bed.
-  - 问：Why does this not fit the multi function tail gate? What’s the difference when tail gate is up? Seems the same to me（2026-01-25）
-    答：This cover is made for trucks with a standard single-piece tailgate. The Multi-Flex/MultiPro tailgate has extra moving panels and a different rear edge shape, so the tonneau cover’s seals and clamps won’t sit or lock correctly with it. That’s why it’s not compatible.
 
 #### OEEPTC-4007｜5.5FT Truck Bed FRP Hard Tri-fold Tonneau Cover for 2015-2026 Ford F-150 F150 5.5 feet Bed Cover
 
@@ -5368,7 +5395,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6756.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；5.5FT Truck Bed FRP Hard Tri-fold Tonneau Cover for 2015-2026 Ford F-150 F150 5.5 feet Bed Cover（identity.product_name）；Superior Cargo Protection: Built with high-strength fiberglass (FRP) panels, this hard tri-fold tonneau cover offers exceptional protection against rain, snow, and road debris. It also resists impact and sharp objects, keeping your cargo safe and secure in all conditions.（description_text）；Quick, No-Drill Installation: Designed for hassle-free setup, this FRP hard tri-fold tonneau cover installs easily with clear instructions and requires no drilling. Get it mounted quickly and ready to use. (Note: Cargo racks must be removed prior to installation.)（description_text）；Heavy-Duty Durability You Can Trust: Reinforced fiberglass panels deliver long-lasting strength and impressive load-bearing capacity. A robust locking system keeps the cover firmly closed while driving, giving you confidence on every trip.（description_text）
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：i have a ford 150 and when i measured the bed with the tail gate down it measured 66 inches will this cover fit（2026-08-19）
     答：If your F-150 has the standard 5.5-ft bed, this cover is compatible. A measurement of around 66 inches with the tailgate down can still correspond to the 5.5-ft bed, depending on how the bed was measured. Please confirm that your truck has a 5.5-ft bed before ordering.
   - 问：Does this cover lock when the tailgate is locked ?（2025-07-30）
@@ -5398,7 +5425,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6757.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；Protect your cargo with a heavy-duty FRP hard tri-fold tonneau cover. Built for durability, easy no-drill installation, and everyday weather protection, its folding design provides convenient bed access.（description_text）；Superior Cargo Protection: Built with high-strength fiberglass (FRP) panels, this hard tri-fold tonneau cover offers exceptional protection against rain, snow, and road debris. It also resists impact and sharp objects, keeping your cargo safe and secure in all conditions.（description_text）；Quick, No-Drill Installation: Designed for hassle-free setup, this FRP hard tri-fold tonneau cover installs easily with clear instructions and requires no drilling. Get it mounted quickly and ready to use. (Note: Cargo racks must be removed prior to installation.)（description_text）；Heavy-Duty Durability You Can Trust: Reinforced fiberglass panels deliver long-lasting strength and impressive load-bearing capacity. A robust locking system keeps the cover firmly closed while driving, giving you confidence on every trip.（description_text）
-- 官网问答（7 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
   - 问：Does it lock to prevent theft?（2026-04-28）
     答：it is lockable via the tailgate. Once the tailgate is closed and locked, the cover cannot be opened from outside.
   - 问：I have a ford factory sprayed bedliner. Will this still fit? thanks（2026-04-11）
@@ -5434,7 +5461,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6758.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；Protect your cargo with a heavy-duty FRP hard tri-fold tonneau cover. Built for durability, easy no-drill installation, and everyday weather protection, its folding design provides convenient bed access.（description_text）；Superior Cargo Protection: Built with high-strength fiberglass (FRP) panels, this hard tri-fold tonneau cover offers exceptional protection against rain, snow, and road debris. It also resists impact and sharp objects, keeping your cargo safe and secure in all conditions.（description_text）；Quick, No-Drill Installation: Designed for hassle-free setup, this FRP hard tri-fold tonneau cover installs easily with clear instructions and requires no drilling. Get it mounted quickly and ready to use. (Note: Cargo racks must be removed prior to installation.)（description_text）；Heavy-Duty Durability You Can Trust: Reinforced fiberglass panels deliver long-lasting strength and impressive load-bearing capacity. A robust locking system keeps the cover firmly closed while driving, giving you confidence on every trip.（description_text）
-- 官网问答（8 条，抓取 2026-11-27）：
+- 官网问答（8 条，抓取 2026-12-11）：
   - 问：I have a 2027 Nissan frontier sv with unit rack system. Will it fit（2026-11-22）
     答：Unfortunately, this tonneau cover is not compatible with the factory Utili-track system. Although it is designed for 2005–2027 Nissan Frontier models with a 5-foot bed, it does not support trucks equipped with the Utili-track system. We apologize for any inconvenience and recommend choosing a tonneau cover specifically designed to accommodate the factory Utili-track rails.
   - 问：Will this fit a 2027 frontier 5ft bed?（2026-11-17）
@@ -5469,7 +5496,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6759.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；5FT FRP Hard Tri-fold Tonneau Cover 3-Fold Truck Bed Covers Fit for 2015-2026 Chevy Colorado/ 2015-2026 GMC Canyon with 5 Feet Bed（identity.product_name）；Superior Cargo Protection: Built with high-strength fiberglass (FRP) panels, this hard tri-fold tonneau cover offers exceptional protection against rain, snow, and road debris. It also resists impact and sharp objects, keeping your cargo safe and secure in all conditions.（description_text）；Quick, No-Drill Installation: Designed for hassle-free setup, this FRP hard tri-fold tonneau cover installs easily with clear instructions and requires no drilling. Get it mounted quickly and ready to use. (Note: Cargo racks must be removed prior to installation.)（description_text）；Heavy-Duty Durability You Can Trust: Reinforced fiberglass panels deliver long-lasting strength and impressive load-bearing capacity. A robust locking system keeps the cover firmly closed while driving, giving you confidence on every trip.（description_text）
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Does all three panels fold up so it stands up against window. So you have access to the entire truck bed?（2025-06-10）
     答：The two part fold up on the third fold cover
 
@@ -5493,7 +5520,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU6760.pdf>)
 - 商品页质保：1 Year
 - 官网写法不一致（material）：Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（specifications.Material）；5FT FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Fit for 2020-2027 Jeep Gladiator, Fleetside 5 Feet Bed（identity.product_name）；Superior Cargo Protection: Built with high-strength fiberglass (FRP) panels, this hard tri-fold tonneau cover offers exceptional protection against rain, snow, and road debris. It also resists impact and sharp objects, keeping your cargo safe and secure in all conditions.（description_text）；Quick, No-Drill Installation: Designed for hassle-free setup, this FRP hard tri-fold tonneau cover installs easily with clear instructions and requires no drilling. Get it mounted quickly and ready to use. (Note: Cargo racks must be removed prior to installation.)（description_text）；Heavy-Duty Durability You Can Trust: Reinforced fiberglass panels deliver long-lasting strength and impressive load-bearing capacity. A robust locking system keeps the cover firmly closed while driving, giving you confidence on every trip.（description_text）
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：I have a 2023 Jeep Gladiator. Will I need a track to install the 5FT FRP Hard Tri Fold Tonneau Cover? My Jeep does not have a Track to hold it in place? Does it just connect to the bed of the truck?（2025-07-08）
     答：This tonneau cover does not need the track rail.
   - 问：Where do I buy replacement clamps that aren\'t as long as the originals? I have a set up that keeps the original clamps from locking all the way.（2025-07-04）
@@ -5519,7 +5546,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-Profile Hard Quad-Fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/pesuaqpjuj/SKU8369_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：What protective spray or treatment should I use on a quad‑fold cover to prevent the rubber hinge areas from cracking and help maintain the elasticity of the rubber seals?（2026-06-02）
     答：For our Low-Profile Hard Quad-Fold Tonneau Cover, the rubber hinge areas and seals can be protected and kept elastic using a silicone-based rubber conditioner or protectant. Here’s a practical and budget-friendly method: Choose a product: Affordable options include 303 Aerospace Protectant, Permatex Silicone Spray, or even generic silicone sprays labeled for automotive rubber/vinyl. Avoid petroleum-based products—they can degrade rubber over time. Application: Clean the hinges and seals with a damp cloth to remove dust or debris. Spray or apply a thin layer of silicone protectant evenly over the rubber hinge areas and seals. Wipe off any excess with a microfiber cloth to prevent buildup. Maintenance frequency: Every 2–3 months for outdoor vehicles, or more often if exposed to extreme sun/heat. This keeps the rubber flexible, prevents cracking, and ensures smooth folding operation. Tip from auto maintenance pros: Do not spray directly onto painted surfaces—mask them if necessary. For hinges, a light application is enough; over-lubricating can attract dirt. ✅ This method is effective, inexpensive, and commonly used in professional shops to prolong rubber life on tonneau covers, weather seals, and soft components.
   - 问：Does it give me Full access to the Bed（2026-04-05）
@@ -5544,7 +5571,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-Profile Hard Quad-Fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/zuyjnmkwpj/SKU9125_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（5 条，抓取 2026-12-11）：
   - 问：I’m seeing that some Ram trucks being 1500’s and 2500’s with the 6.4 bed have different widths. How can I be sure that this will fit my 2024 Ram 2500 with the 6.4 bed?（2026-08-29）
     答：Yes, this cover will fit your 2024 Ram 2500 with the 6.4-ft bed, as long as your truck does not have RamBox. This cover is specifically designed for the 2010–2026 Ram 2500/3500 with the 6.4-ft bed, so it is not a universal cover based only on bed length. The mounting system is designed for the specific bed dimensions of these models. If your truck is a standard 6.4-ft bed without RamBox, you can be confident this is the correct fit.
   - 问：do all the Oedro hard covers have interior LED lights?（2026-03-23）
@@ -5574,7 +5601,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-Profile Hard Quad-Fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ixwgzopern/SKU9128_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（6 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
   - 问：Is this sturdy enough to stand or sit on?（2026-06-30）
     答：No more than 400lbs will be ok.
   - 问：My 2026 Ram has the multifunction tailgate. Will this be an issue?（2026-05-21）
@@ -5606,7 +5633,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-Profile Hard Quad-Fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/cfdpdrbzlr/SKU9129_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Can you stand on top of the bed cover. How much weight will this cover hold on top of it（2026-04-10）
     答：about 450lbs
 
@@ -5627,7 +5654,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-Profile Hard Quad-Fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/rpiwsdwyjh/SKU8366_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
+  - 问：What is the weight of the bed cover is it about the same as the rest of the market or lighter due to the fiberglass?（2026-12-05）
+    答：about 63.38lbs, PP Honeycomb Aluminum Material.
   - 问：For SKU 8366 on a 2024 F-150 with a 5.5-foot bed, does the cover fold completely upright against the cab, or do the panels remain stacked horizontally? Can you provide a photo of it fully opened? If it fully opens, does it lick against the window? I want to fit my dirt bikes in the back. Thanks!（2026-11-10）
     答：The cover folds with the panels stacked horizontally and does not fold completely upright against the cab. Please note that the panel closest to the cab (rear window) is fixed and cannot be opened. Therefore, it will not lock against the rear window, and the bed will not be fully unobstructed when the cover is opened.
   - 问：What is the dimensions of each of the flip panels（2026-09-09）
@@ -5659,7 +5688,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：5.8FT Low Profile Hard Quad-Fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dojujuqcsk/SKU8368_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（14 条，抓取 2026-11-27）：
+- 官网问答（14 条，抓取 2026-12-11）：
   - 问：What if I have a multi fold tailgate Will this fit ?（2026-11-18）
     答：Not fit to multi fold tailgate.
   - 问：I have a Chevy Silverado 1500 Z71 LT 5.8ft bed. Will this fit me vehicle?（2026-10-26）
@@ -5692,7 +5721,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-Profile Hard Quad-Fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qethvuzvvu/SKU9142_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（8 条，抓取 2026-11-27）：
+- 官网问答（8 条，抓取 2026-12-11）：
   - 问：Will this work with the trifold tail gate, my truck is the ZR2, 2500 HD and it is a trifold gate.（2026-08-03）
     答：Sorry, this tonneau cover is not compatible with the Multi-Flex (trifold) tailgate on your Silverado 2500HD ZR2. This model is designed for trucks without the Multi-Flex Tailgate. We recommend checking our compatible options specifically made for Multi-Flex tailgate models. Thank you for your understanding.
   - 问：How high above the bed rails does it st when folded up?（2026-07-17）
@@ -5724,7 +5753,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-profile Hard Quad-fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/revjvqaaov/SKU9144_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Is this compatible with a spray on bedliner? Can you drive with this cover fully opened?（2026-06-18）
     答：Yes, it is compatible with spray-on bedliners with no installation issues. However, this quad-fold cover cannot be driven in a fully upright or vertical position. It is designed to be folded and secured in a flat, stacked position toward the cab while driving, but it should not be stood up or tied vertically.
   - 问：Will this cover fit my Chevy Colorado zr2 it has a roll bar on back（2026-04-20）
@@ -5752,7 +5781,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-Profile Hard Quad-Fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/tgmgvxoceq/SKU8367_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I have a 2022 TRD SPORT TOYOTA TACOMA 5 FOOT BED. WILL THIS WORK FOR ME. IT\'S ASKING QUESTIONS THAT I DON\'T KNOW ABOUT. EXAMPLE EXDITION BASIC NOT SURE WHAT YOU ARE ASKING（2026-05-08）
     答：Yes! This OEDRO Low-Profile Hard Quad-Fold Tonneau Cover fits your 2022 Toyota Tacoma TRD Sport with a 5-foot bed. The product page asks for trim details like “Edition” or “Basic” to ensure compatibility with special versions such as Trail or TRD Off-Road, but for your TRD Sport you don’t need to worry about these options. Simply select the 5FT bed, and it will fit perfectly. This cover provides secure, low-profile protection and is designed for easy one-handed operation, quick release, and proper drainage.
 
@@ -5798,7 +5827,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-profile Hard Tri-fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bnjtafbizt/SKU8980_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：How much does this items package weigh? Not the capacity weight.（2026-09-23）
     答：Package Size: 69.29 x 30.70 x 5.90INCHES Package Weight: 64.37lbs
   - 问：Is the tonneau cover considered locked and not able to be opened once the tailgate is closed, and locked? Trying to make sure bed contents are not accessible once inside and all closed up.（2026-07-12）
@@ -5868,6 +5897,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-profile Hard Tri-fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/eyvggowqma/SKU8798_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
+- 官网问答（1 条，抓取 2026-12-11）：
+  - 问：Does this fit the double cab tacoma?（2026-12-01）
+    答：This tonneau cover is compatible with the Toyota Tacoma Double Cab, provided your truck has a 5FT bed and the factory Tacoma Bed Rail system. Please note that it is not compatible with the Trail Edition. We recommend confirming your bed length and rail configuration before ordering.
 
 #### OEEPTC-6006｜OEDRO Low-Profile Hard Tri-Fold Tonneau Cover Compatible with Toyota Tacoma 2024-2026 (Excl. Trail Edition) 5ft Bed with Tacoma Bed Rail, One-Handed Quick Release, Drainage Design
 
@@ -5888,7 +5920,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-profile Hard Tri-fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xydeompgdf/SKU8802_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Can you add a roll bar to the low profile bed cover?（2026-06-11）
     答：cannot guarantee compatibility
 
@@ -5932,7 +5964,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-profile Hard Tri-fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/jocxgoyprj/SKU9039_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（8 条，抓取 2026-11-27）：
+- 官网问答（9 条，抓取 2026-12-11）：
+  - 问：When the cover is opened all the way towards the truck cabin, does the last part fold up vertical and stay upright?（2026-12-04）
+    答：No, the cover does not fold up vertically or stay upright. When fully opened toward the truck cab, the last panel rests flat just below the rear window and is secured to the truck with the included straps.
   - 问：Does it lock when my truck is locked ?（2026-10-27）
     答：Yes! When the tonneau cover is fully closed and your truck’s tailgate is locked, the cover helps secure your truck bed. The cover does not have a separate locking mechanism.
   - 问：I have a 2024 GMC SLT with a step on the tail gate, the bed measures 5’8 do you have a hard cover that will accommodate my truck at a reasonable price.（2026-09-28）
@@ -5943,8 +5977,6 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
     答：Does not compatible with multi flex tailgate
   - 问：Will it work with the 2024 crew cab woth push button tailgate（2026-05-26）
     答：Yes, this cover is compatible with the 2024 Chevy Silverado/GMC Sierra 1500 Crew Cab with the standard push-button tailgate and 5.8ft bed. Please note: it is NOT compatible with Multi-Flex/MultiPro tailgate models.
-  - 问：I have a 2019 GMC sierra 1500 SLT WITH FLEX PRO TAILGATE. Do you have a hard bed cover for it ?（2026-03-14）
-    答：Sorry, all of our tonneau cover doesn\'t compatible with Flex PRO Tailgate.
 
 #### OEEPTC-6009｜6.6 Feet Low-Profile Hard Tri-Fold Tonneau Cover Compatible with Chevy Silverado/GMC Sierra 1500 New Body Style 2019-2026 6.6ft Bed w/o Multi-Flex Tailgate, One-Handed Quick Release, Drainage Design
 
@@ -5966,7 +5998,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-profile Hard Tri-fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/kafdsxiplh/SKU8803_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Does it fit the 2026 GMC Denali with the new tailgate that opens up in 3 sections?（2026-06-08）
     答：No, this cover is not compatible with the GMC MultiPro tailgate (the 6-function tailgate that opens in multiple sections). This low-profile hard tri-fold tonneau cover is specifically designed for 2019–2026 Chevy Silverado/GMC Sierra 1500 6.6 ft beds without the Multi-Flex/MultiPro tailgate. For proper fitment and operation, we recommend selecting a cover specifically designed for trucks equipped with the MultiPro tailgate.
   - 问：I have a 2022 GMC 1500, I have 2 different ways on the tailgate, it\'s this product compatible?（2026-05-14）
@@ -5993,7 +6025,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-profile Hard Tri-fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/nqeuozcnde/SKU8819_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Does this cover securely lift all the way up to the rear window?（2026-09-24）
     答：No, this cover cannot be securely lifted all the way up to the rear window. When folded, the section closest to the cab lies flat on the truck bed and is secured to the bed with straps.
   - 问：I bought a different brand cover and it didn\'t fit on the tailgate section because my truck has both a rhino liner and rail caps from the factory. Will your\'s fit inside the bed rails like it\'s supposed to or money back?（2026-04-13）
@@ -6022,7 +6054,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-profile Hard Tri-fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/nvzqdgsfoz/SKU9067_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：How much movement when driving on the highway?（2026-05-06）
     答：This low-profile hard tri-fold cover is designed with reinforced FRP panels and a secure locking system to minimize movement at highway speeds. When installed correctly and all clamps are fully tightened, it stays stable during normal highway driving with very little vibration or flex. Many users choose hard folding covers specifically because they are much more rigid and secure than soft covers. Lightning 2022-2026, with 5.5ft Bed\"
 
@@ -6045,7 +6077,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-profile Hard Tri-fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ttwvaulzac/SKU9071_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Is the L-P Hard Tri-Fold compatible with the factory bed side rail cargo system?（2026-06-23）
     答：Compatible with OEM Ford Maverick cargo management rail system. In most cases, no interference occurs. However, slight adjustment of clamp positioning may be required depending on rail configuration.
   - 问：Can the last panel be folded up against the back window while driving for full bed length use?（2026-04-28）
@@ -6071,7 +6103,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-profile Hard Tri-fold Tonneau Cover ×1；User manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/uqwcispafh/SKU9072_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（7 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
   - 问：Does it fit with the utility rails factory installed（2026-09-06）
     答：Unfortunately, this tonneau cover is **not compatible with the factory-installed Utili-Track/utility rails** on the 2022–2026 Nissan Frontier. It is designed for models without the factory utility rail system. We apologize for any inconvenience.
   - 问：Is this tonneau compatible with the 2026 Nissan Frontier SV with Utili-track system?（2026-07-06）
@@ -6105,7 +6137,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-profile Hard Tri-fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/obkkukwihf/SKU9078_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：How hard is it to take off the cover if I’m looking to gain full bed access?（2026-11-04）
     答：The cover can be removed with ease by detaching the fixing clamps. Please note, however, that repeated removal and reinstallation is not recommended, as it may lead to gradual loosening of the clamp mechanism, potentially reducing both waterproofing effectiveness and mounting stability over time. We recommend removing the cover only when full bed access is required.
   - 问：It came with a thin roll of sticky black tape that was not shown in the installation instructions. Where does this go?（2026-06-23）
@@ -6132,7 +6164,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Low-profile Hard Tri-fold Tonneau Cover ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vuivweesxk/SKU9109_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
+  - 问：can this bed be used on Gladiator Sahara WithOut track system?（2026-12-03）
+    答：Yes! This tonneau cover is designed to mount directly to the truck bed and does not require a factory Cargo Management Utility Track System. It should fit your Jeep Gladiator Sahara with a 5-ft bed, even without the track system. Please note that any cargo racks must be removed before installation.
   - 问：Does this bed cover fold up against back of the cab for full bed access with holders to keep it in place?（2026-10-08）
     答：No. This bed cover does not fold completely up against the back of the cab. When fully folded, the last panel will remain near the rear window area, so it does not provide completely unobstructed access to the entire bed.
   - 问：Can this be add to a gladiator with a trail rail system?（2026-03-31）
@@ -6200,7 +6234,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xtmkrgfhsm/SKU7001_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do you have any soft roll up version for trucks with multi flex tailgate ?（2026-03-17）
     答：Sorry, we don\'t have any tonneau cover compatible with multi flex tailgate.
 
@@ -6223,7 +6257,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU7004.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Will this soft cover fit a new 2026 chevy colorado（2026-08-18）
     答：Crew Cab 5FT Bed will fit to.
 
@@ -6286,7 +6320,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU7007.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I have one of the Nissan drop in plastic bed liners. There are no holes on the top of my rails. How do I know for sure this will mount in my bed.（2026-10-15）
     答：This tonneau cover is designed for trucks with a spray-in bedliner. A drop-in plastic bedliner, like your Nissan liner, may interfere with the installation and prevent the cover from mounting properly. For the best fit, we recommend using a spray-in bedliner.
 
@@ -6337,7 +6371,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Bed size＝5 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Exterior finish＝Vinyl；Item weight＝24.25 pounds；Lock type＝Tailgate；Material＝Polyvinyl chloride (pvc); 6063 aluminum alloy bracket；Placement on vehicle＝Upper；Tonneau cover style＝Soft Roll up；Warranty＝1 Year
 - 包装清单：Truck tonneau cover ×1；Installation manual ×1
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：How does it hold up , with snow on it ?（2026-05-26）
     答：just so so, we recommend to hard tonneau cover.
 
@@ -6498,7 +6532,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Soft Roll Up Tonneau Cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU7242.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Will cover fit with factory tie down rails on inside of bed（2026-06-01）
     答：Yes, this cover is designed for the 2022-2026 Ford Maverick with the factory track rail system. It installs using clamp-on side rails and is compatible with the factory bed rail setup, including the interior tie-down rail system. No drilling or removal of the factory rails is required during installation.
   - 问：does this fit over the 2025 Maverick with track rail / utility track systems（2025-09-19）
@@ -6522,7 +6556,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝5.5 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Lock type＝Tailgate；Material＝6063 aluminum alloy bracket; Abs plastic；Placement on vehicle＝Upper；Tonneau cover style＝Soft Roll up；Warranty＝1 Year
 - 包装清单：Soft Roll Up Tonneau Cover ×1；Manual User ×1
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Does the installation require drilling or in any way modify trucks bed rail?（2026-02-24）
     答：No drilling Required, but doesn\'t fit to any trucks bed rail.
 
@@ -6567,7 +6601,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU7230.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Does it lock（2025-05-02）
     答：Not lock but clips
 
@@ -6591,7 +6625,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessories Kit ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU7229.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I have a 2021 Chevy Silverado 1500 6.5 bed with a multi-flex tailgate do you have a cover that would fit that（2026-06-20）
     答：Sorry, it doesn\' t fit to multi-flex tailgate.
 
@@ -6620,7 +6654,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mskajfynnu/SKU7227_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do I need to have a track system in the bed of my truck to install this?（2026-04-22）
     答：For this specific model, your truck does need to have the factory Utili-Track system in order to install the cover properly. The mounting clamps are designed to work with the track system, so it will not fit correctly on trucks without it. If your truck does not have the Utili-Track system, we recommend choosing a version designed for standard bed rails instead.
 
@@ -6644,7 +6678,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝5.6 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Lock type＝Tailgate；Material＝Polyvinyl Chloride (PVC); 6063 aluminum alloy bracket；Tonneau cover style＝Soft Tri-fold；Warranty＝1 Year
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU7197.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Does it work with multi function tailgate?（2026-08-13）
     答：Doesn\'t compatible with multi function tailgate.
   - 问：Hi, Can you tell me the shipping weight?（2026-07-22）
@@ -6672,7 +6706,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU7226.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Does it Lock?????（2026-04-05）
     答：It does NOT have a built-in lock.It relies on your tailgate lock for security. When the tailgate is closed and locked, the cover cannot be opened
 
@@ -6695,7 +6729,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU7225.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Also does the quad fold all the way up to the window（2026-07-27）
     答：Thank you for your question. This quad-fold tonneau cover cannot fold all the way up to the rear window. Due to the quad-fold panel design and the way the cover is secured to the bed rails, it is designed to fold in sections and rest in the folded position near the front of the truck bed, rather than standing vertically against the cab window. This design helps maintain the cover’s strength, stability, and weather protection while driving. If you need full bed access, the cover can be folded up, but it may need to be removed completely for maximum clearance. Thank you for your understanding!
   - 问：I have a Ford f150XLT with auto lock on the tailgate and a plastic drop in liner for the moment. Will it work with my truck（2026-07-27）
@@ -6742,7 +6776,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Installation manual ×1
 - 说明书：[Soft-Roll-up-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5567.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I had your cover on a 2022 nissan frontier with utilitrack system and worked great. I just got a 2024 frontier however it does not have the utilitrack system. how can i install it?（2024-10-11）
     答：No, it doesn't fit to the cab without the Utili-Track System.
 
@@ -6765,7 +6799,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5407.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：I want to replace a tri-fold cover for my Tacoma pickup. I don't know manufacturer but have a serial number 4049124. My existing cover measures Five (5) Feet, Six (6) inches from front of box to top of tailgate. Do you have a cover to fit my vehicle?（2024-03-18）
     答：You just need to confirm the cab type(Crew cab), door sizes=1:1
   - 问：Does the cover comes with the clamps to use with a bed that has the rail system, or clamps need to be brought separately? Thank you（2024-10-08）
@@ -6787,7 +6821,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Bed size＝5.8 ft；Brand＝OEDRO；Color＝Black；Condition＝New；Exterior finish＝Vinyl；Lock type＝Tailgate；Material＝Polyvinyl chloride (pvc); 6063 aluminum alloy bracket；Tonneau cover style＝Soft Tri-fold
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5409.pdf>)
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：How do you care for the truck bed cover? Armor All cleaner and protectant?（2026-04-17）
     答：Yes, you can clean it with mild soap and water, and use a vinyl protectant for UV protection. Armor All can be used occasionally on vinyl surfaces, but it is not recommended as a primary protectant since it may leave residue and attract dust over time.
   - 问：how much does this weigh（2025-07-08）
@@ -6810,7 +6844,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；User Manual ×1
 - 说明书：[Soft-Quad-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5421.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Will this truck bed cover work with an automatic tailgate?（2025-10-01）
     答：Not compatible with.
   - 问：my F150 is a 4x4 super crew.. will this cover fit（2025-07-26）
@@ -6864,11 +6898,11 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Quad-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5422.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Do you have a cover that works with the RAM box?（2025-06-25）
     答：Sorry, we do not have this type.
   - 问：Where can I get replacement clamps? I a, looking for both the security and regular clamps（2024-04-16）
-    答：Please contact our after-sales supports to solve this problem via emails: \[个人信息\]
+    答：Please contact our after-sales supports to solve this problem via emails: service@oedro.com
   - 问：When folded open, is it tied down for travel. How high is the folded area? How wide is the area of the fold?（2024-06-11）
     答：3 Parts can be folded.
   - 问：Will this fit 2024 Ram 2500 Longhorn Limited Mega cab? You options don't include the mega cab version.（2024-09-09）
@@ -6895,9 +6929,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Roll-up-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5490.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：It's lost the fact clamp to my bed cover.You guys sell spares（2024-06-18）
-    答：It is so regret to tell you that no accessories sells on separately. please provide the order number and via email address : \[个人信息\] to solve this problem with our after-sales supports. thanks
+    答：It is so regret to tell you that no accessories sells on separately. please provide the order number and via email address : service@oedro.com to solve this problem with our after-sales supports. thanks
 
 #### OETETC-1037｜OEDRO 6.9FT Soft Roll Up Truck Bed Tonneau Cover Compatible with 2020-2026 Chevy Silverado/GMC Sierra 2500 3500 HD, Fleetside 6.9 Feet Bed Without Multi flex Tailgate
 
@@ -6919,7 +6953,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Roll-up-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5492.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do you have covers with a lock to open with a key.（2026-04-27）
     答：This soft roll-up cover is made of hook-and-loop secured PVC vinyl and does not have a key lock; it is secured when the tailgate is closed and locked.
 
@@ -6945,7 +6979,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Roll-up-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5491.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Will this fit a 2019 Ram 3500 with dual rear wheels?（2026-06-02）
     答：Yes, this tonneau cover is compatible with a 2019 Ram 3500 Dually as long as your truck has the 2019 New Body Style and an 8-foot Fleetside bed. The dual rear wheels do not affect the tonneau cover installation since it mounts to the bed rails. If you\'re unsure about your bed length or body style, feel free to send us a photo or your VIN and we\'ll be happy to verify the fitment.
   - 问：Is this cover compatible with 1997 Ford f150 single cab 8ft bed. Let me know. Thank you in advance.（2024-08-12）
@@ -6967,7 +7001,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；User Manual ×1
 - 说明书：[Soft-Roll-up-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5494.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Will it work for a 2020 gladiator?（2026-04-09）
     答：If you are 5FT bed Size, it will fit to your 2020 Jeep Gladiator.
   - 问：I am having issues where the bed cover is too tight to be able to latch?（2025-03-17）
@@ -6992,7 +7026,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5493.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Will this fit 22 colorado wt?（2024-07-02）
     答：If your pickup is 5ft size cab, maybe you could consider the #sku=OEEPTC-3015
 
@@ -7018,7 +7052,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck Soft Tri-Fold tonneau cover ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5584.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Will this fit my 2019 Chevy Silverado（2026-03-08）
     答：Yes, please check your pickup bed size is 6.6FT w/o Multi-Flex Tailgate.
   - 问：I have a 2020 GMC Sierra 1500 with the tail gate. Which cover will fit??（2025-06-24）
@@ -7065,12 +7099,12 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5586.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
-  - 问：The product description says excl rails. Do I have to purchase rails separately and how much is it（June 30, 2）
+- 官网问答（3 条，抓取 2026-12-11）：
+  - 问：The product description says excl rails. Do I have to purchase rails separately and how much is it（2025-06-30）
     答：The trail means Tacoma Trail Edition model, The tonneau cover only fit the bed with Track Rail System, not need to purchase separately.
-  - 问：does this 6ft tri fold tonneau cover lock?（April 26, ）
+  - 问：does this 6ft tri fold tonneau cover lock?（2024-04-26）
     答：Yes, but the lock only a based funtion, no strong for prevent stief.
-  - 问：i need some more clamps for my tonneau cover（September ）
+  - 问：i need some more clamps for my tonneau cover（2024-09-02）
     答：Please contact our after-sales supporting to solve this problem, thanks for waiting.
 
 #### OETETC-1061｜6FT Tri-fold Truck Bed Tonneau Cover for 2015-2022 Chevy Colorado & 2015-2022 GMC Canyon
@@ -7089,7 +7123,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5568.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Does this fit the 6 foot 2 inch bed of a 2022 GMC Canyon?（2025-08-14）
     答：Yes, it fits to.
 
@@ -7132,7 +7166,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1；Accessory set ×1；Installation manual ×1
 - 说明书：[Soft-Tri-Fold-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5707.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Will this work with Ford\'s modular drop-in bed liner?（2026-06-02）
     答：This tonneau cover is designed to clamp directly to the truck bed rails. It is fully compatible with most spray-in bed liners. For Ford\'s modular drop-in bed liner, compatibility depends on whether the liner covers the bed rail clamping areas. Some drop-in liners may require minor trimming for proper installation. If you could provide a photo of your bed liner or confirm whether it covers the top of the bed rails, we\'d be happy to verify the fitment for you
   - 问：Will this cover fit a 2025 Ford Maverick crew cab truck（2025-08-31）
@@ -7159,7 +7193,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Truck tonneau cover ×1
 - 说明书：[Soft-Roll-up-tonneau-cover.pdf](<https://img.yitashop.com/product_pdf/SKU5709.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Will this fit my 2020 Tacoma sport? I have a hardcover which was factory installed which is cracked I would like to replace it with this one will it work?（2024-08-12）
     答：Please make sure that the truck bed size is 5ft, it will fits to your 2020 Tacoma sport pickup truck.
 
@@ -7259,7 +7293,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/spvmhfadgf/SKU5361_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Do these fit the vinyl floor factory option? (carpet delete option)（2024-03-25）
     答：No, all of our floor mat doesn't fit to vinyl type floor.
   - 问：I have the 2022 Ford F250 Tremor Package. It has the under seat box in rear. Will this rear mat fit? I can send a jpeg if needed. Thank you（2024-05-30）
@@ -7285,7 +7319,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Thermoplastic elastomer；Package dimension＝29.33"l x 22.63"w x 6.3"th
 - 包装清单：The front mats (driver & passenger side) ×1；One-piece rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/azvdhungaq/SKU5365_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
+  - 问：Will this product fit a 2019 honda insight touring（2026-12-05）
+    答：Sorry, these floor mats are not confirmed to fit the 2019 Honda Insight Touring. They are specifically designed for the 2016–2021 Honda Civic models, and the floor contours and mat mounting points may differ. We recommend choosing floor mats specifically designed for your Honda Insight.
   - 问：Do these floormats utilize the "locks in place" feature of the civic? Where they fit over the "peg" on the floor, but when you turn the locking mechanism 90 degrees, it stays in place?（2024-08-23）
     答：The driving Side has the locks peg
 
@@ -7461,7 +7497,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Thermoplastic elastomer；Package dimension＝30"l x 23"w x 7"th；Position＝Inside
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lmzassitwf/SKU5369_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Good Day, I am trying to purchase Floor Mats for 2015-2020 Tesla Model S, Unique Black TPE All-Weather Guard Full Set Liners but I don't see an option to purchase it. can you please help me purchase this item?（2024-06-26）
     答：You need to select the vehicle fitmet before placing the order.It is on pre-sale now, estimates in stock on 20/07/2024. you can directly to place this order and wait serval time once we handle the stock in arrival.
 
@@ -7484,7 +7520,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/sghtznbicu/SKU5397_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：My floor has a single hook for the floor mat on the driver side and the photo shows 2 holes. Do the mats come with new pins to click mat into or will the mats have 1 hole for the single hook（2024-06-17）
     答：Please check your vehicle fitment before placing the order. It as photo show only has two holes to hold into the floor.
 
@@ -7507,7 +7543,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；One-piece rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/rmkymgbaed/SKU5452_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Hello, I am looking for mats for my 2014 Corolla LE ECO, do these mats clip on to something or they just slide in and out?, Also are they slippery when wet? Thank you.（2024-02-28）
     答：The front floor mat has the bayonet to hold on its position.
 
@@ -7594,7 +7630,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/yfoecffmiu/SKU5550_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Whats the difference between the hybrid and non hybrid? Looking to buy some for my 2023 Hybrid Camry. Thank you!（2025-03-02）
     答：there is difference between with the driver\'s side and the rear row side
   - 问：Does this fit 2021 Camry le awd?（2024-10-08）
@@ -7639,7 +7675,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；One-piece rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ymjwdxwaaz/SKU5486_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：The pictures look like the floor mats secure with posts, our truck has the hook. Will these floor mats work?（2024-03-25）
     答：not fit to.
   - 问：Does this work on an XTR package ?（2024-06-11）
@@ -7667,7 +7703,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；One-piece rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qgguhwtbsg/SKU5481_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I want 1 piece front liner. Description listed x2? Looking for 1 full liner for front and back.（2024-06-26）
     答：Just a set of front & rear floor mat liners.
 
@@ -7692,7 +7728,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/gjzeihzzky/SKU5465_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do these fit the 2024 F-150 XL supercrew with bench front search, no underseat storage in back, and vinyl floor (no carpet)（2024-11-04）
     答：It fits to 2024 F-150 XL supercrew with bench front search, no underseat storage in back, no vinyl floor.
 
@@ -7714,7 +7750,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；One-piece rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ohajskejuy/SKU5477_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Are these available in any other color?（2024-04-07）
     答：Just black one.
   - 问：Do they come in gray（2024-09-02）
@@ -7785,7 +7821,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；One-piece rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/pabomxmcfb/SKU5472_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：What is the difference between the Mats looks to me like you have a couple of options I have a 2023 Dodge ram 1500 new body style. I need heavy protection, which is the best one for my truck.（2026-09-11）
     答：Hi, thanks for reaching out! For your **2023 Dodge Ram 1500 New Body Style**, our TPE All-Weather Floor Mats are a great choice if you’re looking for heavy-duty protection. They feature a raised perimeter and deep channels to help contain water, mud, snow, dirt, and sand while protecting your carpet. This set is compatible with the **2019–2024 Ram 1500 Crew Cab** and is **not compatible with models equipped with the rear under-seat storage box**. If your 2023 Ram 1500 is a Crew Cab with 1st bucket seat without the rear under-seat storage box, this would be the option we recommend for maximum all-weather protection.
 
@@ -7939,7 +7975,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[OEDROFloorMats.pdf](<https://img.yitashop.com/product_pdf/SKU5730.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：May I ask to double check that these mats will fit 2024 Hyundai Tucson PHEV Limited trim? Thank you, Joe（2024-02-15）
     答：Sorry, we have no idea about what the PHEV Limited is, if you can refer the VIN number is highly appreciated.
 
@@ -7960,7 +7996,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/eaegqokuvp/SKU5754_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Need floor mat for fort maverick hybrid（2024-05-06）
     答：no maverick hybrid floor mats.
 
@@ -7985,7 +8021,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/czepzsvtqi/SKU5804_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Do these mat have spikes or nib, what\'s texture like under mat. Thank you（2026-09-06）
     答：Thanks for your question! The front mats have built-in retention points/fasteners to help keep them securely in place, while the rear liner does not have those points. The underside features a textured, striped pattern rather than sharp spikes or aggressive nibs. It may feel slightly smoother than the top surface, but it grips the carpet well and stays closely fitted to the floor to help prevent shifting.
   - 问：Does these floor mats fit the frontier with defender audio system?（2026-07-14）
@@ -8030,7 +8066,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/cnyocawosj/SKU5755_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Are these good on vinyl floors or just.m carpet!（2026-09-15）
     答：Not compatible with vinyl floors type.
 
@@ -8077,6 +8113,11 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；The 3-row rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ionlihucxn/SKU5777_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
+- 官网问答（2 条，抓取 2026-12-11）：
+  - 问：Will these fit a 2022 Jeep Grand Wagoneer?（2025-05-11）
+    答：Yes, it fits to, but only 8 Passenger Model Seater Only.
+  - 问：Will these floor mats fit a 2024 jeep Wagoneer L?（2024-06-14）
+    答：No, it is another vehicle's fitment.
 
 #### OEIPFM-1213｜OEDRO Floor Mats for 2024-2013 Toyota 4Runner 7 Seat,All-Weather Protection | Custom Fit 4Runner TPE Floor Liners Includes 1st, 2nd & 3rd Row
 
@@ -8097,11 +8138,11 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ubyufdggwm/SKU5805_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Hi would you sell just the mat for the 3rd row, if so, how much?（2024-02-15）
     答：No, The 3 Row Mat don't Sell on separately.
   - 问：I don’t have 3rd row just need front and back for 2023 4 runner sr5（2024-02-18）
-    答：We recommend to purchase the 1st & 2rd Row Floor Mat: SKU#=EO1001W028 lINK: \[链接\]
+    答：We recommend to purchase the 1st & 2rd Row Floor Mat: SKU#=EO1001W028 lINK: <a href="https://www.oedro.com/oedro-floor-mats-compatible-for-2013-2023-toyota-4-runner-2014-2023-lexus-gx">https://www.oedro.com/oedro-floor-mats-compatible-for-2013-2023-toyota-4-runner-2014-2023-lexus-gx</a>
   - 问：Can I purchase 3rd row mat only?（2024-03-19）
     答：No 3rd Row Separately selling
   - 问：Is there any way I could purchase just the third row floor mat? Already purchased the 1st and 2nd row.（2024-04-07）
@@ -8147,7 +8188,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wtotdyyynb/SKU5819_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Will the rear mat fit with a front bench seat Laramie? 2024 Ram 2500（2026-05-14）
     答：Our Floor Mats for 2019–2024 Ram 2500/3500 Crew Cab are designed to fit both front bucket and bench seats. The rear mat fits properly with a front bench seat Laramie, providing full coverage for the second row.
   - 问：Do you have floor mats for a 2019 RAM CLASSIC crew cab? It is not the new body style.（2024-08-30）
@@ -8171,7 +8212,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Thermoplastic elastomer；Package dimension＝35"l x 7"w x 7"th；Position＝Inside
 - 包装清单：Truck cargo liner ×1；Installation manual ×1
 - 说明书：[OEDROCargoMats.pdf](<https://img.yitashop.com/product_pdf/SKU5793.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Dimensions please length x width?（2025-09-15）
     答：About (35.43 x 7.87 x 7.87) Inches
 
@@ -8215,7 +8256,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fxobrdqvbk/SKU5824_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：So to be clear, these floor mats DO NOT fit Wranglers with a subwoofer, correct?（2025-12-30）
     答：Yes, Not fit to subwoofer
   - 问：Is the cargo mat for the sub speakers or not?（2024-05-06）
@@ -8239,7 +8280,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Thermoplastic elastomer；Package dimension＝33"l x 23"w x 9"th；Position＝Inside
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lmgrklcjih/SKU5825_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Will these floor mats fit Honda civic hybrid sedan?（2025-03-08）
     答：Not fit to Hybrid Models
 
@@ -8283,7 +8324,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；The 3-row rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/hrduqhflpx/SKU5856_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
+  - 问：I would like to buy just the cargo mat（2026-12-01）
+    答：Sorry, the Cargo mat is not sold separately.
   - 问：can you just purchase the rear passenger seat matts only?...if so how much?...any shipping?（2024-04-23）
     答：No selling rear passager side separately.
 
@@ -8327,7 +8370,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mwrjwbcrvn/SKU5873_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：can i get this in a WITH center console format?（2024-03-01）
     答：No this type. Thanks for waiting.
 
@@ -8348,7 +8391,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vxfgkmnfjn/SKU5865_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（6 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
   - 问：What is the difference between a I Little bit The2024 Hyundai Tucson held and a sel（2025-10-10）
     答：The main difference between the 2024 Hyundai Tucson SEL and Limited is in features and trim level — for example, the Limited has more premium options like leather seats and advanced tech features. Our floor mats fit all non-hybrid 2022–2025 Tucson models, including both SEL and Limited, as long as your vehicle has the standard audio system.
   - 问：What is the difference in hybrid to nonhybird when it comes to the floor mats?（2025-08-06）
@@ -8381,7 +8424,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；The 3-row rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/hbzffleqhs/SKU6637_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Wondering if these would fit a 2023 Jeep Wagoneer eight seater L series II（2026-08-12）
     答：Sorry, these mats do not fit the 2023 Jeep Wagoneer L. They are only compatible with the standard Jeep Wagoneer models, not the extended-length Wagoneer L version.
   - 问：I am wondering if these would fit my 2024 jeep wagoneer L series 3?（2026-02-23）
@@ -8412,13 +8455,13 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5867.pdf>)
 - 商品页质保：2 Years
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Will this fit model with subwoofer?（2026-11-19）
     答：No fit to with subwoofer.
   - 问：Does this fit a 2026 gas ?（2025-08-04）
     答：Yes, it fits to.
   - 问：I have a 2025 Kia Sportage Hybrid, which mats will work? When I put in my year, make and model it will say it fits non hybrid Thanks（2025-05-07）
-    答：If your truck is hybrid, please refer to the hybrid model: \[链接\]
+    答：If your truck is hybrid, please refer to the hybrid model: <a href="https://www.oedro.com/products/floor-mats-cargo-trunk-liners-all-weather-for-2023-2025-kia-sportage-hybrid-not-fit-sportage-plug-in-hybrid-p-5856.html">https://www.oedro.com/products/floor-mats-cargo-trunk-liners-all-weather-for-2023-2025-kia-sportage-hybrid-not-fit-sportage-plug-in-hybrid-p-5856.html</a>
 
 #### OEIPFM-1257｜Floor Mats Liner Cargo Carpet All-Weather for 2018-2025 Chevrolet Traverse 7 Seats with 2nd Row Bucket Seats
 
@@ -8476,7 +8519,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Thermoplastic elastomer；Package dimension＝35.03"l x 33.46"w x 6.49"th；Position＝Inside
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wtxihxssmn/SKU7012_Installation_Guide_1.pdf>)
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Do you have liner for Chevrolet Silverado crew cab 2025 bench seat with storage box（2025-09-27）
     答：Yes, this SKU#: SKU6862
   - 问：Will these work on a 2025 Silverado 3500 with vinyl floor?（2025-03-04）
@@ -8561,7 +8604,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Thermoplastic elastomer；Position＝Inside；Warranty＝2 Years
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do these (OEIPFM-1279) fit the 2025 Honda Pilot EX-L?（2024-06-14）
     答：probably will fit to, we check some vehicles information, but we have no more data to check this compatibility. have a little don't fit risk.
 
@@ -8585,7 +8628,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；One-piece rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/iahguxirym/SKU6861_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Do you sell mats for rear that will fit with underseat storage box?（2026-11-15）
     答：Sorry, we don\'t have the floor mats compatible with the under storage boxes for this vehicles.
   - 问：2019 Ford F-150 XL SuperCrew with vinyl flooring it does not have under-seat storage in the back row. Will this work with vinyl flooring? Will it slide since the flooring does not have carpet?（2026-09-05）
@@ -8612,7 +8655,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Thermoplastic elastomer；Package dimension＝39.37"l x 31.49"w x 5.9"th；Position＝Inside
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/yikvlbedvn/SKU6862_Installation_Guide_1.pdf>)
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
+  - 问：Will it fit with your under seat storage box?（2026-11-26）
+    答：yes, this models fit to the under seat storage boxes.
   - 问：If I order your oedro under seat rear storage box and remove the factory one will these mats work?（2026-11-21）
     答：Yes! You do not need to remove your factory rear under-seat storage box. These OEDRO floor mats are specifically designed for Silverado and Sierra Crew Cab models equipped with a rear under-seat storage box. They are designed to accommodate the rear storage box configuration, so removing the factory storage box is not necessary. Please make sure your truck has the correct Crew Cab and front bucket seat configuration for proper fitment.
   - 问：Will these fit my 2026 GMC Sierra slt 1500 With bucket seats and carpet and under seat storage（2026-11-09）
@@ -8660,7 +8705,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wjzdepznmq/SKU6983_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：will this package fit a 2026 Ecoboost?（2026-02-24）
     答：It depend on your vehicle\'s Fitment trim, please check your truck is ranged with 2022-2026 Ford Maverick Hybrid Crew Cab
   - 问：Looking to purchase, and want to know if this includes the 1st and 2nd row along with the bed liner. Thanks（2025-08-05）
@@ -8686,7 +8731,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/gjxtmblyxf/SKU6986_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
+  - 问：Is this compatible with the Oedro 2 in 1 under seat storage（2026-12-01）
+    答：It compatible with the under seat storage.
   - 问：Does it include front and back, and are they rubberized（2026-10-17）
     答：Thermoplastic Elastomer (TPE)
   - 问：Can these be used on vinyl floors?（2025-09-01）
@@ -8749,7 +8796,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/eqhvclaktc/SKU6865_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do they have a order that smells bad（2026-08-24）
     答：Our floor mats are made of premium TPE material, which is odorless and low in VOCs. They have little to no noticeable smell, even when newly unpacked.
 
@@ -8792,7 +8839,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The 2nd-row liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/icjoowoslm/SKU6989_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：I have the premium plus CX 50 with something called a cargo line. Does that mean that the cargo space is different than the regular cargo space or are they all the same? Just would not want the cargo face mat to be cut wrong（2026-03-12）
     答：The mat will still fit the 2023–2025 Mazda CX-50, including the Premium Plus. However, if your vehicle already has a factory cargo liner or cargo accessory installed, there may be a small gap and it may not sit perfectly flush. For the best fit, it’s recommended to place the mat directly on the original cargo floor.
   - 问：Do it fit cx 50 hybrid（2025-04-29）
@@ -8837,7 +8884,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；The 3-row rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lueeegtivl/SKU7015_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Will this set fit a 2019 Rav 4 hybrid?（2026-04-30）
     答：Not to Hybrid
   - 问：Es compatible para rav4 hibrida 2026（2026-04-19）
@@ -8863,7 +8910,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The 2nd-row liner ×1；The 3-row rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ywlfrwvzcv/SKU6997_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Do they have holes at back of front mats to secure to floor（2026-09-02）
     答：Yes. The front-row mats have holes/openings at the rear area that align with the factory floor mat retention points, helping secure the mats in place and prevent them from shifting during driving.
   - 问：Does this fit an 8 seater Nissan pathfinder? If not do you offer an 8 seater（2026-02-23）
@@ -8891,7 +8938,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The 2nd-row liner ×2；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/zgbycmhdse/SKU6990_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：How do I protect the floor where the seat would be (like when it is folded down in the floor)? It appears to be an unprotected section. Is there an insert that can be purchased for that section?（2026-09-30）
     答：Thanks for your question. This floor liner set is designed to protect the main passenger footwell areas of your Chrysler Pacifica with 2nd row bucket seats. The area where the second-row seats fold into the floor (Stow ’n Go storage well) is a separate compartment and is not covered by this floor mat set. Currently, we do not offer a separate insert liner for that storage area. You may want to check with Chrysler or aftermarket accessory suppliers for a dedicated Stow ’n Go storage well liner.
   - 问：How do you do the stow and go seats in the second row?（2026-08-09）
@@ -8918,7 +8965,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bovssdbhdu/SKU7009_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Will this fit my 2023 Toyota Corolla le ?（2026-01-19）
     答：Yes, it fits to.
   - 问：Does this model fit a Toyota Corolla hatchback model?（2025-04-12）
@@ -9029,7 +9076,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The 2nd-row liner ×1；The 3-row rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dngjcoarvp/SKU7016_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Is this available for 2nd row bench seats?（2025-09-20）
     答：Only fit to Bucket Seats.
 
@@ -9075,7 +9122,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The 2nd-row liner ×1；The 3-row rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wwdwmdwskr/SKU7019_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：What goes between the 2 bucket seats? There is a small area that does not get covered in the middle between captain seats and third row.（2026-08-10）
     答：This set is compatible with 2020-2026 Ford Explorer 6/7-seat models with second-row captain seats. The second-row mat is a one-piece design covering the area between the bucket seats, while the third-row mat is shaped to fit the rear footwell. The small access area between rows is part of the vehicle’s original design and is not a missing mat section.
   - 问：do these mats fit the 2025 Explorer with second row captains seats?（2025-07-15）
@@ -9161,7 +9208,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/uadbtzkbjb/SKU7026_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do they have a rubber order（2026-05-01）
     答：All made with TPE Rubber material
 
@@ -9186,7 +9233,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；The 3-row rear liner ×1；Truck cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/tdmftwtozo/SKU7031_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Can I make a small modification to get this liner kit to fit Hybrid Model 2025 Hyundai Santa Fe 6 seat Caligraphy.（2025-02-19）
     答：Actually, we do not recommend this operation as the process is complex and not aesthetically pleasing
 
@@ -9272,7 +9319,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝TPE；Position＝Inside；Warranty＝2 Years
 - 包装清单：Floor mat & Cargo Liner Full Set ×1；User Manual ×1
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Will this fit the 2025 Hybrid Calligraphy with captain seat second row?（2025-08-23）
     答：bench seat only
 
@@ -9335,9 +9382,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝TPE；Position＝Inside；Warranty＝2 Years
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；The Cargo Mat Liner ×1；Installation manual ×1
 - 商品页质保：2 Years
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Return is not free right（2026-04-15）
-    答：Please refer to our return policy: \[链接\]
+    答：Please refer to our return policy: <a href="https://www.oedro.com/article/return-policy.html?aid=90">https://www.oedro.com/article/return-policy.html?aid=90</a>
   - 问：Do these come with the seatback covers? Picture shows them but description doesn`t mention them.（2026-02-05）
     答：It Comes with the seatback covers
   - 问：Do they fit the 2026 Sport-L Hybrid CRV?（2025-09-05）
@@ -9385,7 +9432,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Floor Mat Liner & Cargo Mat Full Set ×1；User Manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dysuvzghzc/SKU8204_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I wear sneakers a lot when I am driving will the bottom of my soles slip&side all over the floor while driving（2026-06-30）
     答：Generally not; the surface of the floor mats features a textured design intended to trap mud and increase traction for shoe soles, thereby enhancing safety for both the vehicle and the driver.
 
@@ -9431,7 +9478,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Automotive Fit Type＝Vehicle Specific Fit；Brand＝OEDRO；Color＝Black；Material＝TPE；Position＝Inside；Warranty＝2 Years
 - 包装清单：Floor Mat Liners Full-set ×1；User Manual ×1
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I see that the cargo mat and the back of the seat protector are not one piece. What protects the space between where they connect?（2026-03-18）
     答：Great question! The cargo mat and backrest protectors are designed as separate pieces to allow flexible seat folding. The gap between them is still covered because they are custom-fit and closely aligned, minimizing any exposed area. When the seats are up or down, the design ensures continuous protection for normal use, including dirt, spills, and cargo movement.
 
@@ -9495,7 +9542,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/guhuiwxusx/SKU5637_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I want to make sure these mats will clip on to my Nissan Altima 4 door sedan - year 2023. I purchased other sets that did not clip in and were sent back to the Vendor because of safety issues with the mats moving around on the driver side. Thanks for your help（2026-04-20）
     答：Thanks for your question! Yes — these floor mats are designed to securely clip into the factory anchor points in your Nissan Altima, which helps prevent any movement on the driver side. However, there’s one important detail: This specific set is designed for 2019–2026 Nissan Altima models, so it will fit your 2023 Altima perfectly, including proper alignment with the retention clips. The mats feature snap-in clips that attach to the vehicle’s floor anchors, keeping them firmly in place and helping avoid the safety issue you experienced with loose mats. If your vehicle has the original factory retention posts (which most 2023 Altimas do), these mats will lock in securely and won’t slide around.
 
@@ -9518,7 +9565,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；One-piece rear liner ×1；The 2nd-row liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/arvcqegmie/SKU5501_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Will this fit the 2024 Ridgeline?（2024-02-18）
     答：No confirm yet.
 
@@ -9588,7 +9635,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bqtbrpvsah/SKU5540_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Are these mats flat or are they recess to hold water and snow shush（2026-07-29）
     答：No, these mats are not flat. They feature raised edges and deep channels to trap water, snow, mud, and spills while helping protect your carpet in all weather conditions.
   - 问：For the Pacifica, does the second and third floor mats come in 2 pieces or 1?（2026-05-19）
@@ -9616,7 +9663,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Material＝Thermoplastic elastomer；Position＝Inside
 - 包装清单：The front mats (driver & passenger side) ×1；One-piece rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ftrjwnexdu/SKU5515_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do these mats fit 4 wheel drive models of HRV?（2024-09-19）
     答：Please make sure that the your vehicles' fitment range is 2016-2022 Honda HR-V HRV.
 
@@ -9639,7 +9686,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wwdnbuyfhy/SKU5509_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Do these come in gray shades or only black?（2024-03-11）
     答：only black
   - 问：Do have any all weather mats for a 2017 honda fit RHD?（2024-06-07）
@@ -9667,7 +9714,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Thermoplastic elastomer；Package dimension＝41.34"l x 30.32"w x 6.69"th；Position＝Inside
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/niofzbdedo/SKU5511_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I want to make sure I get the right ones. I have the tundra 4 door. Not sure if it is considered the crew max or not. Can you help verify?（2024-09-23）
     答：Please make sure your vehicle year range is 2014-2021 and the 2rd Row with Coverage Under 2nd, that it will fit to Toyota Tundra CrewMax Cab.
 
@@ -9752,7 +9799,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/jutsxtqsje/SKU5536_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do you make the mats for a 2011 silverado with frint bucket seats.（2024-06-07）
     答：It fits to Crew Cab with 1st row Bench Seat only
 
@@ -9777,7 +9824,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；One-piece rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/uulfpmqzan/SKU5563_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Will these mats work in a truck that does not have carpet on the floor（2026-09-16）
     答：No fit to vinyl floor.
 
@@ -9800,7 +9847,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Thermoplastic elastomer；Package dimension＝33.86"l x 32.28"w x 7.09"th；Position＝Inside
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xllcqruipc/SKU5538_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I purchased a set of these mats and they do not fit the back floorboard. The front fits perfectly. I have a 2023 Ram 1500 Crew Cab New Style CAb (NOT CLASSIC MODEL). my model has the 2 small "IN THE FLOOR" storage Compartments (IN THE FLOOR, NOT UNDER SEAT). The mats are not made to conform with the IN FLOOR STORAGE COMPARTMENT . Do you have a REAR mat that will fit? I can provide pictures（2024-03-04）
     答：No rear mat fit the storage box.
 
@@ -9882,7 +9929,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/blhzvbdhgz/SKU5604_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Do these go over the carpet mats or on the car floor?（2024-02-21）
     答：on the car floor
 
@@ -9905,7 +9952,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Thermoplastic elastomer；Package dimension＝30.7"l x 24.6"w x 6.69"th；Position＝Inside
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lgpelukzzp/SKU5623_Installation_Guide_1.pdf>)
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：How long to get them（2025-03-01）
     答：about 3-7 working days after payment.
   - 问：are the floor matts fitted or is trimming necessary（2024-04-07）
@@ -9928,7 +9975,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/nvwbqdaypg/SKU5606_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Will these work for a 2005 1500 quad cab（2026-10-09）
     答：Yes, it fits to 2005 Dodge Ram 1500/2500/3500 Quad Cab
   - 问：Hello, this message is regarding your "OEDRO® Floor Mats for 2002-2008 Dodge Ram 1500 Quad Cab, 2003-2009 Dodge Ram 2500/3500 Quad Cab." The title states that these floor mats would be compatible with a 2002 Dodge Ram 1500 but in the drop down menu I can only select 2006-2009. Does this mean the other years no longer available or out of stock?（2024-05-28）
@@ -9949,7 +9996,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Thermoplastic elastomer；Package dimension＝33.46"l x 25.59"w x 7.08"th；Position＝Inside
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[watch?v=tWbmksUe4gI](<https://www.youtube.com/watch?v=tWbmksUe4gI>)
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Does this product work for trucks with vinyl floors also?（2024-09-23）
     答：Not fit vinyl floors at all.
   - 问：Will these work with the 4 x 4 shifter?（2024-09-26）
@@ -9990,9 +10037,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/drcrdxgyrv/SKU5665_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：I have a 2026 Ford F350 without the rear under seat storage. I’m planning to purchase the Oedro under seat storage bin. Would these floor mats and that storage bin fit together and line up?（2026-05-09）
-    答：you can refer to this link: \[链接\]
+    答：you can refer to this link: <a href="https://www.oedro.com/products/oedro-upgraded-under-seat-storage-box-for-2015-2019-ford-f150-supercrew-cab-trunk-organizers-p-5389.html">https://www.oedro.com/products/oedro-upgraded-under-seat-storage-box-for-2015-2019-ford-f150-supercrew-cab-trunk-organizers-p-5389.html</a>
   - 问：If I gave a vinyl floor but clean my truck regularly will they be ok to use?（2026-05-05）
     答：These floor mats are designed for carpeted floors only and are not compatible with vinyl flooring.Even with regular cleaning, they may not fit or secure properly on vinyl floors.
   - 问：And for what reason are they unsuitable for vinyl flooring? Is it possible that the vinyl flooring and your mats interact chemically in some way?（2026-04-23）
@@ -10055,9 +10102,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Thermoplastic elastomer；Package dimension＝32.09"l x 27.76"w x 7.28"th；Position＝Inside
 - 包装清单：The front mats (driver & passenger side) ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dtyxjhgbsb/SKU5664_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
-  - 问：Hi , i have a ford transit 350l , 2020 model. Its the 10 speed model. I have seen some websites where it specifies mats wont fit a 10 speed model. Just want to make sure these will fit? vin number is \[个人信息\]（2024-04-26）
-    答：The vin number: \[个人信息\] is 2014 Ford, not fit to this floor mat, thanks for waiting.
+- 官网问答（1 条，抓取 2026-12-11）：
+  - 问：Hi , i have a ford transit 350l , 2020 model. Its the 10 speed model. I have seen some websites where it specifies mats wont fit a 10 speed model. Just want to make sure these will fit? vin number is wf0exxttrely75425（2024-04-26）
+    答：The vin number: wf0exxttrely75425 is 2014 Ford, not fit to this floor mat, thanks for waiting.
 
 #### OETIFM-1128｜OEDRO Floor Mats Fit for 2019-2026 Chevrolet Silverado/Sierra 1500 2500HD 3500HD Double Cab with 1st Bench Seats,NO Rear Underseat Storage Box,Custom Fit 2 Row Floor Liner Set
 
@@ -10080,7 +10127,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dygahnmqwj/SKU5643_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（7 条，抓取 2026-11-27）：
+- 官网问答（7 条，抓取 2026-12-11）：
   - 问：Fits 0n - 2020 Silverado 3500HD • Double Cab • bench seat • factory vinyl floor • storage under rear seat • front + rear mats.（2026-10-07）
     答：factory vinyl floor doesn\'t fit to.
   - 问：Does this fit 2019 Chevy Silverado double dab bucket seat ? And also does it need to be placed on top of the OEM carpet or can it also go on the bottom without carpet ? Thank you（2026-06-05）
@@ -10113,7 +10160,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The front mats (driver & passenger side) ×1；The rear liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/oykpbdargl/SKU5617_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Hello, will this fit on 2024 Elantra N or is there on that will fit?（2024-05-11）
     答：Not fit yet, or either no other fits.
 
@@ -10153,7 +10200,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：The 1st Row floor mat mats (driver & passenger side) ×1；The rear liner mat ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/kjvrqigubm/SKU5640_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：How do u install clips as 2011 has hook clip in carpet（2024-03-04）
     答：The front mat has holes to solve this problem.
 
@@ -10231,7 +10278,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Condition＝New；Fitment type＝Custom；Material＝Carbon Steel；Placement＝Rear；Warranty＝1 Year
 - 包装清单：Rear bumper ×1；User Manual ×1
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Does it work with the spare tire on the back?（2026-10-28）
     答：Incompatible, as there is no spare tire mounting bracket.
   - 问：i have dual exaust tips and was wondering if they would clear the bumper? and also would this bumper acomidate a 35\' tire thanks!!（2026-03-23）
@@ -10255,7 +10302,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Red；Exterior finish＝Carbon steel；Item weight＝69.78 pounds；Material＝Carbon steel；Package dimension＝13.98"d x 61.82"w x 9.06"h；Placement on vehicle＝Front
 - 包装清单：Front bumper ×1；D-ring shackles ×2；Set of mounting hardware ×1；Installation manual ×1
 - 说明书：[OETEWB-0014.pdf](<https://img.yitashop.com/product_pdf/SKU5497.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：What size light bars can be put on this bumper with the mounting brackets（2024-03-04）
     答：The length of the bracket distance.
 
@@ -10276,7 +10323,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - 1-year warranty.
 - 规格：Brand＝OEDRO；Color＝Red; Black；Material＝Carbon steel；Placement on vehicle＝Front; Rear
 - 包装清单：Front bumper ×1；Rear bumper ×1；D-ring shackles ×2；Set of mounting hardware ×1；Installation manual ×1
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Is any drilling required or are these bumpers attached using preexisting holes?（2025-02-28）
     答：No drilling required.
   - 问：With this (front) bumper, I would lose the ability to use my fog lights, correct?（2024-05-17）
@@ -10303,7 +10350,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Rear bumper ×1；D-ring shackles ×2；Set of mounting hardware ×1；Installation manual ×1
 - 说明书：[OETEWB-0015.pdf](<https://img.yitashop.com/product_pdf/SKU5498.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：Can you still leave stock spare tire mount on jerp（2024-04-08）
     答：Maybe you could consider this rear bumper with the tire carrier : #SKU=YO03K05
   - 问：Hi I need to get the hardware kit for this bumper please. Any help with this would be greatly appreciated.（2024-05-15）
@@ -10331,7 +10378,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Textured black；Fitment type＝Direct replacement；Material＝Carbon steel；Placement on vehicle＝Rear
 - 包装清单：Rear bumper ×1；D-ring shackles ×2；Set of mounting hardware ×1；Installation manual ×1
 - 说明书：[OETEWB-0020.pdf](<https://img.yitashop.com/product_pdf/SKU5530.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I have this bumper on a 04 LJ do you have a spare tire carrier for this bumper. Thanks Mike（2024-09-03）
     答：It is so regret to tell you that no this spare tire carrier.
 
@@ -10354,7 +10401,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Rear bumper ×1；D-ring shackles ×2；Square led lights ×2；Set of screws ×1；Installation manual ×1
 - 说明书：[YO0301W004.pdf](<https://img.yitashop.com/product_pdf/SKU5350.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：I bought this jeep and it has this bumper. The lights are not wired. Is there a wiring harness that can be purchased for this? also, what are the towing specs for the hitch?（2026-08-26）
     答：We’re sorry, but we currently don’t sell a wiring harness for the LED lights. You may need to purchase a compatible aftermarket harness separately. Please note that this bumper is designed mainly for protection and appearance. It is not recommended for towing or heavy-duty pulling. For towing, please use a properly rated hitch system installed on the vehicle.
 
@@ -10374,7 +10421,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Exterior finish＝Carbon steel；Item weight＝53.79 pounds；Material＝Carbon steel；Package dimension＝13.39"d x 63.38"w x 9.84"h；Placement on vehicle＝Front
 - 包装清单：Front bumper ×1；Led lights ×4；D-ring shackles ×2；Set of screws ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xozdmykgvs/SKU5395_Installation_Guide_1.pdf>)
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：Is this rated for flat towing? Off-Road Front Bumper for 2007-2018 Jeep Wrangler JK & Unlimited, with 4 x LED Lights & 2 x D-Rings（2024-03-28）
     答：Not at all. just to decoration.
   - 问：What light bar is supposed to be used for this?（2024-10-11）
@@ -10421,7 +10468,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Front bumper ×1；Led lights ×4；D-ring shackles ×2；Set of screws ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mjjynrnfzd/SKU5394_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：can the D-ring mounts be used for a tow bar ?（2024-03-19）
     答：No, just to decoration.
 
@@ -10439,7 +10486,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Carbon steel；Placement on vehicle＝Rear
 - 包装清单：Rear bumper ×1；Led lights ×2；Set of screws ×1；Installation manual ×1
 - 说明书：[YO0301W010.pdf](<https://img.yitashop.com/product_pdf/SKU5404.pdf>)
-- 官网问答（3 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
   - 问：I have a rear spare tire that is 35 X 15 and I want to know if the rear bumper would fit without disturbing the tire?（2024-04-16）
     答：In general, it won't be affected.
   - 问：What is the capacity of hitch ?（2024-10-08）
@@ -10464,7 +10511,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Exterior finish＝Carbon steel；Material＝Carbon steel；Package dimension＝13.3"d x 63.7"w x 9.8"h；Placement on vehicle＝Front
 - 包装清单：Front bumper ×1；Led lights ×4；D-ring shackles ×2；Set of screws ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xwcangwhlx/SKU5405_Installation_Guide_1.pdf>)
-- 官网问答（12 条，抓取 2026-11-27）：
+- 官网问答（12 条，抓取 2026-12-11）：
   - 问：Will this bumper work with my existing wire harness for my current fog lights? I have a stock bumper on a 2026 Willy’s wrangler（2026-11-19）
     答：Please refer to our user manual guide has introduce the note.
   - 问：How much does the bumper weigh?（2026-08-03）
@@ -10495,7 +10542,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - 1-years warranty.
 - 规格：Brand＝OEDRO；Color＝Textured black；Installation type＝Bolt-on；Material＝Carbon steel
 - 包装清单：Front bumper ×1；Rear bumper ×1；Led lights ×6；D-ring shackles ×2；Set of screws ×2；Installation manual ×1
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：How much do these weigh?（2026-02-25）
     答：total weight is about 125.66 lbs.
   - 问：Up to what size tire will the back bumper accommodate?（2024-06-07）
@@ -10520,7 +10567,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
   - The front bumper has built-in powerful 36W(2pcs) & 40W(2pcs) LED lights to ensure complete confidence in any nighttime adventure
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Carbon steel；Placement on vehicle＝Front; Rear
 - 包装清单：Front bumper ×1；Rear bumper ×1；Led lights ×6；Set of screws ×2；Installation manual ×1
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（2 条，抓取 2026-12-11）：
   - 问：How wide is this front bumper. What is the tow rating on rear bumper（2024-04-29）
     答：about 55.8inches, we don't suggest to tow hitch with rear bumper, the hitch tow just for decoration.
   - 问：What size light bar can be accommodated between the manufactures tabs on the front bumper?（2024-08-14）
@@ -10545,7 +10592,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Front bumper ×1；Rear bumper ×1；Led lights ×6；Set of screws ×2；Installation manual ×1；D-ring shackles ×2
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5463_4033.pdf>)；[Installation_Guide_2.pdf](<https://img.yitashop.com/product_pdf/SKU5463_4034.pdf>)
 - 商品页质保：1 Year
-- 官网问答（10 条，抓取 2026-11-27）：
+- 官网问答（10 条，抓取 2026-12-11）：
   - 问：Is the license plate mount removable? I have a tire delete plate cover and do not need a plate mount on my bumper.（2026-05-07）
     答：it is removable, you can renfer to this installation steps: tion the licence plate bracket to the driver side of rear bumper. 2. Secure licence plate bracket using (2) M6 button head bolts, (4) M6 flat washers, (2) M6 lock washers, (2) M6 hex nuts. 3. The remanining M6 hardware for license plate installation.
   - 问：How to connect a license plate light to this attachment? Or is it legal how it comes?（2025-12-30）
@@ -10579,7 +10626,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Finish type＝Painted；Material＝Pp；Package dimension＝55.7"d x 18.5"w x 9.25"h；Special features＝Durable; Large storage
 - 包装清单：Under seat truck storage box ×1；Mini underseat storage ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5391.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Does this work with all weather floor mats?（2026-09-30）
     答：Thanks for your question. Compatibility depends on the design and coverage of your all-weather floor mats. Please confirm that your floor mats do not cover or interfere with the under-seat mounting area before installation. We recommend checking the installation area and ensuring there is enough clearance for the storage box brackets to fit securely.
 
@@ -10648,7 +10695,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Fitment type＝Custom；Installation instruction＝1. put on the under-seat storage box firstly.；Material＝Pp
 - 包装清单：Under seat truck storage box ×1；Accessories package kit ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bdzengpekj/SKU8784_Installation_Guide_1.pdf>)
-- 官网问答（5 条，抓取 2026-11-27）：
+- 官网问答（6 条，抓取 2026-12-11）：
+  - 问：I need one that has felt surface to match my 2024 GMC Denali ultimate. Thanks（2026-12-06）
+    答：Thank you for your interest! Our OEDRO 2-In-1 Storage Box is made of durable PP (polypropylene) material and does not feature a felt-covered surface. Unfortunately, we currently do not offer a felt-finish version.
   - 问：Will this fit with GMC OEM all weather floor liners?（2026-11-10）
     答：Compatibility depends on the design of your GMC OEM all-weather floor liners. If the floor liners extend into or occupy the mounting area required for the under-seat storage box, they may interfere with installation. Please also check whether the floor liners are specifically designed to accommodate the under-seat storage box. We recommend verifying these two points before purchasing.
   - 问：Will this fit 2025 gmc 1500 at4, without any cutting.（2026-10-25）
@@ -10680,7 +10729,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Fitment type＝Custom；Installation instruction＝1. put on the under-seat storage box firstly.；Material＝PP Honeycomb Aluminum；Warranty＝1 Year
 - 包装清单：Underseat Storage Boxes ×1；User Manual ×1
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-11-27）：
+- 官网问答（4 条，抓取 2026-12-11）：
   - 问：Does this cover much of the OEM rubber floor mats or can the corner of the mats still be lifted to access the in floor storage compartments?（2026-11-22）
     答：Compatibility depends on the coverage and positioning of your second-row OEM rubber floor mats. If the floor mats extend into or interfere with the installation area of our under-seat storage box, this product will not be compatible with your setup. The installation area must remain clear to ensure proper fitment. We recommend checking the second-row floor mat coverage before purchasing.
   - 问：Will this fit what a Weathertech floor liner already installed?（2026-11-17）
@@ -10708,7 +10757,9 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Material＝Steel
 - 包装清单：Fender flares ×4；Mounting hardware (m6 metric) ×1；Instruction manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5531.pdf>)
-- 官网问答（2 条，抓取 2026-11-27）：
+- 官网问答（3 条，抓取 2026-12-11）：
+  - 问：Buenos días que ancho tienen los delanteros , gracias（2026-12-05）
+    答：Esto depende del modelo del coche. Por favor, compre según la información del año y modelo del producto.
   - 问：Good morning. Sorry if it is stated but I could not find. How wide are these after installation? Thanks!（2024-05-01）
     答：about 5.47"
   - 问：Hi, are these flares compatible with OEM factory inner fenders?（2024-08-12）
@@ -10731,7 +10782,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 规格：Brand＝OEDRO；Color＝Black；Exterior＝Textured powder coated；Item dimensions＝34.65 x 21.06 x 8.07 inches；Material＝Alloy steel
 - 包装清单：Fender flares ×2；Mounting hardware (m6 metric) ×1；Instruction manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5559.pdf>)
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Won’t the front fender liners for the JL Wrangler also work for the front of a JT gladiator?（2026-04-22）
     答：While the OEDRO Front Fender Flares for Jeep Wrangler JL are designed specifically for the 2018–2026 Jeep Wrangler JL/JLU, they are not officially compatible with the Jeep Gladiator JT.
 
@@ -10754,7 +10805,7 @@ OEDRO 与 OEDRO PRO 商品，按官网分类排列。YITAMOTOR 在单独一份�
 - 包装清单：Set (4pcs) of flat fender flares ×1；Set of mounting hardware ×1；Instruction manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/product_pdf/SKU5393.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-11-27）：
+- 官网问答（1 条，抓取 2026-12-11）：
   - 问：Would this work on a 2 door 2015 jk?（2026-04-13）
     答：Yes, it fits to.
 
