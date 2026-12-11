@@ -3,7 +3,6 @@
   const PLATFORMS = [['all', '全部'], ['instagram', 'Instagram'], ['facebook', 'Facebook'], ['x', 'X'], ['threads', 'Threads']];
   const PNAME = { instagram: 'Instagram', facebook: 'Facebook', x: 'X', threads: 'Threads' };
   const WEEK = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
-  const METRICS = [['views', '看'], ['likes', '赞'], ['comments', '评'], ['shares', '转']];
   const root = document.querySelector('#tracker-days');
   const brandBox = document.querySelector('.tracker-brands');
   const platBox = document.querySelector('.tracker-platforms');
@@ -55,8 +54,7 @@
   }[look]);
 
   const line = (p) => {
-    const nums = METRICS.filter(([k]) => p[k] != null).map(([k, l]) => `${l} ${p[k]}`);
-    return `<p class="tk-line">${[PNAME[p.platform], ...nums].map(esc).join(' · ')} · <a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">原帖↗</a></p>`;
+    return `<p class="tk-line">${esc(PNAME[p.platform])} · <a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">原帖↗</a></p>`;
   };
 
   const card = (c) => {
@@ -88,14 +86,6 @@ ${media(c)}${vtag}${look === 'instagram' ? actionsOf(look) : ''}${c.caption ? `<
     }).join('');
     for (const b of brandBox.querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.k === state.brand);
     for (const b of platBox.querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.k === state.platform);
-    root.querySelectorAll('.pc-caption').forEach((p) => {
-      if (p.scrollHeight > p.clientHeight + 2) {
-        const b = document.createElement('button');
-        b.type = 'button'; b.className = 'tk-more'; b.textContent = '展开';
-        b.addEventListener('click', () => { const open = p.classList.toggle('open'); b.textContent = open ? '收起' : '展开'; });
-        p.after(b);
-      }
-    });
     document.dispatchEvent(new CustomEvent('hub:content-updated'));  // post-card.js wires the carousels, page-toc.js rebuilds the contents
   };
 

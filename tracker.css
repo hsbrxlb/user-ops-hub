@@ -22,8 +22,7 @@
 .tk-card .pc-pager i.on { background: #1c1f27; }
 .tk-play { position: absolute; inset: 0; margin: auto; inline-size: 56px; block-size: 56px; border-radius: 50%; background: rgba(0, 0, 0, .5); pointer-events: none; }
 .tk-play::after { content: ""; position: absolute; left: 22px; top: 17px; border: solid transparent; border-width: 11px 0 11px 18px; border-left-color: #fff; }
-.tk-card .pc-caption { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
-.tk-card .pc-caption.open { display: block; }
+.tk-card .pc-caption { margin: 0; }
 .tk-more { margin: 4px 0 0; padding: 0; border: 0; background: none; color: #5e6372; font: inherit; font-size: 13px; cursor: pointer; }
 
 /* Instagram: name over time, picture first, caption below */
