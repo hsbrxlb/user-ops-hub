@@ -100,6 +100,7 @@ ${item.video ? `<div class="pool-video"><video controls playsinline preload="met
 <h4 lang="en">${esc(item.title)}</h4>
 <p class="pool-story">${esc(item.zh)}</p>
 ${item.note ? `<p class="pool-note">${esc(item.note)}</p>` : ''}
+${item.retired ? `<p class="pool-note pool-retired">${esc(item.retired)}</p>` : ''}
 ${!item.meme && product ? `<p class="pool-product">产品：${product}</p>` : ''}
 ${item.meme ? `<dl class="pool-meme"><dt>借的梗</dt><dd>${esc(item.meme.name)}${item.meme.date ? `（${esc(item.meme.date)}）` : ''}</dd><dt>怎么避开抄袭</dt><dd>${esc(item.meme.how)}</dd><dt>来源</dt><dd>${sources}</dd>${product ? `<dt>产品</dt><dd>${product}</dd>` : ''}</dl>` : ''}
 <div class="post-platforms"><div class="post-platform-switch" role="group" aria-label="平台">${platforms.map((name, i) => `<button type="button" data-platform="${name}" aria-pressed="${i === 0}">${name}</button>`).join('')}</div><button type="button" class="post-copy">复制配文</button></div>
@@ -187,7 +188,7 @@ ${platforms.map((name, i) => `<div class="post-caption" data-feed-platform="${na
     if (target) target.scrollIntoView({ block: 'start' });
   }
 
-  fetch('data/content-pool.json?v=' + Date.now(), { cache: 'no-store' })
+  fetch((document.body.dataset.poolSource || 'data/content-pool.json') + '?v=' + Date.now(), { cache: 'no-store' })
     .then((r) => r.json())
     .then((json) => {
       data = json;

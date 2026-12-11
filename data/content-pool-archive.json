@@ -1,0 +1,830 @@
+{
+ "types": [
+  {
+   "id": "trend",
+   "zh": "热点梗",
+   "en": "Trend meme"
+  },
+  {
+   "id": "product",
+   "zh": "产品介绍",
+   "en": "Product"
+  },
+  {
+   "id": "education",
+   "zh": "科普",
+   "en": "Education"
+  },
+  {
+   "id": "tips",
+   "zh": "小技巧",
+   "en": "Tips"
+  },
+  {
+   "id": "realistic",
+   "zh": "写实",
+   "en": "Realistic"
+  },
+  {
+   "id": "quote",
+   "zh": "媒体评价",
+   "en": "Quote"
+  },
+  {
+   "id": "video",
+   "zh": "视频",
+   "en": "Video"
+  },
+  {
+   "id": "giveaway",
+   "zh": "抽奖",
+   "en": "Giveaway"
+  },
+  {
+   "id": "campaign",
+   "zh": "活动",
+   "en": "Campaign"
+  }
+ ],
+ "statuses": {
+  "review": {
+   "zh": "待审",
+   "en": "In review"
+  },
+  "ready": {
+   "zh": "可发",
+   "en": "Ready to post"
+  }
+ },
+ "items": [
+  {
+   "id": "OE-T02",
+   "brand": "OEDRO",
+   "type": "trend",
+   "status": "review",
+   "title": "Same Line, Third Visit",
+   "zh": "奶奶两次来都说车太高，装上侧踏板后踩着上车说谢谢。（写实组图）",
+   "image": "assets/pool/oedro-grandma-runboard-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "meme": {
+    "name": "“GTA VI NPC 的戏剧性对话”：路人角色一遍遍重复同一句台词，玩家一靠近就触发",
+    "how": "借用“路人角色反复重复同一句话”的机制；画面里没有游戏名、画面、界面、角色或任何第三方标识；人物换成原创动物角色。",
+    "date": "11-18 至 11-19 起",
+    "sources": [
+     {
+      "label": "Virlo 本周热门梗 11-19 至 11-25",
+      "url": "https://virlo.ai/trending/memes"
+     },
+     {
+      "label": "Euronews · GTA VI 上市 11-19",
+      "url": "https://www.euronews.com/2026/11/19/grand-theft-auto-vi-released-after-13-year-wait-selling-over-17-million-copies"
+     }
+    ]
+   },
+   "product": {
+    "name": "OEDRO Running Boards for Ford F-150 SuperCrew Cab 2015-2026 and F-250/F-350 Super Duty Crew Cab 2017-2026, 6.8\" two-stair side steps",
+    "url": "https://www.oedro.com/products/oedro-running-boards-compatible-with-2015-2026-ford-f-150-supercrew-cab-and-2017-2026-ford-f-250-f-350-super-duty-crew-cab-68-inch-two-stairs-side-steps-black-powder-coated-nerf-bar-p-10154.html"
+   },
+   "captions": {
+    "Instagram": "Visit one: \"That's a big step up.\" Visit two, same line. Then the running boards went on, and grandma finally got a new line.\n\nFits the 2015-2026 F-150 SuperCrew and the 2017-2026 F-250/F-350 Crew Cab. Bolts on, no drilling.\n\nWho in your family needs the step most? #OEDRO #F150 #HolidayVisits",
+    "Facebook": "Every holiday, the same sentence about how tall the truck is. We finally gave it a step. The running boards have a wide perforated tread, bolt on without drilling and fit the 2015-2026 F-150 SuperCrew.\n\nWho in your family asks about the step first?",
+    "X": "Grandma, visit one: \"That's a big step up.\" Visit two: same line. Running boards on. New line unlocked. Fits the 2015-2026 F-150 SuperCrew, bolt-on, no drilling."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "OE-T03",
+   "brand": "OEDRO",
+   "type": "trend",
+   "status": "review",
+   "title": "Slush Gives a Speech",
+   "zh": "泥雪靴子踩上脚垫，水兜在垫子里，拎出来用水管冲掉。（写实组图）",
+   "image": "assets/pool/oedro-slush-liner-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "meme": {
+    "name": "“反派第一视角独白”：反派对着主角深情款款地念一大段得意台词，结果落空",
+    "how": "借用“反派得意独白”的语气；反派是我们原创的一团灰色泥雪小怪，不像任何影视反派；画面里没有任何第三方角色或台词原句。",
+    "date": "本周 117 位创作者在做",
+    "sources": [
+     {
+      "label": "Virlo 本周热门梗 11-19 至 11-25",
+      "url": "https://virlo.ai/trending/memes"
+     }
+    ]
+   },
+   "product": {
+    "name": "OEDRO Floor Mats, Tesla Model Y Juniper 2025-2026 5-seater, 9-piece all-weather TPE set",
+    "url": "https://www.oedro.com/products/oedro-floor-mats-fits-tesla-model-y-juniper-2025-2026-5-seater-custom-fit-all-weather-tpe-floor-liners-cargo-trunk-mat-set-with-backrest-protection-9pcs-model-y-interior-accessories-p-10296.html"
+   },
+   "captions": {
+    "Instagram": "Slush gave a long speech about how the carpet was done for. Then it met the liner.\n\nCustom fit for the 2025-2026 Tesla Model Y Juniper, 5 seater. TPE, waterproof, and it rinses off at the hose.\n\nWhat's the worst thing you've found in your footwell? #OEDRO #ModelY #WinterDriving",
+    "Facebook": "Winter slush has opinions about your carpet. The liner has a different plan. Custom fit TPE for the 2025-2026 Model Y Juniper, and it rinses clean at the hose.\n\nWhat's the worst thing you've pulled out of a footwell?",
+    "X": "Slush had a whole speech ready for the carpet. Then it met a custom-fit TPE liner. Rinses off at the hose. Fits the 2025-2026 Model Y Juniper, 5 seater."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图；图上写了车型"
+  },
+  {
+   "id": "CZ-T01",
+   "brand": "Cozeware",
+   "type": "trend",
+   "status": "review",
+   "title": "The Stale Air Monologue",
+   "zh": "关窗睡得发闷，装上窗上的 FreshFlow 后过滤的室外空气进来，窗不用开。（写实组图）",
+   "image": "assets/pool/cozeware-stale-air-sill-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "meme": {
+    "name": "“反派第一视角独白”：反派得意地念台词，结果落空",
+    "how": "借用“反派得意独白”的语气；反派是我们原创的一团灰色闷气小怪，不像任何影视反派；画面里没有任何第三方角色或原句。",
+    "date": "本周 117 位创作者在做",
+    "sources": [
+     {
+      "label": "Virlo 本周热门梗 11-19 至 11-25",
+      "url": "https://virlo.ai/trending/memes"
+     }
+    ]
+   },
+   "product": {
+    "name": "COZEWARE FreshFlow Pro window-mounted fresh air unit",
+    "url": "https://www.cozeware.com/promo/freshflow-early-access-a-165.html"
+   },
+   "captions": {
+    "Instagram": "The stale air had a whole speech ready. Window shut, room sleepy. Then FreshFlow sat down in the window.\n\nIt brings filtered outdoor air in while the window stays shut. Made for compatible vertical sliding windows. If it's smoky outside, pause it until the air clears.\n\nWho sleeps with the window shut at your place? #Cozeware #CozewareFreshFlow",
+    "Facebook": "Stale air thought it had the room to itself. Then FreshFlow moved into the window. It brings filtered outdoor air in while the window stays shut, and it fits compatible vertical sliding windows.\n\nWho keeps the window shut at your house?",
+    "X": "The stale air had a speech ready. Then FreshFlow sat down in the window. Filtered outdoor air in, window stays shut. For compatible vertical sliding windows."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "CZ-T02",
+   "brand": "Cozeware",
+   "type": "trend",
+   "status": "review",
+   "title": "Window Cracker, Position Filled",
+   "zh": "每二十分钟开一次窗的人，换成窗上的 FreshFlow 接手。（写实组图）",
+   "image": "assets/pool/cozeware-window-cracker-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "meme": {
+    "name": "“Robert Pattinson 被选去演所有角色”衍生句式：“如果你现在有份工作，那是因为他不想要它”，把一份活动当成被人接手的职位",
+    "how": "借用“XX 抢走你的工作”的句式，把演员换成产品；画面里没有演员面孔、007、蝙蝠侠等影视标识。",
+    "date": "11-16 官宣，11-19 仍在刷屏",
+    "sources": [
+     {
+      "label": "SocialBee 本周梗图 11-19",
+      "url": "https://socialbee.com/blog/trending-instagram-memes-this-week/"
+     },
+     {
+      "label": "Know Your Meme · Pattinson 007 选角",
+      "url": "https://knowyourmeme.com/memes/robert-pattinson-james-bond-casting"
+     }
+    ]
+   },
+   "product": {
+    "name": "COZEWARE FreshFlow Pro window-mounted fresh air unit",
+    "url": "https://www.cozeware.com/promo/freshflow-early-access-a-165.html"
+   },
+   "captions": {
+    "Instagram": "Job opening filled. The family window cracker, on duty every twenty minutes, has been replaced. FreshFlow brings filtered outdoor air in while the window stays shut, so she finally gets the couch.\n\nFits compatible vertical sliding windows.\n\nWho's the window cracker at your house? #Cozeware #CozewareFreshFlow",
+    "Facebook": "Every family has one person who cracks the window every twenty minutes. This winter, FreshFlow took the shift. Filtered outdoor air comes in, the window stays shut, and the blanket stays on.\n\nWho's your window cracker?",
+    "X": "Job opening: family window cracker, every twenty minutes. Position filled by FreshFlow. Filtered outdoor air in, window stays shut."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "CZ-T03",
+   "brand": "Cozeware",
+   "type": "trend",
+   "status": "review",
+   "title": "Is It Hot In Here",
+   "zh": "节日一屋人喊热，调好挂机后大家安心吃派。（写实组图）",
+   "image": "assets/pool/cozeware-warm-party-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "meme": {
+    "name": "“GTA VI NPC 的戏剧性对话”：路人角色一遍遍重复同一句台词",
+    "how": "借用“路人角色循环说同一句话”的机制；画面里没有游戏名、画面、界面、角色；人物换成 Pebble、Oolong。",
+    "date": "11-18 至 11-19 起",
+    "sources": [
+     {
+      "label": "Virlo 本周热门梗 11-19 至 11-25",
+      "url": "https://virlo.ai/trending/memes"
+     },
+     {
+      "label": "Al Jazeera · GTA VI 上市 11-19",
+      "url": "https://www.aljazeera.com/news/2026/11/19/grand-theft-auto-vi-launches-to-rave-reviews-after-13-year-wait"
+     }
+    ]
+   },
+   "product": {
+    "name": "COZEWARE Visio Series 12,000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump",
+    "url": "https://www.cozeware.com/products/12000-btu-20-seer2-mini-split-air-conditioner-230v-ac-p-8862.html"
+   },
+   "captions": {
+    "Instagram": "Everyone at the party was saying the same line: is it just me, or is it warm in here? Then the Visio got set.\n\nIt heats and cools, with a remote, an app and voice control, and suits rooms up to about 750 square feet.\n\nWhat's the line everyone repeats at your place? #Cozeware #HolidayHosting",
+    "Facebook": "Eleven relatives, one living room, and the same question on repeat: is it just me, or is it warm in here? The Visio mini split heats and cools, and you can set it by remote, app or voice. Good for rooms up to about 750 square feet.\n\nWhat's the line at your holiday table?",
+    "X": "Everyone: \"Is it just me, or is it warm in here?\" Same line, third time. Then the Visio mini split got set. Remote, app or voice. Heats and cools."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "OE-K01",
+   "brand": "OEDRO",
+   "type": "tips",
+   "status": "review",
+   "title": "Reach The Back Of The Bed",
+   "zh": "小技巧：车斗最里面的东西够不着，把靴子放到挂钩踏板上、手扶车斗边，就够到了，保险杠也不挨蹭。",
+   "image": "assets/pool/oedro-hitch-step-reach-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "product": {
+    "name": "OEDRO Black Aluminum Towing Hitch Steps, 2\" hitch receiver",
+    "url": "https://www.oedro.com/products/oedro-black-aluminum-towing-hitch-steps-p-5721.html"
+   },
+   "captions": {
+    "Instagram": "The good stuff is always at the very back of the bed. Boot on the hitch, hand on the rail, and you can reach it without standing on the bumper.\n\nThese black aluminum hitch steps fit any 2 inch receiver and have a non-slip tread, which helps cut down on bumper scuffs.\n\nWhat always ends up at the back of your bed?",
+    "Facebook": "The good stuff is always at the very back of the bed. Put a boot on the hitch step, a hand on the rail, and reach. Our black aluminum hitch steps fit any 2 inch receiver and have a non-slip tread that helps cut down on bumper scuffs.\n\nWhat always ends up at the back of your bed?",
+    "X": "The good stuff lives at the back of the bed. Boot on the hitch, hand on the rail. Fits any 2 inch hitch receiver, non-slip tread."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图；图上写了挂钩尺寸"
+  },
+  {
+   "id": "CZ-P01",
+   "brand": "Cozeware",
+   "type": "product",
+   "status": "review",
+   "title": "The Window Stays Shut",
+   "zh": "冬天傍晚阅读角有点闷，不想开窗，窗上的 FreshFlow 让过滤后的室外空气进来，窗不用开。含产品悬浮特写。",
+   "image": "assets/pool/cozeware-stuffy-corner-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "product": {
+    "name": "COZEWARE FreshFlow Pro window-mounted fresh air unit",
+    "url": "https://www.cozeware.com/promo/freshflow-early-access-a-165.html"
+   },
+   "captions": {
+    "Instagram": "Cold evening, favorite chair, and the corner of the room feels a little stuffy. Opening the window isn't the plan tonight.\n\nFreshFlow Pro sits in a compatible vertical sliding window and brings filtered outdoor air in while the window stays closed. Pause it on smoky days.\n\nWhere's the coziest corner in your place?",
+    "Facebook": "Cold evening, favorite chair, and a corner that feels a little stuffy. Opening the window isn't the plan. FreshFlow Pro sits in a compatible vertical sliding window and brings filtered outdoor air in while it stays closed.\n\nWhere's the coziest corner in your place?",
+    "X": "Cold evening, stuffy corner, window staying shut. FreshFlow Pro brings filtered outdoor air in through a compatible vertical sliding window."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "CZ-P02",
+   "brand": "Cozeware",
+   "type": "product",
+   "status": "review",
+   "title": "The Gym Corner That Behaves",
+   "zh": "家里的健身角冬冷夏热，墙上的 Visio 迷你分体空调用 App 设好，练多久都舒服。含产品悬浮特写。",
+   "image": "assets/pool/cozeware-home-gym-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "product": {
+    "name": "COZEWARE Visio Series 12,000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump",
+    "url": "https://www.cozeware.com/products/12000-btu-20-seer2-mini-split-air-conditioner-230v-ac-p-8862.html"
+   },
+   "captions": {
+    "Instagram": "Home gym corner, mid-set, and the room can't decide what season it is.\n\nThe Visio mini split heats and cools a room up to about 750 sq ft, and you can set it from the remote, the app or your voice, so you never lose your spot on the mat.\n\nWhat's the first thing you do when a room is too warm?",
+    "Facebook": "Home gym corner, mid-set, and the room can't decide what season it is. The Visio mini split with heat pump heats and cools up to about 750 sq ft, and you can set it from the remote, the app or your voice.\n\nWhat's the first thing you do when a room is too warm?",
+    "X": "Home gym, mid-set, wrong temperature. The Visio mini split heats and cools up to about 750 sq ft. Remote, app or voice, no getting up."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "CZ-K01",
+   "brand": "Cozeware",
+   "type": "tips",
+   "status": "review",
+   "title": "Too Cozy To Get Up",
+   "zh": "小技巧：窝在毯子里嫌房间凉，不用起身，遥控器、App 或语音都能调。",
+   "image": "assets/pool/cozeware-couch-remote-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "product": {
+    "name": "COZEWARE Visio Series 12,000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump",
+    "url": "https://www.cozeware.com/products/12000-btu-20-seer2-mini-split-air-conditioner-230v-ac-p-8862.html"
+   },
+   "captions": {
+    "Instagram": "Chilly, blanket on, cat asleep on your feet. Getting up to fix the temperature feels like a lot.\n\nGood news, you don't have to. The Visio mini split takes the remote, the app or your voice.\n\nWho gets the warm seat first at your place?",
+    "Facebook": "Chilly, blanket on, cat asleep on your feet. Getting up to fix the temperature feels like a lot, and you don't have to. The Visio mini split takes the remote, the app or your voice.\n\nWho gets the warm seat first at your place?",
+    "X": "Chilly, blanket on, cat on your feet. The Visio mini split takes the remote, the app or your voice. No getting up."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "CZ-E01",
+   "brand": "Cozeware",
+   "type": "education",
+   "status": "review",
+   "title": "Which Window Fits FreshFlow",
+   "zh": "科普：推一下下半扇窗，能上下滑动的单悬或双悬窗就能装 FreshFlow，向外摇开的不行。",
+   "image": "assets/pool/cozeware-window-fit-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "product": {
+    "name": "COZEWARE FreshFlow Pro window-mounted fresh air unit",
+    "url": "https://www.cozeware.com/promo/freshflow-early-access-a-165.html"
+   },
+   "captions": {
+    "Instagram": "Quick window check before you order. Push the bottom half of your window up. If it slides up and down, single hung or double hung, that's the kind FreshFlow Pro is made for. If it swings out like a door, it's a different window.\n\nFreshFlow brings filtered outdoor air in while the window stays closed.\n\nWhich kind of window do you have?",
+    "Facebook": "Quick window check before you order. Push the bottom half up. If it slides up and down, single hung or double hung, FreshFlow Pro is made for it. If it swings out like a door, it's a different window.\n\nWhich kind of window do you have?",
+    "X": "Window check: does it slide up and down, single or double hung? That's the kind FreshFlow Pro fits. Swings out like a door? Different window."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "CZ-M01",
+   "brand": "Cozeware",
+   "type": "trend",
+   "status": "review",
+   "title": "What Was He Doing On The Thermostat",
+   "zh": "借“恒温器上摆小人像加红圈”的画面：家里开会，最后用遥控器、App、语音调温度，没人再碰墙。",
+   "image": "assets/pool/cozeware-thermostat-toy-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "meme": {
+    "name": "“What Was General Grant Doing On The Thermostat?”：电影《小屁孩日记：罗德里克定律》里爸爸发现恒温器上放着小人像的一幕",
+    "how": "借“恒温器上放小人像并圈红圈”的画面。图里没有电影角色、截图或台词，也没有人名，小人像是原创的塑料玩具。",
+    "date": "11-14 起；11-18 被 KYM 列为热门",
+    "sources": [
+     {
+      "label": "Know Your Meme · What Was General Grant Doing On The Thermostat?",
+      "url": "https://knowyourmeme.com/memes/what-was-general-grant-doing-on-the-thermostat"
+     }
+    ]
+   },
+   "product": {
+    "name": "COZEWARE Visio Series 12,000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump",
+    "url": "https://www.cozeware.com/products/12000-btu-20-seer2-mini-split-air-conditioner-230v-ac-p-8862.html"
+   },
+   "captions": {
+    "Instagram": "What was he doing on the thermostat? Every house has a thermostat standoff. Ours ended with a figurine on the bookshelf and a Visio mini split on the wall.\n\nRemote, app or voice, so nobody has to touch the wall.\n\nWho controls the temperature at your place?",
+    "Facebook": "What was he doing on the thermostat? Every house has a thermostat standoff. Ours ended with the figurine on the bookshelf and a Visio mini split on the wall, run from the remote, the app or your voice.\n\nWho controls the temperature at your place?",
+    "X": "What was he doing on the thermostat? Every house has a standoff. Ours ended with the Visio mini split: remote, app or voice, nobody touches the wall."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "OE-B-G1",
+   "brand": "OEDRO",
+   "type": "giveaway",
+   "status": "review",
+   "title": "LEGO Ferrari On The Cover",
+   "zh": "抽奖第一轮提醒帖备选：LEGO Technic Ferrari 488 Pista 停在 Tacoma 硬折盖上，两个人蹲着量尺寸。图里有奖品和钩子，规则在配文里。",
+   "image": "assets/pool/oedro-lego-giveaway-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "product": {
+    "name": "OEDRO FRP Hard Tri-fold Tonneau Cover, Toyota Tacoma 2016-2023 (excl. Trail Edition), 5 ft bed",
+    "url": "https://www.oedro.com/products/oedro-2016-2023-5ft-toyota-tacoma-tonneau-cover-3011-p-5878.html"
+   },
+   "captions": {
+    "Instagram": "If you’re usually the one finding the piece somebody dropped under the workbench, we figured you deserved a build of your own.\n\nThree of you will each get a LEGO Technic Ferrari 488 Pista. Ours is parked on the hard cover that fits a 2016 to 2023 Tacoma with a 5 ft bed.\n\nWhat would you move off your workbench to make a parking spot for yours?\n\nTo enter, follow us on Instagram, Facebook, X or Threads. On that same platform, like the original giveaway post and tag one friend in a comment on it.\nFor one extra entry, share that post to your Instagram Story and tag @oedroautoparts. Up to two entries total per person across all platforms.\nOpen to legal residents of the 48 contiguous states and DC who are at least 18 and have reached the age of majority where they live. No purchase necessary.\nEnter by December 4, 2026, at 11:59 p.m. ET. Full rules here. https://docs.google.com/document/d/e/2PACX-1vTVTzLQbo1QuHDgQ35lVmwLayXdMdV7gTEt_JbZuzMsi030L79SKqfQ4Pwmyk17sBf4nWmCCtIYP62_/pub",
+    "Facebook": "If you’re usually the one finding the piece somebody dropped under the workbench, we figured you deserved a build of your own.\n\nThree of you will each get a LEGO Technic Ferrari 488 Pista. Ours is parked on the hard cover that fits a 2016 to 2023 Tacoma with a 5 ft bed.\n\nWhat would you move off your workbench to make a parking spot for yours?\n\nTo enter, follow us on Instagram, Facebook, X or Threads. On that same platform, like the original giveaway post and tag one friend in a comment on it.\nFor one extra entry, share that post to your Instagram Story and tag @oedroautoparts. Up to two entries total per person across all platforms.\nOpen to legal residents of the 48 contiguous states and DC who are at least 18 and have reached the age of majority where they live. No purchase necessary.\nEnter by December 4, 2026, at 11:59 p.m. ET. Full rules here. https://docs.google.com/document/d/e/2PACX-1vTVTzLQbo1QuHDgQ35lVmwLayXdMdV7gTEt_JbZuzMsi030L79SKqfQ4Pwmyk17sBf4nWmCCtIYP62_/pub"
+   },
+   "retired": "2026-12-11 新规下架：图上写了「3 WINNERS」这类数量，而且是第一轮抽奖的备选，活动已过"
+  },
+  {
+   "id": "CZ-B-G1",
+   "brand": "Cozeware",
+   "type": "giveaway",
+   "status": "review",
+   "title": "Win This Stanley",
+   "zh": "抽奖第一轮提醒帖备选：Stanley 保温杯、猫睡在沙发上，墙上的 Cozeware 挂机在背景里。图里有奖品和钩子，规则在配文里。",
+   "image": "assets/pool/cozeware-stanley-giveaway-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "product": {
+    "name": "COZEWARE Visio Series 12,000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump",
+    "url": "https://www.cozeware.com/products/12000-btu-20-seer2-mini-split-air-conditioner-230v-ac-p-8862.html"
+   },
+   "captions": {
+    "Instagram": "You shouldn’t have to wake a sleeping cat just to reach your water. We thought a few of you could use a cup of your own.\n\nWe’re giving three people a Stanley Quencher H2.0 FlowState Tumbler, 40 oz each. What would you offer your cat to get your cup back?\n\nTo enter, follow Cozeware here, like the giveaway post and tag one friend in a comment on it.\nFor one extra entry, share the giveaway post to your Instagram Story and tag @cozeware. You can enter twice in total across all platforms.\nEntry is free from November 27, 2026, at 12:00 a.m. ET through December 4, 2026, at 11:59 p.m. ET. It’s open to legal residents of the 48 contiguous states and DC who are at least 18 and have reached the age of majority where they live.\nEmployees of Cozeware, its affiliates and its promotion agencies, and members of their households, aren’t eligible. Full rules: https://docs.google.com/document/d/e/2PACX-1vSwZRbZrCTI3KDqqRJoG4kTua6yApjQf0kZZ59c3eEgL8usKZe7TcieI41_sW6fOPFJgLnOfmfHs7OM/pub",
+    "Facebook": "You shouldn’t have to wake a sleeping cat just to reach your water. We thought a few of you could use a cup of your own.\n\nWe’re giving three people a Stanley Quencher H2.0 FlowState Tumbler, 40 oz each. What would you offer your cat to get your cup back?\n\nTo enter, follow Cozeware here, like the giveaway post and tag one friend in a comment on it.\nFor one extra entry, share the giveaway post to your Instagram Story and tag @cozeware. You can enter twice in total across all platforms.\nEntry is free from November 27, 2026, at 12:00 a.m. ET through December 4, 2026, at 11:59 p.m. ET. It’s open to legal residents of the 48 contiguous states and DC who are at least 18 and have reached the age of majority where they live.\nEmployees of Cozeware, its affiliates and its promotion agencies, and members of their households, aren’t eligible. Full rules: https://docs.google.com/document/d/e/2PACX-1vSwZRbZrCTI3KDqqRJoG4kTua6yApjQf0kZZ59c3eEgL8usKZe7TcieI41_sW6fOPFJgLnOfmfHs7OM/pub"
+   },
+   "retired": "2026-12-11 新规下架：图上写了「3 WINNERS」这类数量，而且是第一轮抽奖的备选，活动已过"
+  },
+  {
+   "id": "CZ-B-M3",
+   "brand": "Cozeware",
+   "type": "trend",
+   "status": "review",
+   "title": "This Is Fine, Window Shut",
+   "zh": "窗从周一关到现在，他硬说没事、她拿文件夹扇风，装上 FreshFlow 后才真的没事。（写实组图）",
+   "image": "assets/pool/cozeware-this-is-fine-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "meme": {
+    "name": "“This Is Fine”：着火的房间里，主角淡定喝咖啡说“这没事”",
+    "how": "借“明明很糟却说没事”的构思，角色是我们自己的 Oolong 和 Tuftle，没有原作角色或画面。",
+    "date": "经典常青梗（2013 年起）",
+    "sources": [
+     {
+      "label": "Know Your Meme · This Is Fine",
+      "url": "https://knowyourmeme.com/memes/this-is-fine"
+     }
+    ]
+   },
+   "product": {
+    "name": "COZEWARE FreshFlow Pro window-mounted fresh air unit",
+    "url": "https://www.cozeware.com/promo/freshflow-early-access-a-165.html"
+   },
+   "captions": {
+    "Instagram": "Window shut since Monday, and the room has opinions. He says this is fine. She's fanning herself and disagrees.\n\nFreshFlow Pro sits in a compatible vertical sliding window and brings filtered outdoor air in while the window stays closed.\n\nHow many days has your window stayed shut?",
+    "Facebook": "Window shut since Monday, and the room has opinions. He says this is fine. She's fanning herself and disagrees. FreshFlow Pro sits in a compatible vertical sliding window and brings filtered outdoor air in while the window stays closed.\n\nHow many days has your window stayed shut?",
+    "X": "Window shut since Monday. He says it's fine. She's fanning herself. FreshFlow Pro brings filtered outdoor air in through a compatible vertical sliding window."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图；图上写了星期"
+  },
+  {
+   "id": "OE-B-S1",
+   "brand": "OEDRO",
+   "type": "product",
+   "status": "review",
+   "title": "Saturday Project",
+   "zh": "三张组图：周五晚拆开 Jeep 前保险杠的箱子，周六上午靠原厂孔位螺栓装好，不用钻孔。",
+   "image": [
+    "assets/pool/oedro-jeep-bumper-install-1205.jpg",
+    "assets/pool/oedro-jeep-bumper-detail-1205.jpg",
+    "assets/pool/oedro-jeep-bumper-trail-1205.jpg"
+   ],
+   "w": 1080,
+   "h": 1350,
+   "product": {
+    "name": "OEDRO Front Bumper for 2007-2018 Jeep Wrangler JK and Unlimited, rock crawler bumper with winch plate mounting, 4 LED lights and 2 D-rings",
+    "url": "https://www.oedro.com/products/oedro-front-bumper-for-2007-2018-jeep-wrangler-jk-unlimited-rock-crawler-bumper-with-winch-plate-p-5395.html"
+   },
+   "captions": {
+    "Instagram": "Friday night, you crack the box just to have a look. Five minutes later you’re hunting for your ratchet.\nThis OEDRO bumper fits 2007 to 2018 Jeep Wrangler JKs, including the Unlimited. Where’s yours headed for lunch?",
+    "Facebook": "Friday night, you crack the box just to have a look. Five minutes later you’re hunting for your ratchet.\nThis OEDRO bumper fits 2007 to 2018 Jeep Wrangler JKs, including the Unlimited. Where’s yours headed for lunch?",
+    "X": "Friday night, you crack the box just to have a look. Five minutes later you’re hunting for your ratchet.\nThis OEDRO bumper fits 2007 to 2018 Jeep Wrangler JKs, including the Unlimited. Where’s yours headed for lunch?"
+   },
+   "retired": "2026-12-11 新规下架：图上写了数量（四盏灯、两个 D 环）和「45 分钟」这类说法"
+  },
+  {
+   "id": "OE-B-S2",
+   "brand": "OEDRO",
+   "type": "product",
+   "status": "review",
+   "title": "Room For Bigger Tires",
+   "zh": "三张组图：越野回来轮拱上全是泥沙划痕，装上平板式轮拱，给下一次换更大的轮胎留出空间。",
+   "image": [
+    "assets/pool/oedro-fender-mud-1205.jpg",
+    "assets/pool/oedro-fender-set-1205.jpg",
+    "assets/pool/oedro-fender-fitted-1205.jpg"
+   ],
+   "w": 1080,
+   "h": 1350,
+   "product": {
+    "name": "OEDRO Solid Steel Fender Flares for 2007-2018 Jeep Wrangler JK and Unlimited, off-road flat style, front and rear 4-piece set",
+    "url": "https://www.oedro.com/products/oedro-solid-steel-fender-flares-competible-with-2007-2018-jeep-wrangler-jk-unlimited-off-road-front-rear-flat-4-pcs-set-p-5393.html"
+   },
+   "captions": {
+    "Instagram": "You hose off the Jeep and there’s still half a trail in the wheel wells.\nWhich tires would you pair with these OEDRO flares on your 2007-2018 Jeep Wrangler JK or JK Unlimited?",
+    "Facebook": "You hose off the Jeep and there’s still half a trail in the wheel wells.\nWhich tires would you pair with these OEDRO flares on your 2007-2018 Jeep Wrangler JK or JK Unlimited?",
+    "X": "You hose off the Jeep and there’s still half a trail in the wheel wells.\nWhich tires would you pair with these OEDRO flares on your 2007-2018 Jeep Wrangler JK or JK Unlimited?"
+   },
+   "retired": "2026-12-11 新规下架：图上写了适配年份和车型、四件套数量"
+  },
+  {
+   "id": "OE-P01",
+   "brand": "OEDRO",
+   "type": "product",
+   "status": "review",
+   "title": "Muddy Boots, Clean Car",
+   "zh": "雨中徒步回来，泥靴直接踩进 Model Y，脚垫凸起的边把泥水留住，回家用水管一冲就好。含产品悬浮特写。",
+   "image": "assets/pool/oedro-trail-mud-liner-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "product": {
+    "name": "OEDRO Floor Mats, Tesla Model Y Juniper 2025-2026 5-seater, 9-piece all-weather TPE set",
+    "url": "https://www.oedro.com/products/oedro-floor-mats-fits-tesla-model-y-juniper-2025-2026-5-seater-custom-fit-all-weather-tpe-floor-liners-cargo-trunk-mat-set-with-backrest-protection-9pcs-model-y-interior-accessories-p-10296.html"
+   },
+   "captions": {
+    "Instagram": "Rainy trailhead, muddy boots, brand new Model Y. Fair test.\n\nThe raised edge and deep grooves on the mat hold the mess, so you hose it off in the driveway and slide it back in. Made for the 2025-2026 Model Y Juniper, five seat only, so check your trim first.\n\nWhat's the muddiest place your boots went this fall?",
+    "Facebook": "Rainy trailhead, muddy boots, brand new Model Y. We call that a fair test. The raised edge and deep grooves on the mat hold the mess until you hose it off at home. Fits the 2025-2026 Model Y Juniper, five seat only.\n\nWhat's the muddiest place your boots went this fall?",
+    "X": "Muddy trailhead boots, brand new Model Y. The raised edge keeps the mess on the mat and the hose does the rest. Fits the 2025-2026 Model Y Juniper, five seat."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图；图上写了车型和座位数"
+  },
+  {
+   "id": "OE-P02",
+   "brand": "OEDRO",
+   "type": "product",
+   "status": "review",
+   "title": "Mulch Day In The Rain",
+   "zh": "下雨天也要去买覆盖土：货装好、硬折盖合上上锁，到家车斗里还是干的。含产品悬浮特写。",
+   "image": "assets/pool/oedro-rain-mulch-cover-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "product": {
+    "name": "OEDRO FRP Hard Tri-fold Tonneau Cover, Toyota Tacoma 2016-2023 (excl. Trail Edition), 5 ft bed",
+    "url": "https://www.oedro.com/products/oedro-2016-2023-5ft-toyota-tacoma-tonneau-cover-3011-p-5878.html"
+   },
+   "captions": {
+    "Instagram": "Mulch day in the rain is still mulch day. Bags in, cover folded shut, lock clicked, and the bed stays dry all the way home.\n\nThe hard tri-fold cover has a wear-resistant, waterproof surface. Fits the 2016-2023 Tacoma with the 5 ft bed (not the Trail Edition).\n\nWhat's the soggiest thing you've ever hauled home?",
+    "Facebook": "Mulch day in the rain is still mulch day. Bags in, hard tri-fold cover shut and locked, bed dry all the way home. Fits the 2016-2023 Tacoma with the 5 ft bed, not the Trail Edition.\n\nWhat's the soggiest thing you've hauled home?",
+    "X": "Rain forecast, mulch day anyway. Fold the cover shut, lock it, and the bed stays dry. Hard tri-fold cover for the 2016-2023 Tacoma, 5 ft bed (not the Trail Edition)."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图；图上写了适配年份和车型"
+  },
+  {
+   "id": "OE-M01",
+   "brand": "OEDRO",
+   "type": "trend",
+   "status": "review",
+   "title": "I Got So Mad I Locked The Toolbox",
+   "zh": "借“I got so mad I…”句式：气到把工具箱锁上，然后扳手还在里面。平静收尾。",
+   "image": "assets/pool/oedro-locked-toolbox-joke-1205.jpg",
+   "w": 1080,
+   "h": 1350,
+   "meme": {
+    "name": "“I got so mad I…”：用一句夸张又没道理的“气到做了某事”收尾的句式",
+    "how": "借这个通用句式。图里没有任何人物、名人、角色或具体视频；主角是原创的车主，产品是我们的工具箱。",
+    "date": "11-8 起，11-20 周榜仍在榜",
+    "sources": [
+     {
+      "label": "Know Your Meme · I Got So Mad I",
+      "url": "https://knowyourmeme.com/memes/i-got-so-mad-trend-meme"
+     }
+    ]
+   },
+   "product": {
+    "name": "OEDRO Truck Bed Storage Tool Box, Ford F-150 2015-2026 passenger side",
+    "url": "https://www.oedro.com/"
+   },
+   "captions": {
+    "Instagram": "I got so mad I locked the toolbox. The wrench was inside. Anyway.\n\nThe lid on our F-150 bed toolbox locks with a combination padlock, so pick a code you'll remember when you're calm. Fits the 2015-2026 F-150, passenger side wheel well.\n\nWhat's the silliest thing you've done while mad at a bolt?",
+    "Facebook": "I got so mad I locked the toolbox. The wrench was inside. Anyway. The lid on our F-150 bed toolbox locks with a combination padlock, so pick a code you'll remember when you're calm. Fits the 2015-2026 F-150, passenger side.\n\nWhat's the silliest thing you've done while mad at a bolt?",
+    "X": "I got so mad I locked the toolbox. The wrench was inside. Anyway. Combination padlock, lockable lid, fits the 2015-2026 F-150 passenger side."
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图；图上写了适配年份和车型"
+  },
+  {
+   "id": "OE-GS01",
+   "brand": "OEDRO",
+   "type": "campaign",
+   "status": "review",
+   "title": "Garage Stories",
+   "zh": "Garage Stories 月评公告图：车主蹲在打开的驾驶门边拍脚垫。（写实，12-08 重出版）",
+   "product": {
+    "name": "OEDRO floor mats",
+    "url": "https://www.oedro.com/category/floor-mats-c-990.html"
+   },
+   "captions": {
+    "Instagram": "Thank you for letting us ride along this year! As a small way of giving something back, Garage Stories has a brand new prize.\n\nShow us your truck or SUV with your OEDRO gear. Every month three of you each pick one item on OEDRO.com up to $150, and we ship it to your door.\n\nTo join December, post your shot with the OEDROBuilt hashtag, tag @oedroautoparts and write \"Garage Stories entry\". You can also drop it in the Garage Stories thread in our Discord. Entries close December 31 and winners are named in early January. Videos rank above photos, so hit record.\n\nWhat's the muddiest thing your floor mats have survived this winter? We've got more fun planned.\n\nFull rules are pinned in that thread, over at discord.gg/CXM9tuFqG7\n#OEDRO #OEDROBuilt #TruckLife #TruckBuild",
+    "Facebook": "Thanks for all the miles this year! As a small way of giving something back, Garage Stories has a new prize.\n\nPost your truck or SUV with your OEDRO gear in December, add #OEDROBuilt, tag OEDRO Office and write \"Garage Stories entry\". Three winners each pick one item on OEDRO.com up to $150, shipped to their door. Got 10 seconds? A video ranks above a photo. We'll name them in early January, and this won't be the last treat.\n\nSo what's riding around in your truck right now that should've been unloaded in October?\n\nFull rules are pinned in our Discord https://discord.gg/CXM9tuFqG7\n#OEDRO #OEDROBuilt",
+    "X": "thanks for the miles this year! show your rig with your OEDRO gear, tag @oedroautoparts, add our OEDROBuilt hashtag and write \"Garage Stories entry\". 3 winners a month each pick 1 item up to $150, shipped. ends Dec 31. rules https://discord.gg/CXM9tuFqG7\n#OEDRO #OEDROBuilt",
+    "Threads": "garage stories has a new prize! show us your truck with your OEDRO gear, tag @oedroautoparts, add the OEDROBuilt topic and write \"Garage Stories entry\". three of you each pick one item up to $150, shipped. video ranks above photos. entries close Dec 31. rules are in our Discord, discord.gg/CXM9tuFqG7\n#TruckLife"
+   },
+   "image": "assets/pool/oedro-garage-stories-1209.jpg",
+   "w": 1080,
+   "h": 1350,
+   "retired": "2026-12-11 新规下架：图上写了 3 winners、金额和包邮这类会变的规则"
+  },
+  {
+   "id": "CZ-HS01",
+   "brand": "Cozeware",
+   "type": "campaign",
+   "status": "review",
+   "title": "Home Stories",
+   "zh": "Home Stories 月评公告图：客厅里举手机拍墙上的室内机，桌上放着礼卡。（写实）",
+   "product": {
+    "name": "Cozeware mini split",
+    "url": "https://www.cozeware.com/"
+   },
+   "captions": {
+    "Instagram": "Thank you for letting us into your rooms this year! As a small way of giving something back, we're opening Home Stories.\n\nShow us the spot your Cozeware looks after. Every month one of you gets a $100 Amazon gift card for whatever that room is missing next.\n\nTo join December, post your shot with the CozewareHome hashtag, tag @cozeware and write \"Home Stories entry\". You can also share it in show-off in our Discord. Entries close December 31 and the winner is named in early January. Videos rank above photos, so give us a little tour.\n\nWho has claimed the comfiest seat at your place? We've got more cozy plans.\n\nFull rules are pinned in show-off. New here? Tap verify first, over at discord.gg/jSNeFnDmpy\n#Cozeware #CozewareHome #HomeComfort #CozyCorner",
+    "Facebook": "Thanks for having us in your home this year! As a small way of giving something back, we're opening Home Stories.\n\nPost the room your Cozeware looks after in December, add #CozewareHome, tag Cozeware and write \"Home Stories entry\". One winner gets a $100 Amazon gift card, and a 10 second video ranks above a photo. We'll share the name in early January, and this won't be the last treat.\n\nWhich chair in your house is officially a coat rack by now?\n\nFull rules are pinned in show-off, just tap verify first https://discord.gg/jSNeFnDmpy\n#Cozeware #CozewareHome",
+    "X": "thanks for having us in your home this year! show the room your Cozeware looks after, tag @cozewareac, add our CozewareHome hashtag and write \"Home Stories entry\". one $100 Amazon gift card a month. ends Dec 31. rules after verify https://discord.gg/jSNeFnDmpy\n#Cozeware #CozewareHome",
+    "Threads": "home stories is open! show us the room your Cozeware looks after, tag @cozeware, add the CozewareHome topic and write \"Home Stories entry\". one of you gets a $100 Amazon gift card. video ranks above photos. entries close Dec 31. rules are in our Discord after verify, discord.gg/jSNeFnDmpy\n#HomeComfort"
+   },
+   "image": "assets/pool/cozeware-home-stories-1208.jpg",
+   "w": 1080,
+   "h": 1350,
+   "retired": "2026-12-11 新规下架：图上写了礼卡金额这类会变的规则"
+  },
+  {
+   "id": "CZ-N1",
+   "brand": "Cozeware",
+   "type": "product",
+   "status": "review",
+   "title": "Garage Season, December Edition",
+   "zh": "车库做木工的人 4 月到 10 月才敢动手。同一个车库、同一个人，12 月穿羽绒服哈着白气磨架子；后墙装上 Visio 壁挂机后，T 恤袖子卷起来，架子终于做完。（写实组图）",
+   "image": "assets/pool/cozeware-garage-season-1211.jpg",
+   "w": 1122,
+   "h": 1402,
+   "product": {
+    "name": "COZEWARE Visio Series 12,000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump",
+    "url": "https://www.cozeware.com/products/12000-btu-20-seer2-mini-split-air-conditioner-230v-ac-p-8862.html"
+   },
+   "captions": {
+    "Instagram": "Garage season used to run April to October. The bookshelf you started in September just sat there, half sanded, waiting for spring.\n\nThis garage got a Cozeware Visio 12,000 BTU mini split on the back wall. It heats and cools spaces up to about 750 square feet, so the shelf gets finished in December.\n\nWhat's been waiting on a warmer garage at your place?\n\n#Cozeware #MiniSplit #MiniSplitAC #HomeUpgrade",
+    "Facebook": "Garage season used to run April to October, and the half-sanded bookshelf waited all winter. This garage has a Cozeware Visio 12,000 BTU mini split on the back wall. It heats and cools spaces up to about 750 square feet, and you can run it from a remote or an app.\n\nWhat project is waiting on a warmer garage at your place?\n\n#Cozeware #MiniSplit",
+    "X": "garage season: april to october. unless the back wall has a Visio 12,000 BTU mini split. then december counts too. what's waiting on a warmer garage at your place?\n\n#Cozeware #MiniSplit",
+    "Threads": "garage season used to end in october and the half-sanded bookshelf had to wait for spring. what project is waiting on a warmer garage at your place?\n\n#MiniSplit"
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图；图上写了月份"
+  },
+  {
+   "id": "CZ-N2",
+   "brand": "Cozeware",
+   "type": "product",
+   "status": "review",
+   "title": "The Heater Count",
+   "zh": "客厅里先是 1 个取暖器，然后变成 3 个加一排延长线，猫在中间看戏；最后一格同一个客厅，地上干干净净，墙上装了 Visio，人窝在沙发上喝茶。（写实组图）",
+   "image": "assets/pool/cozeware-heater-count-1211.jpg",
+   "w": 1086,
+   "h": 1448,
+   "product": {
+    "name": "COZEWARE Visio Series 12,000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump",
+    "url": "https://www.cozeware.com/products/12000-btu-20-seer2-mini-split-air-conditioner-230v-ac-p-8862.html"
+   },
+   "captions": {
+    "Instagram": "1 space heater. Then 3, plus a power strip and a cord you have to step over with the laundry. The cat watched the whole thing.\n\nThen a Cozeware Visio 12,000 BTU mini split went up on the wall. It heats and cools rooms up to about 750 square feet, runs from a remote or an app, and the floor is just a floor again.\n\nHow many heaters did your living room get this winter?\n\n#Cozeware #HomeComfort #WinterComfort #AllSeasonComfort",
+    "Facebook": "The heater count went 1, then 3, then a power strip and a cord everyone steps over. This living room now has a Cozeware Visio 12,000 BTU mini split on the wall instead. It heats and cools rooms up to about 750 square feet, and you can run it from a remote or an app.\n\nHow many heaters did your living room get this winter?\n\n#Cozeware #HomeComfort",
+    "X": "heater count in the living room: 1, then 3, then a power strip nobody can step over. now it's 1 wall unit and a clear floor. Visio 12,000 BTU mini split, heats and cools. what's your heater count?\n\n#Cozeware #HomeComfort",
+    "Threads": "the heater count in the living room went 1, 3, and then 1 power strip too many. the cat watched all of it. what's your heater count this winter?\n\n#HomeComfort"
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图；图上写了数量"
+  },
+  {
+   "id": "CZ-N3",
+   "brand": "Cozeware",
+   "type": "product",
+   "status": "review",
+   "title": "Snow Outside, T-Shirt Inside",
+   "zh": "普通客厅的大窗户外下着雪，屋里的人穿长袖 T 恤光脚看书，叠好的毯子放在一边没打开；墙上的 Visio 是画面里最醒目的白色长条。（写实单图）",
+   "image": "assets/pool/cozeware-snow-tshirt-1211.jpg",
+   "w": 1092,
+   "h": 1440,
+   "product": {
+    "name": "COZEWARE Visio Series 12,000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump",
+    "url": "https://www.cozeware.com/products/12000-btu-20-seer2-mini-split-air-conditioner-230v-ac-p-8862.html"
+   },
+   "captions": {
+    "Instagram": "Snow on the lawn, a long-sleeve tee in the armchair, and a blanket that's still folded. This living room used to be a 2-sweater room.\n\nThe Cozeware Visio 12,000 BTU mini split on the wall heats and cools rooms up to about 750 square feet, and you can run it from a remote or an app.\n\nWhat's the coldest room in your house?\n\n#Cozeware #MiniSplit #HomeUpgrade",
+    "Facebook": "Snow outside, long-sleeve tee inside, blanket still folded. This living room used to be a 2-sweater room. The Cozeware Visio 12,000 BTU mini split on the wall heats and cools rooms up to about 750 square feet, and you can run it from a remote or an app.\n\nWhat's the coldest room in your house?\n\n#Cozeware #MiniSplit",
+    "X": "snow outside. t-shirt inside. the blanket is still folded. Visio 12,000 BTU mini split, heats and cools rooms up to about 750 sq ft. what's the coldest room at your place?\n\n#Cozeware #MiniSplit",
+    "Threads": "snow outside, t-shirt inside, and the blanket never even came out. what's the coldest room at your place?\n\n#MiniSplit"
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "CZ-N4",
+   "brand": "Cozeware",
+   "type": "product",
+   "status": "review",
+   "title": "Me at 2 A.M.",
+   "zh": "凌晨 2 点被冷醒，要摸黑走过三个房间去调恒温器；换成在被窝里用手机调（语音也行），墙上的 Visio 屏幕在黑暗里亮着柔光。（写实组图）",
+   "image": "assets/pool/cozeware-2am-1211.jpg",
+   "w": 1092,
+   "h": 1440,
+   "product": {
+    "name": "COZEWARE Visio Series 12,000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump",
+    "url": "https://www.cozeware.com/products/12000-btu-20-seer2-mini-split-air-conditioner-230v-ac-p-8862.html"
+   },
+   "captions": {
+    "Instagram": "2 a.m. and the room is cold. The thermostat is 3 rooms away. The duvet is not going anywhere.\n\nThe Cozeware Visio 12,000 BTU mini split heats and cools rooms up to about 750 square feet, and it takes settings from a remote, an app, or voice control through Alexa or Google Assistant. All of them work from bed.\n\nWould you get up, or reach for the phone?\n\n#Cozeware #HomeComfort #HomeHumor",
+    "Facebook": "2 a.m., cold room, thermostat 3 rooms away, duvet staying put. The Cozeware Visio 12,000 BTU mini split heats and cools rooms up to about 750 square feet and takes settings from a remote, an app, or voice control through Alexa or Google Assistant, so the whole thing can be done from bed.\n\nWould you get up, or reach for the phone?\n\n#Cozeware #HomeComfort",
+    "X": "2 a.m., the room is cold, the thermostat is 3 rooms away, the duvet is staying put. the Visio 12,000 BTU mini split takes a remote, an app or voice control (Alexa, Google Assistant). from bed. you getting up?\n\n#Cozeware #HomeComfort",
+    "Threads": "2 a.m., cold room, thermostat 3 rooms away. the duvet is not moving. would you get up or reach for the phone?\n\n#HomeComfort"
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图；图上写了时间"
+  },
+  {
+   "id": "CZ-N5",
+   "brand": "Cozeware",
+   "type": "product",
+   "status": "review",
+   "title": "The Dog Knows",
+   "zh": "同一个客厅，左格：天冷，狗蜷成一团窝在暖气片旁的毯子上，只露鼻子；右格：墙上的 Visio 开了以后，狗四脚朝天躺在地毯上，头顶就是 Visio。（写实组图）",
+   "image": "assets/pool/cozeware-dog-warm-spot-1211.jpg",
+   "w": 1122,
+   "h": 1402,
+   "product": {
+    "name": "COZEWARE Visio Series 12,000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump",
+    "url": "https://www.cozeware.com/products/12000-btu-20-seer2-mini-split-air-conditioner-230v-ac-p-8862.html"
+   },
+   "captions": {
+    "Instagram": "The room was cold, so the dog curled into a tight ball on the blanket by the radiator. Then the Cozeware Visio 12,000 BTU mini split on the wall went on, and the dog worked out the rest on its own.\n\nIt heats and cools rooms up to about 750 square feet, and you can set it from a remote or an app. The dog doesn't need either.\n\nWho finds the warm spot first at your place?\n\n#Cozeware #HomeComfort #HomeHumor",
+    "Facebook": "The room was cold, so the dog curled into a tight ball on the blanket by the radiator. Then the Cozeware Visio 12,000 BTU mini split on the wall went on, and the dog worked out the rest on its own. It heats and cools rooms up to about 750 square feet, and you can set it from a remote or an app.\n\nWho finds the warm spot first at your place?\n\n#Cozeware #HomeComfort",
+    "X": "cold room: the dog is a tight ball by the radiator. then the Visio 12,000 BTU mini split went on and the dog went belly up. who finds the warm spot first at your place?\n\n#Cozeware #HomeComfort",
+    "Threads": "cold room, tight ball. warm room, belly up. the dog figured it out before anyone else did. who finds the warm spot first at your place?\n\n#HomeComfort"
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "OE-N1",
+   "brand": "OEDRO",
+   "type": "product",
+   "status": "review",
+   "title": "Same Storm, Same Groceries",
+   "zh": "同一场雪、同一袋杂货。左边敞开的货箱里杂货泡在雪水里；右边 Tacoma 货箱盖卷开一截，杂货干干的。（写实组图）",
+   "image": "assets/pool/oedro-snow-groceries-1211.jpg",
+   "w": 1092,
+   "h": 1440,
+   "product": {
+    "name": "OEDRO 5FT Soft Roll-Up Tonneau Cover for Toyota Tacoma 2024-2026 (Excl. Trail Edition), 5 ft bed with track rail system",
+    "url": "https://www.oedro.com/products/5ft-soft-roll-up-tonneau-cover-fits-for-toyota-tacoma-2024-2025-excl-trail-edition-5-605-inch-bed-with-track-rail-system-durable-double-layer-pvc-p-7235.html"
+   },
+   "captions": {
+    "Instagram": "Same storm, same groceries. The open bed got a paper bag that gave up on the way home.\n\nThe bed under the OEDRO soft roll-up cover stayed dry. Fits the 2024-2026 Tacoma with the 5 ft bed and track rail system, Trail Edition excluded.\n\nWhat's the worst thing you ever found sitting in a wet truck bed?\n\n#OEDRO #TruckAccessories #TonneauCover #Tacoma",
+    "Facebook": "Same storm, same groceries. The open bed got a paper bag that gave up halfway home. The bed under the OEDRO soft roll-up cover stayed dry. It fits the 2024-2026 Tacoma with the 5 ft bed and track rail system, Trail Edition excluded.\n\nWhat's the worst thing you've found in a wet truck bed?\n\n#OEDRO #TruckAccessories",
+    "X": "same storm, same groceries. 1 bed got soggy bags, 1 stayed dry under an OEDRO soft roll-up cover. fits the 2024-2026 Tacoma with the 5 ft bed. worst thing you've found in a wet bed?\n\n#OEDRO #TruckAccessories",
+    "Threads": "same storm, same groceries, and only 1 truck bed had a cover. what's the worst thing you've found in a wet truck bed?\n\n#TruckAccessories"
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "OE-N2",
+   "brand": "OEDRO",
+   "type": "product",
+   "status": "review",
+   "title": "Ski Day, Passenger Seat",
+   "zh": "滑完雪的 Crosstrek 副驾脚下，雪靴带进来的雪化成一摊水，OEDRO 脚垫兜着；车主在雪地停车场把脚垫端起来，把雪水倒在雪里，下面的地毯是干的。（写实组图）",
+   "image": "assets/pool/oedro-ski-liner-1211.jpg",
+   "w": 1086,
+   "h": 1448,
+   "product": {
+    "name": "OEDRO Floor Mats Liners All-Weather TPE for 2018-2023 Subaru Crosstrek / Impreza",
+    "url": "https://www.oedro.com/products/oedro-2018-2023-subaru-crosstrek-floor-mats-liners-1258-p-5870.html"
+   },
+   "captions": {
+    "Instagram": "Ski day ends. The boots go in the passenger footwell, and all that snow melts into 1 cold puddle.\n\nOn this Crosstrek it melts into the liner, and the liner comes out of the car and gets tipped into the snow. OEDRO custom-fit all-weather liners, made for the 2018-2023 Subaru Crosstrek and Impreza.\n\nWhere do your ski boots ride home?\n\n#OEDRO #CarCare #WinterDriving #RoadTripReady",
+    "Facebook": "Ski day ends. The boots go in the passenger footwell and all that snow melts into 1 cold puddle. On this Crosstrek it melts into the liner, and the liner comes out and gets tipped into the snow. OEDRO custom-fit all-weather liners fit the 2018-2023 Subaru Crosstrek and Impreza.\n\nWhere do your ski boots ride home?\n\n#OEDRO #CarCare",
+    "X": "ski boots in the passenger footwell. all that snow melts into 1 puddle. with an OEDRO liner the puddle comes out of the car and gets tipped into the snow. fits the 2018-2023 Crosstrek and Impreza. where do your boots ride home?\n\n#OEDRO #CarCare",
+    "Threads": "ski day ends and the boots melt into 1 cold puddle in the footwell. where do your ski boots ride home?\n\n#CarCare"
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图"
+  },
+  {
+   "id": "OE-N3",
+   "brand": "OEDRO",
+   "type": "product",
+   "status": "review",
+   "title": "The 7:42 Climb",
+   "zh": "上学的早晨 7:42，左边爸爸抓着孩子书包带把他举上高高的 Gladiator；右边装了两级踏板，孩子自己踩上去，爸爸端着咖啡。（写实组图）",
+   "image": "assets/pool/oedro-school-climb-1211.jpg",
+   "w": 1122,
+   "h": 1402,
+   "product": {
+    "name": "OEDRO 6 Inch Running Boards for 2020-2027 Jeep Gladiator JT 4 Door, two-stair bolt-on steel side steps",
+    "url": "https://www.oedro.com/products/2020-2024-jeep-gladiator-jt-4-door-running-boards-0171-p-6761.html"
+   },
+   "captions": {
+    "Instagram": "7:42 a.m. and the school-run climb is on. The old way was dad's hands under a backpack strap and a lot of hoping.\n\nThe new way is a 2-stair OEDRO running board, a kid who steps up on his own, and a dad who finally gets to hold his coffee. Fits the 2020-2027 Jeep Gladiator JT 4 Door.\n\nHow does your kid get into the truck?\n\n#OEDRO #TruckAccessories #RunningBoards #TruckBuild",
+    "Facebook": "7:42 a.m. and the school-run climb is on. The old way was dad's hands under a backpack strap. The new way is a 2-stair OEDRO running board, a kid who steps up on his own, and a dad who finally gets to hold his coffee. They fit the 2020-2027 Jeep Gladiator JT 4 Door.\n\nHow does your kid get into the truck?\n\n#OEDRO #TruckAccessories",
+    "X": "7:42 a.m. school-run climb. the old way was dad, a backpack strap and hope. the new way is 2-stair OEDRO running boards and a coffee for dad. fits the 2020-2027 Gladiator JT 4 Door. how does your kid get in?\n\n#OEDRO #TruckAccessories",
+    "Threads": "7:42 a.m. and dad is still lifting a kid into a tall truck by the backpack strap. how does your kid get in?\n\n#TruckAccessories"
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图；图上写了时间"
+  },
+  {
+   "id": "OE-N4",
+   "brand": "OEDRO",
+   "type": "product",
+   "status": "review",
+   "title": "Road Trip Snack Math",
+   "zh": "去外婆家的第 4 个小时，7 座 Suburban 第二排脚下全是饼干渣和果汁印；休息站停车，爸爸把整张 OEDRO 脚垫端起来，在垃圾桶上一抖，车内干净了。（写实组图）",
+   "image": "assets/pool/oedro-snack-math-1211.jpg",
+   "w": 1092,
+   "h": 1440,
+   "product": {
+    "name": "OEDRO Floor Mats & Cargo Mat for 2021-2026 Chevrolet Suburban / GMC Yukon XL 7-Seater, TPE All Weather 3-Row Liners",
+    "url": "https://www.oedro.com/products/all-weather-tpe-floor-mats-liners-for-2021-2025-chevrolet-suburban-gmc-yukon-xl-7-seater-full-set-p-6747.html"
+   },
+   "captions": {
+    "Instagram": "4 hours in, the snack math stops working. Cracker crumbs, 1 orange-juice ring, 1 mitten that isn't anybody's.\n\nAt the rest stop the whole second-row liner comes out, gets a firm shake over the trash can, and goes back in. OEDRO all-weather liners for the 2021-2026 Suburban and Yukon XL, 7-seater with 2nd row bucket seats.\n\nHow many hours does your car stay clean on a road trip?\n\n#OEDRO #SUVAccessories #FloorLiners",
+    "Facebook": "4 hours in, the snack math stops working. At the rest stop the whole second-row liner comes out, gets a firm shake over the trash can, and goes back in. OEDRO all-weather liners fit the 2021-2026 Suburban and Yukon XL 7-seater with 2nd row bucket seats.\n\nHow many hours does your car stay clean on a road trip?\n\n#OEDRO #SUVAccessories",
+    "X": "4 hours into the road trip and the snack math has stopped working. rest stop, liner out, 1 good shake, back in. OEDRO liners fit the 2021-2026 Suburban and Yukon XL 7-seater. how long does your car stay clean?\n\n#OEDRO #SUVAccessories",
+    "Threads": "4 hours in, the snack math stops working. crackers, juice, a stray mitten. how long does your car stay clean on a road trip?\n\n#SUVAccessories"
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图；图上写了几小时"
+  },
+  {
+   "id": "OE-N5",
+   "brand": "OEDRO",
+   "type": "product",
+   "status": "review",
+   "title": "Real Tree People Know",
+   "zh": "每个真树家庭都知道：松针会在车里待到 3 月。这家把树放在 Ford Edge 的货箱垫上，到家把垫子整张拎出来，在雪地上一抖，车里干净得像没拉过树。（写实组图）",
+   "image": "assets/pool/oedro-real-tree-1211.jpg",
+   "w": 1092,
+   "h": 1440,
+   "product": {
+    "name": "OEDRO Custom Fit All-Weather Cargo Liner for 2015-2025 Ford Edge",
+    "url": "https://www.oedro.com/products/cargo-liner-for-2015-2024-ford-edge-custom-fit-all-weather-cargo-trunk-liner-p-5655.html"
+   },
+   "captions": {
+    "Instagram": "Real tree people know the deal. The needles stay in the car until March.\n\nOn this Edge they stayed on the liner. The whole thing lifts out, gets 1 good shake over the snow, and the cargo floor underneath is clean. OEDRO custom-fit all-weather cargo liner for the 2015-2025 Ford Edge.\n\nReal tree or fake tree at your place?\n\n#OEDRO #CarCare #WinterDriving",
+    "Facebook": "Real tree people know the deal. The needles stay in the car until March. On this Edge they stayed on the cargo liner, which lifts out and gets 1 good shake over the snow. OEDRO custom-fit all-weather cargo liner for the 2015-2025 Ford Edge.\n\nReal tree or fake tree at your place?\n\n#OEDRO #CarCare",
+    "X": "real tree people know: the needles stay in the car until march. unless they stayed on a cargo liner that comes out in 1 piece and shakes clean. OEDRO liner, fits the 2015-2025 Ford Edge. real tree or fake?\n\n#OEDRO #CarCare",
+    "Threads": "real tree people know the needles stay in the car until march. real tree or fake tree at your place?\n\n#CarCare"
+   },
+   "retired": "2026-12-11 新规下架：一张图里塞了多格，新规要一镜一张的 3 到 5 张组图；图上写了月份"
+  }
+ ]
+}

@@ -133,3 +133,5 @@
 .pool-video video { display: block; inline-size: auto; max-inline-size: 100%; block-size: min(640px, 72vh); aspect-ratio: var(--feed-ratio, .5625); border-radius: 10px; background: #000; object-fit: contain; }
 #content .pool-card .pool-product { margin: 0; font-size: 15px; color: var(--text-secondary); }
 @media (max-width: 760px) { .pool-video video { block-size: min(560px, 68vh); } }
+.pool-archive-lede { margin: 8px 0 0; color: var(--text-secondary); font-size: 16px; }
+#content .pool-card .pool-retired { border-left-color: var(--seal, #b5432f); background: rgba(181, 67, 47, .08); }
