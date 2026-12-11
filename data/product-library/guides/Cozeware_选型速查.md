@@ -166,6 +166,34 @@ Professional installation by a qualified HVAC technician is recommended to ensur
 
 （1 个型号页，例：[HAHEAC-VX34K](<https://www.cozeware.com/products/cozeware-34000-btu-19-seer2-ducted-central-air-conditioner-with-air-handler-230v-p-10179.html>)）
 
+## 两条常被问的说法：官网几处怎么写（2026-12-12 逐处对照）
+
+### 「迷你分体机能制热到 5°F」
+
+下表三列分别是：官网商品页规格表的 Ambient Temperature Range；商品页问答「How well does it heat in winter」里写的 heats down to；说明书里逆变机型的制热室外温度范围。说明书是官网附的 PDF，下表取各系列对应那份。
+
+| 系列 | 规格表 | 商品页问答 | 说明书 |
+| --- | --- | --- | --- |
+| Visio | 5 to 125 °F | 5°F | -15°C～24°C（5°F～75°F）；低温型 -20°C～24°C（-4°F～75°F） |
+| Enduring | 5 to 125 °F | 5°F | 同上（同一版说明书文字） |
+| E-Save | -13 to 140 °F | -13°F | -20°C～30°C（-13°F～86°F） |
+| MultiCoze | -13 to 140 °F | **5°F** | -20°C～24°C（-4°F～75°F） |
+| MultiCoze Pro | 5 to 125 °F | 5°F | -25°C～24°C（-13°F～75°F） |
+| Built-In | -4 to 125 °F | 问答里没写 | 室内机、室外机两份说明书没读到制热下限 |
+
+读法：Visio 和 Enduring 的三处都指向 5°F，可以说“官网写明可在室外 5°F 下制热运行”；E-Save 官网写到 -13°F。MultiCoze 的问答写 5°F，规格表和说明书写得更低（-13°F、-4°F）；MultiCoze Pro 的问答写 5°F，说明书写 -13°F。这几处官网自己不一致，照原样并列，写内容时不要对这两个系列写死一个数。官网都没给 5°F 时的制热量，只说“能运行”，不要写成“照样出力”。
+出处：商品页规格表和问答见各型号页链接；说明书为官网附的 User Manual PDF（例：Visio HAHEAC-CZ0018、HAHEAC-DC9K 型号页上的说明书），文字来自 PDF 文字层或本机 OCR。
+
+### 「115V 机型要硬接线」
+
+- 商品页问答（26 个型号页相同，例：[HAHEAC-CZ0018](<https://www.cozeware.com/products/12000-btu-20-seer2-mini-split-air-conditioner-115v-ac-p-8840.html>)）：“115V Option: Hardwired to a standard 115V circuit via breaker panel (not plug-in).”
+- 同页另一条问答：“Yes, a dedicated circuit breaker is necessary. Size it according to the nameplate on the outdoor unit: the rating must be ≥ MCA and ≤ MOP.”
+- 官网博客 Best 115V Mini Split（https://www.cozeware.com/blog-detail/best-115v-mini-split--complete-guide-for-homeowners-b-187.html）：“even when operating at 115V, most systems still require a dedicated circuit instead of direct plug-in use.”
+- 规格表里 115V（及 110V）型号列的电流：HAHEAC-DT9K、HAHEAC-DC9K 为 MCA 14A、MOP 20A；HAHEAC-CZ0018、TS12K115V、DT12K115V 为 MCA 16.7A、MOP 25A；HAHEAC-ZA12K115V 为 MCA 17A、MOP 25A；MultiCoze 110V 型号 MCA 10～17A、MOP 15～25A。规格表没有写“带不带插头”。
+- 官网安装指南：套装内含 11.5 ft 电源线（14AWG，3 芯），E-Save 系列不含。
+- 说明书的通用安全条款里有“insert the power plug correctly and firmly into the socket”这类插头的通用句子，没有针对 115V 型号的接线专页。
+读法：官网明确写了 115V 型号是“硬接线到断路器、不是插头式”（商品页问答，26 个型号页相同），博客和问答也都说要专用回路和断路器。官网没有在规格表或说明书专页把它逐个型号写成“不带插头”，所以对客户可以引用问答原句，同时请客户让持证电工或安装师确认；不要代客户判断具体型号能不能插墙上的插座。
+
 ## 各型号资料
 
 ### HAHEAC-CZ0018｜COZEWARE Visio Series 12000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump, 115V
@@ -544,6 +572,8 @@ Professional installation by a qualified HVAC technician is recommended to ensur
   - Quiet Inverter Technology Keeps Operation Low-Noise for Uninterrupted Comfort Day and Night
   - Supports RS485 and 24V Smart System Integration (Controller Not Included)
   - Wide Voltage (187–253V) Ensures Stable Performance Even Under Fluctuating Power Conditions
+  - Flexible Installation Options (Vertical or Horizontal) Adapt Easily to Different Home Layouts
+  - Professional Installation Is Required to Ensure Safe Operation & Long-term System Reliability
 - 规格：BTU Cooling＝34,000 BTU；BTU Heating＝34,000 BTU；Energy Efficiency Ratio (SEER2)＝19；Energy Efficiency Ratio (HSPF2)＝9；Voltage＝230V；Supply Voltage Range＝187-253V；Fitting Area＝Up to 2000 sq.ft；Ambient Temperature Range＝-4 to 125 °F；Certification＝AHRI; ETL；Assembly Required＝Yes；Max. Fuse Size (MOP)＝35A；Min. Circuit Ampacity (MCA)＝22A；Professional Installation Required＝Yes；Refrigerant Included＝R454B；Controller Type＝RS485 and 24V Controller (Not Included)；Installation Guide Included＝Yes；Intelligent Anti-freezing＝Yes
 - 说明书：[COZEWARE_User_Manual_Indoor_Unit.pdf](<https://img.yitashop.com/doc_sku/sseyybitvg/COZEWARE_User_Manual_Indoor_Unit.pdf>)；[COZEWARE_User_Manual_Outdoor_Unit.pdf](<https://img.yitashop.com/doc_sku/zudaxnzegy/COZEWARE_User_Manual_Outdoor_Unit.pdf>)；[COZEWARE_AHRI_Certification.pdf](<https://img.yitashop.com/doc_sku/lbbybzflor/COZEWARE_AHRI_Certification.pdf>)；[COZEWARE_ETL_Certification.pdf](<https://img.yitashop.com/doc_sku/jtxssomexz/COZEWARE_ETL_Certification.pdf>)
 
@@ -560,6 +590,7 @@ Professional installation by a qualified HVAC technician is recommended to ensur
   - Whole-room 4D Airflow with Up to 750 Sq Ft Fitting Area
   - Clean Air with Pet-safe R32 Refrigerant
   - Smart Control via Cozeware App or Voice - Wi-Fi & Bluetooth Built-in
+  - AHRI and ETL Certified for Reliable Performance
 - 规格：BTU Cooling＝12,000 BTU；BTU Heating＝12,000 BTU；Energy Efficiency Ratio (SEER2)＝20；Energy Efficiency Ratio (HSPF2)＝10；Voltage＝115V；Supply Voltage Range＝98-130V；Max. Fuse Size (MOP)＝25A；Min. Circuit Ampacity (MCA)＝17A；Fitting Area＝Up to 750 sq.ft；Adjustable Air Direction＝Yes；Ambient Temperature Range＝-13 to 140 °F；Intelligent Anti-freezing＝Yes；Setpoint Temperature Range＝61-90 °F；Controller Type＝Remote & APP Control；Voice Control＝Cozeware APP; Google Assistant; Alexa；Timer＝24 hours；Refrigerant Included＝R32；Certification＝AHRI; ETL；Warranty＝5-Year Full Warranty; 7-Year Warranty on Compressor；Assembly Required＝Yes；Installation Guide Included＝Yes
 - 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/zvgreufzvy/COZEWARE_User_Manual.pdf>)；[COZEWARE_WiFi_App_Guide.pdf](<https://img.yitashop.com/doc_sku/pbucbviqto/COZEWARE_WiFi_App_Guide.pdf>)；[AHRI_Certification.pdf](<https://img.yitashop.com/doc_sku/mcrpfjtqnm/AHRI_Certification.pdf>)；[ETL_Certification.pdf](<https://img.yitashop.com/doc_sku/ltqzrfvmmq/ETL_Certification.pdf>)
 - 商品页质保：5-Year Full Warranty; 7-Year Warranty on Compressor
@@ -577,6 +608,7 @@ Professional installation by a qualified HVAC technician is recommended to ensur
   - Whole-room 4D Airflow with Up to 750 Sq Ft Fitting Area
   - Clean Air with Pet-safe R32 Refrigerant
   - Smart Control via Cozeware App or Voice - Wi-Fi & Bluetooth Built-in
+  - AHRI and ETL Certified for Reliable Performance
 - 规格：BTU Cooling＝12,000 BTU；BTU Heating＝12,000 BTU；Energy Efficiency Ratio (SEER2)＝20；Energy Efficiency Ratio (HSPF2)＝10；Voltage＝230V；Supply Voltage Range＝145-276V；Max. Fuse Size (MOP)＝15A；Min. Circuit Ampacity (MCA)＝11A；Fitting Area＝Up to 750 sq.ft；Adjustable Air Direction＝Yes；Ambient Temperature Range＝-13 to 140 °F；Intelligent Anti-freezing＝Yes；Setpoint Temperature Range＝61-90 °F；Controller Type＝Remote & APP Control；Voice Control＝Cozeware APP; Google Assistant; Alexa；Timer＝24 hours；Refrigerant Included＝R32；Certification＝AHRI; ETL；Warranty＝5-Year Full Warranty; 7-Year Warranty on Compressor；Assembly Required＝Yes；Installation Guide Included＝Yes
 - 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/sirtshzlbs/COZEWARE_User_Manual.pdf>)；[COZEWARE_WiFi_App_Guide.pdf](<https://img.yitashop.com/doc_sku/lvmlcxegtt/COZEWARE_WiFi_App_Guide.pdf>)；[AHRI_Certification.pdf](<https://img.yitashop.com/doc_sku/jvnmczhule/AHRI_Certification.pdf>)；[ETL_Certification.pdf](<https://img.yitashop.com/doc_sku/cnlwkzupcs/ETL_Certification.pdf>)
 - 商品页质保：5-Year Full Warranty; 7-Year Warranty on Compressor
@@ -594,6 +626,7 @@ Professional installation by a qualified HVAC technician is recommended to ensur
   - Whole-room 4D Airflow with Up to 1250 Sq Ft Fitting Area
   - Clean Air with Pet-safe R32 Refrigerant
   - Smart Control via Cozeware App or Voice - Wi-Fi & Bluetooth Built-in
+  - AHRI and ETL Certified for Reliable Performance
 - 规格：BTU Cooling＝18,000 BTU；BTU Heating＝18,000 BTU；Energy Efficiency Ratio (SEER2)＝20；Energy Efficiency Ratio (HSPF2)＝10；Voltage＝230V；Supply Voltage Range＝145-276V；Max. Fuse Size (MOP)＝20A；Min. Circuit Ampacity (MCA)＝13A；Fitting Area＝Up to 1250 sq.ft；Adjustable Air Direction＝Yes；Ambient Temperature Range＝-13 to 140 °F；Intelligent Anti-freezing＝Yes；Setpoint Temperature Range＝61-90 °F；Controller Type＝Remote & APP Control；Voice Control＝Cozeware APP; Google Assistant; Alexa；Timer＝24 hours；Refrigerant Included＝R32；Certification＝AHRI; ETL；Warranty＝5-Year Full Warranty; 7-Year Warranty on Compressor；Assembly Required＝Yes；Installation Guide Included＝Yes
 - 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/iwjafedyrn/COZEWARE_User_Manual.pdf>)；[COZEWARE_WiFi_App_Guide.pdf](<https://img.yitashop.com/doc_sku/yucqitizww/COZEWARE_WiFi_App_Guide.pdf>)；[AHRI_Certification.pdf](<https://img.yitashop.com/doc_sku/xlxjdhaxxt/AHRI_Certification.pdf>)；[ETL_Certification.pdf](<https://img.yitashop.com/doc_sku/deurgiaxma/ETL_Certification.pdf>)
 - 商品页质保：5-Year Full Warranty; 7-Year Warranty on Compressor
@@ -611,6 +644,7 @@ Professional installation by a qualified HVAC technician is recommended to ensur
   - Whole-room 4D Airflow with Up to 1500 Sq Ft Fitting Area
   - Clean Air with Pet-safe R32 Refrigerant
   - Smart Control via Cozeware App or Voice - Wi-Fi & Bluetooth Built-in
+  - AHRI and ETL Certified for Reliable Performance
 - 规格：BTU Cooling＝24,000 BTU；BTU Heating＝24,000 BTU；Energy Efficiency Ratio (SEER2)＝20；Energy Efficiency Ratio (HSPF2)＝9.5；Voltage＝230V；Supply Voltage Range＝145-276V；Max. Fuse Size (MOP)＝30A；Min. Circuit Ampacity (MCA)＝20A；Fitting Area＝Up to 1500 sq.ft；Adjustable Air Direction＝Yes；Ambient Temperature Range＝-13 to 140 °F；Intelligent Anti-freezing＝Yes；Setpoint Temperature Range＝61-90 °F；Controller Type＝Remote & APP Control；Voice Control＝Cozeware APP; Google Assistant; Alexa；Timer＝24 hours；Refrigerant Included＝R32；Certification＝AHRI; ETL；Warranty＝5-Year Full Warranty; 7-Year Warranty on Compressor；Assembly Required＝Yes；Installation Guide Included＝Yes
 - 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/quohqpxvxu/COZEWARE_User_Manual.pdf>)；[COZEWARE_WiFi_App_Guide.pdf](<https://img.yitashop.com/doc_sku/fzeskjvjjx/COZEWARE_WiFi_App_Guide.pdf>)；[AHRI_Certification.pdf](<https://img.yitashop.com/doc_sku/rfuyqoptba/AHRI_Certification.pdf>)；[ETL_Certification.pdf](<https://img.yitashop.com/doc_sku/gdpeymifea/ETL_Certification.pdf>)
 - 商品页质保：5-Year Full Warranty; 7-Year Warranty on Compressor
@@ -688,7 +722,12 @@ For optimal performance, please verify that your planned installation location i
 24,000 BTU Unit Pipelines: 16.4ft Suction Line, 16.4ft Liquid Line, 18ft Signal Cable (16AWG, 4 cores), 11.5ft Power Cord (14AWG, 3 cores), 2 * 6.6ft Drain Hoses
 Exception: E-Save Series do not include the power cord.
 
-## FreshFlow 新风机（官网活动页资料）
+## FreshFlow 窗式新风机（官网和活动页上的资料）
 
-官网 FreshFlow 页（https://www.cozeware.com/promo/freshflow-early-access-a-165.html）横幅上写的：Fresh air for closed-window living；Fresh outdoor air without open window；No drilling；47.1 CFM / 80 m³/h fresh air；H12 HEPA filtration；26 dB quiet operation；Smart App Control。
-官网这一页没有写适用的窗型、窗宽范围和安装步骤，这里不补；要答窗型问题时请客户等客服或查官网最新页。
+两款：FreshFlow Core（过滤后引入室外空气）、FreshFlow Pro（室外进风和室内循环净化两种气路）。以下内容读取自官网图片和活动页（2026-11-27），商品阶段、价格、到货时间以官网当前页为准，本指南不写。
+
+- 整机尺寸：两款在官方型号表里都是 398 × 200 × 248 mm（15.67 × 7.87 × 9.76 in）。[官网型号表图](<https://img.yitashop.com/10006/banners/original/202608/ECD32ED6-CFCE-C8F6-31A6-E8A81C0C3BEB.jpg>)
+- 风量和房间：最高风量 47.1 CFM（80 m³/h），适用房间最大 345 ft²（32 m²），这些是活动页给的发布上限。[活动页](<https://www.kickstarter.com/projects/cozeware/cozeware-freshflow-window-fresh-air-and-purification-system#story>)
+- 官网活动头图写的：Fresh air for closed-window living；Fresh outdoor air without open window；No drilling；47.1 CFM / 80 m³/h；H12 HEPA filtration；26 dB quiet operation；Smart App Control。[官网活动页](<https://www.cozeware.com/promo/freshflow-early-access-a-165.html>)
+- 滤芯（活动图）：#01 预滤网加 H12；#02 H12 加活性炭；#03 可拆预滤棉加标称抗菌的 H12。
+- 官网这些页面没有写适用的窗型、窗宽范围和安装步骤，这里不补；要答窗型问题时请客户等客服或查官网最新页。
