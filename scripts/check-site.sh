@@ -37,6 +37,7 @@ launch node scripts/build-mascot-page.js --check
 launch node scripts/build-nav.js --check
 launch node scripts/test-public-user-voice-check.js
 launch node scripts/check-public-pages.js
+launch node scripts/check-page-toc.js
 launch node scripts/check-fakesite.js
 launch node scripts/check-anti-slop.js
 launch node scripts/check-field-books.js

@@ -10,7 +10,7 @@ const vm = require('node:vm');
 const root = path.resolve(process.env.PUBLIC_SITE_ROOT || path.join(__dirname, '..'));
 const read = (name) => fs.readFileSync(path.join(root, name), 'utf8');
 // Bump these when a shared stylesheet or script changes so browsers fetch the new files.
-const ASSET_VERSIONS = { 'app.js': 'hub38', 'hub-refresh.css': 'hub30', 'theme.css': 'hub27', 'base.css': 'hub27', 'image-viewer.css': 'hub27', 'image-viewer.js': 'hub27', 'post-feed.css': 'hub33', 'post-feed.js': 'hub28', 'content-pool.css': 'pool3', 'tracker.css': 'trk3', 'tracker.js': 'trk1', 'content-pool.js': 'pool3', 'promotions.css': 'promo1', 'promotions.js': 'promo1', 'prizes.css': 'prize1', 'ai-dev.css': 'hub30', 'ai-dev.js': 'hub28', 'daily-ops.css': 'hub28', 'fullweb.css': 'hub28', 'fullweb.js': 'hub29', 'customer-analytics.css': 'hub29' };
+const ASSET_VERSIONS = { 'app.js': 'hub38', 'hub-refresh.css': 'hub30', 'theme.css': 'hub27', 'base.css': 'hub27', 'image-viewer.css': 'hub27', 'image-viewer.js': 'hub27', 'post-feed.css': 'hub33', 'post-feed.js': 'hub28', 'content-pool.css': 'pool3', 'tracker.css': 'trk3', 'page-toc.js': 'toc4', 'tracker.js': 'trk1', 'content-pool.js': 'pool3', 'promotions.css': 'promo1', 'promotions.js': 'promo1', 'prizes.css': 'prize1', 'ai-dev.css': 'hub30', 'ai-dev.js': 'hub28', 'daily-ops.css': 'hub28', 'fullweb.css': 'hub28', 'fullweb.js': 'hub29', 'customer-analytics.css': 'hub29' };
 // mascot.html carries its own snapshot markers; scripts/build-mascot-page.js rebuilds it.
 const SKIP = new Set(['mascot.html']);
 
@@ -35,6 +35,8 @@ function buildPage(html, nav, navMarkup) {
   for (const [file, version] of Object.entries(ASSET_VERSIONS)) {
     next = next.replace(new RegExp(`(["'])${file.replace('.', '\\.')}(?:\\?v=[^"']*)?\\1`, 'g'), (_, quote) => `${quote}${file}?v=${version}${quote}`);
   }
+  // Every Hub page gets the shared contents rail for long pages (page-toc.js builds it from the h2 headings).
+  if (!/page-toc\.js/.test(next)) next = next.replace('</body>', '<script src="page-toc.js?v=' + ASSET_VERSIONS['page-toc.js'] + '" defer></script>\n</body>');
   return next;
 }
 

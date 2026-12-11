@@ -215,4 +215,5 @@ const tabs=[...document.querySelectorAll('.tabs button')];
 function show(b){document.body.dataset.b=b;tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.b===b));
 document.querySelectorAll('.tab').forEach(a=>a.classList.toggle('hide',a.dataset.b!==b));}
 tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.b)));show('OEDRO');
-</script></body></html>
+</script><script src="../../page-toc.js?v=toc4" defer></script>
+</body></html>
