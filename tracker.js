@@ -4,10 +4,8 @@
   const PNAME = { instagram: 'Instagram', facebook: 'Facebook', x: 'X', threads: 'Threads' };
   const WEEK = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
   const root = document.querySelector('#tracker-days');
-  const brandBox = document.querySelector('.tracker-brands');
   const platBox = document.querySelector('.tracker-platforms');
-  const q = new URLSearchParams(location.search);
-  const state = { brand: q.get('brand') || 'oedro', platform: 'all', data: null };
+  const state = { brand: document.body.dataset.brand, platform: 'all', data: null };
 
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const brandInfo = () => BRANDS.find((b) => b[0] === state.brand) || BRANDS[0];
@@ -84,19 +82,15 @@ ${media(c)}${vtag}${look === 'instagram' ? actionsOf(look) : ''}${c.caption ? `<
       const wk = WEEK[new Date(d + 'T12:00:00Z').getUTCDay()];
       return `<section class="tracker-day" id="day-${d}"><h2 data-count="${list.length} 条">${m}月${dd}日 ${wk}</h2><div class="tracker-grid">${list.map(card).join('')}</div></section>`;
     }).join('');
-    for (const b of brandBox.querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.k === state.brand);
     for (const b of platBox.querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.k === state.platform);
     document.dispatchEvent(new CustomEvent('hub:content-updated'));  // post-card.js wires the carousels, page-toc.js rebuilds the contents
   };
 
-  brandBox.innerHTML = BRANDS.map(([k, l]) => `<button type="button" data-k="${k}" aria-pressed="false">${l}</button>`).join('');
   platBox.innerHTML = PLATFORMS.map(([k, l]) => `<button type="button" data-k="${k}" aria-pressed="false">${l}</button>`).join('');
-  brandBox.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { state.brand = b.dataset.k; render(); } });
   platBox.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { state.platform = b.dataset.k; render(); } });
 
   fetch('data/post-tracker.json', { cache: 'no-cache' }).then((r) => r.json()).then((d) => {
     state.data = d;
-    if (!d.brands[state.brand]) state.brand = 'oedro';
     render();
   }).catch(() => {});
 })();

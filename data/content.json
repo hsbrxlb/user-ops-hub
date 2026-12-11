@@ -54,9 +54,15 @@
       "group": "社媒内容"
     },
     {
-      "id": "tracker",
-      "label": "发帖 Tracker",
-      "file": "tracker.html",
+      "id": "tracker-oedro",
+      "label": "OEDRO 发帖 Tracker",
+      "file": "tracker-oedro.html",
+      "group": "社媒内容"
+    },
+    {
+      "id": "tracker-cozeware",
+      "label": "Cozeware 发帖 Tracker",
+      "file": "tracker-cozeware.html",
       "group": "社媒内容"
     },
     {
