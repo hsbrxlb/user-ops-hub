@@ -312,6 +312,32 @@
    ],
    "w": 1080,
    "h": 1350
+  },
+  {
+   "id": "OE-R2",
+   "brand": "OEDRO",
+   "type": "product",
+   "status": "review",
+   "title": "Slush Came In With Me",
+   "zh": "F-150 脚垫雪泥后拎出来抖和冲：3 张一镜一张，雪靴踩脏、拎起倒雪泥水、水管冲净。超写实，图上一行短英文，车型年份留给配文。",
+   "note": "超写实、一镜一张、图上一行短英文、不写日期价格；每张都是 AI 生成，已过独立审图。",
+   "product": {
+    "name": "OEDRO all-weather TPE floor liners, Ford F-150 SuperCrew Cab",
+    "url": "https://www.oedro.com/category/floor-mats-c-990.html"
+   },
+   "captions": {
+    "Instagram": "Snow packed in the boot treads, slush in the footwell by the second stop! ❄️\n\nThe raised edges and Y-shaped grooves of the OEDRO all-weather TPE liner hold the melt until you lift it out, shake it and rinse it at the hose. Listed for the 2015-2026 F-150 SuperCrew with a 1st-row bench seat, so check your seat layout on the listing.\n\nWhere does your slush end up?\n\n#OEDRO #FloorLiners #WinterDriving",
+    "Facebook": "Snow packed in the boot treads, slush in the footwell by the second stop! The raised edges and Y-shaped grooves of the OEDRO all-weather TPE liner hold the melt until you lift it out, shake it and rinse it at the hose. Listed for the 2015-2026 F-150 SuperCrew with a 1st-row bench seat.\n\nWhere does your slush end up?\n\n#OEDRO #FloorLiners",
+    "X": "lift. shake. rinse! OEDRO all-weather TPE liners hold the slush with raised edges and Y-shaped grooves. listed for the 2015-2026 F-150 SuperCrew with a 1st-row bench seat.\n#OEDRO #FloorLiners",
+    "Threads": "snow from the boots turns into a puddle in the footwell by the second stop. where does your slush end up?\n#FloorLiners"
+   },
+   "image": [
+    "assets/pool/oedro-slush-stepin-1213.jpg",
+    "assets/pool/oedro-slush-shake-1213.jpg",
+    "assets/pool/oedro-slush-hose-1213.jpg"
+   ],
+   "w": 1080,
+   "h": 1350
   }
  ]
 }
