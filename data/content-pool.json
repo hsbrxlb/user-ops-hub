@@ -235,6 +235,83 @@
    ],
    "w": 1080,
    "h": 1350
+  },
+  {
+   "id": "CZ-R1",
+   "brand": "Cozeware",
+   "type": "education",
+   "status": "review",
+   "title": "Does My Window Fit",
+   "zh": "买前问答「我家窗能装吗」：3 张一镜一张，推下半扇看能不能上下滑、量窗台、FreshFlow 装进窗里。超写实，图上一行短英文，不写车型年份价格日期。",
+   "note": "超写实、一镜一张、图上一行短英文、不写日期价格；每张都是 AI 生成，已过独立审图。",
+   "product": {
+    "name": "Cozeware FreshFlow window ventilation unit",
+    "url": "https://www.cozeware.com"
+   },
+   "captions": {
+    "Instagram": "Before you order anything for the window, push the bottom half up! 🪟\n\nIf it slides up and down, single hung or double hung, FreshFlow is made for it. Measure the sill, set the unit in, and the window closes down over it while filtered outdoor air comes in.\n\nWhich kind of window does your bedroom have?\n\n#Cozeware #CozewareFreshFlow #HomeVentilation",
+    "Facebook": "Before you order anything for the window, push the bottom half up! If it slides up and down, single hung or double hung, FreshFlow is made for it. Measure the sill, set the unit in, and the window closes down over it while filtered outdoor air comes in.\n\nWhich kind of window does your bedroom have?\n\n#Cozeware #CozewareFreshFlow",
+    "X": "quick window check before you order: push the bottom half up! if it slides up and down, single or double hung, FreshFlow is made for it. which kind do you have?\n#Cozeware #CozewareFreshFlow",
+    "Threads": "which kind of window does your bedroom have? push the bottom half up. if it slides up and down, single or double hung, FreshFlow is made for it!\n#HomeVentilation"
+   },
+   "image": [
+    "assets/pool/cozeware-window-check-1213.jpg",
+    "assets/pool/cozeware-window-sill-1213.jpg",
+    "assets/pool/cozeware-window-fits-1213.jpg"
+   ],
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "id": "CZ-R2",
+   "brand": "Cozeware",
+   "type": "trend",
+   "status": "review",
+   "title": "This Is Fine, Window Shut",
+   "zh": "好笑的会议室闷：4 张一镜一张，窗关着房间闷、她扇文件夹他说没事、他把 FreshFlow 装进上下推拉窗、两人笑着说现在好了。超写实，图里没有日历和星期。",
+   "note": "超写实、一镜一张、图上一行短英文、不写日期价格；每张都是 AI 生成，已过独立审图。",
+   "product": {
+    "name": "Cozeware FreshFlow window ventilation unit",
+    "url": "https://www.cozeware.com"
+   },
+   "captions": {
+    "Instagram": "Window shut for days, and the room has opinions! 😅 He says it's fine. She's fanning herself with a folder.\n\nFreshFlow sits in a compatible vertical sliding window and brings filtered outdoor air in while the window stays shut. Now it really is fine.\n\nHow long has your window been shut?\n\n#Cozeware #CozewareFreshFlow",
+    "Facebook": "Window shut for days, and the room has opinions! He says it's fine. She's fanning herself with a folder. FreshFlow sits in a compatible vertical sliding window and brings filtered outdoor air in while the window stays shut.\n\nHow long has your window been shut?\n\n#Cozeware #CozewareFreshFlow",
+    "X": "window shut for days. he says it's fine. she's fanning herself with a folder. FreshFlow brings filtered outdoor air in through a compatible vertical sliding window!\n#Cozeware #CozewareFreshFlow",
+    "Threads": "he says it's fine. she's fanning herself with a folder. how long has your window been shut?\n#HomeVentilation"
+   },
+   "image": [
+    "assets/pool/cozeware-room-stuffy-1213.jpg",
+    "assets/pool/cozeware-room-folder-1213.jpg",
+    "assets/pool/cozeware-room-install-1213.jpg",
+    "assets/pool/cozeware-room-laugh-1213.jpg"
+   ],
+   "w": 1080,
+   "h": 1350
+  },
+  {
+   "id": "CZ-NEW-1",
+   "brand": "Cozeware",
+   "type": "giveaway",
+   "status": "review",
+   "title": "Blanket Negotiations",
+   "zh": "第 2 轮抽奖配图：两个人抢一条毯子，猫睡在中间，墙上是 Visio。本轮抽奖期间用。",
+   "note": "抽奖配图，AI 生成，已过独立审图。",
+   "product": {
+    "name": "Cozeware Visio wall-mounted mini split",
+    "url": "https://www.cozeware.com"
+   },
+   "captions": {
+    "Instagram": "The giveaway is still open! 3 of you will each win a UGG throw blanket, which could finally settle the Monday night blanket negotiations.\n\nHouse rule: whoever gets up for snacks loses the blanket. To join, follow us and leave any comment on this post. Are you a blanket sharer or a blanket keeper?\n\nWinners are picked Dec 17 in our Discord (link in bio). Full rules are in the pinned comment.\n#Cozeware #CozewareHome #HomeComfort #CozyHome",
+    "Facebook": "The giveaway is still open! 3 of you will each win a UGG throw blanket, which could finally settle the Monday night blanket negotiations.\n\nHouse rule: whoever gets up for snacks loses the blanket. To join, follow us and leave any comment on this post. Are you a blanket sharer or a blanket keeper?\n\nWinners are picked Dec 17 in our Discord. The Discord link and full rules are in the first comment.\n#Cozeware #CozewareHome",
+    "X": "house rule: whoever gets up for snacks loses the blanket. settle it for good! 3 of you will each win a UGG throw. follow us and reply to this post to enter. winners are picked Dec 17 in our discord, links below\n#Cozeware #CozewareHome",
+    "Threads": "blanket sharer or blanket keeper? either way, 3 of you will each win a UGG throw in our giveaway! follow us and reply here to join. winners are picked Dec 17 in our discord https://discord.gg/2Uk6dV3teP\nrules https://docs.google.com/document/d/e/2PACX-1vSwZRbZrCTI3KDqqRJoG4kTua6yApjQf0kZZ59c3eEgL8usKZe7TcieI41_sW6fOPFJgLnOfmfHs7OM/pub\n#HomeComfort"
+   },
+   "image": [
+    "assets/pool/cozeware-blanket-tug-1213.jpg"
+   ],
+   "w": 1080,
+   "h": 1350
   }
  ]
 }
