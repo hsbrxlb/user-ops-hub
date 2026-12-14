@@ -1,8 +1,134 @@
 {
- "updated": "12-13 00:43 美东",
+ "updated": "12-14 00:38 美东",
  "brands": {
   "oedro": {
    "cards": [
+    {
+     "brand": "oedro",
+     "id": "75da583690",
+     "et_date": "2026-12-13",
+     "et_time": "23:29",
+     "ts": "2026-12-14T04:29:17.327000+00:00",
+     "caption": "Anyone else enjoy a little winter night adventure? ❄️\nHow’s your lighting setup holding up this season?\n\nCome hang out with us on Discord! Share your experiences, pick up some tips, and stay in the loop with product updates, promos, and more.\n\nJoin us through the link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_Dg6mvayifwq.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dg6mOdbBkuO/",
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/Dg6mvayifwq",
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "293cb4fa6d",
+     "et_date": "2026-12-13",
+     "et_time": "10:30",
+     "ts": "2026-12-13T15:30:59.466000+00:00",
+     "caption": "Full rules https://docs.google.com/document/d/e/2PACX-1vTVTzLQbo1QuHDgQ35lVmwLayXdMdV7gTEt_JbZuzMsi030L79SKqfQ4Pwmyk17sBf4nWmCCtIYP62_/pub",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_Dg5NKCYgFrF.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/Dg5NKCYgFrF",
+       "comments": 1
+      }
+     ],
+     "flags": [
+      "图和 12-11 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "1af8fea3f6",
+     "et_date": "2026-12-13",
+     "et_time": "10:05",
+     "ts": "2026-12-13T15:05:09.997000+00:00",
+     "caption": "discord https://discord.gg/95JDW89pyG\nrules https://docs.google.com/document/d/e/2PACX-1vTVTzLQbo1QuHDgQ35lVmwLayXdMdV7gTEt_JbZuzMsi030L79SKqfQ4Pwmyk17sBf4nWmCCtIYP62_/pub",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2132129707575623904",
+       "views": 13,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "83a710bcde",
+     "et_date": "2026-12-13",
+     "et_time": "10:00",
+     "ts": "2026-12-13T15:00:00.325000+00:00",
+     "caption": "Hey guys! Some of you just missed out last round and it stung, so we asked the boss for one more. Round 2 is live!\n\n3 of you will each win a Carhartt beanie. Follow us and reply to join. Bring your truck buddies!\n\nWinners Dec 17 in our Discord, links below\n#OEDRO #OEDROBuilt",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_Dg5NIkaAOIz.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2132128408717185487",
+       "views": 37,
+       "likes": 0,
+       "comments": 1,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/Dg5NIkaAOIz",
+       "likes": 1,
+       "comments": 1
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "e0fc6c0ea2",
+     "et_date": "2026-12-13",
+     "et_time": "09:00",
+     "ts": "2026-12-13T14:00:12.100000+00:00",
+     "caption": "Hey guys! Last round so many of you jumped in, and it honestly stung to see some of you just miss out. So we went to the boss and asked for one more round. Good news: round 2 is live now!\n\n3 of you will each win a Carhartt beanie. To join, just follow us and leave any comment on this post.\n\nDon't sit on this one. Grab your truck buddies and bring them along too!\n\nWinners are picked Dec 17 in our Discord (link in bio). Full rules are in the pinned comment.\n#OEDRO #OEDROBuilt #TruckLife #GarageLife",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dg5CxE1jwWB/",
+       "likes": 2,
+       "comments": 3
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/270866812786036"
+      }
+     ],
+     "flags": []
+    },
     {
      "brand": "oedro",
      "id": "64210c5802",
@@ -46,7 +172,7 @@
       {
        "platform": "x",
        "url": "https://x.com/oedroautoparts/status/2131949206453858624",
-       "views": 19,
+       "views": 40,
        "likes": 0,
        "comments": 0,
        "shares": 0
@@ -74,7 +200,7 @@
       {
        "platform": "x",
        "url": "https://x.com/oedroautoparts/status/2131949043870060943",
-       "views": 20,
+       "views": 29,
        "likes": 0,
        "comments": 0,
        "shares": 0
@@ -101,7 +227,7 @@
       {
        "platform": "x",
        "url": "https://x.com/oedroautoparts/status/2131948918477127753",
-       "views": 14,
+       "views": 21,
        "likes": 0,
        "comments": 0,
        "shares": 0
@@ -128,7 +254,7 @@
       {
        "platform": "x",
        "url": "https://x.com/oedroautoparts/status/2131948837652889682",
-       "views": 11,
+       "views": 27,
        "likes": 0,
        "comments": 0,
        "shares": 0
@@ -251,7 +377,9 @@
        "comments": 1
       }
      ],
-     "flags": []
+     "flags": [
+      "图和 12-13 的帖几乎一样（重复图）"
+     ]
     },
     {
      "brand": "oedro",
@@ -296,11 +424,7 @@
       },
       {
        "platform": "facebook",
-       "url": "https://www.facebook.com/270866812786036",
-       "views": 223,
-       "likes": 1,
-       "comments": 1,
-       "shares": 0
+       "url": "https://www.facebook.com/270866812786036"
       },
       {
        "platform": "x",
@@ -322,21 +446,26 @@
     },
     {
      "brand": "oedro",
-     "id": "95114fa872",
+     "id": "2207a4ac06",
      "et_date": "2026-12-11",
      "et_time": "02:40",
      "ts": "2026-12-11T07:40:45.515000+00:00",
      "caption": "Happy kids, happy Grandma, messy floor mats. 😂\n\nJust another family road trip! What's your funniest road trip memory?\n\nJoin our OEDRO Discord Community and share your stories! Link in bio.",
      "images": [
-      "assets/tracker/oedro/oedro_instagram_DgzNwM5EW3c.jpg"
+      "assets/tracker/oedro/oedro_threads_DgzNxWGkU_P.jpg"
      ],
-     "ratio": 0.799,
+     "ratio": 0.8,
      "video": false,
      "platforms": [
       {
        "platform": "instagram",
        "url": "https://www.instagram.com/p/DgzNwM5EW3c/",
        "likes": 2,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DgzNxWGkU_P",
        "comments": 0
       }
      ],
@@ -1856,6 +1985,173 @@
    "cards": [
     {
      "brand": "cozeware",
+     "id": "acefc075a4",
+     "et_date": "2026-12-13",
+     "et_time": "11:36",
+     "ts": "2026-12-13T16:36:09.631000+00:00",
+     "caption": "discord https://discord.gg/2Uk6dV3teP\nrules https://docs.google.com/document/d/e/2PACX-1vSwZRbZrCTI3KDqqRJoG4kTua6yApjQf0kZZ59c3eEgL8usKZe7TcieI41_sW6fOPFJgLnOfmfHs7OM/pub",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2132152606940352892",
+       "views": 2,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "efae557153",
+     "et_date": "2026-12-13",
+     "et_time": "11:30",
+     "ts": "2026-12-13T16:30:44.552000+00:00",
+     "caption": "Full rules https://docs.google.com/document/d/e/2PACX-1vSwZRbZrCTI3KDqqRJoG4kTua6yApjQf0kZZ59c3eEgL8usKZe7TcieI41_sW6fOPFJgLnOfmfHs7OM/pub",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_Dg5T_q3gWEd.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/Dg5T_q3gWEd",
+       "comments": 2
+      }
+     ],
+     "flags": [
+      "图和 12-12 的帖几乎一样（重复图）",
+      "图和 11-27 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "cozeware",
+     "id": "394bb3c807",
+     "et_date": "2026-12-13",
+     "et_time": "11:00",
+     "ts": "2026-12-13T16:00:01.060000+00:00",
+     "caption": "Hey guys! Not everyone could win last round and we felt bad, so we asked the boss for more. Round 2 is live!\n\n3 of you will each win a UGG throw blanket. Follow us and reply to join, friends and family too ☕\n\nWinners Dec 17 in our Discord, links below\n#Cozeware #CozewareHome",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_Dg5T-T4ATti.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2132143511294140539",
+       "views": 4,
+       "likes": 0,
+       "comments": 1,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/Dg5T-T4ATti",
+       "likes": 1,
+       "comments": 2
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "c1c6715647",
+     "et_date": "2026-12-13",
+     "et_time": "10:00",
+     "ts": "2026-12-13T15:00:10.084000+00:00",
+     "caption": "Hey guys! Last round so many of you showed up for us, and we felt bad that not everyone could win. So we asked the boss for a little more, and round 2 is live now!\n\n3 of you will each win a UGG throw blanket in Ocean blue. To join, just follow us and leave any comment on this post.\n\nJump in while it's open, and bring your family and friends along too ☕\n\nWinners are picked Dec 17 in our Discord (link in bio), and full rules are in the pinned comment.\n#Cozeware #CozewareHome #HomeComfort #CozyHome",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dg5JoSFgZIq/",
+       "likes": 24,
+       "comments": 29
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "7253be78fc",
+     "et_date": "2026-12-13",
+     "et_time": "09:00",
+     "ts": "2026-12-13T14:00:05.032000+00:00",
+     "caption": "Your projects don't have to wait for better weather.\n\nWith the COZEWARE 12,000 BTU mini-split, your garage can stay comfortable through summer heat and winter chills.\n\nMore time doing what you love.",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dg5CwNnhccf/",
+       "likes": 3,
+       "comments": 1
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "b8d220394f",
+     "et_date": "2026-12-13",
+     "et_time": "05:13",
+     "ts": "2026-12-13T10:13:00+00:00",
+     "caption": "0:34 Too cold to work in the garage? Too hot to finish your next project? See how a COZEWARE 12,000 BTU mini-split brings heating and cooling to this garage setup, making it more enjoyable throughout the year. Reels Cozeware 速推 打开下拉菜单 ​",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 293
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "e620013be9",
+     "et_date": "2026-12-13",
+     "et_time": "04:00",
+     "ts": "2026-12-13T09:00:11.158000+00:00",
+     "caption": "Summer heat or winter chill, keep your garage projects going with COZEWARE.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2132041586133622834.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2132041586133622834",
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/Dg4gbsejH-q",
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
      "id": "106570c6e1",
      "et_date": "2026-12-12",
      "et_time": "19:25",
@@ -1867,11 +2163,7 @@
      "platforms": [
       {
        "platform": "facebook",
-       "url": "https://www.facebook.com/859351733932879",
-       "views": 10,
-       "likes": 0,
-       "comments": 0,
-       "shares": 1
+       "url": "https://www.facebook.com/859351733932879"
       }
      ],
      "flags": []
@@ -1892,7 +2184,7 @@
       {
        "platform": "instagram",
        "url": "https://www.instagram.com/p/Dg2eBAIBC9t/",
-       "likes": 2,
+       "likes": 3,
        "comments": 0
       }
      ],
@@ -1972,7 +2264,7 @@
       {
        "platform": "x",
        "url": "https://x.com/cozewareac/status/2131924567484481663",
-       "views": 1,
+       "views": 3,
        "likes": 0,
        "comments": 0,
        "shares": 0
@@ -1980,8 +2272,6 @@
       {
        "platform": "threads",
        "url": "https://www.threads.com/@cozeware/post/Dg3wZwJAWEk",
-       "views": 7,
-       "likes": 7,
        "comments": 0
       }
      ],
@@ -2009,6 +2299,7 @@
       }
      ],
      "flags": [
+      "图和 12-13 的帖几乎一样（重复图）",
       "图和 11-27 的帖几乎一样（重复图）"
      ]
     },
@@ -3959,6 +4250,7 @@
       }
      ],
      "flags": [
+      "图和 12-13 的帖几乎一样（重复图）",
       "图和 12-12 的帖几乎一样（重复图）"
      ]
     },
