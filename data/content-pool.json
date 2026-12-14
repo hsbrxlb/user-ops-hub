@@ -141,8 +141,8 @@
    "type": "product",
    "status": "review",
    "title": "Install Day, 4 Inch Light Pair",
-   "zh": "4 寸工作灯（OEORL-2001）一步步装好，5 张一组：封面是商品页实拍图，后 4 张是安装视频里的真实画面（装支架、接线、紧固、调光束），每张一行很短的英文。全是真实素材，没有 AI 生图。",
-   "note": "每张按主体裁成 4:5，不加虚化边；图上不写价格、日期、适配。发帖用的 PNG 终版在 Drive 的 OEDRO 共享内容文件夹（oedro-light4-a1 到 a5）。视频画面放大了约 1.8 倍，细节偏软，封面最清楚。",
+   "zh": "4 寸工作灯（OEORL-2001）一步步装好，5 张一组：封面是商品页实拍图，后 4 张按官方安装视频里的画面做了高清修复（装支架、接线、紧固、调光束），每张一行很短的英文。",
+   "note": "型号 OEORL-2001，对照官网商品页主图。第 2 到 5 张由安装视频第 79、48.5、123.5、129 秒截帧修复（AI），动作和产品按原视频，已逐张对照原截帧审过。图上不写价格、日期、适配。",
    "product": {
     "name": "OEDRO 4 Inch Square LED Off Road Light Pods, 2 Pack (OEORL-2001)",
     "url": "https://www.oedro.com/products/4-inch-off-road-light-pair-oedro-p-10552.html"
@@ -170,7 +170,7 @@
    "status": "review",
    "title": "White Or Amber, 5 Inch Pair",
    "zh": "5 寸灯（OEORL-2002）白光还是黄光，3 张一组：封面是灯本身，第 2、3 张分别是白光低光束和黄光高光束，数字都取自商品页规格。用的都是 oedro.com 商品页的实拍产品图，没有 AI 生图。",
-   "note": "商品页只写了色温（低光束 6000K、高光束 3200K）和功率，没有写「白光适合什么场景、黄光适合什么场景」，所以图和配文没写场景说法；要写场景，需要先有商品页或厂家的说明。发帖用的 PNG 终版在 Drive 的 OEDRO 共享内容文件夹（oedro-light5-b1 到 b3）。",
+   "note": "商品页只写了色温（低光束 6000K、高光束 3200K）和功率，没有写「白光适合什么场景、黄光适合什么场景」，所以图和配文没写场景说法；要写场景，需要先有商品页或厂家的说明。型号 OEORL-2002，对照官网商品页主图。发帖用的终版在 Drive 的 OEDRO 共享内容文件夹（oedro-light5-b1 到 b3）。第 2、3 张重新裁过，整灯完整居中。",
    "product": {
     "name": "OEDRO 5 Inch Amber/White LED Off Road Light Pods, 2 Pack (OEORL-2002)",
     "url": "https://www.oedro.com/products/5-inch-amberwhite-off-road-driving-light-led-pods-pair-oedro-p-10554.html"
