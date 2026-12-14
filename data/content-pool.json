@@ -1,6 +1,11 @@
 {
  "types": [
   {
+   "id": "creator",
+   "zh": "红人实拍",
+   "en": "Creator"
+  },
+  {
    "id": "trend",
    "zh": "热点梗",
    "en": "Trend meme"
@@ -61,6 +66,76 @@
   }
  },
  "items": [
+  {
+   "id": "OE-C01",
+   "brand": "OEDRO",
+   "type": "creator",
+   "status": "review",
+   "title": "Snack bar in the back seat?",
+   "zh": "@wearejustthe3ofus 的 Reel：Jeep Grand Cherokee 脚垫。标题这句用作封面字。",
+   "note": "建议发法\nInstagram：要进主页九宫格，就用原片由官号重发并 @wearejustthe3ofus（对方愿意发合作邀请就改用合作帖）。点「转发」只进官号的转发页和粉丝信息流。\nX：这条只有 Instagram 链接，用原片重发，写明来自 Instagram 账号 wearejustthe3ofus（核到对方的 X 账号后再 @）。\nThreads：原生转发要对方在 Threads 上也发过，转过来的帖显示在官号的转发页和粉丝信息流。这条用原片重发并写明原作者。\nFacebook：主页能直接分享的是 Facebook 上的公开帖。这条用原片重发成 Reel 并写明原作者。\n授权：在 BD 合作清单里，可直接用。清单只列账号、日期、链接，没有单列「允许重发」。\n注意：原帖配文带折扣码 SUSIE20，用合作帖或转发会连这段一起带上。重发用下面的配文，画面里的码、链接和价格剪掉。原片还没下到素材库。",
+   "embed": "https://www.instagram.com/p/DfsjQhcvsQp/embed/",
+   "source": "https://www.instagram.com/p/DfsjQhcvsQp/",
+   "captions": {
+    "Instagram": "That ride home with a starving kid, open juice and every snack in the bag. 😅\n\n@wearejustthe3ofus put OEDRO floor mats in their Jeep Grand Cherokee and let a real family day do the testing. Lift it out, rinse it off, done.\n\nWhat's the worst thing your back seat has survived?\n\n#OEDRO #OEDROBuilt #SUVAccessories #FloorLiners"
+   }
+  },
+  {
+   "id": "OE-C02",
+   "brand": "OEDRO",
+   "type": "creator",
+   "status": "review",
+   "title": "Bronco, meet running boards.",
+   "zh": "@c6kid 的 Reel：Bronco 脚踏板。标题这句用作封面字。",
+   "note": "建议发法\nInstagram：要进主页九宫格，就用原片由官号重发并 @c6kid（对方愿意发合作邀请就改用合作帖）。点「转发」只进官号的转发页和粉丝信息流。\nX：这条只有 Instagram 链接，用原片重发，写明来自 Instagram 账号 c6kid（核到对方的 X 账号后再 @）。\nThreads：原生转发要对方在 Threads 上也发过，转过来的帖显示在官号的转发页和粉丝信息流。这条用原片重发并写明原作者。\nFacebook：主页能直接分享的是 Facebook 上的公开帖。这条用原片重发成 Reel 并写明原作者。\n授权：在 BD 合作清单里，可直接用。清单只列账号、日期、链接，没有单列「允许重发」。\n注意：原帖配文带折扣码 C6K20，用合作帖或转发会连这段一起带上。重发用下面的配文，画面里的码、链接和价格剪掉。原片还没下到素材库。",
+   "embed": "https://www.instagram.com/reel/Df8E0QBRCfe/embed/",
+   "source": "https://www.instagram.com/reel/Df8E0QBRCfe/",
+   "captions": {
+    "Instagram": "That first step up into a Bronco is a commitment.\n\n@c6kid added OEDRO running boards and gave the climb a little help.\n\nWho at your place needs the step the most?\n\n#OEDRO #OEDROBuilt #RunningBoards #Bronco"
+   }
+  },
+  {
+   "id": "OE-C03",
+   "brand": "OEDRO",
+   "type": "creator",
+   "status": "review",
+   "title": "A gift that gets stepped on.",
+   "zh": "@madison.westbrooke 的 Reel：皮卡脚垫，送礼。标题这句用作封面字。",
+   "note": "建议发法\nInstagram：要进主页九宫格，就用原片由官号重发并 @madison.westbrooke（对方愿意发合作邀请就改用合作帖）。点「转发」只进官号的转发页和粉丝信息流。\nX：这条只有 Instagram 链接，用原片重发，写明来自 Instagram 账号 madison.westbrooke（核到对方的 X 账号后再 @）。\nThreads：原生转发要对方在 Threads 上也发过，转过来的帖显示在官号的转发页和粉丝信息流。这条用原片重发并写明原作者。\nFacebook：主页能直接分享的是 Facebook 上的公开帖。这条用原片重发成 Reel 并写明原作者。\n授权：在 BD 合作清单里，可直接用。清单只列账号、日期、链接，没有单列「允许重发」。\n注意：原帖配文带折扣码 MADISON20，用合作帖或转发会连这段一起带上。重发用下面的配文，画面里的码、链接和价格剪掉。原片还没下到素材库。",
+   "embed": "https://www.instagram.com/p/DgQg5jugDKw/embed/",
+   "source": "https://www.instagram.com/p/DgQg5jugDKw/",
+   "captions": {
+    "Instagram": "The best truck gift might be the one that gets used every single day.\n\n@madison.westbrooke wrapped up new OEDRO all-weather floor mats for their fiancé. Passenger princess duties, handled.\n\nWho's on your truck gift list this year?\n\n#OEDRO #OEDROBuilt #TruckAccessories #FloorLiners"
+   }
+  },
+  {
+   "id": "OE-C04",
+   "brand": "OEDRO",
+   "type": "creator",
+   "status": "review",
+   "title": "Little one. Big crumbs.",
+   "zh": "@shanesgroovy 的 Reel：Tacoma 脚垫。标题这句用作封面字。",
+   "note": "建议发法\nInstagram：要进主页九宫格，就用原片由官号重发并 @shanesgroovy（对方愿意发合作邀请就改用合作帖）。点「转发」只进官号的转发页和粉丝信息流。\nX：这条只有 Instagram 链接，用原片重发，写明来自 Instagram 账号 shanesgroovy（核到对方的 X 账号后再 @）。\nThreads：原生转发要对方在 Threads 上也发过，转过来的帖显示在官号的转发页和粉丝信息流。这条用原片重发并写明原作者。\nFacebook：主页能直接分享的是 Facebook 上的公开帖。这条用原片重发成 Reel 并写明原作者。\n授权：在 BD 合作清单里，可直接用。清单只列账号、日期、链接，没有单列「允许重发」。\n注意：原帖配文带折扣码 SHANE20，用合作帖或转发会连这段一起带上。重发用下面的配文，画面里的码、链接和价格剪掉。原片还没下到素材库。",
+   "embed": "https://www.instagram.com/reel/Dfitd0Iou-D/embed/",
+   "source": "https://www.instagram.com/reel/Dfitd0Iou-D/",
+   "captions": {
+    "Instagram": "Little shoes, big crumbs, and one Tacoma doing its best.\n\n@shanesgroovy added OEDRO floor mats to keep family days easy to clean.\n\nWhat's living on your floor right now?\n\n#OEDRO #OEDROBuilt #Tacoma #FloorLiners"
+   }
+  },
+  {
+   "id": "OE-C05",
+   "brand": "OEDRO",
+   "type": "creator",
+   "status": "review",
+   "title": "Start from the floor up.",
+   "zh": "@lawrencetheceo 的 Reel：脚垫。标题这句用作封面字。",
+   "note": "建议发法\nInstagram：要进主页九宫格，就用原片由官号重发并 @lawrencetheceo（对方愿意发合作邀请就改用合作帖）。点「转发」只进官号的转发页和粉丝信息流。\nX：这条只有 Instagram 链接，用原片重发，写明来自 Instagram 账号 lawrencetheceo（核到对方的 X 账号后再 @）。\nThreads：原生转发要对方在 Threads 上也发过，转过来的帖显示在官号的转发页和粉丝信息流。这条用原片重发并写明原作者。\nFacebook：主页能直接分享的是 Facebook 上的公开帖。这条用原片重发成 Reel 并写明原作者。\n授权：在 BD 合作清单里，可直接用。清单只列账号、日期、链接，没有单列「允许重发」。\n注意：原帖配文带折扣码 LAWREN20，用合作帖或转发会连这段一起带上。重发用下面的配文，画面里的码、链接和价格剪掉。原片还没下到素材库。",
+   "embed": "https://www.instagram.com/reel/DgYLmbzvitR/embed/",
+   "source": "https://www.instagram.com/reel/DgYLmbzvitR/",
+   "captions": {
+    "Instagram": "The floor takes the hit first, every single time.\n\n@lawrencetheceo added OEDRO all-weather floor mats for a cleaner ride and an easy wipe down.\n\nDo you clean yours weekly, or when you can't find the carpet anymore?\n\n#OEDRO #OEDROBuilt #TruckAccessories #FloorLiners"
+   }
+  },
   {
    "id": "CZ-B-S1",
    "brand": "Cozeware",

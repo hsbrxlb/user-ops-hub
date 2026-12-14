@@ -1,6 +1,7 @@
 (() => {
   // Content pool: renders data/content-pool.json. To add a post, append an object to "items" in that file
-  // (id, brand "OEDRO" | "Cozeware", type, status "review" | "ready", title, zh, image, w, h, meme, product, captions).
+  // (id, brand "OEDRO" | "Cozeware", type, status "review" | "ready", title, zh, image, w, h, meme, product, captions;
+  // a creator's own post uses embed + source instead of image, w, h).
   const root = document.getElementById('pool-sections');
   const brandBar = document.querySelector('.pool-brands');
   const typeBar = document.querySelector('.pool-types');
@@ -95,7 +96,7 @@
     const sources = (item.meme?.sources || []).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join('');
     const product = item.product ? `<a href="${esc(item.product.url)}" target="_blank" rel="noopener">${esc(item.product.name)} ↗</a>` : '';
     return `<article class="pool-card" id="pool-${esc(item.id)}" data-brand="${esc(item.brand)}" data-type="${esc(item.type)}">
-${item.video ? `<div class="pool-video"><video controls playsinline preload="metadata" poster="${esc(pages[0])}" src="${esc(item.video)}" width="${item.w}" height="${item.h}" style="--feed-ratio:${item.w / item.h}" aria-label="${esc(item.title)}"></video></div>` : shots(`<button class="feed-large" type="button" aria-label="查看大图" data-title="${esc(item.title)}" data-pages="${esc(pages.join('|'))}" style="--feed-ratio:${item.w / item.h}"><img src="${esc(pages[0])}" alt="${esc(item.title)}" width="${item.w}" height="${item.h}" loading="lazy"></button>`, pages.length)}
+${item.embed ? `<div class="pool-embed"><iframe src="${esc(item.embed)}" loading="lazy" title="${esc(item.title)}" scrolling="no"></iframe><a href="${esc(item.source)}" target="_blank" rel="noopener">看原帖 ↗</a></div>` : item.video ? `<div class="pool-video"><video controls playsinline preload="metadata" poster="${esc(pages[0])}" src="${esc(item.video)}" width="${item.w}" height="${item.h}" style="--feed-ratio:${item.w / item.h}" aria-label="${esc(item.title)}"></video></div>` : shots(`<button class="feed-large" type="button" aria-label="查看大图" data-title="${esc(item.title)}" data-pages="${esc(pages.join('|'))}" style="--feed-ratio:${item.w / item.h}"><img src="${esc(pages[0])}" alt="${esc(item.title)}" width="${item.w}" height="${item.h}" loading="lazy"></button>`, pages.length)}
 <ul class="pool-meta"><li class="pool-brand-pill">${esc(item.brand)}</li><li class="pool-type-pill">${esc(type.zh)}<span lang="en">${esc(type.en)}</span></li><li class="post-status" data-status="${esc(item.status)}">${esc(status.zh)} <span lang="en">${esc(status.en)}</span></li><li class="pool-id">${esc(item.id)}</li></ul>
 <h4 lang="en">${esc(item.title)}</h4>
 <p class="pool-story">${esc(item.zh)}</p>

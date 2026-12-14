@@ -135,3 +135,6 @@
 @media (max-width: 760px) { .pool-video video { block-size: min(560px, 68vh); } }
 .pool-archive-lede { margin: 8px 0 0; color: var(--text-secondary); font-size: 16px; }
 #content .pool-card .pool-retired { border-left-color: var(--seal, #b5432f); background: rgba(181, 67, 47, .08); }
+.pool-embed { display: grid; justify-items: center; gap: 8px; }
+.pool-embed iframe { inline-size: 100%; max-inline-size: 440px; block-size: 560px; border: 1px solid var(--surface-sunken); border-radius: var(--radius-media); background: #fff; }
+#content .pool-card .pool-note { white-space: pre-line; }
