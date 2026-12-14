@@ -1,6 +1,6 @@
 # OEDRO · YITAMOTOR 车型适配速查
 
-更新于 2026-12-12。来源：https://www.oedro.com/。
+更新于 2026-12-14。来源：https://www.oedro.com/。
 按车型列出官网适配原文里提到它的商品。匹配只看适配原文和商品名，列出的每条都带官网原话，答客户前请对照原话里的年份、车厢或座位条件。YITAMOTOR 是官网并列品牌，单独列出。
 价格、库存是更新当天的官网快照，对外引用前打开链接核一眼；官网没写的不补，各页写法不一致的照原样并列。本指南每周一随整站重抓更新。
 
@@ -8,10 +8,10 @@
 
 - Ram 1500：157 件
 - Ram 2500 / 3500：78 件
-- Chevy Silverado / GMC Sierra 1500：164 件
-- Chevy Silverado / GMC Sierra 2500HD · 3500HD：119 件
+- Chevy Silverado / GMC Sierra 1500：162 件
+- Chevy Silverado / GMC Sierra 2500HD · 3500HD：117 件
 - Ford F-150：93 件
-- Ford F-250 / F-350 Super Duty：70 件
+- Ford F-250 / F-350 Super Duty：69 件
 - Ford Ranger：8 件
 - Ford Bronco：2 件
 - Ford Bronco Sport：1 件
@@ -19,16 +19,16 @@
 - Ford Edge：6 件
 - Ford Expedition：7 件
 - Ford Explorer：3 件
-- Toyota Tundra：64 件
+- Toyota Tundra：62 件
 - Toyota Tacoma：79 件
 - Toyota 4Runner：11 件
-- Toyota Camry：9 件
+- Toyota Camry：8 件
 - Jeep Wrangler JL：20 件
 - Jeep Wrangler JK：20 件
 - Jeep Wrangler TJ / YJ：5 件
 - Jeep Gladiator：21 件
 - Jeep Grand Cherokee：6 件
-- Chevy Colorado / GMC Canyon：42 件
+- Chevy Colorado / GMC Canyon：41 件
 - Chevy Tahoe / Suburban · GMC Yukon：34 件
 - Nissan Frontier：24 件
 - Nissan Titan：9 件
@@ -39,7 +39,7 @@
 - Tesla（Model Y / 3 / S / X 等）：8 件
 - Tesla Cybertruck：1 件
 - Dodge Durango：1 件
-- Honda Civic：11 件
+- Honda Civic：12 件
 - Honda Accord：7 件
 - Honda CR-V：7 件
 - Honda Pilot / Passport：6 件
@@ -48,7 +48,7 @@
 - Chevy Equinox / GMC Terrain：6 件
 - Subaru Outback / Legacy：6 件
 - Toyota Corolla：4 件
-- 非车辆商品（农机、叉车、工具）：58 件
+- 非车辆商品（农机、叉车、工具）：59 件
 - 其他（没匹配到上面的车型）：82 件
 
 ## Ram 1500（157）
@@ -105,9 +105,9 @@
   - 官网适配原文：Compatible with 2019-2024 Dodge Ram 1500 Classic Crew Cab.
 - OETESS-0104｜$359.99（标示原价 $499.99）｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body (Excl. 19-24 1500 Class](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)
   - 官网适配原文：Compatible with 2019-2026 Dodge Ram 1500 New Body Crew Cab
-- OETESS-0111｜$309.99（标示原价 $419.99）｜[Running Boards for 2009-2018 Dodge Ram 1500 Crew Cab, 2019-2024 Dodge Ram 1500 Classic Crew Cab, 2010-2024 Dod](<https://www.oedro.com/products/09-22-dodge-ram-1500-3500-crew-cab-running-boards-0111-p-5682.html>)
-  - 官网适配原文：Compatible with 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018 Dodge Ram 1500 Crew Cab,
-  - 官网适配原文：Compatible with 2019, 2010, 2011, 2022 2023 2024 Dodge Ram 1500 Classic Crew Cab.
+- OETESS-0111｜$289.99（标示原价 $389.99）｜[OEDRO 6'' Running Boards Compatible with 2009-2018 Dodge Ram 1500, 2019-2026 Dodge Ram 1500 Classic, 2010-2026](<https://www.oedro.com/products/09-22-dodge-ram-1500-3500-crew-cab-running-boards-0111-p-5682.html>)
+  - 官网适配原文：Compatible with 2009-2018 Dodge Ram 1500 Crew Cab,
+  - 官网适配原文：Compatible with 2019-2024 Dodge Ram 1500 Classic Crew Cab.
 - OETESS-0112｜$289.99（标示原价 $499.99）｜[Running Boards for 2019-2026 Dodge Ram 1500 Crew Cab New Body(NOT For Classic), Bolt-on Drop All-Steel Side St](<https://www.oedro.com/products/2019-2022-ram-1500-crew-cab-new-body-running-boards-0112-p-5698.html>)
   - 官网适配原文：Compatible with 2019, 2020, 2021 2022 2023 2024 2025 2026 Dodge Ram 1500 New Body Crew Cab (NOT FIT 2019 Classic).
 - YR0501W002｜$299.99（标示原价 $389.99）｜[Running Boards for 2009-2018 Dodge Ram 1500 Crew Cab & 2010-2024 Dodge Ram 2500 3500 Crew Cab & 2019-2024 Dodg](<https://www.oedro.com/products/oedro-running-boards-for-2009-2018-dodge-ram-1500-crew-cab-2010-2018-dodge-ram-2500-3500-crew-cab-p-5359.html>)
@@ -484,8 +484,8 @@
   - 官网适配原文：Compatible with 2010-2026 Dodge Ram 2500/3500 Crew Cab
 - OETESS-0103｜$369.99（标示原价 $499.99）｜[OEDRO 6 Inch Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab,2019-2024 1500 Classic,2010-2026](<https://www.oedro.com/products/oedro-2009-2022-dodge-ram-1500-2500-3500-running-boards-p-5619.html>)
   - 官网适配原文：Compatible with 2010-2026 Dodge Ram 2500/3500 Crew Cab.
-- OETESS-0111｜$309.99（标示原价 $419.99）｜[Running Boards for 2009-2018 Dodge Ram 1500 Crew Cab, 2019-2024 Dodge Ram 1500 Classic Crew Cab, 2010-2024 Dod](<https://www.oedro.com/products/09-22-dodge-ram-1500-3500-crew-cab-running-boards-0111-p-5682.html>)
-  - 官网适配原文：Compatible with 2010-2024 Dodge Ram 2500 3500 Crew Cab.
+- OETESS-0111｜$289.99（标示原价 $389.99）｜[OEDRO 6'' Running Boards Compatible with 2009-2018 Dodge Ram 1500, 2019-2026 Dodge Ram 1500 Classic, 2010-2026](<https://www.oedro.com/products/09-22-dodge-ram-1500-3500-crew-cab-running-boards-0111-p-5682.html>)
+  - 官网适配原文：Compatible with 2010-2026 Dodge Ram 2500 3500 Crew Cab.
 - YR0501W002｜$299.99（标示原价 $389.99）｜[Running Boards for 2009-2018 Dodge Ram 1500 Crew Cab & 2010-2024 Dodge Ram 2500 3500 Crew Cab & 2019-2024 Dodg](<https://www.oedro.com/products/oedro-running-boards-for-2009-2018-dodge-ram-1500-crew-cab-2010-2018-dodge-ram-2500-3500-crew-cab-p-5359.html>)
   - 官网适配原文：Compatible with 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 Dodge Ram 2500 Crew Cab.
   - 官网适配原文：Compatible with 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 Dodge Ram 3500 Crew Cab.
@@ -651,14 +651,12 @@
 - OE-YTEPTW-0262｜$239.99（标示原价 $299.99）｜[YITAMOTOR Side Towing Mirror Compatible with 2009-2018 Dodge Ram 1500 2010-2017 Dodge Ram 2500 3500, Power Hea](<https://www.oedro.com/products/yitamotor-side-towing-mirror-compatible-with-2009-2018-dodge-ram-1500-2010-2017-dodge-ram-2500-3500-power-heated-turn-signal-manual-folding-side-mirrors-pair-p-9399.html>)
   - 官网适配原文：2010-2017 Dodge Ram 2500 3500
 
-## Chevy Silverado / GMC Sierra 1500（164）
+## Chevy Silverado / GMC Sierra 1500（162）
 
-### OEDRO / OEDRO PRO（58）
+### OEDRO / OEDRO PRO（57）
 
 **脚踏板**
 - OEATRB-4002｜$339.99（标示原价 $599.99）｜[OEDRO 6.8" Two Stairs Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-](<https://www.oedro.com/products/oedro-68-inch-two-stairs-running-boards-compatible-with-2019-2026-chevy-silveradogmc-sierra-1500-crew-cab-2020-2026-silveradosierra-2500hd-3500hd-bolt-on-side-steps-black-powder-coated-nerf-bars-p-9943.html>)
-  - 官网适配原文：Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab.
-- OEATRB-4012｜$369.99（标示原价 $649.99）｜[OEDRO 6.8 inches Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500, 2020-2027 Chevy Sil](<https://www.oedro.com/products/oedro-68-inches-running-boards-compatible-with-2019-2026-chevy-silveradogmc-sierra-1500-2020-2026-2500hd-3500hd-crew-cab-bed-access-side-steps-two-raised-step-nerf-bars-black-step-bars-p-10221.html>)
   - 官网适配原文：Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab.
 - OEATRB-6011｜$289.99（标示原价 $599.99）｜[OEDRO Running Boards Compatible for 2019-2026 Chevy Silverado/GMC Sierra 1500 Double Cab & 2020-2026 Chevy Sil](<https://www.oedro.com/products/oedro-running-boards-compatible-for-2019-2026-silveradosierra-1500-double-cab-and-2020-2026-chevygmc-silveradosierra-2500hd-3500hd-two-stairs-side-steps-bolt-on-nerf-bars-step-rail-black-p-10434.html>)
   - 官网适配原文：Compatible with 2019-2026 Silverado/Sierra 1500 Double Cab.
@@ -803,7 +801,7 @@
 - OEIPSB-0012｜$124.98（标示原价 $299.99）｜[Upgrade 2-In-1 Storage Box for 2019-2026 Chevy Silverado/GMC Sierra 1500, 2020-2026 Silverado/Sierra 2500HD 3](<https://www.oedro.com/products/upgrade-2-in-1-storage-box-for-2019-2026-chevy-silveradogmc-sierra-1500-2020-2026-silveradosierra-2500hd-3500hd-double-cab-and-crew-cab-storage-box-p-8784.html>)
   - 官网适配原文：Fit for 2019-2026 Chevy Silverado /GMC Sierra 1500 Double Cab & Crew Cab.
 
-### YITAMOTOR（106）
+### YITAMOTOR（105）
 
 **脚踏板**
 - OE-CEETSS-1003-YITA｜$309.99（标示原价 $699.99）｜[YITAMOTOR Drop Side Steps Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500, 2020-2026 Silverado/Sierr](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-1003-p-5921.html>)
@@ -831,9 +829,6 @@
 - OE-YG0801W044｜$180.99（标示原价 $399.99）｜[YITAMOTOR Running Boards Compatible with 1999-2018 Chevy Silverado/GMC Sierra Extended Cab, 3" Side Steps Nerf](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-0012-p-5916.html>)
   - 官网适配原文：1999-2018 Chevy Silverado 1500 2500/2500HD 3500/3500HD Extended / Double Cab
   - 官网适配原文：1999-2018 GMC Sierra 1500 2500/2500HD 3500/3500HD Extended / Double Cab
-- OE-YG0801W051｜$159.99（标示原价 $499.99）｜[YITAMOTOR Running Boards 6 inches OE Style Aluminum Side Steps, Nerf Bars, Compatible with 2007-2018 Chevy Sil](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3001-p-5903.html>)
-  - 官网适配原文：2007-2018 Chevrolet Silverado 1500 Crew Cab
-  - 官网适配原文：2007-2018 GMC Sierra 1500 Crew Cab
 - OE-YG0801W059｜$159.99（标示原价 $329.99）｜[YITAMOTOR 6 inches Running Boards Compatible with 2007-2018 Silverado/GMC Sierra 1500 & 2500HD 3500HD Crew Cab](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3002-p-5932.html>)
   - 官网适配原文：for 2007-2018 Chevy Silverado 1500 Crew cab
   - 官网适配原文：for 2007-2018 GMC Sierra 1500 Crew cab
@@ -1093,14 +1088,12 @@
   - 官网适配原文：For 1999 - 2008 Chevrolet Silverado 1500 Base 5.3L
   - 官网适配原文：For 2004 - 2006 Chevrolet Silverado 1500 Hybrid 5.3L
 
-## Chevy Silverado / GMC Sierra 2500HD · 3500HD（119）
+## Chevy Silverado / GMC Sierra 2500HD · 3500HD（117）
 
-### OEDRO / OEDRO PRO（39）
+### OEDRO / OEDRO PRO（38）
 
 **脚踏板**
 - OEATRB-4002｜$339.99（标示原价 $599.99）｜[OEDRO 6.8" Two Stairs Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-](<https://www.oedro.com/products/oedro-68-inch-two-stairs-running-boards-compatible-with-2019-2026-chevy-silveradogmc-sierra-1500-crew-cab-2020-2026-silveradosierra-2500hd-3500hd-bolt-on-side-steps-black-powder-coated-nerf-bars-p-9943.html>)
-  - 官网适配原文：Compatible with 2020-2027 Chevy Silverado/GMC Sierra 2500HD 3500HD Crew Cab.
-- OEATRB-4012｜$369.99（标示原价 $649.99）｜[OEDRO 6.8 inches Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500, 2020-2027 Chevy Sil](<https://www.oedro.com/products/oedro-68-inches-running-boards-compatible-with-2019-2026-chevy-silveradogmc-sierra-1500-2020-2026-2500hd-3500hd-crew-cab-bed-access-side-steps-two-raised-step-nerf-bars-black-step-bars-p-10221.html>)
   - 官网适配原文：Compatible with 2020-2027 Chevy Silverado/GMC Sierra 2500HD 3500HD Crew Cab.
 - OEATRB-6011｜$289.99（标示原价 $599.99）｜[OEDRO Running Boards Compatible for 2019-2026 Chevy Silverado/GMC Sierra 1500 Double Cab & 2020-2026 Chevy Sil](<https://www.oedro.com/products/oedro-running-boards-compatible-for-2019-2026-silveradosierra-1500-double-cab-and-2020-2026-chevygmc-silveradosierra-2500hd-3500hd-two-stairs-side-steps-bolt-on-nerf-bars-step-rail-black-p-10434.html>)
   - 官网适配原文：Compatible with 2020-2026 Chevy/GMC Silverado/Sierra 2500HD 3500HD Double Cab.
@@ -1195,7 +1188,7 @@
 - OEIPSB-0012｜$124.98（标示原价 $299.99）｜[Upgrade 2-In-1 Storage Box for 2019-2026 Chevy Silverado/GMC Sierra 1500, 2020-2026 Silverado/Sierra 2500HD 3](<https://www.oedro.com/products/upgrade-2-in-1-storage-box-for-2019-2026-chevy-silveradogmc-sierra-1500-2020-2026-silveradosierra-2500hd-3500hd-double-cab-and-crew-cab-storage-box-p-8784.html>)
   - 官网适配原文：Fit for 2020-2026 Chevy Silverado /GMC Sierra 2500HD/3500HD Double Cab & Crew Cab.
 
-### YITAMOTOR（80）
+### YITAMOTOR（79）
 
 **脚踏板**
 - OE-CEETSS-1003-YITA｜$309.99（标示原价 $699.99）｜[YITAMOTOR Drop Side Steps Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500, 2020-2026 Silverado/Sierr](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-1003-p-5921.html>)
@@ -1221,9 +1214,6 @@
 - OE-YG0801W044｜$180.99（标示原价 $399.99）｜[YITAMOTOR Running Boards Compatible with 1999-2018 Chevy Silverado/GMC Sierra Extended Cab, 3" Side Steps Nerf](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-0012-p-5916.html>)
   - 官网适配原文：1999-2018 Chevy Silverado 1500 2500/2500HD 3500/3500HD Extended / Double Cab
   - 官网适配原文：1999-2018 GMC Sierra 1500 2500/2500HD 3500/3500HD Extended / Double Cab
-- OE-YG0801W051｜$159.99（标示原价 $499.99）｜[YITAMOTOR Running Boards 6 inches OE Style Aluminum Side Steps, Nerf Bars, Compatible with 2007-2018 Chevy Sil](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3001-p-5903.html>)
-  - 官网适配原文：2007-2019 Chevrolet Silverado 2500HD 3500HD Crew Cab
-  - 官网适配原文：2007-2019 GMC Sierra 2500HD 3500HD Crew Cab
 - OE-YG0801W059｜$159.99（标示原价 $329.99）｜[YITAMOTOR 6 inches Running Boards Compatible with 2007-2018 Silverado/GMC Sierra 1500 & 2500HD 3500HD Crew Cab](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3002-p-5932.html>)
   - 官网适配原文：for 2007-2019 Chevy Silverado 2500 HD/3500 HD Crew Cab
   - 官网适配原文：for 2007-2019 GMC Sierra 2500 HD/3500 HD Crew Cab
@@ -1658,9 +1648,9 @@
 - OE-YA-005_X1Y｜$159.99（标示原价 $399.99）｜[YITAMOTOR 3" Chrome Bull Bar Compatible with 2004-2023 Ford F-150 & 2003-2017 Expedition, Stainless Steel Fron](<https://www.oedro.com/products/yitamotor-ford-f-150-front-bumper-5004-p-6265.html>)
   - 官网适配原文：Fit for 2004-2023 Ford F150 ( Excludes: Raptor, Ecoboost, & 04 Heritage Edition).
 
-## Ford F-250 / F-350 Super Duty（70）
+## Ford F-250 / F-350 Super Duty（69）
 
-### OEDRO / OEDRO PRO（21）
+### OEDRO / OEDRO PRO（20）
 
 **脚踏板**
 - OEATRB-4004｜$339.99（标示原价 $599.99）｜[OEDRO Running Boards Compatible with 2015-2026 Ford F-150 SuperCrew Cab & 2017-2026 Ford F-250 F-350 Super Dut](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2015-2026-ford-f-150-supercrew-cab-and-2017-2026-ford-f-250-f-350-super-duty-crew-cab-68-inch-two-stairs-side-steps-black-powder-coated-nerf-bar-p-10154.html>)
@@ -1699,8 +1689,6 @@
   - 官网适配原文：Compatible with 1999-2025 Ford F250 F350 Superduty, Styleside 8 ft Bed.
 - OEEPTC-2029｜$255.99（标示原价 $499.99）｜[6.8ft Soft Tri-fold Truck Bed Tonneau Cover for 1999-2024 Ford F250 F350 F-250 F-350 Superduty 6.8 feet Bed](<https://www.oedro.com/products/1999-2022-ford-f250-f350-superduty-soft-tri-fold-tonneau-cover-p-5738.html>)
   - 官网适配原文：Compatible with 1999-2024 Ford F250 F350 Superduty.
-- OEEPTC-2030｜$255.99（标示原价 $399.99）｜[OEDRO Soft Tri-fold Truck Bed Tonneau Cover Compatible with 1999-2024 Ford F250 F350 F-250 F-350 Superduty 8 f](<https://www.oedro.com/products/1999-2023-ford-f250-f350-superduty-8ft-soft-tri-fold-tonneau-cover-p-5810.html>)
-  - 官网适配原文：Compatible with 1999-2025 Ford F-250 F-350 F250 F350 Superduty.
 - OEEPTC-2039｜$249.99（标示原价 $499.99）｜[6.8FT Soft Quad-fold Truck Bed Tonneau Cover Fits for Ford F250 F350 F-250 F-350 Superduty 1999-2016 with 6.8](<https://www.oedro.com/products/oedro-1999-2016-ford-f250-f350-superduty-68ft-soft-quad-fold-tonneau-cover-p-7013.html>)
   - 官网适配原文：Compatible with 1999-2016 Ford F-250 F-350 F250 F350 Superduty.
 
@@ -2011,9 +1999,9 @@
   - 官网适配原文：High Durability: Floor mats Ford Explorer 2025 2024 2023 2022 2021 2020 made from TPE material, offer comfort and wear resistance; Flexible in extreme temperatures; Does not contain latex, cadmium, lead, or harmful PVC
   - 官网适配原文：Easy To Clean: The Ford Explorer floor mats simply shake the dirt out of the textured skid-resistant surface or spray down with a hose; Cleaning up daily wear and tear off our Explorer car mats is a breeze
 
-## Toyota Tundra（64）
+## Toyota Tundra（62）
 
-### OEDRO / OEDRO PRO（25）
+### OEDRO / OEDRO PRO（23）
 
 **脚踏板**
 - OEATRB-4005｜$339.99（标示原价 $599.99）｜[OEDRO 6.8" Two Stairs Running Boards Compatible with 2022-2026 Toyota Tundra CrewMax Cab(4 Full Size Doors), B](<https://www.oedro.com/products/oedro-68-inch-two-stairs-running-boards-compatible-with-2022-2026-toyota-tundra-crewmax-cab4-full-size-doors-bolt-on-side-steps-black-powder-coated-nerf-bar-p-10178.html>)
@@ -2059,10 +2047,6 @@
   - 官网适配原文：Compatible with 2022-2026 Toyota Tundra (Excl. Trail) with deck rail system | Fleetside 5.5' Bed.
 - OEEPTC-2035｜$229.99（标示原价 $399.99）｜[6.5FT Soft Quad Fold Tonneau Cover for 2022-2026 Toyota Tundra (Excludes Trail Edition) | 6.5 Feet Bed | OEM D](<https://www.oedro.com/products/2022-2023-toyota-tundra-6-5ft-soft-quad-tonneau-cover-p-5830.html>)
   - 官网适配原文：Compatible with 2022-2026 Toyota Tundra (Excl.Trail) with deck rail system | Fleetside 6.5' Bed.
-- OEEPTC-3021｜$499.99（标示原价 $899.99）｜[5.5FT FRP Hard Tri-Fold Tonneau Cover Fits for 2022-2026 Toyota Tundra (Excl. Trail) - Fits 5.5' Bed CrewMax C](<https://www.oedro.com/products/oedro-55ft-2022-2024-toyota-tundra-crewmax-cab-tonneau-cover-3021-p-6992.html>)
-  - 官网适配原文：Compatible with 2022-2026 Toyota Tundra (Excl. Trail) CrewMax Cab 5.5FT Bed
-- OEEPTC-3041｜$484.99（标示原价 $799.99）｜[OEDRO 5.5FT FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Fits for Toyota Tundra 2007-2021 (Excl. Trai](<https://www.oedro.com/products/oedro-55ft-frp-hard-tri-fold-tonneau-cover-fold-truck-bed-covers-fits-for-toyota-tundra-2007-2021-excl-trail-edition-with-55-feet-bed-with-deck-rail-system-p-9382.html>)
-  - 官网适配原文：Compatible with 2007-2021 Toyota Tundra (Excl. Trail Edition) with 5.5 Feet Bed with Deck Rail System.
 - OEEPTC-3042｜$494.99（标示原价 $799.99）｜[OEDRO 6.5FT FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Fits for Toyota Tundra 2022-2026 (Excl. Trai](<https://www.oedro.com/products/oedro-65ft-frp-hard-tri-fold-tonneau-cover-fold-truck-bed-covers-fits-for-toyota-tundra-2022-2026-excl-trail-edition-with-65-feet-bed-with-deck-rail-system-p-9398.html>)
   - 官网适配原文：Compatible with 2022-2026 Toyota Tundra (Excl. Trail Edition) with 6.5 Feet Bed with Deck Rail System.
 - OEEPTC-7023｜$209.99（标示原价 $399.99）｜[5.5ft Soft Roll Up Truck Bed Tonneau Cover for 2022–2026 Toyota Tundra with Deck Rail System, Waterproof, Easy](<https://www.oedro.com/products/55ft-soft-roll-up-truck-bed-tonneau-cover-for-20222025-toyota-tundra-with-deck-rail-system-waterproof-easy-install-all-weather-protection-p-7428.html>)
@@ -2389,9 +2373,9 @@
 - OE-YTIPFM-1201｜$119.99（标示原价 $699.99）｜[YITAMOTOR Custom Fit All-Weather Floor Mats & Cargo Liner Set for 2013-2024 Toyota 4Runner 5-Passenger Models,](<https://www.oedro.com/products/-p-7126.html>)
   - 官网适配原文：2013-2024 Toyota 4Runner 5 Passenger Model
 
-## Toyota Camry（9）
+## Toyota Camry（8）
 
-### OEDRO / OEDRO PRO（4）
+### OEDRO / OEDRO PRO（3）
 
 **脚垫与后备箱垫**
 - EO1001W069｜$79.99（标示原价 $229.99）｜[OEDRO Floor Mats Fit for 2024-2018 Toyota Camry (FWD ONLY,Not for Hybrid),TPE All Weather Protection 2024 Camr](<https://www.oedro.com/products/floor-mats-for-2018-2024-toyota-camry-standard-models-unique-black-tpe-all-weather-guard-full-set-liners-p-5550.html>)
@@ -2402,8 +2386,6 @@
   - 官网适配原文：No Camry Hybrid Models
 - OEIPFM-1316｜$139.99（标示原价 $299.99）｜[OEDRO Floor Mats & Cargo Mat Fit for 2025 2026 Toyota Camry (Include Hybrid/LE/SE/XLE/XSE), TPE All Weather Cu](<https://www.oedro.com/products/floor-mats-and-cargo-liner-fits-to-2025-toyota-camry-including-hybrid-custom-fit-tpe-all-weather-floor-liners-for-front-and-rear-rows-liners-p-7394.html>)
   - 官网适配原文：Compatible for 2025 2026 Toyota Camry ( Included Hybrid/Gas )
-- OETIFM-1112｜$109.99（标示原价 $239.99）｜[OEDRO Floor Mats Fit for Toyota Camry 2011-2007,Custom Fit Front & 2nd Row Floor Liner Set,TPE All Weather Pro](<https://www.oedro.com/products/all-weather-tpe-floor-mats-for-2007-2011-toyota-camry-black-all-weather-full-set-mat-liners-p-5604.html>)
-  - 官网适配原文：Fit for 2007-2011 Toyota Camry
 
 ### YITAMOTOR（5）
 
@@ -2638,7 +2620,7 @@
   - 官网适配原文：2016-2021 Jeep Grand Cherokee (Not for 2022)
   - 官网适配原文：2022 Jeep Grand Cherokee WK (NOT FOR Grand Cherokee L)
 
-## Chevy Colorado / GMC Canyon（42）
+## Chevy Colorado / GMC Canyon（41）
 
 ### OEDRO / OEDRO PRO（20）
 
@@ -2704,7 +2686,7 @@
   - 官网适配原文：Compatible with 2023-2026 Chevy Colorado Crew Cab
   - 官网适配原文：Compatible with 2023-2026 GMC Canyon Crew Cab.
 
-### YITAMOTOR（22）
+### YITAMOTOR（21）
 
 **脚踏板**
 - OE-CEETSS-0036-YITA｜$189.99（标示原价 $399.99）｜[YITAMOTOR 6 Inches Running Boards Compatible with 2015-2026 Chevrolet Colorado/GMC Canyon Crew Cab, Side Step](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-0036-p-5925.html>)
@@ -2758,8 +2740,6 @@
 - OE-CIFM-1098｜$99.99（标示原价 $399.99）｜[YITAMOTOR Floor Mats Compatible with 2015-2022 Chevy Colorado Crew Cab/GMC Canyon Crew Cab, Custom Fit Floor L](<https://www.oedro.com/products/yitamotor-chevy-gmc-black-floor-mats-1098-p-5980.html>)
   - 官网适配原文：Compatible for 2015-2022 Chevy Colorado Crew Cab
   - 官网适配原文：Compatible for 2015-2022 GMC Canyon Crew Cab
-- OE-YTIPFM-1188｜$99.99（标示原价 $699.99）｜[YITAMOTOR Floor Mats Compatible with Chevrolet Chevy Colorado Crew cab 2023 2024 2025 2026 & GMC Canyon 2023 2](<https://www.oedro.com/products/-p-7151.html>)
-  - 官网适配原文：2023-2026 Chevrolet Chevy Colorado Crew Cab/GMC Canyon
 
 ## Chevy Tahoe / Suburban · GMC Yukon（34）
 
@@ -3155,9 +3135,9 @@
 - OE-YTIPFM-1214｜$99.99（标示原价 $699.99）｜[YITAMOTOR Upgraded Floor Mats Compatible with Jeep Grand Cherokee 2016-2021/ WK 2022 / Dodge Durango 2016-2021](<https://www.oedro.com/products/yitamotor-upgraded-floor-mats-compatible-with-jeep-grand-cherokee-2016-2021-wk-2022-dodge-durango-2016-2021-all-weather-floor-liners-tpe-anti-slip-waterproof-floor-mats-car-interior-accessories-p-8066.html>)
   - 官网适配原文：2016-2021 Dodge Durango with 2nd row bench seating ONLY
 
-## Honda Civic（11）
+## Honda Civic（12）
 
-### OEDRO / OEDRO PRO（3）
+### OEDRO / OEDRO PRO（4）
 
 **脚垫与后备箱垫**
 - EO1001W022｜$99.99（标示原价 $299.99）｜[Floor Mats for 2016-2021 Honda Civic Coupe/ Civic Sedan/ Civic Hatchback/ Civic Type R, Unique Black TPE All-W](<https://www.oedro.com/products/floor-mats-for-2016-2021-honda-civic-coupe-civic-sedan-civic-hatchback-civic-type-r-unique-black-tpe-all-weather-guard-full-set-liners-p-5365.html>)
@@ -3168,6 +3148,8 @@
   - 官网适配原文：Fits for 2022-2025 Honda Civic Sedan.
 - OEIPFM-1235｜$139.99（标示原价 $203.99）｜[OEDRO Floor Mats Fit for Honda Civic Sedan 2022-2026,Custom Fit Black All Weather Front & Rear Row Trunk Liner](<https://www.oedro.com/products/2022-2023-honda-civic-sedan-floor-mats-set-p-5825.html>)
   - 官网适配原文：Compatible with 2022-2026 Honda Civic Sedan.
+- OETIFM-1155｜$109.99（标示原价 $229.99）｜[OEDRO Floor Mats Fit 2022-2026 Honda Civic Sedan Hatchback & 2023-2026 Acura Integra, Custom Fit All Weather T](<https://www.oedro.com/products/all-weather-tpe-floor-mats-for-2022-2025-honda-civic-sedan-hatchback-not-coupe-2023-2024-acura-integra-not-for-2nd-row-w-usb-port-p-5673.html>)
+  - 官网适配原文：Compatible with 2022-2026 Honda Civic Sedan/Hatchback (LX, Sport, Touring, EX, EX-L, Si, Type R (Not for Coupe Models)
 
 ### YITAMOTOR（8）
 
@@ -3387,9 +3369,9 @@
 - OE-YTIPFM-1216｜$119.99（标示原价 $299.99）｜[YITAMOTOR Floor Mats Set Fit for Toyota Corolla 2026-2020, All Weather TPE Corolla Floor Liners and Trunk Mat](<https://www.oedro.com/products/yitamotor-floor-mats-set-fit-for-toyota-corolla-2025-2020-all-weather-tpe-corolla-floor-liners-and-trunk-mat-custom-fit-front-and-2nd-2-row-seat-and-cargo-liners-black-p-8532.html>)
   - 官网适配原文：2020-2026 Toyota Corolla
 
-## 非车辆商品（农机、叉车、工具）（58）
+## 非车辆商品（农机、叉车、工具）（59）
 
-### YITAMOTOR（58）
+### YITAMOTOR（59）
 
 **农机与通用工具**
 - OE-AGAPPA-0001｜$180.99（标示原价 $199.99）｜[YITAMOTOR 20x10.00-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Tubeless Front Tires Replacement Fits Lawn Tra](<https://www.oedro.com/products/yitamotor-20x1000-8-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-34-inch-bore-hole-316-inch-keyway1200lbs-2-pack-p-9615.html>)
@@ -3410,8 +3392,12 @@
   - 官网适配原文：官网没写适配段落
 - OE-AGAPPA-0010｜$109.99（标示原价 $199.99）｜[YITAMOTOR 16x6.50-8 Flat Free Lawn Mower Tires & Wheel Assemblies, 4 Ply Tubeless Front Tires Replacement Fits](<https://www.oedro.com/products/yitamotor-16x650-8-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-3-inch-offset-hub-34-inch-bushings-620lbs-2-pack-p-9614.html>)
   - 官网适配原文：官网没写适配段落
+- OE-AGAPPA-0043｜$169.99（标示原价 $399.99）｜[YITAMOTOR 3 Point Quick Hitch with Upgrade Versatile Adapter & 2" Receiver for Category 1 Tractors, 3000 lbs 3](<https://www.oedro.com/products/yitamotor-3-point-quick-hitch-with-upgrade-versatile-adapter-and-2-inch-receiver-for-category-1-tractors-3000-lbs-3-pt-trailer-hitch-attachment-with-5-level-adjustable-bolt-black-p-9499.html>)
+  - 官网适配原文：Compatible with CAT 1 3-Pt Tractor
 - OE-AGAPPA-0044｜$169.99（标示原价 $399.99）｜[YITAMOTOR 3 Point Quick Hitch with Upgrade Versatile Adapter & 2" Receiver for Category 1 Tractors, 3000 lbs 3](<https://www.oedro.com/products/yitamotor-3-point-quick-hitch-with-upgrade-versatile-adapter-and-2-inch-receiver-for-category-1-tractors-3000-lbs-3-pt-trailer-hitch-attachment-with-5-level-adjustable-bolt-green-p-9498.html>)
   - 官网适配原文：Compatible with CAT 1 3-Pt Tractor
+- OE-AGAPPA-0045｜$169.99（标示原价 $399.99）｜[YITAMOTOR 3 Point Quick Hitch with Upgrade Versatile Adapter & 2" Receiver for Category 1 Tractors, 3000 lbs 3](<https://www.oedro.com/products/yitamotor-3-point-quick-hitch-with-upgrade-versatile-adapter-and-2-inch-receiver-for-category-1-tractors-3000-lbs-3-pt-trailer-hitch-attachment-with-5-level-adjustable-bolt-orange-p-9497.html>)
+  - 官网适配原文：Compatible with CAT 1 3-Pt Tractor - like snowplows, mowers, and so on.
 - OE-FRSSMP-0007-YITA｜$169.99（标示原价 $399.99）｜[YITAMOTOR 3/8" Skid Steer Attachment Plate Universal Quick Attach Mount Plate Compatible with Kubota, Bobcat S](<https://www.oedro.com/products/yitamotor-universal-quick-attach-mount-plate-0007-p-6772.html>)
   - 官网适配原文：It is compatible with skid steers and tractors with a universal quick-attach mounting system, especially fitting Kubota and Bobcat skid steers and tractors.
   - 官网适配原文：Mention: Please confirm your skid steer or tractor model and specs before purchase.
@@ -3491,8 +3477,6 @@
   - 官网适配原文：Universal Skid Steer Mount Quick Tach Conversion Adapter Plate is compatible with most Bobcats, Kubota tractors & loaders, and widely used in agriculture, industry, and construction.
 - OE-YTFRPF-0187｜$239.99（标示原价 $399.99）｜[YITAMOTOR Clamp on Debris Forks to 42" Bucket, Heavy Duty Pallet Fork 2500 lbs Capacity Fit for Loader Bucket](<https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0187-p-6850.html>)
   - 官网适配原文：Used widely in farms, factories, and warehouses for highly efficient mechanical loading/unloading, stacking, and short-distance transportation, the pallet fork easily handles palletized loads.
-- OE-YTFRPF-0203｜$269.99（标示原价 $509.99）｜[YITAMOTOR 21 Pine Straw Rake with 2" Receiver for Lawn Tractors ATVs / UTVs Implement Lift](<https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0203-p-6856.html>)
-  - 官网适配原文：21 Pine Straw Rake with 2" Receiver for Lawn Tractors ATVs / UTVs Implement Lift
 - OE-YTFRPF-0208｜$329.99（标示原价 $509.99）｜[YITAMOTOR 72" Durable Powder Coated Steel Pine Straw Rake Steel Spring Landscape Rake Attaches to Cat 0 Cat 1,](<https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0208-p-6881.html>)
   - 官网适配原文：The rake conveniently attaches to a Class 0 or Class 1 3-point suspension, enabling easy connection to a trailer or tractor when working on larger areas. With its durable powder-coated steel construction, this 3-point, 72-inch pine rake enables you to accomplish yard work quickly and effectively.
 - OE-YTFRPF-0213｜$509.99（标示原价 $609.99）｜[YITAMOTOR 45" Pallet Fork Frame, 4000lbs Skid Steer Pallet Fork Frame for Kubota Bobcat Skid Steer Quick Tach](<https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0213-p-6883.html>)

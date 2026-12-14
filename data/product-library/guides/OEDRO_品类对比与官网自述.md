@@ -1,6 +1,6 @@
 # OEDRO 品类对比与官网自述的区别点
 
-更新于 2026-12-12。来源：https://www.oedro.com/。
+更新于 2026-12-14。来源：https://www.oedro.com/。
 上半部分是官网上同一品类里 OEDRO、OEDRO PRO、YITAMOTOR 的价格、材质、质保写法对照；下半部分是商品页自己写的“和别的产品有什么不同”的原句。本机没有核过的具体竞品对比数据，所以不写竞品名和竞品价格。
 价格、库存是更新当天的官网快照，对外引用前打开链接核一眼；官网没写的不补，各页写法不一致的照原样并列。本指南每周一随整站重抓更新。
 
@@ -10,15 +10,15 @@
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| OEDRO | 122 | $94.99–$399.99 | Carbon Steel（69）、Carbon steel（43）、Alloy steel（4） | 1 Year（97） |
-| YITAMOTOR | 163 | $99.99–$339.99 | Stainless Steel（80）、Carbon Steel（28）、Stainless steel（22） | 1 Year（162） |
+| OEDRO | 121 | $94.99–$399.99 | Carbon Steel（68）、Carbon steel（43）、Alloy steel（4） | 1 Year（96） |
+| YITAMOTOR | 162 | $99.99–$339.99 | Stainless Steel（80）、Carbon Steel（28）、Stainless steel（22） | 1 Year（161） |
 | OEDRO PRO | 6 | $599.99–$599.99 | Carbon Steel; Nylon（6） | 3 Years（6） |
 
 ### 货箱盖
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| OEDRO | 151 | $174.99–$699.99 | Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（88）、Fiber Reinforced Plastic (FRP Fiberglass）)& Aluminum Frame（19）、PP Honeycomb Aluminum（11） | 1 Year（150） |
+| OEDRO | 148 | $174.99–$699.99 | Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（86）、Fiber Reinforced Plastic (FRP Fiberglass）)& Aluminum Frame（18）、PP Honeycomb Aluminum（11） | 1 Year（147） |
 | YITAMOTOR | 134 | $189.99–$699.99 | Double layer pvc on the top, solid alloy structured frame（31）、Fiberglass Reinforced Polymer（29）、Polyvinyl Chloride (PVC)（18） | 1 Year（128） |
 
 ### 脚垫与后备箱垫
@@ -26,7 +26,7 @@
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
 | OEDRO | 134 | $49.99–$179.99 | Thermoplastic elastomer（114）、TPE（19） | 2 Years（98） |
-| YITAMOTOR | 140 | $39.99–$239.99 | TPE（140） | 2 Years（140） |
+| YITAMOTOR | 139 | $39.99–$239.99 | TPE（139） | 2 Years（139） |
 
 ### 前大灯总成
 
@@ -38,7 +38,7 @@
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| YITAMOTOR | 67 | $79.99–$1,249.99 | Coated welded steel（14）、Steel（8）、Alloy steel（8） | 1 Year（52） |
+| YITAMOTOR | 68 | $79.99–$1,249.99 | Coated welded steel（14）、Alloy steel（10）、Steel（8） | 1 Year（54） |
 
 ### 拖车后视镜
 
