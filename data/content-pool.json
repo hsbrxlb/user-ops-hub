@@ -54,6 +54,10 @@
   "ready": {
    "zh": "可发",
    "en": "Ready to post"
+  },
+  "withdrawn": {
+   "zh": "撤回",
+   "en": "Withdrawn"
   }
  },
  "items": [
@@ -61,7 +65,7 @@
    "id": "CZ-B-S1",
    "brand": "Cozeware",
    "type": "product",
-   "status": "review",
+   "status": "withdrawn",
    "title": "Fresh Air, Window Shut",
    "zh": "三张组图：冬天傍晚窗边起身开窗，冷风灌进来，猫霸占了暖位；换上窗上的 FreshFlow，窗关着空气还是进来了。",
    "image": [
@@ -80,7 +84,8 @@
     "Facebook": "You get up to crack the living room window, and the cat takes your warm spot!\nCozeware FreshFlow Pro fits in the window, so the wall can stay as it is.\nWho gets the warm spot back at your place?",
     "X": "you get up to crack the living room window, and the cat takes your warm spot!\nCozeware FreshFlow Pro fits in the window, so the wall can stay as it is.\nwho gets the warm spot back at your place?"
    },
-   "note": "12-11 按新规检查：可直接用。3 张一镜一张，全写实，图上没有会变的细节；AI 感中等，发前请 Mina 看一眼。"
+   "note": "12-11 按新规检查：可直接用。3 张一镜一张，全写实，图上没有会变的细节；AI 感中等，发前请 Mina 看一眼。",
+   "retired": "12-14 撤回：图里的产品与官网实物不符，需按新规重做。"
   },
   {
    "id": "CZ-B-S2",
@@ -188,10 +193,10 @@
    "id": "OE-R1",
    "brand": "OEDRO",
    "type": "product",
-   "status": "review",
+   "status": "withdrawn",
    "title": "Muddy Boots, Clean Model Y",
    "zh": "12-14 Model Y 脚垫「雨天徒步泥靴」：3 张一镜一张，泥靴踩进脚垫、凸起的边兜住泥水、车道上水管冲干净。超写实，图上一行短英文，车型年份留给配文。",
-   "note": "12-11 按新规重做：超写实、一镜一张、图上一行短英文、不写日期价格；每张都是 AI 生成，已过独立审图。",
+   "note": "12-11 按新规重做：超写实、一镜一张、图上一行短英文、不写日期价格；每张都是 AI 生成。",
    "product": {
     "name": "OEDRO Floor Mats, Tesla Model Y Juniper 2025-2026 5-seater, 9-piece all-weather TPE set",
     "url": "https://www.oedro.com/products/oedro-floor-mats-fits-tesla-model-y-juniper-2025-2026-5-seater-custom-fit-all-weather-tpe-floor-liners-cargo-trunk-mat-set-with-backrest-protection-9pcs-model-y-interior-accessories-p-10296.html"
@@ -208,16 +213,17 @@
     "assets/pool/oe-mud-3.jpg"
    ],
    "w": 1080,
-   "h": 1350
+   "h": 1350,
+   "retired": "12-14 撤回：图里的产品与官网实物不符，需按新规重做。"
   },
   {
    "id": "CZ-R3",
    "brand": "Cozeware",
    "type": "product",
-   "status": "review",
+   "status": "withdrawn",
    "title": "Company's Over, Window Stays Shut",
    "zh": "12-19 家里来客人窗关着空气还在进：3 张一镜一张，满桌客人和外套、窗上 FreshFlow、客人放松。超写实，图上一行短英文。",
-   "note": "12-11 按新规重做：超写实、一镜一张、图上一行短英文、不写日期价格；每张都是 AI 生成，已过独立审图。",
+   "note": "12-11 按新规重做：超写实、一镜一张、图上一行短英文、不写日期价格；每张都是 AI 生成。",
    "product": {
     "name": "Cozeware FreshFlow window ventilation unit",
     "url": "https://www.cozeware.com"
@@ -234,16 +240,17 @@
     "assets/pool/cz-guests-3.jpg"
    ],
    "w": 1080,
-   "h": 1350
+   "h": 1350,
+   "retired": "12-14 撤回：图里的产品与官网实物不符，需按新规重做。"
   },
   {
    "id": "CZ-R1",
    "brand": "Cozeware",
    "type": "education",
-   "status": "review",
+   "status": "withdrawn",
    "title": "Does My Window Fit",
    "zh": "买前问答「我家窗能装吗」：3 张一镜一张，推下半扇看能不能上下滑、量窗台、FreshFlow 装进窗里。超写实，图上一行短英文，不写车型年份价格日期。",
-   "note": "超写实、一镜一张、图上一行短英文、不写日期价格；每张都是 AI 生成，已过独立审图。",
+   "note": "超写实、一镜一张、图上一行短英文、不写日期价格；每张都是 AI 生成。",
    "product": {
     "name": "Cozeware FreshFlow window ventilation unit",
     "url": "https://www.cozeware.com"
@@ -260,16 +267,17 @@
     "assets/pool/cozeware-window-fits-1213.jpg"
    ],
    "w": 1080,
-   "h": 1350
+   "h": 1350,
+   "retired": "12-14 撤回：图里的产品与官网实物不符，需按新规重做。"
   },
   {
    "id": "CZ-R2",
    "brand": "Cozeware",
    "type": "trend",
-   "status": "review",
+   "status": "withdrawn",
    "title": "This Is Fine, Window Shut",
    "zh": "好笑的会议室闷：4 张一镜一张，窗关着房间闷、她扇文件夹他说没事、他把 FreshFlow 装进上下推拉窗、两人笑着说现在好了。超写实，图里没有日历和星期。",
-   "note": "超写实、一镜一张、图上一行短英文、不写日期价格；每张都是 AI 生成，已过独立审图。",
+   "note": "超写实、一镜一张、图上一行短英文、不写日期价格；每张都是 AI 生成。",
    "product": {
     "name": "Cozeware FreshFlow window ventilation unit",
     "url": "https://www.cozeware.com"
@@ -287,7 +295,8 @@
     "assets/pool/cozeware-room-laugh-1213.jpg"
    ],
    "w": 1080,
-   "h": 1350
+   "h": 1350,
+   "retired": "12-14 撤回：图里的产品与官网实物不符，需按新规重做。"
   },
   {
    "id": "CZ-NEW-1",
