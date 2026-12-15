@@ -1,6 +1,6 @@
 # Cozeware 产品与官方资料汇总
 
-更新于 2026-12-11。来源：https://www.cozeware.com/。
+更新于 2026-12-15。来源：https://www.cozeware.com/。
 每天北京时间 09:00 自动核对官网，有变化才更新；每周一整站重抓。
 价格、库存、活动是抓取当天的官网快照，引用前打开链接核一眼。官网各页写法不一致的地方照原样保留。
 商品数：COZEWARE 27。
@@ -11,7 +11,7 @@
 
 #### Cart Return & Delivery
 
-https://www.cozeware.com/article/cart-return-delivery.html?aid=156（2026-12-11 抓取）
+https://www.cozeware.com/article/cart-return-delivery.html?aid=156（2026-12-15 抓取）
 
 30-Day Easy Returns
 Not satisfied? Return eligible items in new, unused condition within 30 days for a refund or exchange. Exclusions apply: clearance, final sale, or used items.
@@ -22,7 +22,7 @@ An order confirmation email with the Estimated Delivery Date will be sent to you
 
 #### RETURNS & REFUNDS
 
-https://www.cozeware.com/article/returns-refunds.html?aid=144（2026-12-11 抓取）
+https://www.cozeware.com/article/returns-refunds.html?aid=144（2026-12-15 抓取）
 
 Last updated Dec 01, 2025
 OUR PROMISE TO YOU
@@ -76,7 +76,7 @@ Accepting returned items places a substantial burden on our operations. The proc
 
 #### SHIPPING & DELIVERY POLICY
 
-https://www.cozeware.com/article/shipping-delivery-policy.html?aid=148（2026-12-11 抓取）
+https://www.cozeware.com/article/shipping-delivery-policy.html?aid=148（2026-12-15 抓取）
 
 At Cozeware, we are dedicated to providing a seamless and reliable shopping experience for every customer. To ensure faster delivery and higher satisfaction, we operate eight strategically located warehouses across the United States, enabling us to process and ship orders efficiently nationwide. Most regions within the U.S. enjoy Free Shipping, with the exception of the following locations: HI, PR, AK, GU, AE, VI, FM, MP and APO/FPO.
 Notice: All orders are fulfilled by FedEx. Please note that deliveries may be subject to delays during holidays. We kindly ask customers not to provide P.O. Box addresses or locations classified as remote areas (including HI, PR, AK, GU, APO/FPO/AE, VI, FM, MP).
@@ -99,7 +99,7 @@ Note 2: We would like to inform you that shipment dates provided for all orders 
 
 #### Cart Warranty
 
-https://www.cozeware.com/article/cart-warranty.html?aid=157（2026-12-11 抓取）
+https://www.cozeware.com/article/cart-warranty.html?aid=157（2026-12-15 抓取）
 
 5 Year Comprehensive Warranty
 COZEWARE warrants that all our products is free from defects in materials and workmanship. We offer warranties of up to 5 years against manufacturing defects. Learn More
@@ -110,7 +110,7 @@ Your satisfaction is our priority. Our dedicated team will try our best to proce
 
 #### WARRANTY
 
-https://www.cozeware.com/article/warranty.html?aid=145（2026-12-11 抓取）
+https://www.cozeware.com/article/warranty.html?aid=145（2026-12-15 抓取）
 
 Last updated Dec 01, 2025
 Cozeware warrants that all our Air Conditioners is free from defective materials and workmanship. The warranty periods vary by product and begin from the date of delivery. Within the first 30 days after receipt, you will enjoy our Worry-Free Return Policy. Beyond that, we will still provide effective service within the warranty period.
@@ -139,7 +139,7 @@ Visit our Contact Us Page.
 
 #### TERMS & CONDITIONS
 
-https://www.cozeware.com/article/Terms-And-Conditions.html?aid=137（2026-12-11 抓取）
+https://www.cozeware.com/article/Terms-And-Conditions.html?aid=137（2026-12-15 抓取）
 
 Welcome to the official website of Cozeware. By accessing, browsing, or otherwise using this site, you agree to be bound by the following Terms and Conditions (the "Agreement"). This Agreement is entered into between you (whether individually or on behalf of an entity) and Cozeware ("we," "us," or "our").
 These terms govern your use of the Cozeware website, including all subdomains, mobile applications, services, tools, APIs, platforms, and any related features where these terms are referenced or incorporated (collectively, the "Site" or "Services"). Your access to and use of the Services—including but not limited to interactive features such as customer reviews, notifications, and widgets—are subject to the rules, guidelines, policies, and terms applicable to such services, which are incorporated into this Agreement by reference.
@@ -210,7 +210,7 @@ You can reply HELP for assistance at any time. For additional help, please call 
 
 #### PRICE MATCH GUARANTEE
 
-https://www.cozeware.com/article/price-match-guarantee.html?aid=146（2026-12-11 抓取）
+https://www.cozeware.com/article/price-match-guarantee.html?aid=146（2026-12-15 抓取）
 
 At COZEWARE, we believe that quality and price should go hand in hand. Our philosophy is to transform the air in your life with smarter technology, cleaner air and thoughtful design, reflecting our commitment to providing outstanding quality and value.
 If you find the same item (must be identical in brand name, size, appearance, weight, color, and model number) at a lower price on another platform or sales channel, we'll be more than happy to match the price. Additionally, If our prices drop within 30 days of your purchase with us, we'll refund you the difference.
@@ -230,7 +230,7 @@ Prices that only display on a website after guests log in.
 
 #### PROMOTION TERMS & CONDITIONS
 
-https://www.cozeware.com/article/promotion-terms-and-conditions.html?aid=149（2026-12-11 抓取）
+https://www.cozeware.com/article/promotion-terms-and-conditions.html?aid=149（2026-12-15 抓取）
 
 LIMITED TIME OFFER
 Prices shown reflect the Limited Time Offer price.
@@ -266,7 +266,7 @@ Additional conditions of use may apply and will be communicated by COZEWARE.
 
 #### Contact Us / Help Center
 
-https://www.cozeware.com/help（2026-12-11 抓取）
+https://www.cozeware.com/help（2026-12-15 抓取）
 
 Chat with Us
 MON - FRI: 9:00AM-6:00PM EDT (Except Holidays)
@@ -346,9 +346,13 @@ Reply Within 24 Hours-Except Holidays
 - MON - FRI: 9:00AM-4:00PM EDT (Except Holidays)（[Contact Us / Help Center](<https://www.cozeware.com/help>)）
 - +1 877-801-8599 (TOLL FREE)（[Contact Us / Help Center](<https://www.cozeware.com/help>)）
 
-## 和上一版（2026-12-08）比
+## 和上一版（2026-12-11）比
 
-新增 0，下架 0，换链接 0，改价 0，适配或质保改动 0，供货状态改动 0，其他资料改动 0，政策改动 0。
+新增 0，下架 0，换链接 0，改价 1，适配或质保改动 0，供货状态改动 0，其他资料改动 0，政策改动 0。
+
+### 改价
+
+- COZEWARE HAHEAC-DC24K｜[COZEWARE Visio Series 24000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump, 230V](<https://www.cozeware.com/products/cozeware-visio-series-24000-btu-20-seer2-ductless-mini-split-ac-with-heat-pump-230v-p-9607.html>)｜859.99 → 899.99
 
 
 ## COZEWARE 商品（27）
@@ -551,7 +555,7 @@ Reply Within 24 Hours-Except Holidays
 #### HAHEAC-DC24K｜COZEWARE Visio Series 24000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump, 230V
 
 - 链接：https://www.cozeware.com/products/cozeware-visio-series-24000-btu-20-seer2-ductless-mini-split-ac-with-heat-pump-230v-p-9607.html
-- 售价：859.99 USD（标示原价 1,240）；Estimated Delivery in 3-5 Days
+- 售价：899.99 USD（标示原价 1,240）；Estimated Delivery in 3-5 Days
 - 规格：BTU Cooling=24,000 BTU；BTU Heating=24,000 BTU；Energy Efficiency Ratio (SEER2)=20；Energy Efficiency Ratio (HSPF2)=8.5；Voltage=230V；Supply Voltage Range=145-276V；Max. Fuse Size (MOP)=25A；Min. Circuit Ampacity (MCA)=16.7A；Fitting Area=Up to 1500 sq.ft；Adjustable Air Direction=Yes；Ambient Temperature Range=5 to 125 °F；Intelligent Anti-freezing=Yes；Setpoint Temperature Range=61-90 °F；Warranty=5-Year Full Warranty; 7-Year Warranty on Compressor；Controller Type=Remote & APP Control；Voice Control=Cozeware APP; Google Assistant; Alexa；Timer=24 hours；Refrigerant Included=R32；Certification=AHRI; ETL；Assembly Required=Yes；Installation Guide Included=Yes；3 ECO Modes=75%, 60%, or 40% Power
 - 商品页质保：5-Year Full Warranty; 7-Year Warranty on Compressor
 - 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/atufmbfkgy/COZEWARE_User_Manual.pdf>)；[COZEWARE_WiFi_App_Guide.pdf](<https://img.yitashop.com/doc_sku/oeybqbnkzf/COZEWARE_WiFi_App_Guide.pdf>)；[COZEWARE_AHRI_Certification.pdf](<https://img.yitashop.com/doc_sku/tdlifsrtyi/COZEWARE_AHRI_Certification.pdf>)；[COZEWARE_ETL_Certification.pdf](<https://img.yitashop.com/doc_sku/tyqnhxcowo/COZEWARE_ETL_Certification.pdf>)
