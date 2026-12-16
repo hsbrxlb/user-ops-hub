@@ -38,3 +38,5 @@ a:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
  body>.ptoc-panel{top:66px;right:16px;left:16px;margin-left:0}
 }
 @media(max-width:500px){.library-topbar{margin:-.65rem 0 .85rem}}
+.preview figcaption{display:flex;align-items:center;flex-wrap:wrap;column-gap:.65rem}
+.preview figcaption a{margin-right:0}
