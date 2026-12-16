@@ -14,6 +14,7 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
 main{max-width:1080px;margin:0 auto;padding:44px 28px 96px}
 h1{font-size:30px;line-height:1.3;margin:0 0 14px;letter-spacing:-.01em}
+.review-state{margin:0 0 12px;color:var(--accent);font-weight:700}
 .intro{margin:0;font-size:17px;max-width:46em}
 .intro+.intro{margin-top:8px}
 .step{margin-top:56px}
@@ -25,6 +26,15 @@ h1{font-size:30px;line-height:1.3;margin:0 0 14px;letter-spacing:-.01em}
 .gloss p{margin:0 0 4px}
 .gloss ul{margin:0;padding-left:1.2em}
 .gloss li{margin:0}
+.delivery{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.delivery ol{margin:0;padding-left:1.3em}
+.delivery li+li{margin-top:10px}
+.actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.actions a,.actions button{display:inline-flex;align-items:center;min-height:44px;padding:5px 9px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--accent);font:inherit;font-size:14px;text-decoration:none;cursor:pointer}
+.actions a:hover,.actions button:hover{background:var(--accent-bg)}
+.actions :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.copy-status{color:var(--accent);font-size:14px}
+.copy-fallback{white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink);font:inherit}
 /* Discord-style preview */
 .dc{background:var(--dc-bg);border-radius:10px;padding:18px 18px 20px;color:var(--dc-text);font:15px/1.4 "gg sans","Noto Sans",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}
 .dc .chan{font-size:13px;color:var(--dc-muted);margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--dc-line)}
@@ -61,6 +71,7 @@ h1{font-size:24px}
 <body>
 <main>
 <h1>OEDRO Discord 车灯投票</h1>
+<p class="review-state">待审 · 审稿确认后发帖</p>
 <p class="intro">连续三天，每天在同一时段发一轮，每轮开放 24 小时。每轮先在 #garage-talk 发图片消息，再发单选投票。</p>
 <p class="intro">第 1 天和第 3 天的投票后各发一条独立开放题。愿意回答时，点那条跟帖的「回复」。</p>
 <p class="intro">图片以胡少敏的效果图为底，匀光图为后期制作的对照。</p>
@@ -104,6 +115,14 @@ h1{font-size:24px}
 <p class="lab">投票后跟帖（选答）</p>
 <p><strong>💬 你为什么选它？</strong></p>
 <p>愿意的话，点「回复」，说说哪一点最吸引你。</p>
+<div class="delivery">
+<ol>
+<li><strong>发图片消息</strong><div class="actions"><a href="img/vote1-photo1.jpg" download>下载图 1</a><a href="img/vote1-photo2.jpg" download>下载图 2</a><button type="button" data-copy="photo">复制图片配文</button></div></li>
+<li><strong>发单选投票 · 24 小时</strong><div class="actions"><button type="button" data-copy="poll">复制投票题目</button><button type="button" data-copy="option" data-option="1">复制选项 1</button><button type="button" data-copy="option" data-option="2">复制选项 2</button></div></li>
+<li><strong>发独立开放题</strong><div class="actions"><button type="button" data-copy="followup">复制开放题跟帖</button></div></li>
+</ol>
+<p class="copy-status" role="status"></p><pre class="copy-fallback" hidden></pre>
+</div>
 </div>
 </div>
 </section>
@@ -139,6 +158,13 @@ h1{font-size:24px}
 <p>哪台车更好看？</p>
 <p class="lab">选项</p>
 <ul><li>1（对应第一张图）</li><li>2（对应第二张图）</li></ul>
+<div class="delivery">
+<ol>
+<li><strong>发图片消息</strong><div class="actions"><a href="img/vote2-photo1.jpg" download>下载图 1</a><a href="img/vote2-photo2.jpg" download>下载图 2</a><button type="button" data-copy="photo">复制图片配文</button></div></li>
+<li><strong>发单选投票 · 24 小时</strong><div class="actions"><button type="button" data-copy="poll">复制投票题目</button><button type="button" data-copy="option" data-option="1">复制选项 1</button><button type="button" data-copy="option" data-option="2">复制选项 2</button></div></li>
+</ol>
+<p class="copy-status" role="status"></p><pre class="copy-fallback" hidden></pre>
+</div>
 </div>
 </div>
 </section>
@@ -183,10 +209,48 @@ h1{font-size:24px}
 <p class="lab">投票后跟帖（选答）</p>
 <p><strong>💬 你会把它装在自己的皮卡上吗？</strong></p>
 <p>有哪些地方会让你犹豫？愿意的话，点「回复」告诉我们。</p>
+<div class="delivery">
+<ol>
+<li><strong>发图片消息</strong><div class="actions"><a href="img/vote3-photo1.jpg" download>下载原图</a><button type="button" data-copy="photo">复制图片配文</button></div></li>
+<li><strong>发单选投票 · 24 小时</strong><div class="actions"><button type="button" data-copy="poll">复制投票题目</button><button type="button" data-copy="option" data-option="1">复制选项 1</button><button type="button" data-copy="option" data-option="2">复制选项 2</button><button type="button" data-copy="option" data-option="3">复制选项 3</button><button type="button" data-copy="option" data-option="4">复制选项 4</button></div></li>
+<li><strong>发独立开放题</strong><div class="actions"><button type="button" data-copy="followup">复制开放题跟帖</button></div></li>
+</ol>
+<p class="copy-status" role="status"></p><pre class="copy-fallback" hidden></pre>
+</div>
 </div>
 </div>
 </section>
 </main>
+<script>
+document.querySelector('main').addEventListener('click', async (event) => {
+  const button = event.target.closest('button[data-copy]');
+  if (!button) return;
+  const round = button.closest('.step');
+  const delivery = button.closest('.delivery');
+  const status = delivery.querySelector('.copy-status');
+  const fallback = delivery.querySelector('.copy-fallback');
+  const copyType = button.dataset.copy;
+  let value;
+  if (copyType === 'photo') value = round.querySelector('.dc .txt').textContent;
+  if (copyType === 'poll') value = round.querySelector('.poll .q').textContent;
+  if (copyType === 'option') value = round.querySelectorAll('.poll .opt')[Number(button.dataset.option) - 1].textContent;
+  if (copyType === 'followup') value = round.querySelector('.followup').dataset.discordMarkdown;
+  try {
+    await navigator.clipboard.writeText(value);
+    fallback.hidden = true;
+    status.textContent = '已复制' + button.textContent.slice(2);
+  } catch {
+    status.textContent = '请手动复制下面的原文。';
+    fallback.textContent = value;
+    fallback.hidden = false;
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(fallback);
+    selection.removeAllRanges();
+    selection.addRange(range);
+  }
+});
+</script>
 <script src="../../page-toc.js?v=toc4" defer></script>
 <script src="../../lightbox.js?v=lb2" defer></script>
 </body>
