@@ -1,0 +1,379 @@
+:root {
+  --accent: #2563eb;
+  --ink: #111827;
+  --muted: #64748b;
+  --line: #d8dee8;
+  --paper: #f7f8fa;
+  --white: #ffffff;
+  --danger: #b42318;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+button, textarea { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .48; }
+button:focus-visible, textarea:focus-visible, input:focus-visible { outline: 3px solid color-mix(in srgb, var(--accent) 32%, transparent); outline-offset: 2px; }
+
+/* The store photo is the room. Questions sit in it, and the camera moves with every answer. */
+body:has(.journey) { background: #0b141e; }
+body:has(.journey.cozeware) { background: #211611; }
+.journey {
+  --night: #0b141e;
+  --ink: #fff;
+  --soft: rgba(255,255,255,.78);
+  --line: rgba(255,255,255,.3);
+  --plate: rgba(11,20,30,.62);
+  --hot: #2a6fd1;
+  --edge: 10px;
+  --title: Mont, "Helvetica Neue", Arial, sans-serif;
+  --weight: 750;
+  --side: clamp(24px, 5vw, 92px);
+  position: relative;
+  min-height: 100svh;
+  color: var(--ink);
+  font: 18px/1.45 "Helvetica Neue", Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+.journey.cozeware {
+  --night: #211611;
+  --plate: rgba(33,22,17,.6);
+  --hot: #b9502d;
+  --edge: 26px;
+  --title: Georgia, "Times New Roman", serif;
+  --weight: 400;
+}
+.journey ::selection { background: var(--hot); color: white; }
+
+.journey-scene, .truck { container-type: size; overflow: hidden; }
+.journey-scene { position: fixed; inset: 0 0 0 24vw; mask-image: linear-gradient(to right, transparent, #000 52%); }
+:is(.oedro.cover, .truck-view) .journey-scene { left: 0; mask-image: none; }
+.journey-scene::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(6,11,17,.5), transparent 34%); }
+.stage { --w: max(100cqw, calc(100cqh * var(--ratio))); position: absolute; width: var(--w); aspect-ratio: var(--ratio); left: calc((100cqw - var(--w)) * var(--x)); top: calc((100cqh - var(--w) / var(--ratio)) * var(--y)); transform: scale(var(--zoom)); }
+.journey-scene .stage { opacity: 0; transition: opacity 1s ease, transform 1.6s cubic-bezier(.3,.05,.15,1), transform-origin 1.6s cubic-bezier(.3,.05,.15,1); }
+.journey-scene .stage.current { opacity: 1; }
+
+.journey-page { position: relative; display: flex; flex-direction: column; min-height: 100svh; width: min(64vw, 940px); padding: 26px 0 8svh var(--side); }
+:is(.oedro.cover, .truck-view) .journey-page { width: 100%; padding-right: var(--side); }
+.journey header { display: flex; align-items: center; justify-content: space-between; min-height: 48px; }
+.journey .journey-logo { width: 128px; height: auto; filter: brightness(0) invert(1); }
+.journey.cozeware .journey-logo { width: 160px; }
+.journey .back { position: fixed; top: 26px; right: var(--side); z-index: 3; padding-inline: 18px; border-radius: 40px; background: var(--plate); }
+.journey svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+.route-line { position: fixed; inset: 0 0 auto; height: 5px; background: rgba(255,255,255,.2); z-index: 4; }
+.route-line i { display: block; height: 100%; background: white; transform-origin: left; transform: scaleX(var(--distance)); transition: transform .9s cubic-bezier(.3,.05,.15,1); }
+
+.journey-step { position: relative; margin-block: auto; padding-top: 5svh; }
+.oedro.cover .journey-step { margin-top: 5svh; padding: 0; }
+.truck-view .journey-step { margin: 1svh 0 0; padding: 0; }
+.journey h1 { font: var(--weight) clamp(36px, 4.1vw, 68px)/1.06 var(--title); letter-spacing: -.035em; margin: 0 0 34px; max-width: 15em; text-wrap: balance; overflow-wrap: anywhere; outline: 0; }
+.journey.cozeware h1 { letter-spacing: -.02em; }
+.journey.cover h1 { font-size: clamp(48px, 7.2vw, 124px); line-height: .98; margin-bottom: 26px; max-width: none; }
+.journey.cozeware.cover h1 { font-size: clamp(48px, 5.6vw, 100px); }
+.journey.cover[data-view="done"] h1 { font-size: clamp(44px, 5.2vw, 92px); }
+.journey.truck-view h1 { margin-bottom: 26px; font-size: clamp(34px, 3.3vw, 56px); max-width: none; }
+.journey p { margin: 0; text-wrap: pretty; }
+.journey.cover p { font-size: clamp(19px, 1.6vw, 25px); max-width: 34ch; }
+.journey :is(h1, .pick-count, blockquote) { text-shadow: 0 2px 22px rgba(0,0,0,.35); }
+.journey button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; color: inherit; background: none; border: 0; min-height: 48px; padding: 10px 16px; font: inherit; line-height: 1.25; cursor: pointer; touch-action: manipulation; transition: background-color .18s ease, color .18s ease, border-color .18s ease, transform .18s ease; }
+.journey button:disabled { cursor: default; }
+.journey button:active:not(:disabled) { transform: scale(.97); }
+.journey :is(button, input, textarea):focus-visible { outline: 3px solid white; outline-offset: 4px; }
+.journey .begin { display: flex; align-items: center; flex-wrap: wrap; gap: 24px; margin-top: 34px; }
+.begin span { display: inline-flex; align-items: center; gap: 8px; }
+.journey :is(.primary, .secondary) { border-radius: var(--edge); padding: 17px 34px; min-height: 58px; min-width: 136px; font-weight: 600; }
+.journey .primary { background: white; color: var(--night); }
+.journey .primary:disabled { background: rgba(255,255,255,.16); color: var(--soft); }
+.journey .secondary { background: var(--plate); box-shadow: inset 0 0 0 1px var(--line); }
+.journey .secondary[aria-pressed="true"] { background: var(--hot); box-shadow: none; }
+.journey .actions { display: flex; justify-content: flex-start; gap: 14px; margin-top: 30px; }
+.journey .actions .secondary { order: 2; background: none; box-shadow: none; padding-inline: 14px; min-width: 48px; }
+.journey .binary { display: flex; gap: 14px; }
+.pick-count { color: var(--soft); margin: -18px 0 22px; }
+
+.journey .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.journey .choices button { justify-content: flex-start; text-align: left; min-height: 68px; padding: 14px 20px; background: var(--plate); border-radius: var(--edge); box-shadow: inset 0 0 0 1px var(--line); font-size: 19px; }
+.journey .choices button:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.journey i:is(.box, .radio) { display: grid; place-items: center; flex-shrink: 0; width: 22px; height: 22px; border: 2px solid currentColor; border-radius: 6px; opacity: .75; }
+.journey i.radio { border-radius: 50%; }
+.journey [aria-pressed="true"] > i { background: white; border-color: white; opacity: 1; }
+.journey [aria-pressed="true"] > i::after { content: ""; width: 11px; height: 6px; border: solid var(--hot); border-width: 0 0 3px 3px; transform: translateY(-2px) rotate(-45deg); }
+.journey :is(.choices, .dial, .matrix fieldset) button[aria-pressed="true"] { background: var(--hot); color: white; box-shadow: none; }
+.journey .devices { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.journey .devices button, .journey .devices button:last-child { grid-column: auto; flex-direction: column; align-items: flex-start; justify-content: space-between; min-height: 168px; padding: 24px 22px; }
+.journey .devices svg { width: 46px; height: 46px; stroke-width: 1.6; }
+
+/* The part buttons share the photo's own coordinates, so each label stays on the truck. */
+.truck { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
+.truck button { pointer-events: auto; position: absolute; left: var(--px); top: var(--py); translate: -50% -50%; white-space: nowrap; min-height: 52px; padding: 10px 20px 10px 14px; border-radius: var(--edge); font-weight: 600; box-shadow: 0 6px 26px rgba(0,0,0,.4); }
+
+.truck .off-truck { left: var(--side); top: auto; bottom: 6svh; translate: none; }
+.cozeware .journey-scene { left: 36vw; }
+.journey:is([data-view="recap"], [data-view="email"]) .journey-scene::after { background: linear-gradient(to right, var(--night) 18%, transparent 92%); opacity: .86; }
+.truck-view .primary:disabled { background: var(--night); }
+.truck-view .actions { position: fixed; right: var(--side); bottom: 6svh; margin: 0; z-index: 2; }
+.truck-view .other { position: fixed; left: 50%; bottom: 2svh; translate: -50% 0; z-index: 2; width: min(460px, 40vw); padding: 8px 16px; border-radius: 10px; background: var(--night); }
+@media (min-width: 861px) {
+  .truck-view .journey-step .other { display: flex; align-items: center; gap: 14px; white-space: nowrap; }
+  .truck-view .journey-step .other input { margin: 0; padding: 4px; min-height: 40px; min-width: 0; font-size: 18px; }
+}
+
+.journey .dial { display: grid; grid-template-columns: repeat(5, 1fr); align-items: end; gap: 10px; height: clamp(170px, 27svh, 260px); }
+.journey .dial button { align-items: flex-end; height: calc(36% + 16% * (var(--n) - 1)); padding: 0 0 14px; font: var(--weight) 30px/1 var(--title); background: var(--plate); border-radius: var(--edge); box-shadow: inset 0 0 0 1px var(--line); }
+.journey .dial button:nth-child(1) { --n: 1; }
+.journey .dial button:nth-child(2) { --n: 2; }
+.journey .dial button:nth-child(3) { --n: 3; }
+.journey .dial button:nth-child(4) { --n: 4; }
+.journey .dial button:nth-child(5) { --n: 5; }
+.journey .ends { display: flex; justify-content: space-between; color: var(--soft); margin-top: 14px; }
+.journey .rating .secondary { margin-top: 28px; font-weight: 500; }
+
+.journey .stops { display: flex; gap: 6px; margin: 0 0 30px; }
+.journey .stops button { flex: 1; min-height: 32px; padding: 0; }
+.journey .stops button::after { content: ""; width: 100%; height: 5px; border-radius: 3px; background: rgba(255,255,255,.25); transition: background-color .3s ease; }
+.journey .stops [data-answered="true"]::after { background: var(--hot); }
+.journey .stops [aria-current="true"]::after { background: white; }
+.journey fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.journey legend { padding: 0; margin-bottom: 22px; font: var(--weight) clamp(26px, 2.5vw, 40px)/1.12 var(--title); letter-spacing: -.02em; }
+.journey[data-id="page_grid"] h1 { font-size: clamp(24px, 1.9vw, 30px); letter-spacing: -.01em; color: var(--soft); margin-bottom: 22px; max-width: none; }
+.journey fieldset > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.journey fieldset button { min-height: 92px; border-radius: var(--edge); background: var(--plate); box-shadow: inset 0 0 0 1px var(--line); font-size: 19px; font-weight: 600; }
+
+.journey input, .journey textarea { display: block; width: 100%; background: none; color: white; border: 0; border-bottom: 3px solid rgba(255,255,255,.55); border-radius: 0; padding: 6px 0 14px; font: inherit; font-size: clamp(24px, 2.2vw, 36px); line-height: 1.3; caret-color: white; resize: none; field-sizing: content; min-height: 60px; max-height: 38svh; transition: border-color .2s ease; }
+.journey :is(input, textarea):is(:focus, :focus-visible) { outline: 0; border-color: white; }
+.journey .clarification { display: grid; gap: 22px; }
+.journey .clarification > h2 { margin: 0; font: var(--weight) 1.5em/1.15 var(--title); }
+.journey .binary ~ .clarification { margin-top: 26px; }
+.journey .clarification-choices > button { overflow-wrap: anywhere; }
+.journey blockquote { margin: 0 0 20px; padding-left: 20px; border-left: 4px solid var(--hot); color: var(--soft); font-size: clamp(19px, 1.5vw, 24px); overflow-wrap: anywhere; white-space: pre-wrap; max-height: 22svh; overflow: auto; }
+.journey .other { display: block; margin-top: 26px; }
+.journey .other :is(input, textarea) { margin-top: 6px; font-size: 24px; }
+.journey .why { margin-top: 20px; padding: 14px 20px; border-left: 4px solid #f2b04a; background: rgba(20,14,4,.78); color: #ffdf9f; max-width: 40em; }
+.journey p[role=alert]:not(.why) { margin-top: 18px; color: #ffb9a6; }
+.journey .test-action { display: flex; align-items: center; flex-wrap: wrap; gap: 0 10px; margin-top: 16px; color: var(--soft); font-size: 15px; }
+.test-action button, .journey .add-detail { text-decoration: underline; text-underline-offset: 4px; font-weight: 600; padding: 0; color: white; }
+.journey .add-detail { margin-top: 10px; }
+.journey .readback { padding: 0 0 0 24px; margin: 0 0 30px; font-size: clamp(19px, 1.5vw, 24px); }
+.journey .readback li { margin-bottom: 14px; padding-left: 6px; }
+.journey .waiting { position: fixed; z-index: 5; bottom: 5svh; right: var(--side); display: flex; gap: 7px; }
+.truck-view .waiting { bottom: calc(6svh + 76px); }
+.waiting i { width: 11px; height: 11px; border-radius: 50%; background: white; animation: thinking .7s ease-in-out infinite alternate; }
+.waiting i:nth-child(2) { animation-delay: .15s; }
+.waiting i:nth-child(3) { animation-delay: .3s; }
+@keyframes thinking { to { transform: translateY(-9px); opacity: .4; } }
+@keyframes rise { from { opacity: 0; transform: translateY(26px); } }
+@keyframes land { from { opacity: 0; scale: .6; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .journey-step > :is(h1, p, blockquote, .begin, .binary, .test-action), .journey:not(.truck-view) .journey-step form > *, .journey fieldset { animation: rise .6s cubic-bezier(.2,.7,.2,1) backwards; }
+  .journey-step form > :nth-child(1), .journey-step > :is(p, .binary) { animation-delay: .08s; }
+  .journey-step form > :nth-child(2), .journey-step > .begin { animation-delay: .16s; }
+  .journey-step form > :nth-child(n+3) { animation-delay: .22s; }
+  .truck button { animation: land .45s cubic-bezier(.2,1.3,.4,1) backwards; }
+  .truck button:nth-child(2) { animation-delay: .08s; }
+  .truck button:nth-child(3) { animation-delay: .16s; }
+  .truck button:nth-child(4) { animation-delay: .24s; }
+  .truck button:nth-child(5) { animation-delay: .32s; }
+  .truck button:nth-child(6) { animation-delay: .4s; }
+}
+@media (hover: hover) {
+  .journey :is(.choices, .truck, fieldset) button:hover:not(:disabled, [aria-pressed="true"]), .journey .secondary:hover:not(:disabled, [aria-pressed="true"]) { background: white; color: var(--night); }
+  .journey .primary:hover:not(:disabled) { background: var(--hot); color: white; }
+  .journey .dial:has(button:nth-child(1):hover) button:nth-child(-n+1),
+  .journey .dial:has(button:nth-child(2):hover) button:nth-child(-n+2),
+  .journey .dial:has(button:nth-child(3):hover) button:nth-child(-n+3),
+  .journey .dial:has(button:nth-child(4):hover) button:nth-child(-n+4),
+  .journey .dial:has(button:nth-child(5):hover) button { background: white; color: var(--night); }
+}
+@media (max-width: 1100px) { .journey-page { width: 76vw; } }
+/* OEDRO keeps solid controls over a continuous photograph. */
+.journey.oedro {
+  --hot: var(--accent);
+  --soft: #e3ecf6;
+  --plate: #132c48;
+  --side: clamp(28px, 4vw, 76px);
+}
+.oedro :is(h1, .pick-count, blockquote) { text-shadow: none; }
+.oedro :is(.choices, .truck, .dial, fieldset, .binary, .rating) button:not([aria-pressed="true"]) {
+  background: white;
+  color: #10243a;
+}
+.oedro.journey [aria-pressed="true"] { background: var(--hot); color: white; }
+.oedro button { transition-property: transform, box-shadow; }
+.oedro button:disabled { opacity: 1; }
+.oedro .primary:disabled { background: #c5d0db; color: #33475d; }
+.oedro .back { background: var(--plate); }
+.oedro .journey-scene.journey-scene::after { background: none; }
+@media (min-width: 861px) {
+  .oedro:not(.cover, .truck-view) .journey-scene {
+    left: 0;
+    mask-image: linear-gradient(to right, #0002, #0003 30%, #0004 48%, #0008 60%, #000e 75%, #000 90%);
+  }
+  .oedro:where(:not(.cover, .truck-view)) .stage {
+    /* Enlarge from the left edge, then crop around the subject on taller screens. */
+    --frame: 120cqw;
+    --w: max(var(--frame), calc(100cqh * var(--ratio)));
+    left: calc((var(--frame) - var(--w)) * var(--x));
+  }
+  .oedro .stage:is([data-photo="oedro-pay"], [data-photo="oedro-install"], [data-photo="oedro-evening"], [data-photo="oedro-lake"]) { --frame: 100cqw; }
+  .oedro .stage:is([data-photo="oedro-page"], [data-photo="oedro-desk"]) { --frame: 108cqw; }
+  .oedro .stage:is([data-photo="oedro-bumper"], [data-photo="oedro-lights"]) { --frame: 130cqw; }
+  .oedro .stage[data-photo="oedro-rack"] { --frame: 158cqw; }
+  .oedro:not(.cover, .truck-view) .journey-page { width: min(53vw, 960px); padding-right: var(--side); }
+  .oedro .devices { grid-template-columns: 1fr 1.2fr 1fr 1.8fr; }
+  .oedro .devices button:last-child { padding: 12px 16px; min-height: 132px; }
+}
+.oedro .choices button { min-height: 60px; padding: 12px 16px; }
+.oedro .devices button { min-height: 132px; }
+.oedro .journey-step { padding-top: 2svh; }
+.oedro .journey-page { padding-bottom: 4svh; }
+
+.oedro.cover .journey-scene { mask-image: linear-gradient(120deg, #0002, #0008 38%, #000 65%); }
+.oedro.cover .journey-page { padding-top: 3svh; }
+.oedro.cover .journey-step { margin-top: 2svh; }
+.oedro.cover h1, .oedro.cover[data-view="done"] h1 { margin-bottom: 2svh; }
+.oedro.cover p { font-size: clamp(17px, 1.35vw, 24px); max-width: none; }
+.oedro.cover .begin { margin-top: 2svh; }
+.oedro.cover .journey-scene.journey-scene::after { background: linear-gradient(to bottom, #0b141ec4, transparent 56%); }
+.oedro.truck-view .journey-scene, .truck { inset: 0; }
+.truck-view :is(.truck, .journey-scene) .stage {
+  --w: min(100cqw, 177.778cqh);
+  container-type: inline-size;
+}
+.oedro.truck-view .journey-scene.journey-scene::after {
+  background: linear-gradient(to bottom, #0b141ef7, #0b141ecc 14%, transparent 31%);
+}
+.oedro.truck-view .journey-page { padding-top: 2svh; }
+.oedro.truck-view .journey-step { margin: 0; padding: 0; }
+.oedro.truck-view h1 { margin: 0 0 6px; }
+.oedro.truck-view .pick-count { margin: 0; }
+.truck .off-truck, .truck-view .actions { bottom: 2svh; }
+.oedro .truck button { padding: 10px 14px; font-size: clamp(15px, 1.2vw, 21px); }
+.truck .part span {
+  position: absolute;
+  left: calc(50% - 1px);
+  width: 2px;
+  height: calc(var(--leader) - 50%);
+  background: #fff;
+  box-shadow: 0 0 0 1px #10243a99;
+  pointer-events: none;
+}
+.truck .down { top: 100%; }
+.truck .up { bottom: 100%; }
+.truck .part span::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  translate: -50% -50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid white;
+  background: var(--hot);
+  box-shadow: 0 0 0 1px #10243a99;
+}
+.truck .down::after { top: 100%; }
+.truck .up::after { top: 0; }
+@media (hover: hover) {
+  .oedro :is(.choices, .truck, .dial, fieldset, .binary, .rating) button:hover:not(:disabled) {
+    box-shadow: inset 0 0 0 3px #68adff;
+  }
+}
+@media (min-width: 861px) and (max-width: 1220px) {
+  .oedro .devices { grid-template-columns: 1fr 1fr; }
+  .oedro .choices button { overflow-wrap: anywhere; }
+}
+@media (max-width: 860px) {
+  .journey { --side: 20px; font-size: 17px; }
+  .journey .journey-scene.journey-scene { position: absolute; inset: 0 0 auto; height: 40svh; mask-image: linear-gradient(to bottom, #000 45%, transparent); }
+  .journey.cover .journey-scene.journey-scene { height: 62svh; mask-image: linear-gradient(to bottom, #000 62%, transparent); }
+  .truck-view .journey-scene.journey-scene { height: 46svh; }
+  .journey.cover .journey-scene::after, .truck-view .journey-scene::after { background: linear-gradient(to bottom, rgba(6,11,17,.5), transparent 40%); }
+  .journey-page, .oedro.cover .journey-page, .truck-view .journey-page { width: 100%; padding: 18px var(--side) 0; }
+  .journey .journey-logo { width: 106px; }
+  .journey.cozeware .journey-logo { width: 136px; }
+  .journey .back { position: static; }
+  .journey-step, .truck-view .journey-step { flex: 1; display: flex; flex-direction: column; margin: 0; padding-top: 17svh; }
+  .truck-view .journey-step { padding-top: 27svh; }
+  .journey.cover .journey-step { display: block; flex: none; margin: auto 0 0; padding: 0 0 7svh; }
+  .journey-step form { flex: 1; display: flex; flex-direction: column; }
+  .journey h1, .journey.truck-view h1 { font-size: 34px; margin-bottom: 24px; }
+  .journey.journey.cover h1 { font-size: clamp(44px, 13vw, 64px); margin-bottom: 16px; }
+  .journey .actions, .truck-view .actions { position: sticky; inset: auto 0 var(--keyboard, 0); margin: auto calc(var(--side) * -1) 0; padding: 26px var(--side) max(16px, env(safe-area-inset-bottom)); background: linear-gradient(to top, var(--night) 72%, transparent); z-index: 2; }
+  .journey .actions .primary { flex: 1; }
+  .journey .waiting, .truck-view .waiting { bottom: 92px; }
+  .pick-count { margin: -12px 0 18px; }
+  .journey .choices { grid-template-columns: 1fr; gap: 9px; }
+  .journey .choices button { min-height: 56px; padding: 12px 16px; font-size: 17px; }
+  .journey .devices { grid-template-columns: 1fr 1fr; }
+  .journey .devices button, .journey .devices button:last-child { min-height: 112px; padding: 16px; }
+  .truck, .truck .stage { display: grid; gap: 9px; position: static; width: auto; aspect-ratio: auto; container-type: normal; overflow: visible; }
+  .truck .stage { grid-template-columns: 1fr 1fr; transform: none; }
+  .truck button, .truck .off-truck { position: static; translate: none; white-space: normal; text-align: left; justify-content: flex-start; min-height: 62px; padding: 10px 14px; border-radius: 12px; background: #1b2a3b; box-shadow: none; font-size: 16px; }
+  .truck-view .other { position: static; width: auto; translate: none; }
+  .journey .dial { height: 150px; gap: 7px; }
+  .journey .dial button { font-size: 24px; }
+  .journey fieldset > div { grid-template-columns: 1fr; gap: 9px; }
+  .journey fieldset button { min-height: 62px; }
+  .journey .binary > button { flex: 1; }
+
+  .journey.oedro { --side: 18px; --photo-height: min(60vw, 34svh); }
+  .journey.oedro:is(.cover, .truck-view) { --photo-height: min(56.25vw, 42svh); }
+  .journey.oedro .journey-scene.journey-scene {
+    inset: 0 0 auto;
+    height: var(--photo-height);
+    mask-image: linear-gradient(to bottom, #000 80%, transparent);
+  }
+  .journey.oedro:not(.cover, .truck-view) .journey-scene {
+    height: calc(var(--photo-height) * 1.44);
+    mask-image: linear-gradient(to bottom, #000 40%, #000e 52%, #0005 73%, transparent);
+  }
+  /* Give the window and the card room between the header and the question. */
+  .journey.oedro .journey-scene:has(.current[data-photo="oedro-pay"]) {
+    top: 44px;
+    height: var(--photo-height);
+    mask-image: linear-gradient(to bottom, transparent, #000 12%, #000 78%, transparent);
+  }
+  .journey.oedro .journey-scene.journey-scene::after { background: linear-gradient(#06132699, transparent 33%); }
+  .journey.oedro .journey-page.journey-page { width: 100%; padding: 10px var(--side) 0; }
+  .journey.oedro .journey-step {
+    margin: 0;
+    padding: calc(var(--photo-height) - 38px) 0 0;
+    flex: 1;
+  }
+  .journey.oedro:has(.current[data-photo="oedro-pay"]) .journey-step { padding-top: calc(var(--photo-height) - 8px); }
+  .journey.oedro.cover .journey-step { padding-block: calc(var(--photo-height) - 6px) 6svh; }
+  .journey.oedro.cover .journey-step h1 { font-size: clamp(42px, 12vw, 65px); }
+  .journey.oedro.cover .begin { margin-top: 28px; gap: 16px; }
+  .journey.oedro.cover p { font-size: 19px; }
+  .journey.oedro .journey-step h1 { font-size: clamp(27px, 7.4vw, 38px); margin-bottom: 18px; }
+  .journey.oedro .pick-count { margin: -8px 0 14px; }
+  .truck-view .truck .stage { container-type: normal; }
+  .truck .part span { display: none; }
+  .oedro .truck button { padding: 8px 10px; gap: 8px; font-size: 16px; min-height: 54px; }
+  .oedro .choices button { min-height: 54px; }
+  .oedro .devices button { min-height: 104px; }
+  .journey.oedro .actions { position: static; padding-top: 14px; background: var(--night); }
+  .journey.oedro form:not(:has(.other)):has(:is(input, textarea):focus) .actions { position: sticky; }
+  .journey.oedro .other input { scroll-margin-bottom: calc(90px + var(--keyboard, 0px)); }
+  .journey.oedro .journey-logo { width: 96px; }
+}
+@media (max-width: 860px) and (max-height: 700px) {
+  .journey.oedro.truck-view .journey-step { padding-top: calc(var(--photo-height) - 46px); }
+  .journey.oedro.truck-view h1 { font-size: 25px; margin-bottom: 12px; }
+  .journey.oedro.truck-view .pick-count { font-size: 16px; margin-bottom: 8px; }
+  .truck, .truck .stage { gap: 6px; }
+  .oedro .truck button { min-height: 46px; padding: 5px 8px; }
+  .journey.oedro.truck-view .actions { padding-block: 8px max(8px, env(safe-area-inset-bottom)); }
+  .oedro.truck-view .actions .primary { min-height: 48px; padding: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .journey *, .journey *::before, .journey *::after { transition: none !important; animation: none !important; } }
+
+.stage img{display:block;width:100%;height:100%;object-fit:cover}
+.journey header{justify-content:flex-start;gap:12px}
+.journey .back{margin-left:auto}
+.preview{font-weight:600;font-size:14px;background:#0b141ee8;padding:5px 11px;border-radius:22px;color:#fff}
+.journey .readback li, .journey blockquote{overflow-wrap:anywhere}
+@media(max-width:360px){.journey header{gap:6px}.journey .back{padding-inline:8px}.journey.oedro .journey-logo{width:76px}}
