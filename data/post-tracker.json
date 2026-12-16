@@ -1,8 +1,156 @@
 {
- "updated": "12-15 00:35 美东",
+ "updated": "12-16 00:36 美东",
  "brands": {
   "oedro": {
    "cards": [
+    {
+     "brand": "oedro",
+     "id": "8614e19897",
+     "et_date": "2026-12-15",
+     "et_time": "22:50",
+     "ts": "2026-12-16T03:50:08.767000+00:00",
+     "caption": "Same trail, different view. Winter night adventures hit differently when you can see more of what's ahead.\n\nLet's talk lighting setups in our Discord community. Link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_Dg_rWpdibkN.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dg_rVhTBChM/",
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/Dg_rWpdibkN",
+       "views": 10,
+       "likes": 10,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "5e419b9d2e",
+     "et_date": "2026-12-15",
+     "et_time": "19:59",
+     "ts": "2026-12-16T00:59:30.371000+00:00",
+     "caption": "Small lights, big adventures. A little extra visibility goes a long way on winter trails. ❄️\n\nNeed help with your lighting setup? Join our Discord community through the link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_Dg_X0oxia0S.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dg_Xzt1BxvB/",
+       "likes": 2,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/Dg_X0oxia0S",
+       "views": 4,
+       "likes": 4,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "7693936184",
+     "et_date": "2026-12-15",
+     "et_time": "05:20",
+     "ts": "2026-12-15T10:20:51.276000+00:00",
+     "caption": "Spilled your morning coffee? No worries! A quick clean, and you're ready to hit the road again. ☕\nJoin our Discord community for more tips and conversations. Link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2132782933845127484.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2132782933845127484",
+       "views": 47,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": [
+      "图和 12-14 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "da332671b6",
+     "et_date": "2026-12-15",
+     "et_time": "05:20",
+     "ts": "2026-12-15T10:20:23.220000+00:00",
+     "caption": "Good rides, great conversations, and exclusive perks!\nJoin our Discord community and connect with fellow automotive enthusiasts.\nLink in bio! 🔗",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2132782816169771276.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2132782816169771276",
+       "views": 24,
+       "likes": 1,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": [
+      "图和 12-14 的帖几乎一样（重复图）",
+      "配文和 12-14 的帖一字不差"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "9ac426c0c8",
+     "et_date": "2026-12-15",
+     "et_time": "05:19",
+     "ts": "2026-12-15T10:19:55.911000+00:00",
+     "caption": "Snow, mud, and messy adventures? Leave the mess on your mats, not your carpet. ❄️\n\nJoin our Discord Community for fitment support and help finding the best products for your ride. Link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_Dg9zX5vifE2.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dg9zWtbh957/",
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2132782701627490778",
+       "views": 18,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/Dg9zX5vifE2",
+       "views": 9,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
     {
      "brand": "oedro",
      "id": "e05dd2a805",
@@ -19,18 +167,20 @@
       {
        "platform": "instagram",
        "url": "https://www.instagram.com/p/Dg9C10ghIjd/",
-       "likes": 2,
-       "comments": 0
+       "likes": 7,
+       "comments": 1
       },
       {
        "platform": "threads",
        "url": "https://www.threads.com/@oedroautoparts/post/Dg9C37fE1Sz",
-       "views": 17,
-       "likes": 17,
+       "views": 19,
+       "likes": 1,
        "comments": 0
       }
      ],
-     "flags": []
+     "flags": [
+      "图和 12-15 的帖几乎一样（重复图）"
+     ]
     },
     {
      "brand": "oedro",
@@ -59,7 +209,10 @@
        "comments": 0
       }
      ],
-     "flags": []
+     "flags": [
+      "图和 12-15 的帖几乎一样（重复图）",
+      "配文和 12-15 的帖一字不差"
+     ]
     },
     {
      "brand": "oedro",
@@ -77,13 +230,13 @@
       {
        "platform": "instagram",
        "url": "https://www.instagram.com/p/Dg7DmiLBRPo/",
-       "likes": 2,
+       "likes": 3,
        "comments": 0
       },
       {
        "platform": "x",
        "url": "https://x.com/oedroautoparts/status/2132458634693005603",
-       "views": 30,
+       "views": 36,
        "likes": 0,
        "comments": 0,
        "shares": 0
@@ -119,7 +272,7 @@
       {
        "platform": "facebook",
        "url": "https://www.facebook.com/270866812786036",
-       "views": 190,
+       "views": 305,
        "likes": 0,
        "comments": 0,
        "shares": 0
