@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Cozeware FreshFlow Core · Post materials</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--ink:#192e35;--muted:#4d666a;--line:#cbdcdf;--paper:#f3f8f8;--accent:#235b62;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1120px;margin:auto;padding:52px 30px 85px}
+header{max-width:690px;padding-bottom:36px;border-bottom:1px solid var(--line)}
+.brand{color:var(--accent);font-weight:700;margin:0 0 5px}
+h1,h2{line-height:1.15;margin:0}
+h1{font-size:clamp(2.2rem,5.8vw,4.5rem);letter-spacing:-.045em}
+h2{font-size:23px;letter-spacing:-.015em}
+.lead{max-width:38em;font-size:18px}
+p{margin:10px 0}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-top:16px}
+.action{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid #a2c2c5;border-radius:8px;background:var(--white);color:var(--accent);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.action:hover,.action:focus-visible{border-color:var(--accent);background:#e3f1f1}
+.action.primary{background:var(--accent);border-color:transparent;color:var(--white)}
+.action.primary:hover,.action.primary:focus-visible{background:#17464d}
+.copy-status:empty{display:none}
+.copy-status{color:var(--muted);overflow-wrap:anywhere}
+section{margin-top:30px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.scene{margin:0;background:var(--white);border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.scene>a{display:block;background:#d8e8e9}
+.scene img{width:100%;height:auto;display:block}
+figcaption{padding:18px}
+figcaption p{color:var(--muted);margin:8px 0 0}
+figcaption .action{margin-top:13px}
+.posting{max-width:715px}
+.posting ul{margin:12px 0 0;padding-left:1.2em}
+.posting li+li{margin-top:6px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:760px){main{padding:66px 18px 60px}.gallery{grid-template-columns:minmax(0,1fr);gap:18px}header{padding-bottom:24px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="brand">Cozeware</p>
+<h1>FreshFlow Core</h1>
+<p class="lead">Three official scene images for your next Cozeware post. FreshFlow Core is a window-mounted unit that brings filtered outdoor air indoors.</p>
+<div class="actions">
+<a class="action primary" id="product" href="https://www.cozeware.com/products/cozeware-freshflow-core-window-mounted-filtered-fresh-air-system-p-10643.html" rel="noreferrer">View FreshFlow Core</a>
+<button type="button" class="action" id="copy-product">Copy product link</button>
+</div>
+<p class="copy-status" id="copy-status" role="status"></p>
+</header>
+
+<section class="gallery" data-lightbox-group aria-label="Cozeware FreshFlow Core scene images">
+<figure class="scene">
+<a href="images/FreshFlow-Core-Window-Installation.jpg"><img src="images/FreshFlow-Core-Window-Installation.jpg" alt="Cozeware FreshFlow Core being fitted at an open window"></a>
+<figcaption><h2>Window installation</h2><p>Show where the unit sits and how it fits into the room.</p><a class="action" href="images/FreshFlow-Core-Window-Installation.jpg" download>Download window image</a></figcaption>
+</figure>
+<figure class="scene">
+<a href="images/FreshFlow-Core-Bedroom.jpg"><img src="images/FreshFlow-Core-Bedroom.jpg" alt="Cozeware FreshFlow Core on a bedroom windowsill beside a resting cat"></a>
+<figcaption><h2>Bedroom</h2><p>Use the windowsill and sleeping cat to set the scene.</p><a class="action" href="images/FreshFlow-Core-Bedroom.jpg" download>Download bedroom image</a></figcaption>
+</figure>
+<figure class="scene">
+<a href="images/FreshFlow-Core-Living-Room.jpg"><img src="images/FreshFlow-Core-Living-Room.jpg" alt="Cozeware FreshFlow Core mounted at a living-room window next to an armchair"></a>
+<figcaption><h2>Living room</h2><p>Show the unit beside a spot where someone can unwind.</p><a class="action" href="images/FreshFlow-Core-Living-Room.jpg" download>Download living-room image</a></figcaption>
+</figure>
+</section>
+
+<section class="posting">
+<h2>For your post</h2>
+<ul>
+<li>Pick one scene and write your own caption around it. These are Cozeware brand visuals.</li>
+<li>Use the name FreshFlow Core and link to the Core product page above. Keep the caption focused on the scene and filtered outdoor air.</li>
+<li>If your FreshFlow Core post is already live, send back the direct post link.</li>
+</ul>
+</section>
+</main>
+<script>
+const product = document.querySelector('#product');
+const status = document.querySelector('#copy-status');
+document.querySelector('#copy-product').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(product.href);
+    status.textContent = 'Product link copied.';
+  } catch {
+    status.textContent = product.href;
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(status);
+    selection.removeAllRanges();
+    selection.addRange(range);
+  }
+});
+function localizeReviewControls() {
+  const directory = document.querySelector('.ptoc-btn');
+  if (directory && directory.firstChild.nodeValue !== 'Contents ') {
+    directory.firstChild.nodeValue = 'Contents ';
+    directory.setAttribute('aria-label', 'Show contents');
+  }
+  for (const nav of document.querySelectorAll('.ptoc-rail, .ptoc-panel')) {
+    nav.setAttribute('aria-label', 'Page contents');
+    const title = nav.querySelector('.ptoc-title');
+    if (title && title.textContent !== 'Contents') title.textContent = 'Contents';
+  }
+  for (const [selector, label] of [
+    ['.lb', 'View full image'],
+    ['.lb-close', 'Close'],
+    ['.lb-prev', 'Previous image'],
+    ['.lb-next', 'Next image'],
+  ]) {
+    const control = document.querySelector(selector);
+    if (control) control.setAttribute('aria-label', label);
+  }
+}
+new MutationObserver(localizeReviewControls).observe(document.body, {childList: true, subtree: true});
+</script>
+<script src="../../page-toc.js?v=toc4" defer></script>
+<script src="../../lightbox.js?v=lb2" defer></script>
+</body>
+</html>
