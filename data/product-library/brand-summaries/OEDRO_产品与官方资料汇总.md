@@ -1,9 +1,9 @@
 # OEDRO 产品与官方资料汇总
 
-更新于 2026-12-15。来源：https://www.oedro.com/。
+更新于 2026-12-16。来源：https://www.oedro.com/。
 每天北京时间 09:00 自动核对官网，有变化才更新；每周一整站重抓。
 价格、库存、活动是抓取当天的官网快照，引用前打开链接核一眼。官网各页写法不一致的地方照原样保留。
-商品数：YITAMOTOR 644、OEDRO 426、OEDRO PRO 6。
+商品数：YITAMOTOR 646、OEDRO 425、OEDRO PRO 6。
 YITAMOTOR 是官网上的并列品牌，单独成章，参数和适配不能套到 OEDRO 商品上。
 
 ## 售后政策（官网原文）
@@ -12,7 +12,7 @@ YITAMOTOR 是官网上的并列品牌，单独成章，参数和适配不能套�
 
 #### 30 Days Worry-Free Returns
 
-https://www.oedro.com/article/30-days-worry-free-returns.html?aid=79（2026-12-15 抓取）
+https://www.oedro.com/article/30-days-worry-free-returns.html?aid=79（2026-12-16 抓取）
 
 We want you to be completely satisfied with your purchase. If you're not, you can return eligible items within 30 days of receiving them.
 Eligibility: Items must be in new, unused, and resealable condition.
@@ -22,7 +22,7 @@ Exclusions: Clearance items, final sale products, and used items are not eligibl
 
 #### Return Policy
 
-https://www.oedro.com/article/return-policy.html?aid=90（2026-12-15 抓取）
+https://www.oedro.com/article/return-policy.html?aid=90（2026-12-16 抓取）
 
 At OEDRO, we are committed to your satisfaction. All products undergo quality inspection prior to shipment to ensure they meet our standards. Please review the following return and refund policy carefully.
 For returns caused by customer reasons, including but not limited to ordering the wrong product, changing your mind, or no longer needing the item, the customer will be responsible for the return shipping cost and related handling fees. A minimum charge fee of 20% of the product value may be deducted from the refund to cover return transportation, package processing, inspection, and restocking expenses after the returned package is received and processed.
@@ -97,7 +97,7 @@ If the return is due to OEDRO's error (defective, damaged, or incorrect item), O
 
 #### Shipping & Return
 
-https://www.oedro.com/article/shipping-return.html?aid=84（2026-12-15 抓取）
+https://www.oedro.com/article/shipping-return.html?aid=84（2026-12-16 抓取）
 
 Free Shipping Across the U.S.
 OEDRO offers free shipping to all U.S. states, excluding Hawaii (HI), Puerto Rico (PR), Alaska (AK), APO/FPO/AE/AFF, Guam (GU), Virgin Islands (VI), Federated States of Micronesia (FM), and Northern Mariana Islands (MP).
@@ -141,7 +141,7 @@ The restocking fee helps cover the costs of inspecting and restocking returned i
 
 #### Free Shipping
 
-https://www.oedro.com/article/free-shipping.html?aid=78（2026-12-15 抓取）
+https://www.oedro.com/article/free-shipping.html?aid=78（2026-12-16 抓取）
 
 Shipping & Delivery:
 Items ship immediately upon availability, with free shipping for all customers.
@@ -152,7 +152,7 @@ Cannot deliver to PO boxes or parcel lockers.
 
 #### Shipping & Delivery Policy
 
-https://www.oedro.com/article/shipping-delivery-policy.html?aid=91（2026-12-15 抓取）
+https://www.oedro.com/article/shipping-delivery-policy.html?aid=91（2026-12-16 抓取）
 
 As a fast developed e-commerce corporation, and to give customers a better online shopping experience, OEDRO has established 6 warehouses in the USA，and provides Free Shipping service in the whole united states except for states of HI; PR; AK; APO; GU; APO/FPO/AE; VI; FM; MP.
 6 Warehouses Shipping Address listed as follow:
@@ -190,7 +190,7 @@ If you have any questions, please feel free contact us to get the latest info: s
 
 #### 1-Year Warranty
 
-https://www.oedro.com/article/1-year-warranty.html?aid=81（2026-12-15 抓取）
+https://www.oedro.com/article/1-year-warranty.html?aid=81（2026-12-16 抓取）
 
 OEDRO products are covered by a 1-Year Warranty against manufacturing defects. This warranty excludes damage caused by improper use, negligence, accidents, or unauthorized modifications. For claims, please contact customer support with proof of purchase. Excludes normal wear and tear.
 
@@ -198,19 +198,19 @@ OEDRO products are covered by a 1-Year Warranty against manufacturing defects. T
 
 #### Best Price Guaranteed
 
-https://www.oedro.com/article/best-price-guaranteed.html?aid=85（2026-12-15 抓取）
+https://www.oedro.com/article/best-price-guaranteed.html?aid=85（2026-12-16 抓取）
 
 OEDRO will refund the price difference if you find an identical item at a lower price within 14 days. Exclusions apply to bundle offers, clearance items, and sale/promotional prices.
 
 #### Guaranteed Fitment
 
-https://www.oedro.com/article/guaranteed-fitment.html?aid=80（2026-12-15 抓取）
+https://www.oedro.com/article/guaranteed-fitment.html?aid=80（2026-12-16 抓取）
 
 We ensure that every part fits your vehicle perfectly. If it doesn’t, we’ll offer a refund and free return, except in cases of customer fitment errors.
 
 #### TERMS & CONDITIONS
 
-https://www.oedro.com/article/terms-conditions.html?aid=86（2026-12-15 抓取）
+https://www.oedro.com/article/terms-conditions.html?aid=86（2026-12-16 抓取）
 
 OVERVIEW
 This website/application is operated by www.oedro.com team. Throughout the website/application, the terms “we”, “us” and “our” refer to www.oedro.com team. www.oedro.com offers this website/application, including all information, tools and services available from this site to you, the user, conditioned upon your acceptance of all terms, conditions, policies and notices stated here. By visiting our site and/ or purchasing something from us, you engage in our “Service” and agree to be bound by the following terms and conditions (“TERMS AND CONDITIONS”, “Terms”), including those additional terms, conditions and policies referenced herein and/or available by hyperlink. These TERMS AND CONDITIONS apply to all users of the site, including without limitation users who are browsers, vendors, customers, merchants, and/ or contributors of content. Please read these TERMS AND CONDITIONS carefully before accessing or using our website/application. By accessing or using any part of the site, you agree to be bound by these TERMS AND CONDITIONS. If you do not agree to all the terms and conditions of this agreement, then you may not access the website/application or use any services. If these TERMS AND CONDITIONS are considered an offer, acceptance is expressly limited to these TERMS AND CONDITIONS. Any new features or tools which are added to the current store shall also be subject to the TERMS AND CONDITIONS. You can review the most current version of the TERMS AND CONDITIONS at any time on this page. We reserve the right to update, change or replace any part of these TERMS AND CONDITIONS by posting updates and/or changes to our website/application. It is your responsibility to check this page periodically for changes. Your continued use of or access to the website/application following the posting of any changes constitutes acceptance of those changes.
@@ -258,7 +258,7 @@ Company number:70238942
 
 #### Contact Us / Help Center
 
-https://www.oedro.com/help（2026-12-15 抓取）
+https://www.oedro.com/help（2026-12-16 抓取）
 
 Call Us
 +18886419128 (TEL. Free)
@@ -290,10 +290,10 @@ Saturday 8:00 AM-12:00 PM PST
 
 - OEDRO products are covered by a 1-Year Warranty against manufacturing defects.（[1-Year Warranty](<https://www.oedro.com/article/1-year-warranty.html?aid=81>)）
 - OEDRO 商品页写 “1 Year”（285 个商品页）（[例：OEATRB-4001](<https://www.oedro.com/products/oedro-68-inch-two-stairs-running-boards-compatible-with-2019-2026-ram-1500-crew-cab-two-raised-drop-step-side-steps-bolt-on-heavy-duty-carbon-steel-black-nerf-bars-p-10152.html>)）
-- OEDRO 商品页写 “2 Years”（125 个商品页）（[例：OEAUFM-2001](<https://www.oedro.com/products/oedro-floor-mats-fit-2023-2027-honda-hr-v-and-2025-2026-acura-adx-full-set-with-cargo-liner-and-seat-back-mats-custom-fit-tpe-all-weather-floor-liners-waterproof-car-mats-front-and-rear-interior-protection-p-10283.html>)）
+- OEDRO 商品页写 “2 Years”（124 个商品页）（[例：OEAUFM-2001](<https://www.oedro.com/products/oedro-floor-mats-fit-2023-2027-honda-hr-v-and-2025-2026-acura-adx-full-set-with-cargo-liner-and-seat-back-mats-custom-fit-tpe-all-weather-floor-liners-waterproof-car-mats-front-and-rear-interior-protection-p-10283.html>)）
 - OEDRO PRO 商品页写 “3 Years”（6 个商品页）（[例：PROATRB-0130](<https://www.oedro.com/products/oedro-pro-2-in-1-recovery-running-boards-compatible-with-2007-2018-chevy-silverado-1500-double-cab-heavy-duty-steel-side-steps-with-removable-nylon-traction-boards-off-road-nerf-bars-no-drill-installation-p-10257.html>)）
 - YITAMOTOR 商品页写 “1 Year”（396 个商品页）（[例：OE-YTLLHL-0136](<https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html>)）
-- YITAMOTOR 商品页写 “2 Years”（132 个商品页）（[例：OE-AUIDFM-1002](<https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html>)）
+- YITAMOTOR 商品页写 “2 Years”（134 个商品页）（[例：OE-AUIDFM-1002](<https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html>)）
 
 ### 退货期限
 
@@ -371,67 +371,33 @@ Saturday 8:00 AM-12:00 PM PST
 - Mon - Fri: 8:00 AM-4:30 PM PST（[Contact Us / Help Center](<https://www.oedro.com/help>)）
 - Saturday 8:00 AM-12:00 PM PST（[Contact Us / Help Center](<https://www.oedro.com/help>)）
 
-## 和上一版（2026-12-14）比
+## 和上一版（2026-12-15）比
 
-新增 5，下架 8，换链接 0，改价 0，适配或质保改动 13，供货状态改动 1，其他资料改动 13，政策改动 0。
+新增 3，下架 2，换链接 0，改价 0，适配或质保改动 0，供货状态改动 7，其他资料改动 0，政策改动 0。
 
 ### 新增
 
-- YITAMOTOR OE-YTIPFM-1188｜[YITAMOTOR Floor Mats Compatible with Chevrolet Chevy Colorado Crew cab 2023 2024 2025 2026 & GMC Canyon 2023 2024 2025 2026, TPE All Weather Protection Slush 1st & 2nd Row Floor Liners, Black](<https://www.oedro.com/products/-p-7151.html>)｜99.99
-- OEDRO OEEPRB-2006｜[OEDRO Drop Down Running Boards Compatible with 2022-2026 Toyota Tundra CrewMax Cab 4 Full Size Doors, Black Powder Coated Nerf Bar, 4 Inch Step Bars Side Steps](<https://www.oedro.com/products/oedro-drop-down-running-boards-compatible-with-2022-2025-tundra-crewmax-cab-4-full-size-doors-black-powder-coated-nerf-bar-4-inch-step-bars-side-steps-p-7888.html>)｜199.99
-- OEDRO OEEPRB-2005｜[OEDRO Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2027 Chevy Silverado/GMC Sierra 2500HD 3500HD, Drop Down Side Steps Rails, Black Carbon Steel Nerf Bars (Excl. 2019 1500 LD)](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2025-chevy-silveradogmc-sierra-1500-crew-cab-2020-2025-chevy-silveradogmc-sierra-2500hd-3500hd-drop-down-side-steps-rails-black-carbon-steel-nerf-bars-excl-2019-1500-ld-p-7887.html>)｜199.99
-- OEDRO OEATRB-4017｜[OEDRO Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 & 2020-2027 Chevy Silverado/GMC 2500HD 3500HD Crew Cab Nerf Bar Side w/ 3 Convex Platform Design](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-chevy-silveradogmc-sierra-1500-and-2020-2026-chevy-silveradogmc-2500hd-3500hd-crew-cab-nerf-bar-side-w-3-convex-platform-design-p-10488.html>)｜399.99
-- YITAMOTOR OE-YG0801W051｜[YITAMOTOR Running Boards 6 inches OE Style Aluminum Side Steps, Nerf Bars, Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500 & 2007-2019 2500HD/3500HD Crew Cab (Gas Engine ONLY), Black](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3001-p-5903.html>)｜159.99
+- YITAMOTOR OE-YTEPRB-8001｜[YITAMOTOR® 6 Inches Running Boards Compatible with 2019-2026 Ram 1500 New Body Crew Cab, Black Side Steps Nerf Bar Rails](<https://www.oedro.com/products/-p-7084.html>)｜199.99
+- YITAMOTOR OE-YTIPFM-1003｜[YITAMOTOR® All-Weather Custom Fit Floor Mats for 2017-2021 Nissan Titan & Titan XD Crew Cab (with 1st Row Bucket Seat), 1st & 2nd Row Floor Liners, Black](<https://www.oedro.com/products/-p-7106.html>)｜109.99
+- YITAMOTOR OE-CIFMFM-1104-YITA｜[YITAMOTOR For 2019-2024 Dodge Ram 1500 Crew Cab Floor Mats 1st 2nd Row Rubber Liner](<https://www.oedro.com/products/yitamotor-dodge-ram-1500-floor-mats-1104-p-6538.html>)｜99.99
 
 ### 下架
 
-- OEDRO OEEPTC-7023｜[5.5ft Soft Roll Up Truck Bed Tonneau Cover for 2022–2026 Toyota Tundra with Deck Rail System, Waterproof, Easy Install, All-Weather Protection](<https://www.oedro.com/products/55ft-soft-roll-up-truck-bed-tonneau-cover-for-20222025-toyota-tundra-with-deck-rail-system-waterproof-easy-install-all-weather-protection-p-7428.html>)｜原链接现在是另一个商品页
-- OEDRO EO1001W031｜[OEDRO Floor Mats Fit for Honda Accord Sedan 2017-2013,TPE All Weather Accord Floor Liners Includes 1st and 2nd Row Liners Set,Black](<https://www.oedro.com/products/all-weather-tpe-floor-mats-liners-for-2013-2017-honda-accord-sedan-all-weather-full-set-p-5386.html>)｜商品页已跳到分类页
-- OEDRO OEIPFM-1317｜[Floor Mats & Cargo Liner for 2024–2026 Hyundai Santa Fe Hybrid 6/7-Seater(the 2rd Row bench seat type) – Custom Fit TPE All-Weather Mats with Backrest Protector, Anti-Slip Interior Accessories](<https://www.oedro.com/products/floor-mats-and-cargo-liner-for-20242025-hyundai-santa-fe-hybrid-7-seater-custom-fit-tpe-all-weather-mats-with-backrest-protector-anti-slip-interior-accessories-p-7417.html>)｜商品页已跳到分类页
-- OEDRO OEEPTC-7006｜[5.8ft Bed Soft Roll-Up Tonneau Cover Fits for 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab New Body Durable UV Rays Double-Layer PVC](<https://www.oedro.com/products/oedro-2019-2024-chevy-gmc-1500-58ft-soft-roll-up-tonneau-cover-7006-p-7001.html>)｜商品页已跳到分类页
-- OEDRO OEIPFM-1312｜[Floor Mats for Toyota Tacoma Double Cab 2024-2026 Auto Trans W/ Under-Seat Storage (NOT for Hybrid), Custom Fit TPE All Weather Floor Liners Full Set](<https://www.oedro.com/products/oedro-floor-mats-for-2024-2025-toyota-tacoma-double-cab-floor-liners-1312-p-7026.html>)｜商品页已跳到分类页
-- YITAMOTOR OE-YTFRPF-0295+0274X2｜[YITAMOTOR 2500 lbs Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 42" Fork Blades for Loaders Tractors Quick Tach Mount](<https://www.oedro.com/products/yitamotor-2500-lbs-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-42-inch-fork-blades-for-loaders-tractors-quick-tach-mount-p-9459.html>)｜商品页已跳到分类页
-- YITAMOTOR OE-CETCTC-2017-YITA｜[YITAMOTOR Soft Tri-Fold Tonneau Cover for 2019-2026 Silverado 1500 5.8ft | Soft Tri-folding Truck Bed Tonneau Cover Compatible with GMC Sierra/Chevy Silverado 1500 2019-2026 5.8ft Bed Pickup](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-sierra-tonneau-cover-2017-p-5899.html>)｜商品页已跳到分类页
-- YITAMOTOR OE-YTEPTC-0042｜[YITAMOTOR Low-Profile Hard Tri-Fold Truck Bed Tonneau Cover Compatible with Toyota Tacoma 2016-2023 (Excl. Trail Edition) with 5 ft Bed](<https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-toyota-tacoma-2016-2023-excl-trail-edition-with-5-ft-bed-p-8920.html>)｜商品页已跳到分类页
-
-### 适配或质保改动
-
-- OEDRO OETESS-0112｜[Running Boards for 2019-2027 Dodge Ram 1500 Crew Cab New Body(NOT For Classic), Bolt-on Drop All-Steel Side Steps](<https://www.oedro.com/products/2019-2022-ram-1500-crew-cab-new-body-running-boards-0112-p-5698.html>)｜适配：Compatible with 2019, 2020, 2021 2022 2023 2024 2025 2026 Dodge Ram 1500 New Body Crew Cab (NOT FIT 2019 Classic). → Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (NOT FIT 2019-2024 Ram 1500 Classic).
-- OEDRO OEEPRB-0145｜[OEDRO Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not Classic), Bolt-On Side Steps, Heavy Duty Nerf Bars, Truck Side Step Rails](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜适配：Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body. Not for Classic Models. → Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body. Not for Classic Models.
-- OEDRO OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Excl. 19-24 1500 Classic),Bolt-on Side Steps Steel Nerf Bar,Two Stairs Design](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜适配：Compatible with 2019-2026 Dodge Ram 1500 New Body Crew Cab Not For Classic Models → Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab Not For Classic Models
-- OEDRO OEEPRB-0137｜[OEDRO 6" Running Boards for 2019-2027 Ram 1500 New Body Crew Cab – Heavy Duty Steel Side Steps, Bolt-On Nerf Bars (Not Classic)](<https://www.oedro.com/products/oedro-2019-2023-dodge-ram-1500-crew-cab-new-body-running-boards-0137-p-5835.html>)｜适配：Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body. → Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body.
-- OEDRO OEATRB-4011｜[OEDRO 6.8 Inch Dual-Raised Running Boards Fit 2019-2027 Ram 1500 Crew Cab, Heavy Duty Carbon Steel Drop Step Nerf Bars, 550 lbs Capacity, Anti-Slip Truck Side Steps](<https://www.oedro.com/products/oedro-68-inch-dual-raised-running-boards-fit-2019-2026-ram-1500-crew-cab-heavy-duty-carbon-steel-drop-step-nerf-bars-550-lbs-capacity-anti-slip-truck-side-steps-p-10277.html>)｜适配：Compatible with 2019-2026 DodgeRAM 1500 Crew Cab. → Compatible with 2019-2027 Dodge RAM 1500 Crew Cab.
-- OEDRO OEATRB-4001｜[OEDRO 6.8" Two Stairs Running Boards Compatible with 2019-2027 Dodge RAM 1500 New Body Crew Cab, Two Raised Drop Step Side Steps, Bolt-on Heavy-Duty Carbon Steel Black Nerf Bars](<https://www.oedro.com/products/oedro-68-inch-two-stairs-running-boards-compatible-with-2019-2026-ram-1500-crew-cab-two-raised-drop-step-side-steps-bolt-on-heavy-duty-carbon-steel-black-nerf-bars-p-10152.html>)｜适配：Compatible with 2019-2026 RAM 1500 New Body Crew Cab. Not Compatible with 2019-2024 Ram 1500 Classic. → Compatible with 2019-2027 RAM 1500 New Body Crew Cab. Not Compatible with 2019-2024 Ram 1500 Classic.
-- OEDRO OEEPRB-2003｜[OEDRO Running Boards Compatible with 2019-2027 Ram 1500 New Body Crew Cab, Drop Down Side Steps Rails, Black Carbon Steel Nerf Bars](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2025-ram-1500-new-body-crew-cab-drop-down-side-steps-rails-black-carbon-steel-nerf-bars-p-7838.html>)｜适配：Compatible with 2019-2026 Dodge Ram 1500 New Body Crew Cab. → Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab.
-- OEDRO OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not fit 1500 Classic), Bed Access Side Steps, Two Stairs Nerf Bars Black Powder Coated](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜适配：Compatible with 2019-2026 Dodge Ram 1500 New Body Crew Cab Not For Classic Models → Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab Not For Classic Models
-- OEDRO OEEPRB-6004｜[OEDRO Running Boards Compatible with 2019-2027 Dodge RAM 1500 New Body Crew Cab - Steel Drop Side Steps - Bolt-On Nerf Bars with Two-Stairs Step - Square Tube Design](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-steel-drop-side-steps-bolt-on-nerf-bars-with-two-stairs-step-square-tube-design-p-9147.html>)｜适配：Compatible with 2019-2026 Dodge Ram 1500 New Body Crew Cab → Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab
-- OEDRO OEATRB-4016｜[OEDRO Running Boards Compatible with 2019-2027 RAM 1500 Crew Cab | Three Raised Bed Access Side Steps, Bolt-on Heavy-Duty Carbon Steel Nerf Bar Side Rails Rock Sliders](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-ram-1500-crew-cab-three-raised-bed-access-side-steps-bolt-on-heavy-duty-carbon-steel-nerf-bar-side-rails-rock-sliders-p-10291.html>)｜适配：Compatible with 2019-2026 RAM 1500 Crew Cab → Compatible with 2019-2027 RAM 1500 Crew Cab
-- OEDRO OEERPB-0183｜[OEDRO Running Boards Compatible with 2019–2027 RAM 1500 New Body Crew Cab Two Raised Steps, Side Step Bars Carbon Steel Construction](<https://www.oedro.com/products/oedro-running-boards-compatible-with-20192026-ram-1500-new-body-crew-cab-two-raised-steps-side-step-bars-carbon-steel-construction-p-10421.html>)｜适配：Compatible with 2019–2026 RAM 1500 New Body Crew Cab. → Compatible with 2019–2027 RAM 1500 New Body Crew Cab.
-- OEDRO OEATRB-6021｜[OEDRO Two Stairs Running Boards Fits to 2019-2027 Ram 1500 Crew Cab 6" Side Steps, Bolt-On 76mm Heavy Duty Step Bars, 550 Lbs Anti-Slip Texture Nerf Bar](<https://www.oedro.com/products/oedro-two-stairs-running-boards-fits-to-2019-2026-ram-1500-crew-cab-6-inch-side-steps-bolt-on-76mm-heavy-duty-step-bars-550-lbs-anti-slip-texture-nerf-bar-p-10644.html>)｜适配：Compatible with 2019-2026 Ram 1500 Crew Cab → Compatible with 2019-2027 Ram 1500 Crew Cab
-- OEDRO OEEPRB-4005｜[OEDRO Dual Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not fit 1500 Classic), Bed Access Side Steps Steel Nerf Bars](<https://www.oedro.com/products/oedro-wheel-to-wheel-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-steel-nerf-bars-p-8861.html>)｜适配：Compatible with 2019-2026 Dodge Ram 1500 New Body Crew Cab Not For Classic Models → Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab Not For Classic Models
+- OEDRO OETIFM-1079｜[OEDRO Floor Mats Fit for 2019-2025 Honda Passport, All-Weather Protection TPE Custom Fit Passport Floor Liners Accessories](<https://www.oedro.com/products/oedro-custom-floor-mats-for-2019-2021-honda-passport-black-tpe-all-weather-guard-p-5546.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-MR-048_XS1E｜[YITAMOTOR Towing Mirrors Compatible with Chevy Silverado Tahoe Suburban Avalanche GMC Sierra Yukon Cadillac Escalade 2003-2006 Power Heated LED Signal Lamp Clearance Light Black Pair Mirrors](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0046-p-5949.html>)｜商品页已跳到分类页
 
 ### 供货状态改动
 
-- OEDRO OEIPSB-0012｜[Upgrade 2-In-1 Storage Box for 2019-2026 Chevy Silverado/GMC Sierra 1500, 2020-2026 Silverado/Sierra 2500HD 3500HD Double Cab & Crew Cab Storage Box](<https://www.oedro.com/products/upgrade-2-in-1-storage-box-for-2019-2026-chevy-silveradogmc-sierra-1500-2020-2026-silveradosierra-2500hd-3500hd-double-cab-and-crew-cab-storage-box-p-8784.html>)｜现货 → 预售
-
-### 其他资料改动
-
-- OEDRO OETESS-0112｜[Running Boards for 2019-2027 Dodge Ram 1500 Crew Cab New Body(NOT For Classic), Bolt-on Drop All-Steel Side Steps](<https://www.oedro.com/products/2019-2022-ram-1500-crew-cab-new-body-running-boards-0112-p-5698.html>)｜名称、说明、包装与说明书有改动
-- OEDRO OEEPRB-0145｜[OEDRO Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not Classic), Bolt-On Side Steps, Heavy Duty Nerf Bars, Truck Side Step Rails](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜名称、说明、包装与说明书有改动
-- OEDRO OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Excl. 19-24 1500 Classic),Bolt-on Side Steps Steel Nerf Bar,Two Stairs Design](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜名称、说明有改动
-- OEDRO OEEPRB-0137｜[OEDRO 6" Running Boards for 2019-2027 Ram 1500 New Body Crew Cab – Heavy Duty Steel Side Steps, Bolt-On Nerf Bars (Not Classic)](<https://www.oedro.com/products/oedro-2019-2023-dodge-ram-1500-crew-cab-new-body-running-boards-0137-p-5835.html>)｜名称、说明、包装与说明书有改动
-- OEDRO OEATRB-4011｜[OEDRO 6.8 Inch Dual-Raised Running Boards Fit 2019-2027 Ram 1500 Crew Cab, Heavy Duty Carbon Steel Drop Step Nerf Bars, 550 lbs Capacity, Anti-Slip Truck Side Steps](<https://www.oedro.com/products/oedro-68-inch-dual-raised-running-boards-fit-2019-2026-ram-1500-crew-cab-heavy-duty-carbon-steel-drop-step-nerf-bars-550-lbs-capacity-anti-slip-truck-side-steps-p-10277.html>)｜名称、说明有改动
-- OEDRO OEATRB-4001｜[OEDRO 6.8" Two Stairs Running Boards Compatible with 2019-2027 Dodge RAM 1500 New Body Crew Cab, Two Raised Drop Step Side Steps, Bolt-on Heavy-Duty Carbon Steel Black Nerf Bars](<https://www.oedro.com/products/oedro-68-inch-two-stairs-running-boards-compatible-with-2019-2026-ram-1500-crew-cab-two-raised-drop-step-side-steps-bolt-on-heavy-duty-carbon-steel-black-nerf-bars-p-10152.html>)｜名称、说明有改动
-- OEDRO OEEPRB-2003｜[OEDRO Running Boards Compatible with 2019-2027 Ram 1500 New Body Crew Cab, Drop Down Side Steps Rails, Black Carbon Steel Nerf Bars](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2025-ram-1500-new-body-crew-cab-drop-down-side-steps-rails-black-carbon-steel-nerf-bars-p-7838.html>)｜名称、说明有改动
-- OEDRO OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not fit 1500 Classic), Bed Access Side Steps, Two Stairs Nerf Bars Black Powder Coated](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜名称、说明有改动
-- OEDRO OEEPRB-6004｜[OEDRO Running Boards Compatible with 2019-2027 Dodge RAM 1500 New Body Crew Cab - Steel Drop Side Steps - Bolt-On Nerf Bars with Two-Stairs Step - Square Tube Design](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-steel-drop-side-steps-bolt-on-nerf-bars-with-two-stairs-step-square-tube-design-p-9147.html>)｜名称、说明有改动
-- OEDRO OEATRB-4016｜[OEDRO Running Boards Compatible with 2019-2027 RAM 1500 Crew Cab | Three Raised Bed Access Side Steps, Bolt-on Heavy-Duty Carbon Steel Nerf Bar Side Rails Rock Sliders](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-ram-1500-crew-cab-three-raised-bed-access-side-steps-bolt-on-heavy-duty-carbon-steel-nerf-bar-side-rails-rock-sliders-p-10291.html>)｜名称、说明有改动
-- OEDRO OEERPB-0183｜[OEDRO Running Boards Compatible with 2019–2027 RAM 1500 New Body Crew Cab Two Raised Steps, Side Step Bars Carbon Steel Construction](<https://www.oedro.com/products/oedro-running-boards-compatible-with-20192026-ram-1500-new-body-crew-cab-two-raised-steps-side-step-bars-carbon-steel-construction-p-10421.html>)｜名称、说明有改动
-- OEDRO OEATRB-6021｜[OEDRO Two Stairs Running Boards Fits to 2019-2027 Ram 1500 Crew Cab 6" Side Steps, Bolt-On 76mm Heavy Duty Step Bars, 550 Lbs Anti-Slip Texture Nerf Bar](<https://www.oedro.com/products/oedro-two-stairs-running-boards-fits-to-2019-2026-ram-1500-crew-cab-6-inch-side-steps-bolt-on-76mm-heavy-duty-step-bars-550-lbs-anti-slip-texture-nerf-bar-p-10644.html>)｜名称、说明有改动
-- OEDRO OEEPRB-4005｜[OEDRO Dual Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not fit 1500 Classic), Bed Access Side Steps Steel Nerf Bars](<https://www.oedro.com/products/oedro-wheel-to-wheel-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-steel-nerf-bars-p-8861.html>)｜名称、说明有改动
+- YITAMOTOR OE-YTEPRB-0072｜[YITAMOTOR 6.5 inches Running Boards Compatible with 2015-2026 Ford F150 Super Cab, 2017-2026 Ford F250 F350 F450 F550 Super Cab Side Step Nerf Bar](<https://www.oedro.com/products/-p-7049.html>)｜现货 → 预售
+- OEDRO OEIPFM-1285｜[OEDRO Floor Mats Fit for 2019-2026 Chevrolet Silverado GMC Sierra 1500 & 2020-2026 2500HD 3500HD Crew Cab Bench Seat, All-Weather Protection Floor Liners, TPE Material Car Mats, Black](<https://www.oedro.com/products/all-weather-tpe-floor-mats-liners-for-2019-2025-chevy-silverado-1500-gmc-sierra-1500-crew-cab-floor-liner-p-6986.html>)｜现货 → 预售
+- OEDRO OEIPSB-0012｜[Upgrade 2-In-1 Storage Box for 2019-2026 Chevy Silverado/GMC Sierra 1500, 2020-2026 Silverado/Sierra 2500HD 3500HD Double Cab & Crew Cab Storage Box](<https://www.oedro.com/products/upgrade-2-in-1-storage-box-for-2019-2026-chevy-silveradogmc-sierra-1500-2020-2026-silveradosierra-2500hd-3500hd-double-cab-and-crew-cab-storage-box-p-8784.html>)｜预售 → 现货
+- YITAMOTOR OE-YTIPFM-1136｜[YITAMOTOR Floor Mats Fit for 2007-2013 Chevrolet Silverado/GMC Sierra 1500&2007-2014 Silverado/Sierra 2500 HD/3500 HD Crew Cab, TPE All Weather Floor Liners, 1st & 2nd Row Mats Set Accessories, Black](<https://www.oedro.com/products/yitamotor-chevy-gmc-black-floor-mats-1136-p-6007.html>)｜现货 → 预售
+- YITAMOTOR OE-ES0101W009_X1A｜[YITAMOTOR Floor Mats for Ford Escape 2013-2019, Ford C-Max 2013-2018 All Weather Custom Fit TPE Floor Liners, 1st and 2nd Row Mat Automotive Interior Accessories, Black](<https://www.oedro.com/products/yitamotor-ford-escape-protection-floor-mats-1055-p-5972.html>)｜现货 → 预售
+- YITAMOTOR OE-YTEPRB-0070｜[YITAMOTOR Running Boards Compatible with 2007-2018 Jeep Wrangler JK 4 Door, Nerf Bars, Black Side Steps (Not for JL Model)](<https://www.oedro.com/products/yitamotor-jeep-wrangler-side-running-boards-0070-p-6258.html>)｜现货 → 预售
+- YITAMOTOR OE-CEETSS-0039-YITA｜[YITAMOTOR 6" Running Boards Compatible with 07-21 Toyota Tundra Double Cab | Anti-Slip Aluminum Side Steps, 450Lbs Truck Nerf Bars, Heavy-Duty Textured Step Rails, Salt-Spray Resistant](<https://www.oedro.com/products/yitamotor-toyota-tundra-side-running-boards-0039-p-6254.html>)｜现货 → 预售
 
 
-## OEDRO 商品（426）
+## OEDRO 商品（425）
 
 ### OEDRO · 脚踏板
 
@@ -2289,19 +2255,10 @@ Saturday 8:00 AM-12:00 PM PST
 - 商品页质保：2 Years
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/guhuiwxusx/SKU5637_Installation_Guide_1.pdf>)
 
-#### OETIFM-1079｜OEDRO Floor Mats Fit for 2019-2025 Honda Passport, All-Weather Protection TPE Custom Fit Passport Floor Liners Accessories
-
-- 链接：https://www.oedro.com/products/oedro-custom-floor-mats-for-2019-2021-honda-passport-black-tpe-all-weather-guard-p-5546.html
-- 售价：119.99 USD（标示原价 239.99）；In Stock. Delivery in 3–5 Days
-- 适配：Fits for 2019-2025 Honda Passport.
-- 规格：Brand=OEDRO；Color=Black；Material=Thermoplastic elastomer；Package dimension=30.32"l x 24.41"w x 6.3"th；Position=Inside
-- 商品页质保：2-years warranty
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wwfxgiazak/SKU5546_Installation_Guide_1.pdf>)
-
 #### OEIPFM-1285｜OEDRO Floor Mats Fit for 2019-2026 Chevrolet Silverado GMC Sierra 1500 & 2020-2026 2500HD 3500HD Crew Cab Bench Seat, All-Weather Protection Floor Liners, TPE Material Car Mats, Black
 
 - 链接：https://www.oedro.com/products/all-weather-tpe-floor-mats-liners-for-2019-2025-chevy-silverado-1500-gmc-sierra-1500-crew-cab-floor-liner-p-6986.html
-- 售价：132.99 USD（标示原价 299.99）；In Stock. Delivery in 3–5 Days
+- 售价：132.99 USD（标示原价 299.99）；Pre-Order. Estimated Time of Delivery: Jan 14-Jan 29
 - 适配：Compatible to 2019-2026 Chevrolet Silverado 1500 /GMC Sierra 1500 Crew Cab Bench Seat. Compatible to 2020-2026 Chevy Silverado/GMC Sierra 2500HD/3500HD Crew Cab bench Seat.
 - 规格：Brand=OEDRO；Color=Black；Material=Thermoplastic elastomer；Package dimension=33.26"l x 32.48"w x 7.28"th；Position=Inside；Warranty=2 Years
 - 商品页质保：2 Years
@@ -4144,7 +4101,7 @@ Saturday 8:00 AM-12:00 PM PST
 #### OEIPSB-0012｜Upgrade 2-In-1 Storage Box for 2019-2026 Chevy Silverado/GMC Sierra 1500, 2020-2026 Silverado/Sierra 2500HD 3500HD Double Cab & Crew Cab Storage Box
 
 - 链接：https://www.oedro.com/products/upgrade-2-in-1-storage-box-for-2019-2026-chevy-silveradogmc-sierra-1500-2020-2026-silveradosierra-2500hd-3500hd-double-cab-and-crew-cab-storage-box-p-8784.html
-- 售价：124.98 USD（标示原价 299.99）；Pre-Order. Estimated Time of Delivery: Jan 13-Jan 28
+- 售价：124.98 USD（标示原价 299.99）；In Stock. Delivery in 3–5 Days
 - 适配：Fit for 2019-2026 Chevy Silverado /GMC Sierra 1500 Double Cab & Crew Cab. Fit for 2020-2026 Chevy Silverado /GMC Sierra 2500HD/3500HD Double Cab & Crew Cab. Ensure compatibility between your floor mats and our under-seat storage boxes before installation.
 - 规格：Brand=OEDRO；Color=Black；Fitment type=Custom；Installation instruction=1. put on the under-seat storage box firstly.；Material=Pp
 - 商品页质保：1-year warranty
@@ -4242,7 +4199,7 @@ Saturday 8:00 AM-12:00 PM PST
 - 商品页质保：3 Years
 
 
-## YITAMOTOR 商品（644）
+## YITAMOTOR 商品（646）
 
 ### YITAMOTOR · 前大灯总成
 
@@ -5307,7 +5264,7 @@ Saturday 8:00 AM-12:00 PM PST
 #### OE-CEETSS-0039-YITA｜YITAMOTOR 6" Running Boards Compatible with 07-21 Toyota Tundra Double Cab | Anti-Slip Aluminum Side Steps, 450Lbs Truck Nerf Bars, Heavy-Duty Textured Step Rails, Salt-Spray Resistant
 
 - 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-side-running-boards-0039-p-6254.html
-- 售价：189.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 售价：189.99 USD（标示原价 399.99）；Pre-Order. Estimated Time of Delivery: Dec 22-Dec 30
 - 适配：Compatible with 2007-2021 Toyota Tundra Double Cab
 - 规格：Brand=YITAMOTOR；Color=Black；Installation=Bolt-on；Load bearing=450 LBS；Material=Aluminum；Placement=Left; Right；Special features=Strength, lightweight, and corrosion resistance for long-lasting use；Surface finish=Powder-coated；Warranty=1 Year
 - 商品页质保：1 Year
@@ -5505,7 +5462,7 @@ Saturday 8:00 AM-12:00 PM PST
 #### OE-YTEPRB-0072｜YITAMOTOR 6.5 inches Running Boards Compatible with 2015-2026 Ford F150 Super Cab, 2017-2026 Ford F250 F350 F450 F550 Super Cab Side Step Nerf Bar
 
 - 链接：https://www.oedro.com/products/-p-7049.html
-- 售价：179.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 售价：179.99 USD（标示原价 399.99）；Pre-Order. Estimated Time of Delivery: Dec 22-Dec 30
 - 适配：2015-2026 Ford F150 Super Cab 2017-2026 Ford F250 F350 F450 F550 Super Cab
 - 规格：Brand=YITAMOTOR；Color=Chrome；Exterior finish=Polished；Load bearing=450 lbs；Material=Stainless steel；Package Dimensions=82.5 x 6 x 2 inches；Placement=Left / Right；Warranty=1 Year
 - 商品页质保：1 Year
@@ -5766,7 +5723,7 @@ Saturday 8:00 AM-12:00 PM PST
 #### OE-YTEPRB-0070｜YITAMOTOR Running Boards Compatible with 2007-2018 Jeep Wrangler JK 4 Door, Nerf Bars, Black Side Steps (Not for JL Model)
 
 - 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-side-running-boards-0070-p-6258.html
-- 售价：169.99 USD（标示原价 309.99）；In Stock. Delivery in 3–5 Days
+- 售价：169.99 USD（标示原价 309.99）；Pre-Order. Estimated Time of Delivery: Dec 22-Dec 30
 - 适配：2007-2018 Jeep Wrangler JK 4-Door
 - 规格：Automotive Fit Type=Vehicle Specific Fit；Brand=YITAMOTOR；Color=Black；Exterior finish=Antiskid；Item weight=34.9 pounds；Material=Abs plastic；Placement=Left / Right；Vehicle service type=Passenger car；Warranty=1 Year
 - 商品页质保：1 Year
@@ -6230,6 +6187,15 @@ Saturday 8:00 AM-12:00 PM PST
 - 规格：Brand=YITAMOTOR；Color=Black；Exterior finish=Polished；Load bearing=500 lbs；Material=Stainless Steel；Package Dimensions=84.449 x 9.449 x 8.268 inches；Placement=Left / Right；Warranty=1 Year
 - 商品页质保：1 Year
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xzrdckiovq/SKU7063_Installation_Guide_1.pdf>)
+
+#### OE-YTEPRB-8001｜YITAMOTOR® 6 Inches Running Boards Compatible with 2019-2026 Ram 1500 New Body Crew Cab, Black Side Steps Nerf Bar Rails
+
+- 链接：https://www.oedro.com/products/-p-7084.html
+- 售价：199.99 USD（标示原价 399.99）；Pre-Order. Estimated Time of Delivery: Dec 22-Dec 30
+- 适配：2019 - 2026 Dodge Ram 1500 crew cab new body style (Not Fit Classic)
+- 规格：Brand=YITAMOTOR；Color=Black；Exterior finish=Powder Coated；Load bearing=450 lbs；Material=Stainless Steel；Package Dimensions=84.252 x 9.961 x 8.858 inches；Placement=Left / Right；Warranty=1 Year
+- 商品页质保：1 Year
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xpsrovszxx/SKU7084_Installation_Guide_1.pdf>)
 
 #### OE-YTEPRB-4007｜YITAMOTOR® 6 Inches Running Boards Replacement for 1999-2016 Ford F250 F350 Super Duty Crew Cab, Side Steps Stainless Steel Nerf Bars
 
@@ -6954,7 +6920,7 @@ Saturday 8:00 AM-12:00 PM PST
 #### OE-YTIPFM-1136｜YITAMOTOR Floor Mats Fit for 2007-2013 Chevrolet Silverado/GMC Sierra 1500&2007-2014 Silverado/Sierra 2500 HD/3500 HD Crew Cab, TPE All Weather Floor Liners, 1st & 2nd Row Mats Set Accessories, Black
 
 - 链接：https://www.oedro.com/products/yitamotor-chevy-gmc-black-floor-mats-1136-p-6007.html
-- 售价：99.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
+- 售价：99.99 USD（标示原价 399.99）；Pre-Order. Estimated Time of Delivery: Dec 22-Dec 30
 - 适配：2007-2013 Chevy Silverado/ GMC Sierra 1500 2007-2014 Chevy Silverado / Sierra 2500/3500HD Crew Cab Does not fit vehicles with vinyl flooring,ONLY for carpet flooring. For your safety, professional installation is highly recommended.
 - 规格：Brand=YITAMOTOR；Color=Black；Material=TPE；Package dimension=‎32.09 x 27.36 x 8.07 inches；Position=Inside；Special features=Solid, easy to install, easy to clean, precision 3d laser measured, perfect fit, waterproof, anti-slip, durable, non-toxic tpe material, all-weather protection；Warranty=2 Years
 - 商品页质保：2 Years
@@ -7358,7 +7324,7 @@ Saturday 8:00 AM-12:00 PM PST
 #### OE-ES0101W009_X1A｜YITAMOTOR Floor Mats for Ford Escape 2013-2019, Ford C-Max 2013-2018 All Weather Custom Fit TPE Floor Liners, 1st and 2nd Row Mat Automotive Interior Accessories, Black
 
 - 链接：https://www.oedro.com/products/yitamotor-ford-escape-protection-floor-mats-1055-p-5972.html
-- 售价：98.10 USD（标示原价 199.99）；In Stock. Delivery in 3–5 Days
+- 售价：98.10 USD（标示原价 199.99）；Pre-Order. Estimated Time of Delivery: Dec 22-Dec 30
 - 适配：2013-2019 Ford Escape 2013-2018 Ford C-Max Only fit for carpet flooring.
 - 规格：Brand=YITAMOTOR；Color=Black；Material=TPE；Position=Inside；Special features=Solid, easy to install, easy to clean, precision 3d laser measured, perfect fit, waterproof, anti-slip, durable, non-toxic tpe material, all-weather protection；Warranty=2 Years
 - 商品页质保：2 Years
@@ -7517,6 +7483,15 @@ Saturday 8:00 AM-12:00 PM PST
 - 商品页质保：2 Years
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/duuatnxweu/SKU8272_Installation_Guide_1.pdf>)
 
+#### OE-CIFMFM-1104-YITA｜YITAMOTOR For 2019-2024 Dodge Ram 1500 Crew Cab Floor Mats 1st 2nd Row Rubber Liner
+
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-floor-mats-1104-p-6538.html
+- 售价：99.99 USD（标示原价 299.99）；Pre-Order. Estimated Time of Delivery: Dec 22-Dec 30
+- 适配：2019 - 2024 Dodge Ram Crew Cab New Body ( 4 Full side Door) (NOT Fit for Classic models) with under seat storage Does not fit vehicles with vinyl flooring. For your safety, professional installation is highly recommended.
+- 规格：Brand=YITAMOTOR；Color=Black；Material=TPE；Position=Inside；Special features=Solid, easy to install, easy to clean, precision 3d laser measured, perfect fit, waterproof, anti-slip, durable, non-toxic tpe material, all-weather protection；Warranty=2 Years
+- 商品页质保：2 Years
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bcipbfvuxv/SKU6538_Installation_Guide_1.pdf>)
+
 #### OE-YTIPFM-1022｜YITAMOTOR Gen2 Floor Mats Fits for 2014-2021 Toyota Tundra CrewMax Cab (with Coverage Under 2nd Row Seat),All Weather Custom Fit Floor Liner for Tundra SR5/TRD/Limited TPE Front&Rear 2 Row Car Mats
 
 - 链接：https://www.oedro.com/products/yitamotor-gen2-floor-mats-fits-for-2014-2021-toyota-tundra-crewmax-cab-with-coverage-under-2nd-row-seatall-weather-custom-fit-floor-liner-for-tundra-sr5trdlimited-tpe-frontandrear-2-row-car-mats-p-9460.html
@@ -7588,6 +7563,15 @@ Saturday 8:00 AM-12:00 PM PST
 - 规格：Brand=YITAMOTOR；Color=Black；Material=TPE；Position=Inside；Special features=Solid, easy to install, easy to clean, precision 3d laser measured, perfect fit, waterproof, anti-slip, durable, non-toxic tpe material, all-weather protection；Warranty=2 Years
 - 商品页质保：2 Years
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/janfldobqt/SKU6459_Installation_Guide_1.pdf>)
+
+#### OE-YTIPFM-1003｜YITAMOTOR® All-Weather Custom Fit Floor Mats for 2017-2021 Nissan Titan & Titan XD Crew Cab (with 1st Row Bucket Seat), 1st & 2nd Row Floor Liners, Black
+
+- 链接：https://www.oedro.com/products/-p-7106.html
+- 售价：109.99 USD（标示原价 699.99）；Pre-Order. Estimated Time of Delivery: Dec 22-Dec 30
+- 适配：2017-2021 Nissan Titan 2016-2021 Nissan Titan XD Crew Cab for With 1st Row Bucket Seats & Rear Under Seat Organizer for Carpet flooring For your safety, professional installation is highly recommended.
+- 规格：Brand=YITAMOTOR；Color=Black；Material=TPE；Package dimension=31.5 x 24.41 x 6.3 inches；Warranty=2 Years
+- 商品页质保：2 Years
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ztfecohedt/SKU7106_Installation_Guide_1.pdf>)
 
 #### OE-YTIPFM-1200｜YITAMOTOR® All-Weather Floor Mats & Cargo Liners Set for 2021-2026 Chevrolet Suburban & GMC Yukon XL, 3-Row Seat TPE Floor Mat Liners, Black
 
@@ -9259,14 +9243,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 规格：Adjustment method=Manual；Brand=YITAMOTOR；Color=Black；Fold away=Manual fold；Material=Aluminum base; ABS plastic shell case；Oem part number=20862098; 20862099; 25815978; 25815979；Placement=Left; Right；Special features=Extendable；Warranty=1 Year
 - 商品页质保：1 Year
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dvhdatqjkt/SKU6652_Installation_Guide_1.pdf>)
-
-#### OE-MR-048_XS1E｜YITAMOTOR Towing Mirrors Compatible with Chevy Silverado Tahoe Suburban Avalanche GMC Sierra Yukon Cadillac Escalade 2003-2006 Power Heated LED Signal Lamp Clearance Light Black Pair Mirrors
-
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0046-p-5949.html
-- 售价：149.99 USD（标示原价 309.99）；In Stock. Delivery in 3–5 Days
-- 规格：Adjustment method=Power；Brand=YITAMOTOR；Color=Black；Dual glass=Flat Glass; Convex glass；Material=Black textured abs plastic；Oem part number=20862099; 20862098；Placement=Left; Right；Special features=Clearance lamp, extendable, led arrow light, heated, led signal light；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bcekdatcqf/SKU5949_Installation_Guide_1.pdf>)
 
 #### OE-MR-002_XS1Y｜YITAMOTOR Towing Mirrors Compatible with Ford F150 Power Heated with LED Signal and Puddle Light Tow Mirrors (Pair set), Replacement for 2007-2014 Ford F150 Series Pickup
 
