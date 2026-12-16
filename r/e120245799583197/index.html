@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>两品牌 Discord 抽奖提醒｜待审</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--paper:#f2f5f7;--ink:#17242d;--muted:#465a66;--line:#cbd8df;--card:#fff;--dc:#313338;--dc-text:#f2f3f5;--dc-muted:#c0c4ce}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}
+main{max-width:1160px;margin:auto;padding:50px 30px 75px}
+header{max-width:700px;margin-bottom:26px}
+h1,h2{line-height:1.15;margin:0}
+h1{font-size:clamp(2rem,5vw,3.5rem);letter-spacing:-.045em}
+.status{margin:0 0 8px;color:#385369;font-weight:700}
+.instructions{margin:12px 0 0;color:var(--muted)}
+.brands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.brand{--accent:#793b1c;--accent-bg:#f7ece4;min-width:0;padding:21px;background:var(--card);border:1px solid var(--line);border-radius:13px}
+.brand.cozeware{--accent:#225c63;--accent-bg:#e5f1f2}
+.brand h2{font-size:25px}
+.brand h2+ p{margin:4px 0 14px}
+.channel{color:var(--accent);font-weight:700}
+img{display:block;max-width:100%;height:auto}
+.preview{padding:14px;background:var(--dc);color:var(--dc-text);border-radius:9px}
+.preview-label{margin:0 0 7px;color:var(--dc-muted);font-size:14px}
+pre{margin:0 0 12px;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
+.preview a{display:block;max-width:320px}
+.preview img{border-radius:6px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.actions :is(a,button){display:inline-flex;align-items:center;min-height:44px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:var(--accent-bg);color:var(--accent);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.actions :is(a,button):hover{border-color:var(--accent)}
+.actions :focus-visible,.preview a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.translation{margin-top:17px}
+.translation h3{margin:0 0 5px;font-size:16px}
+.translation p{margin:0 0 7px}
+.copy-status{margin:6px 0 0;color:var(--accent)}
+.copy-status:empty{display:none}
+.fallback{margin-top:7px;background:#f4f7fa;padding:8px}
+@media(max-width:810px){main{padding:66px 16px 60px}.brands{grid-template-columns:minmax(0,1fr);gap:16px}.brand{padding:16px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="status">Oliver 审阅 · 待审</p>
+<h1>Discord 抽奖提醒</h1>
+<p class="instructions">两套公告各发各服。发送前查看当天的本服公告，已有同一提醒或同图就沿用原帖。两服今日公告尚待现场查重。</p>
+</header>
+<div class="brands">
+<section class="brand oedro" id="oedro">
+<h2>OEDRO</h2>
+<p class="channel">#start-here · Carhartt</p>
+<div class="preview">
+<p class="preview-label">Discord 发帖预览</p>
+<pre class="post-copy" lang="en">Hey guys! Our Carhartt giveaway is almost over. We’ve got 3 beanies for 3 winners.
+
+Follow us on Instagram and leave a comment on the post below to enter. Already entered on any platform? You’re all set. We’ll announce the winners here.
+&lt;https://www.instagram.com/p/DgzyWP5GAiz/&gt;</pre>
+<a href="images/oedro-ski-1216.jpg"><img src="images/oedro-ski-1216.jpg" width="1122" height="1402" alt="雪场皮卡车斗里的 Carhartt 毛线帽"></a>
+</div>
+<div class="actions">
+<button type="button" class="copy-button">复制英文与链接</button>
+<a href="images/oedro-ski-1216.jpg" download>下载原图</a>
+<a class="instagram" href="https://www.instagram.com/p/DgzyWP5GAiz/" rel="noreferrer">查看 Instagram 原帖</a>
+</div>
+<p class="copy-status" role="status"></p>
+<pre class="fallback" lang="en" hidden></pre>
+<div class="translation">
+<h3>中文意思</h3>
+<p>大家好！Carhartt 抽奖就快结束了。我们准备了 3 顶毛线帽，送给 3 位中奖者。</p>
+<p>在 Instagram 关注我们，并在下方原帖留言即可参加。已经在任一平台参加过，就不用再报名。中奖名单会在这个 Discord 频道公布。</p>
+</div>
+</section>
+<section class="brand cozeware" id="cozeware">
+<h2>Cozeware</h2>
+<p class="channel">#announcements · UGG</p>
+<div class="preview">
+<p class="preview-label">Discord 发帖预览</p>
+<pre class="post-copy" lang="en">Hey guys! Our UGG giveaway is almost over. We’ve got 3 cozy throws for 3 winners.
+
+Follow us on Instagram and leave a comment on the post below to enter. Already entered on any platform? You’re all set. We’ll announce the winners here.
+&lt;https://www.instagram.com/p/Dgz6uMmGiD3/&gt;</pre>
+<a href="images/cozeware-fort-1216.jpg"><img src="images/cozeware-fort-1216.jpg" width="1122" height="1402" alt="亲子毯子堡里的 UGG 盖毯"></a>
+</div>
+<div class="actions">
+<button type="button" class="copy-button">复制英文与链接</button>
+<a href="images/cozeware-fort-1216.jpg" download>下载原图</a>
+<a class="instagram" href="https://www.instagram.com/p/Dgz6uMmGiD3/" rel="noreferrer">查看 Instagram 原帖</a>
+</div>
+<p class="copy-status" role="status"></p>
+<pre class="fallback" lang="en" hidden></pre>
+<div class="translation">
+<h3>中文意思</h3>
+<p>大家好！UGG 抽奖就快结束了。我们准备了 3 条柔软盖毯，送给 3 位中奖者。</p>
+<p>在 Instagram 关注我们，并在下方原帖留言即可参加。已经在任一平台参加过，就不用再报名。中奖名单会在这个 Discord 频道公布。</p>
+</div>
+</section>
+</div>
+</main>
+<script>
+document.querySelectorAll('.brand').forEach(brand => {
+  const message = brand.querySelector('.post-copy');
+  const feedback = brand.querySelector('.copy-status');
+  const fallback = brand.querySelector('.fallback');
+  brand.querySelector('.copy-button').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(message.textContent);
+      fallback.hidden = true;
+      feedback.textContent = '英文原文和 Instagram 链接已复制。';
+    } catch {
+      feedback.textContent = '请手动复制下面的英文与链接。';
+      fallback.textContent = message.textContent;
+      fallback.hidden = false;
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(fallback);
+      selection.removeAllRanges();
+      selection.addRange(range);
+    }
+  });
+});
+</script>
+<script src="../../page-toc.js?v=toc4" defer></script>
+<script src="../../lightbox.js?v=lb2" defer></script>
+</body>
+</html>
