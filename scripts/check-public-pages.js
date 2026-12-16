@@ -36,7 +36,19 @@ function walk(dir) {
 const rootFiles = fs.readdirSync(root)
   .filter((name) => rootExtensions.has(path.extname(name)))
   .map((name) => path.join(root, name));
+const teamLibrary = path.join(root, 'r/9ecde678195b2533/index.html');
+let protectedPages = [];
+if (fs.existsSync(teamLibrary)) {
+  protectedPages = [teamLibrary];
+  const library = fs.readFileSync(teamLibrary, 'utf8');
+  for (const id of ['oedro-02', 'cozeware-01']) {
+    if (!library.includes(`id="${id}"`)) errors.push(`团队素材库缺少旧直达锚点：${id}`);
+  }
+} else {
+  errors.push('团队素材库固定入口缺失：r/9ecde678195b2533/index.html');
+}
 const publicFiles = [
+  ...protectedPages,
   ...rootFiles,
   ...publicRoots.flatMap((name) => walk(path.join(root, name)))
 ];
