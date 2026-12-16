@@ -35,7 +35,8 @@ h1{font-size:30px;line-height:1.3;margin:0 0 14px;letter-spacing:-.01em}
 .pics{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:8px;max-width:520px;border-radius:8px;overflow:hidden}
 .pics.one{grid-template-columns:1fr;max-width:340px}
 .pics a{display:block;background:#1e1f22}
-.pics img{display:block;width:100%;height:100%;aspect-ratio:16/9;object-fit:cover}
+.pics img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.photo-num{display:block;padding:4px 8px;text-align:center;color:var(--dc-white);font-size:15px;font-weight:700}
 .pics.one img{aspect-ratio:16/9}
 .poll{margin-top:10px;max-width:420px;background:var(--dc-card);border:1px solid var(--dc-line);border-radius:8px;padding:14px 16px 12px}
 .poll .q{font-weight:700;color:var(--dc-white);font-size:16px;margin:0}
@@ -56,26 +57,25 @@ h1{font-size:24px}
 <body>
 <main>
 <h1>OEDRO Discord 车灯投票</h1>
-<p class="intro">发在 OEDRO Discord 的 #garage-talk 频道，全员可见可投。共发 3 次，每次隔 3 天（第 0 天、第 3 天、第 6 天）；每次先发一条带图消息，紧接着发一个 Discord 投票，投票开 3 天。</p>
+<p class="intro">首轮、3天后、6天后，每轮开放3天。每轮先在 #garage-talk 发带图消息，再发投票。</p>
 
 <section class="step" id="v1">
-<h2>第 1 次（第 0 天）保险杠灯特写，2 张图二选一</h2>
+<h2>首轮｜保险杠灯特写，2 张图二选一</h2>
 <div class="row">
 <div class="dc">
 <p class="chan"><b># garage-talk</b></p>
-<div class="msg"><div class="av">O</div><div>
-<p class="who">OEDRO</p>
-<p class="txt">foggy floor, orange glow on the bumper. glad you're around, because we could use a second pair of eyes.
-first photo is 1, second is 2. which lamp looks better to you? a reply with why is welcome too.</p>
+<div class="msg"><div class="av">P</div><div>
+<p class="who">Preview</p>
+<p class="txt">if this were your truck, which set of bumper lights would you pick? first photo is 1, second is 2. curious what caught your eye.</p>
 <div class="pics">
-<a href="img/vote1-photo1.jpg" target="_blank" rel="noopener"><img src="img/vote1-photo1.jpg" alt="Photo 1: truck bumper lamp close-up"></a>
-<a href="img/vote1-photo2.jpg" target="_blank" rel="noopener"><img src="img/vote1-photo2.jpg" alt="Photo 2: truck bumper lamp close-up"></a>
+<a href="img/vote1-photo1.jpg" target="_blank" rel="noopener"><img src="img/vote1-photo1.jpg" alt="Photo 1: truck bumper lamp close-up"><span class="photo-num" aria-hidden="true">1</span></a>
+<a href="img/vote1-photo2.jpg" target="_blank" rel="noopener"><img src="img/vote1-photo2.jpg" alt="Photo 2: truck bumper lamp close-up"><span class="photo-num" aria-hidden="true">2</span></a>
 </div>
 </div></div>
-<div class="msg" style="margin-top:14px"><div class="av">O</div><div>
-<p class="who">OEDRO</p>
+<div class="msg" style="margin-top:14px"><div class="av">P</div><div>
+<p class="who">Preview</p>
 <div class="poll">
-<p class="q">which lamp looks better?</p>
+<p class="q">which look do you prefer?</p>
 <p class="hint">Select one answer</p>
 <div class="opt">1</div>
 <div class="opt">2</div>
@@ -85,9 +85,9 @@ first photo is 1, second is 2. which lamp looks better to you? a reply with why 
 </div>
 <div class="gloss">
 <p class="lab">消息的中文意思</p>
-<p>地面起了雾，保险杠上一圈橙色的光。你在真好，我们正缺一双多出来的眼睛。第一张是 1，第二张是 2。你觉得哪盏灯更好看？愿意说说理由更好。</p>
+<p>如果这是你的皮卡，你会选哪套保险杠灯？第一张图是 1，第二张图是 2。也想听听哪一点吸引了你。</p>
 <p class="lab">投票题目</p>
-<p>哪盏灯更好看？</p>
+<p>你更喜欢哪种外观？</p>
 <p class="lab">选项</p>
 <ul><li>1（对应第一张图）</li><li>2（对应第二张图）</li></ul>
 </div>
@@ -95,21 +95,20 @@ first photo is 1, second is 2. which lamp looks better to you? a reply with why 
 </section>
 
 <section class="step" id="v2">
-<h2>第 2 次（第 3 天）整车，2 张图二选一</h2>
+<h2>3天后｜整车，2 张图二选一</h2>
 <div class="row">
 <div class="dc">
 <p class="chan"><b># garage-talk</b></p>
-<div class="msg"><div class="av">O</div><div>
-<p class="who">OEDRO</p>
-<p class="txt">stepping back to see the whole truck this time. thanks for squinting with us.
-first photo is 1, second is 2. which one would you rather walk up to?</p>
+<div class="msg"><div class="av">P</div><div>
+<p class="who">Preview</p>
+<p class="txt">same truck, two different looks. now that you can see the whole thing, which one would you park in your driveway?</p>
 <div class="pics">
-<a href="img/vote2-photo1.jpg" target="_blank" rel="noopener"><img src="img/vote2-photo1.jpg" alt="Photo 1: whole truck, front three-quarter view"></a>
-<a href="img/vote2-photo2.jpg" target="_blank" rel="noopener"><img src="img/vote2-photo2.jpg" alt="Photo 2: whole truck, front three-quarter view"></a>
+<a href="img/vote2-photo1.jpg" target="_blank" rel="noopener"><img src="img/vote2-photo1.jpg" alt="Photo 1: whole truck, front three-quarter view"><span class="photo-num" aria-hidden="true">1</span></a>
+<a href="img/vote2-photo2.jpg" target="_blank" rel="noopener"><img src="img/vote2-photo2.jpg" alt="Photo 2: whole truck, front three-quarter view"><span class="photo-num" aria-hidden="true">2</span></a>
 </div>
 </div></div>
-<div class="msg" style="margin-top:14px"><div class="av">O</div><div>
-<p class="who">OEDRO</p>
+<div class="msg" style="margin-top:14px"><div class="av">P</div><div>
+<p class="who">Preview</p>
 <div class="poll">
 <p class="q">which truck looks better?</p>
 <p class="hint">Select one answer</p>
@@ -121,7 +120,7 @@ first photo is 1, second is 2. which one would you rather walk up to?</p>
 </div>
 <div class="gloss">
 <p class="lab">消息的中文意思</p>
-<p>这次退远一点，看整台车。谢谢你陪我们一起眯着眼看。第一张是 1，第二张是 2。你更愿意走近哪一台？</p>
+<p>同一台皮卡，两种外观。现在能看到整台车了，你会把哪一台停在自家车道上？</p>
 <p class="lab">投票题目</p>
 <p>哪台车更好看？</p>
 <p class="lab">选项</p>
@@ -131,19 +130,19 @@ first photo is 1, second is 2. which one would you rather walk up to?</p>
 </section>
 
 <section class="step" id="v3">
-<h2>第 3 次（第 6 天）跟进一问，1 张图，4 个选项</h2>
+<h2>6天后｜单灯，1 张图，4 个选项</h2>
 <div class="row">
 <div class="dc">
 <p class="chan"><b># garage-talk</b></p>
-<div class="msg"><div class="av">O</div><div>
-<p class="who">OEDRO</p>
-<p class="txt">thanks for all the votes on that bumper. one more on this lamp by itself. what's your honest take?</p>
+<div class="msg"><div class="av">P</div><div>
+<p class="who">Preview</p>
+<p class="txt">thanks for voting! one last question. how do you feel about this look on its own?</p>
 <div class="pics one">
 <a href="img/vote3-photo1.jpg" target="_blank" rel="noopener"><img src="img/vote3-photo1.jpg" alt="Truck bumper lamp close-up"></a>
 </div>
 </div></div>
-<div class="msg" style="margin-top:14px"><div class="av">O</div><div>
-<p class="who">OEDRO</p>
+<div class="msg" style="margin-top:14px"><div class="av">P</div><div>
+<p class="who">Preview</p>
 <div class="poll">
 <p class="q">how do you feel about this lamp?</p>
 <p class="hint">Select one answer</p>
@@ -157,7 +156,7 @@ first photo is 1, second is 2. which one would you rather walk up to?</p>
 </div>
 <div class="gloss">
 <p class="lab">消息的中文意思</p>
-<p>谢谢大家给保险杠那轮投票。再来一个，这次单看这盏灯本身。你的真实感受是什么？</p>
+<p>谢谢大家投票！最后一个问题。单看这个造型，你感觉如何？</p>
 <p class="lab">投票题目</p>
 <p>你对这盏灯感觉如何？</p>
 <p class="lab">选项</p>
