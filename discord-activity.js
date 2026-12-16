@@ -2,6 +2,10 @@
   'use strict';
   const byId = id => document.getElementById('da-' + id);
   const brands = ['OEDRO', 'Cozeware'];
+  const communityLinks = {
+    OEDRO: ['#garage-talk', 'https://discord.com/channels/1518518326551121980/1518850510323449926'],
+    Cozeware: ['#general-chat', 'https://discord.com/channels/1485563726449868852/1485811028158709831'],
+  };
   const metrics = {member_authors:'发言人数', member_messages:'发言条数', member_reply_to_member:'成员互回'};
   const integer = n => Number.isSafeInteger(n) && n >= 0;
   const value = n => integer(n) ? n.toLocaleString('zh-CN') : '—';
@@ -40,15 +44,23 @@
       const cur=periods(series(name),range), prev=periods(series(name),'previous');
       const group=el('div',null,'da-team');
       const title=el('div',null,'da-title');
-      title.append(el('strong',name), el('small',dateSpan(cur)));
+      const brand = el('div',null,'da-brand-link');
+      const [channel, url] = communityLinks[name];
+      const link = el('a',channel,'da-channel-link');
+      link.href=url;
+      link.target='_blank';
+      link.rel='noopener noreferrer';
+      link.setAttribute('aria-label',`${name} Discord ${channel}`);
+      brand.append(el('strong',name),link);
+      title.append(brand, el('small',dateSpan(cur)));
       const hero=el('div',null,'da-hero');
       hero.append(el('b',value(cur.member_authors)),el('span','人发言'));
       if(range==='recent') hero.append(el('small',change(cur.member_authors,prev.member_authors)));
       const list=el('dl',null,'da-stats');
       const entries=[['成员消息',cur.member_messages],['成员互回',cur.member_reply_to_member],
-        ['成员提问',cur.member_questions],['团队回复',cur.team_reply_to_member]];
+        ['带问号的消息',cur.member_questions],['团队回复',cur.team_reply_to_member]];
       if(range!=='today') entries.push(['多日发言人数',cur.returning_member_authors]);
-      if(integer(cur.member_questions_with_team_reply)) entries.push(['获团队回复的提问',cur.member_questions_with_team_reply]);
+      if(integer(cur.member_questions_with_team_reply)) entries.push(['团队引用的提问',cur.member_questions_with_team_reply]);
       for(const [label,n] of entries){
         const cell=el('div');cell.append(el('dt',label),el('dd',value(n)));list.append(cell);
       }
@@ -63,7 +75,7 @@
     holder.append(el('p',dateSpan(periods(series('OEDRO'),range)),'da-note'));
     const table=el('table'),head=table.createTHead().insertRow();
     table.setAttribute('aria-label',labels[range]+'频道参与情况');
-    for(const label of ['频道 · '+labels[range],'外部人数','外部消息','团队消息','未分类消息']) { const th=el('th'); th.scope='col'; if(label.includes('·')) th.textContent='频道';else th.append(label.slice(0,2),el('span',label.slice(2),'da-wide'));head.append(th); }
+    for(const label of ['频道 · '+labels[range],'普通账号数','普通账号消息','团队消息','未分类消息']) { const th=el('th'); th.scope='col'; if(label.includes('·')) th.textContent='频道';else th.append(label.slice(0,2),el('span',label.slice(2),'da-wide'));head.append(th); }
     for(const name of brands) {
       const group=table.createTBody();
       const h=group.insertRow().insertCell();h.colSpan=4;h.append(el('span',name,'da-name '+(name==='OEDRO'?'oe':'cz')));
@@ -75,7 +87,7 @@
         for(const key of ['member_authors','member_messages','team_messages','pending_messages']) row.insertCell().textContent=value(channel.stat?.[key]);
       }
     }
-    holder.append(table,el('p','同一人在多个频道发言，品牌合计只算一次。','da-note'));
+    holder.append(table,el('p','同一账号在多个频道发言，品牌合计只算一次。','da-note'));
   }
   function trend(){
     const plot=byId('plot'), bars=el('div',null,'da-columns');
@@ -118,7 +130,7 @@
     data=d; picked=d.days.length-2;
     const clock=byId('clock');
     const date=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}).format(stamp);
-    clock.textContent='北京时间 '+date+' 更新 · 只统计外部成员，团队、机器人和未分类账号另计';
+    clock.textContent='北京时间 '+date+' 更新';
     const warnings=[];
     if(Date.now()-stamp>36*3600*1000) warnings.push('数据超过 36 小时未更新，以下为上次成功记录。');
     for(const name of brands) {
@@ -130,9 +142,9 @@
     buttons('metric',metrics,metric,key=>{metric=key;trend()});
     summary(); trend();
     for(const txt of [
-      '只统计表中所列频道，按账号统计发言人数。外部成员为已识别的普通成员，未分类消息来自身份尚未确认的账号。',
+      '普通账号是排除已知团队、机器人和未分类账号后剩余的 Discord 账号。发言人数按账号统计，真人身份需另行核实。',
       '多日发言人数指本期至少有两天发言的人。成员互回指成员直接回复其他成员的消息条数。团队回复单独计数。',
-      '提问按含问号的消息估算。获回复的提问按提问日归入当期，每个问题只计一次。团队回复按回复当天计条数，只统计窗口内的直接引用。今天只计到更新时间，周对比使用完整自然日。'
+      '提问按普通账号发出的带问号消息计。团队直接引用过的提问按提问日归入当期，每条只计一次。这个数字只反映直接引用，实际处理进度以具体讨论为准。团队回复按回复当天计条数。今天只计到更新时间，周对比使用完整自然日。'
     ]) byId('def').append(el('p',txt));
     byId('view').hidden=false;
   }
