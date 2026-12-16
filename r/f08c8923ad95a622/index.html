@@ -5,86 +5,214 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
-<title>Cozeware FreshFlow Core · Post materials</title>
+<title>Cozeware FreshFlow Core | Social media assets</title>
 <link rel="icon" href="data:,">
 <style>
-:root{color-scheme:light;--ink:#192e35;--muted:#4d666a;--line:#cbdcdf;--paper:#f3f8f8;--accent:#235b62;--white:#fff}
+:root{color-scheme:light;--ink:#173032;--muted:#486362;--line:#cfdddb;--paper:#f7faf9;--accent:#215e58;--white:#fff}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-main{max-width:1120px;margin:auto;padding:52px 30px 85px}
-header{max-width:690px;padding-bottom:36px;border-bottom:1px solid var(--line)}
-.brand{color:var(--accent);font-weight:700;margin:0 0 5px}
-h1,h2{line-height:1.15;margin:0}
-h1{font-size:clamp(2.2rem,5.8vw,4.5rem);letter-spacing:-.045em}
-h2{font-size:23px;letter-spacing:-.015em}
-.lead{max-width:38em;font-size:18px}
-p{margin:10px 0}
-.actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-top:16px}
-.action{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid #a2c2c5;border-radius:8px;background:var(--white);color:var(--accent);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
-.action:hover,.action:focus-visible{border-color:var(--accent);background:#e3f1f1}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(100% - 48px,1120px);margin:auto;padding-bottom:88px}
+.topbar{display:flex;justify-content:flex-end;align-items:center;min-height:68px;padding:8px 0}
+.languages{display:flex;border:1px solid var(--line);background:var(--white);border-radius:8px;padding:3px;gap:2px}
+.languages a{padding:7px 11px;border-radius:5px;color:var(--muted);text-decoration:none;display:grid;place-items:center;min-height:38px;font-size:14px;font-weight:650}
+.languages a[aria-current="true"]{background:#e7f1ee;color:var(--ink)}
+.languages a:hover{color:var(--accent)}
+header{padding:17px 0 28px;border-bottom:1px solid var(--line)}
+.brand{color:var(--accent);font-size:15px;font-weight:750;margin:0 0 7px}
+h1,h2,h3{line-height:1.2;margin:0}
+h1{font-size:clamp(2.45rem,6vw,4.25rem);letter-spacing:-.055em}
+h2{font-size:23px;letter-spacing:-.02em}
+h3{font-size:20px;letter-spacing:-.015em}
+.description{max-width:40em;margin:12px 0 0;color:var(--muted);font-size:17px}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:18px}
+.action{display:inline-flex;align-items:center;min-height:44px;padding:7px 13px;border:1px solid #adcbc6;border-radius:7px;background:var(--white);color:var(--accent);font:inherit;font-weight:650;text-decoration:none;cursor:pointer}
+.action:hover,.action:focus-visible{border-color:var(--accent);background:#e8f2ef}
 .action.primary{background:var(--accent);border-color:transparent;color:var(--white)}
-.action.primary:hover,.action.primary:focus-visible{background:#17464d}
+.action.primary:hover,.action.primary:focus-visible{background:#184941}
+.copy-status{color:var(--muted);overflow-wrap:anywhere;margin:6px 0 0}
 .copy-status:empty{display:none}
-.copy-status{color:var(--muted);overflow-wrap:anywhere}
-section{margin-top:30px}
-.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
-.scene{margin:0;background:var(--white);border:1px solid var(--line);border-radius:13px;overflow:hidden}
-.scene>a{display:block;background:#d8e8e9}
+section{margin-top:28px}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:16px 0 0}
+.scene{margin:0;background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.scene .preview{display:block;background:#e5eeeb}
+.scene .preview:focus-visible{outline-offset:-4px}
 .scene img{width:100%;height:auto;display:block}
-figcaption{padding:18px}
-figcaption p{color:var(--muted);margin:8px 0 0}
-figcaption .action{margin-top:13px}
-.posting{max-width:715px}
-.posting ul{margin:12px 0 0;padding-left:1.2em}
-.posting li+li{margin-top:6px}
+figcaption{padding:14px 16px 11px;display:grid;justify-items:start;gap:2px}
+figcaption .action{border:0;padding:4px 0;color:var(--accent);background:transparent;text-decoration:underline;text-underline-offset:3px}
+figcaption .action:hover,figcaption .action:focus-visible{background:transparent;color:var(--ink)}
+.credits{color:var(--muted);font-size:14px;margin:12px 0 0}
+.related{margin-top:25px}
+.related a{color:var(--accent);font-weight:650;text-underline-offset:4px;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.related a span[aria-hidden]{font-size:20px;line-height:1}
+.posting{border-top:1px solid var(--line);padding:24px 0 0}
+.posting p{max-width:64ch;margin:8px 0 0;color:var(--muted)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-@media(max-width:760px){main{padding:66px 18px 60px}.gallery{grid-template-columns:minmax(0,1fr);gap:18px}header{padding-bottom:24px}}
+@media(max-width:1099px){
+ body>.ptoc-btn{top:13px;left:24px;right:auto;max-width:calc(100% - 178px)}
+ body>.ptoc-panel{top:67px;left:24px;right:24px}
+}
+@media(max-width:1020px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+ main{width:calc(100% - 36px);padding-bottom:42px}
+ header{padding-top:10px;padding-bottom:22px}
+ .gallery{grid-template-columns:minmax(0,1fr);gap:17px}
+ body>.ptoc-btn{left:18px}
+ body>.ptoc-panel{left:18px;right:18px}
+}
 </style>
 </head>
 <body>
 <main>
+<div class="topbar">
+<nav class="languages" aria-label="Language">
+<a href="?lang=en" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a>
+<a href="?lang=zh" hreflang="zh" lang="zh" data-lang="zh">中文</a>
+</nav>
+</div>
 <header>
 <p class="brand">Cozeware</p>
 <h1>FreshFlow Core</h1>
-<p class="lead">Three official scene images for your next Cozeware post. FreshFlow Core is a window-mounted unit that brings filtered outdoor air indoors.</p>
+<p class="description" data-text="intro">Official social media assets. FreshFlow Core is a window-mounted unit that brings filtered outdoor air indoors.</p>
 <div class="actions">
-<a class="action primary" id="product" href="https://www.cozeware.com/products/cozeware-freshflow-core-window-mounted-filtered-fresh-air-system-p-10643.html" rel="noreferrer">View FreshFlow Core</a>
-<button type="button" class="action" id="copy-product">Copy product link</button>
+<a class="action primary" id="product" href="https://www.cozeware.com/products/cozeware-freshflow-core-window-mounted-filtered-fresh-air-system-p-10643.html" rel="noreferrer" data-text="product">Product page</a>
+<button type="button" class="action" id="copy-product" data-text="copy">Copy product link</button>
 </div>
 <p class="copy-status" id="copy-status" role="status"></p>
 </header>
 
-<section class="gallery" data-lightbox-group aria-label="Cozeware FreshFlow Core scene images">
+<section>
+<h2 id="official-images" data-text="images">Scene photography</h2>
+<div class="gallery" data-lightbox-group aria-labelledby="official-images">
 <figure class="scene">
-<a href="images/FreshFlow-Core-Window-Installation.jpg"><img src="images/FreshFlow-Core-Window-Installation.jpg" alt="Cozeware FreshFlow Core being fitted at an open window"></a>
-<figcaption><h2>Window installation</h2><p>Show where the unit sits and how it fits into the room.</p><a class="action" href="images/FreshFlow-Core-Window-Installation.jpg" download>Download window image</a></figcaption>
+<a class="preview" href="images/FreshFlow-Core-01-Window.jpg"><img src="images/FreshFlow-Core-01-Window.jpg" width="1000" height="1000" alt="FreshFlow Core mounted on a windowsill in daylight" data-alt="windowAlt"></a>
+<figcaption><h3 id="windowsill" data-text="window">Windowsill</h3><a class="action" href="images/FreshFlow-Core-01-Window.jpg" download aria-label="Download windowsill image" data-label="windowDownload" data-text="download">Download original</a></figcaption>
 </figure>
 <figure class="scene">
-<a href="images/FreshFlow-Core-Bedroom.jpg"><img src="images/FreshFlow-Core-Bedroom.jpg" alt="Cozeware FreshFlow Core on a bedroom windowsill beside a resting cat"></a>
-<figcaption><h2>Bedroom</h2><p>Use the windowsill and sleeping cat to set the scene.</p><a class="action" href="images/FreshFlow-Core-Bedroom.jpg" download>Download bedroom image</a></figcaption>
+<a class="preview" href="images/FreshFlow-Core-Window-Installation.jpg"><img src="images/FreshFlow-Core-Window-Installation.jpg" width="2000" height="2000" alt="FreshFlow Core being fitted at an open window" data-alt="installAlt"></a>
+<figcaption><h3 id="window-installation" data-text="install">Window installation</h3><a class="action" href="images/FreshFlow-Core-Window-Installation.jpg" download aria-label="Download window installation image" data-label="installDownload" data-text="download">Download original</a></figcaption>
 </figure>
 <figure class="scene">
-<a href="images/FreshFlow-Core-Living-Room.jpg"><img src="images/FreshFlow-Core-Living-Room.jpg" alt="Cozeware FreshFlow Core mounted at a living-room window next to an armchair"></a>
-<figcaption><h2>Living room</h2><p>Show the unit beside a spot where someone can unwind.</p><a class="action" href="images/FreshFlow-Core-Living-Room.jpg" download>Download living-room image</a></figcaption>
+<a class="preview" href="images/FreshFlow-Core-Bedroom.jpg"><img src="images/FreshFlow-Core-Bedroom.jpg" width="2000" height="2000" alt="FreshFlow Core on a bedroom windowsill beside a resting cat" data-alt="bedroomAlt"></a>
+<figcaption><h3 id="bedroom" data-text="bedroom">Bedroom</h3><a class="action" href="images/FreshFlow-Core-Bedroom.jpg" download aria-label="Download bedroom image" data-label="bedroomDownload" data-text="download">Download original</a></figcaption>
 </figure>
+<figure class="scene">
+<a class="preview" href="images/FreshFlow-Core-05-Home-Office.jpg"><img src="images/FreshFlow-Core-05-Home-Office.jpg" width="2000" height="2000" alt="FreshFlow Core by a home office desk with dimensions and specifications" data-alt="officeAlt"></a>
+<figcaption><h3 id="home-office" data-text="office">Home office</h3><a class="action" href="images/FreshFlow-Core-05-Home-Office.jpg" download aria-label="Download home office image" data-label="officeDownload" data-text="download">Download original</a></figcaption>
+</figure>
+</div>
+<p class="credits" data-text="credits">Image credit · Cozeware</p>
 </section>
 
 <section class="posting">
-<h2>For your post</h2>
-<ul>
-<li>Pick one scene and write your own caption around it. These are Cozeware brand visuals.</li>
-<li>Use the name FreshFlow Core and link to the Core product page above. Keep the caption focused on the scene and filtered outdoor air.</li>
-<li>If your FreshFlow Core post is already live, send back the direct post link.</li>
-</ul>
+<h2 id="publishing" data-text="publishing">Publishing notes</h2>
+<p data-text="guidance">Use the full name FreshFlow Core and link to its product page. Captions can focus on window installation, the room setting, or filtered outdoor air.</p>
 </section>
+<aside class="related"><a href="../61c4809c04363e72/?lang=en" id="related-assets"><span data-text="related">FreshFlow Pro videos</span><span aria-hidden="true">→</span></a></aside>
 </main>
 <script>
+const translations = {
+  en: {
+    title: 'Cozeware FreshFlow Core | Social media assets',
+    language: 'Language', intro: 'Official social media assets. FreshFlow Core is a window-mounted unit that brings filtered outdoor air indoors.',
+    product: 'Product page', copy: 'Copy product link', copied: 'Product link copied.',
+    images: 'Scene photography', window: 'Windowsill', install: 'Window installation', bedroom: 'Bedroom', office: 'Home office', credits: 'Image credit · Cozeware', related: 'FreshFlow Pro videos',
+    download: 'Download original', windowDownload: 'Download windowsill image', installDownload: 'Download window installation image', bedroomDownload: 'Download bedroom image', officeDownload: 'Download home office image',
+    windowAlt: 'FreshFlow Core mounted on a windowsill in daylight',
+    installAlt: 'FreshFlow Core being fitted at an open window',
+    bedroomAlt: 'FreshFlow Core on a bedroom windowsill beside a resting cat',
+    officeAlt: 'FreshFlow Core by a home office desk with dimensions and specifications',
+    publishing: 'Publishing notes', guidance: 'Use the full name FreshFlow Core and link to its product page. Captions can focus on window installation, the room setting, or filtered outdoor air.',
+    toc: 'Contents', showToc: 'Show contents', gallery: 'Full-size image', close: 'Close', previous: 'Previous image', next: 'Next image',
+  },
+  zh: {
+    title: 'Cozeware FreshFlow Core｜社媒素材',
+    language: '语言选择', intro: '官方社媒素材。FreshFlow Core 安装在窗边，将过滤后的室外空气引入室内。',
+    product: '商品页', copy: '复制商品链接', copied: '已复制商品链接。',
+    images: '场景图片', window: '窗台', install: '窗边安装', bedroom: '卧室', office: '居家办公', credits: '图片来源 · Cozeware', related: 'FreshFlow Pro · 视频素材',
+    download: '下载原图', windowDownload: '下载窗台图', installDownload: '下载窗边安装图', bedroomDownload: '下载卧室场景图', officeDownload: '下载居家办公图',
+    windowAlt: '日光下的窗台上安装着 FreshFlow Core',
+    installAlt: 'FreshFlow Core 安装在打开的窗户处',
+    bedroomAlt: 'FreshFlow Core 安装在卧室窗边，一只猫在旁边休息',
+    officeAlt: '居家办公桌旁的 FreshFlow Core，图中标有尺寸和规格',
+    publishing: '发帖要点', guidance: '产品统一使用全名 FreshFlow Core，跳转链接指向对应商品页。配文可围绕窗边安装、室内场景或引入过滤后的室外空气展开。',
+    toc: '本页目录', showToc: '展开本页目录', gallery: '查看原图', close: '关闭', previous: '上一张', next: '下一张',
+  },
+};
+
+const storageKey = 'kamHubLang';
+const languageLinks = [...document.querySelectorAll('[data-lang]')];
+const getPreference = () => {
+  try { return localStorage.getItem(storageKey); } catch { return null; }
+};
+const setPreference = (language) => {
+  try { localStorage.setItem(storageKey, language); } catch { /* Page switches still work. */ }
+};
+const isLanguage = (value) => value === 'en' || value === 'zh';
+const queryLanguage = new URLSearchParams(location.search).get('lang');
+let language = isLanguage(queryLanguage) ? queryLanguage : getPreference();
+if (!isLanguage(language)) language = 'en';
+if (isLanguage(queryLanguage)) setPreference(queryLanguage);
+
 const product = document.querySelector('#product');
 const status = document.querySelector('#copy-status');
+const controls = {
+  '.lb': 'gallery', '.lb-close': 'close', '.lb-prev': 'previous', '.lb-next': 'next',
+};
+
+function localizeControls() {
+  const content = translations[language];
+  const directory = document.querySelector('.ptoc-btn');
+  if (directory) {
+    const label = content.toc + ' ';
+    if (directory.firstChild.nodeValue !== label) directory.firstChild.nodeValue = label;
+    directory.setAttribute('aria-label', content.showToc);
+  }
+  for (const nav of document.querySelectorAll('.ptoc-rail, .ptoc-panel')) {
+    nav.setAttribute('aria-label', content.toc);
+    const title = nav.querySelector('.ptoc-title');
+    if (title && title.textContent !== content.toc) title.textContent = content.toc;
+  }
+  for (const [selector, key] of Object.entries(controls)) {
+    document.querySelector(selector)?.setAttribute('aria-label', content[key]);
+  }
+}
+
+function showLanguage(next) {
+  language = next;
+  const content = translations[language];
+  document.documentElement.lang = language === 'zh' ? 'zh-CN' : 'en';
+  document.title = content.title;
+  document.querySelector('.languages').setAttribute('aria-label', content.language);
+  for (const path of languageLinks) {
+    if (path.dataset.lang === language) path.setAttribute('aria-current', 'true');
+    else path.removeAttribute('aria-current');
+  }
+  for (const node of document.querySelectorAll('[data-text]')) node.textContent = content[node.dataset.text];
+  for (const node of document.querySelectorAll('[data-alt]')) node.alt = content[node.dataset.alt];
+  for (const node of document.querySelectorAll('[data-label]')) node.setAttribute('aria-label', content[node.dataset.label]);
+  document.querySelector('#related-assets').href = '../61c4809c04363e72/?lang=' + language;
+  status.textContent = '';
+  localizeControls();
+  document.dispatchEvent(new Event('hub:content-updated'));
+}
+
+for (const link of languageLinks) {
+  link.addEventListener('click', (event) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const next = link.dataset.lang;
+    const url = new URL(location.href);
+    url.searchParams.set('lang', next);
+    try { history.replaceState(null, '', url); } catch { /* Sandboxed pages can still update. */ }
+    setPreference(next);
+    showLanguage(next);
+  });
+}
+
 document.querySelector('#copy-product').addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText(product.href);
-    status.textContent = 'Product link copied.';
+    status.textContent = translations[language].copied;
   } catch {
     status.textContent = product.href;
     const selection = window.getSelection();
@@ -94,28 +222,35 @@ document.querySelector('#copy-product').addEventListener('click', async () => {
     selection.addRange(range);
   }
 });
-function localizeReviewControls() {
-  const directory = document.querySelector('.ptoc-btn');
-  if (directory && directory.firstChild.nodeValue !== 'Contents ') {
-    directory.firstChild.nodeValue = 'Contents ';
-    directory.setAttribute('aria-label', 'Show contents');
-  }
-  for (const nav of document.querySelectorAll('.ptoc-rail, .ptoc-panel')) {
-    nav.setAttribute('aria-label', 'Page contents');
-    const title = nav.querySelector('.ptoc-title');
-    if (title && title.textContent !== 'Contents') title.textContent = 'Contents';
-  }
-  for (const [selector, label] of [
-    ['.lb', 'View full image'],
-    ['.lb-close', 'Close'],
-    ['.lb-prev', 'Previous image'],
-    ['.lb-next', 'Next image'],
-  ]) {
-    const control = document.querySelector(selector);
-    if (control) control.setAttribute('aria-label', label);
-  }
+
+let previewOrigin;
+const previews = document.querySelectorAll('.preview');
+for (const link of previews) {
+  link.querySelector('img').tabIndex = -1;
+  link.addEventListener('click', (event) => {
+    if (event.detail !== 0 || !document.querySelector('.lb')) return;
+    event.preventDefault();
+    link.querySelector('img').click();
+  });
 }
-new MutationObserver(localizeReviewControls).observe(document.body, {childList: true, subtree: true});
+document.addEventListener('click', (event) => {
+  const preview = event.target.closest('.preview');
+  if (preview?.contains(event.target) && document.querySelector('.lb')) previewOrigin = preview;
+}, true);
+
+function observePreview() {
+  const lightbox = document.querySelector('.lb');
+  if (!lightbox) return;
+  new MutationObserver(() => {
+    if (lightbox.dataset.open === 'false' && previewOrigin) {
+      previewOrigin.focus({preventScroll:true});
+      previewOrigin = null;
+    }
+  }).observe(lightbox, {attributes: true, attributeFilter:['data-open']});
+}
+document.addEventListener('DOMContentLoaded', observePreview);
+new MutationObserver(localizeControls).observe(document.body, {childList: true, subtree: true});
+showLanguage(language);
 </script>
 <script src="../../page-toc.js?v=toc4" defer></script>
 <script src="../../lightbox.js?v=lb2" defer></script>
