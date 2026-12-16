@@ -14,7 +14,7 @@
 <link href="hub-refresh.css?v=hub30" rel="stylesheet"/>
 <link rel="stylesheet" href="image-viewer.css?v=hub27"/>
 
-<link href="discord-activity.css?v=2" rel="stylesheet"/>
+<link href="discord-activity.css?v=3" rel="stylesheet"/>
 </head>
 <body data-page="discord-activity">
 <a class="skip-link" href="#content">跳到正文</a>
@@ -103,24 +103,33 @@
 <p class="da-asof" id="da-clock">正在读取两品牌的社区统计…</p>
 <p id="da-alert" role="status" hidden></p>
 <div id="da-view" hidden>
-<div class="da-controls" role="group" aria-label="统计周期" id="da-range"></div>
 <section aria-labelledby="da-people"><h2 id="da-people">普通账号参与情况</h2>
 <p class="da-note">统计范围限于 OEDRO 3 处、Cozeware 4 处公开讨论，以及这些地方的公开子话题。</p>
+<div class="da-controls da-range" role="group" aria-label="公开讨论统计周期" id="da-range"></div>
+<p class="da-note">今天统计到更新时间。其余周期按北京时间完整自然日计算，每个账号在所选周期内只算一次。</p>
 <div id="da-kpis" class="da-summary"></div>
 </section>
 <section aria-labelledby="da-trend">
 <div class="da-head"><h2 id="da-trend">每天有多少人发言</h2><div id="da-metric" role="group" aria-label="趋势指标" class="da-controls"></div></div>
+<p class="da-note">图表显示最近 15 天的逐日记录，含今天。</p>
 <div class="da-legend"><span>OEDRO</span><span>Cozeware</span></div>
 <div id="da-plot"></div>
 <div id="da-day" aria-live="polite"></div>
 </section>
 <section aria-labelledby="da-rooms"><h2 id="da-rooms">大家在哪儿聊</h2><div id="da-channels"></div></section>
+<section aria-labelledby="da-service-heading" id="da-service" hidden>
+<h2 id="da-service-heading">客服工单和私信</h2>
+<p class="da-note">工单、私信与公开讨论各自统计。客服统计以完整自然日为准，团队消息按发出日期计。</p>
+<div class="da-controls da-range" role="group" aria-label="工单和私信统计周期" id="da-service-range"></div>
+<p class="da-note" id="da-service-date"></p>
+<div class="da-summary" id="da-service-summary"></div>
+</section>
 <section aria-labelledby="da-method"><h2 id="da-method">统计口径</h2><div id="da-def"></div></section>
 </div>
 <noscript>请开启 JavaScript 查看社区数据。</noscript>
 </main></div></div>
 <script src="app.js?v=hub39"></script>
-<script src="discord-activity.js?v=2"></script>
+<script src="discord-activity.js?v=3"></script>
 <script src="page-toc.js?v=toc4" defer></script>
 <script src="lightbox.js?v=lb2" defer></script>
 </body></html>

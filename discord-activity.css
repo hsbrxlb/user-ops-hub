@@ -8,6 +8,7 @@
 .da-controls,.da-head,.da-legend,.da-title,#da-day{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .da-head,.da-title{justify-content:space-between}
 .da-controls{gap:5px}
+.da-range{margin-top:12px}
 .da-controls button{font-size:14px;line-height:1.4;color:var(--text-secondary);border:1px solid var(--border);border-radius:7px;cursor:pointer;background:transparent;padding:8px 14px}
 .da-controls button:hover{background:var(--accent-soft)}
 .da-controls button[aria-pressed=true]{background:var(--text);color:var(--surface,#fff);border-color:var(--text)}
@@ -43,6 +44,14 @@
 #da-channels th:first-child,#da-channels td:first-child{width:43%;text-align:left;overflow-wrap:anywhere}
 #da-channels .da-name{font-weight:650;text-align:left;padding-top:20px}
 #da-def p{max-width:70ch;margin:12px 0}
+.da-service-brand h3,.da-service-source h4{margin:0}
+.da-service-brand h3{font-size:18px;color:var(--oe)}
+.da-service-brand:nth-child(2) h3{color:var(--cz)}
+.da-service-source{margin:14px 0 0;padding:14px 0 0;border-top:1px solid var(--border)}
+.da-service-source h4{font-size:16px}
+.da-service-source .da-stats{margin-top:12px}
+.da-coverage{font-size:14px;color:var(--text-muted)}
+.da-service-source .da-stats dd{white-space:nowrap}
 @media(max-width:1060px){.da .da-summary{grid-template-columns:1fr;gap:24px}.da-bar i{display:none}}
 @media(max-width:600px){
  .da.main-content{padding:26px 16px 64px}
@@ -50,6 +59,7 @@
  .da .da-title small,.da .da-note{font-size:12px}
  .da .da-stats dt{font-size:13px}
  .da .da-controls button{padding:8px;font-size:13px}
+ .da .da-range button{padding-inline:6px;min-height:40px}
  .da .da-columns{height:150px}
  .da .da-bar:nth-child(even) time{display:none}
  #da-channels td,#da-channels th{font-size:13px;padding:10px 3px}
