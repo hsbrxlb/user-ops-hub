@@ -159,6 +159,12 @@
       "parent": "products-cozeware"
     },
     {
+      "id": "discord-activity",
+      "label": "Discord 活跃度",
+      "file": "discord-activity.html",
+      "group": "社区与邮件"
+    },
+    {
       "id": "discord-community",
       "label": "OEDRO Discord 频道",
       "file": "topic.html?slug=discord-community",
