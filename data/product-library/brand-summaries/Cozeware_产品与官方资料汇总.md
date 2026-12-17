@@ -1,9 +1,9 @@
 # Cozeware 产品与官方资料汇总
 
-更新于 2026-12-15。来源：https://www.cozeware.com/。
+更新于 2026-12-17。来源：https://www.cozeware.com/。
 每天北京时间 09:00 自动核对官网，有变化才更新；每周一整站重抓。
 价格、库存、活动是抓取当天的官网快照，引用前打开链接核一眼。官网各页写法不一致的地方照原样保留。
-商品数：COZEWARE 27。
+商品数：COZEWARE 34。
 
 ## 售后政策（官网原文）
 
@@ -11,7 +11,7 @@
 
 #### Cart Return & Delivery
 
-https://www.cozeware.com/article/cart-return-delivery.html?aid=156（2026-12-15 抓取）
+https://www.cozeware.com/article/cart-return-delivery.html?aid=156（2026-12-17 抓取）
 
 30-Day Easy Returns
 Not satisfied? Return eligible items in new, unused condition within 30 days for a refund or exchange. Exclusions apply: clearance, final sale, or used items.
@@ -22,7 +22,7 @@ An order confirmation email with the Estimated Delivery Date will be sent to you
 
 #### RETURNS & REFUNDS
 
-https://www.cozeware.com/article/returns-refunds.html?aid=144（2026-12-15 抓取）
+https://www.cozeware.com/article/returns-refunds.html?aid=144（2026-12-17 抓取）
 
 Last updated Dec 01, 2025
 OUR PROMISE TO YOU
@@ -76,7 +76,7 @@ Accepting returned items places a substantial burden on our operations. The proc
 
 #### SHIPPING & DELIVERY POLICY
 
-https://www.cozeware.com/article/shipping-delivery-policy.html?aid=148（2026-12-15 抓取）
+https://www.cozeware.com/article/shipping-delivery-policy.html?aid=148（2026-12-17 抓取）
 
 At Cozeware, we are dedicated to providing a seamless and reliable shopping experience for every customer. To ensure faster delivery and higher satisfaction, we operate eight strategically located warehouses across the United States, enabling us to process and ship orders efficiently nationwide. Most regions within the U.S. enjoy Free Shipping, with the exception of the following locations: HI, PR, AK, GU, AE, VI, FM, MP and APO/FPO.
 Notice: All orders are fulfilled by FedEx. Please note that deliveries may be subject to delays during holidays. We kindly ask customers not to provide P.O. Box addresses or locations classified as remote areas (including HI, PR, AK, GU, APO/FPO/AE, VI, FM, MP).
@@ -99,7 +99,7 @@ Note 2: We would like to inform you that shipment dates provided for all orders 
 
 #### Cart Warranty
 
-https://www.cozeware.com/article/cart-warranty.html?aid=157（2026-12-15 抓取）
+https://www.cozeware.com/article/cart-warranty.html?aid=157（2026-12-17 抓取）
 
 5 Year Comprehensive Warranty
 COZEWARE warrants that all our products is free from defects in materials and workmanship. We offer warranties of up to 5 years against manufacturing defects. Learn More
@@ -110,7 +110,7 @@ Your satisfaction is our priority. Our dedicated team will try our best to proce
 
 #### WARRANTY
 
-https://www.cozeware.com/article/warranty.html?aid=145（2026-12-15 抓取）
+https://www.cozeware.com/article/warranty.html?aid=145（2026-12-17 抓取）
 
 Last updated Dec 01, 2025
 Cozeware warrants that all our Air Conditioners is free from defective materials and workmanship. The warranty periods vary by product and begin from the date of delivery. Within the first 30 days after receipt, you will enjoy our Worry-Free Return Policy. Beyond that, we will still provide effective service within the warranty period.
@@ -139,7 +139,7 @@ Visit our Contact Us Page.
 
 #### TERMS & CONDITIONS
 
-https://www.cozeware.com/article/Terms-And-Conditions.html?aid=137（2026-12-15 抓取）
+https://www.cozeware.com/article/Terms-And-Conditions.html?aid=137（2026-12-17 抓取）
 
 Welcome to the official website of Cozeware. By accessing, browsing, or otherwise using this site, you agree to be bound by the following Terms and Conditions (the "Agreement"). This Agreement is entered into between you (whether individually or on behalf of an entity) and Cozeware ("we," "us," or "our").
 These terms govern your use of the Cozeware website, including all subdomains, mobile applications, services, tools, APIs, platforms, and any related features where these terms are referenced or incorporated (collectively, the "Site" or "Services"). Your access to and use of the Services—including but not limited to interactive features such as customer reviews, notifications, and widgets—are subject to the rules, guidelines, policies, and terms applicable to such services, which are incorporated into this Agreement by reference.
@@ -210,7 +210,7 @@ You can reply HELP for assistance at any time. For additional help, please call 
 
 #### PRICE MATCH GUARANTEE
 
-https://www.cozeware.com/article/price-match-guarantee.html?aid=146（2026-12-15 抓取）
+https://www.cozeware.com/article/price-match-guarantee.html?aid=146（2026-12-17 抓取）
 
 At COZEWARE, we believe that quality and price should go hand in hand. Our philosophy is to transform the air in your life with smarter technology, cleaner air and thoughtful design, reflecting our commitment to providing outstanding quality and value.
 If you find the same item (must be identical in brand name, size, appearance, weight, color, and model number) at a lower price on another platform or sales channel, we'll be more than happy to match the price. Additionally, If our prices drop within 30 days of your purchase with us, we'll refund you the difference.
@@ -230,7 +230,7 @@ Prices that only display on a website after guests log in.
 
 #### PROMOTION TERMS & CONDITIONS
 
-https://www.cozeware.com/article/promotion-terms-and-conditions.html?aid=149（2026-12-15 抓取）
+https://www.cozeware.com/article/promotion-terms-and-conditions.html?aid=149（2026-12-17 抓取）
 
 LIMITED TIME OFFER
 Prices shown reflect the Limited Time Offer price.
@@ -266,7 +266,7 @@ Additional conditions of use may apply and will be communicated by COZEWARE.
 
 #### Contact Us / Help Center
 
-https://www.cozeware.com/help（2026-12-15 抓取）
+https://www.cozeware.com/help（2026-12-17 抓取）
 
 Chat with Us
 MON - FRI: 9:00AM-6:00PM EDT (Except Holidays)
@@ -294,6 +294,7 @@ Reply Within 24 Hours-Except Holidays
 - Air Conditioner Compressor7 years（[WARRANTY](<https://www.cozeware.com/article/warranty.html?aid=145>)）
 - Air Conditioner Parts5 years（[WARRANTY](<https://www.cozeware.com/article/warranty.html?aid=145>)）
 - COZEWARE 商品页写 “5-Year Full Warranty; 7-Year Warranty on Compressor”（26 个商品页）（[例：HAHEAC-CZ0018](<https://www.cozeware.com/products/12000-btu-20-seer2-mini-split-air-conditioner-115v-ac-p-8840.html>)）
+- COZEWARE 商品页写 “1-Year Warranty”（4 个商品页）（[例：FRESH-APC-PJ](<https://www.cozeware.com/products/cozeware-freshflow-core-all-air-kit-window-mounted-filtered-fresh-air-system-p-10675.html>)）
 
 ### 退货期限
 
@@ -346,16 +347,22 @@ Reply Within 24 Hours-Except Holidays
 - MON - FRI: 9:00AM-4:00PM EDT (Except Holidays)（[Contact Us / Help Center](<https://www.cozeware.com/help>)）
 - +1 877-801-8599 (TOLL FREE)（[Contact Us / Help Center](<https://www.cozeware.com/help>)）
 
-## 和上一版（2026-12-11）比
+## 和上一版（2026-12-15）比
 
-新增 0，下架 0，换链接 0，改价 1，适配或质保改动 0，供货状态改动 0，其他资料改动 0，政策改动 0。
+新增 7，下架 0，换链接 0，改价 0，适配或质保改动 0，供货状态改动 0，其他资料改动 0，政策改动 0。
 
-### 改价
+### 新增
 
-- COZEWARE HAHEAC-DC24K｜[COZEWARE Visio Series 24000 BTU 20 SEER2 Ductless Mini Split AC with Heat Pump, 230V](<https://www.cozeware.com/products/cozeware-visio-series-24000-btu-20-seer2-ductless-mini-split-ac-with-heat-pump-230v-p-9607.html>)｜859.99 → 899.99
+- COZEWARE FRESH-APC-PJ｜[COZEWARE FreshFlow Core All-Air Kit, Window-Mounted Filtered Fresh Air System](<https://www.cozeware.com/products/cozeware-freshflow-core-all-air-kit-window-mounted-filtered-fresh-air-system-p-10675.html>)｜329.99
+- COZEWARE FRESH-APC-BOX｜[COZEWARE FreshFlow Core Window-Mounted Filtered Fresh Air System](<https://www.cozeware.com/products/cozeware-freshflow-core-window-mounted-filtered-fresh-air-system-p-10643.html>)｜279.97
+- COZEWARE FRESH-APP-BOX｜[COZEWARE FreshFlow Pro 2-in-1 Window-Mounted Filtered Fresh Air System with Indoor Air Purification](<https://www.cozeware.com/products/cozeware-freshflow-pro-2-in-1-window-mounted-filtered-fresh-air-system-with-indoor-air-purification-p-10642.html>)｜299.96
+- COZEWARE FRESH-APP-PJ｜[COZEWARE FreshFlow Pro All-Air Kit, 2-in-1 Window-Mounted Filtered Fresh Air System with Indoor Air Purification](<https://www.cozeware.com/products/cozeware-freshflow-pro-all-air-kit-2-in-1-window-mounted-filtered-fresh-air-system-with-indoor-air-purification-p-10676.html>)｜349.97
+- COZEWARE FRESH-PJ-FB｜[COZEWARE FreshFlow Replacement Filter with H12 HEPA & Activated Carbon (Blue)](<https://www.cozeware.com/products/cozeware-freshflow-replacement-filter-with-h12-hepa-and-activated-carbon-blue-p-10668.html>)｜35.90
+- COZEWARE FRESH-PJ-FW｜[COZEWARE FreshFlow Replacement Filter with H12 HEPA & Pre-Filter Mesh (White)](<https://www.cozeware.com/products/cozeware-freshflow-replacement-filter-with-h12-hepa-and-pre-filter-mesh-white-p-10609.html>)｜32.90
+- COZEWARE FRESH-PJ-FY｜[COZEWARE FreshFlow Replacement Filter with Removable Pre-Filter Cotton & H12 Antibacterial Filter Paper (Yellow)](<https://www.cozeware.com/products/cozeware-freshflow-replacement-filter-with-removable-pre-filter-cotton-and-h12-antibacterial-filter-paper-yellow-p-10669.html>)｜39.90
 
 
-## COZEWARE 商品（27）
+## COZEWARE 商品（34）
 
 ### COZEWARE · 分体空调
 
@@ -576,3 +583,58 @@ Reply Within 24 Hours-Except Holidays
 - 售价：2,599.99 USD（标示原价 3,500）；Estimated Delivery in 3-5 Days
 - 规格：BTU Cooling=34,000 BTU；BTU Heating=34,000 BTU；Energy Efficiency Ratio (SEER2)=19；Energy Efficiency Ratio (HSPF2)=9；Voltage=230V；Supply Voltage Range=187-253V；Fitting Area=Up to 2000 sq.ft；Ambient Temperature Range=-4 to 125 °F；Certification=AHRI; ETL；Assembly Required=Yes；Max. Fuse Size (MOP)=35A；Min. Circuit Ampacity (MCA)=22A；Professional Installation Required=Yes；Refrigerant Included=R454B；Controller Type=RS485 and 24V Controller (Not Included)；Installation Guide Included=Yes；Intelligent Anti-freezing=Yes
 - 说明书：[COZEWARE_User_Manual_Indoor_Unit.pdf](<https://img.yitashop.com/doc_sku/sseyybitvg/COZEWARE_User_Manual_Indoor_Unit.pdf>)；[COZEWARE_User_Manual_Outdoor_Unit.pdf](<https://img.yitashop.com/doc_sku/zudaxnzegy/COZEWARE_User_Manual_Outdoor_Unit.pdf>)；[COZEWARE_AHRI_Certification.pdf](<https://img.yitashop.com/doc_sku/lbbybzflor/COZEWARE_AHRI_Certification.pdf>)；[COZEWARE_ETL_Certification.pdf](<https://img.yitashop.com/doc_sku/jtxssomexz/COZEWARE_ETL_Certification.pdf>)
+
+### COZEWARE · 分类 1180
+
+#### FRESH-APC-PJ｜COZEWARE FreshFlow Core All-Air Kit, Window-Mounted Filtered Fresh Air System
+
+- 链接：https://www.cozeware.com/products/cozeware-freshflow-core-all-air-kit-window-mounted-filtered-fresh-air-system-p-10675.html
+- 售价：329.99 USD（标示原价 450）；Estimated Delivery Between Jan 31-Feb 6
+- 规格：Kit Contents=1 Unit + 3 Filters (White/Blue/Yellow)；Rated Voltage & Frequency=120V 60Hz；Rated Power=30W；Fresh Airflow Rate=47.1 CFM (80 m³/h)；Fitting Area=Up to 345 sq ft；Fitration=H12 HEPA；Filtration Efficiency=99.5% of particles down to 0.3 μm；Assembly Required=Yes；Installation Type=Window-Mounted；Installation Guide Included=Yes；Noise Level=As low as 26 dB；Controller Type=APP Control；Warranty=1-Year Warranty；Ambient Temperature Range=14 to 122 °F；Timer=24 hours；Certification=FCC; TUV
+- 商品页质保：1-Year Warranty
+- 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/umsxikxhay/COZEWARE_User_Manual.pdf>)；[COZEWARE_FCC_Certification.pdf](<https://img.yitashop.com/doc_sku/qlznergmje/COZEWARE_FCC_Certification.pdf>)；[COZEWARE_TUV_Certification.pdf](<https://img.yitashop.com/doc_sku/ojhcvpbimd/COZEWARE_TUV_Certification.pdf>)；[COZEWARE_TUV_PD_Certification.pdf](<https://img.yitashop.com/doc_sku/lrjwtjnrjn/COZEWARE_TUV_PD_Certification.pdf>)
+
+#### FRESH-APC-BOX｜COZEWARE FreshFlow Core Window-Mounted Filtered Fresh Air System
+
+- 链接：https://www.cozeware.com/products/cozeware-freshflow-core-window-mounted-filtered-fresh-air-system-p-10643.html
+- 售价：279.97 USD（标示原价 350）；Estimated Delivery Between Jan 31-Feb 6
+- 规格：Rated Voltage & Frequency=120V 60Hz；Rated Power=30W；Fresh Airflow Rate=47.1 CFM (80 m³/h)；Fitting Area=Up to 345 sq ft；Fitration=H12 HEPA；Filtration Efficiency=99.5% of particles down to 0.3 μm；Assembly Required=Yes；Installation Type=Window-Mounted；Installation Guide Included=Yes；Noise Level=As low as 26 dB；Controller Type=APP Control；Warranty=1-Year Warranty；Ambient Temperature Range=14 to 122 °F；Timer=24 hours；Certification=FCC; TUV
+- 商品页质保：1-Year Warranty
+- 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/ypxuhucmtk/COZEWARE_User_Manual.pdf>)；[COZEWARE_FCC_Certification.pdf](<https://img.yitashop.com/doc_sku/nzubeevlxz/COZEWARE_FCC_Certification.pdf>)；[COZEWARE_TUV_Certification.pdf](<https://img.yitashop.com/doc_sku/xypemrufgc/COZEWARE_TUV_Certification.pdf>)；[COZEWARE_TUV_PD_Certification.pdf](<https://img.yitashop.com/doc_sku/dqeuucqudu/COZEWARE_TUV_PD_Certification.pdf>)
+
+#### FRESH-APP-BOX｜COZEWARE FreshFlow Pro 2-in-1 Window-Mounted Filtered Fresh Air System with Indoor Air Purification
+
+- 链接：https://www.cozeware.com/products/cozeware-freshflow-pro-2-in-1-window-mounted-filtered-fresh-air-system-with-indoor-air-purification-p-10642.html
+- 售价：299.96 USD（标示原价 400）；Estimated Delivery Between Jan 31-Feb 6
+- 规格：Rated Voltage & Frequency=120V 60Hz；Rated Power=30W；Fresh Airflow Rate=47.1 CFM (80 m³/h)；Fitting Area=Up to 345 sq ft；Fitration=H12 HEPA；Filtration Efficiency=99.5% of particles down to 0.3 μm；Assembly Required=Yes；Installation Type=Window-Mounted；Installation Guide Included=Yes；Noise Level=As low as 26 dB；Controller Type=Remote & APP Control；Warranty=1-Year Warranty；Ambient Temperature Range=14 to 122 °F；Timer=24 hours；Certification=FCC; TUV
+- 商品页质保：1-Year Warranty
+- 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/dwrfdxmggz/COZEWARE_User_Manual.pdf>)；[COZEWARE_FCC_Certification.pdf](<https://img.yitashop.com/doc_sku/ireklxamgx/COZEWARE_FCC_Certification.pdf>)；[COZEWARE_TUV_Certification.pdf](<https://img.yitashop.com/doc_sku/rhedxcbwjc/COZEWARE_TUV_Certification.pdf>)；[COZEWARE_TUV_PD_Certification.pdf](<https://img.yitashop.com/doc_sku/vziycjbhrd/COZEWARE_TUV_PD_Certification.pdf>)
+
+#### FRESH-APP-PJ｜COZEWARE FreshFlow Pro All-Air Kit, 2-in-1 Window-Mounted Filtered Fresh Air System with Indoor Air Purification
+
+- 链接：https://www.cozeware.com/products/cozeware-freshflow-pro-all-air-kit-2-in-1-window-mounted-filtered-fresh-air-system-with-indoor-air-purification-p-10676.html
+- 售价：349.97 USD（标示原价 495）；Estimated Delivery Between Jan 31-Feb 6
+- 规格：Kit Contents=1 Unit + 3 Filters (White/Blue/Yellow)；Rated Voltage & Frequency=120V 60Hz；Rated Power=30W；Fresh Airflow Rate=47.1 CFM (80 m³/h)；Fitting Area=Up to 345 sq ft；Fitration=H12 HEPA；Filtration Efficiency=99.5% of particles down to 0.3 μm；Assembly Required=Yes；Installation Type=Window-Mounted；Installation Guide Included=Yes；Noise Level=As low as 26 dB；Controller Type=Remote & APP Control；Warranty=1-Year Warranty；Ambient Temperature Range=14 to 122 °F；Timer=24 hours；Certification=FCC; TUV
+- 商品页质保：1-Year Warranty
+- 说明书：[COZEWARE_User_Manual.pdf](<https://img.yitashop.com/doc_sku/vcluimlxti/COZEWARE_User_Manual.pdf>)；[COZEWARE_FCC_Certification.pdf](<https://img.yitashop.com/doc_sku/qcnmyrefcp/COZEWARE_FCC_Certification.pdf>)；[COZEWARE_TUV_Certification.pdf](<https://img.yitashop.com/doc_sku/qurqbaxwdd/COZEWARE_TUV_Certification.pdf>)；[COZEWARE_TUV_PD_Certification.pdf](<https://img.yitashop.com/doc_sku/pulfshtzan/COZEWARE_TUV_PD_Certification.pdf>)
+
+#### FRESH-PJ-FB｜COZEWARE FreshFlow Replacement Filter with H12 HEPA & Activated Carbon (Blue)
+
+- 链接：https://www.cozeware.com/products/cozeware-freshflow-replacement-filter-with-h12-hepa-and-activated-carbon-blue-p-10668.html
+- 售价：35.90 USD（标示原价 50）；Estimated Delivery Between Jan 31-Feb 6
+- 规格：Filtration Efficiency=99.5% of particles down to 0.3 μm；Fitration=H12 HEPA；Number of Items=1；Net Weight=0.073 kg (0.16 lbs)；Gross Weight=0.106 kg (0.23 lbs)；Installation Guide Included=Yes；Color=Blue
+- 说明书：[COZEWARE_User_Manual_Core.pdf](<https://img.yitashop.com/doc_sku/jxwbaupkfn/COZEWARE_User_Manual_Core.pdf>)；[COZEWARE_User_Manual_Pro.pdf](<https://img.yitashop.com/doc_sku/kgmsacnwwt/COZEWARE_User_Manual_Pro.pdf>)
+
+#### FRESH-PJ-FW｜COZEWARE FreshFlow Replacement Filter with H12 HEPA & Pre-Filter Mesh (White)
+
+- 链接：https://www.cozeware.com/products/cozeware-freshflow-replacement-filter-with-h12-hepa-and-pre-filter-mesh-white-p-10609.html
+- 售价：32.90 USD（标示原价 45）；Estimated Delivery Between Jan 31-Feb 6
+- 规格：Filtration Efficiency=99.5% of particles down to 0.3 μm；Fitration=H12 HEPA；Number of Items=1；Net Weight=0.073 kg (0.16 lbs)；Gross Weight=0.106 kg (0.23 lbs)；Installation Guide Included=Yes；Color=White
+- 说明书：[COZEWARE_User_Manual_Core.pdf](<https://img.yitashop.com/doc_sku/ccvwiruonv/COZEWARE_User_Manual_Core.pdf>)；[COZEWARE_User_Manual_Pro.pdf](<https://img.yitashop.com/doc_sku/bjidgwwalb/COZEWARE_User_Manual_Pro.pdf>)
+
+#### FRESH-PJ-FY｜COZEWARE FreshFlow Replacement Filter with Removable Pre-Filter Cotton & H12 Antibacterial Filter Paper (Yellow)
+
+- 链接：https://www.cozeware.com/products/cozeware-freshflow-replacement-filter-with-removable-pre-filter-cotton-and-h12-antibacterial-filter-paper-yellow-p-10669.html
+- 售价：39.90 USD（标示原价 55）；Estimated Delivery Between Jan 31-Feb 6
+- 规格：Filtration Efficiency=99.5% of particles down to 0.3 μm；Fitration=H12 HEPA；Number of Items=1；Net Weight=0.073 kg (0.16 lbs)；Gross Weight=0.106 kg (0.23 lbs)；Installation Guide Included=Yes；Color=Yellow
+- 说明书：[COZEWARE_User_Manual_Core.pdf](<https://img.yitashop.com/doc_sku/ppsasnvmnx/COZEWARE_User_Manual_Core.pdf>)；[COZEWARE_User_Manual_Pro.pdf](<https://img.yitashop.com/doc_sku/hibjjlewgi/COZEWARE_User_Manual_Pro.pdf>)
