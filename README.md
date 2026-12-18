@@ -49,7 +49,7 @@ Hub 按部门任务线汇集项目进展、上下文与下载资产，通过 Git
 - `index.html`：首页介绍品牌、日常工作与首次阅读顺序，按社媒内容、品牌与产品、社区与邮件、会员与复购、活动系列、用户与市场研究进入各页。
 - `campaigns.html`：年末活动系列总览，包含两品牌各四轮草案、排期和预算；旧草稿网址重定向至对应的新入口。
 - `research.html`：统一的“AI问卷”，完整界面预览与“开始AI调研问卷”入口。`light-research.html` 保留为同内容兼容入口；独立应用源码位于 `apps/light-research`。
-- `user-voice.html`：全网讨论，加载 `data/fullweb/` 分块数据，可按品牌、来源、话题、内容类型和日期筛选，支持全文搜索，每条链接回原网址。处理状态读 `data/fullweb/actions.json`（本机 `~/AI/scripts/fullweb_mentions.py export-hub` 从处理账本导出，每日合并不会覆盖），每条显示点赞、回复链接、收入素材库或不处理原因，顶部为近 7 天小结。
+- `user-voice.html`：全网讨论，加载 `data/fullweb/` 分块数据，可按品牌、来源、话题、内容类型和日期筛选，支持全文搜索，每条链接回原网址。“我们怎么接的”读 `data/fullweb/actions.json`（本机 `~/AI/scripts/fullweb_mentions.py export-hub` 从处理账本导出，每日合并不会覆盖）：账本里的 zh（对方说了什么）、q 和 qz（一小句原话和中文意思）、pub（我们怎么接的）、hl（这周值得看的短句）都是人话，页面原样显示；顶部先讲这一周最值得看的几件事。
 - `first-outreach.html`：首批触达用户，展示筛选区间、分层与试发建议；人数链接进入 `first-outreach-users.html`，查看合并后 5,232 人的聚合统计。
 - 历史上本批打码名单曾获准发布。2026-11-17 改版按最新隐私要求撤下逐客户记录，当前站点展示聚合统计。
 - `discord-invite-plan.html`：邀请加入Discord活动方案，展示待审批的优惠、申领流程、额度与发送批次；未启动，不代表已经发券或发信。两页检查为 `node scripts/check-outreach-pages.js`，已接入源码及最终发布目录的校验。
