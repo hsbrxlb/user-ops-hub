@@ -3,8 +3,12 @@
   const PAGE = 40;
   const KIND = { post: '帖子', comment: '评论', message: '私信', video: '视频', article: '文章', official: '官方账号' };
   const REL = { direct: '直接提到品牌', context: '相关讨论', official: '官方账号' };
+  // 处理状态：data/fullweb/actions.json，由本机账本导出；12-11 起每条提及都有去处
+  const ST = { liked: '已点赞', replied: '已回复', reposted: '已转发', material: '已收入素材库', product_lead: '已记为产品反馈', support: '已转客服', skip: '不处理', pending: '等待决定', retry: '待重试' };
+  const TRACK_FROM = '2026-12-11';
+  const fmtAt = (at) => (at ? at.slice(5, 10).replace('-', '/') : '');
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const state = { q: '', type: new Set(['用户讨论']), brand: new Set(), source: new Set(), topic: new Set(), kind: new Set(), rel: new Set(), from: '', to: '', undated: true, sort: 'new', shown: PAGE };
+  const state = { q: '', type: new Set(['用户讨论']), brand: new Set(), source: new Set(), topic: new Set(), kind: new Set(), rel: new Set(), status: new Set(), from: '', to: '', undated: true, sort: 'new', shown: PAGE };
   let all = [];
 
   const dims = {
@@ -13,8 +17,21 @@
     source: { label: '来源', get: (i) => [i.f || i.s] },
     topic: { label: '话题', get: (i) => i.g },
     kind: { label: '内容类型', get: (i) => [KIND[i.k] || i.k] },
-    rel: { label: '与品牌的关系', get: (i) => [REL[i.r] || i.r] }
+    rel: { label: '与品牌的关系', get: (i) => [REL[i.r] || i.r] },
+    status: { label: '处理状态', get: statusLabels }
   };
+  function statusLabels(i) {
+    if (i._a) return [...new Set(i._a.acts.map((a) => ST[a.st] || a.st))];
+    return [i.d && i.d >= TRACK_FROM ? '未处理' : '记录开始前收录'];
+  }
+  function actHtml(a, withNote) {
+    if (!a) return '';
+    const chips = a.acts.map((x) => {
+      const label = `${esc(ST[x.st] || x.st)}<span class="fw-act-at">${esc(fmtAt(x.at))}</span>`;
+      return x.link ? `<a class="fw-act fw-act-${esc(x.st)}" href="${esc(x.link)}" target="_blank" rel="noopener noreferrer">${label}<span aria-hidden="true"> ↗</span><span class="sr-only">查看品牌回复</span></a>` : `<span class="fw-act fw-act-${esc(x.st)}">${label}</span>`;
+    }).join('');
+    return `<div class="fw-acts">${chips}${withNote && a.note ? `<span class="fw-act-note">${esc(a.note)}</span>` : ''}</div>`;
+  }
   const hay = (i) => `${i.t || ''} ${i.x || ''} ${i.c || ''} ${i.s} ${i.b} ${i.g.join(' ')}`.toLowerCase();
 
   function matches(i, skip) {
@@ -69,7 +86,7 @@
       const body = i.c || i.x || '';
       return `<article class="fw-item"><div class="fw-meta"><time${i.d ? ` datetime="${i.d}"` : ''}>${fmtDate(i.d)}</time><span>${esc(i.s)}</span><span class="fw-brand fw-brand-${i.b === 'Cozeware' ? 'cz' : 'oe'}">${esc(i.b)}</span></div>
       <div class="fw-body">${title ? `<h2>${i.u ? `<a href="${esc(i.u)}" target="_blank" rel="noopener noreferrer">${mark(title, state.q)}</a>` : mark(title, state.q)}</h2>` : ''}${body && body !== title ? `<p>${mark(body, state.q)}</p>` : ''}${i.x && i.c ? `<p class="fw-orig">${mark(i.x, state.q)}</p>` : ''}
-      <div class="fw-tags"><span class="fw-kind">${esc(i.y || '商家内容')}</span><span class="fw-kind">${esc(KIND[i.k] || i.k)}</span>${i.g.map((g) => `<span>${esc(g)}</span>`).join('')}</div></div>
+      <div class="fw-tags"><span class="fw-kind">${esc(i.y || '商家内容')}</span><span class="fw-kind">${esc(KIND[i.k] || i.k)}</span>${i.g.map((g) => `<span>${esc(g)}</span>`).join('')}</div>${actHtml(i._a, true)}</div>
       ${i.u ? `<a class="fw-open" href="${esc(i.u)}" target="_blank" rel="noopener noreferrer" aria-label="在${esc(i.s)}查看原帖：${esc((title || body).slice(0, 40))}">查看原帖 <span aria-hidden="true">↗</span></a>` : ''}</article>`;
     }).join('');
     const active = chips.length + (state.q ? 1 : 0);
@@ -85,14 +102,41 @@
     return active;
   }
 
+  // 近 7 天小结和处理记录：库里的条目加上处理过但未收进库的提及（如带折扣码的创作者帖）
+  function weekly(actions, today) {
+    const end = new Date(today + 'T00:00:00Z');
+    const from = new Date(end.getTime() - 6 * 864e5).toISOString().slice(0, 10);
+    const rows = [];
+    const seen = new Set();
+    for (const i of all) if (i.d && i.d >= from && i.d <= today) { rows.push({ d: i.d, s: i.s, b: i.b, u: i.u, text: (i._a && i._a.zh) || i.t || i.x || i.c || '', a: i._a }); seen.add(i.u); }
+    for (const a of actions) if (!a.lib && a.d && a.d >= from && a.d <= today && !seen.has(a.u)) rows.push({ d: a.d, s: a.s, b: a.b, u: a.u, text: a.zh || a.x || '', a });
+    rows.sort((x, y) => y.d.localeCompare(x.d));
+    const done = rows.filter((r) => r.a && r.a.acts.some((x) => x.st !== 'pending' && x.st !== 'retry')).length;
+    const wait = rows.filter((r) => r.a && r.a.acts.every((x) => x.st === 'pending')).length;
+    const acted = rows.filter((r) => r.a && r.a.acts.some((x) => ['liked', 'replied', 'reposted'].includes(x.st))).length;
+    return { from, rows, done, wait, acted, open: rows.length - done - wait };
+  }
+  function weeklyHtml(w, today) {
+    const md = (d) => d.slice(5).replace('-', '/');
+    const list = w.rows.map((r) => `<li class="fw-log-row"><time datetime="${r.d}">${md(r.d)}</time><span class="fw-log-src">${esc(r.s)}<span class="fw-brand fw-brand-${r.b === 'Cozeware' ? 'cz' : 'oe'}">${esc(r.b)}</span></span><a class="fw-log-text" href="${esc(r.u)}" target="_blank" rel="noopener noreferrer">${esc(r.text.slice(0, 90))}</a>${r.a ? actHtml(r.a, true) : '<div class="fw-acts"><span class="fw-act fw-act-open">未处理</span></div>'}</li>`).join('');
+    return `<section class="fw-week" aria-label="近 7 天处理情况">
+      <p class="fw-week-sum">近 7 天（${md(w.from)}–${md(today)}）新提及 <strong>${w.rows.length}</strong> 条：已处理 <strong>${w.done}</strong> 条，其中点赞、回复或转发 ${w.acted} 条；等待决定 <strong>${w.wait}</strong> 条；未处理 <strong>${w.open}</strong> 条。</p>
+      <details class="fw-log" open><summary>逐条处理记录</summary><ol class="fw-log-list">${list}</ol></details>
+    </section>`;
+  }
+
   async function init() {
     const main = document.querySelector('#content');
     const base = 'data/fullweb/';
     const meta = await (await fetch(base + 'index.json', { cache: 'no-store' })).json();
     const parts = await Promise.all(Array.from({ length: meta.chunks }, (_, n) => fetch(`${base}items-${n + 1}.json`, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('数据加载失败'); return r.json(); })));
     all = parts.flat();
-    for (const i of all) i._h = hay(i);
-    main.innerHTML = `<header class="page-heading"><h1>全网讨论</h1><p>OEDRO 与 Cozeware 在公开网页上被提到的帖子、评论、视频和文章，共 ${meta.total} 条，发布日期 ${meta.min_date} 至 ${meta.max_date}。每条都能点回原网址。默认只显示用户讨论，在“内容性质”里可以切换到用户视频、媒体评测和商家内容。</p></header>
+    const acted = await fetch(base + 'actions.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const actions = (acted && acted.items) || [];
+    const byUrl = new Map(actions.filter((a) => a.lib).map((a) => [a.u, a]));
+    for (const i of all) { i._h = hay(i); i._a = byUrl.get(i.u); }
+    const today = (acted && acted.updated ? acted.updated : meta.max_date).slice(0, 10);
+    main.innerHTML = `<header class="page-heading"><h1>全网讨论</h1><p>OEDRO 与 Cozeware 在公开网页上被提到的帖子、评论、视频和文章，共 ${meta.total} 条，发布日期 ${meta.min_date} 至 ${meta.max_date}。每条都能点回原网址。默认只显示用户讨论，在“内容性质”里可以切换到用户视频、媒体评测和商家内容。每条下面写着品牌怎么处理的。</p>${actions.length ? weeklyHtml(weekly(actions, today), today) : ''}</header>
     <div class="fw" id="fw">
       <div class="fw-bar">
         <label class="fw-search"><span class="sr-only">搜索全文</span><input type="search" id="fw-q" placeholder="搜索关键词，如 leak、fit、脚垫" autocomplete="off" enterkeyhint="search"></label>
