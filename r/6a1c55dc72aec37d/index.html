@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
-<title>用户运营 AI 账号的费用与产出</title>
+<title>一个人的海外用户运营，和每月 1400 元</title>
 <link rel="icon" href="data:,">
 <style>
 :root{
@@ -29,64 +29,45 @@ a:hover{text-decoration-thickness:2px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
 h1,h2,h3{color:var(--ink);margin:0;line-height:1.3;font-weight:650}
 p{margin:0}
-p,li,dd,td,.figs span{text-wrap:pretty}
+p,li,.est-why{text-wrap:pretty}
 
 main{max-width:740px;margin:0 auto;padding:0 20px 96px}
 
 /* 首屏 */
 .head{padding:76px 0 8px}
-h1{font-size:30px;letter-spacing:-.01em}
-h1 span,.nw{white-space:nowrap}
-.statement{margin:28px 0 0;border-top:2px solid var(--ink)}
-.statement div{display:grid;grid-template-columns:5.5em 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
-.statement dt{color:var(--muted);font-size:15px;padding-top:2px}
-.statement dd{margin:0;color:var(--ink)}
-.statement .cost dd{font-size:30px;font-weight:650;line-height:1.2;letter-spacing:-.01em}
-.statement .cost dd span{font-size:17px;font-weight:500;color:var(--text);margin-left:4px}
+h1{font-size:27px;letter-spacing:-.01em;line-height:1.4}
+h1 span{white-space:nowrap}
+.lead{margin-top:22px}
+.bill{margin-top:28px;padding:18px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line-strong)}
 
-section{padding-top:56px}
+section{padding-top:60px}
 h2{font-size:24px;padding-bottom:14px;border-bottom:1px solid var(--line-strong)}
+section > p{margin-top:18px}
+b{color:var(--ink);font-weight:650}
 
-/* 工作流 */
-.flow{padding:30px 0 6px;border-bottom:1px solid var(--line)}
-.flow:last-child{border-bottom:0}
+.story{padding:32px 0 8px;border-bottom:1px solid var(--line)}
+.story:last-child{border-bottom:0}
 h3{font-size:20px}
-.flow p{margin-top:10px}
-.figs{list-style:none;margin:18px 0 0;padding:0}
-.figs li{display:flex;align-items:baseline;gap:14px;padding:10px 0;border-top:1px solid var(--line)}
-.figs b{flex:none;min-width:3.4em;font-size:24px;font-weight:650;color:var(--ink);line-height:1.3}
-.figs span{font-size:16px;color:var(--text);line-height:1.5}
+.story p{margin-top:12px}
 .shot{display:block;margin:20px 0 0;cursor:zoom-in;border:1px solid var(--line-strong);border-radius:6px;overflow:hidden;background:var(--sheet)}
 .shot img{display:block;width:100%;height:auto}
-.links{display:flex;flex-wrap:wrap;gap:0 24px;margin:6px 0 16px}
-.links a{display:inline-block;font-size:16px;white-space:nowrap;padding:10px 0}
+.go{display:flex;flex-wrap:wrap;gap:0 24px}
+.go a{display:inline-block;padding:8px 0;white-space:nowrap}
 
-/* 工作量表 */
-table{width:100%;border-collapse:collapse;margin-top:18px}
-th,td{text-align:left;padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:15px;font-weight:500;color:var(--muted)}
-td+td,th+th{padding-left:16px}
-td.num{color:var(--ink);font-weight:600}
-
-/* 额度时间线 */
-.timeline{list-style:none;margin:22px 0 0;padding:0}
-.timeline li{display:grid;grid-template-columns:8.8em 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
-.timeline time{color:var(--ink);font-weight:600}
-.after{margin-top:18px}
-
-.points{margin:18px 0 0;padding:0;list-style:none;counter-reset:p}
-.points li{position:relative;padding:14px 0 14px 2.1em;border-bottom:1px solid var(--line);counter-increment:p}
-.points li::before{content:counter(p);position:absolute;left:0;top:14px;width:1.5em;color:var(--accent);font-weight:650}
-.points b{color:var(--ink);font-weight:600}
+.est{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--line-strong)}
+.est li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.est-name{color:var(--ink);font-weight:600}
+.est-days{color:var(--ink);font-weight:650;white-space:nowrap}
+.est-why{grid-column:1 / -1;font-size:16px;color:var(--muted);line-height:1.65}
+.note{font-size:16px;color:var(--muted);line-height:1.7}
 
 @media (min-width:760px){
   body{font-size:18px}
-  h1{font-size:40px}
+  h1{font-size:38px}
   .head{padding-top:72px}
   h2{font-size:27px}
-  .statement div{grid-template-columns:7em 1fr}
-  .statement .cost dd{font-size:36px}
-  .figs b{min-width:3.8em}
+  .est li{grid-template-columns:11em 7em 1fr;align-items:baseline}
+  .est-why{grid-column:auto}
 }
 </style>
 </head>
@@ -94,124 +75,85 @@ td.num{color:var(--ink);font-weight:600}
 <main>
 
 <header class="head">
-  <h1><span>用户运营</span> <span>AI 账号的</span><span>费用与产出</span></h1>
-  <dl class="statement">
-    <div><dt>申请</dt><dd><span class="nw">ChatGPT Pro 200 美元档，</span><span class="nw">1 个账号</span></dd></div>
-    <div class="cost"><dt>每月费用</dt><dd>1400<span>元</span></dd></div>
-    <div><dt>计费</dt><dd>固定月费，用量用完只能等恢复，不会额外扣费</dd></div>
-    <div><dt>挂账部门</dt><dd>用户运营部门</dd></div>
-    <div><dt>使用人</dt><dd>1 人专用</dd></div>
-    <div><dt>用途</dt><dd>OEDRO、Cozeware 两个海外品牌的社群接待、产品资料、用户原话收集和活动执行</dd></div>
-    <div><dt>统计日期</dt><dd>2026 年 12 月 18 日</dd></div>
-  </dl>
+  <h1><span>一个人的</span><span>海外用户运营，</span><wbr><span>和每月 1400 元</span></h1>
+  <p class="lead">海外用户运营这边，正式员工只有我一个，带着两位印尼同事，照看 OEDRO 和 Cozeware 两个品牌在海外的社群、内容和活动。从十一月中旬到现在，这页里的每一样东西，都是我带着 AI 一件件做出来的，点开就能看到原样。</p>
+  <div class="bill">
+    <p><b>一个 ChatGPT Pro 账号，200 美元档。</b>我一个人用，费用挂在用户运营部门。固定月费，用量用完就等下周恢复，账单上不会多出一分钱。</p>
+  </div>
 </header>
 
-<section id="flows">
-  <h2>日常工作流</h2>
+<section id="done">
+  <h2>这一个月做成的事</h2>
 
-  <article class="flow">
-    <h3>Discord 社群领码与接待</h3>
-    <p>新成员在 OEDRO 社群点按钮领取专属优惠码，一人一码，只有本人看得到。常见问题自动回答，订单问题转给客服。</p>
-    <ul class="figs">
-      <li><b>10000</b><span>个优惠码装进机器人</span></li>
-      <li><b>729</b><span>个码由成员在 12 月 3 日至 7 日自助领走</span></li>
-      <li><b>77</b><span>单在 12 月 10 日前用这些码下单</span></li>
-    </ul>
-    <div class="links"><a href="https://hsbrxlb.github.io/user-ops-hub/ai-dev-bruno.html">机器人对话演示</a></div>
+  <article class="story">
+    <h3>Discord 里自己领优惠码</h3>
+    <p>美国车主在官网看到「加入 Discord 立减 80 美元」，进了社群，点一下按钮，就能拿到一个只属于自己的优惠码，别人看不见，也领不了第二个。一万个码放进去以后，用不着有人守着一个个发。常见问题机器人自己会答，订单上的事转给客服。</p>
+    <p>12 月 3 日到 7 日这五天，大家自己领走了 <b>729</b> 个码；到 12 月 10 日，已经有 <b>77</b> 单是用这些码下的。</p>
+    <p class="go"><a href="https://hsbrxlb.github.io/user-ops-hub/ai-dev-bruno.html">看机器人怎么回话</a></p>
   </article>
 
-  <article class="flow">
-    <h3>产品知识库</h3>
-    <p>两个官网的在售商品、车型适配和售后政策整理成一个可查、可下载的库，每天早上 9 点自动和官网核对，有变化单独列出。做好以后自动运行，不再占用 AI 用量。</p>
-    <ul class="figs">
-      <li><b>1108</b><span>件在售商品，两个官网合计</span></li>
-    </ul>
-    <figure class="shot"><img src="img/products.webp" width="1720" height="1000" alt="OEDRO 产品知识库页面：在售商品 1074 件，可下载总稿，列出和上一版的差别"></figure>
-    <div class="links"><a href="https://hsbrxlb.github.io/user-ops-hub/products.html">打开产品知识库</a></div>
+  <article class="story">
+    <h3>两个官网的商品资料</h3>
+    <p>两个官网一共 <b>1108</b> 件在售商品。哪款车能装、保修几年、退货怎么算，以前要一页页点开官网去翻。现在整理成一份能搜、能下载的资料，每天早上 9 点自己和官网对一遍，哪件下架、哪件改了价，第二天一早就看得到。这件事做好以后靠程序自己跑，不再花 AI 的用量。</p>
+    <figure class="shot"><img src="img/products.webp" width="1720" height="1000" alt="OEDRO 产品资料页：在售商品 1074 件，可下载整份资料"></figure>
+    <p class="go"><a href="https://hsbrxlb.github.io/user-ops-hub/products.html">打开商品资料</a></p>
   </article>
 
-  <article class="flow">
-    <h3>全网用户原话</h3>
-    <p>每天自动收集公开网页上提到两个品牌的帖子、评论和视频，可按关键词搜索，每条都能点回原帖。</p>
-    <ul class="figs">
-      <li><b>1284</b><span>条提到两个品牌的公开内容</span></li>
-    </ul>
-    <figure class="shot"><img src="img/user-voice.webp" width="1720" height="880" alt="全网讨论页面：共 1284 条，可搜索和筛选"></figure>
-    <div class="links"><a href="https://hsbrxlb.github.io/user-ops-hub/user-voice.html">打开全网讨论</a></div>
+  <article class="story">
+    <h3>用户在网上怎么说我们</h3>
+    <p>美国用户在 YouTube、Reddit 这些地方聊到我们的车灯、脚垫和空调，有夸的，也有挑毛病的。这些话现在每天自动收进一个库里，已经攒了 <b>1284</b> 条，每一条都能点回原帖看前因后果。想知道大家觉得装起来难不难，搜一个词就出来。</p>
+    <figure class="shot"><img src="img/user-voice.webp" width="1720" height="880" alt="全网讨论页：可搜索的用户帖子，共 1284 条"></figure>
+    <p class="go"><a href="https://hsbrxlb.github.io/user-ops-hub/user-voice.html">打开用户讨论</a></p>
   </article>
 
-  <article class="flow">
-    <h3>抽奖活动</h3>
-    <p>两个品牌的抽奖从规则页、各平台帖子到开奖核对和复盘，按同一套流程执行，已完成两轮。第 1 轮算上广告投放和奖品，每个参与者的成本约 4.7 美元。</p>
-    <ul class="figs">
-      <li><b>93</b><span>人参加第 1 轮并符合条件</span></li>
-      <li><b>92</b><span>个第 1 轮带来的 Instagram 新关注</span></li>
-      <li><b>191</b><span>人参加第 2 轮并符合条件</span></li>
-    </ul>
-    <figure class="shot"><img src="img/giveaway-r1.webp" width="1720" height="680" alt="抽奖第 1 轮复盘页面：93 人合格参与，92 个新关注，每个参与者约 4.7 美元"></figure>
-    <div class="links"><a href="https://hsbrxlb.github.io/user-ops-hub/giveaway-r1.html">打开第 1 轮复盘</a></div>
+  <article class="story">
+    <h3>两轮抽奖</h3>
+    <p>两个品牌各办了两轮抽奖。写规则、发各平台的帖子、开奖前一个个核对谁符合条件、开完写复盘，每一轮都照同一套做法走。第 1 轮有 <b>93</b> 人符合条件，Instagram 多了 <b>92</b> 个关注，算上广告和奖品，每个参与的人大约花 4.7 美元；第 2 轮有 <b>191</b> 人符合条件。</p>
+    <figure class="shot"><img src="img/giveaway-r1.webp" width="1720" height="680" alt="抽奖第 1 轮复盘：93 人符合条件，92 个新关注，每人约 4.7 美元"></figure>
+    <p class="go"><a href="https://hsbrxlb.github.io/user-ops-hub/giveaway-r1.html">看第 1 轮复盘</a></p>
   </article>
 
-  <article class="flow">
-    <h3>工作资料站与可复用 Skills</h3>
-    <p>排期、产品资料、活动规则和复盘集中在一个网站，打开链接就能看。常用做法写成 Skills 文件，包括英文文案、出图审核、社群回复和问卷搭建，其他岗位下载即可使用。</p>
-    <ul class="figs">
-      <li><b>71</b><span>个资料页面</span></li>
-      <li><b>10</b><span>份可下载的 Skills</span></li>
-    </ul>
-    <figure class="shot"><img src="img/skills.webp" width="1720" height="1280" alt="可复用 Skills 页面：品牌漫画、创意方向、吉祥物设计等，每项可下载"></figure>
-    <div class="links"><a href="https://hsbrxlb.github.io/user-ops-hub/">打开资料站</a><a href="https://hsbrxlb.github.io/user-ops-hub/skills.html">打开可复用 Skills</a></div>
+  <article class="story">
+    <h3>一个放齐资料的网站，和写下来的做法</h3>
+    <p>发帖排期、产品资料、活动规则和复盘，都放在同一个网站上，一共 <b>71</b> 页，同事和领导打开链接就能看。做事的方法也写成了 <b>10</b> 份说明：怎么写英文文案、怎么审图片、怎么回社群消息、怎么搭问卷，换一个人拿去就能照着做。</p>
+    <figure class="shot"><img src="img/skills.webp" width="1720" height="1280" alt="可复用 Skills 页：每份做法都能下载"></figure>
+    <p class="go"><a href="https://hsbrxlb.github.io/user-ops-hub/">打开这个网站</a><a href="https://hsbrxlb.github.io/user-ops-hub/skills.html">看这 10 份做法</a></p>
   </article>
 </section>
 
-<section id="workload">
-  <h2>工作量</h2>
-  <table>
-    <thead><tr><th>工作</th><th>实际数量</th></tr></thead>
-    <tbody>
-      <tr><td>社群优惠码发放</td><td class="num">729 个，12 月 3 日至 7 日</td></tr>
-      <tr><td>官网商品核对</td><td class="num">1108 件，每天一次</td></tr>
-      <tr><td>用户原话收集</td><td class="num">累计 1284 条</td></tr>
-      <tr><td>抽奖参与者资格核对</td><td class="num">两轮 284 人</td></tr>
-      <tr><td>资料页面</td><td class="num">71 个</td></tr>
-    </tbody>
-  </table>
+<section id="estimate">
+  <h2>如果不用 AI</h2>
+  <p>同样这些东西，找一个熟练的人或者外包来做，保守算要 <b>50 个工作日</b>左右，差不多是一个人两个多月的活。按每个工作日 500 元算，是 <b>2.5 万元</b>；这一个月的账号费用 1400 元，不到它的十分之一。</p>
+  <ul class="est">
+    <li><span class="est-name">Discord 领码机器人</span><span class="est-days">5 到 10 天</span><span class="est-why">外包平台上最普通的 Discord 机器人工期是 3 到 5 天，这个还要一人一码、只给本人看、自动答问题，往上加。</span></li>
+    <li><span class="est-name">商品资料</span><span class="est-days">10 到 20 天</span><span class="est-why">1108 件商品，每件点开官网读一遍、记下来约 5 分钟，光整理就是 11 天左右，还没算每天再核对。</span></li>
+    <li><span class="est-name">用户讨论库</span><span class="est-days">8 到 15 天</span><span class="est-why">1284 条，每条找到、读完、记下来约 3 分钟，合 8 天，再加上做成能搜的网页。</span></li>
+    <li><span class="est-name">两轮抽奖</span><span class="est-days">4 到 8 天</span><span class="est-why">284 人逐个核对资格约 2 天，加上两个品牌的规则页、帖子和复盘。</span></li>
+    <li><span class="est-name">资料网站</span><span class="est-days">18 到 36 天</span><span class="est-why">71 页，每页从整理内容到做成网页按 2 到 4 小时算。</span></li>
+    <li><span class="est-name">10 份做法</span><span class="est-days">5 到 10 天</span><span class="est-why">每份半天到一天。</span></li>
+  </ul>
+  <p class="note">这些天数是估出来的，不是记下来的工时：按外包平台上同类活的工期、东西的条数和页数推算，每一项取小的那头相加。每个工作日 500 元，取自国家统计局公布的 2025 年城镇私营单位信息技术行业平均年工资 128166 元，按一年 250 个工作日折算，没算社保。</p>
 </section>
 
-<section id="usage">
-  <h2>每周用量</h2>
-  <ol class="timeline">
-    <li><time datetime="2026-12-14">12 月 14 日</time><span>自费试用 ChatGPT Pro 100 美元档</span></li>
-    <li><time datetime="2026-12-17T12:56+08:00">12 月 17 日 12:56</time><span>这一周的可用量用完</span></li>
-    <li><time datetime="2026-12-23T16:02+08:00">12 月 23 日 16:02</time><span>可用量才恢复</span></li>
-  </ol>
-  <p class="after">100 美元档不到 3 天就用完一周的量，之后要等 6 天，所以申请 200 美元档。用量主要花在搭建上面这些工具和页面、处理数据、操作社媒和社群后台。公司原来配的 Plus 账号用量更小，日常工作主要在自费账号上做，Plus 账号已停用。</p>
+<section id="tier">
+  <h2>为什么是 200 美元这一档</h2>
+  <p>12 月 14 日，我自己掏钱开了 100 美元那一档试用。到 12 月 17 日中午，一周的用量就用完了，要等到 12 月 23 日下午才能接着用，中间整整六天用不了。所以这次申请 200 美元档。</p>
+  <p>公司原来配的 Plus 账号用量更小，我平时主要用自己的账号，Plus 账号已经停了。</p>
 </section>
 
-<section id="single">
-  <h2>单独一个账号的原因</h2>
-  <ol class="points">
-    <li><b>用量按账号计算。</b>几个人共用一个账号，一周的量会在周中用完，所有人同时停下。</li>
-    <li><b>对话记录共用。</b>同一个账号的全部对话，所有登录的人都能看到。一人一号，记录和用量都能对到具体的人，出了问题查得到。</li>
-  </ol>
+<section id="own">
+  <h2>为什么要一人一个号</h2>
+  <p>用量是按账号算的。几个人合用一个号，一周的量可能周二就用光，大家一起停下。合用的号里，每个人的对话彼此都看得见；一人一个号，谁用了多少、做了什么，都对得上人。</p>
 </section>
 
 <section id="data">
-  <h2>数据范围</h2>
-  <ol class="points">
-    <li><b>客户数据。</b>网站上只放人数统计，没有单个客户的姓名、邮箱和订单。</li>
-    <li><b>公司代码库。</b>不接触。上面的工具和页面都是单独搭的。</li>
-  </ol>
+  <h2>客户资料和公司代码</h2>
+  <p>网站上放的只是人数这样的统计，单个客户的名字、邮箱和订单都在网站之外。这些工具和网页都在公司代码库之外单独搭建。</p>
 </section>
 
 <section id="control">
-  <h2>管控办法</h2>
-  <ol class="points">
-    <li>只申请这一个账号，费用挂用户运营部门。</li>
-    <li>每月初交上月的产出清单和用量截图。</li>
-    <li>先试用 30 天，到期按产出和用量决定是否续费。</li>
-    <li>用量连续两周偏低，账号收回。</li>
-  </ol>
+  <h2>怎么管这笔钱</h2>
+  <p>每个月初，我把上个月做了什么、用了多少，连同用量截图一起交上来。先试 30 天，到期看做出来的东西再决定续不续；要是连着两周用得很少，账号就收回。费用挂用户运营部门，只申请这一个号。</p>
 </section>
 
 </main>
