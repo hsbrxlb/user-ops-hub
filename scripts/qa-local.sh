@@ -16,13 +16,8 @@ if [[ -n $judge ]]; then copy+=(--judge "$judge"); fi
 scratch=$(mktemp -d "${TMPDIR:-/tmp}/hub-qa.XXXXXXXX")
 work=$(mktemp -d "${TMPDIR:-/tmp}/hub-qa-work.XXXXXXXX")
 cleanup() {
-  for d in "$scratch" "$work"; do
-    if [[ $(uname) == Darwin && -d "$HOME/.Trash" ]]; then
-      mv "$d" "$HOME/.Trash/"
-    else
-      rm -rf "$d"
-    fi
-  done
+  # Scratch dirs live under $TMPDIR (/var/folders or /tmp): delete them outright, never park ~1 GB copies in the Trash.
+  for d in "$scratch" "$work"; do rm -rf "$d"; done
 }
 trap cleanup EXIT
 root=$PWD
