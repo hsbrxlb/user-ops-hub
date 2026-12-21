@@ -99,13 +99,11 @@ h2{font-size:30px;letter-spacing:-.01em}
 .go{display:flex;flex-wrap:wrap;gap:0 26px}
 .go a{display:inline-block;padding:9px 0;font-weight:600}
 
-/* 领码点阵 */
-.dots{display:grid;grid-template-columns:27fr 11fr;gap:8%;align-items:end;padding:22px 20px 18px;border-radius:8px;border:1px solid var(--line-strong);background:var(--surface)}
-.dots svg{display:block;width:100%;height:auto;overflow:visible}
-.dots figcaption{margin-top:10px;font-size:14px;line-height:1.5;color:var(--muted)}
-.dots .claim{color:var(--blue)}
-.dots .order{color:var(--yellow)}
-.dots .sweep{clip-path:inset(0)}
+/* 自助领码流程 */
+.claim-flow ol{padding-left:1.65em;list-style:decimal;border-block:1px solid var(--line-strong);color:var(--ink)}
+.claim-flow li{padding:12px 0 12px 4px;font-weight:600}
+.claim-flow li + li{border-top:1px solid var(--line)}
+.claim-flow li::marker{color:var(--blue);font-family:var(--num)}
 
 /* 替代工时 */
 .total{margin-top:22px;color:var(--ink);font-size:23px;font-weight:700;line-height:1.5}
@@ -129,20 +127,6 @@ h2{font-size:30px;letter-spacing:-.01em}
 .axis{display:none}
 html:not(.js) .est-ctl{display:none}
 .basis{margin-top:20px;max-width:44em;font-size:15px;line-height:1.75;color:var(--muted)}
-
-/* 配置依据 */
-.claim-big{margin-top:20px;color:var(--ink);font-size:27px;font-weight:800;line-height:1.35}
-.claim-big .n{font-size:1.9em;line-height:1;color:var(--blue);margin:0 .06em;vertical-align:-.03em}
-.quota{margin-top:24px;max-width:860px}
-.quota-bar{display:grid;grid-template-columns:repeat(9,1fr);gap:3px}
-.quota-bar i{height:46px;border-radius:3px;background:var(--blue);transform-origin:0 50%}
-.quota-bar i.off{background:repeating-linear-gradient(135deg,var(--line-strong) 0 1.5px,transparent 1.5px 7px);box-shadow:inset 0 0 0 1px var(--line-strong)}
-.quota-key{display:grid;grid-template-columns:1fr 2fr;gap:3px;margin-top:10px;font-size:16px;line-height:1.5;color:var(--ink);font-weight:600}
-.quota-scale{position:relative;height:28px;margin-top:2px;font-size:15px;color:var(--muted);line-height:1.5}
-.quota-scale span{position:absolute;top:0;white-space:nowrap}
-.quota-scale span:nth-child(2){left:33.33%}
-.quota-scale span:nth-child(3){right:0}
-.verdict{margin-top:20px;color:var(--ink);font-weight:700;font-size:19px}
 
 /* 账号与数据 */
 .rows{margin-top:24px;border-top:2px solid var(--ink)}
@@ -171,14 +155,10 @@ html:not(.js) .est-ctl{display:none}
 .js.motion .out{transition-delay:1.35s}
 .js.motion.hero-in .plate-bg{transform:none}
 .js.motion.hero-in .plate h1 .l,.js.motion.hero-in .out{opacity:1;transform:none}
-.js.motion .dots .sweep{clip-path:inset(0 0 100% 0)}
-.js.motion .is-seen .sweep{clip-path:inset(0);transition:clip-path 1.6s steps(27,end) .15s}
-.js.motion .is-seen .sweep.order-sweep{transition:clip-path .7s steps(7,end) 1.75s}
-.js.motion .est-bar i:first-child,.js.motion .quota-bar i{transform:scaleX(0)}
+.js.motion .est-bar i:first-child{transform:scaleX(0)}
 .js.motion .est-bar i + i{opacity:0}
 .js.motion .is-seen .est-bar i:first-child{transform:none;transition:transform .9s var(--ease) calc(var(--k) * 90ms)}
 .js.motion .is-seen .est-bar i + i{opacity:1;transition:opacity .5s var(--ease) calc(var(--k) * 90ms + .7s)}
-.js.motion .is-seen .quota-bar i{transform:none;transition:transform .32s var(--ease) calc(var(--k) * 110ms)}
 
 @media (min-width:700px){
   :root{--pad:36px}
@@ -208,8 +188,6 @@ html:not(.js) .est-ctl{display:none}
   .axis div{grid-column:2;position:relative;height:22px}
   .axis span{position:absolute;top:0;transform:translateX(-50%)}
   .axis span:first-child{transform:none}
-  .claim-big{font-size:34px}
-  .quota-bar i{height:60px}
   .rows{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
   .rows div{grid-template-columns:6.6em 1fr}
   .close{margin-top:120px;padding:56px 44px 0}
@@ -227,8 +205,7 @@ html:not(.js) .est-ctl{display:none}
   .js .stage .fig{position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;opacity:0;transform:scale(.975);pointer-events:none;transition:opacity .5s var(--ease),transform .7s var(--ease)}
   .js .stage .fig.is-on{opacity:1;transform:none;pointer-events:auto}
   .js .stage .fig img{max-height:500px;width:auto;max-width:100%;box-shadow:0 22px 44px -32px rgba(26,30,42,.42)}
-  .js .stage .dots{display:grid;align-items:end;height:auto;inset:auto 0;top:50%;transform:translateY(-50%) scale(.975);padding:34px 36px 26px}
-  .js .stage .dots.is-on{transform:translateY(-50%)}
+  .js .stage .claim-flow{display:block;inset:20px 0 auto}
 }
 @media (min-width:1100px){
   .cover{padding-top:26px}
@@ -272,18 +249,15 @@ html:not(.js) .est-ctl{display:none}
 
       <article class="work" data-once>
         <h3>Discord 自助领码</h3>
-        <p>官网「加入 Discord 立减 80 美元」入口的优惠码由机器人自动发放。成员点击按钮即领取专属优惠码，一人一码，仅本人可见。10000 个优惠码一次导入，免去人工逐个发放；常见问题由机器人答复，订单问题转交客服。</p>
-        <p class="fact"><span class="fl">12 月 3 日至 7 日自助领取 <span class="n" data-odo>729</span> 个</span><span class="fl">截至 12 月 10 日用码下单 <span class="n" data-odo>77</span> 单</span></p>
-        <figure class="fig dots" data-once>
-          <div>
-            <svg class="claim" viewBox="0 0 27 27" role="img" aria-label="729 个方格，每格代表 1 个已领取的优惠码"><defs><pattern id="pc" width="1" height="1" patternUnits="userSpaceOnUse"><rect x=".15" y=".15" width=".7" height=".7" rx=".14" fill="currentColor"/></pattern></defs><rect class="sweep" width="27" height="27" fill="url(#pc)"/></svg>
-            <figcaption>每格 1 个码</figcaption>
-          </div>
-          <div>
-            <svg class="order" viewBox="0 0 11 7" role="img" aria-label="77 个方格，每格代表 1 笔用码订单"><defs><pattern id="po" width="1" height="1" patternUnits="userSpaceOnUse"><rect x=".15" y=".15" width=".7" height=".7" rx=".14" fill="currentColor"/></pattern></defs><rect class="sweep order-sweep" width="11" height="7" fill="url(#po)"/></svg>
-            <figcaption>每格 1 单</figcaption>
-          </div>
-        </figure>
+        <p>OEDRO 顾客点按钮就能拿到优惠码，每人一码，仅本人可见。机器人自动发码、回答常见问题，省去团队逐条发码的工作，订单问题由客服处理。</p>
+        <p>截至 12 月 7 日，已自动发码 729 个。</p>
+        <div class="fig claim-flow">
+          <ol aria-label="自助领码流程">
+            <li>打开 Discord 的 #ticket 频道</li>
+            <li>点击 Get my code</li>
+            <li>收到专属优惠码</li>
+          </ol>
+        </div>
         <p class="go"><a href="https://hsbrxlb.github.io/user-ops-hub/ai-dev-bruno.html">机器人对话演示</a></p>
       </article>
 
@@ -345,14 +319,8 @@ html:not(.js) .est-ctl{display:none}
   <p class="basis">日薪 500 元取自国家统计局公布的 2025 年城镇私营单位信息传输、软件和信息技术服务业平均年工资 128166 元，按全年 250 个工作日折算，未计社保。</p>
 </section>
 
-<section id="tier">
-  <h2>配置依据</h2>
-  <p class="claim-big" data-once>一周额度，<span class="n" data-odo>3</span> 天用完</p>
-  <p class="verdict">现有额度不够支撑日常用量，一周的额度几天就用完，需要 <span class="nw">ChatGPT Pro（200 美元/月）。</span></p>
-</section>
-
 <section id="scope">
-  <h2>账号与数据</h2>
+  <h2 id="toc-账号与数据-4">账号与数据</h2>
   <dl class="rows">
     <div><dt>费用归属</dt><dd>用户运营部门</dd></div>
     <div><dt>原 Plus 账号</dt><dd>公司原配账号，已停用</dd></div>
@@ -361,7 +329,7 @@ html:not(.js) .est-ctl{display:none}
 </section>
 
 <section class="close" id="roi">
-  <h2>后续 ROI 管理</h2>
+  <h2 id="toc-后续-roi-管理-5">后续 ROI 管理</h2>
   <ol class="rules">
     <li><b>月度对账</b><span>每月初提交上月产出清单与用量截图，投入与产出逐月对账。</span></li>
     <li><b>用量回收</b><span>连续两周用量偏低，账号收回。</span></li>
