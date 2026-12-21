@@ -1,9 +1,9 @@
 # OEDRO 产品与官方资料汇总
 
-更新于 2026-12-20。来源：https://www.oedro.com/。
+更新于 2026-12-21。来源：https://www.oedro.com/。
 每天北京时间 09:00 自动核对官网，有变化才更新；每周一整站重抓。
 价格、库存、活动是抓取当天的官网快照，引用前打开链接核一眼。官网各页写法不一致的地方照原样保留。
-商品数：YITAMOTOR 641、OEDRO 416、OEDRO PRO 6。
+商品数：YITAMOTOR 640、OEDRO 415、OEDRO PRO 6。
 YITAMOTOR 是官网上的并列品牌，单独成章，参数和适配不能套到 OEDRO 商品上。
 
 ## 售后政策（官网原文）
@@ -12,7 +12,7 @@ YITAMOTOR 是官网上的并列品牌，单独成章，参数和适配不能套�
 
 #### 30 Days Worry-Free Returns
 
-https://www.oedro.com/article/30-days-worry-free-returns.html?aid=79（2026-12-20 抓取）
+https://www.oedro.com/article/30-days-worry-free-returns.html?aid=79（2026-12-21 抓取）
 
 We want you to be completely satisfied with your purchase. If you're not, you can return eligible items within 30 days of receiving them.
 Eligibility: Items must be in new, unused, and resealable condition.
@@ -22,7 +22,7 @@ Exclusions: Clearance items, final sale products, and used items are not eligibl
 
 #### Return Policy
 
-https://www.oedro.com/article/return-policy.html?aid=90（2026-12-20 抓取）
+https://www.oedro.com/article/return-policy.html?aid=90（2026-12-21 抓取）
 
 At OEDRO, we are committed to your satisfaction. All products undergo quality inspection prior to shipment to ensure they meet our standards. Please review the following return and refund policy carefully.
 For returns caused by customer reasons, including but not limited to ordering the wrong product, changing your mind, or no longer needing the item, the customer will be responsible for the return shipping cost and related handling fees. A minimum charge fee of 20% of the product value may be deducted from the refund to cover return transportation, package processing, inspection, and restocking expenses after the returned package is received and processed.
@@ -97,7 +97,7 @@ If the return is due to OEDRO's error (defective, damaged, or incorrect item), O
 
 #### Shipping & Return
 
-https://www.oedro.com/article/shipping-return.html?aid=84（2026-12-20 抓取）
+https://www.oedro.com/article/shipping-return.html?aid=84（2026-12-21 抓取）
 
 Free Shipping Across the U.S.
 OEDRO offers free shipping to all U.S. states, excluding Hawaii (HI), Puerto Rico (PR), Alaska (AK), APO/FPO/AE/AFF, Guam (GU), Virgin Islands (VI), Federated States of Micronesia (FM), and Northern Mariana Islands (MP).
@@ -141,7 +141,7 @@ The restocking fee helps cover the costs of inspecting and restocking returned i
 
 #### Free Shipping
 
-https://www.oedro.com/article/free-shipping.html?aid=78（2026-12-20 抓取）
+https://www.oedro.com/article/free-shipping.html?aid=78（2026-12-21 抓取）
 
 Shipping & Delivery:
 Items ship immediately upon availability, with free shipping for all customers.
@@ -152,7 +152,7 @@ Cannot deliver to PO boxes or parcel lockers.
 
 #### Shipping & Delivery Policy
 
-https://www.oedro.com/article/shipping-delivery-policy.html?aid=91（2026-12-20 抓取）
+https://www.oedro.com/article/shipping-delivery-policy.html?aid=91（2026-12-21 抓取）
 
 As a fast developed e-commerce corporation, and to give customers a better online shopping experience, OEDRO has established 6 warehouses in the USA，and provides Free Shipping service in the whole united states except for states of HI; PR; AK; APO; GU; APO/FPO/AE; VI; FM; MP.
 6 Warehouses Shipping Address listed as follow:
@@ -190,7 +190,7 @@ If you have any questions, please feel free contact us to get the latest info: s
 
 #### 1-Year Warranty
 
-https://www.oedro.com/article/1-year-warranty.html?aid=81（2026-12-20 抓取）
+https://www.oedro.com/article/1-year-warranty.html?aid=81（2026-12-21 抓取）
 
 OEDRO products are covered by a 1-Year Warranty against manufacturing defects. This warranty excludes damage caused by improper use, negligence, accidents, or unauthorized modifications. For claims, please contact customer support with proof of purchase. Excludes normal wear and tear.
 
@@ -198,19 +198,19 @@ OEDRO products are covered by a 1-Year Warranty against manufacturing defects. T
 
 #### Best Price Guaranteed
 
-https://www.oedro.com/article/best-price-guaranteed.html?aid=85（2026-12-20 抓取）
+https://www.oedro.com/article/best-price-guaranteed.html?aid=85（2026-12-21 抓取）
 
 OEDRO will refund the price difference if you find an identical item at a lower price within 14 days. Exclusions apply to bundle offers, clearance items, and sale/promotional prices.
 
 #### Guaranteed Fitment
 
-https://www.oedro.com/article/guaranteed-fitment.html?aid=80（2026-12-20 抓取）
+https://www.oedro.com/article/guaranteed-fitment.html?aid=80（2026-12-21 抓取）
 
 We ensure that every part fits your vehicle perfectly. If it doesn’t, we’ll offer a refund and free return, except in cases of customer fitment errors.
 
 #### TERMS & CONDITIONS
 
-https://www.oedro.com/article/terms-conditions.html?aid=86（2026-12-20 抓取）
+https://www.oedro.com/article/terms-conditions.html?aid=86（2026-12-21 抓取）
 
 OVERVIEW
 This website/application is operated by www.oedro.com team. Throughout the website/application, the terms “we”, “us” and “our” refer to www.oedro.com team. www.oedro.com offers this website/application, including all information, tools and services available from this site to you, the user, conditioned upon your acceptance of all terms, conditions, policies and notices stated here. By visiting our site and/ or purchasing something from us, you engage in our “Service” and agree to be bound by the following terms and conditions (“TERMS AND CONDITIONS”, “Terms”), including those additional terms, conditions and policies referenced herein and/or available by hyperlink. These TERMS AND CONDITIONS apply to all users of the site, including without limitation users who are browsers, vendors, customers, merchants, and/ or contributors of content. Please read these TERMS AND CONDITIONS carefully before accessing or using our website/application. By accessing or using any part of the site, you agree to be bound by these TERMS AND CONDITIONS. If you do not agree to all the terms and conditions of this agreement, then you may not access the website/application or use any services. If these TERMS AND CONDITIONS are considered an offer, acceptance is expressly limited to these TERMS AND CONDITIONS. Any new features or tools which are added to the current store shall also be subject to the TERMS AND CONDITIONS. You can review the most current version of the TERMS AND CONDITIONS at any time on this page. We reserve the right to update, change or replace any part of these TERMS AND CONDITIONS by posting updates and/or changes to our website/application. It is your responsibility to check this page periodically for changes. Your continued use of or access to the website/application following the posting of any changes constitutes acceptance of those changes.
@@ -258,7 +258,7 @@ Company number:70238942
 
 #### Contact Us / Help Center
 
-https://www.oedro.com/help（2026-12-20 抓取）
+https://www.oedro.com/help（2026-12-21 抓取）
 
 Call Us
 +18886419128 (TEL. Free)
@@ -289,10 +289,10 @@ Saturday 8:00 AM-12:00 PM PST
 ### 质保期限
 
 - OEDRO products are covered by a 1-Year Warranty against manufacturing defects.（[1-Year Warranty](<https://www.oedro.com/article/1-year-warranty.html?aid=81>)）
-- OEDRO 商品页写 “1 Year”（280 个商品页）（[例：OEATRB-4001](<https://www.oedro.com/products/oedro-68-inch-two-stairs-running-boards-compatible-with-2019-2026-ram-1500-crew-cab-two-raised-drop-step-side-steps-bolt-on-heavy-duty-carbon-steel-black-nerf-bars-p-10152.html>)）
+- OEDRO 商品页写 “1 Year”（279 个商品页）（[例：OEATRB-4001](<https://www.oedro.com/products/oedro-68-inch-two-stairs-running-boards-compatible-with-2019-2026-ram-1500-crew-cab-two-raised-drop-step-side-steps-bolt-on-heavy-duty-carbon-steel-black-nerf-bars-p-10152.html>)）
 - OEDRO 商品页写 “2 Years”（120 个商品页）（[例：OEAUFM-2001](<https://www.oedro.com/products/oedro-floor-mats-fit-2023-2027-honda-hr-v-and-2025-2026-acura-adx-full-set-with-cargo-liner-and-seat-back-mats-custom-fit-tpe-all-weather-floor-liners-waterproof-car-mats-front-and-rear-interior-protection-p-10283.html>)）
 - OEDRO PRO 商品页写 “3 Years”（6 个商品页）（[例：PROATRB-0130](<https://www.oedro.com/products/oedro-pro-2-in-1-recovery-running-boards-compatible-with-2007-2018-chevy-silverado-1500-double-cab-heavy-duty-steel-side-steps-with-removable-nylon-traction-boards-off-road-nerf-bars-no-drill-installation-p-10257.html>)）
-- YITAMOTOR 商品页写 “1 Year”（392 个商品页）（[例：OE-YTLLHL-0136](<https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html>)）
+- YITAMOTOR 商品页写 “1 Year”（391 个商品页）（[例：OE-YTLLHL-0136](<https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html>)）
 - YITAMOTOR 商品页写 “2 Years”（133 个商品页）（[例：OE-AUIDFM-1002](<https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html>)）
 
 ### 退货期限
@@ -371,19 +371,17 @@ Saturday 8:00 AM-12:00 PM PST
 - Mon - Fri: 8:00 AM-4:30 PM PST（[Contact Us / Help Center](<https://www.oedro.com/help>)）
 - Saturday 8:00 AM-12:00 PM PST（[Contact Us / Help Center](<https://www.oedro.com/help>)）
 
-## 和上一版（2026-12-19）比
+## 和上一版（2026-12-20）比
 
-新增 0，下架 4，换链接 0，改价 0，适配或质保改动 0，供货状态改动 0，其他资料改动 0，政策改动 0。
+新增 0，下架 2，换链接 0，改价 0，适配或质保改动 0，供货状态改动 0，其他资料改动 0，政策改动 0。
 
 ### 下架
 
-- OEDRO OETISC-5001｜[OEDRO Under Seat Storage Fit for 2015-2026 Ford F-150 F150 SuperCrew/Crew Cab,2017-2026 F-250/F-350/F-450/F-550 Super Duty,Upgraded Rear 3-in-1 Truck Organizer Underseat Storage Box](<https://www.oedro.com/products/oedro-2015-2021-ford-f150-supercrew-cab-crew-cab-3-in-1-design-under-seat-storage-box-p-5615.html>)｜商品页已跳到分类页
-- OEDRO OEEPRB-2006｜[OEDRO Drop Down Running Boards Compatible with 2022-2026 Toyota Tundra CrewMax Cab 4 Full Size Doors, Black Powder Coated Nerf Bar, 4 Inch Step Bars Side Steps](<https://www.oedro.com/products/oedro-drop-down-running-boards-compatible-with-2022-2025-tundra-crewmax-cab-4-full-size-doors-black-powder-coated-nerf-bar-4-inch-step-bars-side-steps-p-7888.html>)｜商品页已跳到分类页
-- OEDRO OEATRB-4018｜[OEDRO Three Raised Running Boards Compatible with 2018-2027 Jeep Wrangler JL 4 Door. Bed Access Side Steps, Bolt-on Heavy-Duty Carbon Steel Nerf Bar Side Rails Rock Sliders w/ 3 Convex Platform Design](<https://www.oedro.com/products/oedro-three-raised-running-boards-compatible-with-2018-2026-jeep-wrangler-jl-4-door-bed-access-side-steps-bolt-on-heavy-duty-carbon-steel-nerf-bar-side-rails-rock-sliders-w-3-convex-platform-design-p-10234.html>)｜商品页已跳到分类页
-- YITAMOTOR OE-YTEPTC-3028｜[YITAMOTOR Soft Quad Fold Truck Bed Tonneau Cover Fits for Chevy Silverado/GMC Sierra 1500 2007-2026, Fits for Chevy Silverado/GMC Sierra 2500 3500 HD 2007-2019 with 6.6 ft Bed](<https://www.oedro.com/products/yitamotor-soft-quad-fold-truck-bed-tonneau-cover-fits-for-chevy-silveradogmc-sierra-1500-2007-2025-fits-for-chevy-silveradogmc-sierra-2500-3500-hd-2007-2019-with-66-ft-bed-p-7479.html>)｜商品页已跳到分类页
+- YITAMOTOR OE-YTEPRB-2011｜[YITAMOTOR® Drop Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD Crew Cab Carbon Steel Side Steps Nerf Bars Rails(Excl. 2019 1500 LD)](<https://www.oedro.com/products/-p-7051.html>)｜商品页已跳到分类页
+- OEDRO OEIPSB-0009｜[OEDRO Truck Bed Storage Tool Box Fits 2015-2026 Ford F150 Driver Side, 180 Degree Rotation Rear Tool Boxs with Lockable Lid & Password Padlock, Black Waterproof Wheel Well Storage](<https://www.oedro.com/products/oedro-truck-bed-storage-tool-box-fits-2015-2026-ford-f150-driver-side-180-degree-rotation-rear-tool-boxs-with-lockable-lid-and-password-padlock-black-waterproof-wheel-well-storage-p-9246.html>)｜原链接现在是另一个商品页
 
 
-## OEDRO 商品（416）
+## OEDRO 商品（415）
 
 ### OEDRO · 脚踏板
 
@@ -3974,14 +3972,6 @@ Saturday 8:00 AM-12:00 PM PST
 
 ### OEDRO · 车内储物
 
-#### OEIPSB-0009｜OEDRO Truck Bed Storage Tool Box Fits 2015-2026 Ford F150 Driver Side, 180 Degree Rotation Rear Tool Boxs with Lockable Lid & Password Padlock, Black Waterproof Wheel Well Storage
-
-- 链接：https://www.oedro.com/products/oedro-truck-bed-storage-tool-box-fits-2015-2026-ford-f150-driver-side-180-degree-rotation-rear-tool-boxs-with-lockable-lid-and-password-padlock-black-waterproof-wheel-well-storage-p-9246.html
-- 售价：119.99 USD（标示原价 239.99）；In Stock. Delivery in 3–5 Days
-- 适配：Fit for 2015-2026 Ford F150 Driver Side. For right-side (Driver-side) installation only. Does not affect tailgate opening or tonneau cover operation. Not suitable for modified or non-factory-sized cargo boxes. Some models with spray-on or plastic bedliners may require appropriate adjustment of the mounting bracket.
-- 规格：Brand=OEDRO；Color=Black；Fitment type=Custom；Material=Plastic；Warranty=1 Year
-- 商品页质保：1 Year
-
 #### OEIPSB-0010｜OEDRO Truck Bed Storage Tool Box Fits 2015-2026 Ford F150 Passenger Side, 180 Degree Rotation Rear Tool Boxs with Lockable Lid & Password Padlock, Black Waterproof Wheel Well Storage
 
 - 链接：https://www.oedro.com/products/oedro-truck-bed-storage-tool-box-fits-2015-2025-ford-f150-passenger-side-180-degree-rotation-rear-tool-boxs-with-lockable-lid-and-password-padlock-black-waterproof-wheel-well-storage-p-8018.html
@@ -4108,7 +4098,7 @@ Saturday 8:00 AM-12:00 PM PST
 - 商品页质保：3 Years
 
 
-## YITAMOTOR 商品（641）
+## YITAMOTOR 商品（640）
 
 ### YITAMOTOR · 前大灯总成
 
@@ -6196,15 +6186,6 @@ Saturday 8:00 AM-12:00 PM PST
 - 规格：Brand=YITAMOTOR；Color=Black；Exterior finish=Powder Coated；Load bearing=550 LBS; 550 LBS；Material=Carbon Steel；Package Dimensions=86.02 x 10.63 x 8.07 inches；Placement=Left / Right；Warranty=1 Year
 - 商品页质保：1 Year
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xrmxpsgont/SKU7076_Installation_Guide_1.pdf>)
-
-#### OE-YTEPRB-2011｜YITAMOTOR® Drop Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD Crew Cab Carbon Steel Side Steps Nerf Bars Rails(Excl. 2019 1500 LD)
-
-- 链接：https://www.oedro.com/products/-p-7051.html
-- 售价：192.99 USD（标示原价 399.99）；In Stock. Delivery in 3–5 Days
-- 适配：2019-2026 Chevrolet Silverado/GMC Sierra 1500 Crew Cab 2020-2026 Chevrolet Silverado/GMC Sierra 2500HD 3500HD Crew Cab
-- 规格：Brand=YITAMOTOR；Color=Black；Exterior finish=Powder Coated；Load bearing=400 LBS；Material=Carbon steel；Package Dimensions=84.64 x 11.41 x 6.29 inches；Placement=Left / Right；Warranty=1 Year
-- 商品页质保：1 Year
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/uzoiraabxi/SKU7051_Installation_Guide_1.pdf>)
 
 #### OE-YTEPRB-6008｜YITAMOTOR® Running Boards & Side Steps Compatible with 2005-2023 Toyota Tacoma Double Cab, Black Powder Coated Nerf Bars, Two-Stair for Roof Operation
 

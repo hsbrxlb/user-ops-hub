@@ -1,6 +1,6 @@
 # OEDRO 品类对比与官网自述的区别点
 
-更新于 2026-12-14。来源：https://www.oedro.com/。
+更新于 2026-12-21。来源：https://www.oedro.com/。
 上半部分是官网上同一品类里 OEDRO、OEDRO PRO、YITAMOTOR 的价格、材质、质保写法对照；下半部分是商品页自己写的“和别的产品有什么不同”的原句。本机没有核过的具体竞品对比数据，所以不写竞品名和竞品价格。
 价格、库存是更新当天的官网快照，对外引用前打开链接核一眼；官网没写的不补，各页写法不一致的照原样并列。本指南每周一随整站重抓更新。
 
@@ -10,41 +10,41 @@
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| OEDRO | 121 | $94.99–$399.99 | Carbon Steel（68）、Carbon steel（43）、Alloy steel（4） | 1 Year（96） |
-| YITAMOTOR | 162 | $99.99–$339.99 | Stainless Steel（80）、Carbon Steel（28）、Stainless steel（22） | 1 Year（161） |
+| OEDRO | 120 | $94.99–$444.43 | Carbon Steel（67）、Carbon steel（43）、Alloy steel（4） | 1 Year（95） |
+| YITAMOTOR | 164 | $99.99–$339.99 | Stainless Steel（82）、Carbon Steel（28）、Stainless steel（22） | 1 Year（163） |
 | OEDRO PRO | 6 | $599.99–$599.99 | Carbon Steel; Nylon（6） | 3 Years（6） |
 
 ### 货箱盖
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| OEDRO | 148 | $174.99–$699.99 | Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（86）、Fiber Reinforced Plastic (FRP Fiberglass）)& Aluminum Frame（18）、PP Honeycomb Aluminum（11） | 1 Year（147） |
-| YITAMOTOR | 134 | $189.99–$699.99 | Double layer pvc on the top, solid alloy structured frame（31）、Fiberglass Reinforced Polymer（29）、Polyvinyl Chloride (PVC)（18） | 1 Year（128） |
+| OEDRO | 145 | $174.99–$699.99 | Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（84）、Fiber Reinforced Plastic (FRP Fiberglass）)& Aluminum Frame（18）、PP Honeycomb Aluminum（11） | 1 Year（144） |
+| YITAMOTOR | 131 | $189.99–$699.99 | Double layer pvc on the top, solid alloy structured frame（30）、Fiberglass Reinforced Polymer（29）、Polyvinyl Chloride (PVC)（17） | 1 Year（125） |
 
 ### 脚垫与后备箱垫
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| OEDRO | 134 | $49.99–$179.99 | Thermoplastic elastomer（114）、TPE（19） | 2 Years（98） |
-| YITAMOTOR | 139 | $39.99–$239.99 | TPE（139） | 2 Years（139） |
+| OEDRO | 126 | $49.99–$179.99 | Thermoplastic elastomer（107）、TPE（18） | 2 Years（92） |
+| YITAMOTOR | 140 | $39.99–$239.99 | TPE（140） | 2 Years（140） |
 
 ### 前大灯总成
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| YITAMOTOR | 83 | $99.99–$329.99 | Oem grade plastic housing; Polycarbonate lens（56）、Abs plastic housing; Polycarbonate lens（25） | 1 Year（83） |
+| YITAMOTOR | 80 | $99.99–$329.99 | Oem grade plastic housing; Polycarbonate lens（55）、Abs plastic housing; Polycarbonate lens（24） | 1 Year（80） |
 
 ### 农机与通用工具
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| YITAMOTOR | 68 | $79.99–$1,249.99 | Coated welded steel（14）、Alloy steel（10）、Steel（8） | 1 Year（54） |
+| YITAMOTOR | 67 | $79.99–$1,249.99 | Coated welded steel（14）、Alloy steel（9）、Steel（8） | 1 Year（53） |
 
 ### 拖车后视镜
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| YITAMOTOR | 54 | $50.99–$255.99 | Black textured abs plastic（15）、Aluminum base; ABS plastic shell case（9）、Glass; Acrylonitrile Butadiene Styrene (ABS)（7） | 1 Year（54） |
+| YITAMOTOR | 53 | $50.99–$255.99 | Black textured abs plastic（14）、Aluminum base; ABS plastic shell case（9）、Glass; Acrylonitrile Butadiene Styrene (ABS)（7） | 1 Year（53） |
 
 ### 越野保险杠
 
@@ -57,7 +57,7 @@
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| OEDRO | 5 | $119.99–$124.98 | Pp（2）、Plastic（1）、ABS; Metal（1） | 1 Year（2） |
+| OEDRO | 4 | $119.99–$124.98 | Pp（2）、ABS; Metal（1）、PP Honeycomb Aluminum（1） | 1 Year（1） |
 
 ### 轮眉与翼子板
 
@@ -97,8 +97,6 @@
   - 出现在 8 个商品页，例：[OEIPFM-1306](<https://www.oedro.com/products/all-weather-tpe-floor-mats-liners-for-2020-2025-ford-explorer-6-seater-all-weather-full-set-with-anti-slip-back-seat-protector-p-7019.html>)；[OEIPFM-1306](<https://www.oedro.com/products/all-weather-tpe-floor-mats-liners-for-2020-2025-ford-explorer-6-seater-all-weather-full-set-with-anti-slip-back-seat-protector-p-7019.html>)；[OEIPFM-1309](<https://www.oedro.com/products/oedror-floor-mats-for-2018-2024-ford-expedition-8-seater-only-1309-p-7021.html>)
 - Bolt-on Installation: No-drill installation can be completed in no time with instructions and mounting hardware included; Simply unlatch and roll the cover up to bulkhead, then fix it with strap to enjoy broader truck bed access and more versatile applications compared to tri-fold alternatives
   - 出现在 4 个商品页，例：[OE-YTEPTC-6032](<https://www.oedro.com/products/-p-7097.html>)；[OE-YTEPTC-6032](<https://www.oedro.com/products/-p-7097.html>)；[OE-YTEPTC-6033](<https://www.oedro.com/products/-p-7095.html>)
-- Durability. All-weather floor mats are made from TPE which makes them last longer than other types of mats. The material is sturdy, yet flexible, allowing it to withstand wear and tear. They will also withstand constant contact and rubbing of shoes.
-  - 出现在 4 个商品页，例：[EO1001W053](<https://www.oedro.com/products/floor-mats-for-2011-2023-dodge-charger-chrysler-300-rwd-black-tpe-all-weather-floor-liners-p-5453.html>)；[EO1001W053](<https://www.oedro.com/products/floor-mats-for-2011-2023-dodge-charger-chrysler-300-rwd-black-tpe-all-weather-floor-liners-p-5453.html>)；[EO1001W031](<https://www.oedro.com/products/all-weather-tpe-floor-mats-liners-for-2013-2017-honda-accord-sedan-all-weather-full-set-p-5386.html>)
 - Durable material. TPE material is tough, durable, and easy to clean. Compared with traditional PVC, it has better abrasion resistance, heat resistance, and flexibility in hot/cold weather.
   - 出现在 4 个商品页，例：[EO1001W025](<https://www.oedro.com/products/floor-mats-for-2015-2022-chevy-colorado-gmc-canyon-crew-cab-p-5377.html>)；[EO1001W025](<https://www.oedro.com/products/floor-mats-for-2015-2022-chevy-colorado-gmc-canyon-crew-cab-p-5377.html>)；[EO1001W077](<https://www.oedro.com/products/floor-mats-for-2008-2021-nissan-frontier-crew-cab-black-tpe-all-weather-guard-full-set-car-mats-p-5477.html>)
 - Off-road Warrior: Beef up your truck with YITAMOTOR 6'' side steps; Compared to heavy iron alternatives, our choice of aluminum alloy step bar grants the same rock-solid stability (450 lb. capacity) while weighing less and boasting standout rust & corrosion protection.
@@ -117,6 +115,8 @@
   - 出现在 2 个商品页，例：[OEIPFM-1256](<https://www.oedro.com/products/oedro-2023-2024-kia-sportage-floor-mats-all-weather-floor-liners-1256-p-5867.html>)；[OEIPFM-1256](<https://www.oedro.com/products/oedro-2023-2024-kia-sportage-floor-mats-all-weather-floor-liners-1256-p-5867.html>)
 - Superior Heat Resistance: With 300% higher heat resistance than traditional PVC materials, this cargo liner can withstand extreme temperatures without warping or cracking.
   - 出现在 2 个商品页，例：[OETIFM-1111](<https://www.oedro.com/products/cargo-liner-for-2015-2024-ford-edge-custom-fit-all-weather-cargo-trunk-liner-p-5655.html>)；[OETIFM-1111](<https://www.oedro.com/products/cargo-liner-for-2015-2024-ford-edge-custom-fit-all-weather-cargo-trunk-liner-p-5655.html>)
+- Durability. All-weather floor mats are made from TPE which makes them last longer than other types of mats. The material is sturdy, yet flexible, allowing it to withstand wear and tear. They will also withstand constant contact and rubbing of shoes.
+  - 出现在 2 个商品页，例：[EO1001W053](<https://www.oedro.com/products/floor-mats-for-2011-2023-dodge-charger-chrysler-300-rwd-black-tpe-all-weather-floor-liners-p-5453.html>)；[EO1001W053](<https://www.oedro.com/products/floor-mats-for-2011-2023-dodge-charger-chrysler-300-rwd-black-tpe-all-weather-floor-liners-p-5453.html>)
 - Long-Lasting Durability: Crafted from premium, heavy-duty rubber, OEDRO floor liners are flexible yet tough enough to withstand constant wear and tear. Unlike standard mats, they maintain their shape and performance over time.
   - 出现在 2 个商品页，例：[OEIPFM-1258](<https://www.oedro.com/products/oedro-2018-2023-subaru-crosstrek-floor-mats-liners-1258-p-5870.html>)；[OEIPFM-1258](<https://www.oedro.com/products/oedro-2018-2023-subaru-crosstrek-floor-mats-liners-1258-p-5870.html>)
 - Durable & Flexible TPE Material: Tough yet pliable, with superior resistance to heat, cold, and wear compared to traditional PVC.

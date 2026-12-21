@@ -1,25 +1,25 @@
 # YITAMOTOR 商品速查
 
-更新于 2026-12-14。来源：https://www.oedro.com/。
+更新于 2026-12-21。来源：https://www.oedro.com/。
 YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO 商品上。
 价格、库存是更新当天的官网快照，对外引用前打开链接核一眼；官网没写的不补，各页写法不一致的照原样并列。本指南每周一随整站重抓更新。
 
 ## 目录
 
-- 脚踏板：162 件
-- 货箱盖：134 件
-- 脚垫与后备箱垫：139 件
-- 前大灯总成：83 件
-- 农机与通用工具：68 件
-- 拖车后视镜：54 件
+- 脚踏板：164 件
+- 货箱盖：131 件
+- 脚垫与后备箱垫：140 件
+- 前大灯总成：80 件
+- 农机与通用工具：67 件
+- 拖车后视镜：53 件
 - 越野保险杠：4 件
 - 散热器：1 件
 
-## 脚踏板（162）
+## 脚踏板（164）
 
 #### OE-CEETSS-0030-YITA｜YITAMOTOR 6.5" Wide Aluminum Hitch Steps with 2" Receiver
 
-- 链接：https://www.oedro.com/products/yitamotor-guard-protector-aluminum-running-boards-0030-p-5927.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-guard-protector-aluminum-running-boards-0030-p-5927.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.78（135 条）
 - 适配（官网原文）：
   - fits for Vehicles with 2" Trailer Hitch
@@ -35,13 +35,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/erzsuwhfar/SKU5927_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Will this fit a 2020 Chevy trail boss with the tow package?（2026-07-26）
     答：Not connect about the vehicles but only fit to 2\" Receiver hitch connected
 
 #### OE-CEETSS-0034-YITA｜YITAMOTOR 6 Inches Running Boards Compatible with 2015-2026 Ford F-150 SuperCab, 2017-2026 Ford F250 F350 SuperCab Aluminum Black Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f150-super-running-boards-0034-p-5924.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f150-super-running-boards-0034-p-5924.html（资料抓取 2026-12-21）
 - 价格：$181.99（标示原价 $399.99）；官网评分 4.75（138 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F150 Super Cab
@@ -62,7 +62,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-0036-YITA｜YITAMOTOR 6 Inches Running Boards Compatible with 2015-2026 Chevrolet Colorado/GMC Canyon Crew Cab, Side Step Bars Aluminum Alloy, Running Boards for Colorado Crew Cab
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-0036-p-5925.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-0036-p-5925.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.67（134 条）
 - 适配（官网原文）：
   - Compatible with 2015-2026 Chevrolet Colorado/GMC Canyon Crew Cab
@@ -79,13 +79,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/sshbgvtjwt/SKU5925_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：What is the weight limit for these running boards? Can two people step on them at the same time?（2024-04-29）
     答：Loadweight up to 200kg, We don't suggest to stand one side two people, the support maybe exceed the capacity and deformation.
 
 #### OE-CEETSS-0039-YITA｜YITAMOTOR 6" Running Boards Compatible with 07-21 Toyota Tundra Double Cab | Anti-Slip Aluminum Side Steps, 450Lbs Truck Nerf Bars, Heavy-Duty Textured Step Rails, Salt-Spray Resistant
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-side-running-boards-0039-p-6254.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-side-running-boards-0039-p-6254.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.61（33 条）
 - 适配（官网原文）：
   - Compatible with 2007-2021 Toyota Tundra Double Cab
@@ -103,13 +103,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/olymcpucct/SKU6254_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：I have a 2010 tundra crew max,do these fit? In only gives option for crewcab and extended cab.（2025-03-08）
     答：This side step may not exactly fit the 2010 Toyota Tundra CrewMax, as it is designed for the Double Cab.
 
 #### OE-CEETSS-0040-YITA｜YITAMOTOR 6" Running Boards For 1999-2016 Ford F-250 F-350 Crew Cab, Side Steps Nerf Bars (Stainless Steel Silver)
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-250-running-boards-0040-p-6250.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-250-running-boards-0040-p-6250.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.61（127 条）
 - 适配（官网原文）：
   - Compatible with 1999-2016 Ford F-250 F-350 Super Duty Crew Cab
@@ -131,7 +131,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-0043-YITA｜YITAMOTOR 6" Running Boards For 05-23 Toyota Tacoma Access Cab, Aluminum Black Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-black-running-boards-0043-p-6381.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-black-running-boards-0043-p-6381.html（资料抓取 2026-12-21）
 - 价格：$178.99（标示原价 $309.99）；官网评分 4.34（32 条）
 - 适配（官网原文）：
   - 2005-2023 Toyota Tacoma Access Cab
@@ -152,7 +152,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-1001-YITA｜YITAMOTOR Running Board for 2015-2026 Ford F-150 Super Crew Cab, 2017-2026 Ford F-250 F-350 Crew Cab
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-running-boards-1001-p-6249.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-running-boards-1001-p-6249.html（资料抓取 2026-12-21）
 - 价格：$339.99（标示原价 $609.99）；官网评分 4.57（30 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F-150 Super Crew Cab
@@ -171,13 +171,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；DIY instructions ×1；Mounting bracket ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/euorakgreg/SKU6249_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：How wide is the step for this model.（2025-08-02）
     答：This side pedal is 4.8 inches wide.
 
 #### OE-CEETSS-1003-YITA｜YITAMOTOR Drop Side Steps Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500, 2020-2026 Silverado/Sierra 2500HD 3500HD Crew Cab, Off-Road Running Boards, Black Powder Coated Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-1003-p-5921.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-1003-p-5921.html（资料抓取 2026-12-21）
 - 价格：$309.99（标示原价 $699.99）；官网评分 4.58（91 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado 1500 Crew Cab
@@ -201,7 +201,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-1004-YITA｜YITAMOTOR Running Boards for 2007-2018 Silverado/GMC Sierra 1500 07-19 2500HD 3500HD Double Cab Drop Side Steps
 
-- 链接：https://www.oedro.com/products/yitamotor-gmc-sierra-side-running-boards-1004-p-6253.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-gmc-sierra-side-running-boards-1004-p-6253.html（资料抓取 2026-12-21）
 - 价格：$309.99（标示原价 $609.99）；官网评分 4.77（122 条）
 - 适配（官网原文）：
   - 2007-2018 Silverado 1500 Double Cab
@@ -225,8 +225,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-1005-YITA｜YITAMOTOR Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 & 2020-2026 2500HD 3500HD Extended/Double Cab, Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-side-running-boards-1005-p-6251.html（资料抓取 2026-12-14）
-- 价格：$289.99（标示原价 $609.99）；官网评分 4.75（138 条）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-side-running-boards-1005-p-6251.html（资料抓取 2026-12-21）
+- 价格：$289.99（标示原价 $509.99）；官网评分 4.75（138 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado 1500 Extended/Double Cab
   - 2019-2026 GMC Sierra 1500 Extended/Double Cab
@@ -245,14 +245,14 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；DIY instructions ×1；Mounting bracket ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/nabavwbabx/SKU6251_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：I'm interested in ordering some running boards for my truck but not sure what the right part is. I don't want to order the wrong ones. I have a 2024 chevy 2500 full size 4 door truck.（2024-04-07）
     答：This one doesn't fit to, your truck if 4 full door, it was crew cab bed. you need to consider the #SKU= OE-CEETSS-0022-YITA / OE-YG0801W061 / OE-CEETSS-3014-yita / OEEPRB-0138A / OEEPRB-0143 / OETESS-0105 / OETESS-0113
 
 #### OE-CEETSS-1006-YITA｜YITAMOTOR Drop Side Steps Compatible with 2009-2018 Dodge Ram 1500 & 2010-2026 2500 3500 Crew Cab, 2019-2024 1500 Classic, Off-Road Running Boards, Black Powder Coated Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-1006-p-6252.html（资料抓取 2026-12-14）
-- 价格：$319.99（标示原价 $609.99）；官网评分 4.68（34 条）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-1006-p-6252.html（资料抓取 2026-12-21）
+- 价格：$319.99（标示原价 $609.99）；官网评分 4.8（152 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Crew Cab
   - 2010-2026 Dodge Ram 2500 3500 Crew Cab
@@ -269,13 +269,15 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；DIY instructions ×1；Mounting bracket ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/tjmpeuphct/SKU6252_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
+  - 问：Would these fit 2024 ram 2500 crew cab new body style（2026-12-16）
+    答：Yes, these YITAMOTOR drop side steps fit the 2024 Ram 2500 Crew Cab, including the new body style.
   - 问：would these fit a 2500 mega cab?（2025-07-24）
     答：It is not compatible.
 
 #### OE-CEETSS-1008-YITA｜YITAMOTOR Off-Road Running Boards for 2019-2026 Dodge RAM 1500 New Body Crew Cab Powder Coated Drop Side Steps
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-black-running-boards-1008-p-6380.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-black-running-boards-1008-p-6380.html（资料抓取 2026-12-21）
 - 价格：$319.99（标示原价 $599.99）；官网评分 4.74（122 条）
 - 适配（官网原文）：
   - 2019-2026 RAM 1500 New Body Crew Cab
@@ -292,13 +294,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；DIY instructions ×1；Mounting bracket ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/iyultnufts/SKU6380_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Do you make these, or any other side steps/running boards in wheel or wheel length for a 2022 Ram 1500 Crew Cab Long Bed?（2024-04-16）
     答：shot bed or long bed doesn't affect the installation, just confirm it is crew cab that will be right,
 
 #### OE-CEETSS-3020-yita｜YITAMOTOR 6" Running Boards For 19-26 Chevy Silverado/GMC Sierra 1500 Double Cab, 20-26 2500HD 3500HD
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3020-p-5920.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3020-p-5920.html（资料抓取 2026-12-21）
 - 价格：$179.99（标示原价 $399.99）；官网评分 4.76（143 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado 1500
@@ -324,7 +326,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bbjqmasguo/SKU5920_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Are these chrome or steel?（2025-06-09）
     答：The main material of this side pedal is pedal silver stainless steel + ABS.
   - 问：I am not understanding the website. It doesn’t appear to just return items that fit my truck, based on the description of the selected item. Can you provide me a listing of which running boards fit a 2024 1500 Sierra Regular Cab with Standard Box?（2024-04-07）
@@ -332,7 +334,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3021-yita｜YITAMOTOR 6 inches Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Double Cab, 2020-2026 Silverado Sierra 2500HD/3500HD Side Step Nerf Bars Side Bars (Exclude 2019 LD/Limited)
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-1500-running-boards-3021-p-6242.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-1500-running-boards-3021-p-6242.html（资料抓取 2026-12-21）
 - 价格：$179.99（标示原价 $399.99）；官网评分 4.64（130 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado 1500
@@ -357,7 +359,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/nwrjsifxth/SKU6242_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-12-14）：
+- 官网问答（4 条，抓取 2026-12-21）：
   - 问：Will these fit a 2015 silverado crew cab（2026-09-03）
     答：No. This specific YITAMOTOR running board is for the 2019–2026 Silverado/Sierra Double Cab, not the 2015 Silverado Crew Cab. The 2015 Crew Cab requires a different model with vehicle-specific brackets.
   - 问：Are the black aluminum running boards actually made from aluminum or are they actually steel?（2026-02-19）
@@ -369,7 +371,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3022-yita｜YITAMOTOR 6 inches Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab, 2019-2024 1500 Classic, 2010-2026 Ram 2500/3500 Side Step Nerf Bars (Excl 19-25 1500 New Body)
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3022-p-5904.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3022-p-5904.html（资料抓取 2026-12-21）
 - 价格：$159.99（标示原价 $309.99）；官网评分 4.7（115 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Crew Cab
@@ -390,7 +392,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fbphwbwskx/SKU5904_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Are these frame mount running boards ?（2026-02-15）
     答：These pedals come with dedicated mounting brackets and bolts that can be directly aligned with the mounting points set by the original car manufacturer, without the need for cutting or welding.
   - 问：Will it fit my 2020 ram 1500 classic（2025-10-10）
@@ -398,7 +400,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3023-yita｜YITAMOTOR 6 inches Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab, 2010-2026 Ram 2500/3500 (Including 2019-2024 1500 Classic), Black Side Step Nerf Bars Side Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3023-p-5914.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3023-p-5914.html（资料抓取 2026-12-21）
 - 价格：$161.99（标示原价 $399.99）；官网评分 4.61（94 条）
 - 适配（官网原文）：
   - For 2009-2018 Dodge Ram 1500 Crew Cab
@@ -422,7 +424,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3024-yita｜YITAMOTOR Running Boards Compatible with 2009-2018 Ram 1500 Quad Cab | Fit 2019-2024 Ram 1500 Classic, 6 inches Side Step Nerf Bars Side Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3024-p-5917.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3024-p-5917.html（资料抓取 2026-12-21）
 - 价格：$178.99（标示原价 $399.99）；官网评分 4.6（121 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Quad Cab
@@ -443,13 +445,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/iqzqjgymdc/SKU5917_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Do you have a set that goes all the way to the front of the rear tire?（2024-06-26）
     答：Not at all.
 
 #### OE-CEETSS-3025-yita｜YITAMOTOR Running Boards Compatible with 2009-2018 Ram 1500 Quad Cab | Fit 2019-2024 Ram 1500 Classic, 6 inches Side Step Nerf Bars Black Side Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3025-p-5915.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3025-p-5915.html（资料抓取 2026-12-21）
 - 价格：$171.99（标示原价 $399.99）；官网评分 4.75（138 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Quad Cab/Extended Cab
@@ -470,14 +472,14 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/kmsuiwovmc/SKU5915_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：How difficult is the installation and will they fit my 2021 Ram Warlock（2026-03-01）
     答：Yes,it fit to.No drilling, bolt on installation - no need to drill body holes.
 
 #### OE-CEETSS-3027-yita｜YITAMOTOR 6 inches Running Boards Compatible with 2019-2026 Dodge Ram 1500 Quad Cab/Extended Cab New Body Style Side Step Nerf Bars (Exclude 19-26 Ram Classic), Dark Black
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3027-p-6246.html（资料抓取 2026-12-14）
-- 价格：$189.99（标示原价 $399.99）；官网评分 4.43（37 条）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3027-p-6246.html（资料抓取 2026-12-21）
+- 价格：$189.99（标示原价 $399.99）；官网评分 4.72（140 条）
 - 适配（官网原文）：
   - Fit 2019-2026 dodge ram 1500 (exclude 2019-2026 classic) quad cab
   - Not fit 2019-2026 classic
@@ -496,7 +498,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/smaxccnait/SKU6246_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-12-14）：
+- 官网问答（4 条，抓取 2026-12-21）：
   - 问：I have a 2019 dodge ram truck I order running boards for my 2019 classic the brackets do not line up with holes underneath can I get the right brackets that line up with my 2019 Dodge Ram Classic. Please help（2026-06-08）
     答：The running boards you purchased are designed for the 2019-2026 Ram 1500 New Body Style Quad Cab and are not compatible with the 2019 Ram 1500 Classic. Unfortunately, the brackets are model-specific, so replacement brackets for the New Body Style will not fit the Classic.
   - 问：Are these side steps prone to fading in color?（2025-09-25）
@@ -508,7 +510,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3028-yita｜YITAMOTOR 6 Inches Running Boards Compatible with 2009- 2014 Ford F150 Super Crew Cab Side Step Nerf Bar
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-running-boards-3028-p-6247.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-running-boards-3028-p-6247.html（资料抓取 2026-12-21）
 - 价格：$179.99（标示原价 $399.99）；官网评分 4.73（130 条）
 - 适配（官网原文）：
   - for 2009-2014 Ford F150 Super Crew Cab
@@ -531,8 +533,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3029-yita｜YITAMOTOR 6" Running Boards Compatible with 09-14 Ford F150 SuperCrew Cab | Heavy Duty Non-Slip Side Steps, 450Lbs Truck Nerf Bars, Black Textured Step Rails
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f150-super-running-boards-3029-p-5922.html（资料抓取 2026-12-14）
-- 价格：$182.99（标示原价 $399.99）；官网评分 4.36（33 条）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f150-super-running-boards-3029-p-5922.html（资料抓取 2026-12-21）
+- 价格：$182.99（标示原价 $399.99）；官网评分 4.74（131 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F-150 Super Crew Cab
 - 官网卖点（原文）：
@@ -551,7 +553,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3030-yita｜YITAMOTOR 6 inches Running Boards Compatible with 2015-2026 Ford F150 SuperCrew Cab, 2017-2026 Ford F250 F350 F450 F550 Super Duty Crew Cab Silver Side Step Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-running-boards-3030-p-6241.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-running-boards-3030-p-6241.html（资料抓取 2026-12-21）
 - 价格：$171.99（标示原价 $399.99）；官网评分 4.69（67 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F150 SuperCrew Cab Pickup 4-Door
@@ -575,7 +577,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3031-YITA｜YITAMOTOR 6.5" Running Boards Fit for 15-26 Chevy Colorado GMC Canyon Crew | Stainless Steel Side Steps, Rust-Resistant Nerf Bar Rails
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-colorado-side-running-boards-3031-p-6245.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-colorado-side-running-boards-3031-p-6245.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.8（133 条）
 - 适配（官网原文）：
   - - for 2015-2026 Chevy Colorado Crew Cab
@@ -595,7 +597,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/hijkcaainv/SKU6245_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Are these drop down steps or mounted close to the door sill?（2026-08-20）
     答：These 6.5\" stainless-steel running boards are the regular flat-style boards, mounted relatively close to the vehicle body/door sill—not the drop-down step design.
   - 问：Are these priced by the pair or just a single one（2024-04-07）
@@ -603,7 +605,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3033-yita｜YITAMOTOR Running Boards Compatible with 2007-2018 Silverado/Sierra 1500 | Extended/Double Cab Fit 2007-2019 Chevy Silverado/GMC Sierra 2500HD 3500HD Side Step Nerf Bars(Including 2019 Classic)
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3033-p-5908.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3033-p-5908.html（资料抓取 2026-12-21）
 - 价格：$171.99（标示原价 $399.99）；官网评分 4.67（61 条）
 - 适配（官网原文）：
   - 2007-2018 Chevy Silverado/GMC Sierra 1500 (Extended)Double Cab
@@ -626,7 +628,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wlxbmhcklq/SKU5908_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（6 条，抓取 2026-12-14）：
+- 官网问答（6 条，抓取 2026-12-21）：
   - 问：Fits grand Highlander 2024（2025-07-04）
     答：Not fit to.
   - 问：Will fit 2011 Texas edition Silverado 1500（2025-06-16）
@@ -642,7 +644,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3034-yita｜YITAMOTOR 6 Inches Running Boards Compatible with 2007-2021 Toyota Tundra CrewMax Cab(4 Full Size Doors) Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-crew-running-boards-3034-p-5919.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-crew-running-boards-3034-p-5919.html（资料抓取 2026-12-21）
 - 价格：$172.99（标示原价 $399.99）；官网评分 4.41（34 条）
 - 适配（官网原文）：
   - 2007-2021 Toyota Tundra Crew Max
@@ -671,7 +673,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3037-yita｜YITAMOTOR 6" Running Boards for 2005-2023 Toyota Tacoma Double Cab Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-black-running-boards-3037-p-6376.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-black-running-boards-3037-p-6376.html（资料抓取 2026-12-21）
 - 价格：$176.99（标示原价 $309.99）；官网评分 4.77（137 条）
 - 适配（官网原文）：
   - 2005-2023 Toyota Tacoma Double Cab
@@ -692,7 +694,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3038-yita｜YITAMOTOR 6.5" Running Boards Compatible with 2004-2024 Nissan Titan Crew Cab, Steel Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-nissan-titan-side-running-boards-3038-p-6243.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-nissan-titan-side-running-boards-3038-p-6243.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $399.99）；官网评分 4.38（32 条）
 - 适配（官网原文）：
   - 2004-2024 Nissan Titan Crew Cab
@@ -715,7 +717,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CEETSS-3039-yita｜YITAMOTOR 6" Aluminum Running Boards for 2004-2024 Nissan Titan Crew Cab, 2016-2024 Titan XD Crew Cab Side Steps
 
-- 链接：https://www.oedro.com/products/yitamotor-nissan-titan-black-running-boards-3039-p-6377.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-nissan-titan-black-running-boards-3039-p-6377.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $309.99）；官网评分 4.59（97 条）
 - 适配（官网原文）：
   - 2004-2024 Nissan Titan Crew Cab
@@ -737,7 +739,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YG0801W024_XS1CE｜YITAMOTOR 3" Running Boards Compatible with 1999-2018 Chevy Silverado/GMC Sierra 1500 2500HD 3500HD Regular Cab, Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-5020-p-5905.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-5020-p-5905.html（资料抓取 2026-12-21）
 - 价格：$159.99（标示原价 $299.99）；官网评分 4.83（137 条）
 - 适配（官网原文）：
   - 1999-2018 Chevy Silverado 1500 / 2500 / 2500 HD / 3500 / 3500 HD Regular ( Standard ) Cab Models
@@ -759,7 +761,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YG0801W044｜YITAMOTOR Running Boards Compatible with 1999-2018 Chevy Silverado/GMC Sierra Extended Cab, 3" Side Steps Nerf Bars Pickup Truck Step Rails
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-0012-p-5916.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-0012-p-5916.html（资料抓取 2026-12-21）
 - 价格：$180.99（标示原价 $399.99）；官网评分 4.45（33 条）
 - 适配（官网原文）：
   - 1999-2018 Chevy Silverado 1500 2500/2500HD 3500/3500HD Extended / Double Cab
@@ -777,9 +779,38 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/yerhtpgjiq/SKU5916_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
 
+#### OE-YG0801W051｜YITAMOTOR Running Boards 6 inches OE Style Aluminum Side Steps, Nerf Bars, Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500 & 2007-2019 2500HD/3500HD Crew Cab (Gas Engine ONLY), Black
+
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3001-p-5903.html（资料抓取 2026-12-21）
+- 价格：$159.99（标示原价 $399.99）；官网评分 4.68（105 条）
+- 适配（官网原文）：
+  - 2007-2018 Chevrolet Silverado 1500 Crew Cab
+  - 2007-2019 Chevrolet Silverado 2500HD 3500HD Crew Cab
+  - 2007-2018 GMC Sierra 1500 Crew Cab
+  - 2007-2019 GMC Sierra 2500HD 3500HD Crew Cab
+  - Not Fit Diesel Models Equipped with DEF Tank
+  - Note: Please ensure these side step bars fit your Truck before purchase.
+- 官网卖点（原文）：
+  - \[ FITS PERFECTLY \] - This running boards fit for 2007-2018 Chevy Silverado/GMC Sierra 1500 & 2007-2019 2500HD/3500HD Crew Cab. Gas Engine ONLY, Not fit for Diesel Models Equipped with DEF Tank
+  - \[ UNIQUE DESIGN \] - High quality grade ABS Plastic Covered Slip-Resistant Aluminum side steps can prevent slipping and withstand the toughest weather conditions. Each side can handle up to 450lb (200kg)
+  - \[ GREAT QUALITY \] - Our running boards are made of the finest aluminum alloy material, which is sturdy, durable, wear-resistant and corrosion resistance. After repeated tests, it can resist the corrosion of salt spray, and resist ultraviolet radiation without discoloration
+  - \[ EASY TO INSTALL \] - The installation manual with a detailed combination of graphics and text to make installation even easier. Easy bolt-on installation and No drilling or cutting required
+  - \[ CUSTOMIZED KIT \] - Each mounting kit is engineered specific to your vehicles design, please contact us any time if you have any issues or complaints
+  - Professional installation recommended
+- 可直接引用的数字（官网原句）：
+  - Each side can handle up to 450lb (200kg)
+- 规格：Automotive Fit Type＝Vehicle Specific Fit；Brand＝YITAMOTOR；Color＝Black；Installation＝Bolt-on；Load bearing＝450 LBS；Material＝Aluminum；Placement＝Left / Right；Special features＝Strength, lightweight, and corrosion resistance for long-lasting use；Surface finish＝Powder-coated；Warranty＝1 Year
+- 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；DIY instructions ×1；Mounting bracket ×1
+- 安装：安装方式 Bolt-on
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ymbxkqwbir/SKU5903_Installation_Guide_1.pdf>)
+- 商品页质保：1 Year
+- 官网问答（1 条，抓取 2026-12-21）：
+  - 问：What is the total length of these?（2024-03-19）
+    答：about 85"
+
 #### OE-YG0801W055｜YITAMOTOR® 6" ABS Running Boards for 2018-2026 Jeep Wrangler JL 4-Door, Nerf Bars Side Steps
 
-- 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-jl-running-boards-0018-p-5913.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-jl-running-boards-0018-p-5913.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.77（110 条）
 - 适配（官网原文）：
   - 2018-2026 Jeep Wrangler JL 4 Door(Excl JK Model)
@@ -798,7 +829,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mxxmyujool/SKU5913_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Will these fit a 2024 4 Door Rubicon X- tream（2025-06-04）
     答：Yes, it fits to.
   - 问：Will these fit 2025 wrangler sport 2 dr 2.0 motor（2025-05-03）
@@ -806,7 +837,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YG0801W056｜YITAMOTOR Running Boards Compatible with 2018-2026 Jeep Wrangler JL 2 Door Side Steps Nerf Bars, Black | Textured Black ABS Plastic Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-jl-running-boards-0019-p-5906.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-jl-running-boards-0019-p-5906.html（资料抓取 2026-12-21）
 - 价格：$149.99（标示原价 $299.99）；官网评分 4.77（127 条）
 - 适配（官网原文）：
   - 2018-2026 Jeep Wrangler JL 2 Door
@@ -825,7 +856,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YG0801W059｜YITAMOTOR 6 inches Running Boards Compatible with 2007-2018 Silverado/GMC Sierra 1500 & 2500HD 3500HD Crew Cab, 2019 Silverado/Sierra 2500HD 3500HD Side Step Nerf Bar (Gas Engine ONLY)
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3002-p-5932.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3002-p-5932.html（资料抓取 2026-12-21）
 - 价格：$159.99（标示原价 $329.99）；官网评分 4.68（112 条）
 - 适配（官网原文）：
   - for 2007-2018 Chevy Silverado 1500 Crew cab
@@ -850,7 +881,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；DIY instructions ×1；Mounting bracket ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/hszvyzkjmm/SKU5932_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：I own a 2013 Silverado 1500 Extended Cab will this fir my truck?（2026-02-16）
     答：Not fit to.
   - 问：Do you make these for a diesel model. 2018 gmc sierra 2500hd crew cab?（2025-10-18）
@@ -858,7 +889,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YG0801W060｜YITAMOTOR 6 inch Running Boards Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500, 2007-2019 2500HD 3500HD Double/Extended Cab, Textured/Side Step/Nerf Bars (Incl. 2019 Sierra 1500 Limited)
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3003-p-5910.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3003-p-5910.html（资料抓取 2026-12-21）
 - 价格：$172.99（标示原价 $399.99）；官网评分 4.68（66 条）
 - 适配（官网原文）：
   - 2007-2018 Chevrolet Silverado 1500
@@ -885,7 +916,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YG0801W061｜YITAMOTOR 6.5 Inches Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD, Running Boards for Silverado Crew Cab, Side Step Bars Stainless Steel
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3004-p-5901.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3004-p-5901.html（资料抓取 2026-12-21）
 - 价格：$172.99（标示原价 $299.99）；官网评分 4.73（55 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado 1500 Crew Cab
@@ -908,13 +939,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/jlbbfwlhdq/SKU5901_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：2023 Chevy Silverado 1500 with LTZ Pkg. Will these running boards fit（2025-06-17）
     答：Yes, it fits to.
 
 #### OE-YG0801W062｜YITAMOTOR 6 Inches Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD, Side Step Bars Aluminum Alloy, Running Boards for Silverado Crew Cab
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3005-p-5887.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3005-p-5887.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $299.99）；官网评分 4.66（115 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado 1500
@@ -938,7 +969,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ktpynstqjk/SKU5887_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Are the included brackets/hardware all made of aluminium as well?（2025-02-26）
     答：Yes, are the accompanying brackets/hardware also made of aluminum.
   - 问：Are these wheel to wheel? If not could you direct me in the right direction for will the will have it GMC Sierra 2024 Pro Series thank you（2024-03-18）
@@ -946,7 +977,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YG0801W063｜YITAMOTOR 6 inch Running Boards Compatible with 2015-2026 Ford F-150 SuperCrew Cab Pickup 4-Door & 2017-2026 Ford F-250 F-350 Super Duty Crew Cab Black Textured Aluminum Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-running-boards-3006-p-6240.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-running-boards-3006-p-6240.html（资料抓取 2026-12-21）
 - 价格：$171.99（标示原价 $399.99）；官网评分 4.64（94 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F150 SuperCrew Cab Pickup 4-Door
@@ -966,13 +997,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/tseeawhuof/SKU6240_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：What are the dimensions of these running boards? Will these work with the factory brackets?（2025-05-02）
     答：The length, width, and height of this pedal are 84.646 x 8.661 x 8.858 inches, and the product comes with bracket accessories.
 
 #### OE-YG0801W064｜YITAMOTOR 6" Stainless Steel Running Boards Side Step Nerf Bar Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body Style(Not Fit 2019-2024 Classic)
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3007-p-5902.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3007-p-5902.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $499.99）；官网评分 4.58（57 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 Crew Cab Pickup 4-Door (For New Body Style ONLY)
@@ -996,8 +1027,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YG0801W065｜YITAMOTOR 6 inches Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab Nerf Bars Side Steps New Body Style (Exclude 2019-2024 Classic)
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3008-p-5907.html（资料抓取 2026-12-14）
-- 价格：$161.99（标示原价 $499.99）；官网评分 4.7（67 条）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-3008-p-5907.html（资料抓取 2026-12-21）
+- 价格：$161.99（标示原价 $299.99）；官网评分 4.7（67 条）
 - 适配（官网原文）：
   - For 2019-2026 Dodge Ram 1500 Crew Cab Pickup 4-Door New Body Style ONLY
   - NOT Fit 2019 Classic Body Style
@@ -1024,7 +1055,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPFF-9003｜YITAMOTOR® Running Boards Compatible with 2005-2023 Toyota Tacoma Double Cab, 2-Stairs Side Step Rails Black Powder Coated Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7044.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7044.html（资料抓取 2026-12-21）
 - 价格：$319.99（标示原价 $699.99）；官网评分 4.7（80 条）
 - 适配（官网原文）：
   - 2005-2023 Toyota Tacoma Double Cab
@@ -1042,7 +1073,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPFF-9004｜YITAMOTOR Black Carbon Steel Running Boards for 2022–2026 Toyota Tundra CrewMax Cab (4 Full-Size Doors)
 
-- 链接：https://www.oedro.com/products/-p-7045.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7045.html（资料抓取 2026-12-21）
 - 价格：$339.99（标示原价 $599.99）；官网评分 4.68（108 条）
 - 适配（官网原文）：
   - 2022-2026 Tundra Crewmax Cab
@@ -1063,8 +1094,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-0037｜YITAMOTOR 6 Inches Running Boards Compatible with 1999-2016 Ford F-250 F-350 Crew Cab, Aluminum Black Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7047.html（资料抓取 2026-12-14）
-- 价格：$199.99（标示原价 $399.99）；官网评分 4.53（15 条）
+- 链接：https://www.oedro.com/products/-p-7047.html（资料抓取 2026-12-21）
+- 价格：$199.99（标示原价 $399.99）；官网评分 4.8（123 条）
 - 官网卖点（原文）：
   - IMPORTANT - Only fits 1999-2016 Ford F250 F350 Crew Cab (If you’re not sure what model you have, please check the cab size picture)
   - Covered with high - quality ABS plastic; Slip-resistant aluminum side steps prevent slipping and withstand the toughest weather conditions; Each side can handle up to 450 lbs. (200 kg)
@@ -1082,8 +1113,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-0057｜YITAMOTOR 6 Inches Running Boards For 2005-2026 Nissan Frontier Crew Cab Only, Aluminum Black Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-nissan-frontier-black-running-boards-0057-p-6482.html（资料抓取 2026-12-14）
-- 价格：$169.99（标示原价 $399.99）；官网评分 4.42（19 条）
+- 链接：https://www.oedro.com/products/yitamotor-nissan-frontier-black-running-boards-0057-p-6482.html（资料抓取 2026-12-21）
+- 价格：$169.99（标示原价 $399.99）；官网评分 4.77（112 条）
 - 适配（官网原文）：
   - 2005-2026 Nissan Frontier Crew Cab Only
 - 官网卖点（原文）：
@@ -1103,7 +1134,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-0068｜YITAMOTOR® 6 inches OE Style Running Boards, Side Steps Compatible for 2018-2026 Jeep Wrangler JL 4-Door Black, Nerf Bars (Excl JK Model)
 
-- 链接：https://www.oedro.com/products/-p-7048.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7048.html（资料抓取 2026-12-21）
 - 价格：$180.99（标示原价 $699.99）；官网评分 4.83（115 条）
 - 适配（官网原文）：
   - 2018-2026 Jeep Wrangler JL 4 Door
@@ -1121,7 +1152,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-0070｜YITAMOTOR Running Boards Compatible with 2007-2018 Jeep Wrangler JK 4 Door, Nerf Bars, Black Side Steps (Not for JL Model)
 
-- 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-side-running-boards-0070-p-6258.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-side-running-boards-0070-p-6258.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $309.99）；官网评分 4.53（30 条）
 - 适配（官网原文）：
   - 2007-2018 Jeep Wrangler JK 4-Door
@@ -1138,7 +1169,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-0072｜YITAMOTOR 6.5 inches Running Boards Compatible with 2015-2026 Ford F150 Super Cab, 2017-2026 Ford F250 F350 F450 F550 Super Cab Side Step Nerf Bar
 
-- 链接：https://www.oedro.com/products/-p-7049.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7049.html（资料抓取 2026-12-21）
 - 价格：$179.99（标示原价 $399.99）；官网评分 4.83（124 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F150 Super Cab
@@ -1160,7 +1191,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-1012｜YITAMOTOR Running Boards for 2015-2026 Chevy Colorado/Canyon Crew Cab Drop Side Step Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-1012-p-5929.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-1012-p-5929.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $609.99）；官网评分 4.63（131 条）
 - 适配（官网原文）：
   - 2015-2026 Chevrolet Colorado/GMC Canyon Crew Cab.
@@ -1178,7 +1209,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ohrhpelddt/SKU5929_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：How long are these running boards…I want to put them on my 1990 Suburban…（2024-04-16）
     答：The install located bracket doesn't fit your vehicle.
   - 问：Item oe-yteprb-1012 listed for 2015-2023 chevy colorado. Why wont they fit on 2024 colorado?（2024-04-30）
@@ -1186,7 +1217,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-1014｜YITAMOTOR Drop Running Boards Compatible with 2021-2026 Ford Bronco 4 Door | 4.7-inch Off-Road Side Steps, Black Powder-Coated Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-bronco-black-running-boards-1014-p-6382.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-bronco-black-running-boards-1014-p-6382.html（资料抓取 2026-12-21）
 - 价格：$319.99（标示原价 $599.99）；官网评分 4.79（122 条）
 - 适配（官网原文）：
   - 2021-2026 Ford Bronco 4 Door.
@@ -1211,7 +1242,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-1016｜YITAMOTOR Running Boards for 2022-2026 Toyota Tundra Crew Max Drop Side Step Nerf Bars BLK
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-crew-running-boards-1016-p-5930.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-crew-running-boards-1016-p-5930.html（资料抓取 2026-12-21）
 - 价格：$309.99（标示原价 $599.99）；官网评分 4.6（114 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra Crew Max
@@ -1228,13 +1259,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vvdqkksaga/SKU5930_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：On stock 4 wd …. How far off ground is step? 2023 tundra. Do you have running board with lower board?（2024-03-04）
     答：about 7-10" Steps. its height fit to lower layer.
 
 #### OE-YTEPRB-1022｜YITAMOTOR 6.5 inches Running Boards Replacement for 2015-2026 Ford F150 SuperCrew Cab, 2017-2026 F250 F350 Super Duty Crew Cab, Side Steps Nerf Bar Rails, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-65-inches-running-boards-replacement-for-2015-2025-ford-f150-supercrew-cab-2017-2024-f250-f350-super-duty-crew-cab-side-steps-nerf-bar-rails-black-p-8416.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-65-inches-running-boards-replacement-for-2015-2025-ford-f150-supercrew-cab-2017-2024-f250-f350-super-duty-crew-cab-side-steps-nerf-bar-rails-black-p-8416.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（43 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F-150 SuperCrew Cab
@@ -1253,7 +1284,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-1023｜YITAMOTOR Running Boards Compatible with 2009-2014 Ford F-150 SuperCrew Cab, Side Steps Nerf Bar Rails, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-running-boards-compatible-with-2009-2014-ford-f-150-supercrew-cab-side-steps-nerf-bar-rails-black-p-8417.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-running-boards-compatible-with-2009-2014-ford-f-150-supercrew-cab-side-steps-nerf-bar-rails-black-p-8417.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $699.99）；官网评分 4.64（55 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F-150 SuperCrew Cab
@@ -1271,7 +1302,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-1024｜YITAMOTOR 6 inches Running Boards Compatible with 2022-2026 Toyota Tundra CrewMax Cab, Side Steps with Adjustable Slider & Diamond Pedal, Step Bars, Stainless Steel Nerf Bar Rails, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-2022-2023-2024-2025-toyota-tundra-crewmax-cab-side-steps-with-adjustable-slider-and-diamond-pedal-step-bars-stainless-steel-nerf-bar-rails-black-p-8418.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-2022-2023-2024-2025-toyota-tundra-crewmax-cab-side-steps-with-adjustable-slider-and-diamond-pedal-step-bars-stainless-steel-nerf-bar-rails-black-p-8418.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $699.99）；官网评分 4.59（17 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra Crewmax cab
@@ -1289,7 +1320,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-1025｜YITAMOTOR 6 Inches Running Boards Compatible with 2015-2026 Chevy Colorado/GMC Canyon Crew Cab, Side Steps Nerf Bar Rails, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-2015-2025-chevy-coloradogmc-canyon-crew-cab-side-steps-nerf-bar-rails-black-p-8419.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-2015-2025-chevy-coloradogmc-canyon-crew-cab-side-steps-nerf-bar-rails-black-p-8419.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $699.99）；官网评分 4.66（82 条）
 - 适配（官网原文）：
   - 2015-2026 Chevrolet Colorado /GMC Canyon Crew Cab
@@ -1304,13 +1335,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/padslygoay/SKU_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：I have 2026 GMC Canyon Elevation 2WD Crew Cab. Will this fit into the original drill hole or do I have to drill new ones?（2026-06-21）
     答：It is a direct bolt-on fit for your 2026 GMC Canyon Elevation Crew Cab using the factory mounting points, so no drilling is required.
 
 #### OE-YTEPRB-1026｜YITAMOTOR 6 Inches Running Boards Compatible with Chevy Silverado/GMC Sierra 2007-2018 1500 Crew Cab, 2007-2019 2500HD 3500HD Crew Cab, Side Steps Nerf Bar Rails, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-chevy-silveradogmc-sierra-2007-2018-1500-crew-cab-2007-2019-2500hd-3500hd-crew-cab-side-steps-nerf-bar-rails-black-p-8421.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-chevy-silveradogmc-sierra-2007-2018-1500-crew-cab-2007-2019-2500hd-3500hd-crew-cab-side-steps-nerf-bar-rails-black-p-8421.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.71（69 条）
 - 适配（官网原文）：
   - 2007-2018 Chevrolet Silverado /GMC Sierra 1500 Crew Cab
@@ -1329,7 +1360,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-1027｜YITAMOTOR 6 Inches Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD Crew Cab (Excl. 2019 1500 LD), Side Steps Nerf Bar Rails, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-2019-2025-chevy-silveradogmc-sierra-1500-crew-cab-2020-2025-2500hd-3500hd-crew-cab-excl-2019-1500-ld-side-steps-nerf-bar-rails-black-p-8422.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-2019-2025-chevy-silveradogmc-sierra-1500-crew-cab-2020-2025-2500hd-3500hd-crew-cab-excl-2019-1500-ld-side-steps-nerf-bar-rails-black-p-8422.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $699.99）；官网评分 4.66（85 条）
 - 适配（官网原文）：
   - 2019-2026 Chevrolet Silverado /GMC Sierra 1500 Crew Cab
@@ -1346,9 +1377,29 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/msfsxoqugm/SKU_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
 
+#### OE-YTEPRB-1028｜YITAMOTOR Running Boards Side Steps Compatible with 2009-2018 Dodge Ram 1500 Crew Cab/ 2019-2024 1500 Classic/ 2010-2026 Ram 2500 3500-6in Black Step Rail Nerf Bar
+
+- 链接：https://www.oedro.com/products/yitamotor-running-boards-side-steps-compatible-with-2009-2018-dodge-ram-1500-crew-cab-2019-2024-1500-classic-2010-2025-ram-2500-3500-6in-black-step-rail-nerf-bar-p-8710.html（资料抓取 2026-12-21）
+- 价格：$199.99（标示原价 $399.99）；官网评分 4.66（74 条）
+- 适配（官网原文）：
+  - 2009-2018 Dodge Ram 1500 Crew Cab
+  - 2019-2024 1500 Classic
+  - 2010-2026 Ram 2500 3500
+- 官网卖点（原文）：
+  - Vehicle Compatibility: Precisely engineered to be compatible with 2009-2018 Dodge Ram 1500 Crew Cab, 2019-2024 1500 Classic, 2010-2026 Ram 2500 3500, matching manufacturer-set mounting points for a secure, no-drill installation and reliable performance
+  - Heavy-Duty Rust-Proof Build: Crafted from full stainless steel with reinforced ABS, these 6-inch step rails hold up to 450 lbs, resist rust and corrosion, plus stand strong against rain, mud, and snow
+  - Secure Grip Traction: Oversized pedal grips offer powerful traction to keep boots firmly in place, ensuring safe and stable footing whether conditions are wet, icy, muddy, or dusty, for confident entry and exit every time.
+  - Sharp Style & Easy Care: Black end caps protect against bumps while giving your truck a sleek, finished look. Our side steps feature a stainless steel surface that wipes clean in seconds, keeping your ride looking sharp and ready for the road
+  - Configurable Slider Option: Our reverse-side adjustable slider lets you move the running boards forward or backward to create your ideal stepping position, giving every passenger comfort and convenience on every ride
+  - Professional installation recommended
+- 规格：Automotive Fit Type＝Vehicle Specific Fit；Brand＝YITAMOTOR；Color＝Black；Exterior finish＝Textured Black Powder；Item weight＝19.75 pounds；Load bearing＝450 lbs；Material＝Stainless Steel；Package Dimensions＝90.945 x 6.693 x 11.811 inches；Placement＝Left / Right；Warranty＝1 Year
+- 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/shsnxthomp/SKU_Installation_Guide_1.pdf>)
+- 商品页质保：1 Year
+
 #### OE-YTEPRB-1029｜YITAMOTOR Running Boards Compatible with 2019-2026 Dodge Ram 1500 New Body Crew Cab (Not fit 1500 Classic), Side Steps Nerf Bar Rails, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-running-boards-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-side-steps-nerf-bar-rails-black-p-8423.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-running-boards-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-side-steps-nerf-bar-rails-black-p-8423.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.63（57 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 New Body Crew Cab (Not fit 1500 Classic)
@@ -1366,7 +1417,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2001｜YITAMOTOR Split Drop Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 & 2020-2026 2500HD 3500HD Crew Cab, Black Side Steps with Non-Slip Hexagonal Step Pads, 4-Piece Set
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（103 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado & GMC Sierra 1500 (Excl 2019 Ld/Lt)
@@ -1385,7 +1436,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2002｜YITAMOTOR Split Drop Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 & 2020-2026 2500HD 3500HD Crew Cab, Chrome Side Steps with Non-Slip Hexagonal Step Pads, 4-Piece Set
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（103 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado & GMC Sierra 1500 (Excl 2019 Ld/Lt)
@@ -1404,7 +1455,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2003｜YITAMOTOR Split Drop Running Boards Compatible with 2022-2026 Toyota Tundra CrewMax Cab, Textured Black Stainless Steel Side Steps with Non-Slip Hexagonal Step Pads, Off-Road Design, 4-Piece Set
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（103 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra CrewMax Cab (Note: Only fits CrewMax with 4 full-size doors)
@@ -1422,7 +1473,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2004｜YITAMOTOR Split Drop Running Boards Compatible with 2022-2026 Toyota Tundra CrewMax Cab, Polished Silver Stainless Steel Side Steps with Non-Slip Hexagonal Step Pads, 4-Piece Set
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（103 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra CrewMax Cab
@@ -1440,7 +1491,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2005｜YITAMOTOR Split Drop Running Boards Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500 & 2007-2019 2500HD 3500HD Crew Cab, Black Side Steps with Non-Slip Hexagonal Step Pads, 4-Piece Set
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（103 条）
 - 适配（官网原文）：
   - 2007-2018 Chevy Silverado & GMC Sierra 1500
@@ -1459,7 +1510,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2006｜YITAMOTOR Split Drop Running Boards Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500 & 2007-2019 2500HD 3500HD Crew Cab, Chrome Side Steps with Non-Slip Hexagonal Step Pads, 4-Piece Set
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（103 条）
 - 适配（官网原文）：
   - 2007-2018 Chevy Silverado & GMC Sierra 1500
@@ -1478,7 +1529,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2007｜YITAMOTOR Split Drop Running Boards Compatible with 2015-2026 Chevy Colorado/GMC Canyon Crew Cab, Stainless Steel Side Steps with Non-Slip Textured Black Off-Road Step Pads, 4-Piece Set
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（103 条）
 - 适配（官网原文）：
   - 2015-2026 Chevy Colorado/GMC Canyon Crew Cab
@@ -1498,7 +1549,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2008｜YITAMOTOR Split Drop Running Boards Compatible with 2015-2026 Chevy Colorado/GMC Canyon Crew Cab, Polished Silver Stainless Steel Side Steps with Non-Slip Textured Off-Road Step Pads, 4-Piece Set
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（103 条）
 - 适配（官网原文）：
   - 2015-2026 Chevy Colorado/GMC Canyon Crew Cab
@@ -1518,7 +1569,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2009｜YITAMOTOR Split Drop Running Boards Compatible with 2024-2026 Toyota Tacoma Crew Cab/Double Cab, Textured Black Side Steps with Non-Slip Hexagonal Step Pads, 4-Piece Set
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（103 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma Crew/Double Cab
@@ -1536,7 +1587,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2010｜YITAMOTOR Split Drop Running Boards Compatible with 2024-2026 Toyota Tacoma Crew Cab/Double Cab, Textured Chrome Side Steps with Non-Slip Hexagonal Step Pads, 4-Piece Set
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（103 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma Crew/Double Cab
@@ -1552,28 +1603,9 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/hqcypbgabl/SKU_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
 
-#### OE-YTEPRB-2011｜YITAMOTOR® Drop Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD Crew Cab Carbon Steel Side Steps Nerf Bars Rails(Excl. 2019 1500 LD)
-
-- 链接：https://www.oedro.com/products/-p-7051.html（资料抓取 2026-12-14）
-- 价格：$192.99（标示原价 $399.99）；官网评分 4.67（128 条）
-- 适配（官网原文）：
-  - 2019-2026 Chevrolet Silverado/GMC Sierra 1500 Crew Cab
-  - 2020-2026 Chevrolet Silverado/GMC Sierra 2500HD 3500HD Crew Cab
-- 官网卖点（原文）：
-  - Precise Fit: YITAMOTOR side steps are specifically built for 2019-2026 Chevrolet Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD Crew Cab
-  - Utility & Sharp Design: The 3.5-inch drop-down side steps facilitate easier entry and exit while providing sufficient ground clearance for all road conditions
-  - Built to Last: These nerf bars feature a triple-layered black powder coating for enhanced anti-slip, wear-resistant, rust-resistant, and UV-resistant performance; The unique panel structure also promotes efficient fuel consumption
-  - Heavy-Duty Construction: Made from heavy-duty carbon steel, these side rails are cast into a stylish triangular tube structure for immense sturdiness, boasting a load capacity of up to 400 pounds
-  - No-drill Installation: The package includes 8 brackets, necessary hardware, and installation instructions; The no cutting, no-drilling installation can be quickly completed within 20 minutes
-  - Professional installation recommended
-- 规格：Brand＝YITAMOTOR；Color＝Black；Exterior finish＝Powder Coated；Load bearing＝400 LBS；Material＝Carbon steel；Package Dimensions＝84.64 x 11.41 x 6.29 inches；Placement＝Left / Right；Warranty＝1 Year
-- 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/uzoiraabxi/SKU7051_Installation_Guide_1.pdf>)
-- 商品页质保：1 Year
-
 #### OE-YTEPRB-2012｜YITAMOTOR Drop Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab, 2019-2024 1500 Classic, 2010-2026 Ram 2500/3500 Side Steps Textured Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7052.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7052.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $699.99）；官网评分 4.73（64 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Crew Cab
@@ -1590,13 +1622,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/axakilmhnu/SKU7052_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：How long are these running boards tip to tip thanks（2025-06-11）
     答：The overall length of this sideboard is 85 inches.
 
 #### OE-YTEPRB-2013｜YITAMOTOR® Running Boards Replacement for 2005-2023 Toyota Tacoma Double Cab, Carbon Steel Side Steps Nerf Bars Rails
 
-- 链接：https://www.oedro.com/products/-p-7053.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7053.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $299.99）；官网评分 4.82（122 条）
 - 适配（官网原文）：
   - 2005-2023 Toyota Tacoma Double Cab
@@ -1611,7 +1643,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；DIY instructions ×1；Mounting bracket ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/usrejjdcro/SKU7053_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：How much drop down is step（2026-08-28）
     答：This YITAMOTOR model has a 3.5-inch drop-down step from the mounting level, making it easier to step in and out of the Tacoma.
   - 问：Are these ok for a 4 foot bed?（2025-10-08）
@@ -1621,7 +1653,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2014｜YITAMOTOR Running Boards Replacement for 2022-2026 Toyota Tundra CrewMax Cab, Carbon Steel Side Steps Nerf Bars Rails (Only for Truck w/ 2X 3/4 Size Rear Doors)
 
-- 链接：https://www.oedro.com/products/-p-7054.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7054.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $699.99）；官网评分 4.82（121 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra CrewMax Cab
@@ -1639,7 +1671,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2015｜YITAMOTOR Running Boards for 2024-2026 Toyota Tacoma Double Cab Crew Cab 3.5" Textured Black Drop-Down Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-running-boards-for-2024-2025-toyota-tacoma-double-cab-35-inch-textured-black-drop-down-side-steps-nerf-bars-p-7374.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-running-boards-for-2024-2025-toyota-tacoma-double-cab-35-inch-textured-black-drop-down-side-steps-nerf-bars-p-7374.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $299.99）；官网评分 4.64（100 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma double cab Crew Cab with 4 full-size door
@@ -1656,13 +1688,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/crdngyxjeu/SKU7374_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：This running boards is fit for a Tacoma 2025 4x2 double cab（2025-07-24）
     答：Yes, it fits to.
 
 #### OE-YTEPRB-2016｜YITAMOTOR Running Boards Fits 2015–2026 Chevy Colorado & GMC Canyon Crew Cab 3.5" Carbon Steel Drop Step Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-running-boards-fits-20152025-chevy-colorado-and-gmc-canyon-crew-cab-35-inch-carbon-steel-drop-step-side-steps-nerf-bars-p-7375.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-running-boards-fits-20152025-chevy-colorado-and-gmc-canyon-crew-cab-35-inch-carbon-steel-drop-step-side-steps-nerf-bars-p-7375.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $299.99）；官网评分 4.65（68 条）
 - 适配（官网原文）：
   - 2015 - 2026 Chevy Colorado/Gmc Canyon Crew Cab models with 4 full-size doors
@@ -1679,13 +1711,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ubqiwihuyd/SKU7375_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Does it require any drilling（2026-09-25）
     答：No drilling is required. These running boards are designed for a bolt-on installation using the factory mounting points and included brackets and hardware.
 
 #### OE-YTEPRB-2017｜YITAMOTOR Running Boards Compatible with 2019-2026 Ram 1500 Crew Cab | New Body Style Drop Steps Side Steps Textured Black Nerf Bars (Not Fit Classic)
 
-- 链接：https://www.oedro.com/products/yitamotor-textured-black-running-boards-fits-20192025-ram-1500-crew-cab-new-body-style-only-excludes-classic-drop-down-tubular-side-steps-nerf-bars-p-7376.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-textured-black-running-boards-fits-20192025-ram-1500-crew-cab-new-body-style-only-excludes-classic-drop-down-tubular-side-steps-nerf-bars-p-7376.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $309.99）；官网评分 4.79（110 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 Crew Cab w/ 4 Full-Size Doors (Not for Quad Cab)
@@ -1703,7 +1735,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-2018｜YITAMOTOR Drop-Down Running Boards Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500 & 2007-2019 2500HD/3500HD Crew Cab, Carbon Steel Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-drop-down-side-steps-fits-20072018-silverado-and-sierra-1500-crew-cab-20072019-2500hd3500hd-crew-cab-carbon-steel-nerf-bars-running-boards-p-7377.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-drop-down-side-steps-fits-20072018-silverado-and-sierra-1500-crew-cab-20072019-2500hd3500hd-crew-cab-carbon-steel-nerf-bars-running-boards-p-7377.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $299.99）；官网评分 4.65（106 条）
 - 适配（官网原文）：
   - 2007-2018 Chevy Silverado/GMC Sierra 1500 Crew Cab
@@ -1720,13 +1752,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/kbxhxqzawt/SKU7377_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：I have 2019 2500hd diesel with the def tank on the passenger side. Would it fit?（2026-03-07）
     答：Not fit to.
 
 #### OE-YTEPRB-3026｜YITAMOTOR® 6" Chrome Running Boards for 2019-2026 Dodge Ram 1500 Quad Cab/Extended Cab (New Body Style, Excl. Classic), Nerf Bars Side Steps
 
-- 链接：https://www.oedro.com/products/-p-7056.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7056.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $299.99）；官网评分 4.67（120 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 Quad Cab/ Extended Cab New Body Style Side Step Nerf Bars (Exclude Classic)
@@ -1747,7 +1779,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-3036｜YITAMOTOR® Running Boards Compatible with 2007-2021 Toyota Tundra Double Cab Side Steps Nerf Bars Side Bars 6 inches
 
-- 链接：https://www.oedro.com/products/-p-7057.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7057.html（资料抓取 2026-12-21）
 - 价格：$175.99（标示原价 $699.99）；官网评分 4.83（120 条）
 - 适配（官网原文）：
   - 2007-2021 Toyota Tundra Double Cab
@@ -1766,13 +1798,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/gwwvrlqyiz/SKU7057_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：How long are these running boards（2025-06-28）
     答：The length of this sideboard is 82\'\'.
 
 #### OE-YTEPRB-3058｜YITAMOTOR® 6.5 inches Running Boards Compatible with 2024-2026 Toyota Tacoma Double Cab Side Step Nerf Bars with 8 Brackes
 
-- 链接：https://www.oedro.com/products/-p-7058.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7058.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.68（117 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma Double Cab with 4 full-size doors
@@ -1793,7 +1825,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-3059｜YITAMOTOR 6 inch Running Boards Compatible with 2024-2026 Toyota Tacoma Double Cab Pickup 4-Door Nerf Bars Side Steps Step Bars
 
-- 链接：https://www.oedro.com/products/-p-7059.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7059.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.69（77 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma Double Cab
@@ -1814,7 +1846,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-4006｜YITAMOTOR® 6 Inches Running Boards Replacement for 2015-2026 Ford F150 SuperCrew Cab, 2017-2026 F250 F350 Crew Cab, Side Steps Stainless Steel Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7060.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7060.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.67（114 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F150 Supercrew Cab
@@ -1833,7 +1865,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-4007｜YITAMOTOR® 6 Inches Running Boards Replacement for 1999-2016 Ford F250 F350 Super Duty Crew Cab, Side Steps Stainless Steel Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7061.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7061.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（15 条）
 - 适配（官网原文）：
   - 1999-2016 Ford F-250 F-350 Super Duty Crew Cab
@@ -1851,8 +1883,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-4008｜YITAMOTOR® 6 Inches Running Boards Replacement for 2004-2014 Ford F150 SuperCrew Cab Side Steps Stainless Steel Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7062.html（资料抓取 2026-12-14）
-- 价格：$189.99（标示原价 $699.99）；官网评分 4.81（113 条）
+- 链接：https://www.oedro.com/products/-p-7062.html（资料抓取 2026-12-21）
+- 价格：$189.99（标示原价 $399.99）；官网评分 4.81（113 条）
 - 适配（官网原文）：
   - 2004-2014 Ford F-150 Super Crew Cab
 - 官网卖点（原文）：
@@ -1866,14 +1898,14 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/nblxtcrmuf/SKU7062_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Mine is not a 4x4 will it fit（2025-05-01）
     答：Your 4x2 2004-2014 Ford F-150 SuperCrew can be fully equipped with this side step without worrying about the impact of the driving mode.
 
 #### OE-YTEPRB-4009｜YITAMOTOR® 6 Inches Running Boards Compatible with 2019-2026 Ram 1500 New Body Crew Cab Side Steps Stainless Steel Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7063.html（资料抓取 2026-12-14）
-- 价格：$189.99（标示原价 $399.99）；官网评分 4.53（15 条）
+- 链接：https://www.oedro.com/products/-p-7063.html（资料抓取 2026-12-21）
+- 价格：$189.99（标示原价 $399.99）；官网评分 4.81（123 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 crew cab new body style
 - 官网卖点（原文）：
@@ -1887,7 +1919,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xzrdckiovq/SKU7063_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：just purchased a 2025 dodge ram 1500 laramie will these fit my truck（2026-10-04）
     答：Yes, these running boards should fit your 2025 Ram 1500 Laramie Crew Cab, provided your truck is the \"New Body\" style (which a 2025 Laramie would be).
   - 问：Just purchased a 2026 Ram 1500 Crew Cab Will these fit（2026-06-27）
@@ -1897,7 +1929,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-4010｜YITAMOTOR 6 Inches Running Boards Replacement for 2015-2026 Ford F150 SuperCrew Cab, 2017-2026 F250 F350 Crew Cab, Side Steps Textured Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7064.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7064.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $699.99）；官网评分 4.67（120 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F-150 crew Cab
@@ -1913,7 +1945,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/izmsihbimr/SKU7064_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Estos quedan en Ford 2017 super duty f-250（2025-07-26）
     答：Yes, it fits to.
   - 问：Will these running boards work for a 2 door 2020 Ford f150 crew cab?（2025-06-18）
@@ -1921,7 +1953,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-4011｜YITAMOTOR® 6 Inches Running Boards Replacement for 1999-2016 Ford F250 F350 Super Duty Crew Cab, Side Steps Textured Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7065.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7065.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.78（120 条）
 - 适配（官网原文）：
   - 1999-2016 Ford F-250 F-350 supercrew cab
@@ -1936,7 +1968,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mjoxptygwj/SKU7065_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Do you make the running board to go wheel to wheel for the Ford F250? Mine is a 2008 crew cab（2025-06-14）
     答：Yes, it fits to.
   - 问：Will this fit a 2016 f150?（2025-06-13）
@@ -1944,7 +1976,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-4012｜YITAMOTOR® 6 Inches Running Boards Replacement for 2004-2014 Ford F150 SuperCrew Cab Side Steps Textured Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7066.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7066.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.64（22 条）
 - 适配（官网原文）：
   - 2004-2014 Ford F-150 SuperCrew Cab
@@ -1962,7 +1994,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-4013｜YITAMOTOR 6 Inches Running Boards Compatible with 2019-2026 Ram 1500 New Body Crew Cab Side Steps Textured Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7067.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7067.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $699.99）；官网评分 4.67（82 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 crew cab new body style
@@ -1977,13 +2009,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/liqhdcuiax/SKU7067_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Do these fit 2022 Dodge Ram Quad cab w/ 6\'4\"\" bed（2025-06-27）
     答：No fit to
 
 #### OE-YTEPRB-4014｜YITAMOTOR® 6 Inches Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab, 2019-2024 1500 Classic, 2010-2026 Ram 2500/3500 Side Steps Textured Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7068.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7068.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（123 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Crew Cab
@@ -2003,7 +2035,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-4015｜YITAMOTOR® 6 Inches Running Boards Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500 Crew Cab & 2007-2019 2500HD 3500HD Crew Cab Side Steps Textured Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7069.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7069.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $699.99）；官网评分 4.66（83 条）
 - 适配（官网原文）：
   - 2007-2018 Chevrolet Silverado/GMC Sierra 1500 Crew Cab
@@ -2020,7 +2052,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/pvpxeybnay/SKU7069_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：I want to make sure these will fit my 2015 Silverado 2500HD - LT thanks（2025-11-13）
     答：Yes, it fits to.
   - 问：Do you have any that fit 2017 Chevy Duramax with DEF tank?（2025-07-16）
@@ -2030,7 +2062,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-4016｜YITAMOTOR 6 Inches Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD Crew Cab Side Steps Textured Black Nerf Bars(Excl. 2019 1500 LD)
 
-- 链接：https://www.oedro.com/products/-p-7070.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7070.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.69（89 条）
 - 适配（官网原文）：
   - 2019-2026 Chevrolet Silverado/GMC Sierra 1500 Crew Cab
@@ -2046,13 +2078,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/pltwsnwcfc/SKU7070_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Do u have these for a 2026 sierra double cab（2026-02-17）
     答：Not fit to.
 
 #### OE-YTEPRB-4017｜YITAMOTOR® 6 Inches Running Boards Replacement for 2015-2026 Chevy Colorado/GMC Canyon Crew Cab, Side Steps Textured Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7071.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7071.html（资料抓取 2026-12-21）
 - 价格：$175.99（标示原价 $699.99）；官网评分 4.67（85 条）
 - 适配（官网原文）：
   - 2015-2026 Chevy Colorado
@@ -2068,7 +2100,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/jhktfjqoek/SKU7071_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：Will these fit a 2025 Chevy Colorado Z71?（2025-10-12）
     答：Yes,it fits to.
   - 问：Can I get a set of instructions to make sure these will fit my 2024 Chevy Colorado Trail Boss?（2025-05-13）
@@ -2078,7 +2110,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-4018｜YITAMOTOR 6 Inches Running Boards Compatible with 2024-2026 Toyota Tacoma Double Cab Side Steps Stainless Steel Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-2024-2025-toyota-tacoma-double-cab-side-steps-stainless-steel-nerf-bars-p-7830.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-2024-2025-toyota-tacoma-double-cab-side-steps-stainless-steel-nerf-bars-p-7830.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.67（121 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma Double Cab
@@ -2093,13 +2125,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/syqzxhwxjk/SKU7830_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Does your product come with bolts, hardware etc（2026-02-22）
     答：The product packaging typically includes all the bolts, hardware accessories, and brackets required for installation, eliminating the need for separate purchases.
 
 #### OE-YTEPRB-5001｜YITAMOTOR 6-Inch Running Boards Compatible with 2009-2018 Ram 1500 Crew Cab, 2019-2024 Ram 1500 Classic & 2010-2026 Ram 2500/3500 Crew Cab, Textured Black Side Steps, Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.83（114 条）
 - 适配（官网原文）：
   - 2009-2018 RAM 1500
@@ -2119,7 +2151,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5002｜YITAMOTOR 6-Inch Running Boards Compatible with 2019-2026 Ram 1500 Crew Cab (New Body Style), Textured Black Side Steps, Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.78（114 条）
 - 适配（官网原文）：
   - 2019-2026 RAM 1500 New Body Crew Cab
@@ -2137,7 +2169,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5003｜YITAMOTOR 6-Inch Running Boards Compatible with 2024-2026 Toyota Tacoma Crew Cab/Double Cab, Textured Black Side Steps, New Body Style, Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.78（114 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma Crew/Double Cab
@@ -2155,7 +2187,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5005｜YITAMOTOR 6.5-Inch Stainless Steel Running Boards Compatible with 2009-2014 Ford F-150 SuperCrew Cab, Black Powder-Coated Side Steps, Nerf Bars, Slide-Mount
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.78（114 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F-150 crew Cab
@@ -2175,7 +2207,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5006｜YITAMOTOR 6-Inch Running Boards Compatible with 2007-2018 Chevrolet Silverado 1500 & GMC Sierra 1500, 2007-2019 Chevrolet Silverado 2500HD/3500HD & GMC Sierra 2500HD/3500HD Crew Cab, Textured Black Side Steps, Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.8（114 条）
 - 适配（官网原文）：
   - 2007-2018 Chevrolet Silverado & GMC Sierra 1500 Crew Cab
@@ -2194,7 +2226,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5007｜YITAMOTOR 6-Inch Running Boards Compatible with 2019-2026 Chevy Silverado 1500 & GMC Sierra 1500, 2020-2026 Chevrolet Silverado 2500HD/3500HD & GMC Sierra 2500HD/3500HD Crew Cab, Textured Black Side Steps, Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.68（114 条）
 - 适配（官网原文）：
   - 2019-2026 Chevrolet Silverado & GMC Sierra 1500 Crew Cab
@@ -2213,7 +2245,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5008｜YITAMOTOR 6.5-Inch Stainless Steel Running Boards Compatible with 2022-2026 Toyota Tundra CrewMax Cab, Black Powder-Coated Side Steps, Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.69（114 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra Crewmax Cab
@@ -2233,7 +2265,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5009｜YITAMOTOR 6-Inch Running Boards Compatible with 2019-2026 Ram 1500 Crew Cab (New Body Style), Textured Chrome Side Steps, Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.68（114 条）
 - 适配（官网原文）：
   - 2019-2026 RAM 1500 New Body Crew Cab
@@ -2251,7 +2283,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5010｜YITAMOTOR 6-Inch Running Boards Compatible with 2024-2026 Toyota Tacoma Double Cab, Textured Chrome Side Steps, Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.68（114 条）
 - 适配（官网原文）：
   - 2024-2026 Tacoma Double/Crew Cab
@@ -2269,7 +2301,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5011｜YITAMOTOR 6.5-Inch Stainless Steel Running Boards Compatible with 2015-2026 Ford F-150 SuperCrew Cab & 2017-2026 Ford F-250/F-350 SuperCrew Cab, Chrome Side Steps, Polished Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.71（114 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F-150 crew Cab
@@ -2290,7 +2322,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5012｜YITAMOTOR 6.5-Inch Stainless Steel Running Boards Compatible with 2009-2014 Ford F-150 SuperCrew Cab, Chrome Side Steps, Polished Nerf Bars, Slide-Mount
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.71（114 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F150 SuperCrew Cab
@@ -2310,7 +2342,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5013｜YITAMOTOR 6-Inch Running Boards Compatible with 2019-2026 Chevy Silverado 1500 & GMC Sierra 1500, 2020-2026 Chevrolet Silverado 2500HD/3500HD & GMC Sierra 2500HD/3500HD Crew Cab, Textured Chrome Nerf Bars, Side Steps
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.71（114 条）
 - 适配（官网原文）：
   - 2019-2026 Chevrolet Silverado & GMC Sierra 1500 Crew Cab
@@ -2329,7 +2361,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5014｜YITAMOTOR 6.5-Inch Stainless Steel Running Boards Compatible with 2015-2026 Chevrolet Colorado & GMC Canyon Crew Cab, 4-Door Silver Side Steps, Bolt-On Nerf Bars, Easy Access Rails
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.71（114 条）
 - 适配（官网原文）：
   - 2015-2026 Chevy Colorado /GMC Canyon Crew Cab
@@ -2349,7 +2381,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5015｜YITAMOTOR Running Boards Compatible with 2019-2026 Silverado/Sierra 1500 | Double/Extended Cab Chevy Silverado/GMC Sierra 2020-2026 2500HD 3500HD, 6 inch Side Steps Black Step Bars Nerf Bar
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2024-2026-tacoma-double-cab-textured-black-step-rails-nerf-bars-p-8714.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2024-2026-tacoma-double-cab-textured-black-step-rails-nerf-bars-p-8714.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.89（62 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado/GMC Sierra 1500
@@ -2368,7 +2400,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5016｜YITAMOTOR 6" Running Boards Fit for Toyota Tundra Double Cab 2022-2026 | Textured Black Side Steps, Bolt on 450lbs Heavy-Duty Nerf Bars, Rustproof Anti-slip Truck Rails
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2024-2026-tacoma-double-cab-textured-black-step-rails-nerf-bars-p-8714.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2024-2026-tacoma-double-cab-textured-black-step-rails-nerf-bars-p-8714.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.9（60 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra Double Cab
@@ -2386,7 +2418,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5018｜YITAMOTOR Running Boards Compatible with 2019-2026 Ram 1500 Crew Cab | 6 inch Side Steps Chrome Step Bars Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2024-2026-tacoma-double-cab-textured-black-step-rails-nerf-bars-p-8714.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2024-2026-tacoma-double-cab-textured-black-step-rails-nerf-bars-p-8714.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.8（55 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 Crew Cab
@@ -2404,8 +2436,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5019｜YITAMOTOR 6 Inches Running Boards Chorme for 22-26 Tundra Crewmax Cab | 4 Full Size Doors, Stainless Steel Side Steps, Bolt on 450lbs Rust Resistance Nerf Bars, Anti-slip Truck Rails
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2024-2026-tacoma-double-cab-textured-black-step-rails-nerf-bars-p-8714.html（资料抓取 2026-12-14）
-- 价格：$199.99（标示原价 $399.99）；官网评分 4.84（38 条）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2024-2026-tacoma-double-cab-textured-black-step-rails-nerf-bars-p-8714.html（资料抓取 2026-12-21）
+- 价格：$199.99（标示原价 $399.99）；官网评分 4.84（63 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra Crewmax Cab
 - 官网卖点（原文）：
@@ -2422,7 +2454,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5020｜YITAMOTOR Running Boards Compatible with 2019-2026 Silverado/Sierra 1500 | Crew Cab Chevy Silverado/GMC Sierra 2020-2026 2500HD 3500HD, 6 inch Side Steps Chrome Step Bars Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2024-2026-tacoma-double-cab-textured-black-step-rails-nerf-bars-p-8714.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2024-2026-tacoma-double-cab-textured-black-step-rails-nerf-bars-p-8714.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.8（60 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado/GMC Sierra 1500
@@ -2441,7 +2473,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5021｜YITAMOTOR Running Boards Compatible with 2024-2026 Tacoma Double/Crew Cab | Side Steps 6 Inch Textured Black Step Bars Rails Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-textured-black-step-rails-nerf-bars-p-8398.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-textured-black-step-rails-nerf-bars-p-8398.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.78（58 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma Double/Crew Cab
@@ -2459,7 +2491,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5022｜YITAMOTOR Running Boards Compatible with 2019-2026 Ram 1500 Crew Cab | 6 Inches Side Steps Textured Chrome Step Bars Rails Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-textured-black-step-rails-nerf-bars-p-8398.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-textured-black-step-rails-nerf-bars-p-8398.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.79（62 条）
 - 适配（官网原文）：
   - 2019-2026 Ram 1500 Crew Cab
@@ -2477,7 +2509,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5023｜YITAMOTOR Running Boards Compatible with 2024-2026 Tacoma Double/Crew Cab | 6 Inches Side Steps Textured Chrome Step Bars Rails Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-textured-black-step-rails-nerf-bars-p-8398.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-textured-black-step-rails-nerf-bars-p-8398.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.79（62 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma Double/Crew Cab
@@ -2495,8 +2527,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5024｜YITAMOTOR Running Boards Anti-Rust Compatible with 2022-2026 Tundra Crewmax | 4 Full Size Doors, Stainless Steel Side Steps, Bolt on 450lbs Rust Resistance Nerf Bars, Anti-slip Truck Rails
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-textured-black-step-rails-nerf-bars-p-8398.html（资料抓取 2026-12-14）
-- 价格：$199.99（标示原价 $399.99）；官网评分 4.71（38 条）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-textured-black-step-rails-nerf-bars-p-8398.html（资料抓取 2026-12-21）
+- 价格：$199.99（标示原价 $399.99）；官网评分 4.76（63 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra Crewmax Cab
 - 官网卖点（原文）：
@@ -2513,7 +2545,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5025｜YITAMOTOR 6" Running Boards Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500 Crew Cab & 2007-2019 2500HD/3500HD Crew Cab, Black Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-2024-2025-toyota-tacoma-double-cab-black-side-steps-nerf-bar-rails-p-7831.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-2024-2025-toyota-tacoma-double-cab-black-side-steps-nerf-bar-rails-p-7831.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.68（76 条）
 - 适配（官网原文）：
   - 2007-2018 Chevy Silverado/GMC Sierra 1500
@@ -2532,7 +2564,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5026｜YITAMOTOR 6" Running Boards Compatible with 2019-2026 Ram 1500 Crew Cab, Chrome Side Steps Nerf Bars Step Rails
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.72（79 条）
 - 适配（官网原文）：
   - 2019-2026 RAM 1500 Crew Cab
@@ -2547,14 +2579,14 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；DIY instructions ×1；Mounting bracket ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/foldjwwpvw/SKU_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Is there any drilling required to install these running boards?（2026-08-24）
     答：No drilling is required. These running boards use the factory mounting points and a bolt-on/slider design, so installation only requires tightening the included hardware.
 
 #### OE-YTEPRB-5027｜YITAMOTOR 6" Running Boards Compatible with 2024-2026 Toyota Tacoma Crew Cab/Double Cab, Black Side Steps Nerf Bars Step Rails
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
-- 价格：$199.99（标示原价 $399.99）；官网评分 4.68（60 条）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
+- 价格：$199.99（标示原价 $399.99）；官网评分 4.73（80 条）
 - 适配（官网原文）：
   - 2024-2026 Tacoma Crew/Double Cab
 - 官网卖点（原文）：
@@ -2571,7 +2603,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5028｜YITAMOTOR 6-Inch Stainless Steel Running Boards for 2022–2026 Toyota Tundra CrewMax Cab, Chrome
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.86（116 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra Crewmax Cab
@@ -2589,7 +2621,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5029｜YITAMOTOR Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 & 2020-2026 2500HD/3500HD Double Cab Black Stainless Steel Step Bars Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7082.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7082.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.7（77 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado/GMC Sierra 1500 Double Cab
@@ -2608,7 +2640,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5030｜YITAMOTOR Running Boards Compatible with 2024-2026 Tacoma Crew/Double Cab
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.71（78 条）
 - 适配（官网原文）：
   - 2024-2026 Tacoma Crew/Double Cab
@@ -2626,7 +2658,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5031｜YITAMOTOR Running Boards Compatible with 2019-2026 RAM 1500 Crew Cab
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.68（72 条）
 - 适配（官网原文）：
   - 2019-2026 RAM 1500 New Body Crew Cab
@@ -2644,7 +2676,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5032｜YITAMOTOR 6-Inch Stainless Steel Running Boards for 2022–2026 Toyota Tundra CrewMax, Chrome, No-Drill Bolt-On
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.86（116 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra Crewmax Cab
@@ -2662,7 +2694,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5033｜YITAMOTOR Running Boards Compatible with 2019-2026 Silverado/Sierra 1500 & 2020-2026 2500HD 3500HD Crew Cab Chrome Stainless Steel Step Bars Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.75（80 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado/GMC Sierra 1500
@@ -2681,7 +2713,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5035｜YITAMOTOR Running Boards Compatible with 2019-2026 Silverado/Sierra 1500 | Double/Extended Cab Chevy Silverado/GMC Sierra 2020-2026 2500HD 3500HD, 6 inches Black Side Steps Nerf Bar Step Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-running-boards-side-steps-compatible-with-2009-2018-dodge-ram-1500-crew-cab-2019-2024-1500-classic-2010-2025-ram-2500-3500-6in-black-step-rail-nerf-bar-p-8710.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-running-boards-side-steps-compatible-with-2009-2018-dodge-ram-1500-crew-cab-2019-2024-1500-classic-2010-2025-ram-2500-3500-6in-black-step-rail-nerf-bar-p-8710.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.71（55 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado/GMC Sierra 1500
@@ -2700,7 +2732,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5036｜YITAMOTOR Running Boards Replacement for 2015-2026 Ford F150 Super Cab
 
-- 链接：https://www.oedro.com/products/-p-7064.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7064.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.72（78 条）
 - 适配（官网原文）：
   - 2015-2026 ford f-150 super cab
@@ -2719,7 +2751,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5048｜YITAMOTOR 6" Running Boards Compatible with 2015-2026 Ford F-150 SuperCrew & 2017-2026 Ford F-250/F-350 Crew Cab, Textured Black Side Steps Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2015-2025-ford-f150-supercrew-cab-2017-2024-f250-f350-crew-cab-textured-black-step-rails-nerf-bars-p-8392.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2015-2025-ford-f150-supercrew-cab-2017-2024-f250-f350-crew-cab-textured-black-step-rails-nerf-bars-p-8392.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $699.99）；官网评分 4.82（100 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F150 SuperCrew Cab
@@ -2738,7 +2770,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5049｜YITAMOTOR 6 Inch Running Boards Side Steps Compatible with 2004-2014 Ford F150 SuperCrew Cab - Textured Black Step Rails Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2004-2014-ford-f150-supercrew-cab-textured-black-step-rails-nerf-bars-p-8512.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2004-2014-ford-f150-supercrew-cab-textured-black-step-rails-nerf-bars-p-8512.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $699.99）；官网评分 4.71（68 条）
 - 适配（官网原文）：
   - 2004-2014 Ford F150 SuperCrew Cab
@@ -2756,7 +2788,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5050｜YITAMOTOR 6 Inch Running Boards Side Steps Compatible with 2022-2026 Toyota Tundra CrewMax Cab - Textured Black Step Rails Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2022-2025-toyota-tundra-crewmax-cab-textured-black-step-rails-nerf-bars-p-8395.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2022-2025-toyota-tundra-crewmax-cab-textured-black-step-rails-nerf-bars-p-8395.html（资料抓取 2026-12-21）
 - 价格：$229.99（标示原价 $699.99）；官网评分 4.63（63 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra CrewMax Cab
@@ -2774,7 +2806,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5051｜YITAMOTOR 6 Inch Running Boards Side Steps Compatible with 2015-2026 Chevy Colorado/GMC Canyon Crew Cab - Textured Black Step Rails Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2015-2025-chevy-coloradogmc-canyon-crew-cab-textured-black-step-rails-nerf-bars-p-8397.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2015-2025-chevy-coloradogmc-canyon-crew-cab-textured-black-step-rails-nerf-bars-p-8397.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.8（65 条）
 - 适配（官网原文）：
   - 2015-2026 Chevrolet Colorado /GMC Canyon Crew Cab
@@ -2792,7 +2824,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5052｜YITAMOTOR 6 Inch Running Boards Side Steps Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD Crew Cab - Textured Black Step Rails Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-chevy-silveradogmc-sierra-1500-crew-cab-2020-2025-2500hd-3500hd-crew-cab-textured-black-step-rails-nerf-bars-p-8275.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-chevy-silveradogmc-sierra-1500-crew-cab-2020-2025-2500hd-3500hd-crew-cab-textured-black-step-rails-nerf-bars-p-8275.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.67（24 条）
 - 适配（官网原文）：
   - 2019-2026 Chevrolet Silverado /GMC Sierra 1500 Crew Cab
@@ -2811,7 +2843,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5053｜YITAMOTOR 6 Inch Running Boards Side Steps Compatible with 2009-2018 Dodge Ram 1500 Crew Cab/ 2019-2024 1500 Classic/ 2010-2026 Ram 2500 3500 - Black Step Rail Nerf Bar
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2009-2018-dodge-ram-1500-crew-cab-2019-2024-1500-classic-2010-2025-ram-2500-3500-black-step-rail-nerf-bar-p-8513.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2009-2018-dodge-ram-1500-crew-cab-2019-2024-1500-classic-2010-2025-ram-2500-3500-black-step-rail-nerf-bar-p-8513.html（资料抓取 2026-12-21）
 - 价格：$229.99（标示原价 $699.99）；官网评分 4.73（71 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Crew Cab
@@ -2831,8 +2863,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-5054｜YITAMOTOR 6 Inch Running Boards Side Steps Compatible with 2019-2026 Dodge Ram 1500 New Body Crew Cab (Not fit 1500 Classic) - Textured Black Step Rails Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-textured-black-step-rails-nerf-bars-p-8398.html（资料抓取 2026-12-14）
-- 价格：$209.99（标示原价 $699.99）；官网评分 4.81（90 条）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-textured-black-step-rails-nerf-bars-p-8398.html（资料抓取 2026-12-21）
+- 价格：$209.99（标示原价 $399.99）；官网评分 4.81（90 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 New Body Crew Cab (Not fit 1500 Classic)
 - 官网卖点（原文）：
@@ -2846,13 +2878,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xfcwgshmme/SKU_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Will these fit a 2020 dodge 1500 bighorn club cab（2026-03-15）
     答：Not fit to.
 
 #### OE-YTEPRB-6001｜YITAMOTOR Running Boards & Side Step Compatible with 2018-2026 Jeep Wrangler JL 4 Door, Black Powder Coated Nerf Bar with Two-Stair for Roof Operation
 
-- 链接：https://www.oedro.com/products/-p-7072.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7072.html（资料抓取 2026-12-21）
 - 价格：$259.99（标示原价 $699.99）；官网评分 4.85（47 条）
 - 适配（官网原文）：
   - 2018-2026 Jeep Wrangler JL 4 Door Side Steps
@@ -2868,7 +2900,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 安装：安装方式 Bolt-on
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xyaldztfwx/SKU7072_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-12-14）：
+- 官网问答（5 条，抓取 2026-12-21）：
   - 问：Will these fit on a 2013 Jeep Wrangler Sahara???（2026-02-21）
     答：Not fit to.
   - 问：Would this fit a 2020 Jeep wrangler unlimited 4 door?（2025-08-02）
@@ -2882,7 +2914,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6002｜YITAMOTOR Running Boards & Side Steps Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body Style, Black Powder Coated Nerf Bar with Two-Stair for Roof Operation
 
-- 链接：https://www.oedro.com/products/-p-7073.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7073.html（资料抓取 2026-12-21）
 - 价格：$299.99（标示原价 $699.99）；官网评分 4.69（88 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 Crew Cab New Body Style Side Steps
@@ -2897,7 +2929,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/huikcqtpoh/SKU7073_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（6 条，抓取 2026-12-14）：
+- 官网问答（6 条，抓取 2026-12-21）：
   - 问：Will these fit a 2025 Dodge Ram Laramie quad cab?（2026-06-18）
     答：No, these running boards are designed for Crew Cab models and will not fit a 2025 Ram 1500 Laramie Quad Cab.
   - 问：Will this fit 2025 Ram 1500（2025-07-23）
@@ -2913,7 +2945,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6003｜YITAMOTOR Running Boards & Side Steps Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500 HD, Black Powder Coated Nerf Bar with Two-Stair
 
-- 链接：https://www.oedro.com/products/-p-7074.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7074.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $699.99）；官网评分 4.7（63 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab
@@ -2932,7 +2964,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6004｜YITAMOTOR Running Boards & Side Steps Compatible with 2009-2018 Dodge Ram 1500 Crew Cab, 2019-2024 1500 Classic, 2010-2026 2500/3500, Black Powder Coated Nerf Bars, Two-Stair for Roof Operation
 
-- 链接：https://www.oedro.com/products/-p-7075.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7075.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $699.99）；官网评分 4.78（49 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Crew Cab
@@ -2949,7 +2981,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/rjrxbczyns/SKU7075_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（8 条，抓取 2026-12-14）：
+- 官网问答（8 条，抓取 2026-12-21）：
   - 问：Are these compatible with 2022 Ram 2500 tradesman crew cab trucks. I have the new body style 5th Gen.（2026-08-05）
     答：Yes, these running boards are compatible with the 2022 Ram 2500 Tradesman Crew Cab, including the 5th-generation body style.
   - 问：will this running boards fit a toyota tacoma SR5 2025（2025-07-06）
@@ -2965,7 +2997,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6005｜YITAMOTOR® Black Nerf Bars & Side Steps for 2007-2018 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2007-2019 2500/3500HD, Two-Step Roof Access Running Boards
 
-- 链接：https://www.oedro.com/products/-p-7076.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7076.html（资料抓取 2026-12-21）
 - 价格：$280.99（标示原价 $699.99）；官网评分 4.75（57 条）
 - 适配（官网原文）：
   - 2007-2018 Chevy Silverado/GMC Sierra 1500 Crew Cab
@@ -2981,7 +3013,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xrmxpsgont/SKU7076_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：Will they fit on 2017 2500hd crew duramax diesel with passenger side def tank（2026-08-16）
     答：No. These running boards do not fit the 2017 Silverado 2500HD Duramax with the passenger-side DEF tank.
   - 问：Will these work on my diesel, 2018 GMC 2500 HD 4 door truck?（2026-06-04）
@@ -2991,7 +3023,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6006｜YITAMOTOR Running Boards & Side Steps Compatible with 2022-2026 Toyota Tundra CrewMax Cab, Black Powder Coated Nerf Bar, Two-Stair for Roof Operation
 
-- 链接：https://www.oedro.com/products/-p-7077.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7077.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $699.99）；官网评分 4.79（73 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra CrewMax Cab
@@ -3009,7 +3041,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6007｜YITAMOTOR® Running Boards & Side Steps Compatible with 2015-2026 Ford F150, 2017-2026 F250 F350 Super Duty Supercrew Cab, Black Powder Coated Nerf Bars, Two-Stair for Roof Operation
 
-- 链接：https://www.oedro.com/products/-p-7078.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7078.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $699.99）；官网评分 4.81（99 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F150 Super Crew Cab
@@ -3028,7 +3060,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6008｜YITAMOTOR® Running Boards & Side Steps Compatible with 2005-2023 Toyota Tacoma Double Cab, Black Powder Coated Nerf Bars, Two-Stair for Roof Operation
 
-- 链接：https://www.oedro.com/products/-p-7079.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7079.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $699.99）；官网评分 4.83（115 条）
 - 适配（官网原文）：
   - 2005-2023 Toyota Tacoma Double Cab
@@ -3046,7 +3078,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6009｜YITAMOTOR Side Steps & Running Boards Fits 2007–2018 Jeep Wrangler JK/JKU 4-Door Dual-Level Black Nerf Bars with Roof Access Design
 
-- 链接：https://www.oedro.com/products/yitamotor-side-steps-and-running-boards-fits-20072018-jeep-wrangler-jkjku-4-door-dual-level-black-nerf-bars-with-roof-access-design-p-7378.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-side-steps-and-running-boards-fits-20072018-jeep-wrangler-jkjku-4-door-dual-level-black-nerf-bars-with-roof-access-design-p-7378.html（资料抓取 2026-12-21）
 - 价格：$259.99（标示原价 $499.99）；官网评分 4.71（65 条）
 - 适配（官网原文）：
   - 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 Jeep Wrangler JK 4 Door
@@ -3066,7 +3098,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6010｜YITAMOTOR Dual-Level Side Steps Fits 2015–2026 Chevy Colorado & GMC Canyon Crew Cab Black Powder-Coated Running Boards with Two-Tier Nerf Bar Design
 
-- 链接：https://www.oedro.com/products/yitamotor-dual-level-side-steps-fits-20152025-chevy-colorado-and-gmc-canyon-crew-cab-black-powder-coated-running-boards-with-two-tier-nerf-bar-design-p-7379.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dual-level-side-steps-fits-20152025-chevy-colorado-and-gmc-canyon-crew-cab-black-powder-coated-running-boards-with-two-tier-nerf-bar-design-p-7379.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $409.99）；官网评分 4.61（70 条）
 - 适配（官网原文）：
   - 2015-2026 Chevy Colorado/GMC Canyon Crew Cab
@@ -3083,7 +3115,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/crjppeegpw/SKU7379_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Will these running board fit a 2026 GMC Canyon AT4?（2026-11-20）
     答：Yes, these running boards are compatible with the 2026 GMC Canyon AT4 Crew Cab.
   - 问：i have a 2024 colorado z71 it looks like i have to drill holes is that normal（2025-06-01）
@@ -3091,7 +3123,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6011｜YITAMOTOR Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD Crew Cab, Two Raised Steps, Bed Access Side Steps Steel Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2019-2026-chevy-silveradogmc-sierra-1500-crew-cab-2020-2026-2500hd-3500hd-crew-cab-two-raised-steps-bed-access-side-steps-steel-nerf-bars-p-8712.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2019-2026-chevy-silveradogmc-sierra-1500-crew-cab-2020-2026-2500hd-3500hd-crew-cab-two-raised-steps-bed-access-side-steps-steel-nerf-bars-p-8712.html（资料抓取 2026-12-21）
 - 价格：$309.99（标示原价 $699.99）；官网评分 4.72（60 条）
 - 适配（官网原文）：
   - For 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab
@@ -3110,7 +3142,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6012｜YITAMOTOR Running Boards Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2007-2019 2500HD 3500HD, Two Raised Steps, Bed Access Side Steps Steel Nerf Bars ,Not fit for Diesel Models Equipped with DEF Tank
 
-- 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2007-2018-chevy-silveradogmc-sierra-1500-crew-cab-2007-2019-2500hd-3500hd-two-raised-steps-bed-access-side-steps-steel-nerf-bars-p-8713.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2007-2018-chevy-silveradogmc-sierra-1500-crew-cab-2007-2019-2500hd-3500hd-two-raised-steps-bed-access-side-steps-steel-nerf-bars-p-8713.html（资料抓取 2026-12-21）
 - 价格：$309.99（标示原价 $699.99）；官网评分 4.65（51 条）
 - 适配（官网原文）：
   - 2007-2018 Chevrolet Silverado /GMC Sierra 1500 Crew Cab
@@ -3129,7 +3161,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6013｜YITAMOTOR Running Boards Compatible with 2019-2026 Dodge RAM 1500 New Body Crew Cab, Two-Stairs Bed Access Side Steps, Carbon Steel Nerf Bars Step Rail Black Powder Coated
 
-- 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-two-stairs-bed-access-side-steps-carbon-steel-nerf-bars-step-rail-black-powder-coated-p-8514.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2019-2025-dodge-ram-1500-new-body-crew-cab-two-stairs-bed-access-side-steps-carbon-steel-nerf-bars-step-rail-black-powder-coated-p-8514.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $599.99）；官网评分 4.67（46 条）
 - 适配（官网原文）：
   - 2019-2026 RAM 1500 New Body Crew Cab (NOT for 1500 Classic)
@@ -3147,7 +3179,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6014｜YITAMOTOR Running Boards Compatible with 2009-2018 Dodge RAM 1500 Crew Cab/ 2019-2024 1500 Classic/ 2010-2026 2500 3500, Two-Stairs Bed Access Side Steps, Steel Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2009-2018-dodge-ram-1500-crew-cab-2019-2024-1500-classic-2010-2025-2500-3500-two-stairs-bed-access-side-steps-steel-nerf-bars-p-8515.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2009-2018-dodge-ram-1500-crew-cab-2019-2024-1500-classic-2010-2025-2500-3500-two-stairs-bed-access-side-steps-steel-nerf-bars-p-8515.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $699.99）；官网评分 4.69（39 条）
 - 适配（官网原文）：
   - 2009-2018 RAM 1500
@@ -3164,7 +3196,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mzlvwixlms/SKU_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：Will these fit my 2021 ram 2500 tradesman（2026-12-03）
     答：Yes, these running boards fit your 2021 Ram 2500 Tradesman if it’s a Crew Cab.
   - 问：Will it fit the 2017 ram 2500 mega cab（2026-03-13）
@@ -3174,7 +3206,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6015｜YITAMOTOR Running Boards Compatible with 2022-2026 Toyota Tundra Crewmax Cab, Two-Stairs Bed Access Side Steps, Carbon Steel Nerf Bars Step Rail Black Powder Coated
 
-- 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2022-2025-toyota-tundra-crewmax-cab-two-stairs-bed-access-side-steps-carbon-steel-nerf-bars-step-rail-black-powder-coated-p-8517.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2022-2025-toyota-tundra-crewmax-cab-two-stairs-bed-access-side-steps-carbon-steel-nerf-bars-step-rail-black-powder-coated-p-8517.html（资料抓取 2026-12-21）
 - 价格：$309.99（标示原价 $699.99）；官网评分 4.7（104 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra Crewmax Cab
@@ -3192,7 +3224,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-6016｜YITAMOTOR Running Boards Compatible with 2020-2026 Jeep Gladiator JT 4 Doors, Two Raised Steps, Bed Access Side Steps Steel Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2020-2025-jeep-gladiator-jt-4-doors-two-raised-steps-bed-access-side-steps-steel-nerf-bars-p-8519.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-wheel-to-wheel-running-boards-compatible-with-2020-2025-jeep-gladiator-jt-4-doors-two-raised-steps-bed-access-side-steps-steel-nerf-bars-p-8519.html（资料抓取 2026-12-21）
 - 价格：$309.99（标示原价 $699.99）；官网评分 4.68（75 条）
 - 适配（官网原文）：
   - 2020-2026 Jeep Gladiator JT 4 Doors models
@@ -3210,7 +3242,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-7001｜YITAMOTOR 6 Inches Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD Crew Cab, Stainless Steel Side Steps Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7080.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7080.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.69（127 条）
 - 适配（官网原文）：
   - 2019-2026 Chevrolet Silverado/GMC Sierra 1500
@@ -3226,7 +3258,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；DIY instructions ×1；Mounting bracket ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dkmkkbjesv/SKU7080_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-12-14）：
+- 官网问答（5 条，抓取 2026-12-21）：
   - 问：I have a gmc sierra extended cab do they fit on this vehicle（2026-02-28）
     答：Yes,it fit to.
   - 问：What is over all length.（2025-07-03）
@@ -3240,7 +3272,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-7002｜YITAMOTOR® 6 Inches Running Boards Compatible with 2007-2018 Chevy Silverado/GMC Sierra 1500, 2007-2019 2500HD 3500HD, 2019 LD/Limited Crew Cab, Stainless Steel Side Steps Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7081.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7081.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.68（135 条）
 - 适配（官网原文）：
   - 2007-2018 Chevrolet Silverado/GMC Sierra 1500
@@ -3257,7 +3289,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/abewhrcsgu/SKU7081_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：Will these fit a 2017 Chevy Silverado 1500 LT Double Cab?（2026-02-14）
     答：Not fit to.
   - 问：Will these Running Boards fit a 2008 Chevy Silverado 1500, Extended Cab?（2025-10-01）
@@ -3265,9 +3297,9 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
   - 问：Is this conpatable for a 2007 Silverado single cab?（2025-05-01）
     答：This YITAMOTOR side step is only suitable for Crew Cab or similar four door models and not for Single Cab. It is recommended to purchase a style specifically designed for Single Cab/Regular Cab to ensure proper installation and safe use.
 
-#### OE-YTEPRB-7003｜YITAMOTOR® 6 Inches Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab, 2019-2024 1500 Classic, 2010-2026 Ram 2500/3500, Stainless Steel Side Steps Black Nerf Bars
+#### OE-YTEPRB-7003｜YITAMOTOR 6 Inches Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab, 2019-2024 1500 Classic, 2010-2026 Ram 2500/3500, Stainless Steel Side Steps Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7082.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7082.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.68（129 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Crew Cab
@@ -3287,7 +3319,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-7004｜YITAMOTOR® 6 Inches Running Boards Compatible with 2019-2026 Dodge Ram 1500 New Body Crew Cab, Stainless Steel Side Steps Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7083.html（资料抓取 2026-12-21）
 - 价格：$201.99（标示原价 $399.99）；官网评分 4.66（88 条）
 - 适配（官网原文）：
   - 2019 - 2026 Dodge Ram 1500 Crew Cab
@@ -3303,9 +3335,27 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/cztfhbmhrv/SKU7083_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
 
+#### OE-YTEPRB-8001｜YITAMOTOR® 6 Inches Running Boards Compatible with 2019-2026 Ram 1500 New Body Crew Cab, Black Side Steps Nerf Bar Rails
+
+- 链接：https://www.oedro.com/products/-p-7084.html（资料抓取 2026-12-21）
+- 价格：$199.99（标示原价 $399.99）；官网评分 4.82（60 条）
+- 适配（官网原文）：
+  - 2019 - 2026 Dodge Ram 1500 crew cab new body style (Not Fit Classic)
+- 官网卖点（原文）：
+  - Precise Fit: YITAMOTOR side steps are specifically built for 2019 2020 2021 2022 2023 2024 2025 2026 Dodge Ram 1500 crew cab new body style (Not Fit Classic); Confirm the product is compatible with your vehicle before purchase
+  - Unmatched Strength: Crafted from high-strength stainless steel, these side rails are rust and corrosion resistant for stability and long-term durability; Each side supports up to 450lb and offers reliable assistance for all users
+  - Optimal Width: Our 6-inch wide step bars offer maximum stepping comfort because they feel sturdy and safe but aren't overly wide; The powder coating with glitter prevents rust to enhance your nerf bars' style and appeal
+  - Stylish Design: This running boards have a OE-style polymer circular pattern as well as a slip-resistant plastic step pad that exude style and quality construction
+  - Easy Installation: Our side steps feature an easy bolt-on installation with no drilling or cutting required; All mounting hardware and instructions are included; Simply mount the brackets under the truck followed by the running boards; Slide the bolts into the proper spot and torque them down to finish
+  - Professional installation recommended
+- 规格：Brand＝YITAMOTOR；Color＝Black；Exterior finish＝Powder Coated；Load bearing＝450 lbs；Material＝Stainless Steel；Package Dimensions＝84.252 x 9.961 x 8.858 inches；Placement＝Left / Right；Warranty＝1 Year
+- 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xpsrovszxx/SKU7084_Installation_Guide_1.pdf>)
+- 商品页质保：1 Year
+
 #### OE-YTEPRB-8002｜YITAMOTOR 6 Inches Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab, 2019-2024 1500 Classic, 2010-2026 Ram 2500/3500 Side Steps Textured Black Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7085.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7085.html（资料抓取 2026-12-21）
 - 价格：$201.99（标示原价 $399.99）；官网评分 4.81（127 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Crew Cab
@@ -3322,13 +3372,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/hcatfvubwg/SKU7085_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Do I have to drill holes and are they that easy to install as it looks（2026-02-10）
     答：These YITAMOTOR 6 \"side steps are designed for bolt on/no drill installation, allowing for direct use of the vehicle\'s existing mounting holes and matching brackets for bolt fixation without the need for additional drilling or cutting on the body or frame.
 
 #### OE-YTEPRB-8003｜YITAMOTOR 6 Inches Running Boards Compatible with 2019- 2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD Crew Cab Side Steps Black Nerf Bars Rails
 
-- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7086.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.69（108 条）
 - 适配（官网原文）：
   - 2019-2026 Chevrolet Silverado/GMC Sierra 150
@@ -3344,13 +3394,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；DIY instructions ×1；Mounting bracket ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/kbqchelhby/SKU7086_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Will these fit my 2024 1500 Chevrolet Silverado（2026-12-07）
     答：Yes, these running boards fit your 2024 Chevrolet Silverado 1500 if it’s a Crew Cab. If yours is a Double Cab, you’ll need the Double Cab version.
 
 #### OE-YTEPRB-8004｜YITAMOTOR® 6 Inches Running Boards Replacement for 2015-2026 Ford F150 SuperCrew Cab, 2017-2026 F250 F350 Crew Cab, Black Side Steps Nerf Bar Rails
 
-- 链接：https://www.oedro.com/products/-p-7087.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7087.html（资料抓取 2026-12-21）
 - 价格：$184.99（标示原价 $399.99）；官网评分 4.75（63 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F-150 SuperCrew Cab
@@ -3366,7 +3416,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/odeyfxldaf/SKU7087_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：Will this fit an Ford F-150 series, 4WD Supercrew pickup with this VIN # 1FTFX3L83TKD85703?（2026-06-19）
     答：No, based on VIN 1FTFX3L83TKD85703, your F-150 is a SuperCab model, and these running boards are designed only for SuperCrew Crew Cab models.
   - 问：how easy is it to install（2026-02-16）
@@ -3376,7 +3426,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-8005｜YITAMOTOR® 6 Inches Running Boards Replacement for 2009-2014 Ford F150 SuperCrew Cab, Black Side Steps Nerf Bar Rails
 
-- 链接：https://www.oedro.com/products/-p-7088.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7088.html（资料抓取 2026-12-21）
 - 价格：$186.99（标示原价 $399.99）；官网评分 4.66（94 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F150 SuperCrew Cab
@@ -3391,13 +3441,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wjciwgwhbs/SKU7088_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Does it come with all the hardware（2026-11-19）
     答：Yes! The running boards come with all the required mounting hardware, brackets, and installation instructions. No drilling is required for installation.
 
 #### OE-YTEPRB-8006｜YITAMOTOR 6 Inch Running Boards Side Steps Compatible with 2022-2026 Toyota Tundra CrewMax Cab - Textured Black Step Rails Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2022-2025-toyota-tundra-crewmax-cab-textured-black-step-rails-nerf-bars-p-8132.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2022-2025-toyota-tundra-crewmax-cab-textured-black-step-rails-nerf-bars-p-8132.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $699.99）；官网评分 4.68（57 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra CrewMax Cab
@@ -3415,7 +3465,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-8007｜YITAMOTOR 6 Inch Running Boards Side Steps Compatible with 2024-2026 Tacoma Double Cab - Textured Black Step Rails Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2024-2026-tacoma-double-cab-textured-black-step-rails-nerf-bars-p-8714.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2024-2026-tacoma-double-cab-textured-black-step-rails-nerf-bars-p-8714.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.54（13 条）
 - 适配（官网原文）：
   - 2024 2025 2026 Tacoma Double Cab
@@ -3433,7 +3483,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-8008｜YITAMOTOR 6 Inch Running Boards Side Steps Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2020-2026 2500HD 3500HD Crew Cab - Textured Black Step Rails Nerf Bars
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-chevy-silveradogmc-sierra-1500-crew-cab-2020-2025-2500hd-3500hd-crew-cab-textured-black-step-rails-nerf-bars-p-8133.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inch-running-boards-side-steps-compatible-with-2019-2025-chevy-silveradogmc-sierra-1500-crew-cab-2020-2025-2500hd-3500hd-crew-cab-textured-black-step-rails-nerf-bars-p-8133.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $699.99）；官网评分 4.72（98 条）
 - 适配（官网原文）：
   - 2019-2026 Chevrolet Silverado/GMC Sierra 1500 Crew Cab
@@ -3452,7 +3502,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-8009｜YITAMOTOR Running Boards Replacement for 2009-2018 Dodge Ram 1500 Crew Cab, 2019-2024 1500 Classic, 2010-2026 Ram 2500/3500, Black Side Steps Nerf Bar Rails
 
-- 链接：https://www.oedro.com/products/yitamotor-running-boards-replacement-for-2009-2018-dodge-ram-1500-crew-cab-2019-2024-1500-classic-2010-2024-ram-25003500-black-side-steps-nerf-bar-rails-p-8136.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-running-boards-replacement-for-2009-2018-dodge-ram-1500-crew-cab-2019-2024-1500-classic-2010-2024-ram-25003500-black-side-steps-nerf-bar-rails-p-8136.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $699.99）；官网评分 4.66（58 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Crew Cab
@@ -3471,13 +3521,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Running Boards (Left & Right) ×2；Mounting hardware ×1；Mounting bracket ×1；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/jjbapgssaa/SKU8136_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Are these painted or powder coated?（2026-02-22）
     答：This black pedal/running board is mainly treated with powder coating, not a simple spray paint coating.
 
 #### OE-YTEPRB-8010｜YITAMOTOR Running Boards Replacement for 2019-2026 Dodge Ram 1500 Crew Cab (Not fit 1500 Classic), Black Side Steps Nerf Bar Rails
 
-- 链接：https://www.oedro.com/products/yitamotor-running-boards-replacement-for-2019-2025-dodge-ram-1500-crew-cab-not-fit-1500-classic-black-side-steps-nerf-bar-rails-p-8135.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-running-boards-replacement-for-2019-2025-dodge-ram-1500-crew-cab-not-fit-1500-classic-black-side-steps-nerf-bar-rails-p-8135.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.68（88 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 Crew Cab (Not fit 1500 Classic)
@@ -3497,7 +3547,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-8011｜YITAMOTOR 6 Inches Running Boards Compatible with 2024-2026 Toyota Tacoma Double Cab, Black Side Steps Nerf Bar Rails
 
-- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-2024-2025-toyota-tacoma-double-cab-black-side-steps-nerf-bar-rails-p-7831.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-6-inches-running-boards-compatible-with-2024-2025-toyota-tacoma-double-cab-black-side-steps-nerf-bar-rails-p-7831.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.82（103 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma Double Cab
@@ -3515,7 +3565,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPRB-9001｜YITAMOTOR® Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab, 2010-2026 Ram 2500/3500, 2019-2024 1500 Classic, 2-Stairs Side Step Rails Black Powder Coated Nerf Bars
 
-- 链接：https://www.oedro.com/products/-p-7089.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7089.html（资料抓取 2026-12-21）
 - 价格：$319.99（标示原价 $699.99）；官网评分 4.69（16 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Crew Cab
@@ -3533,11 +3583,11 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ihziqzurvn/SKU7089_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
 
-## 货箱盖（134）
+## 货箱盖（131）
 
 #### OE-CETC-2001-YITA｜YITAMOTOR Soft Roll Up Tonneau Cover Fit for 2015-2026 Ford F-150 5.5ft Bed | Soft Truck Bed Cover Roll-up Pickup Cover Compatible with Ford F150 F-150 2015-2026 5.5 Feet Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-tonneau-cover-2001-p-5936.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-tonneau-cover-2001-p-5936.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $499.99）；官网评分 4.64（140 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F-150 Styleside 5.5 ft Bed
@@ -3555,7 +3605,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-1001-YITA｜YITAMOTOR Soft Roll Up Tonneau Cover Fit for 2019-2026 Chevy Silverado/GMC Sierra 1500 New Body Style, Fleetside 6.6 ft Bed Truck Bed Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-bed-tonneau-cover-1001-p-6278.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-bed-tonneau-cover-1001-p-6278.html（资料抓取 2026-12-21）
 - 价格：$205.99（标示原价 $399.99）；官网评分 4.7（33 条）
 - 适配（官网原文）：
   - 2019 Chevy Silverado & GMC Sierra 1500(New Body Style)Fleetside 6'7" bed
@@ -3579,7 +3629,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-1002-YITA｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover Compatible with 2009-2024 Dodge Ram 1500 (19-24 Classic ONLY), Fleetside 5.7 ft Bed W/O Rambox | Soft Roll-up Truck Bed Cover Pickup Cover Compatible with Dodge Ram 1500 2009-2024 (19-24 Classic)
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-tonneau-cover-1002-p-5937.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-tonneau-cover-1002-p-5937.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.74（103 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500 Fleetside 5.7ft bed without Rambox
@@ -3601,7 +3651,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-1003-YITA｜YITAMOTOR Soft Roll Up Tonneau Cover Fit for 2019-2026 Silverado 1500 5.8ft | Soft Roll-up Truck Bed Tonneau Cover Compatible with GMC Sierra/Chevy Silverado 1500 2019-2026 5.8 Feet Bed Pickup
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-sierra-tonneau-cover-1003-p-5898.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-sierra-tonneau-cover-1003-p-5898.html（资料抓取 2026-12-21）
 - 价格：$205.87（标示原价 $509.99）；官网评分 4.61（133 条）
 - 适配（官网原文）：
   - 2019 Chevy Silverado & GMC Sierra 1500 (New Body Style) Fleetside 5.8 ft bed
@@ -3620,13 +3670,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vmsnwgjshv/SKU5898_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Does it fit the AT4 Carbon Pro bed?（2024-05-14）
     答：No, it doesn't fit to.
 
 #### OE-CETCTC-1005-YITA｜YITAMOTOR Soft Roll Up Tonneau Cover for 2014-2018 Silverado 1500 6.6ft | Soft Roll-up Truck Bed Tonneau Cover Fit for 2014-2018 GMC Sierra/Chevy Silverado 1500, 2019 Legacy/ Limited, 6.6 Feet Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tonneau-cover-1005-p-5935.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tonneau-cover-1005-p-5935.html（资料抓取 2026-12-21）
 - 价格：$204.99（标示原价 $499.99）；官网评分 4.53（19 条）
 - 适配（官网原文）：
   - 2014-2018 Chevy Silverado/GMC Sierra 1500 fleetside 6.6ft bed
@@ -3647,7 +3697,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/pjmcpilakn/SKU5935_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Does the vinyl cover have velcro straps to retain three poles to hold the vinyl from sagging?（2026-06-27）
     答：Yes, the cover includes built-in support bows and hook-and-loop (Velcro) fastening along the sides to help keep the vinyl tight and prevent sagging during use.
   - 问：Does this cover work with a bedliner. I don\'t see any comments concerning the bed liner Thanks（2026-03-14）
@@ -3655,7 +3705,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-1006-YITA｜YITAMOTOR Soft Roll Up Tonneau Cover Fit for 2009-2014 Ford F-150 6.5ft Bed | Soft Truck Bed Cover Roll-up Pickup Cover Compatible with Ford F150 F-150 2009 2010 2011 2012 2013 2014 6.5 Feet Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-tonneau-cover-1006-p-6284.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-tonneau-cover-1006-p-6284.html（资料抓取 2026-12-21）
 - 价格：$204.99（标示原价 $399.99）；官网评分 4.62（129 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F150 styleside 6.5 ft bed (Excl. Raptor Series)
@@ -3676,7 +3726,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-1007-YITA｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover Compatible with 2009-2014 Ford F-150 5.5 ft Bed | Soft Truck Bed Cover Roll-up Pickup Cover Compatible with Ford F150 F-150 2009-2014 5.5 Feet Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f150-bed-tonneau-cover-1007-p-6384.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f150-bed-tonneau-cover-1007-p-6384.html（资料抓取 2026-12-21）
 - 价格：$196.99（标示原价 $309.99）；官网评分 4.59（80 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F150 styleside 5.5 ft bed (Excl. Raptor Series)
@@ -3695,31 +3745,9 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qqyxqzpjkb/SKU6384_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
 
-#### OE-CETCTC-2017-YITA｜YITAMOTOR Soft Tri-Fold Tonneau Cover for 2019-2026 Silverado 1500 5.8ft | Soft Tri-folding Truck Bed Tonneau Cover Compatible with GMC Sierra/Chevy Silverado 1500 2019-2026 5.8ft Bed Pickup
-
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-sierra-tonneau-cover-2017-p-5899.html（资料抓取 2026-12-14）
-- 价格：$230.99（标示原价 $409.99）；官网评分 4.81（139 条）
-- 适配（官网原文）：
-  - 2019 Chevy Silverado & GMC Sierra 1500 New Body Fleetside 5.8 ft Bed
-  - 2020-2026 Chevy Silverado & GMC Sierra 1500 Fleetside 5.8 ft Bed
-  - NOTE:
-  - Please measure your truck bed size or contact your dealer to confirm the correct model before ordering.
-  - Cab size does not matter as long as you have the correct model and bed size.
-- 官网卖点（原文）：
-  - Precisely Fit: Reliable manufacture brand packaging; Each cover is custom-built to ensure precise compatibility with the 5'9" bed of 2019 2020 2021 2022 2023 2024 2025 2026 Chevy Silverado 1500 and GMC Sierra 1500 new body style (DO NOT FIT Multi-flex tailgate and Carbonpro Bed).
-  - Easy Installation: No tools or drilling required; Upgraded clamps with adjustable holes allow for an easy installation within 20 minutes; user friendly design for easy assembly and dis-assembly.
-  - Safety First: Reinforced corner design keeps the cover tight to the bed; sturdy clamps and buckles with straps protect the cover from sliding or blowing off while driving.
-  - Great Quality: Made with double layer PVC on the top, structured with solid alloy in the frame, this back cover is build to last for your truck.
-  - All season Protection: Features tear resistant, water resistance, high temperature resistance, no matter where you are or what the weather is like, we’ve got you covered.
-  - For your safety, professional installation is highly recommended.
-- 规格：Bed size＝5.8 ft；Brand＝YITAMOTOR；Color＝Black；Condition＝100% brand new；Item weight＝‎27 pounds；Material＝Double layer pvc on the top, solid alloy structured frame；Package dimension＝‎82.6 x 10.2 x 5.3 inches；Special features＝Vehicle specific, us local shipping；Warranty＝1 Year
-- 包装清单：Tonneau cover ×1
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/hfisdtpbzd/SKU5899_Installation_Guide_1.pdf>)
-- 商品页质保：1 Year
-
 #### OE-CETCTC-2018-YITA｜YITAMOTOR Soft Tri-Fold Truck Bed Tonneau Cover for Frontier 2005-2026 5ft | Soft Tri-folding Truck Bed Cover Compatible with Nissan Frontier 2005-2026, Fleetside 5 ft Bed (NO México)
 
-- 链接：https://www.oedro.com/products/yitamotor-nissan-frontier-black-tonneau-cover-2018-p-6272.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-nissan-frontier-black-tonneau-cover-2018-p-6272.html（资料抓取 2026-12-21）
 - 价格：$222.99（标示原价 $399.99）；官网评分 4.58（81 条）
 - 适配（官网原文）：
   - 2005-2026 Nissan Frontier Fleetside 5 ft Bed
@@ -3739,14 +3767,14 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qiqrbbpkhq/SKU6272_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Can this cover be installed with a truck rack?（2024-06-12）
     答：No, maybe will cause it can't be closed.
 
 #### OE-CETCTC-2019-YITA｜YITAMOTOR Soft Tri-Fold Tonneau Cover for 2015-2026 Colorado/Canyon 5.2ft | Soft Tri-folding Truck Bed Tonneau Cover Fit for GMC Canyon/Chevy Colorado 2015-2026 5.2 ft Bed Pickup
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-colorado-bed-tonneau-cover-2019-p-6274.html（资料抓取 2026-12-14）
-- 价格：$214.99（标示原价 $399.99）；官网评分 4.52（23 条）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-colorado-bed-tonneau-cover-2019-p-6274.html（资料抓取 2026-12-21）
+- 价格：$214.99（标示原价 $399.99）；官网评分 4.82（130 条）
 - 适配（官网原文）：
   - 2015-2026 Chevy Colorado & GMC Canyon Fleetside 5.2' Bed
   - NOTE:
@@ -3766,8 +3794,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-2021-YITA｜YITAMOTOR Soft Tri-Fold 2005-2015 Toyota Tacoma, Fleetside 6 ft Bed with Deck Rail System Truck Bed Tonneau Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-bed-tonneau-cover-2021-p-6387.html（资料抓取 2026-12-14）
-- 价格：$232.99（标示原价 $409.99）；官网评分 4.53（17 条）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-bed-tonneau-cover-2021-p-6387.html（资料抓取 2026-12-21）
+- 价格：$232.99（标示原价 $409.99）；官网评分 4.82（120 条）
 - 适配（官网原文）：
   - 2005-2015 Toyota Tacoma fleetside 6' bed with Deck Rail System
   - NOTE:
@@ -3787,8 +3815,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-2023-YITA｜YITAMOTOR Soft Tri-Fold Tonneau Cover for 2020-2026 Gladiator JT, Fleetside 5 ft Bed Truck Bed Tonneau Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-jeep-gladiator-bed-tonneau-cover-2023-p-5938.html（资料抓取 2026-12-14）
-- 价格：$209.99（标示原价 $499.99）；官网评分 4.47（15 条）
+- 链接：https://www.oedro.com/products/yitamotor-jeep-gladiator-bed-tonneau-cover-2023-p-5938.html（资料抓取 2026-12-21）
+- 价格：$209.99（标示原价 $499.99）；官网评分 4.81（124 条）
 - 适配（官网原文）：
   - 2020-2026 Jeep Gladiator Fleetside 5 ft Bed
   - NOTE:
@@ -3808,8 +3836,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-2025-YITA｜YITAMOTOR Soft Tri-Fold Tonneau Cover for 2007-2013 Silverado 1500 5.8ft | Soft Tri-folding Truck Bed Tonneau Cover Compatible with GMC Sierra/Chevy Silverado 1500 2007-2013 5.8 Feet Bed Pickup
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-bed-tonneau-cover-2025-p-6285.html（资料抓取 2026-12-14）
-- 价格：$228.99（标示原价 $399.99）；官网评分 4.33（30 条）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-bed-tonneau-cover-2025-p-6285.html（资料抓取 2026-12-21）
+- 价格：$228.99（标示原价 $399.99）；官网评分 4.73（138 条）
 - 适配（官网原文）：
   - 2007-2013 Chevy Silverado & GMC Sierra 1500 Fleetside 5.8 ft Bed
   - NOTE:
@@ -3829,7 +3857,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-2028-YITA｜YITAMOTOR Soft Tri-fold 2005-2021 Nissan Frontier with Utility Track Rail, Fleetside 6 ft Bed Truck Bed Tonneau Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-nissan-frontier-bed-tonneau-cover-2028-p-6520.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-nissan-frontier-bed-tonneau-cover-2028-p-6520.html（资料抓取 2026-12-21）
 - 价格：$229.99（标示原价 $499.99）；官网评分 4.65（117 条）
 - 适配（官网原文）：
   - 2005-2021 Nissan Frontier Fleetside 6 ft Bed
@@ -3850,7 +3878,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-3002-YITA｜YITAMOTOR Soft Quad Fold Truck Bed Tonneau Cover Fits for Ford F150 F-150 2015-2026, Styleside 5.5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-tonneau-cover-3002-p-6281.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-tonneau-cover-3002-p-6281.html（资料抓取 2026-12-21）
 - 价格：$229.99（标示原价 $399.99）；官网评分 4.56（80 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F150 styleside 5'5" bed
@@ -3871,7 +3899,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-3005-YITA｜YITAMOTOR Soft Quad-Folding Tonneau Cover for 2015-2026 Ford F-150 6.5ft | Soft Truck Bed Cover Quad-fold Pickup Cover Fit for Ford F150 F-150 2015-2026 | 6.5 Feet Bed(78.8")
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-tonneau-cover-3005-p-6286.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-tonneau-cover-3005-p-6286.html（资料抓取 2026-12-21）
 - 价格：$229.99（标示原价 $399.99）；官网评分 4.59（125 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F150 styleside 6.5ft bed
@@ -3894,7 +3922,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-3007-YITA｜YITAMOTOR Soft Quad Fold 2009-2014 Ford F-150 (Excl. Raptor Series), Styleside 6.5 ft Bed Truck Bed Tonneau Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f150-truck-tonneau-cover-3007-p-6645.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f150-truck-tonneau-cover-3007-p-6645.html（资料抓取 2026-12-21）
 - 价格：$229.99（标示原价 $599.99）；官网评分 4.67（97 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F150 styleside 6.6 ft bed (Excl. Raptor Series)
@@ -3915,8 +3943,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETCTC-3012-YITA｜YITAMOTOR Soft Quad-Folding Tonneau Cover for 1999-2016 F-250 F-350 6.75ft | Soft Truck Bed Cover Quad-fold Pickup Cover for F250 F350 F450 F-250 F-350 F-450 Super Duty 1999-2016 | 6.75 Feet(81.9")
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-truck-tonneau-cover-3012-p-6644.html（资料抓取 2026-12-14）
-- 价格：$242.99（标示原价 $599.99）；官网评分 4.55（22 条）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f250-truck-tonneau-cover-3012-p-6644.html（资料抓取 2026-12-21）
+- 价格：$242.99（标示原价 $499.99）；官网评分 4.55（22 条）
 - 适配（官网原文）：
   - 1999-2016 Ford F-250 F-350 Super Duty Styleside 6.75 ft Bed
   - NOTE:
@@ -3933,13 +3961,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/atzynsagzc/SKU6644_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：How much does this cover weigh?（2024-06-26）
     答：about 35.98lbs.
 
 #### OE-US0301W001-YITA｜YITAMOTOR Soft Tri-Fold Tonneau Cover Fit for 2015-2026 Ford F-150 5.5ft | Soft Truck Bed Cover Tri-folding Pickup Cover Compatible with Ford F150 F-150 2015-2026 5.5 Feet Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-tonneau-cover-2000-p-5939.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-tonneau-cover-2000-p-5939.html（资料抓取 2026-12-21）
 - 价格：$219.99（标示原价 $499.99）；官网评分 4.59（83 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F-150 Styleside 5.5ft Bed
@@ -3960,7 +3988,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-US0301W003-YITA｜YITAMOTOR Soft Tri-Fold Truck Bed Tonneau Cover For 2014-2018 Chevy Silverado/GMC Sierra 1500, Fleetside 5.8 ft Bed Pickup
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tonneau-cover-2002-p-5970.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tonneau-cover-2002-p-5970.html（资料抓取 2026-12-21）
 - 价格：$219.99（标示原价 $499.99）；官网评分 4.56（86 条）
 - 适配（官网原文）：
   - 2014 Chevy Silverado & GMC Sierra 1500 Fleetside 5.8 ft Bed
@@ -3981,7 +4009,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-US0301W004-YITA｜YITAMOTOR Soft Roll Up Tonneau Cover Fit for 2014-2018 Silverado 1500 5.8ft | Soft Roll-up Truck Bed Tonneau Cover Fit for GMC Sierra/Chevy Silverado 1500 2014 2015 2016 2017 2018 5.8 Feet Bed Pickup
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-bed-tonneau-cover-2003-p-6280.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-bed-tonneau-cover-2003-p-6280.html（资料抓取 2026-12-21）
 - 价格：$205.87（标示原价 $399.99）；官网评分 4.6（133 条）
 - 适配（官网原文）：
   - 2014-2018 Chevy Silverado / GMC Sierra 1500 Fleetside 5.8 ft Bed
@@ -3999,7 +4027,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-US0301W007-YITA｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover Compatible with 2002-2024 Dodge Ram 1500 (Classic ONLY), Fit for 2003-2026 Dodge Ram 2500 3500, Fleetside 6.4 ft Bed Without RamBox
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram1500-side-running-boards-2006-p-6643.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram1500-side-running-boards-2006-p-6643.html（资料抓取 2026-12-21）
 - 价格：$212.99（标示原价 $599.99）；官网评分 4.53（17 条）
 - 适配（官网原文）：
   - 2002-2018 Dodge Ram 1500
@@ -4020,7 +4048,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-US0301W008-YITA｜YITAMOTOR Soft Tri-Fold Tonneau Cover for 2019-2026 Dodge Ram 1500 5.7ft | Soft Tri-folding Truck Bed Cover Pickup Cover Compatible with Dodge Ram 1500 2019-2026 New Body Style 5.7 Feet Bed w/o Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-ram-1500-bed-tonneau-cover-2007-p-6282.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ram-1500-bed-tonneau-cover-2007-p-6282.html（资料抓取 2026-12-21）
 - 价格：$219.99（标示原价 $399.99）；官网评分 4.58（84 条）
 - 适配（官网原文）：
   - 2009-2026 Ram 1500 Classic/New body（Only for Crew Cab.)
@@ -4042,8 +4070,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-US0301W009-YITA｜YITAMOTOR Soft Tri-Fold Tonneau Cover Fit for 2009-2014 Ford F-150 5.5ft | Soft Truck Bed Cover Tri-folding Pickup Cover Compatible with Ford F150 F-150 2009-2014 5.5 Feet(67.1")
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f150-bed-tonneau-cover-2008-p-6519.html（资料抓取 2026-12-14）
-- 价格：$209.99（标示原价 $399.99）；官网评分 4.6（20 条）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f150-bed-tonneau-cover-2008-p-6519.html（资料抓取 2026-12-21）
+- 价格：$209.99（标示原价 $399.99）；官网评分 4.82（123 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F150 Styleside 5.5 ft Bed (Excl. Raptor Series)
   - NOTE:
@@ -4063,7 +4091,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-US0301W011-YITA｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover Compatible with 2015-2026 Chevy Colorado/GMC Canyon, Fleetside 5.2 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-colorado-bed-tonneau-cover-2010-p-6277.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-colorado-bed-tonneau-cover-2010-p-6277.html（资料抓取 2026-12-21）
 - 价格：$205.87（标示原价 $399.99）；官网评分 4.59（81 条）
 - 适配（官网原文）：
   - 2015-2026 Chevy Colorado & GMC Canyon Fleetside 5.2' Bed
@@ -4080,13 +4108,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vojuufnmyl/SKU6277_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：My truck has factory installed bed rail protection (with pocket holes). Will this cover work on those, or must they be removed ?? Pictures I've seen have rail protectors left on. TY.（2024-08-23）
     答：Yeah, the rail protection affect the installation of tonneau cover.
 
 #### OE-YTEPTC-0028｜YITAMOTOR Low-Profile Hard Quad-Fold Truck Bed Tonneau Cover Compatible with Dodge Ram 1500 2009-2024 (19-24 Classic) with 5.7 ft Bed Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-dodge-ram-1500-2009-2024-19-24-classic-with-57-ft-bed-without-rambox-p-8283.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-dodge-ram-1500-2009-2024-19-24-classic-with-57-ft-bed-without-rambox-p-8283.html（资料抓取 2026-12-21）
 - 价格：$659.99（标示原价 $899.99）；官网评分 4.73（77 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500
@@ -4102,13 +4130,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Low-Profile hard quad-fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xtnijshlxj/SKU8283_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：What is the weight capacity on this cover?（2026-06-17）
     答：The YITAMOTOR Low-Profile Hard Quad-Fold Tonneau Cover has a distributed load capacity of up to 500 lbs when evenly distributed across the cover. It is built with heavy-duty aluminum panels for enhanced strength and durability.
 
 #### OE-YTEPTC-0029｜YITAMOTOR Low-Profile Hard Quad Fold Truck Bed Tonneau Cover Fit for Dodge Ram 1500 2009-2024 (19-24 Classic), Fit for Dodge Ram 2500 3500 2010-2026 with 6.4ft Bed Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-dodge-ram-2500-3500-2010-2025-with-64-ft-bed-without-rambox-p-8284.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-dodge-ram-2500-3500-2010-2025-with-64-ft-bed-without-rambox-p-8284.html（资料抓取 2026-12-21）
 - 价格：$669.99（标示原价 $899.99）；官网评分 4.71（87 条）
 - 适配（官网原文）：
   - 2009-2024 Dodge Ram 1500
@@ -4127,7 +4155,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0030｜YITAMOTOR Low-Profile Hard Quad-Fold Truck Bed Tonneau Cover Compatible with Ram 1500 New Body Style 2019-2026 with 5.7 ft Bed Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-ram-1500-new-body-style-2019-2025-with-57-ft-bed-without-rambox-p-8286.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-ram-1500-new-body-style-2019-2025-with-57-ft-bed-without-rambox-p-8286.html（资料抓取 2026-12-21）
 - 价格：$659.99（标示原价 $899.99）；官网评分 4.71（56 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 New body style
@@ -4145,7 +4173,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0031｜YITAMOTOR Low-Profile Hard Quad-Fold Truck Bed Tonneau Cover Compatible with Ram 1500 New Body Style 2019-2026 with 6.4 ft Bed Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-ram-1500-new-body-style-2019-2025-with-64-ft-bed-without-rambox-p-8287.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-ram-1500-new-body-style-2019-2025-with-64-ft-bed-without-rambox-p-8287.html（资料抓取 2026-12-21）
 - 价格：$669.99（标示原价 $899.99）；官网评分 4.65（62 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 New body style
@@ -4163,7 +4191,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0032｜YITAMOTOR Low-Profile Hard Quad-Fold Truck Bed Tonneau Cover Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 New Body Style with 5.8 ft Bed Without Multi-Flex Tailgate
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-2019-2025-chevy-silveradogmc-sierra-1500-new-body-style-with-58-ft-bed-without-multi-flex-tailgate-p-8289.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-2019-2025-chevy-silveradogmc-sierra-1500-new-body-style-with-58-ft-bed-without-multi-flex-tailgate-p-8289.html（资料抓取 2026-12-21）
 - 价格：$659.99（标示原价 $899.99）；官网评分 4.71（65 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado 1500
@@ -4179,7 +4207,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Low-Profile hard quad-fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/awnexcbifo/SKU8289_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Will it work with multi flex tailgate（2026-10-29）
     答：No. This cover is not compatible with the Multi-Flex tailgate.
   - 问：Is no locking mechanism on this cover? I’d like a key lock system（2026-04-10）
@@ -4187,7 +4215,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0033｜YITAMOTOR Low-Profile Hard Quad-Fold Truck Bed Tonneau Cover Compatible with 2020-2026 Chevy Silverado/GMC Sierra 2500HD 3500HD with 6.9 ft Bed Without Multi-Flex Tailgate
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-2020-2025-chevy-silveradogmc-sierra-2500hd-3500hd-with-69-ft-bed-without-multi-flex-tailgate-p-8290.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-2020-2025-chevy-silveradogmc-sierra-2500hd-3500hd-with-69-ft-bed-without-multi-flex-tailgate-p-8290.html（资料抓取 2026-12-21）
 - 价格：$669.99（标示原价 $899.99）；官网评分 4.68（72 条）
 - 适配（官网原文）：
   - 2020-2026 Chevy Silverado 2500HD 3500HD
@@ -4203,13 +4231,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Low-Profile hard quad-fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bxywyeuced/SKU8290_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Hard cover for a 2026 crew cab fold down tail gate（2026-11-21）
     答：Yes, this hard quad-fold cover fits the 2026 Silverado/Sierra 2500HD or 3500HD Crew Cab with a 6.9-ft bed, provided it does not have the Multi-Flex tailgate.
 
 #### OE-YTEPTC-0034｜YITAMOTOR Low-Profile Hard Quad-Fold Truck Bed Tonneau Cover Compatible with 2015-2026 Chevy Colorado/GMC Canyon with 5.2 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-2015-2025-chevy-coloradogmc-canyon-with-52-ft-bed-p-8304.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-2015-2025-chevy-coloradogmc-canyon-with-52-ft-bed-p-8304.html（资料抓取 2026-12-21）
 - 价格：$659.99（标示原价 $899.99）；官网评分 4.7（50 条）
 - 适配（官网原文）：
   - 2015-2026 Chevy Colorado
@@ -4227,7 +4255,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0036｜YITAMOTOR Low-Profile Hard Quad-Fold Truck Bed Tonneau Cover Compatible with Toyota Tacoma 2024 2025 2026 (Excl. Trail Edition) with 5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-toyota-tacoma-2024-2025-excl-trail-edition-with-5-ft-bed-p-8307.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-toyota-tacoma-2024-2025-excl-trail-edition-with-5-ft-bed-p-8307.html（资料抓取 2026-12-21）
 - 价格：$669.99（标示原价 $899.99）；官网评分 4.68（78 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma (Excl. Trail Edition) with Deck Rail System with 5 ft beds
@@ -4243,7 +4271,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Low-Profile hard quad-fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/voklpyfsvg/SKU8307_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：My Toyota came with bed rails. Will I be using them to install my bed cover?（2026-04-14）
     答：The bed railing can be retained, but the lid is fixed to the edge of the car body with a fixture, not installed on the bed railing.
   - 问：Does the cover itself lock or is it just not accessible to open with tailgate closed?（2026-02-16）
@@ -4251,7 +4279,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0037｜YITAMOTOR Low-Profile Hard Quad-Fold Truck Bed Tonneau Cover Compatible with Ford F-150 F150 2015-2026 with 5.5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-ford-f-150-f150-2015-2025-with-55-ft-bed-p-8308.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-ford-f-150-f150-2015-2025-with-55-ft-bed-p-8308.html（资料抓取 2026-12-21）
 - 价格：$659.99（标示原价 $899.99）；官网评分 4.68（75 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F-150 F150 with Deck Rail System with 5.5 ft beds
@@ -4268,7 +4296,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0038｜YITAMOTOR Low-Profile Hard Tri-Fold Truck Bed Tonneau Cover Compatible with Dodge Ram 1500 2009-2024 (19-24 Classic) with 5.7 ft Bed Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-dodge-ram-1500-2009-2024-19-24-classic-with-57-ft-bed-without-rambox-p-8967.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-dodge-ram-1500-2009-2024-19-24-classic-with-57-ft-bed-without-rambox-p-8967.html（资料抓取 2026-12-21）
 - 价格：$639.99（标示原价 $809.99）；官网评分 4.65（65 条）
 - 适配（官网原文）：
   - 2009-2024 Dodge Ram 1500 (19-24 Classic)
@@ -4285,7 +4313,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0039｜YITAMOTOR Low-Profile Hard Tri Fold Truck Bed Tonneau Cover Fit for Ram 1500 New Body Style 2019-2026 with 5.7ft Bed Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-fit-for-ram-1500-new-body-style-2019-2026-with-57ft-bed-without-rambox-p-8922.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-fit-for-ram-1500-new-body-style-2019-2026-with-57ft-bed-without-rambox-p-8922.html（资料抓取 2026-12-21）
 - 价格：$639.99（标示原价 $899.99）；官网评分 4.6（58 条）
 - 适配（官网原文）：
   - 2019-2026 Ram 1500 New Body Style Without Rambox
@@ -4302,7 +4330,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0040｜YITAMOTOR Low-Profile Hard Tri Fold Truck Bed Tonneau Cover Fit for Dodge Ram 1500 2009-2024 (19-24 Classic), Fit for Dodge Ram 2500 3500 2010-2026 with 6.4ft Bed Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-fit-for-dodge-ram-1500-2009-2024-19-24-classic-fit-for-dodge-ram-2500-3500-2010-2026-with-64ft-bed-without-rambox-p-8921.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-fit-for-dodge-ram-1500-2009-2024-19-24-classic-fit-for-dodge-ram-2500-3500-2010-2026-with-64ft-bed-without-rambox-p-8921.html（资料抓取 2026-12-21）
 - 价格：$649.99（标示原价 $899.99）；官网评分 4.64（59 条）
 - 适配（官网原文）：
   - 2009-2024 Dodge Ram 1500 (Incl. 2019-2024 Classic)
@@ -4322,7 +4350,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0041｜YITAMOTOR Low-Profile Hard Tri-Fold Truck Bed Tonneau Cover Compatible with Ram 1500 New Body Style 2019-2026 with 6.4 ft Bed Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-ram-1500-new-body-style-2019-2026-with-64-ft-bed-without-rambox-p-8972.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-ram-1500-new-body-style-2019-2026-with-64-ft-bed-without-rambox-p-8972.html（资料抓取 2026-12-21）
 - 价格：$649.99（标示原价 $809.99）；官网评分 4.63（40 条）
 - 适配（官网原文）：
   - 2019-2026 Ram 1500 New Body Style
@@ -4337,28 +4365,9 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/kygsrutrjw/SKU8972_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
 
-#### OE-YTEPTC-0042｜YITAMOTOR Low-Profile Hard Tri-Fold Truck Bed Tonneau Cover Compatible with Toyota Tacoma 2016-2023 (Excl. Trail Edition) with 5 ft Bed
-
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-toyota-tacoma-2016-2023-excl-trail-edition-with-5-ft-bed-p-8920.html（资料抓取 2026-12-14）
-- 价格：$639.99（标示原价 $899.99）；官网评分 4.65（37 条）
-- 适配（官网原文）：
-  - 2016-2023 Toyota Tacoma (Excl. Trail Edition) with Deck Rail System
-- 官网卖点（原文）：
-  - Precision Fit: This tonneau cover is designed for Toyota Tacoma (Excl. Trail Edition) 2016 2017 2018 2019 2020 2021 2022 2023 with Deck Rail System with 5 ft beds; It ensures a snug fit and dependable coverage whether you're tackling daily jobs or weekend getaways
-  - Streamlined Look, Enhanced Style: This low-profile truck bed cover follows your pickup's contours, providing a clean, polished look and reliable cargo protection
-  - Hard tri-fold build lets you access your truck bed effortlessly - 2/3 access for bulky cargo or 1/3 open for snappy access, with nylon buckles to keep it securely in place
-  - One-Handed Easy Access: Quickly open your truck bed with a simple latch; No need to move around your vehicle; Designed for effortless one-handed operation, this bed cover speeds up loading and unloading so you can get going faster
-  - Durable & Weather-Ready: Engineered with weather seals and drainage tubes, this truck cover offers year-round protection from rain, dirt, and road debris, keeping your cargo secure in any climate
-- 可直接引用的数字（官网原句）：
-  - Trail Edition) 2016 2017 2018 2019 2020 2021 2022 2023 with Deck Rail System with 5 ft beds; It ensures a snug fit and dependable coverage whether you're tackling daily jobs or weekend getaways
-- 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝5 ft；Brand＝YITAMOTOR；Color＝Black；Exterior finish＝Aluminum；Item weight＝‎59.1 Pounds；Lock type＝Tailgate；Material＝PP Honeycomb Aluminum；Package Dimensions＝62.99 x 29.92 x 5.9 inches；Placement on vehicle＝Truck；Tonneau cover style＝Low-Profile Hard 3-Fold；Warranty＝1 Year
-- 包装清单：Low-Profile Hard Tri-fold Tonneau cover ×1
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qrnehuugre/SKU8920_Installation_Guide_1.pdf>)
-- 商品页质保：1 Year
-
 #### OE-YTEPTC-0043｜YITAMOTOR Low-Profile Hard Tri-Fold Truck Bed Tonneau Cover Compatible with Toyota Tacoma 2024 2025 2026 (Excl. Trail Edition) with 5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-toyota-tacoma-2024-2025-2026-excl-trail-edition-with-5-ft-bed-p-8901.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-toyota-tacoma-2024-2025-2026-excl-trail-edition-with-5-ft-bed-p-8901.html（资料抓取 2026-12-21）
 - 价格：$639.99（标示原价 $899.99）；官网评分 4.72（39 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma (Excl. Trail Edition) with Deck Rail System
@@ -4377,7 +4386,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0044｜YITAMOTOR Low-Profile Hard Tri Fold Truck Bed Tonneau Cover Fit for Toyota Tacoma 2024-2026 with 6ft Bed with Deck Rail System
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-fit-for-toyota-tacoma-2024-2026-with-6ft-bed-with-deck-rail-system-p-8923.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-fit-for-toyota-tacoma-2024-2026-with-6ft-bed-with-deck-rail-system-p-8923.html（资料抓取 2026-12-21）
 - 价格：$649.99（标示原价 $899.99）；官网评分 4.68（44 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma With Deck Rail System
@@ -4396,7 +4405,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0045｜YITAMOTOR Low-Profile Hard Tri-Fold Truck Bed Tonneau Cover Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 New Body Style with 5.8 ft Bed Without Multi-Flex Tailgate
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-2019-2026-chevy-silveradogmc-sierra-1500-new-body-style-with-58-ft-bed-without-multi-flex-tailgate-p-8924.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-2019-2026-chevy-silveradogmc-sierra-1500-new-body-style-with-58-ft-bed-without-multi-flex-tailgate-p-8924.html（资料抓取 2026-12-21）
 - 价格：$639.99（标示原价 $899.99）；官网评分 4.66（56 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado/GMC Sierra 1500 New Body Style with 5.8 ft Bed Without Multi-Flex Tailgate
@@ -4413,7 +4422,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0046｜YITAMOTOR Low-Profile Hard Tri-Fold Truck Bed Tonneau Cover Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 New Body Style with 6.6 ft Bed Without Multi-Flex Tailgate
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-2019-2026-chevy-silveradogmc-sierra-1500-new-body-style-with-66-ft-bed-without-multi-flex-tailgate-p-8925.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-2019-2026-chevy-silveradogmc-sierra-1500-new-body-style-with-66-ft-bed-without-multi-flex-tailgate-p-8925.html（资料抓取 2026-12-21）
 - 价格：$649.99（标示原价 $899.99）；官网评分 4.67（52 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado/GMC Sierra 1500 New Body Style with 6.6 ft Bed Without Multi-Flex Tailgate
@@ -4430,7 +4439,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0047｜YITAMOTOR Low-Profile Hard Tri-Fold Truck Bed Tonneau Cover Compatible with 2020-2026 Chevy Silverado/GMC Sierra 2500HD 3500HD with 6.9 ft Bed Without Multi-Flex Tailgate
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-2020-2026-chevy-silveradogmc-sierra-2500hd-3500hd-with-69-ft-bed-without-multi-flex-tailgate-p-8926.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-2020-2026-chevy-silveradogmc-sierra-2500hd-3500hd-with-69-ft-bed-without-multi-flex-tailgate-p-8926.html（资料抓取 2026-12-21）
 - 价格：$649.99（标示原价 $899.99）；官网评分 4.68（57 条）
 - 适配（官网原文）：
   - 2020-2026 Chevy Silverado/GMC Sierra 2500HD 3500HD with 6.9 ft Bed Without Multi-Flex Tailgate
@@ -4447,7 +4456,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0048｜YITAMOTOR Low-Profile Hard Tri Fold Truck Bed Tonneau Cover Fit for Ford F-150 F150 2015-2026 with 5.5ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-fit-for-ford-f-150-f150-2015-2026-with-55ft-bed-p-8927.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-fit-for-ford-f-150-f150-2015-2026-with-55ft-bed-p-8927.html（资料抓取 2026-12-21）
 - 价格：$639.99（标示原价 $899.99）；官网评分 4.64（47 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F-150
@@ -4465,7 +4474,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0049｜YITAMOTOR Low-Profile Hard Tri-Fold Truck Bed Tonneau Cover Compatible with Ford Maverick 2022 2023 2024 2025 2026 with 4.5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-ford-maverick-2022-2023-2024-2025-2026-with-45-ft-bed-p-8973.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-ford-maverick-2022-2023-2024-2025-2026-with-45-ft-bed-p-8973.html（资料抓取 2026-12-21）
 - 价格：$639.99（标示原价 $809.99）；官网评分 4.71（58 条）
 - 适配（官网原文）：
   - 2022-2026 Ford Maverick
@@ -4479,7 +4488,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Low-Profile Hard Tri-fold Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ekstxoliyj/SKU8973_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：On a 2026 Ford Maverick XLT Hybrid AWD how does this attach to the bed（2026-09-30）
     答：This YITAMOTOR hard tri-fold cover attaches with clamp-on mounting that grips your Maverick\'s factory bed rails—no drilling required, just position it and tighten the clamps on both sides.
   - 问：does this cover work with the 2026 Maverick AWD Hybrid（2026-08-27）
@@ -4487,7 +4496,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0050｜YITAMOTOR Low-Profile Hard Tri-Fold Tonneau Cover Compatible with 2022-2026 Nissan Frontier, 5 ft Bed,(NO México)
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-2022-2026-nissan-frontierno-mxico-p-8928.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-2022-2026-nissan-frontierno-mxico-p-8928.html（资料抓取 2026-12-21）
 - 价格：$639.99（标示原价 $899.99）；官网评分 4.6（43 条）
 - 适配（官网原文）：
   - 2022-2026 Nissan Frontier(NO México)
@@ -4501,7 +4510,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Low-Profile Hard Tri-fold Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/upgtddlzly/SKU8928_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Can this be installed on a truck without a utilitrack or a regular track?（2026-10-10）
     答：Yes, this cover may be installed on a 2022–2026 Nissan Frontier with a 5 ft bed without factory Utili-Track rails, provided you use the correct bed-rail mounting clamps. The cover’s installation instructions describe a clamp-on installation for trucks without utility rails. Please confirm that your package includes the appropriate hardware before installation.
   - 问：How hard is this cover to put on（2026-08-27）
@@ -4509,7 +4518,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0051｜YITAMOTOR Low-Profile Hard Tri-Fold Truck Bed Tonneau Cover Compatible with 2015-2026 Chevy Colorado/GMC Canyon with 5.2 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-2015-2026-chevy-coloradogmc-canyon-with-52-ft-bed-p-8930.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-2015-2026-chevy-coloradogmc-canyon-with-52-ft-bed-p-8930.html（资料抓取 2026-12-21）
 - 价格：$639.99（标示原价 $899.99）；官网评分 4.63（41 条）
 - 适配（官网原文）：
   - 2015-2026 Chevy Colorado/GMC Canyon with 5.2 ft Bed
@@ -4526,7 +4535,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0052｜YITAMOTOR Low-Profile Hard Tri Fold Truck Bed Tonneau Cover Fit for Jeep Gladiator JT 2020 2021 2022 2023 2024 2025 2026 with 5ft Bed with Trail Rail System
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-fit-for-jeep-gladiator-jt-2020-2021-2022-2023-2024-2025-2026-with-5ft-bed-with-trail-rail-system-p-8931.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-fit-for-jeep-gladiator-jt-2020-2021-2022-2023-2024-2025-2026-with-5ft-bed-with-trail-rail-system-p-8931.html（资料抓取 2026-12-21）
 - 价格：$639.99（标示原价 $899.99）；官网评分 4.62（42 条）
 - 适配（官网原文）：
   - 2020-2026 Jeep Gladiator JT
@@ -4543,7 +4552,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-0053｜YITAMOTOR Low-Profile Hard Tri-Fold Truck Bed Tonneau Cover Compatible with Ford Ranger 2019 2020 2021 2022 2023 2024 2025 2026, 5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-ford-ranger-2019-2020-2021-2022-2023-2024-2025-2026-5-ft-bed-p-8974.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-compatible-with-ford-ranger-2019-2020-2021-2022-2023-2024-2025-2026-5-ft-bed-p-8974.html（资料抓取 2026-12-21）
 - 价格：$639.99（标示原价 $809.99）；官网评分 4.62（42 条）
 - 适配（官网原文）：
   - 2019-2026 Ford Ranger
@@ -4557,13 +4566,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Low-Profile Hard Tri-fold Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dxkggnmslc/SKU8974_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：How much weight will it hold on top of the cover?（2026-09-04）
     答：The cover can support up to 500 lbs when the weight is evenly distributed across the closed cover. Please avoid placing concentrated or moving loads on it.
 
 #### OE-YTEPTC-0054｜YITAMOTOR Low-Profile Hard Tri Fold Truck Bed Tonneau Cover Fit for Toyota Tundra 2022 2023 2024 2025 2026 with Deck Rail System (Excl. Trail Edition) with 5.5ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-fit-for-toyota-tundra-2022-2023-2024-2025-2026-with-deck-rail-system-excl-trail-edition-with-55ft-bed-p-8933.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-tri-fold-truck-bed-tonneau-cover-fit-for-toyota-tundra-2022-2023-2024-2025-2026-with-deck-rail-system-excl-trail-edition-with-55ft-bed-p-8933.html（资料抓取 2026-12-21）
 - 价格：$639.99（标示原价 $899.99）；官网评分 4.63（41 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra with Deck Rail System
@@ -4582,7 +4591,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-1001+1002｜YITAMOTOR Low-Profile Hard Quad-folding Truck Bed Tonneau Cover Fit for Dodge Ram 1500 2019-2026 New Body Style 5.7 Feet Bed w/o Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-ram-1500-new-body-style-2019-2025-with-57-ft-bed-without-rambox-p-8286.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-ram-1500-new-body-style-2019-2025-with-57-ft-bed-without-rambox-p-8286.html（资料抓取 2026-12-21）
 - 价格：$699.99（标示原价 $899.99）；官网评分 4.69（97 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 New body style
@@ -4597,13 +4606,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Low-Profile hard quad-fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/oworprxhje/SKU8286_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Does the forth section fold up as well? Have a bed mounted toolbox and was curious if it would be accessible?（2026-12-04）
     答：The panel closest to the cab stays flat when the cover is folded, leaving about three-quarters of the bed open. If your toolbox is mounted against the cab, check whether its lid can open under that front panel. If the panel blocks the lid, you’ll need to remove the cover to open it fully.
 
 #### OE-YTEPTC-1009｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover Compatible with 2003-2026 Dodge Ram 2500 3500, Fleetside 8 ft Bed Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-for-dodge-ram-1500-20022023-and-ram-25003500-20032025-with-8ft-fleetside-bed-not-compatible-with-rambox-p-7411.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-for-dodge-ram-1500-20022023-and-ram-25003500-20032025-with-8ft-fleetside-bed-not-compatible-with-rambox-p-7411.html（资料抓取 2026-12-21）
 - 价格：$229.99（标示原价 $309.99）；官网评分 4.79（114 条）
 - 适配（官网原文）：
   - 2002-2018 Dodge Ram 1500
@@ -4625,8 +4634,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-1010｜YITAMOTOR Soft Roll Up Tonneau Cover Fit for 2020-2026 Gladiator JT 5ft Bed | Soft Roll-up Truck Bed Cover Compatible with 2020-2026 Jeep Gladiator JT,5ft Bed w/o Trail Rail System
 
-- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-for-20202025-jeep-gladiator-jt-5-ft-bed-fits-models-without-trail-rail-system-p-7412.html（资料抓取 2026-12-14）
-- 价格：$205.99（标示原价 $309.99）；官网评分 4.35（20 条）
+- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-for-20202025-jeep-gladiator-jt-5-ft-bed-fits-models-without-trail-rail-system-p-7412.html（资料抓取 2026-12-21）
+- 价格：$205.99（标示原价 $309.99）；官网评分 4.77（115 条）
 - 适配（官网原文）：
   - 2020-2026 Jeep Gladiator JT w/o Trail Rail System
   - NOTE:
@@ -4645,8 +4654,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-1012｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover Compatible with 2005-2026 Nissan Frontier(NO México), Fleetside 5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-for-20052025-nissan-frontier-5ft-fleetside-bed-not-compatible-with-mxico-models-p-7414.html（资料抓取 2026-12-14）
-- 价格：$199.99（标示原价 $309.99）；官网评分 4.35（20 条）
+- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-for-20052025-nissan-frontier-5ft-fleetside-bed-not-compatible-with-mxico-models-p-7414.html（资料抓取 2026-12-21）
+- 价格：$199.99（标示原价 $309.99）；官网评分 4.76（115 条）
 - 适配（官网原文）：
   - 2005-2026 Nissan Frontier(NO México)
   - NOTE:
@@ -4662,14 +4671,14 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Soft roll up tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/echcpzzrev/SKU7414_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Does it fit beds with the OEM Utilitrack cargo tie system?（2026-09-07）
     答：Yes, this cover is compatible with the OEM Utili-Track system on a 5-ft Nissan Frontier bed.
 
 #### OE-YTEPTC-1013｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover for 2005-2021 Frontier 6ft | Soft Roll-up Bed Cover Compatible with Nissan Frontier 2005-2021 (NOT for México), Fleetside 6 ft Bed with Utili-Track System
 
-- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-for-20052021-nissan-frontier-6ft-bed-with-utili-track-system-not-for-mxico-models-p-7415.html（资料抓取 2026-12-14）
-- 价格：$209.99（标示原价 $399.99）；官网评分 4.35（20 条）
+- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-for-20052021-nissan-frontier-6ft-bed-with-utili-track-system-not-for-mxico-models-p-7415.html（资料抓取 2026-12-21）
+- 价格：$209.99（标示原价 $399.99）；官网评分 4.76（115 条）
 - 适配（官网原文）：
   - 2005-2021 Nissan Frontier (NOT FOR México), Only with Utili-Track System.
   - NOTE:
@@ -4688,7 +4697,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-1027｜YITAMOTOR Soft Roll Up Tonneau Cover for 1999-2016 Ford F-250 F-350 6.75ft | Soft Truck Bed Cover Roll-up Pickup Cover for Ford F250 F350 F-250 F-350 Super Duty 1999-2016, Styleside 6.75 Feet Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-250-tonneau-cover-1027-p-6292.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-250-tonneau-cover-1027-p-6292.html（资料抓取 2026-12-21）
 - 价格：$219.99（标示原价 $399.99）；官网评分 4.38（32 条）
 - 适配（官网原文）：
   - 1999-2016 Ford F-250/F-350/ F250/F350 Super Duty
@@ -4708,7 +4717,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-1028｜YITAMOTOR Soft Roll Up Tonneau Cover for 2017-2026 Ford F-250 F-350 6.75ft | Soft Truck Bed Cover Roll-up Pickup Cover for Ford F250 F350 F-250 F-350 Super Duty 2017-2026, Styleside 6.75 Feet Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-bed-tonneau-cover-1028-p-6526.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f250-bed-tonneau-cover-1028-p-6526.html（资料抓取 2026-12-21）
 - 价格：$219.99（标示原价 $599.99）；官网评分 4.55（20 条）
 - 适配（官网原文）：
   - 2017-2026 Ford F-250/F-350/ F250/F350 Super Duty.
@@ -4728,8 +4737,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-1030｜YITAMOTOR 2016-2023 Toyota Tacoma (Excl. Trail Edition) Soft Roll Up Tonneau Cover, Fleetside 5 ft Bed with Deck Rail System
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-bed-tonneau-cover-1030-p-6524.html（资料抓取 2026-12-14）
-- 价格：$209.99（标示原价 $309.99）；官网评分 4.57（23 条）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-bed-tonneau-cover-1030-p-6524.html（资料抓取 2026-12-21）
+- 价格：$209.99（标示原价 $309.99）；官网评分 4.81（131 条）
 - 适配（官网原文）：
   - 2016-2023 Toyota Tacoma with deck rail system(Excl. Trail Edition)
   - NOTE:
@@ -4748,7 +4757,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-1035｜YITAMOTOR Soft Roll Up Tonneau Cover Fit for 1999-2016 Ford F-250 F-350 8ft | Soft Truck Bed Cover Roll-up Pickup Cover Compatible with Ford F250 F350 F-250 F-350 Super Duty 1999-2016 8 Feet Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-bed-tonneau-cover-1035-p-6527.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f250-bed-tonneau-cover-1035-p-6527.html（资料抓取 2026-12-21）
 - 价格：$219.99（标示原价 $399.99）；官网评分 4.53（19 条）
 - 适配（官网原文）：
   - for 1999-2016 Ford F-250 F250 Super Duty 8 ft
@@ -4764,7 +4773,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-1036｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover Compatible with 2022 2023 2024 2025 2026 Toyota Tundra(Excl. Trail Edition) with Deck Rail System 5.5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-bed-tonneau-cover-1036-p-6295.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-bed-tonneau-cover-1036-p-6295.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.8（138 条）
 - 适配（官网原文）：
   - for 2022-2026 Toyota Tundra 5.5ft (Excl. Trail Edition) with Deck Rail System
@@ -4780,13 +4789,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ncbekvfnxg/SKU6295_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：I had 2024 toyota tundra platinum iforce max 6'7"（2024-05-07）
     答：We thought the #SKU=OEEPTC-2035 6.5ft will fit to your pickup（Please check it has the Deck Rail System）.
 
 #### OE-YTEPTC-1038｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover Compatible with Toyota Tacoma 2024 2025 2026 (Excl. Trail Edition), 5 ft Bed with Deck Rail System
 
-- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-for-20242025-toyota-tacoma-5ft-bed-with-deck-rail-system-excludes-trail-edition-p-7438.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-for-20242025-toyota-tacoma-5ft-bed-with-deck-rail-system-excludes-trail-edition-p-7438.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $399.99）；官网评分 4.78（108 条）
 - 适配（官网原文）：
   - 2024 2025 2026 Toyota Tacoma with deck rail system(Excl. Trail Edition)
@@ -4806,7 +4815,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-1041｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover for 2017-2024 Titan 5.5ft | Soft Roll-up Truck Bed Cover Compatible with Nissan Titan 2017-2024,Fleetside 5.5ft Bed w/o Titan Box with Utili-Track System
 
-- 链接：https://www.oedro.com/products/-p-7159.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7159.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $299.99）；官网评分 4.82（118 条）
 - 适配（官网原文）：
   - 2017 - 2024 Nissan Titan
@@ -4827,7 +4836,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-1042｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover for 2017-2026 Ridgeline 5ft | Soft Roll-up Truck Bed Cover Compatible with 2017-2026 Honda Ridgeline with 5 Feet Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-compatible-with-20172025-honda-ridgeline-5ft-short-bed-pickup-truck-p-7442.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-compatible-with-20172025-honda-ridgeline-5ft-short-bed-pickup-truck-p-7442.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $309.99）；官网评分 4.65（80 条）
 - 适配（官网原文）：
   - 2017-2026 Honda Ridgeline
@@ -4844,7 +4853,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Soft roll up tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/azqupscjvn/SKU7442_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Does it interfere when opening the in bed trunk on a Honda Ridgeline（2026-09-15）
     答：Yes, the cover is designed to allow access to the Honda Ridgeline’s in-bed trunk without interfering with the trunk lid when properly installed.
   - 问：Will this cover fit a 2025 Ridgeline RLT（2025-10-17）
@@ -4852,7 +4861,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-1043｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover Fit for 2017-2026 Ford F-250 F-350 F-450 F250 F350 F450 Super Duty 8 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-compatible-with-20172025-ford-f-250-f-350-f-450-super-duty-8ft-long-bed-p-7443.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-soft-roll-up-tonneau-cover-compatible-with-20172025-ford-f-250-f-350-f-450-super-duty-8ft-long-bed-p-7443.html（资料抓取 2026-12-21）
 - 价格：$219.99（标示原价 $399.99）；官网评分 4.78（115 条）
 - 适配（官网原文）：
   - 2017-2026 Ford F-250/F-350/F-450/ F250/F350/F450 Super Duty
@@ -4872,7 +4881,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-2013｜YITAMOTOR® Soft Tri Fold Truck Bed Tonneau Cover Compatible with Toyota Tacoma 2005-2015 Fleetside 5 ft Bed
 
-- 链接：https://www.oedro.com/products/-p-7096.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7096.html（资料抓取 2026-12-21）
 - 价格：$219.99（标示原价 $699.99）；官网评分 4.65（112 条）
 - 适配（官网原文）：
   - Compatible with Toyota Tacoma 2005-2015 5ft fleetside bed
@@ -4889,13 +4898,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/arrficzqjb/SKU7096_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Does rain water leak into the bed?（2026-09-11）
     答：This cover is designed to be water-resistant and protect your cargo from rain and other weather conditions. For the best seal, make sure the cover is properly installed and use the included weather stripping around any gaps.
 
 #### OE-YTEPTC-2029｜YITAMOTOR Soft Tri-Fold Truck Bed Tonneau Cover for 2017-2024 Titan 5.5ft | Soft Trifold Bed Cover Compatible with Nissan Titan 2017-2024,Fleetside 5.5 ft Bed w/o Titan Box with Utili-track System
 
-- 链接：https://www.oedro.com/products/-p-7132.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7132.html（资料抓取 2026-12-21）
 - 价格：$234.99（标示原价 $399.99）；官网评分 4.68（118 条）
 - 适配（官网原文）：
   - 2017-2024 Nissan Titan fleetside 5.5 ft bed
@@ -4916,7 +4925,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-2035｜YITAMOTOR Soft Tri-fold Truck Bed Tonneau Cover Compatible with 2019-2024 Ford Ranger 5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-ranger-bed-tonneau-cover-2035-p-6523.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-ranger-bed-tonneau-cover-2035-p-6523.html（资料抓取 2026-12-21）
 - 价格：$219.99（标示原价 $399.99）；官网评分 4.81（125 条）
 - 适配（官网原文）：
   - 2019-2024 Ford Ranger 5 ft Bed
@@ -4936,7 +4945,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-2037｜YITAMOTOR Soft Tri-fold Truck Bed Tonneau Cover Compatible with 2022 2023 2024 2025 2026 Ford Maverick 4.5 ft (54") Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-maverick-soft-tonneau-cover-2037-p-6293.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-maverick-soft-tonneau-cover-2037-p-6293.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $599.99）；官网评分 4.64（87 条）
 - 适配（官网原文）：
   - 2022-2026 Ford Maverick 4.5 ft
@@ -4949,13 +4958,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Bed size＝4.5 ft；Brand＝YITAMOTOR；Exterior finish＝Vinyl；Item weight＝22.1 pounds；Lock type＝Tailgate；Material＝Polyvinyl chloride (pvc)；Package dimension＝58.27 x 22.05 x 4.33 inches；Style＝Folding；Warranty＝1 Year
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/sklkiplcli/SKU6293_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Will this fold up against the rear windoe allow full access to the truck bed?（2026-12-05）
     答：No. This soft tri-fold folds flat toward the cab, leaving about two-thirds of the bed open. For full bed access, you’ll need to remove the cover.
 
 #### OE-YTEPTC-2043｜YITAMOTOR Soft Tri-Fold Truck Bed Tonneau Cover Compatible with Toyota Tundra 2022 2023 2024 2025 2026 (Excl. Trail Edition), 5.5 ft Bed with Deck Rail System
 
-- 链接：https://www.oedro.com/products/-p-7153.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7153.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $399.99）；官网评分 4.82（113 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra with Deck Rail System (Excl. Trail Edition)
@@ -4976,7 +4985,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-2046｜YITAMOTOR Soft Tri-fold Truck Bed Tonneau Cover Fits for 2017-2026 Honda Ridgeline with 5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-soft-tri-fold-tonneau-cover-for-20172025-honda-ridgeline-5-ft-truck-bed-p-7456.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-soft-tri-fold-tonneau-cover-for-20172025-honda-ridgeline-5-ft-truck-bed-p-7456.html（资料抓取 2026-12-21）
 - 价格：$219.99（标示原价 $329.99）；官网评分 4.74（116 条）
 - 适配（官网原文）：
   - 2017-2026 Honda Ridgeline with 5 ft Bed
@@ -4993,13 +5002,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Soft tri fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/xjeolxmoxc/SKU7456_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：I have a 2026 Honda Ridgeline four-door sport will this fit my vehicle（2026-02-24）
     答：Yes,it fit to.
 
 #### OE-YTEPTC-3010｜YITAMOTOR Soft Quad Fold Truck Bed Tonneau Cover Compatible with 2014-2021 Toyota Tundra (Exclu. Trail), Fleetside 6.5ft Bed with Deck Rail System
 
-- 链接：https://www.oedro.com/products/yitamotor-quad-fold-soft-tonneau-cover-for-20142021-toyota-tundra-65ft-bed-with-deck-rail-excludes-trail-edition-p-7457.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-quad-fold-soft-tonneau-cover-for-20142021-toyota-tundra-65ft-bed-with-deck-rail-excludes-trail-edition-p-7457.html（资料抓取 2026-12-21）
 - 价格：$232.99（标示原价 $369.99）；官网评分 4.62（114 条）
 - 适配（官网原文）：
   - 2014-2021 Toyota Tundra (Exclu. Trail) with Deck Rail System
@@ -5021,7 +5030,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-3018｜YITAMOTOR Soft Quad Fold Truck Bed Tonneau Cover Compatible with 2017-2024 Nissan Titan, Fleetside 5.5 ft Bed w/o Titan Box
 
-- 链接：https://www.oedro.com/products/yitamotor-nissan-titan-black-tonneau-cover-3018-p-6291.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-nissan-titan-black-tonneau-cover-3018-p-6291.html（资料抓取 2026-12-21）
 - 价格：$229.99（标示原价 $399.99）；官网评分 4.61（92 条）
 - 适配（官网原文）：
   - 2017-2024 Nissan Titan without Titan Box
@@ -5041,7 +5050,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-3020｜YITAMOTOR Soft Quad Fold Truck Bed Tonneau Cover Compatible with 2016-2024 Nissan Titan/ XD, Fleetside 6.5 ft Bed w/o Titan Box
 
-- 链接：https://www.oedro.com/products/yitamotor-quad-fold-soft-tonneau-cover-for-20162024-nissan-titanxd-65-ft-bed-no-titan-box-fleetside-pickup-p-7458.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-quad-fold-soft-tonneau-cover-for-20162024-nissan-titanxd-65-ft-bed-no-titan-box-fleetside-pickup-p-7458.html（资料抓取 2026-12-21）
 - 价格：$224.99（标示原价 $329.99）；官网评分 4.35（20 条）
 - 适配（官网原文）：
   - 2016-2024 Nissan Titan/ XD without Titan Box
@@ -5061,7 +5070,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-3022｜YITAMOTOR Soft Quad Fold Truck Bed Tonneau Cover Compatible with 1999-2026 Ford F-250 F-350 F250 F350 Super Duty 8 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-250-tonneau-cover-3022-p-6296.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-250-tonneau-cover-3022-p-6296.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.56（32 条）
 - 适配（官网原文）：
   - for 1999-2016 Ford F-250 F250 Super Duty 8 ft
@@ -5081,7 +5090,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-3024｜YITAMOTOR Soft Quad Fold Truck Bed Tonneau Cover Fits for Ford F-250 F-350 F-450 F250 F350 F450 Super Duty 2017-2025, 6.75 ft Bed
 
-- 链接：https://www.oedro.com/products/-p-7160.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7160.html（资料抓取 2026-12-21）
 - 价格：$242.99（标示原价 $399.99）；官网评分 4.66（117 条）
 - 适配（官网原文）：
   - 2017-2025 Ford F-250 F-350 F-450 F250 F350 F450 Super Duty
@@ -5102,7 +5111,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-3025｜YITAMOTOR Soft Quad Fold Truck Bed Tonneau Cover Fits for Chevy Silverado/GMC Sierra 1500 2007-2013 with 6.6 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-soft-quad-fold-truck-bed-cover-for-20072013-chevy-silveradogmc-sierra-1500-66-ft-fleetside-bed-p-7469.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-soft-quad-fold-truck-bed-cover-for-20072013-chevy-silveradogmc-sierra-1500-66-ft-fleetside-bed-p-7469.html（资料抓取 2026-12-21）
 - 价格：$219.99（标示原价 $329.99）；官网评分 4.4（20 条）
 - 适配（官网原文）：
   - 2007-2013 Chevy Silverado/ GMC Sierra 1500 (DO NOT FIT Multi-flex tailgate)
@@ -5122,7 +5131,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-3027｜YITAMOTOR Soft Quad Fold Truck Bed Tonneau Cover Fits for Chevy Silverado/GMC Sierra 1500 2007-2026 with 5.8 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-soft-quad-fold-tonneau-cover-compatible-with-20072025-chevy-silveradogmc-sierra-1500-58-ft-bed-fleetside-pickup-truck-bed-cover-not-for-multi-flex-tailgate-p-7471.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-soft-quad-fold-tonneau-cover-compatible-with-20072025-chevy-silveradogmc-sierra-1500-58-ft-bed-fleetside-pickup-truck-bed-cover-not-for-multi-flex-tailgate-p-7471.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $299.99）；官网评分 4.62（110 条）
 - 适配（官网原文）：
   - 2007-2026 Chevy Silverado/ GMC Sierra 1500 (DO NOT FIT Multi-flex tailgate)
@@ -5140,30 +5149,9 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lncgixyerh/SKU7471_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
 
-#### OE-YTEPTC-3028｜YITAMOTOR Soft Quad Fold Truck Bed Tonneau Cover Fits for Chevy Silverado/GMC Sierra 1500 2007-2026, Fits for Chevy Silverado/GMC Sierra 2500 3500 HD 2007-2019 with 6.6 ft Bed
-
-- 链接：https://www.oedro.com/products/yitamotor-soft-quad-fold-truck-bed-tonneau-cover-fits-for-chevy-silveradogmc-sierra-1500-2007-2025-fits-for-chevy-silveradogmc-sierra-2500-3500-hd-2007-2019-with-66-ft-bed-p-7479.html（资料抓取 2026-12-14）
-- 价格：$199.99（标示原价 $309.99）；官网评分 4.8（115 条）
-- 适配（官网原文）：
-  - 2007-2026 Chevy Silverado/GMC Sierra 1500
-  - 2007-2019 Chevy Silverado/GMC Sierra 2500 3500 HD (DO NOT FIT Multi-flex tailgate)
-  - NOTE:
-  - Please measure your truck bed size or contact your dealer to confirm the correct model before ordering.
-  - Cab size does not matter as long as you have the correct model and bed size.
-- 官网卖点（原文）：
-  - Precisely Fit: Each cover is custom-built to ensure precisely fit for Chevy Silverado/ GMC Sierra 1500 2007-2026 and Chevy Silverado/GMC Sierra 2500 3500 HD 2007-2019 with 6'7" bed (DO NOT FIT Multi-flex tailgate)
-  - Easy Installation: No tools or drilling required; Upgraded clamps with adjustable holes allow for an easy installation within 20 minutes; user friendly design for easy assembly and dis-assembly.
-  - Why Quad Fold: More access room when folded up, more durable with one more cross bar and two more firm clamps than trifold cover.
-  - Safety First: Reinforced corner design keeps the cover tight to the bed; sturdy clamps and buckles with straps protect the cover from sliding or blowing off while driving.
-  - All season Protection: Features tear resistant, water resistance, high temperature resistance, no matter where you are or what the weather is like, we’ve got you covered.
-- 规格：Automotive Fit Type＝Vehicle Specific Fit；Bed size＝6.6 ft；Brand＝YITAMOTOR；Color＝Black；Exterior finish＝Vinyl；Item weight＝‎28.4 pounds；Lock type＝Tailgate；Material＝Polyvinyl Chloride (PVC)；Package dimension＝69.88 x 22.24 x 5.32 inches；Special features＝Vehicle specific；Style＝‎Folding；Tonneau cover style＝Soft Quad fold；Warranty＝1 Year
-- 包装清单：Soft quad fold tonneau cover ×1
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/imzqcabxbf/SKU7479_Installation_Guide_1.pdf>)
-- 商品页质保：1 Year
-
 #### OE-YTEPTC-4035｜YITAMOTOR FRP Hard Tri-Fold Truck Bed Tonneau Cover Fits for 2009-2026 Dodge Ram 1500 (Classic & New) 5.7 ft Bed Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-hard-tonneau-cover-4035-p-6691.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-hard-tonneau-cover-4035-p-6691.html（资料抓取 2026-12-21）
 - 价格：$489.99（标示原价 $899.99）；官网评分 4.62（91 条）
 - 适配（官网原文）：
   - for 2009-2018 Dodge Ram 1500 5.7ft
@@ -5181,7 +5169,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Bed size＝5.7 ft；Brand＝YITAMOTOR；Color＝Black；Exterior finish＝FRP；Lock type＝Tailgate；Material＝Fiberglass Reinforced Polymer；Placement on vehicle＝Upper
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/crfarfsmgl/SKU6691_Installation_Guide_1.pdf>)
-- 官网问答（9 条，抓取 2026-12-14）：
+- 官网问答（9 条，抓取 2026-12-21）：
   - 问：will it work with ram box（2026-04-06）
     答：No, this YITAMOTOR cargo box cover clearly indicates that it is not compatible with the RamBox system.
   - 问：Will this cover fit a 2020 Ram 1500 Laramie, 5\'7 bed WITH multifunction tailgate(no ramboxes)?（2026-03-03）
@@ -5197,7 +5185,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4036｜YITAMOTOR FRP Hard Tri-fold Truck Bed Tonneau Cover Fits for Ford F150 F-150 2015-2026 5.5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f150-hard-tonneau-cover-4036-p-6694.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f150-hard-tonneau-cover-4036-p-6694.html（资料抓取 2026-12-21）
 - 价格：$479.99（标示原价 $899.99）；官网评分 4.61（95 条）
 - 适配（官网原文）：
   - for 2015 - 2026 Ford F150 F-150 5.5 ft
@@ -5211,7 +5199,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Bed size＝5.5 ft；Brand＝YITAMOTOR；Color＝Black；Exterior finish＝FRP；Lock type＝Tailgate；Material＝Fiberglass Reinforced Polymer；Placement on vehicle＝Upper
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/siozbbukgz/SKU6694_Installation_Guide_1.pdf>)
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：Will this fit a 2023 ford f150 Lightning Lariat?（2024-08-23）
     答：Not fit to Ford F150 Lightning Lariat type
   - 问：I have a 22 Ford F-150 XLT crew cab the bed is 67” Will this Yitamotor 5.5 tonneau cover fit? SKU: DE-YTPc-4036（2024-08-27）
@@ -5221,7 +5209,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4037｜YITAMOTOR FRP Hard Tri-Fold Truck Bed Tonneau Cover Fits for 2002-2026 Dodge Ram 1500 (Classic & New), 2003-2026 Dodge Ram 2500 3500 6.4 ft Bed Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-hard-tonneau-cover-4037-p-6695.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-hard-tonneau-cover-4037-p-6695.html（资料抓取 2026-12-21）
 - 价格：$479.99（标示原价 $699.99）；官网评分 4.59（82 条）
 - 适配（官网原文）：
   - 2002-2026 Dodge Ram 1500 (2019-2024 Classic & 2019-2026 New Body) 6.4 ft
@@ -5236,7 +5224,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/apceshnlbp/SKU6695_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：Do you offer any tonneau covers for a 2020 Ram 2500 6’4 with Ram Boxes? I don’t think the listed tonneau will fit.（2024-06-07）
     答：It is so regret to tell you that we don't have the tonneau cover fits to Ram Boxes.
   - 问：Do you have a flush mount cover hard cover? Why does it seem to be same cover for different price 2022 ram 2500 6’4”. Tri fold hard covers（2024-08-12）
@@ -5246,7 +5234,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4038｜YITAMOTOR FRP Hard Tri Fold Truck Bed Tonneau Cover Compatible with 2016-2023 Toyota Tacoma (Excl. Trail Edition) 5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-hard-tonneau-cover-4038-p-6689.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-hard-tonneau-cover-4038-p-6689.html（资料抓取 2026-12-21）
 - 价格：$469.99（标示原价 $569.99）；官网评分 4.61（77 条）
 - 适配（官网原文）：
   - for 2016-2023 Toyota Tacoma 5ft
@@ -5260,13 +5248,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lledcbrbjy/SKU6689_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Does the 5ft tri fold hardshell have a locking mechanism or how does it lock when tailgate is up（2024-06-26）
     答：It fits to the tailgate Locked.
 
 #### OE-YTEPTC-4039｜YITAMOTOR FRP Hard Tri-fold Truck Bed Tonneau Cover Fits for Nissan Frontier(NO México) 2005-2026, 5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-nissan-frontier-hard-tonneau-cover-4039-p-6696.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-nissan-frontier-hard-tonneau-cover-4039-p-6696.html（资料抓取 2026-12-21）
 - 价格：$469.99（标示原价 $899.99）；官网评分 4.54（74 条）
 - 适配（官网原文）：
   - for ‎2005-2026 Nissan Frontier 5ft
@@ -5280,7 +5268,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/tldhbnnndg/SKU6696_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Does the cover lock? When you lock your tailgate?（2026-03-10）
     答：This YITAMOTOR folding cover does not have a lock itself, and relies on locking the tailgate to lock the entire cargo box, so locking the tailgate when you park is equivalent to locking the cover.
   - 问：Does this model fit 58.9 inches?（2024-09-19）
@@ -5288,7 +5276,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4040｜YITAMOTOR FRP Hard Tri-fold Truck Bed Tonneau Cover Fits for Ford Maverick 2022 2023 2024 2025 2026, 4.5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-maverick-hard-tonneau-cover-4040-p-6693.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-maverick-hard-tonneau-cover-4040-p-6693.html（资料抓取 2026-12-21）
 - 价格：$449.99（标示原价 $899.99）；官网评分 4.65（84 条）
 - 适配（官网原文）：
   - for 2022-2026 Ford Maverick 4.5ft
@@ -5302,7 +5290,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/nmjogvkhhp/SKU6693_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：What is the overall width of cover?（2024-08-26）
     答：The width is about 22.5inches
   - 问：Your video shows a channel rail on the sides,mine doesn’t have these!How. do the cover clamps secure this to the truck? My first truck had a soft cover that secured it to the plastic trim around the bed?（2024-10-09）
@@ -5310,7 +5298,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4041｜YITAMOTOR FRP Hard Tri-Fold Truck Bed Tonneau Cover Fits for Toyota Tacoma 2016-2026 (Excl. Trail Edition), 6 ft Bed with Deck Rail System
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-hard-tonneau-cover-4041-p-6697.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-hard-tonneau-cover-4041-p-6697.html（资料抓取 2026-12-21）
 - 价格：$479.99（标示原价 $699.99）；官网评分 4.54（67 条）
 - 适配（官网原文）：
   - for 2016-2026 Toyota Tacoma 6ft
@@ -5327,7 +5315,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4042｜YITAMOTOR FRP Hard Tri-Fold Truck Bed Tonneau Cover Compatible with 2015-2026 Chevy Colorado/GMC Canyon 5.2 ft Bed
 
-- 链接：https://www.oedro.com/products/-p-7093.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7093.html（资料抓取 2026-12-21）
 - 价格：$469.99（标示原价 $699.99）；官网评分 4.63（94 条）
 - 适配（官网原文）：
   - 2015-2026 Chevy Colorado/GMC Canyon
@@ -5347,7 +5335,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4043｜YITAMOTOR Hard Tri-Fold Tonneau Cover Compatible with 2015-2022 Chevy Colorado/GMC Canyon, 6.2 ft Bed Truck Bed Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-colorado-hard-tonneau-cover-4043-p-6698.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-colorado-hard-tonneau-cover-4043-p-6698.html（资料抓取 2026-12-21）
 - 价格：$489.99（标示原价 $899.99）；官网评分 4.61（127 条）
 - 适配（官网原文）：
   - for 2015-2022 Chevy Colorado/ GMC Canyon 6.2ft
@@ -5363,7 +5351,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4044｜YITAMOTOR Hard Tri-fold Truck Bed Tonneau Cover Fits for Chevy Silverado/GMC Sierra 2500 3500 HD 2020-2026 6.9 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-hard-tonneau-cover-4044-p-6692.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-hard-tonneau-cover-4044-p-6692.html（资料抓取 2026-12-21）
 - 价格：$509.99（标示原价 $899.99）；官网评分 4.64（94 条）
 - 适配（官网原文）：
   - for 2020-2026 Chevrolet Silverado 2500HD/3500HD 6.9ft
@@ -5378,7 +5366,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/gmnshofhoo/SKU6692_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Does this cover fit a tri tailgate（2026-04-30）
     答：No, this cover does NOT fit trucks with a Multi-Flex (tri-fold) tailgate.
   - 问：Is there a way to lock it?（2024-10-08）
@@ -5386,7 +5374,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4045｜YITAMOTOR FRP Hard Tri-fold Truck Bed Tonneau Cover Fits for Chevy Silverado/GMC Sierra 1500 New Body Style 2019-2026, Fleetside 5.8 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-hard-tonneau-cover-4045-p-6690.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-hard-tonneau-cover-4045-p-6690.html（资料抓取 2026-12-21）
 - 价格：$489.99（标示原价 $899.99）；官网评分 4.62（94 条）
 - 适配（官网原文）：
   - Compatible with ‎2019-2026 Chevrolet / Chevy Silverado 1500 5.8ft
@@ -5401,7 +5389,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vcpnreonfv/SKU6690_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（6 条，抓取 2026-12-14）：
+- 官网问答（6 条，抓取 2026-12-21）：
   - 问：dos this fit my 2022 z71silverado chevy（2025-10-16）
     答：Yes,it fits to.
   - 问：Will this fit 2022 gmc with step tailgate? SLT1500 crew cab.（2025-07-22）
@@ -5417,7 +5405,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4047｜YITAMOTOR Hard Tri-Fold Truck Bed Tonneau Cover Compatible with 2020-2026 Jeep Gladiator JT, 5 ft Bed with or without Trail Rail System
 
-- 链接：https://www.oedro.com/products/-p-7101.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7101.html（资料抓取 2026-12-21）
 - 价格：$469.99（标示原价 $599.99）；官网评分 4.66（93 条）
 - 适配（官网原文）：
   - 2020 2021 2022 2023 2024 2025 2026 Jeep Gladiator JT
@@ -5438,7 +5426,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4048｜YITAMOTOR FRP Hard Tri-fold Truck Bed Tonneau Cover Fits for Toyota Tundra 2022 2023 2024 2025 2026 5.5ft Bed (Excl. Trail Edition) with Deck Rail System
 
-- 链接：https://www.oedro.com/products/-p-7161.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7161.html（资料抓取 2026-12-21）
 - 价格：$489.99（标示原价 $599.99）；官网评分 4.67（66 条）
 - 适配（官网原文）：
   - Toyota Tundra trucks with 5'5" bed of 2022 2023 2024 2025 2026 (Excl. Trail Edition) with Deck Rail System
@@ -5456,7 +5444,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mkjutkfcpf/SKU7161_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-12-14）：
+- 官网问答（4 条，抓取 2026-12-21）：
   - 问：Does it completely lock with a key（2026-08-09）
     答：No. This tonneau cover does not have a keyed locking system. It secures the truck bed using the cover’s built-in latches and the truck’s tailgate when closed.
   - 问：How much does the cover weigh?（2026-07-22）
@@ -5468,7 +5456,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4049｜YITAMOTOR FRP Hard Tri Fold Truck Bed Tonneau Cover Fits for Toyota Tacoma 2024 2025 2026 5 ft Bed (Excl. Trail Edition) with Deck Rail System
 
-- 链接：https://www.oedro.com/products/-p-7162.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7162.html（资料抓取 2026-12-21）
 - 价格：$469.99（标示原价 $599.99）；官网评分 4.67（86 条）
 - 适配（官网原文）：
   - Toyota Tacoma 2024-2026 5 ft Bed with Deck Rail System (Excl. Trail Edition)
@@ -5486,13 +5474,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/kcqiyrqfvy/SKU7162_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：I have slide rails on my 2024 sr5 Tacoma that has tie down clips that slide on the rail. Will this cover attach with rails there（2026-02-18）
     答：Yes, this YITAMOTOR hard three fold cargo box cover is designed to match the 2024 model with sliding rails SR5 Toyota Tacoma（Excl. Trail Edition） The rear track is installed in conjunction with it, and the fixing clip on your slide rail can work together with it.
 
 #### OE-YTEPTC-4050｜YITAMOTOR FRP Hard Tri Fold Truck Bed Tonneau Cover Fits for Nissan Titan with Utili-Track System 2017 2018 2019 2020 2021 2022 2023 2024, Fleetside 5.5 ft Bed w/o Titan Box
 
-- 链接：https://www.oedro.com/products/-p-7163.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7163.html（资料抓取 2026-12-21）
 - 价格：$479.99（标示原价 $599.99）；官网评分 4.69（85 条）
 - 适配（官网原文）：
   - 2017-2024 Nissan Titan with Utili-Track System
@@ -5513,7 +5501,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4051｜YITAMOTOR® FRP Hard Tri Fold Truck Bed Tonneau Cover Fits for Ford F-250 F-350 F250 F350 Super Duty 2017-2026, 6.75 ft Bed
 
-- 链接：https://www.oedro.com/products/-p-7164.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7164.html（资料抓取 2026-12-21）
 - 价格：$499.99（标示原价 $599.99）；官网评分 4.7（71 条）
 - 适配（官网原文）：
   - Ford F-250 F-350 F250 F350 Super Duty 2017-2026 with 6.75' bed
@@ -5531,14 +5519,14 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/eyhipgdeyl/SKU7164_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：What is the weight of this cover?（2026-03-13）
     答：about 76 lbs.
 
 #### OE-YTEPTC-4052｜YITAMOTOR FRP Hard Tri-fold Truck Bed Tonneau Cover Fits for 2017-2026 Honda Ridgeline, Fleetside 5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-frp-hard-tri-fold-truck-bed-tonneau-cover-fits-for-2017-2025-honda-ridgeline-fleetside-5-ft-bed-p-7481.html（资料抓取 2026-12-14）
-- 价格：$469.99（标示原价 $599.99）；官网评分 4.67（24 条）
+- 链接：https://www.oedro.com/products/yitamotor-frp-hard-tri-fold-truck-bed-tonneau-cover-fits-for-2017-2025-honda-ridgeline-fleetside-5-ft-bed-p-7481.html（资料抓取 2026-12-21）
+- 价格：$469.99（标示原价 $599.99）；官网评分 4.82（115 条）
 - 适配（官网原文）：
   - 2017-2026 Honda Ridgeline
 - 官网卖点（原文）：
@@ -5551,7 +5539,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Hard tri fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/gordywpxht/SKU7481_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：Is the truck bed secure? I\'m concerned about security of what I have in the bed.（2026-08-28）
     答：Yes. This hard tri-fold cover provides added security for items stored in your truck bed. The durable FRP panels, embedded clamps, and reinforced latches help keep the cover securely closed, while the tailgate-locking design helps prevent unauthorized access when the tailgate is closed.
   - 问：Does the cover use any tracks（2026-08-28）
@@ -5561,7 +5549,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4053｜YITAMOTOR FRP Hard Tri-fold Truck Bed Tonneau Cover Fits for 2007-2026 Chevy Silverado/GMC Sierra 1500 New Body Style, 2007-2019 Silverado/Sierra 2500 3500 HD, Fleetside 6.6 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-frp-hard-tri-fold-truck-bed-tonneau-cover-fits-for-2007-2025-chevy-silveradogmc-sierra-1500-new-body-style-2007-2019-silveradosierra-2500-3500-hd-fleetside-66-ft-bed-p-7482.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-frp-hard-tri-fold-truck-bed-tonneau-cover-fits-for-2007-2025-chevy-silveradogmc-sierra-1500-new-body-style-2007-2019-silveradosierra-2500-3500-hd-fleetside-66-ft-bed-p-7482.html（资料抓取 2026-12-21）
 - 价格：$469.99（标示原价 $609.99）；官网评分 4.65（80 条）
 - 适配（官网原文）：
   - 2007-2026 Chevy Silverado/GMC Sierra 1500 new body style
@@ -5576,13 +5564,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Hard tri fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/myyovqmltd/SKU7482_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：I measured my bed from the front wall to the edge where the tailgate folds up a 69 inch’s is that the proper way to measure it and will the hard cover fit over the tailgate properly（2026-09-01）
     答：Yes, measuring from the front wall of the bed to the inside edge of the tailgate is the correct way to measure. However, a 69\" measurement alone isn\'t enough to confirm fitment. Please provide your truck\'s **year, model, and bed configuration**, and we can confirm whether this 6.6-ft cover will fit properly over the tailgate.
 
 #### OE-YTEPTC-4054｜YITAMOTOR FRP Hard Tri Fold Truck Bed Tonneau Cover Fit for Toyota Tacoma 2005-2015 (Excl. Trail Edition) 5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-frp-hard-tri-fold-truck-bed-tonneau-cover-fit-for-toyota-tacoma-2005-2015-excl-trail-edition-5-ft-bed-p-8310.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-frp-hard-tri-fold-truck-bed-tonneau-cover-fit-for-toyota-tacoma-2005-2015-excl-trail-edition-5-ft-bed-p-8310.html（资料抓取 2026-12-21）
 - 价格：$469.99（标示原价 $609.99）；官网评分 4.69（85 条）
 - 适配（官网原文）：
   - 2005-2015 Toyota Tacoma (Excl. Trail Edition) with Deck Rail System
@@ -5599,7 +5587,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-4055｜YITAMOTOR FRP Hard Tri Fold Truck Bed Tonneau Cover Fit for Toyota Tacoma 2005-2015 (Excl. Trail Edition) 6 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-frp-hard-tri-fold-truck-bed-tonneau-cover-fit-for-toyota-tacoma-2005-2015-excl-trail-edition-6-ft-bed-p-9259.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-frp-hard-tri-fold-truck-bed-tonneau-cover-fit-for-toyota-tacoma-2005-2015-excl-trail-edition-6-ft-bed-p-9259.html（资料抓取 2026-12-21）
 - 价格：$479.99（标示原价 $609.99）；官网评分 4.71（58 条）
 - 适配（官网原文）：
   - 2005-2015 Toyota Tacoma (Excl. Trail Edition) with Deck Rail System
@@ -5613,13 +5601,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Hard tri fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ogdgpbcmdj/SKU_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Is there a lock on the lid to prevent thieves?（2026-02-23）
     答：This YITAMOTOR three fold hard cover does not have a dedicated handle lock or lock cylinder function. Its anti-theft method is basically to fix it with a buckle after closing and rely on the tailgate lock to prevent it from opening. As long as the tailgate is locked, the lid can hardly be opened.
 
 #### OE-YTEPTC-5009｜YITAMOTOR Quad Fold Hard Truck Tonneau Cover Fits for Dodge Ram 1500 2009-2026 (19-24 Classic ONLY) with 5.7ft Bed w/o Rambox, Heavy-Duty Aluminum Alloy Bed Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-dodge-ram-1500-2009-2025-19-24-classic-only-with-57ft-bed-wo-rambox-heavy-duty-aluminum-alloy-bed-cover-p-7813.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-dodge-ram-1500-2009-2025-19-24-classic-only-with-57ft-bed-wo-rambox-heavy-duty-aluminum-alloy-bed-cover-p-7813.html（资料抓取 2026-12-21）
 - 价格：$469.99（标示原价 $599.99）；官网评分 4.67（90 条）
 - 适配（官网原文）：
   - 2009-2026 Dodge Ram 1500 Classic & New Body 5.7ft/5.8ft (19-24 Classic ONLY) Without Rambox
@@ -5636,7 +5624,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-5010｜YITAMOTOR Quad Fold Hard Truck Tonneau Cover Fits for Dodge Ram 1500 2002-2026 (19-24 Classic ONLY)Ram 1500 New Body, 2003-2026 Dodge Ram 2500 / 3500 with 6.4ft Bed w/o Rambox, Heavy-Duty Aluminum Alloy Bed Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-dodge-ram-1500-2009-2024-19-24-classic-only2019-2025-ram-1500-new-body-2003-2025-dodge-ram-2500-3500-with-64ft-bed-wo-rambox-heavy-duty-aluminum-alloy-bed-cover-p-7815.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-dodge-ram-1500-2009-2024-19-24-classic-only2019-2025-ram-1500-new-body-2003-2025-dodge-ram-2500-3500-with-64ft-bed-wo-rambox-heavy-duty-aluminum-alloy-bed-cover-p-7815.html（资料抓取 2026-12-21）
 - 价格：$499.99（标示原价 $609.99）；官网评分 4.72（90 条）
 - 适配（官网原文）：
   - for 2002-2026 Ram 1500 New body 6.4ft (2019-2024 Classic & 2019-2026 New Body)
@@ -5651,13 +5639,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Hard quad fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ginhlviock/SKU7813_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Do these stand up once they are folded all the way up. If not how much does it still extend into the bed. Im talking about the quad fold（2026-09-19）
     答：The hard quad-fold cover does not stand completely upright when fully folded. It folds toward the cab and provides up to about 3/4 bed access, so part of the cover will still extend over the bed. The exact remaining coverage depends on the truck and installation.
 
 #### OE-YTEPTC-5011｜YITAMOTOR Quad Fold Hard Truck Tonneau Cover Fits for Dodge Ram 1500 2002-2018 ( 2019-2024 Ram 1500 classic ), 2003-2026 Dodge Ram 2500 3500 with 8ft Bed w/o Rambox, Heavy-Duty Aluminum Alloy Bed Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-dodge-ram-1500-2002-2018-2019-2024-ram-1500-classic-2003-2025-dodge-ram-2500-3500-with-8ft-bed-wo-rambox-heavy-duty-aluminum-alloy-bed-cover-p-7818.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-dodge-ram-1500-2002-2018-2019-2024-ram-1500-classic-2003-2025-dodge-ram-2500-3500-with-8ft-bed-wo-rambox-heavy-duty-aluminum-alloy-bed-cover-p-7818.html（资料抓取 2026-12-21）
 - 价格：$509.99（标示原价 $609.99）；官网评分 4.72（78 条）
 - 适配（官网原文）：
   - Compatible with 2002-2018 Dodge Ram 1500 8ft
@@ -5676,7 +5664,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-5012｜YITAMOTOR Quad Fold Hard Truck Tonneau Cover Fits for Chevy Silverado/GMC Sierra 1500 New Body Style 2019-2026 with 5.8ft Bed w/o Multi-Flex Tailgate, Heavy-Duty Aluminum Alloy Bed Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-chevy-silveradogmc-sierra-1500-new-body-style-2019-2025-with-58ft-bed-wo-multi-flex-tailgate-heavy-duty-aluminum-alloy-bed-cover-p-7819.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-chevy-silveradogmc-sierra-1500-new-body-style-2019-2025-with-58ft-bed-wo-multi-flex-tailgate-heavy-duty-aluminum-alloy-bed-cover-p-7819.html（资料抓取 2026-12-21）
 - 价格：$469.99（标示原价 $609.99）；官网评分 4.68（95 条）
 - 适配（官网原文）：
   - for 2019-2026 Chevrolet / Chevy Silverado 1500 5.8ft
@@ -5691,13 +5679,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Hard quad fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ginhlviock/SKU7813_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：2026 GMC 1500 Sierra Denali has the multi flex tailgate, will this cover work/fit（2026-09-26）
     答：Unfortunately, this tonneau cover will not fit your 2026 GMC Sierra 1500 Denali with the MultiPro/Multi-Flex tailgate. This cover is designed for the 5.8 ft bed without the Multi-Flex tailgate.
 
 #### OE-YTEPTC-5013｜YITAMOTOR Quad Fold Hard Truck Tonneau Cover Fits for Chevy Silverado/GMC Sierra 1500 New Body Style 2019-2026 with 6.6ft Bed w/o Multi-Flex Tailgate, Heavy-Duty Aluminum Alloy Bed Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-chevy-silveradogmc-sierra-1500-new-body-style-2019-2025-with-66ft-bed-wo-multi-flex-tailgate-heavy-duty-aluminum-alloy-bed-cover-p-7822.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-chevy-silveradogmc-sierra-1500-new-body-style-2019-2025-with-66ft-bed-wo-multi-flex-tailgate-heavy-duty-aluminum-alloy-bed-cover-p-7822.html（资料抓取 2026-12-21）
 - 价格：$489.99（标示原价 $609.99）；官网评分 4.67（64 条）
 - 适配（官网原文）：
   - for 2019-2026 Chevrolet / Chevy Silverado 1500 6.6ft
@@ -5712,13 +5700,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Hard quad fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ginhlviock/SKU7813_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Does this work with the flex tailgate（2025-10-29）
     答：Not fit to.
 
 #### OE-YTEPTC-5014｜YITAMOTOR Quad Fold Hard Truck Tonneau Cover Fits for Chevy Silverado/GMC Sierra 2500 3500 HD 2020-2026 with 6.9ft Bed w/o Multi-Flex Tailgate, Heavy-Duty Aluminum Alloy Bed Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-chevy-silveradogmc-sierra-2500-3500-hd-2020-2025-with-69ft-bed-wo-multi-flex-tailgate-heavy-duty-aluminum-alloy-bed-cover-p-7823.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-chevy-silveradogmc-sierra-2500-3500-hd-2020-2025-with-69ft-bed-wo-multi-flex-tailgate-heavy-duty-aluminum-alloy-bed-cover-p-7823.html（资料抓取 2026-12-21）
 - 价格：$509.99（标示原价 $609.99）；官网评分 4.68（75 条）
 - 适配（官网原文）：
   - 2020-2026 Chevrolet Silverado GMC Sierra 2500HD/3500HD 6.9ft
@@ -5735,7 +5723,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-5015｜YITAMOTOR Quad Fold Hard Truck Tonneau Cover Fits for Ford F-150 F150 2015-2026 with 5.5ft Bed, Heavy-Duty Aluminum Alloy Bed Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-ford-f-150-f150-2015-2025-with-55ft-bed-heavy-duty-aluminum-alloy-bed-cover-p-7824.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-ford-f-150-f150-2015-2025-with-55ft-bed-heavy-duty-aluminum-alloy-bed-cover-p-7824.html（资料抓取 2026-12-21）
 - 价格：$469.99（标示原价 $609.99）；官网评分 4.68（65 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F150 F-150 5.5ft
@@ -5752,7 +5740,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-5016｜YITAMOTOR Quad Fold Hard Truck Tonneau Cover Fits for Ford F-150 F150 2015-2026 with 6.5ft Bed, Heavy-Duty Aluminum Alloy Bed Cover
 
-- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-ford-f-150-f150-2015-2025-with-65ft-bed-heavy-duty-aluminum-alloy-bed-cover-p-7825.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-quad-fold-hard-truck-tonneau-cover-fits-for-ford-f-150-f150-2015-2025-with-65ft-bed-heavy-duty-aluminum-alloy-bed-cover-p-7825.html（资料抓取 2026-12-21）
 - 价格：$499.99（标示原价 $609.99）；官网评分 4.75（65 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F150 F-150 6.5ft
@@ -5766,13 +5754,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Hard quad fold tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ginhlviock/SKU7813_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Do the factory rail moldings have to be removed for this cover to fit?（2026-11-25）
     答：No, the factory bed rail moldings can stay in place as long as the clamps can hook securely under the metal lip of the bed rails.
 
 #### OE-YTEPTC-6001｜YITAMOTOR Soft Tri-Fold Tonneau Cover for 2009-2026 Dodge Ram 1500 5.7ft | Soft Tri-folding Truck Bed Tonneau Cover Fit for Dodge Ram 1500 2009-2026 5.7 Feet Bed (Inclu. Classic & New) Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-tonneau-cover-6001-p-5943.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-tonneau-cover-6001-p-5943.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $499.99）；官网评分 4.64（133 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500
@@ -5794,7 +5782,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-6005｜YITAMOTOR Soft Tri-Fold Tonneau Cover for 2019-2026 Silverado 1500 5.8ft | Soft Tri-folding Truck Bed Tonneau Cover Fit for GMC Sierra/Chevy Silverado 1500 2019-2026 5.8 Feet Bed Pickup
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tonneau-cover-6005-p-5942.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tonneau-cover-6005-p-5942.html（资料抓取 2026-12-21）
 - 价格：$239.99（标示原价 $499.99）；官网评分 4.57（86 条）
 - 适配（官网原文）：
   - 2019-2026 Chevrolet Silverado 1500 & GMC Sierra 1500 new body style
@@ -5812,14 +5800,14 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qbydthcqmd/SKU5942_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：how are you measure the bed mine in side measures 6ft. 8 in. dont see one on here! thanks（2024-10-28）
     答：Please measure the inner front bed to rear tailgate distance.
 
 #### OE-YTEPTC-6008｜YITAMOTOR® Soft Tri-fold Truck Bed Tonneau Cover Compatible with 2015-2026 Ford F-150 F150 (Excl. Raptor Series) 5.5ft Bed
 
-- 链接：https://www.oedro.com/products/-p-7092.html（资料抓取 2026-12-14）
-- 价格：$299.99（标示原价 $699.99）；官网评分 4.55（20 条）
+- 链接：https://www.oedro.com/products/-p-7092.html（资料抓取 2026-12-21）
+- 价格：$299.99（标示原价 $599.99）；官网评分 4.55（20 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F-150 (Excl. Raptor Series)
   - NOTE:
@@ -5840,7 +5828,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-6012｜YITAMOTOR Soft Tri-Fold Tonneau Cover for 2022-2026 Ford Maverick 4.5ft | Soft Truck Bed Cover Tri-Folding Pickup Cover Compatible with 2022 2023 2024 2025 2026 Ford Maverick 4.5 Feet Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-maverick-bed-tonneau-cover-6012-p-6389.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-maverick-bed-tonneau-cover-6012-p-6389.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $409.99）；官网评分 4.62（77 条）
 - 适配（官网原文）：
   - 2022 2023 2024 2025 2026 Ford Maverick
@@ -5862,7 +5850,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-6013｜YITAMOTOR Soft Tri-Fold Soft Truck Bed Tonneau Cover Compatible with 2005-2026 Nissan Frontier 5 ft Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-nissan-frontier-black-tonneau-cover-6013-p-6294.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-nissan-frontier-black-tonneau-cover-6013-p-6294.html（资料抓取 2026-12-21）
 - 价格：$239.99（标示原价 $399.99）；官网评分 4.7（118 条）
 - 适配（官网原文）：
   - 2005-2026 Nissan Frontier 5 ft
@@ -5878,7 +5866,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-6014｜YITAMOTOR Soft Tri-Fold Tonneau Cover for 2015-2026 Colorado/Canyon 5.2ft | Soft Tri-folding Truck Bed Tonneau Cover Compatible with GMC Canyon/Chevy Colorado 2015-2026 5.2 Feet Bed Pickup
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-colorado-bed-tonneau-cover-6014-p-6297.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-colorado-bed-tonneau-cover-6014-p-6297.html（资料抓取 2026-12-21）
 - 价格：$239.99（标示原价 $399.99）；官网评分 4.68（104 条）
 - 适配（官网原文）：
   - for 2015-2026 Chevy / Chevrolet Colorado 5.2 ft
@@ -5895,7 +5883,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-6019｜YITAMOTOR Soft Roll Up Tonneau Cover for 2015-2026 Colorado/Canyon 5.2ft | Soft Roll-up Truck Bed Tonneau Cover Compatible with GMC Canyon/Chevy Colorado 2015-2026 5.2 Feet Bed Pickup
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-colorado-bed-tonneau-cover-6019-p-6530.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-colorado-bed-tonneau-cover-6019-p-6530.html（资料抓取 2026-12-21）
 - 价格：$239.99（标示原价 $399.99）；官网评分 4.6（20 条）
 - 适配（官网原文）：
   - for 2015-2026 Chevrolet Colorado GMC Canyon
@@ -5912,7 +5900,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-6021｜YITAMOTOR Soft Roll Up Tonneau Cover for 2005-2026 Nissan Frontier 5ft | Soft Truck Bed Cover Roll-up Pickup Cover Compatible with 2005-2026 Nissan Frontier(NO México) 5 Feet Bed
 
-- 链接：https://www.oedro.com/products/yitamotor-nissan-frontier-bed-tonneau-cover-6021-p-6531.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-nissan-frontier-bed-tonneau-cover-6021-p-6531.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $699.99）；官网评分 4.62（26 条）
 - 适配（官网原文）：
   - for 2005-2026 Nissan Frontier 5FT
@@ -5925,7 +5913,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Bed size＝5 ft；Brand＝YITAMOTOR；Color＝Black；Exterior finish＝Vinyl；Lock type＝Tailgate；Material＝Polyvinyl chloride (pvc)；Placement on vehicle＝Upper
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/mpkvoilcwy/SKU6531_Installation_Guide_1.pdf>)
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：Does this fit vehicles with the Utili Trak factory system in the bed?（2024-05-23）
     答：No, it doesn't fit to.
   - 问：does it come with the clamps for the utility track（2024-06-17）
@@ -5935,7 +5923,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-6023｜YITAMOTOR® Soft Roll Up Truck Bed Tonneau Cover Compatible with 2019-2026 Dodge Ram 1500 New Body Style 5.7ft w/o RamBox
 
-- 链接：https://www.oedro.com/products/-p-7098.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7098.html（资料抓取 2026-12-21）
 - 价格：$240.99（标示原价 $699.99）；官网评分 4.63（19 条）
 - 适配（官网原文）：
   - 2019-2026 Dodge Ram 1500 New Body Style
@@ -5955,8 +5943,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-6024｜YITAMOTOR Soft Roll Up Tonneau Cover Fit for 2003-2026 Dodge Ram 2500 8ft | Soft Roll-up Truck Bed Tonneau Cover Fit for Dodge Ram 1500 2002-2023, Dodge Ram 2500 3500 2003-2026 8ft Bed Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-tonneau-cover-6024-p-6532.html（资料抓取 2026-12-14）
-- 价格：$209.99（标示原价 $399.99）；官网评分 4.61（23 条）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-tonneau-cover-6024-p-6532.html（资料抓取 2026-12-21）
+- 价格：$209.99（标示原价 $399.99）；官网评分 4.83（126 条）
 - 适配（官网原文）：
   - For 2002-2018 Dodge Ram 1500 8ft
   - For 2003-2026 Dodge Ram 2500 3500 8ft
@@ -5971,13 +5959,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/aiopvukpwv/SKU6532_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：i have this bed cover on my truck and the bed side velcro is worn out. Is there a replacement part that I can order?（2024-05-24）
     答：Please provide the order number and contact us after-sale supporting to solve this problem. thanks
 
 #### OE-YTEPTC-6025｜YITAMOTOR Soft Roll Up Tonneau Cover for 2007-2026 Silverado 1500 5.8ft | Soft Roll-up Truck Bed Tonneau Cover Compatible with GMC Sierra/Chevy Silverado 1500 2007-2026 5.8 Feet Bed Pickup
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-bed-tonneau-cover-6025-p-6298.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-bed-tonneau-cover-6025-p-6298.html（资料抓取 2026-12-21）
 - 价格：$239.99（标示原价 $399.99）；官网评分 4.63（131 条）
 - 适配（官网原文）：
   - For 2007-2026 Chevrolet Silverado 1500 5.8ft New Body Style(Exclude LD LT)
@@ -5992,7 +5980,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/buvubyeari/SKU6298_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：Hi, I'd like to order a soft roll up tonneau cover for my Chevy Silverado 1500 short box crew cab 4door. I just want to make sure of a few things regarding the cover: 1. Will it fit my vehicle description 2. Will it leave room for the grab handle at the rear end bed rail (or does it cover it) 3. Does it have support bars 4. Does the 30 day return policy apply to this cover I appreciate you taking the time to respond. Erik（2024-04-11）
     答：Please check your bed size is 5.8ft and the roll up tonneau cover has 6 clips no supports.
   - 问：Will this cover fit a LT Trail Boss Crew Cab 4 door with multi flex tail gate? Thanks.（2024-05-30）
@@ -6002,7 +5990,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-6027｜YITAMOTOR Soft Roll Up Truck Bed Tonneau Cover Compatible with 2016-2023 Toyota Tacoma, 5 ft Bed with Deck Rail System (Excl. Trail Edition)
 
-- 链接：https://www.oedro.com/products/-p-7099.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7099.html（资料抓取 2026-12-21）
 - 价格：$240.99（标示原价 $299.99）；官网评分 4.53（15 条）
 - 适配（官网原文）：
   - 2016-2023 Toyota Tacoma (Excl. Trail Edition) with Deck Rail System
@@ -6022,7 +6010,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-6032｜YITAMOTOR Soft Quad-Fold Truck Bed Tonneau Cover Compatible with 2004-2014 Ford F-150 F150, 5.5 ft Bed (Excl. Raptor Series)
 
-- 链接：https://www.oedro.com/products/-p-7097.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7097.html（资料抓取 2026-12-21）
 - 价格：$240.99（标示原价 $699.99）；官网评分 4.66（65 条）
 - 适配（官网原文）：
   - 2004-2014 Ford F-150 (Excl. Raptor series)
@@ -6044,7 +6032,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-6033｜YITAMOTOR Soft Quad-Fold Truck Bed Tonneau Cover Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 New Body Style, 6.6 ft Bed
 
-- 链接：https://www.oedro.com/products/-p-7095.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7095.html（资料抓取 2026-12-21）
 - 价格：$309.99（标示原价 $699.99）；官网评分 4.66（71 条）
 - 适配（官网原文）：
   - 2019-2026 Chevy Silverado/GMC Sierra 1500 New Body Style
@@ -6065,7 +6053,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-6034｜YITAMOTOR Soft Quad-Fold Truck Bed Tonneau Cover for 2009-2026 Dodge Ram 1500 5.7ft | Soft Quad-folding Truck Bed Cover Fit for Dodge Ram 1500 2009-2026 5.7 Feet Bed Pickup (Inclu. Classic & New) Without Rambox
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram1500-truck-tonneau-cover-6034-p-6650.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram1500-truck-tonneau-cover-6034-p-6650.html（资料抓取 2026-12-21）
 - 价格：$259.99（标示原价 $599.99）；官网评分 4.68（69 条）
 - 适配（官网原文）：
   - for 2009-2018 Dodge Ram 1500 5.7FT
@@ -6081,13 +6069,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/zoqvugltjc/SKU6650_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Does it fit Rambox?（2024-09-03）
     答：No, it doesn't fit to Rambox.
 
 #### OE-YTEPTC-6039｜YITAMOTOR® Soft Roll Up Truck Bed Tonneau Cover Compatible with Dodge Ram 1500 (Classic ONLY) 2002-2024, Fit for Dodge Ram 2500 3500 2003-2026, 6.4ft Bed w/o Ram Box
 
-- 链接：https://www.oedro.com/products/-p-7136.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7136.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $399.99）；官网评分 4.77（119 条）
 - 适配（官网原文）：
   - For 2002-2018 Dodge Ram 1500 6.4ft without Rambox
@@ -6109,7 +6097,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-7015｜YITAMOTOR Soft Tri-Fold Tonneau Cover Fit for 2020-2026 Gladiator JT 5ft | Reflective Strip Style|Soft Trifold Bed Cover Compatible with Jeep Gladiator JT 2020-2026 5ft Bed w/ or w/o Trail Rail System
 
-- 链接：https://www.oedro.com/products/yitamotor-soft-tri-fold-truck-bed-tonneau-cover-compatible-with-2020-2021-2022-2023-2024-2025-jeep-gladiator-jt-wor-wo-trail-rail-system-5ft-bed-reflective-strip-style-p-7480.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-soft-tri-fold-truck-bed-tonneau-cover-compatible-with-2020-2021-2022-2023-2024-2025-jeep-gladiator-jt-wor-wo-trail-rail-system-5ft-bed-reflective-strip-style-p-7480.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $429.99）；官网评分 4.6（68 条）
 - 适配（官网原文）：
   - 2020-2026 Jeep Gladiator JT with or without Trail Rail System
@@ -6129,7 +6117,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-8001｜YITAMOTOR FRP Hard Tri-Fold Tonneau Cover Compatible with 2009-2026 Ram 1500 Classic & New Body, 5.7 ft Bed (No Rambox)
 
-- 链接：https://www.oedro.com/products/-p-7139.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7139.html（资料抓取 2026-12-21）
 - 价格：$529.99（标示原价 $699.99）；官网评分 4.68（65 条）
 - 适配（官网原文）：
   - 2009-2026 Dodge Ram 1500 (Classic & New) models
@@ -6146,7 +6134,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dblortbhle/SKU7139_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Does this cover fit 2020 Ram 1500 Laramie, 5\'7 bed w/ multifunction tailgate(no ramboxes)?（2026-03-03）
     答：This three fold hard cover is designed for the non Rambox 5\'7 \"cargo box of Ram 1500 from 2009 to 2026, so it is suitable for your 2020 Ram 1500 Laramie 5\'7\" non Rambox version.
   - 问：Does this cover work with a 2023 Ram 1500 Limited 5\'7box with a MultiFunction Tailgate?（2025-07-22）
@@ -6154,7 +6142,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-8002｜YITAMOTOR FRP Hard Tri-Fold Tonneau Cover Compatible with 2002-2026 Ram 1500 & 2003-2026 Ram 2500/3500, 6.4 ft Bed (No Rambox)
 
-- 链接：https://www.oedro.com/products/-p-7140.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7140.html（资料抓取 2026-12-21）
 - 价格：$569.99（标示原价 $699.99）；官网评分 4.67（70 条）
 - 适配（官网原文）：
   - 2002-2026 Dodge Ram 1500 (Classic & New)
@@ -6172,13 +6160,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/cavhlarjmy/SKU7140_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Can the truck be driven with the cover open?（2026-08-17）
     答：Yes, you can drive with the cover fully open, but it must be completely folded and securely fastened with the provided nylon straps. Do not drive with the cover partially open.
 
 #### OE-YTEPTC-8003｜YITAMOTOR® FRP Hard Tri-fold Truck Bed Tonneau Cover Compatible with Toyota Tacoma 2016-2023 5ft Bed (Excl. Trail Edition)
 
-- 链接：https://www.oedro.com/products/-p-7141.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7141.html（资料抓取 2026-12-21）
 - 价格：$529.99（标示原价 $699.99）；官网评分 4.88（67 条）
 - 适配（官网原文）：
   - 2016-2023 Toyota Tacoma
@@ -6200,7 +6188,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-8004｜YITAMOTOR FRP Hard Tri-Fold Truck Bed Tonneau Cover Compatible with 2024-2026 Toyota Tacoma, 5 ft Bed (Excl. Trail Edition)
 
-- 链接：https://www.oedro.com/products/-p-7142.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7142.html（资料抓取 2026-12-21）
 - 价格：$529.99（标示原价 $699.99）；官网评分 4.73（84 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma models with a 5ft bed
@@ -6222,7 +6210,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-8005｜YITAMOTOR® FRP Hard Tri-fold Truck Bed Tonneau Cover Fits for Chevy Silverado/GMC Sierra 1500 New Body Style 2007-2026 5.8ft Bed
 
-- 链接：https://www.oedro.com/products/-p-7143.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7143.html（资料抓取 2026-12-21）
 - 价格：$569.99（标示原价 $699.99）；官网评分 4.68（65 条）
 - 适配（官网原文）：
   - 2007-2026 Chevy Silverado / GMC Sierra 1500 New Body Style with a 5.8ft Bed (DO NOT FIT Multi-flex tailgate and Carbonpro Bed)
@@ -6239,7 +6227,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Tonneau cover ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/guymiyrsnd/SKU7143_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（5 条，抓取 2026-12-14）：
+- 官网问答（5 条，抓取 2026-12-21）：
   - 问：What is considered cargo storage securing? Does this cover have a lock?（2026-12-09）
     答：The cover has no separate keyed lock. “Cargo storage securing” means the cover keeps your gear out of sight and relies on your truck’s tailgate lock. With the cover latched and the tailgate locked, the release clamps are inside the bed.
   - 问：I have a 2015 Chevrolet Silverado 1500 LT Crew Cab will this fit my bed without a bed liner?（2026-09-27）
@@ -6253,7 +6241,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-8006｜YITAMOTOR® FRP Hard Tri-fold Truck Bed Tonneau Cover Compatible with Chevy Silverado/GMC Sierra 2500 3500 HD 2020-2026 6.9ft Bed
 
-- 链接：https://www.oedro.com/products/-p-7144.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7144.html（资料抓取 2026-12-21）
 - 价格：$569.99（标示原价 $699.99）；官网评分 4.69（85 条）
 - 适配（官网原文）：
   - 2020-2026 Chevy Silverado/GMC Sierra 2500 3500 HD models with a 6.9ft bed
@@ -6273,7 +6261,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-8007｜YITAMOTOR® FRP Hard Tri-fold Truck Bed Tonneau Cover Compatible with Ford F-150 F150 2015-2026 5.5ft Bed (Excl. Raptor Series)
 
-- 链接：https://www.oedro.com/products/-p-7145.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7145.html（资料抓取 2026-12-21）
 - 价格：$509.99（标示原价 $699.99）；官网评分 4.69（70 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F-150 models with a 5.5ft bed
@@ -6295,7 +6283,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-8010｜YITAMOTOR® FRP Hard Tri-fold Truck Bed Tonneau Cover Compatible with Chevy Colorado/GMC Canyon 2015-2026 5.2 ft Bed
 
-- 链接：https://www.oedro.com/products/-p-7146.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7146.html（资料抓取 2026-12-21）
 - 价格：$529.99（标示原价 $699.99）；官网评分 4.67（64 条）
 - 适配（官网原文）：
   - 2015-2026 Chevy Colorado/GMC Canyon models with a 5.2ft bed
@@ -6315,7 +6303,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-8011｜YITAMOTOR FRP Hard Tri-Fold Truck Bed Tonneau Cover Compatible with 2020-2026 Jeep Gladiator JT, 5 ft Bed with Trail Rail System
 
-- 链接：https://www.oedro.com/products/-p-7147.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7147.html（资料抓取 2026-12-21）
 - 价格：$529.99（标示原价 $699.99）；官网评分 4.66（113 条）
 - 适配（官网原文）：
   - 2020-2026 Jeep Gladiator JT models with a 5ft bed with Trail Rail System
@@ -6335,7 +6323,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTC-8012｜YITAMOTOR FRP Hard Tri-Fold Truck Bed Tonneau Cover Compatible with 2019-2024 Ford Ranger, 5 ft Bed Pickup Bed Cover
 
-- 链接：https://www.oedro.com/products/-p-7148.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7148.html（资料抓取 2026-12-21）
 - 价格：$529.99（标示原价 $699.99）；官网评分 4.66（77 条）
 - 适配（官网原文）：
   - 2019-2024 Ford Ranger models with a 5ft bed
@@ -6353,11 +6341,11 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vlvgvqbina/SKU7148_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
 
-## 脚垫与后备箱垫（139）
+## 脚垫与后备箱垫（140）
 
 #### OE-AUIDFM-1002｜YITAMOTOR Floor Mats & Cargo Liner for 2025 2026 BMW X3 G45 (30 xDrive / M50 xDrive), All Weather TPE Floor Liner Custom Fit for BMW X3 Accessories, 1st, 2nd Row and Cargo Liners, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-21）
 - 价格：$129.99（标示原价 $199.99）；官网评分 4.95（38 条）
 - 适配（官网原文）：
   - 2025 2026 BMW X3 G45 (30 xDrive / M50 xDrive)
@@ -6376,8 +6364,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AUIDFM-1005｜YITAMOTOR Floor Mats for Honda HRV 2026-2023, All Weather Rugged Anti-Slip TPE Rubber Accessories, Custom Fit HR-V Sport/LX/EX-L/Touring Floor Mat & Backrest Protectors & Cargo Liner Full Set, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-honda-hrv-2026-2023-all-weather-rugged-anti-slip-tpe-rubber-accessories-custom-fit-hr-v-sportlxex-ltouring-floor-mat-and-backrest-protectors-and-cargo-liner-full-set-black-p-9629.html（资料抓取 2026-12-14）
-- 价格：$139.99（标示原价 $199.99）；官网评分 4.75（8 条）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-honda-hrv-2026-2023-all-weather-rugged-anti-slip-tpe-rubber-accessories-custom-fit-hr-v-sportlxex-ltouring-floor-mat-and-backrest-protectors-and-cargo-liner-full-set-black-p-9629.html（资料抓取 2026-12-21）
+- 价格：$139.99（标示原价 $199.99）；官网评分 4.86（106 条）
 - 适配（官网原文）：
   - 2023-2026 Honda HR-V Sport /LX /EX-L//Touring (Hybrid & Gasoline)
   - 2025-2026 Acura ADX(as for Acura ADX 2025, these mats ONLY fit WITHOUT Bang & Olufsen Premium SoundSystem with 15 Speakers)
@@ -6396,7 +6384,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AUIDFM-1006｜YITAMOTOR Floor Mats Fit for 2022-2026 Nissan Frontier Crew Cab | Custom Fit Frontier Car Liners, All Weather TPE Protection Car Mats Accessories, Not for King Cab, 1st & 2nd Row, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $199.99）；官网评分 4.76（59 条）
 - 适配（官网原文）：
   - 2022-2026 Nissan Frontier Crew cab
@@ -6416,7 +6404,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AUIDFM-1007｜YITAMOTOR All-Weather TPE Floor Mats Set for 2023-2027 Honda CR-V (Gas, Hybrid & e:FCEV), with Cargo Liner & Seat Back Mats
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-21）
 - 价格：$139.99（标示原价 $199.99）；官网评分 4.68（113 条）
 - 适配（官网原文）：
   - 2023-2027 Honda CR-V
@@ -6434,7 +6422,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AUIDFM-5002｜YITAMOTOR Floor Mats for RAV4 2019-2025, All Weather Custom Fit Anti-Slip TPE Rubber Floor Mats Set, Toyota RAV4 Automotive Accessories, Rugged RAV4 Car Liners, 1st & 2nd Row Mat, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $199.99）；官网评分 4.75（8 条）
 - 适配（官网原文）：
   - 2019-2025 Toyota RAV4
@@ -6453,7 +6441,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AUIDFM-5003｜YITAMOTOR Floor Mats for Toyota Camry 2018-2024, All Weather Custom Fit Anti-Slip TPE Rubber Floor Mats Set, Toyota Camry Automotive Accessories, Rugged Camry Car Liners, 1st & 2nd Row Mat, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-toyota-camry-2018-2024-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-camry-automotive-accessories-rugged-camry-car-liners-1st-and-2nd-row-mat-black-p-9634.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-toyota-camry-2018-2024-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-camry-automotive-accessories-rugged-camry-car-liners-1st-and-2nd-row-mat-black-p-9634.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $199.99）；官网评分 4.86（7 条）
 - 适配（官网原文）：
   - 2018-2024 Toyota Camry (Include Hybrid) L, LE, SE, XLE, and XSE
@@ -6472,7 +6460,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AUIDFM-5004｜YITAMOTOR Floor Mats for Honda CRV 2026-2023 (Include Hybrid), All Weather Custom Fit Anti-Slip TPE Rubber Floor Mats Set, Honda CR-V Automotive Accessories, Rugged Car Liners, 1st & 2nd Row Mat, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-honda-crv-2026-2023-include-hybrid-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-honda-cr-v-automotive-accessories-rugged-car-liners-1st-and-2nd-row-mat-black-p-9635.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-honda-crv-2026-2023-include-hybrid-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-honda-cr-v-automotive-accessories-rugged-car-liners-1st-and-2nd-row-mat-black-p-9635.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $199.99）；官网评分 4.84（108 条）
 - 适配（官网原文）：
   - 2023-2026 Honda CRV （Include Hybrid)
@@ -6490,7 +6478,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AUIDFM-5007｜YITAMOTOR All-Weather TPE Floor Mats Set for 2017-2026 Honda Ridgeline Crew Cab , 1st & 2nd Row with Cargo Mat, Anti-Slip, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $199.99）；官网评分 4.69（113 条）
 - 适配（官网原文）：
   - 2017-2026 Honda Ridgeline Crew Cab
@@ -6509,7 +6497,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AUIDFM-5008｜YITAMOTOR All-Weather TPE Floor Mats Set for 2015-2024 Ford Edge , 1st & 2nd Row with Trunk Mat, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $199.99）；官网评分 4.69（113 条）
 - 适配（官网原文）：
   - 2015-2024 Ford Edge SE/SEL/ST/ST-Line/Sport/Titanium
@@ -6526,29 +6514,9 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dhecswgvbq/SKU_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
 
-#### OE-AUIDFM-5009｜YITAMOTOR Floor Mats Set for 2014-2018 Chevy Silverado & GMC Sierra 1500, 2015-2019 2500HD & 3500HD, Double Cab Only
-
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-14）
-- 价格：$99.99（标示原价 $199.99）；官网评分 4.67（103 条）
-- 适配（官网原文）：
-  - 2014-2018 Chevy Silverado 1500/GMC Sierra 1500 Double Cab
-  - 2015-2019 Chevy Silverado/GMC Sierra 2500HD/3500HD Double Cab
-  - Only fit carpet floor, not fit vehicles with vinyl flooring.
-  - For your safety, professional installation is highly recommended.
-- 官网卖点（原文）：
-  - Compatibility: YITAMOTOR floor mats use digital technology to fit Chevy Silverado 1500 / GMC Sierra 1500 2014-2018 Double Cab, 2015-2019 Silverado 2500HD / 3500HD, 2015-2019 Sierra 2500HD / 3500HD Double Cab. Please remove old floor mats before installing new floor liners
-  - Sturdy & Safe: These odorless sierra 1500 dbouble cab floor mats are made from safe, high-density TPE material.The product contains no latex, cadmium, lead, or harmful PVCs, and provides comfort, extreme wear-resistance, and flexibility even in harsh cold
-  - All-Season Protection: Enjoy full protection with our silverado double cab floor liners, featuring anti-slip retainer clips, a textured surface that helps keep cargo from shifting, and raised lip designed to trap liquids, debris, snow, mud, sand, and other elements
-  - Easy Maintenance: Cleaning your silverado accessories is a breeze; simply remove, shake off, and hose down to achieve a pristine look. No need for vacuuming or harsh chemicals, ensuring a no-hassle maintenance
-  - Why Choose Us: Our floor mats are engineered with advanced technology for tailored protection; Choose YITAMOTOR for reliable, all-weather guard and built-to-last durability
-- 规格：Auto part position＝Inside；Automotive Fit Type＝Vehicle Specific Fit；Brand＝YITAMOTOR；Color＝Black；Item weight＝11 pounds；Material＝TPE；Package dimension＝31"L x 26"W x 5.8"Th；Position＝Inside；Special features＝Waterproof；Vehicle service type＝Truck；Warranty＝2 Years
-- 包装清单：Front Mats (Driver & Passenger side) ×2；Rear Liner ×1；Installation Manual ×1
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dhecswgvbq/SKU_Installation_Guide_1.pdf>)
-- 商品页质保：2 Years
-
 #### OE-AUIDFM-5010｜YITAMOTOR All-Weather TPE Floor Mats Set for 2017-2025 Mazda CX-5, 1st & 2nd Row with Cargo Liner, Full Coverage, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-rav4-2019-2025-all-weather-custom-fit-anti-slip-tpe-rubber-floor-mats-set-toyota-rav4-automotive-accessories-rugged-rav4-car-liners-1st-and-2nd-row-mat-black-p-9633.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $199.99）；官网评分 4.67（103 条）
 - 适配（官网原文）：
   - 2017-2025 Mazda CX5
@@ -6567,7 +6535,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFM-1072_x1e｜YITAMOTOR Floor Mats Fit for Ford F-150/F150 Lightning SuperCrew Cab 2026-2015(Rear w/o U-Seat Flat Storage),TPE All Weather F150 Truck mats, 1st & 2nd Row
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f150-super-crew-cab-1072-p-5889.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f150-super-crew-cab-1072-p-5889.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $299.99）；官网评分 4.69（62 条）
 - 官网卖点（原文）：
   - Compatibility: YITAMOTOR F-150 Floor Mats Custom fit for 2015 - 2026 & 2022 - 2026 F150 Lightning Models (Rear w/o Under-Seat Fold Flat Storage); Only for SuperCrew cab with first row bucket seats (4 full size doors)
@@ -6579,13 +6547,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qtnhrfrwed/SKU5889_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Is there any way I can just purchase the front mats thanks.（2024-03-04）
     答：No front mat selling in separately.
 
 #### OE-CIFM-1073_x1e｜YITAMOTOR® 2013-2018 Dodge Ram 1500 2500 3500/2019-2024 Ram 1500 Classic Crew Cab 1st & 2nd Row Floor Mats and Liners
 
-- 链接：https://www.oedro.com/products/yitamotor-dodg-ram-1500-floor-mats-1073-p-5971.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodg-ram-1500-floor-mats-1073-p-5971.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.68（137 条）
 - 适配（官网原文）：
   - 2019-2024 Dodge Ram 1500 Classic Crew Cab ( Classic Model ONLY )
@@ -6604,13 +6572,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/jvptlwkoxy/SKU5971_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Do you sell just the front mats for a ram 2500. I do not need the rear mat.（2024-04-16）
     答：No rear mat sells separately.
 
 #### OE-CIFM-1074_x1e｜YITAMOTOR Floor Mats Compatible with Honda 2017-2022 CR-V, 1st & 2nd Row All Weather Protection, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-cr-v-floor-mats-1074-p-5973.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-cr-v-floor-mats-1074-p-5973.html（资料抓取 2026-12-21）
 - 价格：$84.99（标示原价 $399.99）；官网评分 4.64（133 条）
 - 适配（官网原文）：
   - 2017-2022 Honda CR-V
@@ -6628,7 +6596,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFM-1075_x1e｜YITAMOTOR Floor Mats Compatible with Ram 1500, Custom Fit Floor Liners for 2019-2024 Ram 1500 Classic Quad Cab, 2012-2018 Dodge Ram 1500 Quad Cab Only, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-dodg-ram-1500-floor-mats-1075-p-5974.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodg-ram-1500-floor-mats-1075-p-5974.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.53（36 条）
 - 适配（官网原文）：
   - 2019 - 2024 Ram 1500 Classic Quad Cab (Classic Models Only, Not for New Body Model)
@@ -6648,8 +6616,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFM-1081+1130-YITA｜YITAMOTOR® 2017-2025 Mazda CX-5 All-Weather Cargo Liner and Floor Mats Set
 
-- 链接：https://www.oedro.com/products/yitamotor-mazda-cx-5-floor-mats-1130-p-5900.html（资料抓取 2026-12-14）
-- 价格：$189.99（标示原价 $399.99）；官网评分 4.35（17 条）
+- 链接：https://www.oedro.com/products/yitamotor-mazda-cx-5-floor-mats-1130-p-5900.html（资料抓取 2026-12-21）
+- 价格：$189.99（标示原价 $399.99）；官网评分 4.78（120 条）
 - 适配（官网原文）：
   - 2017-2025 Mazda CX-5
   - Does not fit vehicles with vinyl flooring,only for carpet flooring.
@@ -6673,7 +6641,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFM-1093｜YITAMOTOR Floor Mats Fit for Honda Accord 2018-2022, TPE All Weather Custom Floor Liners 1st & 2nd Row, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-accord-floor-mats-liner-1093-p-6451.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-accord-floor-mats-liner-1093-p-6451.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $299.99）；官网评分 4.7（128 条）
 - 适配（官网原文）：
   - 2018-2022 Honda Accord All Model
@@ -6692,7 +6660,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFM-1094｜YITAMOTOR All Weather Floor Mats for 2016-2023 Toyota Tacoma Double Cab Protection Liners
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-double-cab-floor-mats-1094-p-5896.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-double-cab-floor-mats-1094-p-5896.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $309.99）；官网评分 4.67（134 条）
 - 适配（官网原文）：
   - 2016 - 2023 Toyota Tacoma Double Cab/Crew Cab Only
@@ -6709,13 +6677,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/snsggbbzpd/SKU5896_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Why dont they make them for manual trsnsmision?（2024-03-21）
     答：Adopted to 3D Laser Printing Techonoly Manufactured.
 
 #### OE-CIFM-1098｜YITAMOTOR Floor Mats Compatible with 2015-2022 Chevy Colorado Crew Cab/GMC Canyon Crew Cab, Custom Fit Floor Liners, 1st & 2nd Row All Weather Protection, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-gmc-black-floor-mats-1098-p-5980.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-gmc-black-floor-mats-1098-p-5980.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.66（134 条）
 - 适配（官网原文）：
   - Compatible for 2015-2022 Chevy Colorado Crew Cab
@@ -6736,7 +6704,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFM-1099｜YITAMOTOR Floor Mats Compatible with 2015-2026 Ford F-150 Super Crew Cab with 1st Row Bench Seats, 1st & 2nd Row All Weather Protection, black,Bench seating
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-floor-mats-1099-p-5978.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-floor-mats-1099-p-5978.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $399.99）；官网评分 4.64（58 条）
 - 适配（官网原文）：
   - Compatible with 2015-2026 Ford F-150 Super Crew Cab (4 full-size doors),
@@ -6757,7 +6725,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFM-1101｜YITAMOTOR Floor Mats for 2014-2020 Nissan Rogue Floor Liners, 1st & 2nd Row (No Rogue Sport or Select Models)
 
-- 链接：https://www.oedro.com/products/yitamotor-nissan-rogue-black-floor-mats-1101-p-5983.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-nissan-rogue-black-floor-mats-1101-p-5983.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.64（120 条）
 - 适配（官网原文）：
   - 2014-2020 Nissan Rogue (No Rogue Sport or Select Models)
@@ -6777,7 +6745,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1001｜YITAMOTOR Floor Mats For 2017-2019 Ford Explorer, Custom-Fit Floor Liners 1st & 2nd Row All- Weather Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-explorer-black-floor-mats-1001-p-6304.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-explorer-black-floor-mats-1001-p-6304.html（资料抓取 2026-12-21）
 - 价格：$89.99（标示原价 $399.99）；官网评分 4.73（22 条）
 - 适配（官网原文）：
   - 2017 - 2019 Ford Explorer Does not fit vehicles with vinyl flooring
@@ -6793,13 +6761,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/zcmkxoayii/SKU6304_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：how do I get the 10% discount?（2024-08-26）
     答：enter the code" subscribe10" will get 10% discount.
 
 #### OE-CIFMFM-1004｜YITAMOTOR Floor Mats fit 2013-2018 Toyota RAV4 Standard Not for Hybrid | Custom Fit LE/SE/XLE/Limited/Platinum/Adventure Floor Liners, 1st & 2nd Row All-Weather Protection Black
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-rav4-black-floor-mats-1004-p-6452.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-rav4-black-floor-mats-1004-p-6452.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $299.99）；官网评分 4.61（125 条）
 - 适配（官网原文）：
   - 2013 - 2018 Toyota RAV4
@@ -6819,7 +6787,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1005｜YITAMOTOR Floor Mats Fit 2015-2023 Jeep Cherokee Not fit for Grand Cherokee | Custom Fit All-Weather Protection Floor Liners, 1st & 2nd Row, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-for-2015-2023-jeep-cherokee-black-rubber-3pcs-set-floor-liners-all-weather-floor-mats-p-5987.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-for-2015-2023-jeep-cherokee-black-rubber-3pcs-set-floor-liners-all-weather-floor-mats-p-5987.html（资料抓取 2026-12-21）
 - 价格：$98.99（标示原价 $199.99）；官网评分 4.76（132 条）
 - 适配（官网原文）：
   - 2015 Jeep Cherokee ( Not for Raised Floor in Front of Your Dead Pedal)
@@ -6840,7 +6808,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1007｜YITAMOTOR Floor Mats For 2017-2020 Ford Fusion/Lincoln MKZ, 1st & 2nd Row All-Weather Protection, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-fusion-floor-mats-1007-p-5981.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-fusion-floor-mats-1007-p-5981.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.81（108 条）
 - 适配（官网原文）：
   - 2017-2020 Ford Fusion/Lincoln MKZ
@@ -6859,7 +6827,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1008｜YITAMOTOR Floor Mats Compatible with 2014-2018 Chevy Silverado/GMC Sierra 1500 Crew Cab, 2015-2019 Silverado/Sierra 2500 HD/3500 HD Crew Cab, Custom Fit Liners, 1st & 2nd Row All-Weather Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-chevrolet-silverado-gmc-sierra-floor-mats-1008-p-5894.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevrolet-silverado-gmc-sierra-floor-mats-1008-p-5894.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $309.99）；官网评分 4.74（65 条）
 - 适配（官网原文）：
   - 2014-2018 Chevrolet Silverado 1500 Crew Cab
@@ -6885,7 +6853,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1009-yita｜YITAMOTOR Floor Mats For 2020-2026 Toyota Corolla Hybrid LE, TPE Floor Liners 1st & 2nd Row All-Weather Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-corolla-black-floor-mats-1009-p-5985.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-corolla-black-floor-mats-1009-p-5985.html（资料抓取 2026-12-21）
 - 价格：$89.99（标示原价 $399.99）；官网评分 4.61（137 条）
 - 适配（官网原文）：
   - 2020-2026 Toyota Corolla Hybrid Model
@@ -6905,7 +6873,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1010-yita｜YITAMOTOR Floor Mats Fit for 2013-2018 Dodge Ram 1500/2500/3500 Crew Cab & 2019-2024 Ram 1500 Classic Crew Cab Bench Seat, Custom Fit TPE All-Weather Heavy Duty Floor Liners, 1st & 2nd Row Mats, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-dodg-ram-1500-floor-mats-1010-p-5986.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodg-ram-1500-floor-mats-1010-p-5986.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.65（118 条）
 - 适配（官网原文）：
   - Compatible with 2013-2018 Dodge Ram 1500/2500/3500 Crew Cab
@@ -6923,13 +6891,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front liner (connecting driver & passenger side) ×1；Rear Floor Liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ynrwizyfcf/SKU5986_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：2021 ram classic. Does it cover the front center hump?（2024-03-15）
     答：Yes, it is.
 
 #### OE-CIFMFM-1011-yita｜YITAMOTOR Floor Mats Compatible with 2019-2024 Dodge Ram 1500 Crew Cab (New Body), with 1st Row Bucket Seats, No Rear Under Seat Storage Box, Custom Fit Floor Liners 1st & 2nd Row
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram1500-tpe-floor-mats-1011-p-6673.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram1500-tpe-floor-mats-1011-p-6673.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $309.99）；官网评分 4.66（106 条）
 - 适配（官网原文）：
   - 2019 - 2024 Dodge Ram 1500 Crew Cab New Body
@@ -6946,7 +6914,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/flkfuovefk/SKU6673_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Does these mats accommodate the back passenger and driver in floor storage boxes（2026-10-03）
     答：No, these mats are specifically designed for trucks WITHOUT the rear under-seat storage box.
   - 问：Do you offer an "Over the Hump" front floor mat? 2020 Ram 1500 New Body Style Bench Front Seat No Factory Back Seat Storage Compartment Thanks Don Cocoa Port St John, Florida（2024-05-28）
@@ -6954,7 +6922,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1012-yita｜YITAMOTOR Floor Mats For 14-18 Silverado/Sierra 1500,15-19 2500HD/3500HD Crew Cab,with 1st Row Bench Seat
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-floor-mats-liners-1012-p-6537.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-floor-mats-liners-1012-p-6537.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $209.99）；官网评分 4.62（21 条）
 - 适配（官网原文）：
   - 2014-2018 Chevrolet Silverado 1500 Crew Cab
@@ -6973,13 +6941,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front liner (connecting driver & passenger side) ×1；Rear floor liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/sdehndrien/SKU6537_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Will this work on my 2016 Silverado ext cab truck .with bench front seat and flip up back seat .it only says crew cab in the application（2025-04-28）
     答：Not fit to.
 
 #### OE-CIFMFM-1013+1120-YITA｜YITAMOTOR Floor Mats Cargo Liners for 2015-2024 Ford Edge Front Rear TPE All Weather 4pcs
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-edge-black-floor-mats-1013-p-6004.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-edge-black-floor-mats-1013-p-6004.html（资料抓取 2026-12-21）
 - 价格：$239.99（标示原价 $399.99）；官网评分 4.86（115 条）
 - 适配（官网原文）：
   - 2015-2024 Ford Edge
@@ -7004,7 +6972,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1013-yita｜YITAMOTOR Floor Mats For 2015-2024 Ford Edge, Custom-Fit Black TPE Floor Liners 1st & 2nd Row All-Weather Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-edge-floor-mats-1013-p-5988.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-edge-floor-mats-1013-p-5988.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $399.99）；官网评分 4.69（62 条）
 - 适配（官网原文）：
   - 2015-2024 Ford Edge
@@ -7023,7 +6991,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1016-YITA｜YITAMOTOR Floor Mats Fit for 2014-2018 Subaru Forester, Custom Fit Black TPE Floor Liners 1st & 2nd Row All-Weather Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-subaru-forester-floor-mats-1016-p-5989.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-subaru-forester-floor-mats-1016-p-5989.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $199.99）；官网评分 4.35（31 条）
 - 适配（官网原文）：
   - Compatible with 2014-2018 Subaru Forester
@@ -7049,7 +7017,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1018-YITA｜YITAMOTOR Floor Mats Fits for 2020-2026 Ford Explorer 6 Passenger Models, All-Weather Custom Fit TPE Floor Liners Set, 1st, 2nd and 3rd Row
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-explorer-floor-mats-liner-1018-p-6453.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-explorer-floor-mats-liner-1018-p-6453.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $299.99）；官网评分 4.6（130 条）
 - 适配（官网原文）：
   - Compatible with 2020-2026 Ford Explorer 6-Passenger Model
@@ -7074,7 +7042,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1019-YITA｜YITAMOTOR Floor Mats Fit for 2017-2022 Kia Sportage & 2019-2021 Hyundai Tucson, Custom Fit Black TPE Floor Liners, 1st & 2nd Row Black
 
-- 链接：https://www.oedro.com/products/yitamotor-kia-sportage-black-floor-mats-1019-p-5976.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-kia-sportage-black-floor-mats-1019-p-5976.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.6（131 条）
 - 适配（官网原文）：
   - Compatible with 2017 2018 2019 2020 2021 2022 Kia Sportage
@@ -7099,7 +7067,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1023-YITA｜YITAMOTOR Floor Mats for 2016-2022 Honda HRV, Custom Fit All Weather HR-V Floor Liners Thickened TPR Rubber Mat 2016 2017 2018 2019 2020 2021 2022 Honda HRV Accessories,1st & 2nd Row, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-hrv-floor-mats-liner-1023-p-6474.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-hrv-floor-mats-liner-1023-p-6474.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $299.99）；官网评分 4.72（18 条）
 - 适配（官网原文）：
   - 2016 - 2022 Honda HR-V
@@ -7118,7 +7086,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1025-YITA｜YITAMOTOR Floor Mats for Honda Ridgeline Crew Cab 2026 2025 2024 2023-2017, Custom Fit All Weather Anti-Slip TPE Rubber Mat, Rugged Automotive Accessories Floor Liners Set, 1st, 2nd & 2nd Row Cargo
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-ridgeline-black-floor-mats-1025-p-6309.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-ridgeline-black-floor-mats-1025-p-6309.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $399.99）；官网评分 4.76（25 条）
 - 适配（官网原文）：
   - 2017-2026 Honda Ridgeline Crew Cab
@@ -7140,7 +7108,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1102-YITA｜YITAMOTOR Floor Mats Compatible with 2010-2014 Ford F-150 F150 SuperCrew/Crew Cab with 1st Row Bucket Seat, Custom Fit 2 Row Set (Front & 2nd Seat), Black TPE All-Weather Guard
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f150-black-floor-mats-1102-p-6308.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f150-black-floor-mats-1102-p-6308.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $299.99）；官网评分 4.63（127 条）
 - 适配（官网原文）：
   - 2010-2014 Ford F150 SuperCrew/Crew Cab
@@ -7157,7 +7125,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vwljcjljkd/SKU6308_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：I have a 2013 F150 SVT Raptor Crew Cab and it has the Sony Subwoofer underneath the rear passenger side seat. Does this fit my truck?（2026-08-12）
     答：Yes, the 2013 F-150 SVT Raptor Crew Cab with the factory Sony subwoofer should fit this floor mat set. The mats are designed for 2010–2014 F-150 SuperCrew/Crew Cab models with bucket seats, and the rear mat accommodates the under-seat subwoofer area.
   - 问：Only need front mats, sell just front（2024-05-27）
@@ -7165,7 +7133,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1103-YITA｜YITAMOTOR Floor Mats Compatible with 2012-2016 Ford F-250/F-350/F-450 SuperCrew/Crew Cab, Custom Fit 1 st & 2nd Seat 2 Row FloorLiner Set Black
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-floor-mats-liner-1103-p-6456.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f250-floor-mats-liner-1103-p-6456.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $299.99）；官网评分 4.77（44 条）
 - 适配（官网原文）：
   - 2012-2016 Ford F-250/F-350/F-450
@@ -7186,9 +7154,32 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/qilkvoffgt/SKU6456_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
 
+#### OE-CIFMFM-1104-YITA｜YITAMOTOR For 2019-2024 Dodge Ram 1500 Crew Cab Floor Mats 1st 2nd Row Rubber Liner
+
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-floor-mats-1104-p-6538.html（资料抓取 2026-12-21）
+- 价格：$99.99（标示原价 $299.99）；官网评分 4.62（124 条）
+- 适配（官网原文）：
+  - 2019 - 2024 Dodge Ram Crew Cab New Body ( 4 Full side Door)
+  - (NOT Fit for Classic models) with under seat storage
+  - Does not fit vehicles with vinyl flooring.
+  - For your safety, professional installation is highly recommended.
+- 官网卖点（原文）：
+  - Custom Fit: These floor mats Fit for 2019-2024 Dodge Ram 1500 New Body crew cab (NOT Fit for Classic models) with under seat storage; 3D laser scanning technology gives full protection to both the front and back
+  - High Durability: Floor mats made from TPE material, offer comfort and wear resistance; Flexible in extreme temperatures; Does not contain latex, cadmium, lead, or harmful PVC
+  - All Season Protection & Non-Slip: Uniquely designed channels and raised edge can effectively trap liquid, debris, snow, mud, and sand to keep your car and shoes clean; Built-in retainer clips to firmly grip the mat and prevent slipping when wet
+  - Easy To Clean: The floor mats simply shake the dirt out of the textured skid-resistant surface or spray down with a hose; Cleaning up daily wear and tear off our Dodge Ram car mats is a breeze
+  - Why Choose YITAMOTOR: Our floor mats are processed with advanced technology, rendering tailored protection and all-weather guard to your vehicle
+- 规格：Brand＝YITAMOTOR；Color＝Black；Material＝TPE；Position＝Inside；Special features＝Solid, easy to install, easy to clean, precision 3d laser measured, perfect fit, waterproof, anti-slip, durable, non-toxic tpe material, all-weather protection；Warranty＝2 Years
+- 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Installation manual ×1
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bcipbfvuxv/SKU6538_Installation_Guide_1.pdf>)
+- 商品页质保：2 Years
+- 官网问答（1 条，抓取 2026-12-21）：
+  - 问：will these mats fit 2025 Ram 1500 crew cab?（2024-06-11）
+    答：No related vehicles list to confirm yet.
+
 #### OE-CIFMFM-1105-YITA｜YITAMOTOR Floor Mats Fit for 2019-2026 Chevrolet Silverado/GMC Sierra 1500 & 2020-2026 Chevy Silverado/GMC Sierra 2500HD/3500HD Crew Cab with Bucket Seat(No Rear Underseat Storage Box), 1st & 2nd Row
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-floor-mats-liner-1105-p-6457.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-floor-mats-liner-1105-p-6457.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $299.99）；官网评分 4.69（65 条）
 - 适配（官网原文）：
   - 2019-2026 Chevrolet Silverado 1500
@@ -7206,13 +7197,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/gpsiulfovs/SKU6457_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：My 2020 crew cab Silverado LDZ has a rear storage under the backseat. Will these work?（2024-05-23）
     答：No fit to Rear Underseat Storage Box.
 
 #### OE-CIFMFM-1108-YITA｜YITAMOTOR Floor Mats Fit for 2019-2025 Honda Passport, Custom Fit TPE Passport Floor Liners 1st & 2nd Row All Weather Protection, Accessories Black
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-passport-floor-mats-liner-1108-p-6541.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-passport-floor-mats-liner-1108-p-6541.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $309.99）；官网评分 4.63（16 条）
 - 适配（官网原文）：
   - 2019-2025 Honda Passport
@@ -7231,7 +7222,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1110+W034-YITA｜YITAMOTOR® 4pcs 2016-2021 Honda Civic Sedan TPE All-Weather Front, Rear Floor Mats and Cargo Liner Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-civic-floor-mats-liner-1110-p-6459.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-civic-floor-mats-liner-1110-p-6459.html（资料抓取 2026-12-21）
 - 价格：$180.99（标示原价 $299.99）；官网评分 4.85（117 条）
 - 适配（官网原文）：
   - 2016 Honda Civic Sedan 4-Door Only
@@ -7260,7 +7251,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1110-YITA｜YITAMOTOR Cargo Trunk Liner for 2016-2021 Honda Civic Sedan, Custom-Fit Black TPE All-Weather Cargo Mats
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-civic-floor-mats-trunk-1110-p-6539.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-civic-floor-mats-trunk-1110-p-6539.html（资料抓取 2026-12-21）
 - 价格：$39.99（标示原价 $189.99）；官网评分 4.73（105 条）
 - 适配（官网原文）：
   - 2016-2021 Honda Civic Sedan
@@ -7279,7 +7270,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1116-YITA｜YITAMOTOR 3 Rows Floor Mats Fit for 2021-2026 Chevrolet Tahoe/GMC Yukon/Cadillac Escalade with 2nd Row Bucket Seats, Custom Fit Black TPE All-Weather 1st & 2nd 3rd Row Floor Liners
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-tahoe-black-floor-mats-1116-p-6306.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-tahoe-black-floor-mats-1116-p-6306.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $399.99）；官网评分 4.68（110 条）
 - 适配（官网原文）：
   - 2021-2026 Chevrolet Tahoe
@@ -7301,7 +7292,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1120-YITA｜YITAMOTOR Cargo Mat for 2015-2024 Ford Edge All Weather Black Rubber Trunk Floor Liner
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-edge-floor-mats-liners-1120-p-6542.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-edge-floor-mats-liners-1120-p-6542.html（资料抓取 2026-12-21）
 - 价格：$49.99（标示原价 $189.99）；官网评分 4.71（68 条）
 - 适配（官网原文）：
   - 2015-2024 Ford Edge
@@ -7320,7 +7311,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1124-YITA｜YITAMOTOR 2015-2026 Ford F-150 Super Cab/Extended Cab Floor Mats with 1st Row Bench Seats & 2nd Row Floor Liner Set, All-Weather Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-floor-mats-1124-p-5998.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-floor-mats-1124-p-5998.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.55（76 条）
 - 适配（官网原文）：
   - 2015-2026 Ford F-150 SuperCab/Extended Cab
@@ -7340,7 +7331,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1126-YITA｜YITAMOTOR Floor Mats for 2012-2016 Honda CR-V All-Weather Custom-Fit Front 1st & 2nd Row Floor Liner Set
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-cr-v-floor-mats-1126-p-5999.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-cr-v-floor-mats-1126-p-5999.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $399.99）；官网评分 4.35（31 条）
 - 适配（官网原文）：
   - 2012-2016 Honda CR-V
@@ -7360,7 +7351,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CIFMFM-1141-YITA｜YITAMOTOR Cargo Mats for 2017-2026 Chrysler Pacifica, Black Cargo Liner TPE Trunk Liner All-Weather Trunk Mats
 
-- 链接：https://www.oedro.com/products/yitamotor-chrysler-pacifica-floor-mats-cargo-1141-p-6465.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chrysler-pacifica-floor-mats-cargo-1141-p-6465.html（资料抓取 2026-12-21）
 - 价格：$69.99（标示原价 $199.99）；官网评分 4.74（126 条）
 - 适配（官网原文）：
   - 2017-2026 Chrysler Pacifica
@@ -7379,7 +7370,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-ES0101W007_X1Y｜YITAMOTOR Floor Mats Compatible with Honda Accord, Floor Liners Custom fit for 2013-2017 Honda Accord Sedans, 1st & 2nd Row All Weather Protection, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-13-17-honda-accord-sedans-floor-mats-floor-liners-1st-2nd-row-all-weather-protection-p-6301.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-13-17-honda-accord-sedans-floor-mats-floor-liners-1st-2nd-row-all-weather-protection-p-6301.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.66（122 条）
 - 适配（官网原文）：
   - 2013-2017 Honda Accord Sedan 4-Door
@@ -7400,7 +7391,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-ES0101W008_X1A｜YITAMOTOR Floor Mats Fit for 2013-2016 Ford Fusion & Lincoln MKZ, Custom Fit Floor Liners All Weather Protection, 1st & 2nd Row, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-fusion-floor-mats-liners-1054-p-6534.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-fusion-floor-mats-liners-1054-p-6534.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $209.99）；官网评分 4.71（112 条）
 - 适配（官网原文）：
   - Fit for 2013-2016 Ford Fusion
@@ -7419,7 +7410,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-ES0101W009_X1A｜YITAMOTOR Floor Mats for Ford Escape 2013-2019, Ford C-Max 2013-2018 All Weather Custom Fit TPE Floor Liners, 1st and 2nd Row Mat Automotive Interior Accessories, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-escape-protection-floor-mats-1055-p-5972.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-escape-protection-floor-mats-1055-p-5972.html（资料抓取 2026-12-21）
 - 价格：$98.10（标示原价 $199.99）；官网评分 4.65（86 条）
 - 适配（官网原文）：
   - 2013-2019 Ford Escape
@@ -7438,7 +7429,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-ES0101W012_X1G｜YITAMOTOR Floor Mats Compatible with Toyota 4Runner 2013-2024 & 2014-2023 Lexus GX460, Custom Fit Floor Liners 1st & 2nd Row All Weather Rubber Automotive Mats, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-4runner-black-floor-mats-1058-p-6447.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-4runner-black-floor-mats-1058-p-6447.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $299.99）；官网评分 4.83（127 条）
 - 适配（官网原文）：
   - 2014-2023 Lexus GX460
@@ -7454,13 +7445,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/vcbvglmqwy/SKU6447_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Are you able to purchase fronts only for a 2017 forerunner（2024-04-12）
     答：No front mat on sale in separately
 
 #### OE-ES0101W013_X1E｜YITAMOTOR Floor Mats For 2014-2019 Toyota Highlander, 1st & 2nd Row All Weather Protection Floor Liners
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-highlander-black-floor-mats-1059-p-5979.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-highlander-black-floor-mats-1059-p-5979.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $199.99）；官网评分 4.69（64 条）
 - 适配（官网原文）：
   - Compatible for 2014-2019 Toyota Highlander
@@ -7479,7 +7470,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-ES0101W018_X1Y｜YITAMOTOR Floor Mats Compatible with Optima & Sonata, Custom Floor Liners Fit for 2016-2020 Kia Optima, 2015-2019 Hyundai Sonata, 1st & 2nd Row All Weather Protection, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-kia-optima-floor-mats-liner-1064-p-6448.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-kia-optima-floor-mats-liner-1064-p-6448.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $299.99）；官网评分 4.8（128 条）
 - 适配（官网原文）：
   - 2016 2017 2018 2019 2020 Kia Optima
@@ -7498,7 +7489,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-ES0101W025_x1e｜YITAMOTOR Floor Mats for Jeep Wrangler JK Unlimited 4 Doors 2014-2018 (Not for JL and 2-Door), All Weather Custom Fit Floor Liners Protection Heavy Duty Car Mats 1st & 2nd Row, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-jk-floor-mats-1079-p-6303.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-jk-floor-mats-1079-p-6303.html（资料抓取 2026-12-21）
 - 价格：$89.99（标示原价 $199.99）；官网评分 4.57（37 条）
 - 适配（官网原文）：
   - Compatible with 2014-2018 Jeep Wrangler JK Unlimited 4 Door (Not for 2 Door and JL Models)
@@ -7517,7 +7508,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-ES0101W026_x1k｜YITAMOTOR Floor Mats Fit for Ford F250/F350/F450/F550 2017-2026 Super Duty Crew Cab | Front Bucket Seat | Rear W/Fold-Flat Storage | Carpet Floor, 1st & 2nd Row TPE All Weather Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-250-floor-mats-1080-p-6302.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-250-floor-mats-1080-p-6302.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.65（112 条）
 - 适配（官网原文）：
   - 2017- 2026 Ford F-250/F-350/F450/F550, Only fits Crew cab (4 full-size doors) with front row bucket seats and factory box under the rear seat
@@ -7532,7 +7523,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/olgsnnuocw/SKU6302_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Do these work with trucks that have vinyl floors?（2025-02-19）
     答：Not this models, thanks
   - 问：Are they a heavy rubber or more like a hard plastic?（2024-06-14）
@@ -7540,8 +7531,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-ES0101W027_x1k｜YITAMOTOR Floor Mats Fit for 2017-2025 Mazda CX-5, All Weather Custom Fit for Mazda CX5, 1st & 2nd Row, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-mazda-cx-5-custom-fit-floor-liners-for-17-24-mazda-cx5-1st-2nd-row-p-5893.html（资料抓取 2026-12-14）
-- 价格：$95.99（标示原价 $299.99）；官网评分 4.58（38 条）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-mazda-cx-5-custom-fit-floor-liners-for-17-24-mazda-cx5-1st-2nd-row-p-5893.html（资料抓取 2026-12-21）
+- 价格：$95.99（标示原价 $299.99）；官网评分 4.76（118 条）
 - 适配（官网原文）：
   - Compatible with 2017-2025 Mazda CX-5
   - Only fit for carpet flooring,only for carpet flooring.
@@ -7559,7 +7550,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-ES0101W031_x1k｜YITAMOTOR Floor Mats Floor Liner for 2015-2020 Chevrolet Tahoe/GMC Yukon, 1st & 2nd Row All Weather Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-tahoe-floor-mats-liners-1085-p-6535.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-tahoe-floor-mats-liners-1085-p-6535.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $209.99）；官网评分 4.68（108 条）
 - 适配（官网原文）：
   - Compatible with 2015-2020 Chevrolet Tahoe/GMC Yukon
@@ -7577,7 +7568,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-ES0101W032_X1YT｜YITAMOTOR Floor Mats Compatible with 2014-2018 Silverado/Sierra 1500, 2015-2019 2500/3500 HD , Double Cab Only, Custom Fit Floor Liners, 1st & 2nd Row All Weather Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-floor-mats-liners-1090-p-6536.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-floor-mats-liners-1090-p-6536.html（资料抓取 2026-12-21）
 - 价格：$119.69（标示原价 $299.99）；官网评分 4.85（117 条）
 - 适配（官网原文）：
   - 2014-2018 Chevrolet Silverado 1500
@@ -7602,7 +7593,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-ES0101W033｜YITAMOTOR Floor Mats Compatible with Toyota Tundra, Custom Fit Floor Liners for 2014-2021 Toyota Tundra Double Cab & Crew Max Cab, 1st & 2nd Row All Weather Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-black-floor-mats-1091-p-5977.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-black-floor-mats-1091-p-5977.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.62（61 条）
 - 适配（官网原文）：
   - 2014-2021 Toyota Tundra Double Cab & Crew Max Cab
@@ -7620,7 +7611,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-ES0101W034｜YITAMOTOR Floor Mats for Honda Civic Sedan/Type R 2016-2021 TPE All-Weather | For Hatchback 2017-2021 & Coupe 2016-2020, Custom Fit Floor Liners, Durable Anti-Slip Accessories, 1st & 2nd Row, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-civic-floor-mats-liner-1092-p-6450.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-civic-floor-mats-liner-1092-p-6450.html（资料抓取 2026-12-21）
 - 价格：$89.99（标示原价 $199.99）；官网评分 4.41（32 条）
 - 适配（官网原文）：
   - 2016-2021 Honda Civic sedan
@@ -7639,13 +7630,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/equnkqlkow/SKU6450_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：does these mats fits a 2018 Honda Civic? Is ?（2025-06-17）
     答：Yes, it fits to.
 
 #### OE-YTEPTW-1003｜YITAMOTOR Floor Mats Set Fit for Toyota 4Runner 2025 2026 5-Seats(Fits Gas,Not Fit Hybrid) with Trunk mat &Backrest mat, All Weather TPE Custom Fit Liner for 4 Runner SR5/TRD/Limited 6th gen Car Mats
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-set-fit-for-toyota-4runner-2025-2026-5-seatsfits-gasnot-fit-hybrid-with-trunk-mat-andbackrest-mat-all-weather-tpe-custom-fit-liner-for-4-runner-sr5trdlimited-6th-gen-car-mats-p-9564.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-set-fit-for-toyota-4runner-2025-2026-5-seatsfits-gasnot-fit-hybrid-with-trunk-mat-andbackrest-mat-all-weather-tpe-custom-fit-liner-for-4-runner-sr5trdlimited-6th-gen-car-mats-p-9564.html（资料抓取 2026-12-21）
 - 价格：$159.99（标示原价 $699.99）；官网评分 4.83（6 条）
 - 适配（官网原文）：
   - 2025-2026 Toyota 4Runner 5-Seats(Fits Gas,Not Fit Hybrid)
@@ -7665,7 +7656,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-5006｜YITAMOTOR Floor Mats Fit for 2024 2025 2026 Tesla Model 3 Highland, 6PCS Full Cover Car Mats with Front/Rear/Cargo Liners, TPE All-Weather Custom Fit Anti-Slip Interior Accessories
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2024-2025-2026-tesla-model-3-highland-6pcs-full-cover-car-mats-with-frontrearcargo-liners-tpe-all-weather-custom-fit-anti-slip-interior-accessories-p-9563.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2024-2025-2026-tesla-model-3-highland-6pcs-full-cover-car-mats-with-frontrearcargo-liners-tpe-all-weather-custom-fit-anti-slip-interior-accessories-p-9563.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $399.99）；官网评分 4.68（38 条）
 - 适配（官网原文）：
   - 2024-2026 Tesla Model 3 Highland
@@ -7683,7 +7674,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1000｜YITAMOTOR TPE-LITE Floor Mats Compatible with 2018-2024 Toyota Camry, Custom Fit All-Weather Floor Liners, Raised Edges, Non-Slip, Excl Hybrid Models
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-tpe-lite-fit-for-2018-2024-toyota-camry-not-fit-hybrid-models-custom-fit-liners-with-raised-edges-non-slip-odoress-intenior-accesories-p-7922.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-tpe-lite-fit-for-2018-2024-toyota-camry-not-fit-hybrid-models-custom-fit-liners-with-raised-edges-non-slip-odoress-intenior-accesories-p-7922.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $699.99）；官网评分 4.8（15 条）
 - 适配（官网原文）：
   - 2018-2024 Toyota Camry (Not fit Hybrid or AWD)
@@ -7699,10 +7690,32 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/orpodrqygw/SKU7152_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
 
+#### OE-YTIPFM-1003｜YITAMOTOR® All-Weather Custom Fit Floor Mats for 2017-2021 Nissan Titan & Titan XD Crew Cab (with 1st Row Bucket Seat), 1st & 2nd Row Floor Liners, Black
+
+- 链接：https://www.oedro.com/products/-p-7106.html（资料抓取 2026-12-21）
+- 价格：$109.99（标示原价 $699.99）；官网评分 4.66（117 条）
+- 适配（官网原文）：
+  - 2017-2021 Nissan Titan
+  - 2016-2021 Nissan Titan XD Crew Cab
+  - for With 1st Row Bucket Seats & Rear Under Seat Organizer
+  - for Carpet flooring
+  - For your safety, professional installation is highly recommended.
+- 官网卖点（原文）：
+  - CUSTOM FIT: These floor mats are compatible with 2017-2021 Nissan Titan/ 2016-2020 Nissan Titan XD Crew Cab with 1st row bucket seats & rear seat cargo organizer, and for carpet flooring only, not for King Cab and vehicles with vinyl floors. 3D laser scanning technology gives full protection to both the front and back. Please remove old floor mats before installing new ones.
+  - SAFE & DURABLE: YITAMOTOR floor liners are made with non-toxic and odorless TPE material, ensuring 100% safety even in extreme hot weather. The product contains no latex, cadmium, lead, or any harmful PVC’s. High tensity TPE material not only provides a superb feel and extreme wear-resistance, but also remains flexible in even the harshest of cold weather.
+  - ALL WEATHER PROTECTION & NON-SLIPPERY: The unique designed channels and raised edge can effectively trap liquids, snow, and sand to keep your car and shoes clean. Even in wet conditions, the hooks can effectively prevent the mats from slipping. The mats are available for children and the elderly.
+  - EASY TO CLEAN: The textured skid-resistant surface is easily cleaned. Neither cumbersome vacuum cleaners nor harsh chemicals are needed; simply shake them out or spray them down with a hose.
+- 可直接引用的数字（官网原句）：
+  - SAFE & DURABLE: YITAMOTOR floor liners are made with non-toxic and odorless TPE material, ensuring 100% safety even in extreme hot weather.
+- 规格：Brand＝YITAMOTOR；Color＝Black；Material＝TPE；Package dimension＝31.5 x 24.41 x 6.3 inches；Warranty＝2 Years
+- 包装清单：Front Floor Mats ( Driver Side & Passenger Side) ×2；Rear Floor Mat ×1
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/ztfecohedt/SKU7106_Installation_Guide_1.pdf>)
+- 商品页质保：2 Years
+
 #### OE-YTIPFM-1006｜YITAMOTOR Floor Mats Compatible with 2008-2021 Nissan Frontier Crew Cab, Custom Compatible with Floor Liners, 1st & 2nd Row All-Weather Protection, Black
 
-- 链接：https://www.oedro.com/products/-p-7104.html（资料抓取 2026-12-14）
-- 价格：$109.99（标示原价 $699.99）；官网评分 4.52（25 条）
+- 链接：https://www.oedro.com/products/-p-7104.html（资料抓取 2026-12-21）
+- 价格：$109.99（标示原价 $399.99）；官网评分 4.52（25 条）
 - 适配（官网原文）：
   - 2008-2021 Nissan Frontier Crew Cab
   - ONLY For Without Rockford Fosgate Audio System.
@@ -7724,7 +7737,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1015｜YITAMOTOR Floor Mats Compatible with 2014-2020 Chevrolet Impala, Custom Fit Black TPE Floor Liners 1st & 2nd Row All-Weather Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-2014-2020-chevrolet-impala-custom-fit-black-tpe-floor-liners-1st-and-2nd-row-all-weather-protection-p-7923.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-2014-2020-chevrolet-impala-custom-fit-black-tpe-floor-liners-1st-and-2nd-row-all-weather-protection-p-7923.html（资料抓取 2026-12-21）
 - 价格：$99.31（标示原价 $699.99）；官网评分 4.82（39 条）
 - 适配（官网原文）：
   - 2014-2020 Chevrolet Impala
@@ -7742,7 +7755,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1021｜YITAMOTOR Floor Mats Compatible with 2019-2020 Hyundai Santa Fe 5 Passenger Models, Custom Fit Black TPE Floor Liners, 1st & 2nd Row All-Weather Car Mats
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-2019-2020-hyundai-santa-fe-5-passenger-models-custom-fit-black-tpe-floor-liners-1st-and-2nd-row-all-weather-car-mats-p-7924.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-2019-2020-hyundai-santa-fe-5-passenger-models-custom-fit-black-tpe-floor-liners-1st-and-2nd-row-all-weather-car-mats-p-7924.html（资料抓取 2026-12-21）
 - 价格：$89.99（标示原价 $699.99）；官网评分 4.88（128 条）
 - 适配（官网原文）：
   - 2019-2020 Hyundai Santa Fe
@@ -7760,7 +7773,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1022｜YITAMOTOR Gen2 Floor Mats Fits for 2014-2021 Toyota Tundra CrewMax Cab (with Coverage Under 2nd Row Seat),All Weather Custom Fit Floor Liner for Tundra SR5/TRD/Limited TPE Front&Rear 2 Row Car Mats
 
-- 链接：https://www.oedro.com/products/yitamotor-gen2-floor-mats-fits-for-2014-2021-toyota-tundra-crewmax-cab-with-coverage-under-2nd-row-seatall-weather-custom-fit-floor-liner-for-tundra-sr5trdlimited-tpe-frontandrear-2-row-car-mats-p-9460.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-gen2-floor-mats-fits-for-2014-2021-toyota-tundra-crewmax-cab-with-coverage-under-2nd-row-seatall-weather-custom-fit-floor-liner-for-tundra-sr5trdlimited-tpe-frontandrear-2-row-car-mats-p-9460.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $699.99）；官网评分 4.85（39 条）
 - 适配（官网原文）：
   - 2014-2021 Toyota Tundra CrewMax Cab with Coverage Under 2nd Row Seat
@@ -7781,7 +7794,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1027｜YITAMOTOR Floor Mats Compatible with 2014-2022 Chevrolet Trax / 2013-2022 Buick Encore, Custom Fit Black TPE Floor Liners 1st & 2nd Row All-Weather Protection
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-trax-floor-mats-liner-1027-p-6455.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-trax-floor-mats-liner-1027-p-6455.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $209.99）；官网评分 4.69（101 条）
 - 适配（官网原文）：
   - 2014-2022 Chevrolet Trax
@@ -7801,7 +7814,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1107｜YITAMOTOR® All-Weather Floor Mats for 2018-2023 Hyundai Kona (Excludes Electric Models), Black 1st & 2nd Row Liners
 
-- 链接：https://www.oedro.com/products/-p-7118.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7118.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $699.99）；官网评分 4.82（119 条）
 - 适配（官网原文）：
   - 2018-2023 Hyundai Kona NO Electric Models
@@ -7822,7 +7835,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1117｜YITAMOTOR Floor Mats Compatible with 2021-2026 Chevrolet Tahoe/GMC Yukon/Cadillac Escalade with 2nd Row Bench Seats, All-Weather Custom Fit TPE Floor Liners, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-for-2021-2023-chevy-tahoe-gmc-yukon-floor-mats-bench-seat-black-tpe-rubber-liners-p-6543.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-for-2021-2023-chevy-tahoe-gmc-yukon-floor-mats-bench-seat-black-tpe-rubber-liners-p-6543.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $309.99）；官网评分 4.76（25 条）
 - 适配（官网原文）：
   - Compatible with 2021- 2026 Chevrolet Tahoe;
@@ -7844,7 +7857,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1118｜YITAMOTOR Floor Mats Fit for 2008-2020 Dodge Grand Caravan Bucket 7-Seater, for 2008-2016 Chrysler Town & Country Van (Stow'N Go Bucket Only), TPE All Weather Protection Custom Fit Floor Liners, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-caravan-floor-mats-liner-1118-p-6461.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-caravan-floor-mats-liner-1118-p-6461.html（资料抓取 2026-12-21）
 - 价格：$129.99（标示原价 $299.99）；官网评分 4.81（48 条）
 - 适配（官网原文）：
   - 2008-2020 Dodge Grand Caravan
@@ -7866,7 +7879,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1123｜YITAMOTOR Floor Mats Fit for 2012-2018 Ford Focus S/SE/SEL/ST/Titanium, TPE All Weather Custom Fit Protection Floor Liners for Focus, 1st & 2nd Row Car Mats Set Accessories Waterproof, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-focus-floor-mats-liner-1123-p-6464.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-focus-floor-mats-liner-1123-p-6464.html（资料抓取 2026-12-21）
 - 价格：$95.99（标示原价 $299.99）；官网评分 4.72（25 条）
 - 适配（官网原文）：
   - 2012-2018 Ford Focus（Not fit For RS Hatchback Models）
@@ -7885,7 +7898,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1128｜YITAMOTOR Floor Mats Fit for Honda Pilot 2022-2016,All-Weather Floor Liners Set Front 1st & 2nd 3rd Seat Floor Liner Set Black, 8 Passenger Model
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-honda-pilot-2022-2016all-weather-floor-liners-set-front-1st-and-2nd-3rd-seat-floor-liner-set-black-8-passenger-model-p-7926.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-honda-pilot-2022-2016all-weather-floor-liners-set-front-1st-and-2nd-3rd-seat-floor-liner-set-black-8-passenger-model-p-7926.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $699.99）；官网评分 4.79（96 条）
 - 适配（官网原文）：
   - 2016-2022 Honda Pilot ( Not for Elite & 7 Passenger Models)
@@ -7905,7 +7918,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1131｜YITAMOTOR Floor Mats Compatible with 2015-2017 Toyota Camry (No Camry Hybrid Models), FWD Models Only, Custom Fit 1st & 2nd Floor Liner Set Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-2015-2017-toyota-camry-no-camry-hybrid-models-fwd-models-only-custom-fit-1st-and-2nd-floor-liner-set-black-p-7927.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-2015-2017-toyota-camry-no-camry-hybrid-models-fwd-models-only-custom-fit-1st-and-2nd-floor-liner-set-black-p-7927.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $699.99）；官网评分 4.83（12 条）
 - 适配（官网原文）：
   - 2015-2017 Toyota Camry (New Body Style)
@@ -7925,7 +7938,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1132｜YITAMOTOR Floor Mats Fit for 2020-2025 2026 Kia Soul, Custom Fit Kia Soul Floor Liners All-Weather Protection, Heavy Duty Waterproof Car Mats Set, 1st & 2nd Row Black
 
-- 链接：https://www.oedro.com/products/yitamotor-2020-2024-kia-soul-floor-mats-1st-2nd-row-all-weather-protection-p-6008.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-2020-2024-kia-soul-floor-mats-1st-2nd-row-all-weather-protection-p-6008.html（资料抓取 2026-12-21）
 - 价格：$100.76（标示原价 $399.99）；官网评分 4.84（118 条）
 - 适配（官网原文）：
   - 2020-2026 Kia Soul
@@ -7944,8 +7957,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1133｜YITAMOTOR® Black 1st & 2nd Row Floor Mats for 2020-2026 Hyundai Sonata / 2021-2026 Kia K5 (FWD Models Only)
 
-- 链接：https://www.oedro.com/products/-p-7108.html（资料抓取 2026-12-14）
-- 价格：$99.99（标示原价 $699.99）；官网评分 4.83（122 条）
+- 链接：https://www.oedro.com/products/-p-7108.html（资料抓取 2026-12-21）
+- 价格：$99.99（标示原价 $299.99）；官网评分 4.83（122 条）
 - 适配（官网原文）：
   - 2020-2026 Hyundai Sonata
   - 2021-2026 Kia K5 (Only FWD Models)
@@ -7964,7 +7977,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1134｜YITAMOTOR Floor Mats for Nissan Pathfinder 2013-2020, Infiniti QX60 2014-2020, JX35 2013, Custom Fit All Weather Anti-Slip TPE Rubber Mat, Pathfinder Accessories, 3 Row Automotive Floor Liners, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-2013-2020-nissan-pathfinder-tpe-waterproof-3-row-all-weather-4pcs-p-6009.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-2013-2020-nissan-pathfinder-tpe-waterproof-3-row-all-weather-4pcs-p-6009.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $399.99）；官网评分 4.68（133 条）
 - 适配（官网原文）：
   - 2013 Infiniti JX35
@@ -7985,7 +7998,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1135｜YITAMOTOR Floor Mats for 2012-2015 Honda Civic Sedan (Not for Coupe) & Civic Si EX EX-L HF Hybrid Hybrid-L LX Natural Gas SE, Black All-Weather Custom Fit Front 1st & 2nd Row Floor Liner Set
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-civic-black-floor-mats-1135-p-6012.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-civic-black-floor-mats-1135-p-6012.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $299.99）；官网评分 4.6（130 条）
 - 适配（官网原文）：
   - 2012-2015 Honda Civic(Not fit for 2 doors coupe model )
@@ -8003,7 +8016,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1136｜YITAMOTOR Floor Mats Fit for 2007-2013 Chevrolet Silverado/GMC Sierra 1500&2007-2014 Silverado/Sierra 2500 HD/3500 HD Crew Cab, TPE All Weather Floor Liners, 1st & 2nd Row Mats Set Accessories, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-gmc-black-floor-mats-1136-p-6007.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-gmc-black-floor-mats-1136-p-6007.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $399.99）；官网评分 4.66（71 条）
 - 适配（官网原文）：
   - 2007-2013 Chevy Silverado/ GMC Sierra 1500
@@ -8023,7 +8036,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1137｜YITAMOTOR Floor Mats Compatible with 2020-2025 Subaru Outback/Legacy, TPE All-Weather Guard Custom Fit Floor Liners Includes 1st & 2nd Row, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-2020-2025-subaru-outback-legacy-floor-mats-all-weather-guard-includes-1st-2nd-row-full-floor-liners-set-p-6312.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-2020-2025-subaru-outback-legacy-floor-mats-all-weather-guard-includes-1st-2nd-row-full-floor-liners-set-p-6312.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $199.99）；官网评分 4.72（133 条）
 - 适配（官网原文）：
   - 2020-2025 Subaru Outback/Legacy
@@ -8039,13 +8052,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/pipuhveefc/SKU6312_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Hello'' I'm looking at the floor mats for a 2020 Subaru Outback. Do both the mats fit over the door threshold (YitaMotor and Oedro)?（2024-04-24）
     答：No, maybe have a little surplus part can't cover the floor.
 
 #### OE-YTIPFM-1148｜YITAMOTOR 2018-2025 Ford Expedition/Expedition Max with 2nd Row Bench Seat Floor Mats, Front 1st & 2nd 3rd Seat
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-expedition-black-floor-mats-1148-p-6311.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-expedition-black-floor-mats-1148-p-6311.html（资料抓取 2026-12-21）
 - 价格：$149.99（标示原价 $399.99）；官网评分 4.74（62 条）
 - 适配（官网原文）：
   - 2018-2025 Ford Expedition/Expedition Max with 2nd Row Bench Seat
@@ -8069,7 +8082,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1151｜YITAMOTOR Floor Mats & Cargo Trunk Liner for Hyundai Palisade 2020-2025 8 Seat (Fits Bench Seats), TPE Custom Fits 3 Rows Car Mats Automotive Liners Sets
 
-- 链接：https://www.oedro.com/products/-p-7119.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7119.html（资料抓取 2026-12-21）
 - 价格：$129.99（标示原价 $699.99）；官网评分 4.47（15 条）
 - 适配（官网原文）：
   - 2020-2025 Hyundai Palisade (Fits Bench Seats)
@@ -8088,7 +8101,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1156｜YITAMOTOR Floor Mats Compatible with 2019-2026 Chevrolet Silverado 1500/GMC Sierra 1500 & 2020-2026 Chevy Silverado/GMC Sierra 2500HD/3500HD Crew Cab with Rear Underseat Storage Box, Front Bucket Seat
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-gmc-black-floor-mats-1156-p-6011.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-gmc-black-floor-mats-1156-p-6011.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $399.99）；官网评分 4.72（131 条）
 - 适配（官网原文）：
   - 2019-2026 Chevrolet Silverado 1500/GMC Sierra 1500
@@ -8109,7 +8122,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1157｜YITAMOTOR Tesla Model 3 Floor Mats Full Set Custom Fit 2020-2023 All-Weather Cargo Liners Rear Cargo Tray Trunk Floor Mat Interior Accessories, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-tesla-model-3-floor-mats-full-set-custom-fit-2020-2023-all-weather-cargo-liners-rear-cargo-tray-trunk-floor-mat-interior-accessories-black-p-8273.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-tesla-model-3-floor-mats-full-set-custom-fit-2020-2023-all-weather-cargo-liners-rear-cargo-tray-trunk-floor-mat-interior-accessories-black-p-8273.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $699.99）；官网评分 4.65（37 条）
 - 适配（官网原文）：
   - 2020-2023 Tesla Model 3
@@ -8126,7 +8139,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1158｜YITAMOTOR® Custom Floor Mats for Tesla Model Y 2020-2025, Full Set All-Weather Cargo Liners & Rear Trunk Tray, Interior Accessories in Black
 
-- 链接：https://www.oedro.com/products/-p-7103.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7103.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $299.99）；官网评分 4.76（55 条）
 - 适配（官网原文）：
   - 2020-2025 Tesla Model Y
@@ -8146,7 +8159,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1163｜YITAMOTOR Floor Mats & Cargo Mats Set Fit for Mazda CX-5 2017-2021, Custom Fit TPE All Weather Mazda CX-5 CX5 Floor Liners Set
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-and-cargo-mats-set-fit-for-mazda-cx-5-2017-2021-custom-fit-tpe-all-weather-mazda-cx-5-cx5-floor-liners-set-p-7928.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-and-cargo-mats-set-fit-for-mazda-cx-5-2017-2021-custom-fit-tpe-all-weather-mazda-cx-5-cx5-floor-liners-set-p-7928.html（资料抓取 2026-12-21）
 - 价格：$124.99（标示原价 $699.99）；官网评分 4.7（93 条）
 - 适配（官网原文）：
   - 2017-2021 Mazda CX-5
@@ -8164,7 +8177,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1165｜YITAMOTOR Cargo Trunk Liner Compatible with 2023-2025 Honda Pilot, Cargo Mat with Backrest Mat Behind 3rd Row Back Seat Protector, All Weather Custom Fit Black Cargo Mats
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-pilot-black-floor-mats-1165-p-6316.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-pilot-black-floor-mats-1165-p-6316.html（资料抓取 2026-12-21）
 - 价格：$49.99（标示原价 $199.99）；官网评分 4.4（15 条）
 - 适配（官网原文）：
   - 2023-2025 Honda Pilot ( Not for Elite & 7 Passenger Models)
@@ -8183,7 +8196,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1170｜YITAMOTOR Floor Mats for 2022-2026 Hyundai Tucson(NOT for Hybrid) All Weather Protection TPE Non-Slip Automotive Floor Liners Fits Floor Mats & Trunk Mat Full Set Hyundai Tucson Accessories, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-hyundai-tucson-black-floor-mats-1170-p-6317.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-hyundai-tucson-black-floor-mats-1170-p-6317.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $399.99）；官网评分 4.6（126 条）
 - 适配（官网原文）：
   - 2022-2026 Hyundai Tucson (NOT For Plug-In Hybrid & Hybrid model)
@@ -8199,13 +8212,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Cargo mat ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/emnblojufu/SKU6317_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：I just purchased a 2025 Hyundai, Tucson SUV. NOT HYBRID I unfortunately went through Amazon and ordered Oedro floor mats (front, back & cargo) I love the mats, however the back cargo mat does not fit properly. They will return them so I can order now through you directly. Do you have mats that will properly fit my 2025. I would only need the cargo mat if I purchase separately, however I would do all 3 if necessary Jeanie Kozelek, 262.210.7307 kozelekjean4@gmail.com（2024-09-19）
     答：Not yet
 
 #### OE-YTIPFM-1175｜YITAMOTOR Floor Mats & Cargo Liner for 2022-2026 Jeep Grand Cherokee (NOT for WK or Grand Cherokee L), Custom Fit TPE All Weather 1st & 2nd Rows and Trunk Full Set Mats Automotive Floor Liners, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-jeep-cherokee-floor-mats-liners-1175-p-6547.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-jeep-cherokee-floor-mats-liners-1175-p-6547.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $399.99）；官网评分 4.6（53 条）
 - 适配（官网原文）：
   - For 2022-2026 Jeep Grand Cherokee
@@ -8220,13 +8233,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；Rear floor liner ×1；Cargo mat ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/cylvxtklkn/SKU6547_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Does these floor mats fit the jeep grand Cherokee 4xe（2024-05-15）
     答：Yes, it fit to.
 
 #### OE-YTIPFM-1176｜YITAMOTOR Floor Mats & Cargo Liner Fit for Jeep Grand Cherokee L 2021-2026 6 Seat, TPE All Weather Custom Fit Floor Liner for 1-3 Rows and Trunk Full Set Mats Automotive, Black(Without Center Console)
 
-- 链接：https://www.oedro.com/products/yitamotor-jeep-grand-cherokee-floor-mats-1176-p-6683.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-jeep-grand-cherokee-floor-mats-1176-p-6683.html（资料抓取 2026-12-21）
 - 价格：$149.99（标示原价 $399.99）；官网评分 4.82（121 条）
 - 适配（官网原文）：
   - 2021-2026 Jeep Grand Cherokee L
@@ -8241,14 +8254,14 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；2nd rear floor liner ×1；3rd rear floor liner ×1；Cargo mat ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/owbpgisfxh/SKU6683_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：I have 2022 jeep summit reserve with 3 rows and second row has captain chairs and console Do you make floor mats for this jeep（2024-09-24）
     答：no this mat, thanks for waiting.
 
 #### OE-YTIPFM-1177｜YITAMOTOR Floor Mats Compatible with Kia Sportage 2023-2026 (Not Hybrid), TPE All Weather Anti-Slip Automotive Floor Liners Waterproof Interior Accessories, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-kia-sportage-2023-2026-not-hybrid-tpe-all-weather-anti-slip-automotive-floor-liners-waterproof-interior-accessories-black-p-7930.html（资料抓取 2026-12-14）
-- 价格：$119.99（标示原价 $699.99）；官网评分 4.83（88 条）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-kia-sportage-2023-2026-not-hybrid-tpe-all-weather-anti-slip-automotive-floor-liners-waterproof-interior-accessories-black-p-7930.html（资料抓取 2026-12-21）
+- 价格：$119.99（标示原价 $399.99）；官网评分 4.83（88 条）
 - 适配（官网原文）：
   - 2023-2026 Kia Sportage (Not Hybrid)
   - Only fit for carpet flooring.
@@ -8265,7 +8278,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1179｜YITAMOTOR Floor Mats Fit for 2020-2025 Hyundai Palisade Bucket Seats 7 Passenger, Rear Trunk Mat with Backrest Mat Floor Mat Replacement fit for Palisade Accessories TPE All Weather Floor Mats, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-hyundai-palisade-black-floor-mats-1179-p-6319.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-hyundai-palisade-black-floor-mats-1179-p-6319.html（资料抓取 2026-12-21）
 - 价格：$149.99（标示原价 $399.99）；官网评分 4.65（101 条）
 - 适配（官网原文）：
   - For 2020-2025 Hyundai Palisade with 2nd Row Bucket Seats, Rear Trunk Mat with Backrest Mat
@@ -8280,13 +8293,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver's & passenger's side) ×2；2nd rear floor liner ×1；3rd rear floor liner ×1；Cargo mat ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bvzjzzeebg/SKU6319_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Can the left and right third row seats be raised and lowered independently when the rear cargo mat is installed ?（2024-04-23）
     答：Generally, it doesn't affect the seat.
 
 #### OE-YTIPFM-1182｜YITAMOTOR Floor Mats Compatible with 2022-2026 Honda Civic Sedan Only(Not for Hatchback), Black TPE All Weather Car Floor Liners Accessories, 1st & 2nd Row & Trunk Mat Set
 
-- 链接：https://www.oedro.com/products/-p-7149.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7149.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $299.99）；官网评分 4.79（115 条）
 - 适配（官网原文）：
   - 2022-2026 Honda Civic Sedan Only(Not for Hatchback)
@@ -8304,7 +8317,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1183｜YITAMOTOR Floor Mats Fit for 2022-2026 Honda Civic Sedan Hatchback Si/Sport/Touring/EX/EX-L/LX/Type R/Hybrid, All Weather Car Liners 1st & 2nd Row Set Civic, Black
 
-- 链接：https://www.oedro.com/products/-p-7121.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7121.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $699.99）；官网评分 4.77（124 条）
 - 适配（官网原文）：
   - 2022-2026 Honda Civic (Not for Coupe Models)
@@ -8323,7 +8336,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1186｜YITAMOTOR Floor Mats for Honda Accord 2023-2026 & Honda Accord Hybrid All Weather TPE Floor Liner for Honda Accord Accessories, 1st, 2nd Row and Cargo Liners Full Set, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-accord-black-floor-mats-1186-p-6320.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-accord-black-floor-mats-1186-p-6320.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $399.99）；官网评分 4.69（58 条）
 - 适配（官网原文）：
   - 2023-2026 Honda Accord
@@ -8342,7 +8355,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1187｜YITAMOTOR Floor Mats Compatible with Honda Accord 2023-2026 (Include Hybrid), All-Weather Compatible with Accord Car TPE Floor Mats & Cargo Trunk Liners Accessories, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-accord-floor-mats-liner-1187-p-6550.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-accord-floor-mats-liner-1187-p-6550.html（资料抓取 2026-12-21）
 - 价格：$94.99（标示原价 $309.99）；官网评分 4.77（113 条）
 - 适配（官网原文）：
   - 2023-2026 Honda Accord
@@ -8359,9 +8372,27 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lsfkmeblch/SKU6550_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
 
+#### OE-YTIPFM-1188｜YITAMOTOR Floor Mats Compatible with Chevrolet Chevy Colorado Crew cab 2023 2024 2025 2026 & GMC Canyon 2023 2024 2025 2026, TPE All Weather Protection Slush 1st & 2nd Row Floor Liners, Black
+
+- 链接：https://www.oedro.com/products/-p-7151.html（资料抓取 2026-12-21）
+- 价格：$99.99（标示原价 $699.99）；官网评分 4.81（109 条）
+- 适配（官网原文）：
+  - 2023-2026 Chevrolet Chevy Colorado Crew Cab/GMC Canyon
+  - ONLY for carpet flooring.
+- 官网卖点（原文）：
+  - Custom Fit: These chevy colorado all weather floor mats are compatible with 2023 2024 2025 2026 Chevrolet Chevy Colorado Crew Cab/GMC Canyon; 3D laser scanning technology gives full protection to both the front and back.
+  - Built For Durability: YITAMOTOR floor mats for gmc canyon 2023 2024 2025 2026 are made from premium TPE material featuring high tensity for great comfort and wear-resistance while remaining flexible and user-friendly even in extreme cold or hot environments; Product contains no latex, cadmium, lead, or any harmful PVC.
+  - All Season Protection & Non-Slip: Uniquely chevy colorado 2023 2024 2025 2026 all season floor liner designed channels and raised edge can effectively trap liquid, debris, snow, mud, and sand to keep your car and shoes clean; Built-in retainer clips to firmly grip the mat and prevent slipping when wet.
+  - Easy To Clean: Simply shake the dirt out of the textured skid-resistant surface or spray down with a hose; No vacuuming or harsh chemicals needed for maintenance.
+  - Why Choose Yitamotor: Our 2026 2025 2024 2023 chevy colorado rubber car mats are processed with advanced technology, rendering tailored protection and all-weather guard to your vehicle.
+- 规格：Brand＝YITAMOTOR；Color＝Black；Material＝TPE；Package dimension＝30 x 20 x 7 inches；Warranty＝2 Years
+- 包装清单：1st Row Floor Mats (Driver Side & Passenger Side) ×2；2nd Row Floor Mat ×1
+- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/miywlyiepn/SKU7151_Installation_Guide_1.pdf>)
+- 商品页质保：2 Years
+
 #### OE-YTIPFM-1189｜YITAMOTOR Floor Mats Fit Toyota Sienna 2021-2026 (Only for 7 Seat Without Spare Tire), Custom Fit TPE All Weather Car Liners for Toyota Sienna 1st, 2nd and 3rd Row and Trunk, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-toyota-sienna-2021-2025-only-for-7-seat-without-spare-tire-custom-fit-tpe-all-weather-car-liners-for-toyota-sienna-1st-2nd-and-3rd-row-and-trunk-black-p-8065.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-toyota-sienna-2021-2025-only-for-7-seat-without-spare-tire-custom-fit-tpe-all-weather-car-liners-for-toyota-sienna-1st-2nd-and-3rd-row-and-trunk-black-p-8065.html（资料抓取 2026-12-21）
 - 价格：$129.99（标示原价 $699.99）；官网评分 4.8（97 条）
 - 适配（官网原文）：
   - 2021-2026 Toyota Sienna 7-Seat without Spare Tire
@@ -8379,7 +8410,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1190｜YITAMOTOR Floor Mats Compatible with 2021 2022 2023 Hyundai Santa Fe 5 Seat Includes Front and Rear Row,TPE All-Weather Floor Mat Set Liners, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-2021-2022-2023-hyundai-santa-fe-5-seat-includes-front-and-rear-rowtpe-all-weather-floor-mat-set-liners-black-p-9461.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-2021-2022-2023-hyundai-santa-fe-5-seat-includes-front-and-rear-rowtpe-all-weather-floor-mat-set-liners-black-p-9461.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $699.99）；官网评分 5（7 条）
 - 适配（官网原文）：
   - 2021 2022 2023 Hyundai Santa Fe 5 Seat
@@ -8398,7 +8429,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1191｜YITAMOTOR Floor Mats Compatible for 2021-2023 Hyundai Santa Fe Includes 2 Rows and Cargo Liner Set,TPE All-Weather Floor Mat Set Liners, Black
 
-- 链接：https://www.oedro.com/products/-p-7110.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7110.html（资料抓取 2026-12-21）
 - 价格：$129.99（标示原价 $299.99）；官网评分 4.8（122 条）
 - 适配（官网原文）：
   - 2021-2023 Hyundai Santa Fe 5 Seat
@@ -8417,7 +8448,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1192｜YITAMOTOR® All-Weather Floor Mats for 2021-2026 Nissan Rogue, TPE 1st & 2nd Row Car Floor Liners, Slush Protection, Black
 
-- 链接：https://www.oedro.com/products/-p-7114.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7114.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $699.99）；官网评分 4.68（122 条）
 - 适配（官网原文）：
   - 2021-2026 Nissan Rogue
@@ -8436,7 +8467,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1193｜YITAMOTOR Floor Mats Compatible with Mazda CX-5 2017-2025 CX5 Includes 2 Rows and Cargo Liner Set, TPE All-Weather Floor Mat Set Liners, Black
 
-- 链接：https://www.oedro.com/products/-p-7150.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7150.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $299.99）；官网评分 4.73（48 条）
 - 适配（官网原文）：
   - 2017-2025 Mazda CX-5
@@ -8454,7 +8485,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1194｜YITAMOTOR 9-Piece All-Weather TPE Floor Mats & Cargo Liners for Tesla Model Y 7-Seater, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fits-for-toyota-tundra-double-cab-2022-2026-custom-fit-tundra-car-mats-all-weather-tpe-front-and-rear-row-floor-liners-black-p-9562.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fits-for-toyota-tundra-double-cab-2022-2026-custom-fit-tundra-car-mats-all-weather-tpe-front-and-rear-row-floor-liners-black-p-9562.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $299.99）；官网评分 4.85（116 条）
 - 适配（官网原文）：
   - 2020-2025 Tesla Model Y 7 seater (Not for Juniper or 2026)
@@ -8472,7 +8503,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1197｜YITAMOTOR® Full Set Floor Mats for 2024 2025 Tesla Model 3 Highland, Includes 2 Rows & Cargo Liner, All-Weather TPE Front, Rear & Cargo Mats Accessories
 
-- 链接：https://www.oedro.com/products/-p-7105.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7105.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $699.99）；官网评分 4.47（15 条）
 - 适配（官网原文）：
   - 2024 2025 Tesla Model 3 Highland
@@ -8491,7 +8522,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1198｜YITAMOTOR Floor Mats & Cargo Liner Compatible with 2018-2026 Honda Odyssey Mini Passenger Van, TPE All Weather Floor Liner and Cargo Mat 1st 2nd and 3rd Rows Car Mats & Trunk Liner, Black
 
-- 链接：https://www.oedro.com/products/-p-7122.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7122.html（资料抓取 2026-12-21）
 - 价格：$144.99（标示原价 $299.99）；官网评分 4.75（114 条）
 - 适配（官网原文）：
   - 2018-2026 Honda Odyssey
@@ -8506,14 +8537,14 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：1st Row floor mats (Driver Side & Passenger Side) ×2；2nd Row Floor Mat ×1；3rd Row Floor Mat ×1；Rear Trunk Cargo Liner ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wnxgzuiawf/SKU7122_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Do the odyssey mats fit the 2027 model?（2026-12-05）
     答：Yes,it fit to.
 
 #### OE-YTIPFM-1199｜YITAMOTOR® Custom Fit All-Weather Floor Mats & Cargo Liner for 2023-2026 Honda CR-V, TPE Hybrid Floor Liners & Cargo Mat Full Set
 
-- 链接：https://www.oedro.com/products/-p-7124.html（资料抓取 2026-12-14）
-- 价格：$119.99（标示原价 $699.99）；官网评分 4.86（83 条）
+- 链接：https://www.oedro.com/products/-p-7124.html（资料抓取 2026-12-21）
+- 价格：$119.99（标示原价 $399.99）；官网评分 4.86（83 条）
 - 适配（官网原文）：
   - 2023-2026 Honda CR-V
   - Only for Hybrid Model
@@ -8532,7 +8563,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1200｜YITAMOTOR® All-Weather Floor Mats & Cargo Liners Set for 2021-2026 Chevrolet Suburban & GMC Yukon XL, 3-Row Seat TPE Floor Mat Liners, Black
 
-- 链接：https://www.oedro.com/products/-p-7125.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7125.html（资料抓取 2026-12-21）
 - 价格：$149.99（标示原价 $699.99）；官网评分 4.81（117 条）
 - 适配（官网原文）：
   - 2021-2026 Chevrolet Suburban / GMC Yukon XL
@@ -8551,7 +8582,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1201｜YITAMOTOR Custom Fit All-Weather Floor Mats & Cargo Liner Set for 2013-2024 Toyota 4Runner 5-Passenger Models, TPE, Black, (Excl Sliding Rear Tray)
 
-- 链接：https://www.oedro.com/products/-p-7126.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7126.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $699.99）；官网评分 4.8（10 条）
 - 适配（官网原文）：
   - 2013-2024 Toyota 4Runner 5 Passenger Model
@@ -8571,7 +8602,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1202｜YITAMOTOR Floor Mats & Cargo Liners Fit for 2018-2023 Chevy Traverse & 2024 Traverse Limited 7-Passenger Bucket Seats, Custom Fit All-Weather TPE Rubber Car Mats Liners Chevrolet Accessories, Black
 
-- 链接：https://www.oedro.com/products/-p-7127.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7127.html（资料抓取 2026-12-21）
 - 价格：$129.99（标示原价 $699.99）；官网评分 4.65（52 条）
 - 适配（官网原文）：
   - 2018-2023 Chevrolet Traverse 7 Seats
@@ -8592,7 +8623,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1203｜YITAMOTOR Floor Mats Compatible with 2026 2025-2023 Honda Pilot 7-Seater & 8-Seater, All-Weather Car Liners Custom Fit Pilot Accessories, 1st & 2nd & 3rd Row & Backrest Mats & Cargo Liner, Black
 
-- 链接：https://www.oedro.com/products/-p-7128.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7128.html（资料抓取 2026-12-21）
 - 价格：$139.99（标示原价 $699.99）；官网评分 4.75（114 条）
 - 适配（官网原文）：
   - 2023-2026 Honda Pilot
@@ -8611,7 +8642,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1204｜YITAMOTOR® Custom Fit TPE All-Weather Floor Mats for 2019-2026 Ram 2500/3500 Crew Cab, Front & Rear Row Liners, Black
 
-- 链接：https://www.oedro.com/products/-p-7152.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7152.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $699.99）；官网评分 4.7（114 条）
 - 适配（官网原文）：
   - 2019-2026 Ram 2500/3500 Crew Cab
@@ -8627,13 +8658,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver’s & passenger’s side) ×2；Rear mat ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/orpodrqygw/SKU7152_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Will these floor mats fit my 2019 Ram 2500 with vinyl flooring?（2026-07-28）
     答：Only for Carpet Flooring.
 
 #### OE-YTIPFM-1205｜YITAMOTOR Floor Mats Fit for Toyota Tundra CrewMax Cab 2022-2026, Custom Fit Tundra Car Mats, All-Weather TPE Front and Rear Row Floor Liners, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-toyota-tundra-crewmax-cab-2022-2025-custom-fit-tundra-car-mats-all-weather-tpe-front-and-rear-row-floor-liners-black-p-7931.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-toyota-tundra-crewmax-cab-2022-2025-custom-fit-tundra-car-mats-all-weather-tpe-front-and-rear-row-floor-liners-black-p-7931.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $699.99）；官网评分 4.74（46 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra CrewMax Cab
@@ -8651,7 +8682,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1206｜YITAMOTOR Floor Mats Fits for Toyota Tundra Double Cab 2022-2026, Custom Fit Tundra Car Mats, All-Weather TPE Front and Rear Row Floor Liners, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fits-for-toyota-tundra-double-cab-2022-2026-custom-fit-tundra-car-mats-all-weather-tpe-front-and-rear-row-floor-liners-black-p-9562.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fits-for-toyota-tundra-double-cab-2022-2026-custom-fit-tundra-car-mats-all-weather-tpe-front-and-rear-row-floor-liners-black-p-9562.html（资料抓取 2026-12-21）
 - 价格：$79.99（标示原价 $699.99）；官网评分 5（6 条）
 - 适配（官网原文）：
   - 2022-2026 Toyota Tundra Double Cab
@@ -8669,7 +8700,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1207｜YITAMOTOR Floor Mats Compatible with GMC Yukon Chevy Tahoe 2021-2026 7 Seats, All-Weather TPE Custom Fit Tahoe Accessories (Only for Bucket Seats) 3 Row Floor Liner & Cargo Mat, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-gmc-yukon-chevy-tahoe-2021-2025-7-seats-all-weather-tpe-custom-fit-tahoe-accessories-only-for-bucket-seats-3-row-floor-liner-and-cargo-mat-black-p-7929.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-gmc-yukon-chevy-tahoe-2021-2025-7-seats-all-weather-tpe-custom-fit-tahoe-accessories-only-for-bucket-seats-3-row-floor-liner-and-cargo-mat-black-p-7929.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $699.99）；官网评分 4.92（12 条）
 - 适配（官网原文）：
   - 2021-2026 Chevrolet Tahoe Bucket Seat
@@ -8689,7 +8720,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1208｜YITAMOTOR Floor Mats & Cargo Mat Compatible with 2024 2025 2026 Subaru Crosstrek & Impreza, All Weather Protection TPE Waterproof Non-Slip Car Floor Liners 1st & 2nd Row Set Accessories Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-and-cargo-mat-compatible-with-2024-2025-2026-subaru-crosstrek-and-impreza-all-weather-protection-tpe-waterproof-non-slip-car-floor-liners-1st-and-2nd-row-set-accessories-black-p-9463.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-and-cargo-mat-compatible-with-2024-2025-2026-subaru-crosstrek-and-impreza-all-weather-protection-tpe-waterproof-non-slip-car-floor-liners-1st-and-2nd-row-set-accessories-black-p-9463.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $699.99）；官网评分 4.67（6 条）
 - 适配（官网原文）：
   - 2024 2025 2026 Subaru Crosstrek
@@ -8709,7 +8740,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1211｜YITAMOTOR Floor Mats & Trunk Mat for Mazda CX-50 CX50 2023-2026 Not Hybrid | Not for CX-5 CX5, All-Weather Protection TPE Custom Fit Floor Liners Automotive Accessories, 1st & 2nd Row & Cargo Mat Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-mazda-cx-50-2023-2025-not-for-hybrid-all-weather-tpe-1st-2nd-row-and-trunk-mats-black-p-7941.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-mazda-cx-50-2023-2025-not-for-hybrid-all-weather-tpe-1st-2nd-row-and-trunk-mats-black-p-7941.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $299.99）；官网评分 4.79（39 条）
 - 适配（官网原文）：
   - 2023-2026 Mazda CX-50 (Not for Hybrid)
@@ -8727,7 +8758,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1212｜YITAMOTOR Floor Mats Fit for Toyota Grand Highlander 2024-2026 7 Seats with Subwoofer (Include Hybrid), Custom Fit 3 Row Cargo & Liner Set, All-Weather TPE Full Set Trunk Mats, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-upgraded-floor-mats-fit-for-toyota-grand-highlander-2024-2025-7-seats-with-subwoofer-include-hybrid-custom-fit-3-row-cargo-and-liner-set-all-weather-tpe-full-set-trunk-mats-black-p-7942.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-upgraded-floor-mats-fit-for-toyota-grand-highlander-2024-2025-7-seats-with-subwoofer-include-hybrid-custom-fit-3-row-cargo-and-liner-set-all-weather-tpe-full-set-trunk-mats-black-p-7942.html（资料抓取 2026-12-21）
 - 价格：$139.99（标示原价 $699.99）；官网评分 4.88（8 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Grand Highlander 7 Seats with Subwoofer
@@ -8745,7 +8776,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1213｜YITAMOTOR Floor Mats Fit for 2015-2025 2026 Ford Edge, All Weather TPE Car Mats Protection, Custom Fit Ford Edge SE/ST/Titanium/Sport/SEL Accessories, 1st & 2nd Row Floor Liner & Trunk Mats, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2015-2025-2026-ford-edge-all-weather-tpe-car-mats-protection-custom-fit-ford-edge-sesttitaniumsportsel-accessories-1st-and-2nd-row-floor-liner-and-trunk-mats-black-p-9561.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2015-2025-2026-ford-edge-all-weather-tpe-car-mats-protection-custom-fit-ford-edge-sesttitaniumsportsel-accessories-1st-and-2nd-row-floor-liner-and-trunk-mats-black-p-9561.html（资料抓取 2026-12-21）
 - 价格：$114.99（标示原价 $699.99）；官网评分 5（6 条）
 - 适配（官网原文）：
   - 2015-2026 Ford Edge
@@ -8762,29 +8793,9 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/sginulqkkm/SKU_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
 
-#### OE-YTIPFM-1214｜YITAMOTOR Upgraded Floor Mats Compatible with Jeep Grand Cherokee 2016-2021/ WK 2022 / Dodge Durango 2016-2021 All Weather Floor Liners, TPE Anti-Slip Waterproof Floor Mats, Car Interior Accessories
-
-- 链接：https://www.oedro.com/products/yitamotor-upgraded-floor-mats-compatible-with-jeep-grand-cherokee-2016-2021-wk-2022-dodge-durango-2016-2021-all-weather-floor-liners-tpe-anti-slip-waterproof-floor-mats-car-interior-accessories-p-8066.html（资料抓取 2026-12-14）
-- 价格：$99.99（标示原价 $699.99）；官网评分 4.87（15 条）
-- 适配（官网原文）：
-  - 2016-2021 Dodge Durango with 2nd row bench seating ONLY
-  - 2016-2021 Jeep Grand Cherokee (Not for 2022)
-  - 2022 Jeep Grand Cherokee WK (NOT FOR Grand Cherokee L)
-  - Not for Vinyl Flooring,Only fit for carpet flooring.
-- 官网卖点（原文）：
-  - Custom Fit: YITAMOTOR floor mats fit for Jeep Grand Cherokee 2016-2021/ WK 2022 / Dodge Durango 2016-2021 use State-of-the-art 3D laser scanning technology ensures the perfect custom fit for your vehicle. Cherokee floor liners are precisely tailored for your vehicle-specific floor carpets
-  - High Durability: Floor mats made from TPE material, offer comfort and wear resistance; Flexible in extreme temperatures; Does not contain latex, cadmium, lead, or harmful PVC
-  - All Season Protection & Non-Slip: The unique designed channels and raised edge can effectively trap liquids, snow, and sand to keep your car and shoes clean. Even in wet conditions, the hooks can effectively prevent the mats from slipping. The mats are available for children and the elderly.
-  - Easy To Clean: The textured skid-resistant surface is easily cleaned. Neither cumbersome vacuum cleaners nor harsh chemicals are needed; simply shake them out or spray them down with a hose.
-  - Product Includes: Packages include 2 front floor mats, 1x rear floor liners, We work tirelessly to provide more efficient and comfortable floor protection than ever before
-- 规格：Auto part position＝Inner；Automotive Fit Type＝Vehicle Specific Fit；Brand＝YITAMOTOR；Color＝Black；Item weight＝8 pounds；Material＝TPE；Package dimension＝31 x 22 x 5 inches；Position＝Inside；Special features＝Waterproof；Vehicle service type＝Car；Warranty＝2 Years
-- 包装清单：Front floor liners (driver’s & passenger’s side) ×2；Rear mat ×1；Installation manual ×1
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/tckagabfjk/SKU8066_Installation_Guide_1.pdf>)
-- 商品页质保：2 Years
-
 #### OE-YTIPFM-1215｜YITAMOTOR Floor Mats Compatible with 2017-2026 Chrysler Pacifica 7or 8 Passenger Model (Not Hybrid Models)/2020-2026 Chrysler Voyager Models, Included 3 Row and Cargo Mat
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-2017-2025-chrysler-pacifica-7or-8-passenger-model-not-hybrid-models2020-2025-chrysler-voyager-models-included-3-row-and-cargo-mat-p-7944.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-2017-2025-chrysler-pacifica-7or-8-passenger-model-not-hybrid-models2020-2025-chrysler-voyager-models-included-3-row-and-cargo-mat-p-7944.html（资料抓取 2026-12-21）
 - 价格：$159.99（标示原价 $699.99）；官网评分 4.92（37 条）
 - 适配（官网原文）：
   - fit for 2017-2020 Chrysler Pacifica (Not fit for 7-Passenger Bench Seating)
@@ -8806,7 +8817,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1216｜YITAMOTOR Floor Mats Set Fit for Toyota Corolla 2026-2020, All Weather TPE Corolla Floor Liners and Trunk Mat Custom Fit Front & 2nd 2 Row Seat & Cargo Liners, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-set-fit-for-toyota-corolla-2025-2020-all-weather-tpe-corolla-floor-liners-and-trunk-mat-custom-fit-front-and-2nd-2-row-seat-and-cargo-liners-black-p-8532.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-set-fit-for-toyota-corolla-2025-2020-all-weather-tpe-corolla-floor-liners-and-trunk-mat-custom-fit-front-and-2nd-2-row-seat-and-cargo-liners-black-p-8532.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $299.99）；官网评分 4.71（77 条）
 - 适配（官网原文）：
   - 2020-2026 Toyota Corolla
@@ -8825,7 +8836,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1217｜YITAMOTOR Floor Mats Fit for 2016-2021 Honda Civic Sedan, TPE All Weather Waterproof Anti-Slip Floor Liner for 2021 Honda Civic, 1st & 2nd Rows, Cargo Liner, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2016-2021-honda-civic-sedan-tpe-all-weather-waterproof-anti-slip-floor-liner-for-2021-honda-civic-1st-and-2nd-rows-cargo-liner-black-p-7945.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2016-2021-honda-civic-sedan-tpe-all-weather-waterproof-anti-slip-floor-liner-for-2021-honda-civic-1st-and-2nd-rows-cargo-liner-black-p-7945.html（资料抓取 2026-12-21）
 - 价格：$124.99（标示原价 $399.99）；官网评分 4.88（127 条）
 - 适配（官网原文）：
   - 2016-2021 Honda Civic Sedan 4-Door (Not fit Hatchback or 2 Door Model)
@@ -8842,8 +8853,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1219｜YITAMOTOR Floor Mats Fit for 2018-2024 BMW X3 (Only for car Without Spare tire), TPE All Weather Waterproof Anti-Slip Floor Liner for BMW X3 (Don't Fit X3 30e), Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2018-2024-bmw-x3-only-for-car-without-spare-tire-tpe-all-weather-waterproof-anti-slip-floor-liner-for-bmw-x3-dont-fit-x3-30e-black-p-7946.html（资料抓取 2026-12-14）
-- 价格：$116.99（标示原价 $699.99）；官网评分 4.83（12 条）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2018-2024-bmw-x3-only-for-car-without-spare-tire-tpe-all-weather-waterproof-anti-slip-floor-liner-for-bmw-x3-dont-fit-x3-30e-black-p-7946.html（资料抓取 2026-12-21）
+- 价格：$116.99（标示原价 $399.99）；官网评分 4.83（12 条）
 - 适配（官网原文）：
   - 2018-2024 BMW X3 without Spare Tire
 - 官网卖点（原文）：
@@ -8859,8 +8870,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1220｜YITAMOTOR Floor Mats & Cargo Mat Fit for Toyota Camry 2018-2024, TPE All Weather Custom Fit Waterproof Anti-Slip Floor Liners for Camry (Not Fit for Hybrid or AWD), 1st, 2nd Row and Trunk Mat, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-and-cargo-mat-fit-for-toyota-camry-2018-2024-tpe-all-weather-custom-fit-waterproof-anti-slip-floor-liners-for-camry-not-fit-for-hybrid-or-awd-1st-2nd-row-and-trunk-mat-black-p-7947.html（资料抓取 2026-12-14）
-- 价格：$109.99（标示原价 $699.99）；官网评分 4.86（94 条）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-and-cargo-mat-fit-for-toyota-camry-2018-2024-tpe-all-weather-custom-fit-waterproof-anti-slip-floor-liners-for-camry-not-fit-for-hybrid-or-awd-1st-2nd-row-and-trunk-mat-black-p-7947.html（资料抓取 2026-12-21）
+- 价格：$109.99（标示原价 $399.99）；官网评分 4.86（94 条）
 - 适配（官网原文）：
   - 2018-2024 Toyota Camry (Not Fit for Hybrid or AWD)
 - 官网卖点（原文）：
@@ -8876,7 +8887,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1221｜YITAMOTOR Floor Mats with Backrest Mat Fit for 24-26 Traverse(Not for 24 Limited) 7 Seats TPE All Weather Custom Fit Floor Liners Back Seat Full Set Accessories
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-with-backrest-mat-fit-for-24-25-traversenot-for-24-limited-7-seats-tpe-all-weather-custom-fit-floor-liners-back-seat-full-set-accessories-p-8272.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-with-backrest-mat-fit-for-24-25-traversenot-for-24-limited-7-seats-tpe-all-weather-custom-fit-floor-liners-back-seat-full-set-accessories-p-8272.html（资料抓取 2026-12-21）
 - 价格：$149.99（标示原价 $699.99）；官网评分 4.81（90 条）
 - 适配（官网原文）：
   - 2024-2026 Chevy Traverse 7 Seats(Not for 24 Limited)
@@ -8893,7 +8904,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1222｜YITAMOTOR Floor Mats Fit for 2018-2024 Ford Expedition 7-Seater（Not Fit for MAX/Limited Model,TPE All Weather Custom Fit for Expedition with Backrest, Back Seat Protector for Expedition Accessories
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2018-2025-ford-expedition-7-seaternot-fit-for-maxlimited-modeltpe-all-weather-custom-fit-for-expedition-with-backrest-back-seat-protector-for-expedition-accessories-p-7948.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2018-2025-ford-expedition-7-seaternot-fit-for-maxlimited-modeltpe-all-weather-custom-fit-for-expedition-with-backrest-back-seat-protector-for-expedition-accessories-p-7948.html（资料抓取 2026-12-21）
 - 价格：$149.99（标示原价 $399.99）；官网评分 4.8（10 条）
 - 适配（官网原文）：
   - 2018-2024 Ford Expedition 7-Seater(Not for Max/Limited Models)
@@ -8907,13 +8918,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver’s & passenger’s side) ×2；2nd Row floor mat ×1；3rd Row floor mat ×1；Cargo mat ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/orpodrqygw/SKU7152_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Will these fit a 25 expedition with captain chairs（2025-10-10）
     答：Yes,it fits to.
 
 #### OE-YTIPFM-1223｜YITAMOTOR Floor Mats Fit for 2018-2024 Chevrolet Equinox/GMC Terrain, TPE All Weather Chevy Equinox Floor Liners with Backrest Mats, Back Seat Protector Chevy Equinox Automotive Accessories
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2018-2024-chevrolet-equinoxgmc-terrain-tpe-all-weather-chevy-equinox-floor-liners-with-backrest-mats-back-seat-protector-chevy-equinox-automotive-accessories-p-7949.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2018-2024-chevrolet-equinoxgmc-terrain-tpe-all-weather-chevy-equinox-floor-liners-with-backrest-mats-back-seat-protector-chevy-equinox-automotive-accessories-p-7949.html（资料抓取 2026-12-21）
 - 价格：$129.99（标示原价 $699.99）；官网评分 4.77（13 条）
 - 适配（官网原文）：
   - 2018-2024 Chevrolet Equinox/GMC Terrain
@@ -8930,7 +8941,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1224｜YITAMOTOR Floor Mat Fit for Toyota Tacoma 2024-2026 Double Cab (Not fit Hybrid), TPE All Weather Waterproof Floor Liners for Tacoma Accessories, 1st and 2nd Row, (Auto Transw/Under-Seat Storage) Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mat-fit-for-toyota-tacoma-2024-2025-double-cab-not-fit-hybrid-tpe-all-weather-waterproof-floor-liners-for-tacoma-accessories-1st-and-2nd-row-auto-transwunder-seat-storage-black-p-7950.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mat-fit-for-toyota-tacoma-2024-2025-double-cab-not-fit-hybrid-tpe-all-weather-waterproof-floor-liners-for-tacoma-accessories-1st-and-2nd-row-auto-transwunder-seat-storage-black-p-7950.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $699.99）；官网评分 4.85（33 条）
 - 适配（官网原文）：
   - 2024-2026 Toyota Tacoma Double Cab Auto Trans w/Under-Seat Storage (Not fit Hybrid)
@@ -8945,7 +8956,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver’s & passenger’s side) ×2；Rear mat ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/orpodrqygw/SKU7152_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：States it’s for a double cab, only options in selecting trim is for crew cab.. these are 2 different vehicles.. so my ? Is which one is it to fit?（2025-10-02）
     答：The offical call it double cab, the fitment list show it as crew cab for tacoma, it is a same vehicle, never worried about it. thanks
   - 问：Do this floor mats fit a Sr5 Toyota Tacoma（2025-09-07）
@@ -8953,7 +8964,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1226｜YITAMOTOR Floor Mats & Cargo Liner Fit for 2025 2026 Toyota Camry (Include Hybrid), All Weather TPE Odorless Anti-Slip Full Set Automotive Camry Floor Liners & Trunk Mat Accessories, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-and-cargo-liner-fit-for-2025-toyota-camry-include-hybrid-all-weather-tpe-odorless-anti-slip-full-set-automotive-camry-floor-liners-and-trunk-mat-accessories-black-p-7963.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-and-cargo-liner-fit-for-2025-toyota-camry-include-hybrid-all-weather-tpe-odorless-anti-slip-full-set-automotive-camry-floor-liners-and-trunk-mat-accessories-black-p-7963.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $699.99）；官网评分 4.78（49 条）
 - 适配（官网原文）：
   - 2025 2026 Toyota Camry (Include Hybrid)
@@ -8971,7 +8982,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1227｜YITAMOTOR Floor Mats for Kia Telluride 7&8 Seats 2020-2025, Custom Fit All Weather TPE Rubber Mat, Kia Telluride Accessories Floor Liners Full Set, 1st & 2nd & 3rd Row & Backrest Mats & Cargo Liner
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-kia-telluride-7and8-seats-2020-2025-custom-fit-all-weather-tpe-rubber-mat-kia-telluride-accessories-floor-liners-full-set-1st-and-2nd-and-3rd-row-and-backrest-mats-and-cargo-liner-p-9464.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-kia-telluride-7and8-seats-2020-2025-custom-fit-all-weather-tpe-rubber-mat-kia-telluride-accessories-floor-liners-full-set-1st-and-2nd-and-3rd-row-and-backrest-mats-and-cargo-liner-p-9464.html（资料抓取 2026-12-21）
 - 价格：$149.99（标示原价 $699.99）；官网评分 4.82（39 条）
 - 适配（官网原文）：
   - 2020-2025 Kia Telluride 7 & 8 Seater
@@ -8989,7 +9000,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1228｜YITAMOTOR Floor Mats Fits for 2025 2026 Ram 1500 Quad Cab 1st Row Bench Seat, All Weather TPE Custom Fit Car Mats Ram 1500 Floor Liners 1st & 2nd Row, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fits-for-2025-ram-1500-quad-cab-1st-row-bench-seat-all-weather-tpe-custom-fit-car-mats-ram-1500-floor-liners-1st-and-2nd-row-black-p-7964.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fits-for-2025-ram-1500-quad-cab-1st-row-bench-seat-all-weather-tpe-custom-fit-car-mats-ram-1500-floor-liners-1st-and-2nd-row-black-p-7964.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $399.99）；官网评分 4.85（98 条）
 - 适配（官网原文）：
   - 2025 2026 Ram 1500 quad cab without rear underseat storage / bench seat
@@ -9006,7 +9017,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1229｜YITAMOTOR Floor Mats Fit for 2025 2026 RAM 1500 Crew Cab w/o Rear Under-Seat Storage Bucket Seat, All Weather TPE Custom Fit Waterproof Floor Liners for RAM 1500 Accessories 1st & 2nd Row, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2025-ram-1500-crew-cab-wo-rear-under-seat-storage-bucket-seat-all-weather-tpe-custom-fit-waterproof-floor-liners-for-ram-1500-accessories-1st-and-2nd-row-black-p-8533.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-fit-for-2025-ram-1500-crew-cab-wo-rear-under-seat-storage-bucket-seat-all-weather-tpe-custom-fit-waterproof-floor-liners-for-ram-1500-accessories-1st-and-2nd-row-black-p-8533.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $399.99）；官网评分 4.84（132 条）
 - 适配（官网原文）：
   - 2025 2026 Ram 1500 Crew Cab Bucket Seat without Rear Underseat Storage
@@ -9024,7 +9035,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1234｜YITAMOTOR Floor Mats Set Fits for 2025 2026 Chevy Equinox (Not fit Hybrid Models) 2025 2026, All Weather TPE Rubber Car Automotive Floor Mats Trunk Liner for Chevy Equinox Accessories
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-set-fits-for-2025-2026-chevy-equinox-not-fit-hybrid-models-2025-2026-all-weather-tpe-rubber-car-automotive-floor-mats-trunk-liner-for-chevy-equinox-accessories-p-8071.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-set-fits-for-2025-2026-chevy-equinox-not-fit-hybrid-models-2025-2026-all-weather-tpe-rubber-car-automotive-floor-mats-trunk-liner-for-chevy-equinox-accessories-p-8071.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $699.99）；官网评分 4.77（39 条）
 - 适配（官网原文）：
   - 2025-2026 Chevy Equinox (Not fit Hybrid Models)
@@ -9038,13 +9049,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Front floor liners (driver’s & passenger’s side) ×2；Rear mat ×1；Cargo liner ×1；Installation manual ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/pykolpjiss/SKU8071_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Is the under side of the floor mat smooth or are there nubs to grab the carpet to help prevent slipping?（2026-02-18）
     答：The bottom of the foot pad has anti slip protrusions/patterns, which can grip the carpet fibers and reduce the sliding of the foot pad.
 
 #### OE-YTIPFM-1235｜YITAMOTOR Floor Mats Set Fit for 2024 2025 2026 Chevrolet Trax ACTIV/LS/LT/RS, TPE All Weather Custom Fit Floor Liners & Cargo Mat for Trax Accessories, Automotive 1st & 2nd Row Car Mats Set, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-set-fit-for-2024-2025-2026-chevrolet-trax-activlsltrs-tpe-all-weather-custom-fit-floor-liners-and-cargo-mat-for-trax-accessories-automotive-1st-and-2nd-row-car-mats-set-black-p-8976.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-set-fit-for-2024-2025-2026-chevrolet-trax-activlsltrs-tpe-all-weather-custom-fit-floor-liners-and-cargo-mat-for-trax-accessories-automotive-1st-and-2nd-row-car-mats-set-black-p-8976.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $399.99）；官网评分 4.66（62 条）
 - 适配（官网原文）：
   - 2024 2025 2026 Chevrolet/Chevy Trax ACTIV/LS/LT/RS
@@ -9063,7 +9074,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1236｜YITAMOTOR Floor Mats for 2025 2026 Ram 1500 Crew Cab with 1st Bucket Seat Rear Under-Seat Storage Box, TPE All Weather Custom Fit Floor Liner for Ram 1500 Accessories Car Mats, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-2025-2026-ram-1500-crew-cab-with-1st-bucket-seat-rear-under-seat-storage-box-tpe-all-weather-custom-fit-floor-liner-for-ram-1500-accessories-car-mats-black-p-9124.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-for-2025-2026-ram-1500-crew-cab-with-1st-bucket-seat-rear-under-seat-storage-box-tpe-all-weather-custom-fit-floor-liner-for-ram-1500-accessories-car-mats-black-p-9124.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $699.99）；官网评分 4.72（68 条）
 - 适配（官网原文）：
   - 2025 2026 Ram 1500
@@ -9084,7 +9095,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-1237｜YITAMOTOR Floor Mats Compatible with 2026 2025 2024 2023 2022 2021 2020 Mazda CX-30 Includes 2 Rows and Cargo Liner Set, All-Weather Floor Mat Set Liners, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-2026-2025-2024-2023-2022-2021-2020-mazda-cx-30-includes-2-rows-and-cargo-liner-set-all-weather-floor-mat-set-liners-black-p-8975.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-compatible-with-2026-2025-2024-2023-2022-2021-2020-mazda-cx-30-includes-2-rows-and-cargo-liner-set-all-weather-floor-mat-set-liners-black-p-8975.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $699.99）；官网评分 4.69（74 条）
 - 适配（官网原文）：
   - 2020-2026 Mazda CX-30.
@@ -9102,7 +9113,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-4084｜YITAMOTOR Floor Mats for 2020-2025 Hyundai Palisade with Bucket Seats, All Weather Custom Fit for Hyundai Palisade 3 Row Floor Mats & Cargo Liner Behind The 3rd Row, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-hyundai-palisade-black-floor-mats-4084-p-6324.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-hyundai-palisade-black-floor-mats-4084-p-6324.html（资料抓取 2026-12-21）
 - 价格：$140.99（标示原价 $399.99）；官网评分 4.67（119 条）
 - 适配（官网原文）：
   - for 2020-2025 Hyundai Palisade
@@ -9120,7 +9131,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-4117｜YITAMOTOR Truck Bed Mat Fit for 2017-2025 2026 Ford F250/F350/F450 (6.75ft,81.9" Bed), TPE All Weather Ford F250 6.75FT Heavy Duty Pickup Bed Liner Accessories, Black
 
-- 链接：https://www.oedro.com/products/yitamotor-truck-bed-mat-fit-for-2017-2024-2025-ford-f250f350f450-675ft819-inch-bed-tpe-all-weather-2025-ford-f250-675ft-heavy-duty-pickup-bed-liner-accessories-black-p-8547.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-truck-bed-mat-fit-for-2017-2024-2025-ford-f250f350f450-675ft819-inch-bed-tpe-all-weather-2025-ford-f250-675ft-heavy-duty-pickup-bed-liner-accessories-black-p-8547.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $699.99）；官网评分 4.6（15 条）
 - 适配（官网原文）：
   - 2017-2026 Ford F250/F350/F450（For Crew Cab w/ Front Row Bucket Seats and Factory Box Under Rear Seat）
@@ -9138,7 +9149,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTIPFM-4121｜YITAMOTOR Floor Mats Trunk Mat with Backrest Mat Fit for BMW X3 2025 2026 , Custom Fit TPE All Weather Trunk Mat with Backrest for BMW X3 Accessories, Anti-Slip Back Seat Protector for X3, Full Mat Set
 
-- 链接：https://www.oedro.com/products/yitamotor-floor-mats-trunk-mat-with-backrest-mat-fit-for-bmw-x3-2025-custom-fit-tpe-all-weather-trunk-mat-with-backrest-for-bmw-x3-accessories-anti-slip-back-seat-protector-for-x3-full-mat-set-p-7983.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-floor-mats-trunk-mat-with-backrest-mat-fit-for-bmw-x3-2025-custom-fit-tpe-all-weather-trunk-mat-with-backrest-for-bmw-x3-accessories-anti-slip-back-seat-protector-for-x3-full-mat-set-p-7983.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $699.99）；官网评分 4.8（10 条）
 - 适配（官网原文）：
   - 2025 2026 BMW X3
@@ -9153,11 +9164,11 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/orpodrqygw/SKU7152_Installation_Guide_1.pdf>)
 - 商品页质保：2 Years
 
-## 前大灯总成（83）
+## 前大灯总成（80）
 
 #### OE-AULIAL-0001｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2007-2013 Chevrolet Silverado, Chrome Housing with Amber Reflectors, Clear PC Lens, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included, Waterproof
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.7（56 条）
 - 适配（官网原文）：
   - 2007-2013 Silverado 1500
@@ -9175,7 +9186,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0002｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2007-2013 Chevrolet Silverado, Black Housing with Amber Reflectors, Clear PC Lens, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included, Waterproof
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.7（56 条）
 - 适配（官网原文）：
   - 2007-2013 Silverado 1500
@@ -9193,7 +9204,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0003｜YITAMOTOR LED DRL Sequential Replacement Headlights Compatible with 2007-2013 Chevrolet Silverado, Chrome Housing with Amber Reflectors, Sequential Turn Signals, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included, Waterproof
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.73（56 条）
 - 适配（官网原文）：
   - 2007-2013 Silverado 1500
@@ -9211,7 +9222,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0004｜YITAMOTOR LED DRL Sequential Replacement Headlights Compatible with 2007-2013 Chevrolet Silverado, Black Housing with Amber Reflectors, Sequential Turn Signals, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included, Waterproof
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.73（56 条）
 - 适配（官网原文）：
   - 2007-2013 Silverado 1500
@@ -9229,7 +9240,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0005｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2002-2005 Dodge Ram 1500 & 2003-2005 Dodge Ram 2500/3500, Chrome Housing, H7 Dual-Beam Projector, LED Daytime Running Lights, H7 & 3157NA Bulbs and Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.73（56 条）
 - 适配（官网原文）：
   - 2002-2005 Dodge Ram 1500
@@ -9247,7 +9258,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0006｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2002-2005 Dodge Ram 1500 & 2003-2005 Dodge Ram 2500/3500, Black Housing, H7 Dual-Beam Projector, LED Daytime Running Lights, H7 & 3157NA Bulbs and Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.73（56 条）
 - 适配（官网原文）：
   - 2002-2005 Dodge Ram 1500
@@ -9265,7 +9276,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0007｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2002-2005 Dodge Ram 1500 & 2003-2005 Dodge Ram 2500/3500, H7 Dual-Beam Projector, LED Sequential Turn Signals, H7 & 3157NA Bulbs and Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.73（56 条）
 - 适配（官网原文）：
   - 2002-2005 Dodge Ram 1500
@@ -9283,7 +9294,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0008｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2002-2005 Dodge Ram 1500 & 2003-2005 Dodge Ram 2500/3500, Black Housing, H7 Dual-Beam Projector, LED Sequential Turn Signals, H7 & 3157NA Bulbs and Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.73（56 条）
 - 适配（官网原文）：
   - 2002-2005 Dodge Ram 1500
@@ -9301,7 +9312,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0009｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2006-2008 Dodge Ram 1500 & 2006-2009 Dodge Ram 2500/3500, Chrome Housing with Clear Lens, LED Daytime Running Lights, 3157NA Bulbs and Harness Included, HB5/9007 Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.71（56 条）
 - 适配（官网原文）：
   - 2006-2008 Dodge Ram 1500
@@ -9319,7 +9330,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0010｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2006-2008 Dodge Ram 1500 & 2006-2009 Dodge Ram 2500/3500, Black Housing with Clear Lens, LED Daytime Running Lights, 3157NA Bulbs and Harness Included, HB5/9007 Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.68（56 条）
 - 适配（官网原文）：
   - 2006-2008 Dodge Ram 1500
@@ -9337,7 +9348,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0011｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2009-2018 Dodge Ram 1500 & 2010-2018 Ram 2500/3500, Chrome Housing, LED Daytime Running Lights, 3157NA Bulbs and Harness Included, H11/HB3 Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.68（56 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500
@@ -9356,7 +9367,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0013｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2006-2008 Dodge Ram 1500 & 2006-2009 Ram 2500/3500, Chrome Housing, H7 Dual-Beam Projector, LED Daytime Running Lights, H7 & 3157NA Bulbs and Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.68（56 条）
 - 适配（官网原文）：
   - 2006-2008 Dodge Ram 1500
@@ -9374,7 +9385,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0014｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2006-2008 Dodge Ram 1500 & 2006-2009 Ram 2500/3500, Black Housing, H7 Dual-Beam Projector, LED Daytime Running Lights, H7 & 3157NA Bulbs and Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.72（57 条）
 - 适配（官网原文）：
   - 2006-2008 Dodge Ram 1500
@@ -9392,7 +9403,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0015｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2006-2008 Dodge Ram 1500 & 2006-2009 Ram 2500/3500, Chrome Housing, H7 Dual-Beam Projector, LED Sequential Turn Signals, H7 & 3157NA Bulbs and Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.72（57 条）
 - 适配（官网原文）：
   - 2006-2008 Dodge Ram 1500
@@ -9410,7 +9421,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0016｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2006-2008 Dodge Ram 1500 & 2006-2009 Ram 2500/3500, Chrome Housing with Amber Reflector & Sequential Turn Signals, 3157NA Bulbs and Harness Included, HB5/9007 Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.7（57 条）
 - 适配（官网原文）：
   - 2006-2008 Dodge Ram 1500
@@ -9428,7 +9439,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0017｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2006-2008 Dodge Ram 1500 & 2006-2009 Ram 2500/3500, Black Housing with Amber Reflector & Sequential Turn Signals, 3157NA Bulbs and Harness Included, HB5/9007 Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.7（57 条）
 - 适配（官网原文）：
   - 2006-2008 Dodge Ram 1500
@@ -9446,7 +9457,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0018｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2004-2008 Ford F-150 & 2006-2008 Lincoln Mark LT, Chrome Housing, H7 Dual-Beam Projector, LED Sequential Turn Signals, H7 & 3157NA Bulbs and Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.7（57 条）
 - 适配（官网原文）：
   - 2004-2008 Ford F150
@@ -9464,7 +9475,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0019｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2004-2008 Ford F-150 & 2006-2008 Lincoln Mark LT, Black Housing, H7 Dual-Beam Projector, LED Sequential Turn Signals, H7 & 3157NA Bulbs and Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.68（57 条）
 - 适配（官网原文）：
   - 2004-2008 Ford F150
@@ -9482,7 +9493,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0020｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2004-2008 Ford F-150 & 2006-2008 Lincoln Mark LT, Chrome Housing, Daytime Running Lights, 3157NA Bulbs and Harness Included, H13 Bulbs Not Included, Waterproof
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.68（57 条）
 - 适配（官网原文）：
   - 2004-2008 Ford F150
@@ -9500,7 +9511,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0021｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2004-2008 Ford F-150 & 2006-2008 Lincoln Mark LT, Black Housing, Daytime Running Lights, 3157NA Bulbs and Harness Included, H13 Bulbs Not Included, Waterproof
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.89（57 条）
 - 适配（官网原文）：
   - 2004-2008 Ford F150
@@ -9518,7 +9529,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0022｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2004-2008 Ford F-150 & 2006-2008 Lincoln Mark LT, Chrome Housing with Amber Reflector & Sequential Turn Signals, 3157NA Bulbs and Harness Included, H13 Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.89（57 条）
 - 适配（官网原文）：
   - 2004-2008 Ford F150
@@ -9536,7 +9547,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0023｜YITAMOTOR Projector Replacement Headlights Compatible with 2009-2014 Ford F-150, Amber Reflector, LED Daytime Running Lights, H7 Dual-Beam Projector, For Factory Halogen Models Only, H7 & 3157NA Bulbs and Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.91（57 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F150(ONLY Fit for stock Halogen Headlight Models)
@@ -9553,7 +9564,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0024｜YITAMOTOR DRL Projector Replacement Headlights Compatible with 2009-2014 Ford F-150, For Factory Halogen Models Only, H7 Dual-Beam Projector, LED Sequential Turn Signals, H7 & 3157NA Bulbs and Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F150(ONLY Fit for stock Halogen Headlight Models)
@@ -9570,7 +9581,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0025｜YITAMOTOR DRL Projector Replacement Headlights Compatible with 2009-2014 Ford F-150, For Factory Halogen Models Only, LED Sequential Turn Signals, H7 Dual-Beam Projector, H7 & 3157NA Bulbs and Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F150(ONLY Fit for stock Halogen Headlight Models)
@@ -9587,7 +9598,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0026｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2007-2013 GMC Sierra, Chrome Housing with Amber Reflector, Clear PC Lens, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2007-2013 GMC Sierra 1500
@@ -9606,7 +9617,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0027｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2007-2013 GMC Sierra, Black Housing with Amber Reflector, Clear PC Lens, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2007-2013 GMC Sierra 1500
@@ -9625,7 +9636,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0028｜YITAMOTOR LED DRL Sequential Replacement Headlights Compatible with 2007-2013 GMC Sierra, Chrome Housing with Amber Reflector & Sequential Turn Signals, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2007-2013 GMC Sierra 1500
@@ -9644,7 +9655,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0029｜YITAMOTOR LED DRL Sequential Replacement Headlights Compatible with 2007-2013 GMC Sierra, Black Housing with Amber Reflector & Sequential Turn Signals, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2007-2013 GMC Sierra 1500
@@ -9663,7 +9674,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0032｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2005-2011 Toyota Tacoma, Chrome Housing with Amber Reflector, PC Lens, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2005-2011 Toyota Tacoma
@@ -9680,7 +9691,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0033｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2005-2011 Toyota Tacoma, Black Housing with Amber Reflector, Clear PC Lens, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2005-2011 Toyota Tacoma
@@ -9697,7 +9708,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0034｜YITAMOTOR LED DRL Sequential Replacement Headlights Compatible with 2005-2011 Toyota Tacoma, Chrome Housing with Amber Reflector & Sequential Turn Signals, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $399.99）；官网评分 4.88（57 条）
 - 适配（官网原文）：
   - 2005-2011 Toyota Tacoma
@@ -9714,7 +9725,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0036｜YITAMOTOR Projector Headlights with LED DRL for 2005-2011 Toyota Tacoma - Dual-Beam Lens, Chrome Housing, Amber Reflector, Clear PC Lens, Waterproof, Bulbs & Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2005-2011 Toyota Tacoma
@@ -9731,7 +9742,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0037｜YITAMOTOR Projector Headlights with LED DRL for 2005-2011 Toyota Tacoma - Dual-Beam Lens, Black Housing, Amber Reflector, Clear PC Lens, Waterproof, Bulbs & Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2005-2011 Toyota Tacoma
@@ -9748,7 +9759,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0038｜YITAMOTOR LED DRL Headlights with Sequential Turn Signal for 2005-2006 Toyota Tundra Double/Crew Cab & 2005-2007 Sequoia - Chrome Housing, Waterproof, No Bulbs
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2005-2006 Toyota Tundra SR5/Limited (Double Cab with 2 Full-Size and 2 3/4-Size Doors)
@@ -9766,7 +9777,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0039｜YITAMOTOR LED DRL Headlights with Sequential Turn Signal for 2005-2006 Toyota Tundra Double/Crew Cab & 2005-2007 Sequoia - Black Housing, Waterproof, No Bulbs
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2005 2006 Toyota Tundra SR5/Limited (Double Cab with 2 Full-Size and 2 3/4-Size Doors)
@@ -9784,7 +9795,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0040｜YITAMOTOR LED DRL Sequential Replacement Headlights Compatible with 2012-2015 Toyota Tacoma, Chrome Housing with Amber Reflector & Sequential Turn Signals, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2012-2015 Toyota Tacoma
@@ -9801,7 +9812,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0041｜YITAMOTOR LED DRL Sequential Replacement Headlights Compatible with 2012-2015 Toyota Tacoma, Black Housing with Amber Reflector & Sequential Turn Signals, Driver & Passenger Side Pair, High & Low Beam Bulbs Not Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2012-2015 Toyota Tacoma
@@ -9818,7 +9829,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0042｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2012-2015 Toyota Tacoma, Chrome Housing with Amber Reflector, Dual-Beam Lens, Bulbs & Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2012-2015 Toyota Tacoma
@@ -9835,7 +9846,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0043｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2012-2015 Toyota Tacoma, Black Housing with Amber Reflector, Dual-Beam Lens, Bulbs & Harness Included
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2012-2015 Toyota Tacoma
@@ -9852,7 +9863,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0044｜YITAMOTOR LED DRL Sequential Replacement Headlights Compatible with 2007-2013 Toyota Tundra & 2008-2017 Toyota Sequoia, Chrome Housing with Sequential Turn Signals, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2007-2013 Toyota Tundra
@@ -9870,7 +9881,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0045｜YITAMOTOR LED DRL Sequential Replacement Headlights Compatible with 2007-2013 Toyota Tundra & 2008-2017 Toyota Sequoia, Black Housing with Sequential Turn Signals, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2007-2013 Toyota Tundra
@@ -9888,7 +9899,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0046｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2007-2013 Toyota Tundra & 2008-2017 Toyota Sequoia, Chrome Housing, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2007-2013 Toyota Tundra
@@ -9906,7 +9917,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AULIAL-0047｜YITAMOTOR Projector LED DRL Replacement Headlights Compatible with 2007-2013 Toyota Tundra & 2008-2017 Toyota Sequoia, Black Housing with Amber Reflector, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.86（57 条）
 - 适配（官网原文）：
   - 2007-2013 Toyota Tundra
@@ -9924,7 +9935,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CTLAHL-1122-YITA｜YITAMOTOR LED Tube Headlights Assembly For 2002-2005 Dodge Ram 1500/2003-2005 Dodge Ram 2500 3500 DRL Headlight Headlamp Replacement Pair Smoke Lens
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-led-head-lamp-1122-p-6084.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-led-head-lamp-1122-p-6084.html（资料抓取 2026-12-21）
 - 价格：$247.99（标示原价 $399.99）；官网评分 4.77（30 条）
 - 适配（官网原文）：
   - 2002-2005 Dodge Ram 1500
@@ -9943,7 +9954,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA-107+HA-203_xS1f｜YITAMOTOR Headlights & Smoke Tail Lights Compatible with 2003-2006 Chevy Silverado 1500 2500 2500HD, Replacement Lamp Assemblies, 4-Piece Set
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-sets-2043-p-6023.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-sets-2043-p-6023.html（资料抓取 2026-12-21）
 - 价格：$229.99（标示原价 $399.99）；官网评分 4.5（32 条）
 - 适配（官网原文）：
   - 2003-2006 Chevy Silverado 1500
@@ -9971,7 +9982,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA-107+HA02001W01-yita｜YITAMOTOR Headlight Assembly+Taillights Combo For 2003-2006 Chevy Silverado 1500 2500HD / 04-06 3500 Silverado / 2007 Silverado Classic Black Housing Headlight Clear Lens Taillight
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-black-2043-p-6025.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-black-2043-p-6025.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $309.99）；官网评分 4.5（30 条）
 - 适配（官网原文）：
   - 2003-2006 Chevy Silverado 1500 / 1500HD
@@ -9997,7 +10008,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA-107_XS1FA｜YITAMOTOR Replacement Headlights Compatible with 2003-2006 Chevy Silverado & Avalanche, Headlamp Assembly, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-led-head-lamp-2043-p-6058.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-led-head-lamp-2043-p-6058.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $199.99）；官网评分 4.67（30 条）
 - 适配（官网原文）：
   - 2003-2006 Chevy Silverado 1500/2500/3500/1500 HD/2500 HD Pickup
@@ -10015,32 +10026,9 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dtcglfmymm/SKU6058_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
 
-#### OE-HA-134-XS1A-FBA｜YITAMOTOR Chrome Housing Headlight Assembly Pair for 1999-2004 Ford F-250 F-350 F-450 F-550 Super Duty & Excursion
-
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-led-head-lamp-2060-p-6049.html（资料抓取 2026-12-14）
-- 价格：$120.99（标示原价 $399.99）；官网评分 4.41（32 条）
-- 适配（官网原文）：
-  - 2000-2004 Ford Excursion
-  - 1999-2004 Ford F-250 Super Duty
-  - 1999-2004 Ford F-350 Super Duty
-  - 1999-2004 Ford F-450 Super Duty
-  - 1999-2004 Ford F-550 Super Duty
-  - Not Compatible on Light-Duty Models or Models with Sealed Beam Headlights
-  - Professional installation would be highly recommended
-- 官网卖点（原文）：
-  - Vehicle compatibility: headlights assembly compatible with 1999 2000 2001 2002 2003 2004 Ford F-250 F-350 F-450 F-550 Super Duty, 2000-2004 Ford Excursion (Not For Use With Sealed Beam Headlights); high / low beam: 9007(HB5); turn signal light:3157A; parking light:LED T10; bulbs are not included
-  - Waterproof: fully sealed with solid silicon & designed with one-way vents to prevent moisture from being trapped inside the housing, no corrosion or moisture worries in sorts of weather conditions
-  - Brighter lighting: the metallic parabolic reflectors provide more light output to create a broader and smoother beam
-  - Safety reflector: the sided micro-prism reflector makes the oncoming cars or passerby quickly notice you at night, ensuring your driving safety and others'
-  - Impact resistance: the polycarbonate lens & tough housing are highly resistant to shock, vibration for any tough road; professional installation would be highly recommended
-- 规格：Brand＝YITAMOTOR；Bulb type＝Halogen；High/low beam bulb type＝9007 Bulbs(Bulbs Not Included)；Housing color＝Chrome；Lens Color＝Clear；Material＝Oem grade plastic housing; Polycarbonate lens；Oem part number＝2c3z13008ab, 2c3z13008aa, 2c3z13201aa, 2c3z13200aa；Parking Light Bulb Type＝3157A Bulbs(Bulbs Not Included)；Reflector＝Amber；Turn Signal Bulb Type＝3157A Bulbs(Bulbs Not Included)；Warranty＝1 Year
-- 包装清单：Pair of Headlights (Driver and Passenger Side) ×1
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wmhxrqmnuk/SKU6049_Installation_Guide_1.pdf>)
-- 商品页质保：1 Year
-
 #### OE-HA-168_XS1F｜YITAMOTOR Headlight Assembly Pair for 2004-2008 Ford F-150 , Chrome Housing Clear Lens Amber Reflector
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-pickup-head-lamp-2075-p-5886.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-pickup-head-lamp-2075-p-5886.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $299.99）；官网评分 4.56（34 条）
 - 适配（官网原文）：
   - 2004-2008 Ford F150 Pickup
@@ -10060,7 +10048,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA01-Q010｜YITAMOTOR Replacement Headlights Compatible with 2000-2004 Ford Excursion & 1999-2004 Ford F-250 F-350 F-450 F-550 Super Duty, Black Housing, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-excursion-led-head-lamp-2040-p-6170.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-excursion-led-head-lamp-2040-p-6170.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $299.99）；官网评分 4.39（33 条）
 - 适配（官网原文）：
   - 1999-2004 Ford F-250 / F-350 / F-450 / F-550 Super Duty
@@ -10079,7 +10067,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA01001W01+HA-203-xS1y｜YITAMOTOR Headlight Assembly & Taillights Combo Set For 99-02 Chevy Silverado 1500 2500/01-02 Chevy Silverado 1500HD 2500HD 3500 Not suitable for Barn Door, Stepside models
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-assembly-taillights-1000-p-5888.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-assembly-taillights-1000-p-5888.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.48（29 条）
 - 适配（官网原文）：
   - 1999-2002 Chevy Silverado 1500
@@ -10108,7 +10096,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA01001W01+HA02001W01-X1M｜YITAMOTOR Headlights & Tail Lights Set Compatible with 1999-2002 Chevy Silverado, Replacement Headlamp & Bumper Lamp Assemblies
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado1500-tali-lights-headlamps-1000-p-5891.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado1500-tali-lights-headlamps-1000-p-5891.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $409.99）；官网评分 4.48（23 条）
 - 适配（官网原文）：
   - 1999-2002 Chevrolet Silverado 1500 / 2500
@@ -10132,7 +10120,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA01001W01_XS1F｜YITAMOTOR Headlights For 1999-2002 Silverado 2000-2006 Tahoe Suburban Headlamps Bumper Lamps Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-tahoe-taillamp-headlamps-1000-p-5890.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-tahoe-taillamp-headlamps-1000-p-5890.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $299.99）；官网评分 4.67（33 条）
 - 适配（官网原文）：
   - 1999-2002 Chevy Silverado 1500 / 2500
@@ -10156,7 +10144,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA01001W01_xS1s｜YITAMOTOR Replacement Headlights Compatible with 1999-2002 Chevy Silverado 1500 2500, 2001-2002 Silverado 1500HD 2500HD 3500, 2000-2006 Tahoe Suburban, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-tahoe-suburban-headlamps-1000-p-5892.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-tahoe-suburban-headlamps-1000-p-5892.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $299.99）；官网评分 4.55（31 条）
 - 适配（官网原文）：
   - 1999-2002 Chevy Silverado 1500 / 2500
@@ -10177,7 +10165,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA01006W01_XS1F｜YITAMOTOR 1997-2003 Ford F-150 / 97-02 Ford Expedition Headlight Assembly Pickup Headlamp Chrome Housing
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-led-head-lamp-2007-p-6053.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-led-head-lamp-2007-p-6053.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $399.99）；官网评分 4.58（38 条）
 - 适配（官网原文）：
   - 1997-2003 Ford F-150 models only
@@ -10199,7 +10187,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA01010W01_xS1f｜YITAMOTOR Replacement Headlights Compatible with 1994-1999 Chevy C/K Pickup, Chrome Housing with Corner & Side Marker Lights, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-ck-corner-head-lamp-2010-p-6425.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-ck-corner-head-lamp-2010-p-6425.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $209.99）；官网评分 4.65（20 条）
 - 适配（官网原文）：
   - 1994 Chevrolet Blazer
@@ -10223,7 +10211,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA0101W126+HA-203-xS1y｜YITAMOTOR 1999-2002 Chevy Silverado Headlight Assembly & Taillights Combo Set Chrome Housing Headlamps set
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-sets-2028-p-6028.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-sets-2028-p-6028.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $399.99）；官网评分 4.58（31 条）
 - 适配（官网原文）：
   - 1999-2002 Chevy Silverado 1500 / 1500HD
@@ -10243,7 +10231,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA0101W126_xS1f｜YITAMOTOR Replacement Headlights Compatible with 1999-2002 Chevy Silverado & 2000-2006 Chevy Tahoe Suburban, Headlamp Assembly, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-black-head-lamp-2028-p-6506.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-black-head-lamp-2028-p-6506.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $199.99）；官网评分 4.52（33 条）
 - 适配（官网原文）：
   - 1999-2002 Chevrolet Silverado 1500 2500
@@ -10265,7 +10253,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA0101W128｜YITAMOTOR Replacement Headlights Compatible with 1997-2003 Ford F-150 Pickup & 1997-2002 Ford Expedition, Headlamp Assembly with Corner Lights, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f150-led-head-lamp-2030-p-6182.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f150-led-head-lamp-2030-p-6182.html（资料抓取 2026-12-21）
 - 价格：$159.99（标示原价 $299.99）；官网评分 4.65（20 条）
 - 适配（官网原文）：
   - 1997 - 2002 Ford Expedition
@@ -10287,7 +10275,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA0101W133+HA-203-xS1y｜YITAMOTOR 2003-2006 Chevy Silverado/2007 Chevrolet Silverado Classic Headlight Assembly and Tail Lights Combo Set
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-sets-1008-p-6031.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-sets-1008-p-6031.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.45（22 条）
 - 适配（官网原文）：
   - For 2003-2006 Chevy Silverado 1500/1500 HD
@@ -10314,7 +10302,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA0101W133+HA02001W01-YITA｜YITAMOTOR 2003-2006 Chevrolet Silverado 1500/2500HD Chrome Housing Headlight Assembly + Taillights
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-led-1008-p-6044.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-led-1008-p-6044.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 4.42（19 条）
 - 适配（官网原文）：
   - 2003-2006 Chevy Silverado 1500
@@ -10342,7 +10330,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA0101W135_XS1F｜YITAMOTOR Black Housing Headlight Assembly Pair for 2009-2018 Dodge Ram 1500 & 2010-2018 Ram 2500 3500
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-led-head-lamp-1010-p-6048.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-led-head-lamp-1010-p-6048.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.53（30 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500
@@ -10363,7 +10351,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA0101W137+HA-203-YITA｜YITAMOTOR 2003-2006 Chevrolet Silverado LED DRL Headlights + Smoke Lens Taillights Combo
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-sets-2024-p-6040.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-sets-2024-p-6040.html（资料抓取 2026-12-21）
 - 价格：$280.99（标示原价 $499.99）；官网评分 4.47（15 条）
 - 适配（官网原文）：
   - 2003-2006 Chevrolet Silverado 1500
@@ -10390,7 +10378,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA0101W137+HA02001W01-YITA｜YITAMOTOR 2003-2006 Chevrolet Silverado LED DRL Headlights + Clear Lens Taillights Combo
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-black-2024-p-6041.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-headlight-taillight-black-2024-p-6041.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $429.99）；官网评分 4.4（15 条）
 - 适配（官网原文）：
   - 2003-2006 Chevrolet Silverado 1500
@@ -10417,7 +10405,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA0101W137-YITA｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2003-2007 Chevy Silverado, Amber Reflector, PC Lens, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-drl-head-lamp-2024-p-6067.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-drl-head-lamp-2024-p-6067.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $399.99）；官网评分 4.73（30 条）
 - 适配（官网原文）：
   - 2003-2006 Chevy Silverado 1500 | 2500 | 3500
@@ -10439,7 +10427,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA0101W137_XS1F｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2003-2006 Chevy Silverado, Headlamp Assembly, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-led-head-lamp-2024-p-6047.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-led-head-lamp-2024-p-6047.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $399.99）；官网评分 4.5（30 条）
 - 适配（官网原文）：
   - 2003-2006 Chevy Silverado 1500 | 2500 | 3500
@@ -10458,13 +10446,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Bulb type＝Halogen；High beam bulb type＝9005/HB3 Bulbs (Bulbs Not Included)；Housing color＝Black；Lens Color＝Clear；Low beam bulb type＝9006/HB4 Bulbs (Bulbs Not Included)；Material＝Oem grade plastic housing; Polycarbonate lens；Oem part number＝15199556, 15199557, 10366037, 10366038；Other part number＝10366037, 10366038, 10396913, 10396912, 15207137, 15207138；Parts link＝GM2502224, GM2503224, GM2502257,GM2503257；Reflector＝Amber；Warranty＝1 Year；Working voltage＝Dc 12v
 - 包装清单：Pair of Headlights (Driver and Passenger Side) ×1
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：When you buy the set, does it come with all 4 light housing or just 2 for the one side?（2025-06-24）
     答：This headlamp of ours is bulbs not included.
 
 #### OE-HA0101W150-xs1f｜YITAMOTOR Headlights Assembly Compatible with 2003-2007 Chevy Silverado Avalanche 1500 2500 3500 (Black Housing Amber Reflector)
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-led-head-lamp-2084-p-6046.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-led-head-lamp-2084-p-6046.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.56（39 条）
 - 适配（官网原文）：
   - 2003-2006 Chevy Silverado 1500 | 2500 | 3500
@@ -10487,7 +10475,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-HA0101W151-yita｜YITAMOTOR Black Housing Headlight Assembly Pair for 2009-2018 Dodge Ram 1500 (Quad Models Only)
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-led-head-lamp-2086-p-6171.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-led-head-lamp-2086-p-6171.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $299.99）；官网评分 4.6（30 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500
@@ -10505,13 +10493,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Bulb type＝Halogen；High beam bulb type＝9005/HB3 (bulb not included)；Housing color＝Black；Interchange part number＝55277409AD, 55277409AF, 55277409AG, 55277410AD, 55277410AF；Lens Color＝Clear；Low beam bulb type＝H11 (bulb not included)；Manufacturer part number＝F09HA016327, F09HA016328；Material＝Abs plastic housing; Polycarbonate lens；Oem part number＝CH2502217, CH2503217；Reflector＝Clear；Warranty＝1 Year
 - 包装清单：Pair of Headlights (Driver and Passenger Side) ×1
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：What are quad lights（2025-06-11）
     答：Quad headlights refer to a 4-light (dual-lamp) headlight system where each side of the vehicle has two separate light housings (typically low beam + high beam).
 
 #### OE-HA0101W173｜YITAMOTOR Replacement Headlights Compatible with 2001-2011 Ford Ranger, Chrome Housing with Amber Corner Lights, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-ranger-head-lamp-assembly-1085-p-6415.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-ranger-head-lamp-assembly-1085-p-6415.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $299.99）；官网评分 4.8（15 条）
 - 适配（官网原文）：
   - 2001-2011 Ford Ranger
@@ -10529,7 +10517,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTLLHL-0136｜YITAMOTOR LED DRL Headlight Assembly kit Compatible with 2002-2005 Dodge Ram 1500/2003-2005 Dodge Ram 2500 3500 Headlamp Replacement Clear Lens Chrome Housing Amber Reflector
 
-- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $399.99）；官网评分 5（8 条）
 - 适配（官网原文）：
   - 2002-2005 Dodge Ram 1500
@@ -10547,7 +10535,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTLLHL-1103｜YITAMOTOR Projector 2013-2015 Nissan Altima 4-Door Sedan(Not for Coupe) Headlight Assembly
 
-- 链接：https://www.oedro.com/products/yitamotor-nissan-altima-head-lamps-assembly-1103-p-6573.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-nissan-altima-head-lamps-assembly-1103-p-6573.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $299.99）；官网评分 4.52（25 条）
 - 适配（官网原文）：
   - 2013-2015 Nissan Altima\[4-Door Sedan\]
@@ -10566,7 +10554,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTLLHL-1126｜YITAMOTOR Switchback LED DRL Tube 2009-2014 Ford F150 Headlights Pair Smoke Lens (Only Fit 3 Pin Plug/Only Fit Factory Halogen Models)
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-led-head-lamp-1126-p-6091.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-led-head-lamp-1126-p-6091.html（资料抓取 2026-12-21）
 - 价格：$299.99（标示原价 $399.99）；官网评分 4.66（126 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F150 (Only Fit 3 Pin Plug/Only Fit Factory Halogen Models)
@@ -10584,7 +10572,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTLLHL-1138｜YITAMOTOR Smoke Lens Headlight Assembly Pair for 2010-2018 Dodge Ram 1500 2500 3500
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-corner-head-lamp-1138-p-6421.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-corner-head-lamp-1138-p-6421.html（资料抓取 2026-12-21）
 - 价格：$139.99（标示原价 $399.99）；官网评分 4.53（15 条）
 - 适配（官网原文）：
   - for 2009-2018 Dodge Ram 1500 factory halogen headlights models only
@@ -10602,28 +10590,9 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Pair of Headlights (Driver and Passenger Side) ×1
 - 商品页质保：1 Year
 
-#### OE-YTLLHL-1153｜YITAMOTOR Black Housing Clear Lens Headlight Assembly Pair for 2007-2013 Toyota Tundra & 2008-2017 Sequoia
-
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-led-head-lamp-1153-p-6079.html（资料抓取 2026-12-14）
-- 价格：$169.99（标示原价 $399.99）；官网评分 4.52（23 条）
-- 适配（官网原文）：
-  - 2008-2017 Toyota Sequoia
-  - 2007-2013 Toyota Tundra
-  - Not suitable for a vehicle with an electric adjustment function
-  - Professional installation would be highly recommended
-- 官网卖点（原文）：
-  - Vehicle Compatibility - Headlight assembly compatible with 2007 2008 2009 2010 2011 2012 2013 Toyota Tundra; 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 Toyota Sequoia. High/low beam bulb type: HB3/H11. Note: Bulbs and wiring harness are NOT included. Please verify your vehicle's model and year before purchase
-  - Waterproof– Fully sealed with solid silicone and equipped with one-way pressure-equalizing vents, the housing prevents moisture buildup and condensation
-  - Enhanced Brightness – The metallic parabolic reflectors optimize light output, delivering a broader, smoother, and more focused beam. Experience enhanced nighttime visibility and reduced eye strain for safer driving
-  - Side Safety Reflector – Built-in micro-prism reflectors on the sides make your vehicle highly visible to oncoming traffic and pedestrians at night. This passive safety feature ensures you are seen from all angles, reducing collision risks
-  - Direct Replacement– Professional Installation would be highly recommended; come as a pair, including Driver (Left) & Passenger (Right) side
-- 规格：Brand＝YITAMOTOR；Bulb type＝Halogen；High beam bulb type＝9005(Bulbs Not Included)；Housing color＝Black；Lens Color＝Clear；Low beam bulb type＝H11(Bulbs Not Included)；Material＝Abs plastic housing; Polycarbonate lens；Oem part number＝811500C051, 811100C051；Reflector＝Amber；Turn signal light bulb type＝4157a(bulbs not included)；Warranty＝1 Year
-- 包装清单：Pair of Headlights (Driver and Passenger Side) ×1
-- 商品页质保：1 Year
-
 #### OE-YTLLHL-1160｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2009-2014 Ford F-150, Black Housing Amber Reflector Headlamp Assembly, Driver & Passenger Side
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f150-led-head-lamp-1160-p-6190.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f150-led-head-lamp-1160-p-6190.html（资料抓取 2026-12-21）
 - 价格：$299.99（标示原价 $399.99）；官网评分 4.53（15 条）
 - 适配（官网原文）：
   - 2009-2014 Ford F-150
@@ -10640,7 +10609,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Bulb type＝Halogen；Certifications＝Dot, sae；High/low beam bulb type＝H7 (Bulbs included)；Housing color＝Black；Interchange part number＝DL3Z13008A, DL3Z13008B；Lens Color＝Clear Lens；Material＝Abs plastic housing; Polycarbonate lens；Other part number＝FO2502287, FO2502258, FO2503258, FO2503289, FO2502289；Reflector＝Amber；Turn signal bulbs type＝3157A (Bulbs included)；Warranty＝1 Year
 - 包装清单：Pair of Headlights (Driver and Passenger Side) ×1
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Will they plug and play on my 2013 ford f150 fx-4x4 crew cab without modifications??（2026-08-02）
     答：Yes, if your 2013 Ford F-150 FX4 Crew Cab has the factory halogen headlights, these headlights are plug-and-play and require no modifications. If your truck is equipped with factory HID or OEM LED headlights, they will not be compatible.
   - 问：Are they 3 pin or 4 pin.（2025-07-28）
@@ -10648,7 +10617,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTLLHL-1171｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2006-2011 Honda Civic Sedan 4-Door, Black Housing Clear Reflector, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-honda-civic-led-head-lamp-1171-p-6191.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-honda-civic-led-head-lamp-1171-p-6191.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $309.99）；官网评分 4.45（29 条）
 - 适配（官网原文）：
   - 2006-2011 Honda Civic Sedan(4-door)
@@ -10663,7 +10632,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Pair of Headlights (Driver and Passenger Side) ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/oafdwzorda/SKU6191_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Does it come with the 2 headlight or only 1（2024-04-01）
     答：one pair
   - 问：Does it come with the 2 headlight or only 1（2024-04-01）
@@ -10671,7 +10640,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTLLHL-2054｜YITAMOTOR Replacement Headlights Compatible with 2008-2010 Ford F-250 F-350 F-450 F-550 Super Duty, Chrome Housing, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-corner-head-lamp-2054-p-6434.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f250-corner-head-lamp-2054-p-6434.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $399.99）；官网评分 4.41（34 条）
 - 适配（官网原文）：
   - 2008 2009 2010 Ford F-250/ F-350/ F-450 Super Duty models only.
@@ -10690,7 +10659,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTLLHL-2149｜YITAMOTOR Replacement Headlights Compatible with 1999-2002 Chevy Silverado & 2000-2006 Chevy Tahoe Suburban, Smoke Lens, Driver & Passenger Side Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-led-head-lamp-2149-p-6078.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-led-head-lamp-2149-p-6078.html（资料抓取 2026-12-21）
 - 价格：$129.99（标示原价 $399.99）；官网评分 4.52（25 条）
 - 适配（官网原文）：
   - 1999-2002 Chevy Silverado 1500 / 2500
@@ -10711,7 +10680,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTLLHL-2151｜YITAMOTOR 1999-2002 Chevy Silverado/2000-2006 Tahoe Suburban Headlights Assembly with Bumper Lights
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-led-head-lamp-2151-p-6077.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-led-head-lamp-2151-p-6077.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $199.99）；官网评分 4.67（30 条）
 - 适配（官网原文）：
   - 1999-2002 Chevy Silverado 1500 / 2500 / 3500
@@ -10731,7 +10700,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTLLHL-2178｜YITAMOTOR LED DRL Replacement Headlights Compatible with 1999-2006 GMC Sierra 1500 2500 & 2001-2006 GMC Yukon XL, Headlamp Assembly, Driver & Passenger Side
 
-- 链接：https://www.oedro.com/products/yitamotor-gmc-sierra-corner-head-lamp-2178-p-6438.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-gmc-sierra-corner-head-lamp-2178-p-6438.html（资料抓取 2026-12-21）
 - 价格：$180.99（标示原价 $399.99）；官网评分 4.44（32 条）
 - 适配（官网原文）：
   - 1999-2006 GMC Sierra 1500/2500
@@ -10754,7 +10723,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTLLHL-2185｜YITAMOTOR LED Replacement Headlights Compatible with 2014-2021 Toyota Tundra, Black Housing Headlamp Assembly, For Factory Halogen Models Only
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-led-head-lamp-2185-p-6086.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-led-head-lamp-2185-p-6086.html（资料抓取 2026-12-21）
 - 价格：$299.99（标示原价 $399.99）；官网评分 4.68（28 条）
 - 适配（官网原文）：
   - 2014-2021 Toyota Tundra Headlight Assembly
@@ -10769,13 +10738,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Bulb type＝Halogen；Certifications＝Dot, sae；High beam bulb type＝H4(Bulbs Not Included)；Hollander＝114-60251BL, 114-60250BR, 114-60371L；Housing color＝Black；Lens Color＝Clear；Low beam bulb type＝H4(Bulbs Not Included)；Material＝Abs plastic housing; Polycarbonate lens；Part number＝6221-0157L, 6221-0157R, 6221-0158L；Reflector＝Amber；Turn signal light bulb type＝3157a(bulbs not included)；Warranty＝1 Year
 - 包装清单：Pair of Headlights (Driver and Passenger Side) ×1
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：SKU OE-YTLLHL-2185 Does this set of headlamps have a manual adjuster?（2024-04-23）
     答：No, it doesn't have the manual adjuster
 
 #### OE-YTLLHL-2215｜YITAMOTOR LED DRL Replacement Headlights Compatible with 2007-2013 GMC Sierra 1500 2500HD 3500HD, Black Housing Headlamp Assembly, Driver & Passenger Side
 
-- 链接：https://www.oedro.com/products/yitamotor-gmc-sierra-head-lamps-assembly-2215-p-6600.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-gmc-sierra-head-lamps-assembly-2215-p-6600.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $399.99）；官网评分 4.4（15 条）
 - 适配（官网原文）：
   - For 2007-2013 GMC Sierra 1500
@@ -10798,34 +10767,11 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Pair of Headlights (Driver and Passenger Side) ×1
 - 商品页质保：1 Year
 
-#### OE-YTLLHL-2242｜YITAMOTOR Replacement Headlights Compatible with 1994-2002 Dodge Ram 1500 2500 3500, Black Housing Headlamp Assembly, Driver & Passenger Side
-
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-led-head-lamp-2242-p-6193.html（资料抓取 2026-12-14）
-- 价格：$299.99（标示原价 $399.99）；官网评分 4.34（32 条）
-- 适配（官网原文）：
-  - For 1994-2001 Dodge Ram 1500
-  - For 1994-2002 Dodge Ram 2500 3500
-  - Feature
-  - Vehicle compatibility: headlights assembly compatible with 1994-2001 dodge ram 1500, 1994 1995 1996 1997 1998 1999 2000 2001 2002 dodge ram 2500 3500; high beam/low beam bulb type: 9007(HB5); bulbs are not included
-  - Waterproof: fully sealed with solid silicon & designed with one-way vents to prevent moisture from being trapped inside the housing, no corrosion or moisture worries in sorts of weather conditions
-  - Brighter lighting: the metallic parabolic reflectors provide more light output to create a broader and smoother beam
-  - Safety reflector: the sided micro-prism reflector makes the oncoming cars or passersby quickly notice you at night, ensuring your driving safety and others'
-  - Impact resistance: the polycarbonate lens & tough housing are highly resistant to shock, vibration for any tough road; professional installation would be highly recommended
-- 官网卖点（原文）：
-  - Vehicle compatibility: headlights assembly compatible with 1994-2001 dodge ram 1500, 1994 1995 1996 1997 1998 1999 2000 2001 2002 dodge ram 2500 3500; high beam/low beam bulb type: 9007(HB5); bulbs are not included
-  - Waterproof: fully sealed with solid silicon & designed with one-way vents to prevent moisture from being trapped inside the housing, no corrosion or moisture worries in sorts of weather conditions
-  - Brighter lighting: the metallic parabolic reflectors provide more light output to create a broader and smoother beam
-  - Safety reflector: the sided micro-prism reflector makes the oncoming cars or passersby quickly notice you at night, ensuring your driving safety and others'
-  - Impact resistance: the polycarbonate lens & tough housing are highly resistant to shock, vibration for any tough road; professional installation would be highly recommended
-- 规格：Brand＝YITAMOTOR；Color＝Black; Clear；High beam bulb type＝9007(Not included)；Housing color＝Black；Lens Color＝Clear；Low beam bulb type＝9007 (Not included)；Reflector＝Clear；Warranty＝1 Year
-- 包装清单：Pair of Headlights (Driver and Passenger Side) ×1
-- 商品页质保：1 Year
-
-## 农机与通用工具（68）
+## 农机与通用工具（67）
 
 #### OE-AGAPPA-0001｜YITAMOTOR 20x10.00-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Tubeless Front Tires Replacement Fits Lawn Tractors, More Riding Mowers & Garden Vehicle | 3/4" Bore Hole, 3/16" Keyway,1200LBS (2 Pack)
 
-- 链接：https://www.oedro.com/products/yitamotor-20x1000-8-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-34-inch-bore-hole-316-inch-keyway1200lbs-2-pack-p-9615.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-20x1000-8-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-34-inch-bore-hole-316-inch-keyway1200lbs-2-pack-p-9615.html（资料抓取 2026-12-21）
 - 价格：$180.99（标示原价 $199.99）；官网评分 4.91（11 条）
 - 官网卖点（原文）：
   - COMPATIBILITY & SPECIFICATIONS: This lawn mower tires kit fits most mowers with size 20x10.00-8". Tire Load Range: B/4PR/4PLY, Rim Width: 8", Section Width: 10", Outer Diameter: 20", Tread Depth: 0.3", Bore Hole Diameter: 3/4", Keyway Diameter: 3/16", Max Load: 1200 lbs, Max Inflation: 25 PSI. (Not for highway use.)
@@ -10843,7 +10789,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AGAPPA-0002｜YITAMOTOR 20x8.00-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Tubeless Front Tires Replacement Fits Lawn Tractors, More Riding Mowers & Garden Vehicle | 3/4" Bore Hole, 3/16" Keyway, 960LBS (2 Pack)
 
-- 链接：https://www.oedro.com/products/yitamotor-20x800-8-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-34-inch-bore-hole-316-inch-keyway-960lbs-2-pack-p-9616.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-20x800-8-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-34-inch-bore-hole-316-inch-keyway-960lbs-2-pack-p-9616.html（资料抓取 2026-12-21）
 - 价格：$149.99（标示原价 $199.99）；官网评分 4.88（8 条）
 - 官网卖点（原文）：
   - COMPATIBILITY & SPECIFICATIONS: This lawn mower tires kit fits most mowers with size 20x8.00-8". Tire Load Range: B/4PR/4PLY, Rim Width: 8", Section Width: 8", Outer Diameter: 20", Tread Depth: 0.2", Bore Hole Diameter: 3/4", Keyway Diameter: 3/16", Max Load: 960 lbs, Max Inflation: 25 PSI. (Not for highway use.)
@@ -10861,7 +10807,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AGAPPA-0003｜YITAMOTOR 15x6.00-6 Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits John Deere, Lawn Tractors, More Riding Mowers | 3" Centered Hub, 3/4" Bearings, 570LBS (Set of 2)
 
-- 链接：https://www.oedro.com/products/yitamotor-15x600-6-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-john-deere-lawn-tractors-more-riding-mowers-3-inch-centered-hub-34-inch-bearings-570lbs-set-of-2-p-9608.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-15x600-6-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-john-deere-lawn-tractors-more-riding-mowers-3-inch-centered-hub-34-inch-bearings-570lbs-set-of-2-p-9608.html（资料抓取 2026-12-21）
 - 价格：$79.99（标示原价 $199.99）；官网评分 4.75（8 条）
 - 官网卖点（原文）：
   - COMPATIBILITY & SPECIFICATIONS: This lawn mower tires kit fits most mowers with size 15x6.00-6 (approx. 14.2" outer diameter, 5.3" wide). Features a 3" centered hub & 3/4" bearings, 6" rim diameter. Max load: 570 lbs; max inflation: 30 PSI. Please check your mower's specs before ordering to ensure a proper fit. (Not for highway use.)
@@ -10879,7 +10825,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AGAPPA-0005｜YITAMOTOR 15x6.00-6 Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits John Deere, Lawn Tractors, More Riding Mowers | 3" Centered Hub, 3/4" Bearings (2 Pack)
 
-- 链接：https://www.oedro.com/products/yitamotor-15x600-6-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-john-deere-lawn-tractors-more-riding-mowers-3-inch-centered-hub-34-inch-bearings-2-pack-p-9610.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-15x600-6-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-john-deere-lawn-tractors-more-riding-mowers-3-inch-centered-hub-34-inch-bearings-2-pack-p-9610.html（资料抓取 2026-12-21）
 - 价格：$89.99（标示原价 $199.99）；官网评分 4.68（93 条）
 - 官网卖点（原文）：
   - COMPATIBILITY & SPECIFICATIONS: This lawn mower tires kit fits most mowers with size 15x6.00-6 (approx. 14.2" outer diameter, 5.3" wide). Features a 3" centered hub & 3/4" bearings, 6" rim diameter. Max load: 570 lbs; max inflation: 30 PSI. Please check your mower's specs before ordering to ensure a proper fit. (Not for highway use.)
@@ -10896,7 +10842,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AGAPPA-0006｜YITAMOTOR 15x6.00-6 Flat Free Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits John Deere, Lawn Tractors, More Riding Mowers | 3" Offset Hub, 3/4" Bearings (2 Pack)
 
-- 链接：https://www.oedro.com/products/yitamotor-15x600-6-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-john-deere-lawn-tractors-more-riding-mowers-3-inch-offset-hub-34-inch-bearings-2-pack-p-9611.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-15x600-6-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-john-deere-lawn-tractors-more-riding-mowers-3-inch-offset-hub-34-inch-bearings-2-pack-p-9611.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $199.99）；官网评分 4.68（93 条）
 - 官网卖点（原文）：
   - COMPATIBILITY & SPECIFICATIONS: This lawn mower tires kit fits most mowers with size 15x6.00-6 (approx. 14.2" outer diameter, 5.3" wide). Features a 3" offset hub & 3/4" bearings, 6" rim diameter. Max load: 570 lbs; max inflation: 30 PSI. Please check your mower's specs before ordering to ensure a proper fit. (Not for highway use.)
@@ -10911,13 +10857,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Automotive Fit Type＝Universal Fit；Brand＝YITAMOTOR；Color＝Black；Item weight＝19.26 Pounds；Load capacity＝570 Pounds；Rim width＝4.5 Inches；Section width＝6 Inches；Size＝15x6.00-6；Tread depth＝4 Millimeters；Warranty＝1 Year
 - 包装清单：Set of 15x6.00-6 Lawn Mower Tires & Wheel Assemblies ×2
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Do these tires fit a 46 inch husk Husqvarna riding mower Mower（2026-06-03）
     答：These tires should fit your Husqvarna mower\'s front wheels if your current front tire size is 15x6.00-6; please verify the size on your existing tires before purchasing.
 
 #### OE-AGAPPA-0007｜YITAMOTOR 16x6.50-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits Lawn Tractors, More Riding Mowers & Garden Vehicle | 4" Centered Hub, 0.984" Bushings,620LBS(2 Pack)
 
-- 链接：https://www.oedro.com/products/yitamotor-16x650-8-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-3-inch-centered-hub-34-inch-bushings620lbs2-pack-p-9627.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-16x650-8-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-3-inch-centered-hub-34-inch-bushings620lbs2-pack-p-9627.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $199.99）；官网评分 4.75（8 条）
 - 官网卖点（原文）：
   - COMPATIBILITY & SPECIFICATIONS: This lawn mower tires kit fits most mowers with size 16x6.50-8". Tire Load Range: B/4PR/4PLY, Rim Width: 8", Section Width: 6.5", Outer Diameter: 16", Tread Depth: 0.2", Centered Hub: 4", Bushings: 0.984", Max Load: 620 lbs, Max Inflation: 28 PSI. (Not for highway use.)
@@ -10935,7 +10881,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AGAPPA-0008｜YITAMOTOR 16x6.50-8 Lawn Mower Tires & Wheel Assemblies, 4 Ply Pneumatic Front Tires Replacement Fits Lawn Tractors, More Riding Mowers & Garden Vehicle | 3" Offset Hub, 3/4" Bushings, 620LBS (2 Pack)
 
-- 链接：https://www.oedro.com/products/yitamotor-16x650-8-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-3-inch-offset-hub-34-inch-bushings-620lbs-2-pack-p-9628.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-16x650-8-lawn-mower-tires-and-wheel-assemblies-4-ply-pneumatic-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-and-garden-vehicle-3-inch-offset-hub-34-inch-bushings-620lbs-2-pack-p-9628.html（资料抓取 2026-12-21）
 - 价格：$99.99（标示原价 $199.99）；官网评分 4.92（12 条）
 - 官网卖点（原文）：
   - COMPATIBILITY & SPECIFICATIONS: This lawn mower tires kit fits most mowers with size 16x6.50-8". Tire Load Range: B/4PR/4PLY, Rim Width: 8", Section Width: 6.5", Outer Diameter: 16", Tread Depth: 0.2", Offset Hub: 3", Bushings: 3/4", Max Load: 620 lbs, Max Inflation: 28 PSI. (Not for highway use.)
@@ -10952,7 +10898,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AGAPPA-0009｜YITAMOTOR 16x6.50-8 Lawn Mower Tires & Wheels Assemblies, 4-Ply Tubeless Pneumatic Tires, 4" Centered Hub, 0.98" Bearing Bore, 620 lb Load Capacity
 
-- 链接：https://www.oedro.com/products/yitamotor-16x650-8-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-3-inch-centered-hub-34-inch-bushings-620lbs-2-pack-p-9613.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-16x650-8-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-3-inch-centered-hub-34-inch-bushings-620lbs-2-pack-p-9613.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $199.99）；官网评分 4.67（100 条）
 - 官网卖点（原文）：
   - COMPATIBILITY & SPECIFICATIONS: The lawn mower tires kit fits most riding garden tractors with 16X6.50-8 tire size. Designed with a 4" centered hub for precise installation. Tire Load Range: B/4 Ply (4PR), Rim Diameter: 8", Section Width: 6.5", Outer Diameter: 16", Tread Depth: 0.24" (6mm), Bearing Bore: 0.98" (25mm), Max Load (2 Pack): 620 lbs, Max Inflation Pressure: 28 PSI. (Not for highway use.)
@@ -10970,7 +10916,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AGAPPA-0010｜YITAMOTOR 16x6.50-8 Flat Free Lawn Mower Tires & Wheel Assemblies, 4 Ply Tubeless Front Tires Replacement Fits Lawn Tractors, More Riding Mowers | 3" Offset Hub, 3/4" Bushings, 620LBS (2 Pack)
 
-- 链接：https://www.oedro.com/products/yitamotor-16x650-8-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-3-inch-offset-hub-34-inch-bushings-620lbs-2-pack-p-9614.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-16x650-8-flat-free-lawn-mower-tires-and-wheel-assemblies-4-ply-tubeless-front-tires-replacement-fits-lawn-tractors-more-riding-mowers-3-inch-offset-hub-34-inch-bushings-620lbs-2-pack-p-9614.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $199.99）；官网评分 4.71（69 条）
 - 官网卖点（原文）：
   - COMPATIBILITY & SPECIFICATIONS: The lawn mower tires kit fits most riding garden tractors with 16X6.50-8 tire size. Designed with a 3" offset hub for precise installation. Tire Load Range: B/4 Ply (4PR), Rim Diameter: 8", Section Width: 6.5", Outer Diameter: 16", Tread Depth: 0.24"(6mm), Bore Hole Diameter: 3/4", Keyway Width: 3/16", Hub Equipped with Bearings, Max Load (2 Pack): 620 lbs, Max Inflation Pressure: 28 PSI. (Not for highway use.)
@@ -10988,7 +10934,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AGAPPA-0043｜YITAMOTOR 3 Point Quick Hitch with Upgrade Versatile Adapter & 2" Receiver for Category 1 Tractors, 3000 lbs 3-Pt Trailer Hitch Attachment with 5 Level Adjustable Bolt (Black)
 
-- 链接：https://www.oedro.com/products/yitamotor-3-point-quick-hitch-with-upgrade-versatile-adapter-and-2-inch-receiver-for-category-1-tractors-3000-lbs-3-pt-trailer-hitch-attachment-with-5-level-adjustable-bolt-black-p-9499.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-3-point-quick-hitch-with-upgrade-versatile-adapter-and-2-inch-receiver-for-category-1-tractors-3000-lbs-3-pt-trailer-hitch-attachment-with-5-level-adjustable-bolt-black-p-9499.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $399.99）；官网评分 4.68（79 条）
 - 适配（官网原文）：
   - Compatible with CAT 1 3-Pt Tractor
@@ -11004,7 +10950,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Automotive Fit Type＝Universal Fit；Brand＝YITAMOTOR；Capacity＝3000 LBS；Color＝Black；Finish type＝Powder coated；Item weight＝63.2 pounds；Material＝Alloy steel；Vehicle service type＝Tractor；Warranty＝1 Year
 - 包装清单：3 Point Quick Hitch with Upgrade Versatile Adapter & 2" Receiver ×1
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：does it hook up to a bush hog?（2026-05-10）
     答：Yes, this quick hitch is commonly used with Category 1 bush hogs / rotary cutters.
   - 问：What’s the difference between models with or without adapter（2026-04-01）
@@ -11012,7 +10958,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AGAPPA-0044｜YITAMOTOR 3 Point Quick Hitch with Upgrade Versatile Adapter & 2" Receiver for Category 1 Tractors, 3000 lbs 3-Pt Trailer Hitch Attachment with 5 Level Adjustable Bolt (Green)
 
-- 链接：https://www.oedro.com/products/yitamotor-3-point-quick-hitch-with-upgrade-versatile-adapter-and-2-inch-receiver-for-category-1-tractors-3000-lbs-3-pt-trailer-hitch-attachment-with-5-level-adjustable-bolt-green-p-9498.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-3-point-quick-hitch-with-upgrade-versatile-adapter-and-2-inch-receiver-for-category-1-tractors-3000-lbs-3-pt-trailer-hitch-attachment-with-5-level-adjustable-bolt-green-p-9498.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $399.99）；官网评分 4.93（15 条）
 - 适配（官网原文）：
   - Compatible with CAT 1 3-Pt Tractor
@@ -11028,7 +10974,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Automotive Fit Type＝Universal Fit；Brand＝YITAMOTOR；Capacity＝3000 LBS；Color＝Green；Finish type＝Powder coated；Item weight＝63.2 pounds；Material＝Alloy steel；Package Dimensions＝31.29 x 24.6 x 9.64 inches；Vehicle service type＝Tractor；Warranty＝1 Year
 - 包装清单：3 Point Quick Hitch with Upgrade Versatile Adapter & 2" Receiver ×1
 - 商品页质保：1 Year
-- 官网问答（3 条，抓取 2026-12-14）：
+- 官网问答（3 条，抓取 2026-12-21）：
   - 问：Do you have catagory 2 Would also like Red（2026-10-04）
     答：At this time, we do not offer this 3-point quick hitch in Category 2 or in red. This model is designed for Category 1 tractors and is currently available in black, green, and orange.
   - 问：Will this fit a kabota L3010,?（2026-09-02）
@@ -11038,7 +10984,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-AGAPPA-0045｜YITAMOTOR 3 Point Quick Hitch with Upgrade Versatile Adapter & 2" Receiver for Category 1 Tractors, 3000 lbs 3-Pt Trailer Hitch Attachment with 5 Level Adjustable Bolt (Orange)
 
-- 链接：https://www.oedro.com/products/yitamotor-3-point-quick-hitch-with-upgrade-versatile-adapter-and-2-inch-receiver-for-category-1-tractors-3000-lbs-3-pt-trailer-hitch-attachment-with-5-level-adjustable-bolt-orange-p-9497.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-3-point-quick-hitch-with-upgrade-versatile-adapter-and-2-inch-receiver-for-category-1-tractors-3000-lbs-3-pt-trailer-hitch-attachment-with-5-level-adjustable-bolt-orange-p-9497.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $399.99）；官网评分 5（12 条）
 - 适配（官网原文）：
   - Compatible with CAT 1 3-Pt Tractor - like snowplows, mowers, and so on.
@@ -11054,7 +11000,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Automotive Fit Type＝Universal Fit；Brand＝YITAMOTOR；Capacity＝3000 LBS；Color＝Orange；Finish type＝Powder coated；Item weight＝63.2 pounds；Material＝Alloy steel；Package Dimensions＝31.29 x 24.6 x 9.64 inches；Vehicle service type＝Tractor；Warranty＝1 Year
 - 包装清单：3 Point Quick Hitch with Upgrade Versatile Adapter & 2" Receiver ×1
 - 商品页质保：1 Year
-- 官网问答（6 条，抓取 2026-12-14）：
+- 官网问答（6 条，抓取 2026-12-21）：
   - 问：Does with quick hitch work on a mahindra 1626 shuttle（2026-08-27）
     答：Yes — the YITAMOTOR 3-Point Quick Hitch should work with a Mahindra 1626 Shuttle, based on the tractor’s hitch specifications.
   - 问：Will this fit a Kabuta 2380（2026-07-26）
@@ -11070,7 +11016,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSMP-0007-YITA｜YITAMOTOR 3/8" Skid Steer Attachment Plate Universal Quick Attach Mount Plate Compatible with Kubota, Bobcat Skid Steers and Tractors
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-quick-attach-mount-plate-0007-p-6772.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-quick-attach-mount-plate-0007-p-6772.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $399.99）；官网评分 4.67（21 条）
 - 适配（官网原文）：
   - It is compatible with skid steers and tractors with a universal quick-attach mounting system, especially fitting Kubota and Bobcat skid steers and tractors.
@@ -11088,7 +11034,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSMP-0009+FRSSPF-0077X2-YITA｜YITAMOTOR 48" 4000lbs Skid Steer Pallet Fork Quick Attach W/Receiver Hitch & Spear Sleeves
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-skid-steer-0077-p-6803.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-skid-steer-0077-p-6803.html（资料抓取 2026-12-21）
 - 价格：$729.99（标示原价 $999.99）；官网评分 4.66（115 条）
 - 适配（官网原文）：
   - The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
@@ -11105,7 +11051,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSMP-0010+FRSSPF-0078X2-YITA｜YITAMOTOR Skid Steer Pallet Fork Attachment, 45" Fork Frame with 42" Pallet Forks, Heavy Duty Loader Attachment
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-skid-steer-0010-p-6802.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-skid-steer-0010-p-6802.html（资料抓取 2026-12-21）
 - 价格：$699.99（标示原价 $999.99）；官网评分 4.79（14 条）
 - 适配（官网原文）：
   - The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
@@ -11122,7 +11068,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0030-YITA｜YITAMOTOR 43" Clamp on Pallet Forks, 2000lbs Skid Steer Tractor Bucket Fork
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0030-p-6782.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0030-p-6782.html（资料抓取 2026-12-21）
 - 价格：$129.99（标示原价 $299.99）；官网评分 4.58（31 条）
 - 适配（官网原文）：
   - It is an essential piece of farm equipment. Compatible with most loader bucket skid steer tractors. Widely used to move fence posts, lumber, pallets, and logs around.
@@ -11147,7 +11093,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0032-YITA｜YITAMOTOR 4000lbs Clamp on 60" Pallet Forks with Adjustable Stabilizer Bar
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0032-p-6767.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0032-p-6767.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.65（26 条）
 - 适配（官网原文）：
   - It is an essential piece of farm equipment. Compatible with most loader bucket skid steer tractors. Widely used to move fence posts, lumber, pallets, and logs around.
@@ -11169,7 +11115,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0036-YITA｜YITAMOTOR 46" Pallet Fork 2000lbs Attachments for Tractors and Loaders
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-5354-p-6868.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-5354-p-6868.html（资料抓取 2026-12-21）
 - 价格：$469.99（标示原价 $599.99）；官网评分 4.59（22 条）
 - 适配（官网原文）：
   - Widely used in heavy-duty work of industrial and construction business.
@@ -11187,7 +11133,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Pair of skid forks ×1；1-7/8 trailer hitch ball ×1；Mast ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/suxrvrkzjw/SKU6868_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（8 条，抓取 2026-12-14）：
+- 官网问答（8 条，抓取 2026-12-21）：
   - 问：Will they fit a Kabota 40 60 ….with a quick release（2026-04-29）
     答：Yes, this pallet fork attachment is designed for Category 1 3-point hitch tractors and is compatible with most Kubota tractors in the 40–60 series range. It also works with CAT 1 quick hitch systems, provided your tractor hitch meets standard CAT 1 specifications.
   - 问：Will these fit a john deere 1025 ?（2025-10-14）
@@ -11203,7 +11149,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0039-YITA｜YITAMOTOR 2'' Forklift Trailer Hitch Receiver for Dual Pallet Forks, 6500lbs Towing Capacity Forklift Tow Hitch Attachment Adapter for 2'' Class III & IV Inserts
 
-- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0039-p-6774.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0039-p-6774.html（资料抓取 2026-12-21）
 - 价格：$129.99（标示原价 $299.99）；官网评分 4.59（17 条）
 - 适配（官网原文）：
   - Widely used in heavy-duty work of industrial, agriculture, and construction business. it can be used for various occasions, such as a boat, RV, trailer, camping accessories, etc.
@@ -11222,7 +11168,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0040-YITA｜YITAMOTOR 3 Point Hitch Ballast Box, 800 lbs Tractor Ballast Box with 2'' Quick Hitch Receiver for 3 Point Category 1 Tractors, Loaders and Skid Steers, Red
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-ballast-box-0040-p-6780.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-ballast-box-0040-p-6780.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $509.99）；官网评分 4.65（26 条）
 - 适配（官网原文）：
   - Fits for 3 point category 1 tractors and skid steers.
@@ -11247,7 +11193,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0042-YITA｜YITAMOTOR 3 Point Trailer Hitch with 2" Receiver for Category 1 Tractors, 3000 lbs Capacity Tow Hitch with Trailer Gooseneck Ball Drawbar
 
-- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0042-p-6764.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0042-p-6764.html（资料抓取 2026-12-21）
 - 价格：$139.99（标示原价 $399.99）；官网评分 4.44（16 条）
 - 适配（官网原文）：
   - Designed for category 1 tractors.
@@ -11273,7 +11219,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0043-YITA｜YITAMOTOR 48" Bucket Clamp-On Pallet Fork 2500 lbs Attachments
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0043-p-6779.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0043-p-6779.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $499.99）；官网评分 4.74（104 条）
 - 适配（官网原文）：
   - Compatible with 48” or Bigger size Tractor Buckets.
@@ -11301,7 +11247,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0045-YITA｜YITAMOTOR 60" Clamp on Pallet Forks 2000LB with Adjustable Stabilizer Bar
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0045-p-6794.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0045-p-6794.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $399.99）；官网评分 4.58（24 条）
 - 适配（官网原文）：
   - It is an essential piece of farm equipment. Compatible with most loader bucket skid steer tractors. Widely used to move fence posts, lumber, pallets, and logs around.
@@ -11323,7 +11269,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0047-YITA｜YITAMOTOR 3 Point Hitch Pallet Fork, 1500lbs Capacity Adjustable Pallet Fork Quick Hitch for Category 1
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0047-p-6793.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0047-p-6793.html（资料抓取 2026-12-21）
 - 价格：$309.99（标示原价 $499.99）；官网评分 4.58（12 条）
 - 适配（官网原文）：
   - Widely used in farms, factories, and warehouses for highly efficient mechanical loading/unloading, stacking, and short-distance.
@@ -11342,7 +11288,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0051-YITA｜YITAMOTOR 3 Point Trailer Hitch with 2 Inch Receiver, 49" Hay Bale Spear & 2 Stabilizer Spears with Trailer Gooseneck Ball Drawbar for Category 1 Tractor, 3000 lbs Capacity
 
-- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0051-p-6763.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-spear-trailer-hitch-receiver-cat-0051-p-6763.html（资料抓取 2026-12-21）
 - 价格：$220.99（标示原价 $499.99）；官网评分 4.44（18 条）
 - 适配（官网原文）：
   - Fit for Category 1 Tractor
@@ -11362,7 +11308,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0071-YITA｜YITAMOTOR 4000lbs 46" Skid Steer Pallet Fork Frame with Bale Spear Sleeve Fits John Deere Loaders
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0071-p-6820.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0071-p-6820.html（资料抓取 2026-12-21）
 - 价格：$409.99（标示原价 $899.99）；官网评分 4.67（15 条）
 - 适配（官网原文）：
   - Fits JD loaders and tractors only.
@@ -11382,7 +11328,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0077X2-YITA｜YITAMOTOR 48" Pallet Fork Blades, 4000lbs Capacity Forklift Blades for Tractors Loaders Skid Steer Attachment, 2 Packs
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0077-p-6785.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0077-p-6785.html（资料抓取 2026-12-21）
 - 价格：$499.99（标示原价 $709.99）；官网评分 4.67（119 条）
 - 适配（官网原文）：
   - The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
@@ -11399,7 +11345,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0078X2-YITA｜YITAMOTOR 42" Pallet Fork Blades, 2500lbs Capacity Forklift Blades for Tractors Loaders Skid Steer Attachment, 2 Packs
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0078-p-6784.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0078-p-6784.html（资料抓取 2026-12-21）
 - 价格：$389.99（标示原价 $499.99）；官网评分 4.47（19 条）
 - 适配（官网原文）：
   - The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
@@ -11416,8 +11362,8 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0082-yita｜YITAMOTOR 3 Point Quick Hitch for Category 1 Tractor, 3000 lbs 3-Pt Attachment with 2" Receiver Trailer Hitch Adaptation with 5 Level Adjustable Bolt
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0082-p-6800.html（资料抓取 2026-12-14）
-- 价格：$169.99（标示原价 $509.99）；官网评分 4.6（89 条）
+- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0082-p-6800.html（资料抓取 2026-12-21）
+- 价格：$169.99（标示原价 $399.99）；官网评分 4.6（89 条）
 - 适配（官网原文）：
   - Compatible with CAT 1 3-Pt Tractor
 - 官网卖点（原文）：
@@ -11432,7 +11378,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：3 Point 2" Receiver Quick Hitch ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/dyjdtzvboo/SKU6800_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（4 条，抓取 2026-12-14）：
+- 官网问答（4 条，抓取 2026-12-21）：
   - 问：Will it fit a Ford 1210 tractor（2026-09-04）
     答：Yes. The Ford 1210 has a Category 1 three-point hitch, so this YITAMOTOR Category 1 quick hitch is compatible with the tractor.
   - 问：Will this work with a 3302 Kubota and it\'s equipment?（2026-09-04）
@@ -11444,7 +11390,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0086-YITA｜YITAMOTOR Middle Buster Plow for Category 1, 3 Point Quick Hitch Tractors, Heavy Duty Steel Furrowing Plow
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0086-p-6806.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0086-p-6806.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $399.99）；官网评分 4.53（19 条）
 - 适配（官网原文）：
   - Suitable for Category 1 tractor, with 3 Point Quick Hitch.
@@ -11465,7 +11411,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0116-YITA｜YITAMOTOR Detachable Scarifier Cultivator W/ 6 Shank & Mount Brackets for CAT-0 & Cat 1
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0116-p-6809.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0116-p-6809.html（资料抓取 2026-12-21）
 - 价格：$320.99（标示原价 $499.99）；官网评分 4.61（18 条）
 - 适配（官网原文）：
   - Fits both CAT-0 and CAT-1 tractors;
@@ -11484,7 +11430,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0117-YITA｜YITAMOTOR 28" Width Disc Plow Harrow with Universal 2" Receiver Mount for ATV UTV Black
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-disc-plow-harrow-mount-0117-p-6810.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-disc-plow-harrow-mount-0117-p-6810.html（资料抓取 2026-12-21）
 - 价格：$229.99（标示原价 $509.99）；官网评分 4.64（25 条）
 - 适配（官网原文）：
   - Compatible with any ATV or UTV model (not compatible with lawnmowers)
@@ -11501,7 +11447,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0118-YITA｜YITAMOTOR Middle Buster for Category 1, 3 Point Quick Hitch Tractors, Heavy Duty Steel Potato Plow
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0118-p-6818.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0118-p-6818.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $399.99）；官网评分 4.63（19 条）
 - 适配（官网原文）：
   - Suitable for Category 1 tractor, with 3 Point Quick Hitch.
@@ -11523,7 +11469,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0121-YITA｜YITAMOTOR 21" Fork Length Clamp-On Debris Forks Fit 60" Loader Buckets Skid Steers 4000LBS
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-skid-quick-tach-conversion-0121-p-6814.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-skid-quick-tach-conversion-0121-p-6814.html（资料抓取 2026-12-21）
 - 价格：$309.99（标示原价 $509.99）；官网评分 4.69（85 条）
 - 适配（官网原文）：
   - Compatible with 60" or Bigger size Tractor Buckets.
@@ -11550,7 +11496,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0125-YITA｜YITAMOTOR 48" Pallet Fork Frame 5000lbs Skid Steer Heavy-Duty Attachment Quick Tach Tractor
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0125-p-6811.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0125-p-6811.html（资料抓取 2026-12-21）
 - 价格：$369.99（标示原价 $699.99）；官网评分 4.4（15 条）
 - 适配（官网原文）：
   - Fits almost all skid steers, loaders, and tractors such as the New Holland, Bobcat Skid Steer, and Kubota tractors.
@@ -11566,7 +11512,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0130-YITA｜YITAMOTOR 3 Point Tractor Ballast Box for Category 1 Tractors, 800 lbs Weight Ballast Height Box Attachment with 2'' Quick Trailer Hitch Receiver for Tractors, Loaders and Skid Steers, Green
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0130-p-6804.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0130-p-6804.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $499.99）；官网评分 4.72（18 条）
 - 适配（官网原文）：
   - Fits 3-point category 1 tractor and skid steers.
@@ -11592,7 +11538,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0135-YITA｜YITAMOTOR 42" Tow Behind Lawn Sweeper Leaf Collector Sweeper for Lawn
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-tow-behind-lawn-sweeper-0135-p-6833.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-tow-behind-lawn-sweeper-0135-p-6833.html（资料抓取 2026-12-21）
 - 价格：$249.99（标示原价 $499.99）；官网评分 4.48（27 条）
 - 官网卖点（原文）：
   - Adjustable
@@ -11612,7 +11558,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0136-YITA｜YITAMOTOR 48" Tow Behind Lawn Sweeper Leaf Collector Sweeper for Lawn
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-tow-behind-lawn-sweeper-0136-p-6834.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-tow-behind-lawn-sweeper-0136-p-6834.html（资料抓取 2026-12-21）
 - 价格：$279.99（标示原价 $509.99）；官网评分 4.7（20 条）
 - 官网卖点（原文）：
   - 10'' Brush Diameter.
@@ -11629,13 +11575,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：48 inches Tow Behind Lawn Sweeper ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/chbfqabifc/SKU6834_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Will this product pick up sweetgum balls effectively?（2026-03-10）
     答：No, this lawn sweeper cannot effectively absorb chewing gum balls.
 
 #### OE-FRSSPF-0137-YITA｜YITAMOTOR 10 Cubic Feet Dump Cart Steel Dump Trailer
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0137-p-6835.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0137-p-6835.html（资料抓取 2026-12-21）
 - 价格：$230.99（标示原价 $399.99）；官网评分 4.67（15 条）
 - 官网卖点（原文）：
   - 500 Pound Capacity.
@@ -11655,7 +11601,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-FRSSPF-0179-YITA｜YITAMOTOR 3 Point Quick Hitch for Category 1 Tractor, 3000 lbs 3-Pt Attachment with 2" Receiver Trailer Hitch Adaptation with 5 Level Adjustable Bolt
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0179-p-6826.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-3-point-quick-hitch-0179-p-6826.html（资料抓取 2026-12-21）
 - 价格：$159.99（标示原价 $399.99）；官网评分 4.63（117 条）
 - 适配（官网原文）：
   - Compatible with CAT 1 3-Pt Tractor
@@ -11671,7 +11617,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：3 Point 2" Receiver Quick Hitch ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/lrxupcajmp/SKU6826_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（14 条，抓取 2026-12-14）：
+- 官网问答（14 条，抓取 2026-12-21）：
   - 问：Will it work on a1023e（2026-02-24）
     答：Yes,it fit to.
   - 问：Does this work with the JD 3025 Tractor? Thanks（2026-02-17）
@@ -11687,7 +11633,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0087｜YITAMOTOR 48.7" Adjustable Disc Bedder, Heavy Duty Garden Disc Plow Compatible for Category 1, 3 Point Quick Hitch for Tractor
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0087-p-6869.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0087-p-6869.html（资料抓取 2026-12-21）
 - 价格：$399.99（标示原价 $699.99）；官网评分 4.28（18 条）
 - 适配（官网原文）：
   - 3 POINT QUICK HITCH COMPATIBLE: The Category 1, 3 point disc bedder seamlessly integrates with tractor quick hitches.
@@ -11703,7 +11649,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0125+0273X2｜YITAMOTOR 4000lbs Skid Steer Pallet Fork Attachment, 48" Fork Blades and 45" Pallet Fork Frame for Loaders Tractors Quick Tach Mount
 
-- 链接：https://www.oedro.com/products/yitamotor-4000lbs-skid-steer-pallet-fork-attachment-48-inch-fork-blades-and-45-inch-pallet-fork-frame-for-loaders-tractors-quick-tach-mount-p-7184.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-4000lbs-skid-steer-pallet-fork-attachment-48-inch-fork-blades-and-45-inch-pallet-fork-frame-for-loaders-tractors-quick-tach-mount-p-7184.html（资料抓取 2026-12-21）
 - 价格：$759.99（标示原价 $1,099.99）；官网评分 4.2（15 条）
 - 适配（官网原文）：
   - The frontier pallet fork fits a slotted skid steer pallet fork frame for use with Kubota, John Deere, Bobcat skid steers loaders tractors.
@@ -11720,13 +11666,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Capacity＝4000lbs；Color＝Black；Condition＝100% brand new；Package Dimensions＝45 x 30 x 3 inches；Warranty＝1 Year
 - 包装清单：48" pallet fork blades ×2；45" pallet fork frame ×1
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Will this have the quick connect for use on a tractor?（2026-08-21）
     答：Yes. This pallet fork frame has a Universal Skid Steer Quick Attach (SSQA) connection and can be directly attached to tractors equipped with a skid-steer-style quick-attach system. Please confirm your tractor uses SSQA before purchasing.
 
 #### OE-YTFRPF-0139｜YITAMOTOR 60" ATV Tow Behind Lawn Rake Durable Corrosion Resistant Steel Pine Straw Rake
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-tow-behind-lawn-sweeper-0139-p-6842.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-tow-behind-lawn-sweeper-0139-p-6842.html（资料抓取 2026-12-21）
 - 价格：$225.99（标示原价 $509.99）；官网评分 4.54（24 条）
 - 适配（官网原文）：
   - Ideal For Yard Debris: A landscape rake is ideal for pine needles, straw, leaves, grass, and other yard debris.
@@ -11739,13 +11685,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Color＝Black；Overall Weight＝66.14lbs；Product dimension＝60.63*14.56*6.69 in；Rake material＝Durable steel；Weight＝71.21 lbs；Wheel Material＝Rubber；Working width＝60"(5ft)
 - 包装清单：60" ATV Tow Behind Lawn Rake ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/wbvdcxwiso/SKU6842_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：How far apart are the tines?（2026-03-14）
     答：About 2.4 inches/tooth pitch
 
 #### OE-YTFRPF-0172｜YITAMOTOR 4000lbs Pallet Fork Frame Attachment, 45" Skid Steer Pallet Fork Frame with 2" Hitch Receiver & Spear Sleeves for Loaders Tractors Quick Tach Mount
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0172-p-6845.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0172-p-6845.html（资料抓取 2026-12-21）
 - 价格：$520.99（标示原价 $899.99）；官网评分 4.4（15 条）
 - 适配（官网原文）：
   - Suitable for most loaders and tractors; Compatible with Bobcat Skid Steer, New Holland, and Kubota tractors; Ideal for handling most farm, factory, warehouse, and construction site work
@@ -11761,7 +11707,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0172+0273X2｜YITAMOTOR 4000lbs Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 48" Fork Blades for Loaders Tractors Quick Tach Mount
 
-- 链接：https://www.oedro.com/products/yitamotor-4000lbs-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-48-inch-fork-blades-for-loaders-tractors-quick-tach-mount-p-7261.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-4000lbs-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-48-inch-fork-blades-for-loaders-tractors-quick-tach-mount-p-7261.html（资料抓取 2026-12-21）
 - 价格：$729.99（标示原价 $1,099.99）；官网评分 4.67（101 条）
 - 适配（官网原文）：
   - The frontier pallet fork compatible with Bobcat Skid Steer, New Holland and Kubota tractors; Ideal for handling most farm, factory, warehouse and construction site work .
@@ -11778,7 +11724,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0178｜YITAMOTOR Skid Steer Quick Attach Adapter Universal Attachment Plate Quick Tach Conversion Adapter Mount Compatible for Kubota Bobcat
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-quick-attach-mount-plate-0178-p-6849.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-quick-attach-mount-plate-0178-p-6849.html（资料抓取 2026-12-21）
 - 价格：$315.99（标示原价 $499.99）；官网评分 4.64（112 条）
 - 适配（官网原文）：
   - Universal Skid Steer Mount Quick Tach Conversion Adapter Plate is compatible with most Bobcats, Kubota tractors & loaders, and widely used in agriculture, industry, and construction.
@@ -11793,13 +11739,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Capacity＝4000lbs；Color＝Red；Length＝34.45"- 49.21"(9.84" Adjustable Cross Brace length）；Material＝High Strength Spring Steel；Retractable Cross Brace Length＝9.84"；Thickness＝8mm；Weight＝‎110.23lbs
 - 包装清单：Quick Tach Conversion Adapter ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/coesqkdliu/SKU6849_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Will it fit la703 Kubota loader（2026-03-07）
     答：Yes,it fit to.
 
 #### OE-YTFRPF-0187｜YITAMOTOR Clamp on Debris Forks to 42" Bucket, Heavy Duty Pallet Fork 2500 lbs Capacity Fit for Loader Bucket Skidsteer Tractor
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0187-p-6850.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-clamp-on-0187-p-6850.html（资料抓取 2026-12-21）
 - 价格：$239.99（标示原价 $399.99）；官网评分 4.76（25 条）
 - 适配（官网原文）：
   - Used widely in farms, factories, and warehouses for highly efficient mechanical loading/unloading, stacking, and short-distance transportation, the pallet fork easily handles palletized loads.
@@ -11821,13 +11767,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Fork length＝21"；Number of forks＝4；Total fork length＝31"；Weight＝77.03 lbs；Weight capacity＝2500 lbs；Width＝42"
 - 包装清单：Clamp on pallet forks ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/rfjrupdbcc/SKU6850_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：are he forks powder coated or painted/（2025-07-24）
     答：This product features a powder-coated finish.
 
 #### OE-YTFRPF-0195｜YITAMOTOR ATV/UTV Scrape Blade Implement 42" Tow Behind Box Scraper 2" Inside Diameter Fits ATV/UTV Manual Implement Lift
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0195-p-6876.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0195-p-6876.html（资料抓取 2026-12-21）
 - 价格：$229.99（标示原价 $409.99）；官网评分 4.53（19 条）
 - 适配（官网原文）：
   - 42" Tow Behind Box Scraper Blade "2 ID Fits ATV/UTV Manual Implement Lift
@@ -11844,7 +11790,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0196｜YITAMOTOR Detachable Cultivator Manual Implement 6 Scarifier Shanks Fit For ATV/UTV Steel
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0196-p-6852.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-forks-cart-0196-p-6852.html（资料抓取 2026-12-21）
 - 价格：$249.99（标示原价 $509.99）；官网评分 4.53（17 条）
 - 适配（官网原文）：
   - 6 Scarifier Shank Fits ATV/UTV Manual Implement Lift ATV/UTV Plow Implement
@@ -11866,7 +11812,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0201｜YITAMOTOR ATV UTV 6 x 3 Feet Heavy Duty Durable Drag Mat Zinc and Steel Mesh Field Surface Leveling Drag Mat for Manual or Vehicle Pulling
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0201-p-6878.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0201-p-6878.html（资料抓取 2026-12-21）
 - 价格：$149.99（标示原价 $309.99）；官网评分 4.4（15 条）
 - 适配（官网原文）：
   - This drag mat offers a wide range of uses, including leveling driveways, yards, and baseball diamonds, grading fine soil, creating food plots, maintaining parking lots, and handling infield jobs with ease.
@@ -11884,7 +11830,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0208｜YITAMOTOR 72" Durable Powder Coated Steel Pine Straw Rake Steel Spring Landscape Rake Attaches to Cat 0 Cat 1,3 Point Hitch for Tractor, Yellow
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0208-p-6881.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0208-p-6881.html（资料抓取 2026-12-21）
 - 价格：$329.99（标示原价 $509.99）；官网评分 4.58（24 条）
 - 适配（官网原文）：
   - The rake conveniently attaches to a Class 0 or Class 1 3-point suspension, enabling easy connection to a trailer or tractor when working on larger areas. With its durable powder-coated steel construction, this 3-point, 72-inch pine rake enables you to accomplish yard work quickly and effectively.
@@ -11903,7 +11849,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0213｜YITAMOTOR 45" Pallet Fork Frame, 4000lbs Skid Steer Pallet Fork Frame for Kubota Bobcat Skid Steer Quick Tach Loaders Tractors, 2" Receiver Hitch
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0213-p-6883.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0213-p-6883.html（资料抓取 2026-12-21）
 - 价格：$509.99（标示原价 $609.99）；官网评分 4.65（106 条）
 - 适配（官网原文）：
   - This Pallet Fork Frame is compatible with a wide range of skid steers, loaders, and tractors, including popular models such as New Holland, Bobcat Skid Steer, and Kubota tractors. It features a universal skid steer style quick connect for easy attachment.
@@ -11920,13 +11866,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
   - Built using Q235 heavy-duty steel, this sliding frame can handle a weight capacity of up to 4000 lbs
 - 规格：Brand＝YITAMOTOR；Color＝Black；Dimension＝46.85 x 35.43 x7.28 inches；Frame length＝45.47"；Material＝Q235 steel；Overall Hight of Frame＝34.52"；Weight＝123.46lbs；Weight capacity＝4000lbs
 - 包装清单：45-inch Pallet Fork Frame w/ 2" Receiver ×1
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Is this pallet fork frame designed to be used with class II fork with a 16\" carriage? Thank you.（2025-07-24）
     答：Yes, it fits to.
 
 #### OE-YTFRPF-0215｜YITAMOTOR 4000lbs Pallet Fork Frame, 46" Skid Steer Pallet Fork Frame for Kubota Bobcat Skid Steer Loaders Tractors, Green Steel
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0215-p-6859.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-pallet-forks-extension-clamp-0215-p-6859.html（资料抓取 2026-12-21）
 - 价格：$429.99（标示原价 $899.99）；官网评分 4.61（117 条）
 - 适配（官网原文）：
   - This Pallet Fork Frame is suitable for skid steer, tractor, and loaders such as Bobcat, Kubota and John Deere
@@ -11942,7 +11888,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0218｜YITAMOTOR Aluminum Tri-Fold Ramp with Treads, 1500 lbs ATV Ramp, Folding Loading Ramp with Load Strap for Motorcycle, Trailer, Tractor, Truck, ATV/UTV, Lawnmower, Snow Blower, 69" x 44", 1pc
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0218-p-6884.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-0218-p-6884.html（资料抓取 2026-12-21）
 - 价格：$269.99（标示原价 $499.99）；官网评分 4.67（18 条）
 - 适配（官网原文）：
   - These portable ramps are versatile and essential for a wide range of outdoor activities. They can be used with ATVs, UTVs, pickup trucks, trailers, motorcycles, dirt bikes, lawn mowers, snow blowers, and more.
@@ -11961,7 +11907,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0246｜YITAMOTOR® Double Folding Security Gate, 85" H x 150" W, Steel Accordion Design, 360° Rolling, Barricade Gate with Keys, Aluminium Mesh
 
-- 链接：https://www.oedro.com/products/-p-7155.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7155.html（资料抓取 2026-12-21）
 - 价格：$239.99（标示原价 $699.99）；官网评分 4.4（15 条）
 - 官网卖点（原文）：
   - Double Folding Design: The security gate features a double folding design with a retractable door width structure, offering versatility and adaptability; The gate expands to 85" in height and 150" in width, providing extensive coverage for entrances and doorways
@@ -11976,7 +11922,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0263｜YITAMOTOR® Mini Skid Steer Receiver Hitch Mount Plate, 1/4" Thick, Toro Dingo Quick Tach Mount, 2" Receiver Hitch; Weld-On or Bolt Surface, for Lightweight Towing
 
-- 链接：https://www.oedro.com/products/-p-7157.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/-p-7157.html（资料抓取 2026-12-21）
 - 价格：$129.99（标示原价 $399.99）；官网评分 4.39（18 条）
 - 适配（官网原文）：
   - Users have found these skid steer attachments invaluable for farm tasks, from hauling chopped wood to towing logs and posts. With a durable paint finish, it withstands the rigors of tough outdoor work.
@@ -11993,7 +11939,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0270｜YITAMOTOR 39" Hay Spear Bale Spears Universal HD Front Skid Steer Tractor Loader Bucket Attachment, 3000 LB Capacity
 
-- 链接：https://www.oedro.com/products/yitamotor-39-inch-hay-spear-bale-spears-universal-hd-front-skid-steer-tractor-loader-bucket-attachment-3000-lb-capacity-p-7579.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-39-inch-hay-spear-bale-spears-universal-hd-front-skid-steer-tractor-loader-bucket-attachment-3000-lb-capacity-p-7579.html（资料抓取 2026-12-21）
 - 价格：$299.99（标示原价 $569.99）；官网评分 4.87（15 条）
 - 适配（官网原文）：
   - Effortless handling of hay, greatly improving work efficiency and saving time and effort in agricultural, landscaping, yard, and pasture applications.
@@ -12014,7 +11960,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0271｜YITAMOTOR 2000 LBS Heavy Duty Platform Truck Push Cart Dolly, Foldable Large Flatbed Cart with 6" Swivel Wheels, Steel Platform Dolly Moving Cart Hand Truck for Groceries, Garage (36" x 24")
 
-- 链接：https://www.oedro.com/products/yitamotor-2000-lbs-heavy-duty-platform-truck-push-cart-dolly-foldable-large-flatbed-cart-with-6-inch-swivel-wheels-steel-platform-dolly-moving-cart-hand-truck-for-groceries-garage-36-inch-x-24-inch-p-7386.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-2000-lbs-heavy-duty-platform-truck-push-cart-dolly-foldable-large-flatbed-cart-with-6-inch-swivel-wheels-steel-platform-dolly-moving-cart-hand-truck-for-groceries-garage-36-inch-x-24-inch-p-7386.html（资料抓取 2026-12-21）
 - 价格：$199.99（标示原价 $309.99）；官网评分 4.88（8 条）
 - 官网卖点（原文）：
   - 2000 LBS Weight Capacity: This heavy duty platform truck is built for tough jobs; Its steel frame and 6" rubber-armored wheels conquer 2000 lbs loads—hauls machinery, pallets, or materials easily; The diamond-tread surface ensures zero slippage
@@ -12029,7 +11975,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0272｜YITAMOTOR 2000lbs Platform Truck Cart with Cage, 6-in-1 Foldable Heavy Duty Hand Truck Flatbed Cart with 6" Swivel Casters, Multi-Functional Push Dolly for Grocery, Laundry, Warehouse, Storage
 
-- 链接：https://www.oedro.com/products/yitamotor-2000lbs-platform-truck-cart-with-cage-6-in-1-foldable-heavy-duty-hand-truck-flatbed-cart-with-6-inch-swivel-casters-multi-functional-push-dolly-for-grocery-laundry-warehouse-storage-p-7387.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-2000lbs-platform-truck-cart-with-cage-6-in-1-foldable-heavy-duty-hand-truck-flatbed-cart-with-6-inch-swivel-casters-multi-functional-push-dolly-for-grocery-laundry-warehouse-storage-p-7387.html（资料抓取 2026-12-21）
 - 价格：$209.99（标示原价 $409.99）；官网评分 4.67（61 条）
 - 官网卖点（原文）：
   - 6-in-1 Design: With YITAMOTOR folding cage cart, you'll meet all moving needs; Its 4-side cage can be adjusted, accommodating balls/buckets when closed, and heavy items when open; This cart can be transformed into a semi-open cart, three-sided cart, four-sided mesh cage car, double-decker cart, U-shaped cart, or flatbed cart to meet various needs
@@ -12046,7 +11992,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0275+0276+0277｜YITAMOTOR Forklift Mobile Crane 6000lbs/3T Capacity,Adjustable Hoist Pivoting Forklift Jib Boom Crane Forklift Lifting Attachment 2 Hooks Hoisting Attachment for Forklift
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-14951-p-6872.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-14951-p-6872.html（资料抓取 2026-12-21）
 - 价格：$1,249.99（标示原价 $2,099.99）；官网评分 4.54（24 条）
 - 适配（官网原文）：
   - With this multifunctional forklift mobile crane, your forklift quickly transforms into a versatile lifting machine. It can handle an array of tasks, including hoisting, cargo loading and unloading, and debris clearing on construction sites.
@@ -12062,13 +12008,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Color＝Yellow；Item weight＝311.069 lbs；Material＝Heavy duty steel；Product dimension＝130.5 x 19.5 x 17.5 inches；Weight capacity＝6000lbs
 - 包装清单：Forklift Mobile Crane ×1；Hooks ×2
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/whshdsovbu/SKU6872_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：When the jib boom is fully extended, what is the lifting weight capacity? Do you have a specification sheet with this information?（2025-05-27）
     答：Made of heavy-duty steel, this forklift crane has a powerful load-bearing capacity and can easily lift up to 6000 pounds or 3 tons.
 
 #### OE-YTFRPF-0278+0279｜YITAMOTOR Fork Mounted Telescoping Crane Jib Boom 5500lb Lift Capacity, Manual Telescopes 31in-79in for Warehouse or Factories
 
-- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-2526-p-6887.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-universal-hitch-pallet-fork-tractors-2526-p-6887.html（资料抓取 2026-12-21）
 - 价格：$899.99（标示原价 $1,099.99）；官网评分 4.4（15 条）
 - 适配（官网原文）：
   - Made from heavy-duty steel with a thickness of 0.5", this crane attachment is built to withstand professional construction and industrial jobs. It is a durable piece of hardware that can handle tough tasks.
@@ -12089,7 +12035,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0290｜YITAMOTOR 60 lb Walk Behind Lawn and Garden Spreader for Seeds and Fertilizer with Easy to Use Flow Control
 
-- 链接：https://www.oedro.com/products/yitamotor-60-lb-walk-behind-lawn-and-garden-spreader-for-seeds-and-fertilizer-with-easy-to-use-flow-control-p-7390.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-60-lb-walk-behind-lawn-and-garden-spreader-for-seeds-and-fertilizer-with-easy-to-use-flow-control-p-7390.html（资料抓取 2026-12-21）
 - 价格：$85.99（标示原价 $199.99）；官网评分 4.8（10 条）
 - 官网卖点（原文）：
   - High Capacity‌: With a 60 lb (25 kg)/20L capacity, this spreader tackles large-scale jobs in a single pass, saving you time and effort.
@@ -12102,13 +12048,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Color＝Black; Green；Item model number＝60lb；Item weight＝10.11 pounds；Material＝Plastic; Steel；Package dimension＝19 x 25 x 16 inches
 - 包装清单：Walk Behind Lawn and Garden Spreader ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fzdizatigk/SKU7390_Installation_Guide_1.pdf>)
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Are the wheels pneumatic or plastic?（2026-10-07）
     答：The material of these wheels is rubber.
 
 #### OE-YTFRPF-0291｜YITAMOTOR Tow Behind Lawn & Garden Broadcast Spreader for Seed Holds up to 130 lbs with 13" Pneumatic Tires and Adjustable Flow Control Lever,for Fertilizer, Grass Seed, Salt, Ice Melt, Lawn
 
-- 链接：https://www.oedro.com/products/yitamotor-tow-behind-lawn-and-garden-broadcast-spreader-for-seed-holds-up-to-130-lbs-with-13-inch-pneumatic-tires-and-adjustable-flow-control-leverfor-fertilizer-grass-seed-salt-ice-melt-lawn-p-7391.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-tow-behind-lawn-and-garden-broadcast-spreader-for-seed-holds-up-to-130-lbs-with-13-inch-pneumatic-tires-and-adjustable-flow-control-leverfor-fertilizer-grass-seed-salt-ice-melt-lawn-p-7391.html（资料抓取 2026-12-21）
 - 价格：$159.99（标示原价 $309.99）；官网评分 4.78（9 条）
 - 官网卖点（原文）：
   - High-Capacity Durable Hopper‌:Built to tackle big jobs with a 130 lb. capacity, this rust-proof poly construction resists dents and impacts. Cover 15,000 sq ft per load and cut downtime good for seed, fertilizer, ice melt, and more.
@@ -12127,7 +12073,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0293+0273x2｜YITAMOTOR 4000lbs Universal Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 48" Fork Blades, Quick Attach Pallet Fork for Tractors Loaders
 
-- 链接：https://www.oedro.com/products/yitamotor-4000lbs-universal-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-48-inch-fork-blades-quick-attach-pallet-fork-for-tractors-loaders-p-7890.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-4000lbs-universal-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-48-inch-fork-blades-quick-attach-pallet-fork-for-tractors-loaders-p-7890.html（资料抓取 2026-12-21）
 - 价格：$709.99（标示原价 $899.99）；官网评分 4.72（95 条）
 - 适配（官网原文）：
   - This pallet fork frame is compatible with a wide range of loaders and tractors, including popular brands such as Bobcat Skid Steer, New Holland, and Kubota tractors. It is an ideal tool for various applications in farm, factory, warehouse, and construction site work.
@@ -12143,32 +12089,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Color＝Black；Material＝Alloy steel；Package dimension＝23.4 x 38 x 45.4 inches；Power Source＝Hand_powered；Warranty＝1 Year；Weight capacity＝4000lbs
 - 包装清单：48" Fork Blades ×2；45" Pallet Fork Frame ×1
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Will this fit a 2025 Kubota M7060 tractor. The loader is a Kubota LA 1154A.（2025-10-06）
     答：The Kubota LA1154A loader is equipped with a Quick Attach interface, which is compatible with the design of YITAMOTOR pallet forks.
 
-#### OE-YTFRPF-0295+0274X2｜YITAMOTOR 2500 lbs Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 42" Fork Blades for Loaders Tractors Quick Tach Mount
-
-- 链接：https://www.oedro.com/products/yitamotor-2500-lbs-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-42-inch-fork-blades-for-loaders-tractors-quick-tach-mount-p-9459.html（资料抓取 2026-12-14）
-- 价格：$749.99（标示原价 $899.99）；官网评分 4.64（11 条）
-- 适配（官网原文）：
-  - Suitable for most loaders and tractors; Compatible with Bobcat Skid Steer, New Holland and Kubota tractors; Ideal for handling most farm, warehouse and construction site work
-- 官网卖点（原文）：
-  - Heavy Duty Steel: YITAMOTOR skid steer pallet fork frame is made from heavy-duty grade 50 steel that can withstand up to 2,500 pounds pulling force, enabling you to effortlessly carry heavy objects
-  - Double Protection: The joint use of powder coating and painted finish makes us stand out from other single finish applied alternatives; This double application grants a robust & smooth surface that has impressive rust & scratch resistance
-  - Adjustable Pallet Fork Blades: The pallet fork frame is a quick connect skid steer that can be directly installed to the machine. The pallet fork blade can be freely moved on the skid steer frame, and the distance can be adjusted within a 17"-37" range on the frame; The extended top bracket reduces timber slipping risk during handling
-  - Extensive Compatibility: Suitable for most loaders and tractors; Compatible with Bobcat Skid Steer, New Holland and Kubota tractors; Ideal for handling most farm, warehouse and construction site work
-  - Specifications: The pallet fork frame's total weight: 112 lbs, total length: 45", total width: 4"; The total weight of pallet forks: 150 lbs, length: 42", width: 4", height: 22". We will reply to any of your questions via Amazon email within 24 hours. Note: Ships in 3 packages, may arrive separately
-- 可直接引用的数字（官网原句）：
-  - Specifications: The pallet fork frame's total weight: 112 lbs, total length: 45", total width: 4"; The total weight of pallet forks: 150 lbs, length: 42", width: 4", height: 22".
-  - We will reply to any of your questions via Amazon email within 24 hours.
-- 规格：Brand＝YITAMOTOR；Color＝Black；Material＝Alloy steel；Package Dimensions＝3.54 x 1.18 x 42.12 inches；Power Source＝Hand_powered；Warranty＝1 Year；Weight capacity＝2500 lbs
-- 包装清单：42" Fork Blades ×2；45" Pallet Fork Frame ×1
-- 商品页质保：1 Year
-
 #### OE-YTFRPF-0296+0273x2｜YITAMOTOR 4000 lbs Skid Steer Pallet Fork Attachment, 45" Fork Frame with 48" Fork Blades for Kubota Bobcat Loaders, Tractors & Skid Steers
 
-- 链接：https://www.oedro.com/products/yitamotor-45-inch-skid-steer-pallet-fork-frame-pallet-forks-4000lbs-48-inch-fork-blades-for-kubota-bobcat-skid-steer-quick-tach-loaders-tractors-p-7891.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-45-inch-skid-steer-pallet-fork-frame-pallet-forks-4000lbs-48-inch-fork-blades-for-kubota-bobcat-skid-steer-quick-tach-loaders-tractors-p-7891.html（资料抓取 2026-12-21）
 - 价格：$759.99（标示原价 $899.99）；官网评分 4.68（95 条）
 - 适配（官网原文）：
   - This Pallet Fok Frame is compatible with a wide range of skid steers, loaders, and tractors, including models from New Holland, Bobcat, and Kubota. It features a universal skid steer-style quick connect system, allowing for easy and secure attachment.
@@ -12186,13 +12113,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Color＝Black；Material＝Metal；Package Dimensions＝‎47 x 37 x 7.8 inches；Power Source＝Hand_powered；Warranty＝1 Year；Weight capacity＝4000lbs
 - 包装清单：48" Fork Blades ×2；45" Pallet Fork Frame ×1
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Do these forks fit 2025 Kubota bx23（2025-10-19）
     答：Not fit to.
 
 #### OE-YTFRPF-0298+0273x2｜YITAMOTOR 4000lbs HD Skid Steer Pallet Fork Attachment, 45" Pallet Fork Frame with 48" Fork Blades for Tractors Quick Tach Mount,Orange
 
-- 链接：https://www.oedro.com/products/yitamotor-4000lbs-hd-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-48-inch-fork-blades-for-tractors-quick-tach-mountorange-p-7738.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-4000lbs-hd-skid-steer-pallet-fork-attachment-45-inch-pallet-fork-frame-with-48-inch-fork-blades-for-tractors-quick-tach-mountorange-p-7738.html（资料抓取 2026-12-21）
 - 价格：$749.99（标示原价 $899.99）；官网评分 4.71（97 条）
 - 适配（官网原文）：
   - Easily attach this Pallet Fork Frame to a wide range of skid steers, loaders, and tractors including popular models like New Holland, Bobcat Skid Steer, and Kubota tractors.
@@ -12215,7 +12142,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTFRPF-0307+0273x2｜YITAMOTOR Skid Steer Pallet Forks, 4000 Lbs Heavy-Duty Quick Attach Pallet Forks, 45" Pallet Fork Frame with 48" Fork Blades, Compatible with Bobcat, New Holland, Kubota
 
-- 链接：https://www.oedro.com/products/yitamotor-skid-steer-pallet-forks-4000-lbs-heavy-duty-quick-attach-pallet-forks-45-inch-pallet-fork-frame-with-48-inch-fork-blades-compatible-with-bobcat-new-holland-kubota-p-7892.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-skid-steer-pallet-forks-4000-lbs-heavy-duty-quick-attach-pallet-forks-45-inch-pallet-fork-frame-with-48-inch-fork-blades-compatible-with-bobcat-new-holland-kubota-p-7892.html（资料抓取 2026-12-21）
 - 价格：$729.99（标示原价 $899.99）；官网评分 4.68（100 条）
 - 适配（官网原文）：
   - This Pallet Fork Frame is designed to fit most skid steers, loaders, and tractors, including popular brands like New Holland, Bobcat Skid Steer, and Kubota. It features a universal skid steer style quick connect for easy attachment.
@@ -12230,17 +12157,17 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 规格：Brand＝YITAMOTOR；Color＝Green；Material＝Metal；Package Dimensions＝40 x 8 x 47 inches；Power Source＝Hand_powered；Warranty＝1 Year；Weight capacity＝4000lbs
 - 包装清单：48" Fork Blades ×2；45" Pallet Fork Frame ×1
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：How thick are the forks?What is the total weight?（2025-08-16）
     答：The pallet fork\'s total weight: 99.21 lbs, overall length: 48 inches, overall width: 4 inches, overall height: 22 inches, thickness: 8mm.
   - 问：Will this fit on a john deere 640 loader（2025-08-13）
     答：If your JD 640 is an SSQA interface, you can install it directly, but be careful not to exceed the load limit.
 
-## 拖车后视镜（54）
+## 拖车后视镜（53）
 
 #### OE-CETM-0083-YITA｜YITAMOTOR Towing Mirrors For 88-98 Chevy GMC, C/K 1500 2500 3500 Pickup Truck
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0083-p-5961.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0083-p-5961.html（资料抓取 2026-12-21）
 - 价格：$86.99（标示原价 $199.99）；官网评分 4.7（103 条）
 - 适配（官网原文）：
   - 1988-1998 Chevy GMC C/K 1500
@@ -12264,7 +12191,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETM-0086-yita｜YITAMOTOR Tow Mirrors 02-08 Dodge RAM 1500 03-09 Dodge RAM 2500 3500 Power Heated Dual Lenses Flip-Up Side Mirror
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-black-towing-mirror-0086-p-6342.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-black-towing-mirror-0086-p-6342.html（资料抓取 2026-12-21）
 - 价格：$125.99（标示原价 $309.99）；官网评分 4.74（19 条）
 - 适配（官网原文）：
   - 2002-2008 Dodge RAM 1500
@@ -12283,7 +12210,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETMTM-0000-yita｜YITAMOTOR Towing Mirror Compatible with 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 Toyota Tundra, Power Adjusted Heated Turn Signal Light Manual Telescoping and Folding Black
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-fold-tow-mirrors-0000-p-5963.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-fold-tow-mirrors-0000-p-5963.html（资料抓取 2026-12-21）
 - 价格：$164.99（标示原价 $399.99）；官网评分 4.4（35 条）
 - 适配（官网原文）：
   - Compatible with 2007-2017 Toyota Tundra
@@ -12304,7 +12231,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-CETMTM-0004-YITA｜YITAMOTOR Towing Mirrors compatible for 1999-2007 Ford F250 F350 F450 F550 Super Duty Tow Mirror Power Heated with Turn Signal Light 1999 2000 2001 2002 2003 2004 2005 2006 2007
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-powered-towing-mirrors-0004-p-6655.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f250-powered-towing-mirrors-0004-p-6655.html（资料抓取 2026-12-21）
 - 价格：$171.99（标示原价 $399.99）；官网评分 4.69（16 条）
 - 适配（官网原文）：
   - 1999-2007 Ford F-250 Super Duty
@@ -12334,7 +12261,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-002_XS1Y｜YITAMOTOR Towing Mirrors Compatible with Ford F150 Power Heated with LED Signal and Puddle Light Tow Mirrors (Pair set), Replacement for 2007-2014 Ford F150 Series Pickup
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-tow-mirrors-0001-p-5957.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-tow-mirrors-0001-p-5957.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $239.99）；官网评分 4.7（91 条）
 - 适配（官网原文）：
   - 2007-2014 Ford F-150 (Not Fit 2004 Heritage)
@@ -12353,13 +12280,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Driver left side tow mirror ×1；Passenger right side tow mirror ×1；Mounting hardwares ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/unzspywdyb/SKU5957_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：My truck does not have puddle lights, Will these mirrors fit and the other features work?（2024-05-09）
     答：maybe not
 
 #### OE-MR-003_XS1K｜YITAMOTOR Power-heated Tow Mirrors For 2007-2013 Chevy Silverado/GMC Sierra 1500, 2008-2014 2500/3500
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-power-tow-mirrors-0002-p-6216.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-power-tow-mirrors-0002-p-6216.html（资料抓取 2026-12-21）
 - 价格：$100.99（标示原价 $299.99）；官网评分 4.67（58 条）
 - 适配（官网原文）：
   - 2007 - 2013 Chevy Silverado 1500 Models Only
@@ -12380,7 +12307,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-003_XS1T｜YITAMOTOR Power-heated Towing Mirrors For 2007-2013 Chevy Silverado/GMC Sierra 1500, 2008-2014 2500/3500
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-gmc-power-tow-mirrors-0002-p-6219.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-gmc-power-tow-mirrors-0002-p-6219.html（资料抓取 2026-12-21）
 - 价格：$100.99（标示原价 $299.99）；官网评分 4.61（41 条）
 - 官网卖点（原文）：
   - FITMENT - Compatible with Chevy Silverado GMC Sierra 2007 - 2013 all models (Just 2007 New Body Style), 2007 - 2013 Compatible with Chevy Tahoe / Suburban / Avalanche, 2007-2013 GMC Yukon/Yukon XL/Yukon Denali, 2014 Compatible with Chevy Silverado 2500HD 3500HD (Heavy Duty Models Only) (Not fit models with power fold / memory functions)
@@ -12396,7 +12323,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-004_XS1Y｜YITAMOTOR Towing Mirrors Compatible with Chevy GMC 1999-2006 Silverado Sierra (2007 Classic Only) , 2000-2006 Chevy Tahoe Suburban 1500 2500 GMC Yukon XL Truck
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-tahoe-black-towing-mirrors-0004-p-6335.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-tahoe-black-towing-mirrors-0004-p-6335.html（资料抓取 2026-12-21）
 - 价格：$89.99（标示原价 $199.99）；官网评分 4.67（36 条）
 - 适配（官网原文）：
   - 1999-2006 Chevy Silverado GMC Sierra
@@ -12424,7 +12351,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-005_XS1Y｜YITAMOTOR Compatible with 2003-2006 Chevy Silverado Tahoe GMC Sierra Extendable Tow Mirrors, Powered Heated with Arrow Signal Light
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-fold-tow-mirrors-0005-p-5952.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-fold-tow-mirrors-0005-p-5952.html（资料抓取 2026-12-21）
 - 价格：$142.99（标示原价 $399.99）；官网评分 4.51（41 条）
 - 适配（官网原文）：
   - 2003-2006 Chevy Silverado Pickup all models
@@ -12456,7 +12383,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-005_xS1ta｜YITAMOTOR Compatible with 2003-2006 Chevy Silverado Tahoe GMC Sierra Extendable Tow Mirrors, Powered Heated with Arrow Signal Light
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0005-p-5945.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0005-p-5945.html（资料抓取 2026-12-21）
 - 价格：$142.99（标示原价 $209.99）；官网评分 4.46（37 条）
 - 适配（官网原文）：
   - 2003-2006 Chevy Silverado Pickup all models
@@ -12489,7 +12416,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-006_xS1a｜YITAMOTOR Towing Mirrors Pair For 88-98 Chevy GMC C/K 1500 2500 3500 Pickup Manual Extendable Side
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0006-p-5959.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0006-p-5959.html（资料抓取 2026-12-21）
 - 价格：$82.99（标示原价 $299.99）；官网评分 4.71（102 条）
 - 适配（官网原文）：
   - for 1988-1998 Chevy C1500 GMC C1500
@@ -12516,7 +12443,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-010_xS1t｜YITAMOTOR Towing Mirrors Compatible with 07-14 Chevrolet Silverado GMC Sierra Cadillac Yukon Tahoe Power Heated Telescoping LED Arrow Signal Light Side Mirrors Pair Set
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0010-p-5950.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0010-p-5950.html（资料抓取 2026-12-21）
 - 价格：$121.99（标示原价 $399.99）；官网评分 4.83（24 条）
 - 官网卖点（原文）：
   - Power-heated Function
@@ -12534,7 +12461,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-012_XS1E｜YITAMOTOR 2007-2013 Chevy Silverado Tahoe Suburban Sierra Chrome Powered Towing Mirrors, w/Heated+LED Turn Signal
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-tahoe-tow-mirrors-0012-p-5951.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-tahoe-tow-mirrors-0012-p-5951.html（资料抓取 2026-12-21）
 - 价格：$179.99（标示原价 $399.99）；官网评分 4.63（32 条）
 - 适配（官网原文）：
   - 2007 Chevy Silverado Pickup new body style models
@@ -12561,7 +12488,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-012_xS1y｜YITAMOTOR 2007-2013 Chevy Silverado Tahoe Suburban Sierra Towing Mirrors, Power Heated & LED Turn Signal
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-tahoe-suburban-tow-mirrors-0012-p-5956.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-tahoe-suburban-tow-mirrors-0012-p-5956.html（资料抓取 2026-12-21）
 - 价格：$179.99（标示原价 $239.99）；官网评分 4.61（33 条）
 - 适配（官网原文）：
   - 2007 Chevy Silverado Pickup new body style models
@@ -12588,7 +12515,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-013_XS1Y｜YITAMOTOR Towing Mirrors Compatible with 2003-2006 Chevy Silverado GMC Sierra Tahoe Suburban Avalanche, 03-06 Tow Mirror Yukon XL Denali Escalade, Power Heated Adjustable LED Arrow Turn Signal Chrome
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0013-p-5954.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0013-p-5954.html（资料抓取 2026-12-21）
 - 价格：$150.99（标示原价 $399.99）；官网评分 4.73（30 条）
 - 适配（官网原文）：
   - 2003-2006 Chevy Silverado Pickup all models
@@ -12613,7 +12540,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-014_XS1EA｜YITAMOTOR Towing Mirrors Compatible for 99-07 Ford F250/F350/F450/F550 Super Duty, 01-05 Excursion Pair Set Extendable Smoke Power Heated with Signal Light Side Mirrors
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-super-duty-tow-mirrors-0014-p-5948.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-super-duty-tow-mirrors-0014-p-5948.html（资料抓取 2026-12-21）
 - 价格：$171.99（标示原价 $309.99）；官网评分 4.7（33 条）
 - 适配（官网原文）：
   - 1999-2007 Ford F-250 Super Duty models
@@ -12638,7 +12565,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-033_XS1E｜YITAMOTOR Towing Mirrors Compatible with 1994-2001 Dodge Ram 1500, 1994-2002 Dodge Ram 2500 3500 Manual Flip-Up Folding with Support Brackets Tow Mirrors
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-manual-towing-mirrors-0032-p-6217.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-manual-towing-mirrors-0032-p-6217.html（资料抓取 2026-12-21）
 - 价格：$112.99（标示原价 $299.99）；官网评分 4.54（52 条）
 - 适配（官网原文）：
   - 1994-2001 Dodge Ram 1500
@@ -12662,7 +12589,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-033_XS1K｜YITAMOTOR Tow Mirrors for 94-01 Dodge Ram 1500 94-02 Ram 2500 3500 Manual Adjusted | Manual Flip-up Manual Fold
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-fold-towing-mirrors-0032-p-6220.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-fold-towing-mirrors-0032-p-6220.html（资料抓取 2026-12-21）
 - 价格：$112.99（标示原价 $209.99）；官网评分 4.77（26 条）
 - 官网卖点（原文）：
   - Manual Operation-main mirror, 8" x 11" glass size
@@ -12677,7 +12604,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR-038_XS1E｜YITAMOTOR Towing Mirrors compatible for 1999-2007 Ford F250 F350 F450 F550 Super Duty Tow Mirrors Power Heated with Turn Signal Light Side Mirrors
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-super-duty-tow-mirrors-0036-p-5946.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-super-duty-tow-mirrors-0036-p-5946.html（资料抓取 2026-12-21）
 - 价格：$171.99（标示原价 $309.99）；官网评分 4.64（61 条）
 - 适配（官网原文）：
   - 1999-2007 Ford F-250 Super Duty
@@ -12696,30 +12623,15 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Driver left side tow mirror ×1；Passenger right side tow mirror ×1；Mounting hardwares ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/cvbbxdvmsl/SKU5946_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：Do the small bottom mirrors adjust by hand?（2026-12-06）
     答：Yes, the small lower convex mirrors adjust by hand. The larger upper mirrors are power-adjustable.
   - 问：Will these fit 2000 Ford F350 V10 crew cab（2025-06-05）
     答：Yes, it fits to.
 
-#### OE-MR-048_XS1E｜YITAMOTOR Towing Mirrors Compatible with Chevy Silverado Tahoe Suburban Avalanche GMC Sierra Yukon Cadillac Escalade 2003-2006 Power Heated LED Signal Lamp Clearance Light Black Pair Mirrors
-
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0046-p-5949.html（资料抓取 2026-12-14）
-- 价格：$149.99（标示原价 $309.99）；官网评分 4.68（31 条）
-- 官网卖点（原文）：
-  - Dual Glass Design: Power-adjusted upper mirror glass+ manual adjusted lower mirror glass, help you expand the field of view.
-  - Manual Telescoping Function: Extended from 18.5 inches to 21.6 inches for a wider view, enhancing driving safety.
-  - Power-heated Upper Mirrors: To defog and defrost by itself, super convenient on a rainy or foggy day.
-  - Lights: Built-In amber LED turn signal lights to reduce the risk of an accident by alerting other people that you are changing lanes, reducing the risk of an accident. clearance light included.
-  - Aluminum Triangle Base: The towing mirrors can stably be installed on your vehicle as they adopt classic triangle construction, durable aluminum base, and pre-installed studs.
-- 规格：Adjustment method＝Power；Brand＝YITAMOTOR；Color＝Black；Dual glass＝Flat Glass; Convex glass；Material＝Black textured abs plastic；Oem part number＝20862099; 20862098；Placement＝Left; Right；Special features＝Clearance lamp, extendable, led arrow light, heated, led signal light；Warranty＝1 Year
-- 包装清单：Driver left side tow mirror ×1；Passenger right side tow mirror ×1；Mounting hardwares ×1
-- 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/bcekdatcqf/SKU5949_Installation_Guide_1.pdf>)
-- 商品页质保：1 Year
-
 #### OE-MR-050_XS1E｜YITAMOTOR 2007-2014 Chevy Silverado GMC Sierra Extendable Towing Mirrors Power Heated LED Turn Signal
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-power-tow-mirrors-0052-p-6218.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-power-tow-mirrors-0052-p-6218.html（资料抓取 2026-12-21）
 - 价格：$152.99（标示原价 $299.99）；官网评分 4.7（20 条）
 - 适配（官网原文）：
   - 2007 Chevy Silverado Pickup new body style models
@@ -12749,7 +12661,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR01006W01_XS1Y｜YITAMOTOR Tow Mirrors Pair For 1999-2007 Ford F250 F350 Super Duty Power Heated Smoke Turn Signals
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-side-towing-mirrors-0057-p-6486.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f250-side-towing-mirrors-0057-p-6486.html（资料抓取 2026-12-21）
 - 价格：$121.99（标示原价 $209.99）；官网评分 4.54（24 条）
 - 适配（官网原文）：
   - 1999-2007 Ford F-250 Super Duty
@@ -12779,7 +12691,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR0101W014-yita｜YITAMOTOR 03-06 Chevy Silverado GMC Sierra 1500 2500HD Tow Mirrors Tahoe Suburban Avalanche, Power Heated
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-power-tow-mirrors-0077-p-6221.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-power-tow-mirrors-0077-p-6221.html（资料抓取 2026-12-21）
 - 价格：$129.99（标示原价 $299.99）；官网评分 4.65（20 条）
 - 适配（官网原文）：
   - 2003-2006 Chevy Silverado / GMC Sierra All Models
@@ -12809,7 +12721,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR0101W015-YITA｜YITAMOTOR 2007-2013 Chevy Silverado GMC Sierra Cadillac Yukon Tahoe Towing Mirrors, Power Heated w/ Turn Signal
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0078-p-5962.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0078-p-5962.html（资料抓取 2026-12-21）
 - 价格：$120.99（标示原价 $299.99）；官网评分 4.65（20 条）
 - 适配（官网原文）：
   - for 2007 Chevy Silverado Pickup new body style models
@@ -12834,7 +12746,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR0101W016-YITA｜YITAMOTOR Towing Mirrors Compatible with Chevy GMC 1999-2006 Silverado Sierra (2007 Classic Only), 2000-2006 Chevy Suburban 1500 2500 GMC Yukon XL Truck, Side Tow Mirror
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-1500-towing-mirrors-0079-p-6652.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-1500-towing-mirrors-0079-p-6652.html（资料抓取 2026-12-21）
 - 价格：$75.99（标示原价 $199.99）；官网评分 4.67（18 条）
 - 适配（官网原文）：
   - for 1999-2006 Chevy Silverado Pickup all models
@@ -12859,7 +12771,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR0201W003_XS1Y｜YITAMOTOR Towing Mirror Compatible with 2008-2016 Ford F250 F350 F450 F550 Super Duty, Left Driver Side Mirror Power Heated Telescoping Turn Signal Light Black
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-side-towing-mirrors-0063-p-6215.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f250-side-towing-mirrors-0063-p-6215.html（资料抓取 2026-12-21）
 - 价格：$96.99（标示原价 $299.99）；官网评分 4.63（112 条）
 - 官网卖点（原文）：
   - Fitment: compatible with 2008-2016 Ford F250 F350 F450 F550 Super Duty
@@ -12873,7 +12785,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-MR0201W004_XS1E｜YITAMOTOR Towing Mirror Compatible with 2008-2016 Ford F250 F350 F450 F550 Super Duty, Right Passenger Side Mirror Power Heated Telescoping Folding Turn Signal Light Black
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-super-duty-tow-mirrors-0064-p-5955.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-super-duty-tow-mirrors-0064-p-5955.html（资料抓取 2026-12-21）
 - 价格：$96.99（标示原价 $299.99）；官网评分 4.44（34 条）
 - 适配（官网原文）：
   - Fit for 2008-2016 Ford F250 Super Duty
@@ -12902,7 +12814,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0007｜Towing Mirrors Compatible with 1999-2007 Ford F250 F350 F450 F550 Super Duty, 2001-2005 Excursion Extendable Power Heated with Smoke Signal Light Side Mirrors Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-side-towing-mirrors-0007-p-6491.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f250-side-towing-mirrors-0007-p-6491.html（资料抓取 2026-12-21）
 - 价格：$189.99（标示原价 $399.99）；官网评分 4.8（15 条）
 - 适配（官网原文）：
   - 1999-2007 Ford F250 F350 F450 F550 Super Duty
@@ -12920,7 +12832,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0012｜YITAMOTOR Towing Mirrors Compatible with 2008-2016 Ford F250 F350 F450 F550 Super Duty, Power Adjustable Heated Turn Signal Manual Telescoping Folding Pair Set
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-powered-towing-mirrors-0012-p-6656.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f250-powered-towing-mirrors-0012-p-6656.html（资料抓取 2026-12-21）
 - 价格：$165.99（标示原价 $399.99）；官网评分 4.67（15 条）
 - 适配（官网原文）：
   - 2008-2016 Ford F250 Super Duty
@@ -12946,7 +12858,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0061｜YITAMOTOR Towing Mirror Compatible with 2002-2008 Dodge Ram 1500 Ram 2500 3500 Left Driver Side Mirror Power Heated Dual Lenses Flip-Up Manual Folding
 
-- 链接：https://www.oedro.com/products/yitamotor-towing-mirror-compatible-with-2002-2008-dodge-ram-1500-ram-2500-3500-left-driver-side-mirror-power-heated-dual-lenses-flip-up-manual-folding-p-8502.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-towing-mirror-compatible-with-2002-2008-dodge-ram-1500-ram-2500-3500-left-driver-side-mirror-power-heated-dual-lenses-flip-up-manual-folding-p-8502.html（资料抓取 2026-12-21）
 - 价格：$74.99（标示原价 $199.99）；官网评分 4.93（15 条）
 - 适配（官网原文）：
   - 2002-2008 Dodge RAM 1500
@@ -12964,7 +12876,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0096｜YITAMOTOR 2007-2014 Chevy Silverado Extendable Tow Mirrors Power Heated with LED Turn Signal
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0096-p-5964.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0096-p-5964.html（资料抓取 2026-12-21）
 - 价格：$157.99（标示原价 $309.99）；官网评分 4.53（15 条）
 - 适配（官网原文）：
   - 2007-2013 Chevy Silverado 1500
@@ -12992,13 +12904,13 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Driver left side tow mirror ×1；Passenger right side tow mirror ×1；Mounting hardwares ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/aclshsimmz/SKU5964_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（1 条，抓取 2026-12-14）：
+- 官网问答（1 条，抓取 2026-12-21）：
   - 问：Are the light lenses amber or smoke color?（2025-11-07）
     答：Black shell amber turn signal light
 
 #### OE-YTEPTW-0097｜YITAMOTOR Tow Mirrors Compatible with 2014 2015 2016 2017 2018 Silverado Sierra 1500 2500HD 3500HD, Towing Mirrors Side Mirrors with LED Turn Signals Clearance Light Power Heated Folding Telescoping
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-black-towing-mirrors-0097-p-6345.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-black-towing-mirrors-0097-p-6345.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $309.99）；官网评分 4.66（110 条）
 - 适配（官网原文）：
   - 2014-2018 Chevy Silverado 1500
@@ -13026,7 +12938,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0100｜YITAMOTOR Towing Mirrors Compatible with 2007-2013 Chevy Silverado GMC Sierra 1500, 07-14 Suburban Yukon XL 1500, Power-Adjustable Glass and Heated with LED Arrow Turn Signal Side Mirrors Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-1500-towing-mirrors-0100-p-6660.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-1500-towing-mirrors-0100-p-6660.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $299.99）；官网评分 4.61（18 条）
 - 适配（官网原文）：
   - Chevy:
@@ -13051,7 +12963,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0107｜YITAMOTOR 2009-2016 Dodge Ram 1500, 2010-2016 Ram 2500 3500 4500 5500 Left Driver Side Mirror
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-side-towing-mirrors-0107-p-6225.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-side-towing-mirrors-0107-p-6225.html（资料抓取 2026-12-21）
 - 价格：$108.99（标示原价 $209.99）；官网评分 4.39（33 条）
 - 适配（官网原文）：
   - 2009-2016 Dodge Ram 1500
@@ -13072,7 +12984,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0108｜YITAMOTOR 2009-2016 Dodge Ram 1500, 2010-2016 Ram 2500-5500, Right Passenger Side Mirror Power
 
-- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-tow-mirrors-0108-p-5966.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-dodge-ram-1500-tow-mirrors-0108-p-5966.html（资料抓取 2026-12-21）
 - 价格：$109.99（标示原价 $299.99）；官网评分 4.39（33 条）
 - 适配（官网原文）：
   - 2009-2016 Dodge Ram 1500
@@ -13088,7 +13000,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0109｜YITAMOTOR Tow Mirrors Compatible with 1999-2016 Ford F250 F350 F450 F550 Super Duty, 2000-2005 Ford Excursion Maually Adjustable Pair Set
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-side-towing-mirrors-0109-p-6490.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f250-side-towing-mirrors-0109-p-6490.html（资料抓取 2026-12-21）
 - 价格：$132.99（标示原价 $199.99）；官网评分 4.61（18 条）
 - 适配（官网原文）：
   - 1999-2016 Ford F250 F350 F450 F550 Super Duty
@@ -13109,7 +13021,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0110｜YITAMOTOR Towing Mirrors Compatible with 2003-2006 Chevy Silverado GMC Sierra Series Pickup, Tow Mirrors Pair Power Heated Adjustable LED Turn Signal Manual Folding Set
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0110-p-5967.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-tow-mirrors-0110-p-5967.html（资料抓取 2026-12-21）
 - 价格：$128.99（标示原价 $230.99）；官网评分 4.71（14 条）
 - 适配（官网原文）：
   - 2003-2006 Chevy Silverado pickups all models
@@ -13138,7 +13050,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0111｜Door Mirror Compatible with 2007-2014 Ford F-150 series truck, Left Driver Side Mirror Power Adjustable Heated Folding LED Turn Signal Black
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f150-powered-towing-mirrors-0111-p-6665.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f150-powered-towing-mirrors-0111-p-6665.html（资料抓取 2026-12-21）
 - 价格：$78.99（标示原价 $199.99）；官网评分 4.8（15 条）
 - 适配（官网原文）：
   - 2007-2014 Ford F-150 series truck
@@ -13157,7 +13069,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0112｜Yitamotor 2007-2014 Ford F150, Right Passenger Side Mirror with Turn Signal Puddle Light Power Adjustable Heated Manual Folding
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f150-powered-towing-mirrors-0112-p-6657.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f150-powered-towing-mirrors-0112-p-6657.html（资料抓取 2026-12-21）
 - 价格：$74.99（标示原价 $199.99）；官网评分 4.63（19 条）
 - 适配（官网原文）：
   - 2007-2014 Ford F150
@@ -13178,7 +13090,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0113｜YITAMOTOR Towing Mirrors Compatible with 1999-2007 Ford F250 F350 F450 F550 Super Duty, 2001-2005 Excursion with LED Arrow Signal Light Smoke Power Heated Telescoping Rear LED Turn Signal
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-super-duty-tow-mirrors-0113-p-5969.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-super-duty-tow-mirrors-0113-p-5969.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $339.99）；官网评分 4.64（107 条）
 - 适配（官网原文）：
   - 1999-2007 Ford F250 F350 F450 F550 Super Duty
@@ -13203,7 +13115,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0118｜YITAMOTOR Towing Mirror Compatible with Tacoma 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 Power Adjusted Heated Manually Folding Side Mirror Black
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-adjustable-tow-mirrors-0118-p-5968.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tacoma-adjustable-tow-mirrors-0118-p-5968.html（资料抓取 2026-12-21）
 - 价格：$178.99（标示原价 $399.99）；官网评分 4.74（23 条）
 - 适配（官网原文）：
   - 2005-2015 Toyota Tacoma
@@ -13224,7 +13136,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0119｜YITAMOTOR Towing Mirrors Compatible With 1999-2007 Ford F250 F350 F450 F550 Super Duty LED Turn Signal Power Adjusted Heated Telescoping Chrome
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-super-duty-tow-mirrors-0119-p-5965.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-super-duty-tow-mirrors-0119-p-5965.html（资料抓取 2026-12-21）
 - 价格：$159.99（标示原价 $230.99）；官网评分 4.64（28 条）
 - 适配（官网原文）：
   - 1999-2007 Ford F250/F-350/F-450/F-550 Super Duty
@@ -13244,7 +13156,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0126｜YITAMOTOR Power Folding Towing Mirrors Compatible with 2014-2018 Chevy Silverado GMC Sierra, Power Heated and LED Turn Signal Light Tow Mirror Set
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-black-towing-mirrors-0126-p-6344.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-black-towing-mirrors-0126-p-6344.html（资料抓取 2026-12-21）
 - 价格：$255.99（标示原价 $409.99）；官网评分 4.73（15 条）
 - 适配（官网原文）：
   - Chevy:
@@ -13269,7 +13181,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0137｜YITAMOTOR Left Driver Side Mirror for 2007-2013 Toyota Tundra, Power Heated Manual Folding
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-black-towing-mirror-0137-p-6346.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-black-towing-mirror-0137-p-6346.html（资料抓取 2026-12-21）
 - 价格：$60.99（标示原价 $199.99）；官网评分 4.53（17 条）
 - 适配（官网原文）：
   - 2007-2013 Toyota Tundra
@@ -13291,7 +13203,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0146｜YITAMOTOR 2008-2016 Ford F250 F350 F450 F550 Super Duty Towing Mirrors with Amber Turn Signal Light
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f250-black-towing-mirrors-0146-p-6348.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f250-black-towing-mirrors-0146-p-6348.html（资料抓取 2026-12-21）
 - 价格：$175.99（标示原价 $309.99）；官网评分 4.77（30 条）
 - 适配（官网原文）：
   - 2008-2016 Ford F250 F350 F450 F550 Super Duty
@@ -13313,7 +13225,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0161｜YITAMOTOR Towing Mirror Compatible with 1999-2007 F250/F350/F450/F550 Super Duty, 2001-2005 Excursion, Left Driver Side Mirror Tow Mirror Power Heated Telescoping Folding LED Turn Signal Smoke
 
-- 链接：https://www.oedro.com/products/yitamotor-towing-mirror-compatible-with-1999-2007-f250f350f450f550-super-duty-2001-2005-excursion-left-driver-side-mirror-tow-mirror-power-heated-telescoping-folding-led-turn-signal-smoke-p-7840.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-towing-mirror-compatible-with-1999-2007-f250f350f450f550-super-duty-2001-2005-excursion-left-driver-side-mirror-tow-mirror-power-heated-telescoping-folding-led-turn-signal-smoke-p-7840.html（资料抓取 2026-12-21）
 - 价格：$89.99（标示原价 $299.99）；官网评分 4.77（13 条）
 - 适配（官网原文）：
   - for 1999-2007 Ford F-250 Super Duty
@@ -13334,7 +13246,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0170｜YITAMOTOR Left Driver Side Mirror Door Mirror Compatible With 2008-2023 ISUZU NPR NPR-HD NQR NRR Chevy GMC W3500 W4500 W5500 Truck 4HK1 4JJ1 Manual Control Rear Vide Side Mirror Black
 
-- 链接：https://www.oedro.com/products/yitamotor-left-driver-side-mirror-door-mirror-compatible-with-2008-2023-isuzu-npr-npr-hd-nqr-nrr-chevy-gmc-w3500-w4500-w5500-truck-4hk1-4jj1-manual-control-rear-vide-side-mirror-black-p-7842.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-left-driver-side-mirror-door-mirror-compatible-with-2008-2023-isuzu-npr-npr-hd-nqr-nrr-chevy-gmc-w3500-w4500-w5500-truck-4hk1-4jj1-manual-control-rear-vide-side-mirror-black-p-7842.html（资料抓取 2026-12-21）
 - 价格：$50.99（标示原价 $199.99）；官网评分 4.64（14 条）
 - 适配（官网原文）：
   - For 2008-2023 ISUZU NPR NPR-HD NQR NRR
@@ -13352,7 +13264,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0208｜YITAMOTOR Towing Mirrors Compatible with 2014-2018 Chevy Silverado GMC Sierra 1500, 2015-2018 Silverado Sierra 2500 HD 3500 HD, Power Control Heated Manually Folding Telescoping Side Mirror Black
 
-- 链接：https://www.oedro.com/products/yitamotor-towing-mirrors-compatible-with-2014-2018-chevy-silverado-gmc-sierra-1500-2015-2018-silverado-sierra-2500-hd-3500-hd-power-control-heated-manually-folding-telescoping-side-mirror-black-p-7853.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-towing-mirrors-compatible-with-2014-2018-chevy-silverado-gmc-sierra-1500-2015-2018-silverado-sierra-2500-hd-3500-hd-power-control-heated-manually-folding-telescoping-side-mirror-black-p-7853.html（资料抓取 2026-12-21）
 - 价格：$133.99（标示原价 $299.99）；官网评分 4.8（15 条）
 - 适配（官网原文）：
   - for 2014-2018 Chevy Silverado 1500
@@ -13374,7 +13286,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0224｜YITAMOTOR Towing Mirrors Compatible with 2007-2014 Ford F150 Power Heated Tow Mirrors with Dual Turn Signal Light Puddle Light Black
 
-- 链接：https://www.oedro.com/products/yitamotor-towing-mirrors-compatible-with-2007-2014-ford-f150-power-heated-tow-mirrors-with-dual-turn-signal-light-puddle-light-black-p-8063.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-towing-mirrors-compatible-with-2007-2014-ford-f150-power-heated-tow-mirrors-with-dual-turn-signal-light-puddle-light-black-p-8063.html（资料抓取 2026-12-21）
 - 价格：$154.99（标示原价 $299.99）；官网评分 4.73（15 条）
 - 适配（官网原文）：
   - 2007-2014 Ford F150
@@ -13391,7 +13303,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0243｜YITAMOTOR Tow Mirrors Compatible with 2014-2018 Silverado Sierra 1500, 2015-2018 Silverado Sierra 2500 HD/3500 HD Left Driver+Right Passenger Side Mirrors with Manual Adjusted Telescoping Foldable
 
-- 链接：https://www.oedro.com/products/yitamotor-tow-mirrors-compatible-with-2014-2018-silverado-sierra-1500-2015-2018-silverado-sierra-2500-hd3500-hd-left-driverright-passenger-side-mirrors-with-manual-adjusted-telescoping-foldable-p-8064.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-tow-mirrors-compatible-with-2014-2018-silverado-sierra-1500-2015-2018-silverado-sierra-2500-hd3500-hd-left-driverright-passenger-side-mirrors-with-manual-adjusted-telescoping-foldable-p-8064.html（资料抓取 2026-12-21）
 - 价格：$122.99（标示原价 $299.99）；官网评分 4.87（15 条）
 - 适配（官网原文）：
   - 2014-2018 Chevy Silverado GMC Sierra 1500
@@ -13410,7 +13322,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0261｜YITAMOTOR Right Side Towing Mirror Compatible with 1999-2007 F250 F350 F450 F550 Super Duty, 2001-2005 Excursion Power Heated Manual Telescoping Folding Passenger Mirror with Turn Signal
 
-- 链接：https://www.oedro.com/products/yitamotor-right-side-towing-mirror-compatible-with-1999-2007-f250-f350-f450-f550-super-duty-2001-2005-excursion-power-heated-manual-telescoping-folding-passenger-mirror-with-turn-signal-p-9397.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-right-side-towing-mirror-compatible-with-1999-2007-f250-f350-f450-f550-super-duty-2001-2005-excursion-power-heated-manual-telescoping-folding-passenger-mirror-with-turn-signal-p-9397.html（资料抓取 2026-12-21）
 - 价格：$95.99（标示原价 $299.99）；官网评分 4.46（13 条）
 - 适配（官网原文）：
   - 1999-2007 Ford F250 F350 F450 F550 Super Duty
@@ -13428,7 +13340,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0262｜YITAMOTOR Side Towing Mirror Compatible with 2009-2018 Dodge Ram 1500 2010-2017 Dodge Ram 2500 3500, Power Heated Turn Signal Manual Folding Side Mirrors Pair
 
-- 链接：https://www.oedro.com/products/yitamotor-side-towing-mirror-compatible-with-2009-2018-dodge-ram-1500-2010-2017-dodge-ram-2500-3500-power-heated-turn-signal-manual-folding-side-mirrors-pair-p-9399.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-side-towing-mirror-compatible-with-2009-2018-dodge-ram-1500-2010-2017-dodge-ram-2500-3500-power-heated-turn-signal-manual-folding-side-mirrors-pair-p-9399.html（资料抓取 2026-12-21）
 - 价格：$239.99（标示原价 $299.99）；官网评分 4.42（12 条）
 - 适配（官网原文）：
   - 2009-2018 Dodge Ram 1500
@@ -13446,7 +13358,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0263｜YITAMOTOR Towing Mirrors Side Mirror Compatible with 1999-2016 Ford F250 F350 F450 F550 Super Duty, Power Heated Manual Telescoping Foldable LED Turn Signal Light Smoke
 
-- 链接：https://www.oedro.com/products/yitamotor-towing-mirrors-side-mirror-compatible-with-1999-2016-ford-f250-f350-f450-f550-super-duty-power-heated-manual-telescoping-foldable-led-turn-signal-light-smoke-p-9207.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-towing-mirrors-side-mirror-compatible-with-1999-2016-ford-f250-f350-f450-f550-super-duty-power-heated-manual-telescoping-foldable-led-turn-signal-light-smoke-p-9207.html（资料抓取 2026-12-21）
 - 价格：$172.99（标示原价 $299.99）；官网评分 4.64（11 条）
 - 适配（官网原文）：
   - 1999-2016 Ford F250 F350 F450 F550 Super Duty
@@ -13463,7 +13375,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPTW-0264｜YITAMOTOR Towing Mirrors Side Mirror Compatible with 1999-2016 Ford F250 F350 F450 F550 Super Duty, Power Heated Manual Telescoping Foldable LED Turn Signal Light Smoke
 
-- 链接：https://www.oedro.com/products/yitamotor-towing-mirrors-side-mirror-compatible-with-1999-2016-ford-f250-f350-f450-f550-super-duty-power-heated-manual-telescoping-foldable-led-turn-signal-light-smoke-p-8505.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-towing-mirrors-side-mirror-compatible-with-1999-2016-ford-f250-f350-f450-f550-super-duty-power-heated-manual-telescoping-foldable-led-turn-signal-light-smoke-p-8505.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $299.99）；官网评分 4.6（15 条）
 - 适配（官网原文）：
   - 1999-2016 Ford F250 F350 F450 F550 Super Duty
@@ -13482,7 +13394,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-Y01-J102-yita｜YITAMOTOR Rear Bumper Compatible with 2007-2018 Jeep Wrangler JK & JK Unlimited, Heavy Duty Bumper with LED Lights & 2" Hitch Receiver
 
-- 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-jk-unlimited-bumper-0007-p-6110.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-jk-unlimited-bumper-0007-p-6110.html（资料抓取 2026-12-21）
 - 价格：$289.99（标示原价 $499.99）；官网评分 4.57（30 条）
 - 适配（官网原文）：
   - Fits for 2007-2018 Jeep Wrangler JK all models.
@@ -13509,7 +13421,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YA-005_X1Y｜YITAMOTOR 3" Chrome Bull Bar Compatible with 2004-2023 Ford F-150 & 2003-2017 Expedition, Stainless Steel Front Bumper Grille Guard
 
-- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-front-bumper-5004-p-6265.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-ford-f-150-front-bumper-5004-p-6265.html（资料抓取 2026-12-21）
 - 价格：$159.99（标示原价 $399.99）；官网评分 4.7（10 条）
 - 适配（官网原文）：
   - Fit for 2004-2023 Ford F150 ( Excludes: Raptor, Ecoboost, & 04 Heritage Edition).
@@ -13530,7 +13442,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YS0101W114｜YITAMOTOR Rear Bumper with Tire Carrier Compatible with 2007-2018 Jeep Wrangler JK & Unlimited JKU, Off Road Rock Crawler Full Width Black Bumper w/2" Hitch Receiver & D-Rings
 
-- 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-jk-rear-bumper-0033-p-6104.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-jeep-wrangler-jk-rear-bumper-0033-p-6104.html（资料抓取 2026-12-21）
 - 价格：$379.99（标示原价 $499.99）；官网评分 4.63（32 条）
 - 适配（官网原文）：
   - 2007-2018 JK JKU Rubicon Sahara Sports model
@@ -13544,7 +13456,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 - 包装清单：Rear bumper ×1；D-rings ×2；Mounting hardware ×2；DIY instructions ×1
 - 说明书：[Installation_Guide_1.pdf](<https://img.yitashop.com/doc_sku/fcakedmllt/SKU6104_Installation_Guide_1.pdf>)
 - 商品页质保：1 Year
-- 官网问答（2 条，抓取 2026-12-14）：
+- 官网问答（2 条，抓取 2026-12-21）：
   - 问：What is the largest tire you can carry?（2025-06-08）
     答：Adjustable spare tire rack for tires up to 37\" up to 37\" tire, Rear bezel can be opened without rolling out the tires or losing any bolts.
   - 问：I need to know the barring size fot the carreir mounts swivel（2024-10-23）
@@ -13552,7 +13464,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTEPBP-5066｜YITAMOTOR Bull Bar Compatible with 2007-2021 Toyota Tundra & 2008-2022 Toyota Sequoia, Front Grille Guard with LED Light Bar
 
-- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-black-front-bumper-5066-p-6114.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-toyota-tundra-black-front-bumper-5066-p-6114.html（资料抓取 2026-12-21）
 - 价格：$169.99（标示原价 $399.99）；官网评分 4.33（30 条）
 - 适配（官网原文）：
   - 2007-2021 Toyota Tundra
@@ -13578,7 +13490,7 @@ YITAMOTOR 是 OEDRO 官网上的并列品牌，参数和适配不能套到 OEDRO
 
 #### OE-YTTERD-0011｜YITAMOTOR Radiator Compatible with 99-13 GMC Sierra 1500 Classic Yukon XL 1500 Cadillac Escalade EXT ESV Hummer H2 Chevrolet Avalanche Silverado 1500 Classic Tahoe Suburban 1500 OE Style Radiator
 
-- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-black-34inch-radiator-0011-p-6392.html（资料抓取 2026-12-14）
+- 链接：https://www.oedro.com/products/yitamotor-chevy-silverado-black-34inch-radiator-0011-p-6392.html（资料抓取 2026-12-21）
 - 价格：$119.99（标示原价 $299.99）；官网评分 4.69（105 条）
 - 适配（官网原文）：
   - Please make sure that the length of this Radiator core (Between Tanks) is 34 inches (NOT FOR 28").

@@ -1,7 +1,7 @@
 # OEDRO 官网买家问答汇总
 
-更新于 2026-12-14。来源：https://www.oedro.com/（各商品页的问答区）。
-共 1307 条买家提问和品牌回复，来自官网商品页问答区（抓取日期 2026-12-14），只有问答原文和日期，没有提问人信息。按问题里的关键词归类，同一问题可能只落在一个主题下。回答针对该商品，别套到别的型号。
+更新于 2026-12-21。来源：https://www.oedro.com/（各商品页的问答区）。
+共 1296 条买家提问和品牌回复，来自官网商品页问答区（抓取日期 2026-12-21），只有问答原文和日期，没有提问人信息。按问题里的关键词归类，同一问题可能只落在一个主题下。回答针对该商品，别套到别的型号。
 价格、库存是更新当天的官网快照，对外引用前打开链接核一眼；官网没写的不补，各页写法不一致的照原样并列。本指南每周一随整站重抓更新。
 
 ## 目录
@@ -9,11 +9,11 @@
 - 退换、保修、售后：22 条
 - 价格与购买：70 条
 - 发货、到货、缺货：13 条
-- 怎么安装、要不要打孔：148 条
-- 尺寸、重量、承重：105 条
-- 材质和做工：38 条
-- 适不适配我的车：602 条
-- 其他：309 条
+- 怎么安装、要不要打孔：146 条
+- 尺寸、重量、承重：104 条
+- 材质和做工：36 条
+- 适不适配我的车：598 条
+- 其他：307 条
 
 ## 退换、保修、售后（22）
 
@@ -175,7 +175,7 @@
   商品：OEEPRB-0184｜[oEdRo Running Boards Compatible with 2025-2027 Toyota 4Runner, Two Stair Design Side Step](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2025-2026-toyota-4runner-two-stair-design-side-step-rails-powder-coated-black-bolt-on-carbon-steel-nerf-bars-p-9182.html>)｜OEDRO
 - **问**：What is the total weight of the rails? What they weigh, not how much weight the support. Thank you.（2026-02-22）
   **答**：About 85LBS
-  商品：OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2026 Dodge Ram 1500 New Body](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜OEDRO
+  商品：OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜OEDRO
 - **问**：How much weight are the bolt on brackets rated for?（2026-04-25）
   **答**：The loadweight Approxiately 550lbs totally.
   商品：OEEPRB-5002｜[OEDRO Running Boards Side Steps Compatible with 2019-2026 Chevy Silverado GMC Sierra 1500](<https://www.oedro.com/products/oedro-running-boards-side-steps-compatible-with-2019-2026-chevy-silverado-gmc-sierra-1500-crew-cab-2020-2025-2500hd-3500hd-two-stairs-side-steps-bolt-on-nerf-bars-step-rail-black-p-8719.html>)｜OEDRO
@@ -339,7 +339,7 @@
   **答**：Yes, we don't suggest to select the floor mat for 2006 before or more. it has some unfit part for these years.
   商品：OETIFM-1115｜[OEDRO Floor Mats Fit for 2002-2008 Dodge Ram 1500 Quad Cab,2003-2009 Dodge Ram 2500/3500 Q](<https://www.oedro.com/products/all-weather-tpe-floor-mats-for-2002-2008-dodge-ram-1500-quad-cab-2003-2009-dodge-ram-2500-3500-quad-cab-custom-fit-all-weather-mat-liner-set-p-5606.html>)｜OEDRO
 
-## 怎么安装、要不要打孔（148）
+## 怎么安装、要不要打孔（146）
 
 - **问**：Will this cover work on a 2025 Trail Boss WITH a pre-installed sport bar, without modification?（2025-10-13）
   **答**：Not fit to Trail Boss and sport bar
@@ -538,7 +538,7 @@
   商品：OEEPRB-3005｜[OEDRO Dual Concex Platform Running Boards Compatible with 2015-2026 Ford F150 SuperCrew Ca](<https://www.oedro.com/products/oedro-wheel-to-wheel-running-boards-compatible-with-2015-2025-ford-f150-supercrew-cab-2017-2024-f250-f350-super-duty-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8458.html>)｜OEDRO
 - **问**：Are these running boards reversable? I would like to mount the additional step towards the front versus the back.（2026-05-26）
   **答**：No, the running boards are not reversible. They are designed with a fixed left/right orientation, so the additional step can only be installed in the intended rear position.
-  商品：OEEPRB-4005｜[OEDRO Dual Convex Platform Running Boards Compatible with 2019-2026 Dodge Ram 1500 New Bod](<https://www.oedro.com/products/oedro-wheel-to-wheel-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-steel-nerf-bars-p-8861.html>)｜OEDRO
+  商品：OEEPRB-4005｜[OEDRO Dual Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Bod](<https://www.oedro.com/products/oedro-wheel-to-wheel-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-steel-nerf-bars-p-8861.html>)｜OEDRO
 - **问**：Do you have to remove the factory rails to install the oedro running boards?（2025-11-16）
   **答**：Probly need to be removed.
   商品：OEEPRB-5001｜[OEDRO 6 Inch Running Boards Compatible with 2018-2027 Jeep Wrangler JL JLU Unlimited 4 Doo](<https://www.oedro.com/products/oedro-6-inch-running-boards-compatible-with-2018-2027-jeep-wrangler-jl-jlu-unlimited-4-doors-two-stairs-side-steps-heavy-duty-steel-bolt-on-nerf-bars-step-rail-p-8662.html>)｜OEDRO
@@ -614,9 +614,6 @@
 - **问**：I have a 2023 Jeep Gladiator. Will I need a track to install the 5FT FRP Hard Tri Fold Tonneau Cover? My Jeep does not have a Track to hold it in place? Does it just connect to the bed of the truck?（2025-07-08）
   **答**：This tonneau cover does not need the track rail.
   商品：OEEPTC-4011｜[5FT FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Fit for 2020-2027 Jeep Gladiator](<https://www.oedro.com/products/oedro-2020-2024-5ft-jeep-gladiator-tonneau-cover-4011-p-6760.html>)｜OEDRO
-- **问**：Will this work with a plastic bed liner? It does not come up over the sides, but it does at front behind the cab where the foam tape would be installed（2026-03-19）
-  **答**：Yes — it should still work. Since your bed liner doesn’t cover the side rails, the clamps will install normally. For the front area near the cab, you can still apply the foam seal on top of the liner or slightly adjust its position to ensure a tight seal.
-  商品：OEEPTC-5002｜[OEDRO Low-Profile Hard Quad-Fold Tonneau Cover Compatible with Dodge Ram 1500 2009-2018, R](<https://www.oedro.com/products/oedro-low-profile-hard-quad-fold-tonneau-cover-compatible-with-dodge-ram-1500-2009-2018-ram-classic-1500-2019-2024-fit-for-2010-2026-dodge-ram-2500-3500-64ft-bed-without-rambox-one-handed-quick-release-drainage-design-p-9125.html>)｜OEDRO
 - **问**：I have the factory installed liner and rails. Will this 4 fold be compatible with it? Dodge Ram 5.7 ft bed.（2026-02-07）
   **答**：If your truck already has a mat liner installed, it may affect the installation of the mounting rails. The liner can interfere with how the rails clamp to the bed, so fitment may be impacted depending on how the liner sits along the bed rails.
   商品：OEEPTC-5003｜[OEDRO Low-Profile Hard Quad-Fold Tonneau Cover Compatible with 2019-2026 Dodge Ram 1500 Ne](<https://www.oedro.com/products/oedro-low-profile-hard-quad-fold-tonneau-cover-compatible-with-2019-2026-dodge-ram-1500-new-body-57ft-bed-without-rambox-one-handed-quick-release-drainage-design-p-9128.html>)｜OEDRO
@@ -641,9 +638,6 @@
 - **问**：I have one of the Nissan drop in plastic bed liners. There are no holes on the top of my rails. How do I know for sure this will mount in my bed.（2026-10-15）
   **答**：This tonneau cover is designed for trucks with a spray-in bedliner. A drop-in plastic bedliner, like your Nissan liner, may interfere with the installation and prevent the cover from mounting properly. For the best fit, we recommend using a spray-in bedliner.
   商品：OEEPTC-7010｜[5ft Bed Soft Roll-Up Tonneau Cover for Nissan Frontier 2005-2026 (NOT for México) Full Pr](<https://www.oedro.com/products/oedro-2005-2024-nissan-frontier-5-feet-roll-up-tonneau-cover-7010-p-7007.html>)｜OEDRO
-- **问**：Does the installation require drilling or in any way modify trucks bed rail?（2026-02-24）
-  **答**：No drilling Required, but doesn\'t fit to any trucks bed rail.
-  商品：OEEPTC-7023｜[5.5ft Soft Roll Up Truck Bed Tonneau Cover for 2022–2026 Toyota Tundra with Deck Rail Syst](<https://www.oedro.com/products/55ft-soft-roll-up-truck-bed-tonneau-cover-for-20222025-toyota-tundra-with-deck-rail-system-waterproof-easy-install-all-weather-protection-p-7428.html>)｜OEDRO
 - **问**：Do I need to have a track system in the bed of my truck to install this?（2026-04-22）
   **答**：For this specific model, your truck does need to have the factory Utili-Track system in order to install the cover properly. The mounting clamps are designed to work with the track system, so it will not fit correctly on trucks without it. If your truck does not have the Utili-Track system, we recommend choosing a version designed for standard bed rails instead.
   商品：OEEPTC-7032｜[5ft (60") Bed Soft Tri-fold Tonneau Cover for Nissan Frontier 2005-2027 (NOT for México)](<https://www.oedro.com/products/5ft-60-inch-bed-soft-tri-fold-tonneau-cover-for-nissan-frontier-2005-2025-not-for-mxico-full-protection-with-durable-double-layer-pvc-p-7227.html>)｜OEDRO
@@ -709,16 +703,16 @@
   商品：OETESS-0103｜[OEDRO 6 Inch Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab,2019-2024 15](<https://www.oedro.com/products/oedro-2009-2022-dodge-ram-1500-2500-3500-running-boards-p-5619.html>)｜OEDRO
 - **问**：Why do these rails fit the 2023 Ram 1500 Laramie Crew Cab pickup 4 door, but not the 2023 Ram 1500 Laramie Crew Cab pickup 4 door Sport Edition? Whats the difference? My bolt patterns look the same.（2024-06-07）
   **答**：Both of them fit to. we will update the information later, you can select 2023 Model to place the order. thanks for feedback and waiting.
-  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
+  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
 - **问**：I don't like the silver bolts against these black nerf boards they really stand out. Any way to get a set of black bolts?（2024-06-11）
   **答**：Maybe the bolts need to be replaced by yourself, there is no black bolts. thanks for understanding.
-  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
+  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
 - **问**：Is there a way to just order a bracket kit for a specific vehicle?（2024-06-14）
   **答**：It is so regret to tell you that there is no bracket accessories to sell on separately.
-  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
+  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
 - **问**：Do the bolts come with it to install（2024-09-30）
   **答**：No,need to spend some time to install the bolts.
-  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
+  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
 - **问**：Is there an actual installation instructions for these runningboards on a 2024, 1500 Chevy Silverado（2024-03-11）
   **答**：Please refer to the pdf link: <a href="https://oedro.com/media/finderex/OETESS-0105.pdf">https://oedro.com/media/finderex/OETESS-0105.pdf</a>
   商品：OETESS-0105｜[OEDRO Running Boards Compatible with 19-26 Chevy Silverado/GMC Sierra 1500 | Crew Cab 2020](<https://www.oedro.com/products/oedro-2019-2024-chevy-silverado-gmc-sierra-1500-crew-cab-running-boards-p-5621.html>)｜OEDRO
@@ -754,7 +748,7 @@
   商品：OETETC-0019｜[5Ft Soft Roll Up Truck Bed Tonneau Cover for 2005-2026 Nissan Frontier (ONLY for Models wi](<https://www.oedro.com/products/oedro-2005-2021-nissan-frontier-5-feet-roll-up-tonneau-cover-p-5567.html>)｜OEDRO
 - **问**：What size light bars can be put on this bumper with the mounting brackets（2024-03-04）
   **答**：The length of the bracket distance.
-  商品：OETEWB-0014｜[OEDRO Front Bumper Compatible with 2007-2025 Jeep Wrangler JK/JKU JL/JLU Gladiator JT,Rock](<https://www.oedro.com/products/oedro-full-width-front-bumper-for-2007-2018-jeep-wrangler-jk-unlimited-jku-2-4-doors-rock-crawler-bumper-with-winch-plate-mounting-2-x-d-rings-p-5497.html>)｜OEDRO
+  商品：OETEWB-0014｜[OEDRO Front Bumper Compatible with 2007-2018 Jeep Wrangler JK,Rock Crawler Off Road Full W](<https://www.oedro.com/products/oedro-full-width-front-bumper-for-2007-2018-jeep-wrangler-jk-unlimited-jku-2-4-doors-rock-crawler-bumper-with-winch-plate-mounting-2-x-d-rings-p-5497.html>)｜OEDRO
 - **问**：Is any drilling required or are these bumpers attached using preexisting holes?（2025-02-28）
   **答**：No drilling required.
   商品：OETEWB-001415｜[OEDRO Front and Rear Bumper Compatible with 2007-2018 Jeep Wrangler JK & Unlimited JKU (2/](<https://www.oedro.com/products/oedro-2007-2018-jeep-wrangler-jku-front-rear-bumper-p-5675.html>)｜OEDRO
@@ -786,7 +780,7 @@
   **答**：it is removable, you can renfer to this installation steps: tion the licence plate bracket to the driver side of rear bumper. 2. Secure licence plate bracket using (2) M6 button head bolts, (4) M6 flat washers, (2) M6 lock washers, (2) M6 hex nuts. 3. The remanining M6 hardware for license plate installation.
   商品：YO03K04｜[OEDRO Front and Rear Bumper,Compatible for 2018-2026 Jeep Wrangler JL,Rock Crawler Bumper](<https://www.oedro.com/products/oedro-front-rock-crawler-bumper-rear-rock-crawler-bumper-for-2018-2019-jeep-wrangler-jl-not-for-jk-p-5463.html>)｜OEDRO
 
-## 尺寸、重量、承重（105）
+## 尺寸、重量、承重（104）
 
 - **问**：Does it fully open , all 3 pieces raise, so you can fit a laying large objects like boxed appliances that fit in the bed without the cover from the back door all the way to the rear end of the bed ( plus, minus 2,3 inches)? Or the 1st panel stays down like in the pictures?（2026-06-10）
   **答**：This soft tri-fold cover folds into three sections, but when fully opened, the folded panels rest near the cab and do not provide completely unobstructed bed access from the tailgate all the way to the front of the bed. The folded cover will still occupy some space near the cab. If you occasionally need to haul large boxed appliances or other long items, many customers simply remove the cover entirely, which only takes a few minutes and restores full bed access. For frequent oversized cargo, a roll-up cover may be a better option since it leaves more usable bed space when opened.
@@ -833,6 +827,9 @@
 - **问**：What\'s the measurement in length?The list goes（2025-06-03）
   **答**：The length of this sideboard is 82 inches.
   商品：OE-CEETSS-3033-yita｜[YITAMOTOR Running Boards Compatible with 2007-2018 Silverado/Sierra 1500 | Extended/Double](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3033-p-5908.html>)｜YITAMOTOR
+- **问**：What is the total length of these?（2024-03-19）
+  **答**：about 85"
+  商品：OE-YG0801W051｜[YITAMOTOR Running Boards 6 inches OE Style Aluminum Side Steps, Nerf Bars, Compatible with](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-3001-p-5903.html>)｜YITAMOTOR
 - **问**：How long are these running boards…I want to put them on my 1990 Suburban…（2024-04-16）
   **答**：The install located bracket doesn't fit your vehicle.
   商品：OE-YTEPRB-1012｜[YITAMOTOR Running Boards for 2015-2026 Chevy Colorado/Canyon Crew Cab Drop Side Step Bars](<https://www.oedro.com/products/yitamotor-chevy-silverado-gmc-running-boards-1012-p-5929.html>)｜YITAMOTOR
@@ -883,7 +880,7 @@
   商品：OEEPRB-0107｜[OEDRO 6 Inch Running Boards Compatible with 2015-2026 Chevy Colorado/GMC Canyon Crew Cab,B](<https://www.oedro.com/products/6-inch-running-boards-for-2015-2025-chevy-coloradogmc-canyon-crew-cab-bolt-on-side-steps-steel-nerf-bars-p-7040.html>)｜OEDRO
 - **问**：Are these running boards wheel-to-wheel length?（2024-03-18）
   **答**：No, door to door.
-  商品：OEEPRB-0145｜[Running Boards for 2019-2026 Dodge Ram 1500 Crew Cab New Body (NOT for Classic ) Bolt-on S](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
+  商品：OEEPRB-0145｜[OEDRO Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not Class](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
 - **问**：Good morning will this fit the base model chevy silverado 1500 with 6.5’ bed .. the back door’s are not full sized doors .. and they are also not tiny doors.（2024-03-14）
   **答**：Via your vehicle information, we checked it again, we thought it fits to this Running Boards. Thanks for waiting.
   商品：OEEPRB-0150｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Doub](<https://www.oedro.com/products/oedro-2019-2024-silverado-sierra-double-cab-running-boards-0150-p-5799.html>)｜OEDRO
@@ -919,10 +916,10 @@
   商品：OEEPRB-0178｜[OEDRO Running Boards Compatible with 2024-2026 Toyota Tacoma Double/Crew Cab 6 Inch Bed Ac](<https://www.oedro.com/products/6-inch-running-boards-dual-2-stairs-steps-side-compatible-with-2024-2025-toyota-tacoma-doublecrew-cab-4-full-size-doors-two-stair-design-side-step-rails-powder-coated-black-carbon-steel-nerf-bars-p-7361.html>)｜OEDRO
 - **问**：What is the overall length of the steps ?（2026-01-13）
   **答**：Approx. about 82.6\"
-  商品：OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2026 Dodge Ram 1500 New Body](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜OEDRO
+  商品：OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜OEDRO
 - **问**：What is the total length of the running board? Thank you.（2026-04-11）
   **答**：about 82.6\" Length, please refer to the size details.
-  商品：OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2026 Dodge Ram 1500 New Body](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜OEDRO
+  商品：OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜OEDRO
 - **问**：What does the tube size measure? It looks large in the stock photos. Also what gauge of tubing?（2026-05-14）
   **答**：1.5mm Diameter
   商品：OEEPRB-3002｜[OEDRO Tri Convex Platform Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2009-2018-dodge-ram-1500-crew-cab-2019-2024-ram-1500-classic-crew-cab-2010-2025-ram-2500-3500-bed-access-side-steps-two-stairs-nerf-bars-p-8429.html>)｜OEDRO
@@ -937,10 +934,10 @@
   商品：OEEPRB-4002｜[OEDRO Running Boards Dual Convex Two-Stairs Steps Compatible with 2020-2027 Jeep Gladiator](<https://www.oedro.com/products/oedro-running-boards-dual-convex-two-stairs-steps-compatible-with-2020-2026-jeep-gladiator-jt-4-door-wheel-to-wheel-side-steps-bed-access-nerf-bar-black-p-8872.html>)｜OEDRO
 - **问**：Some of your running boards indicated a 3.5 inch drop-down. What is the drop-down for this model? SKU8861（2026-01-12）
   **答**：It is bout 5\", as the 3.5\" is the surface length of steps.
-  商品：OEEPRB-4005｜[OEDRO Dual Convex Platform Running Boards Compatible with 2019-2026 Dodge Ram 1500 New Bod](<https://www.oedro.com/products/oedro-wheel-to-wheel-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-steel-nerf-bars-p-8861.html>)｜OEDRO
+  商品：OEEPRB-4005｜[OEDRO Dual Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Bod](<https://www.oedro.com/products/oedro-wheel-to-wheel-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-steel-nerf-bars-p-8861.html>)｜OEDRO
 - **问**：What is the overall length of the running board? Does rear step actually go past back door for bed access?（2026-08-03）
   **答**：Thanks for your interest. These running boards are designed specifically for the 2019-2026 Ram 1500 New Body Crew Cab and feature an extended dual convex platform design. The rear step does extend toward the rear of the cab to provide easier access to the area behind the rear door and assist with bed access. The overall length is optimized for the Crew Cab configuration, providing full-length coverage along the cab area. Please note that it is not designed to extend all the way to the end of the truck bed like a wheel-to-wheel step.
-  商品：OEEPRB-4005｜[OEDRO Dual Convex Platform Running Boards Compatible with 2019-2026 Dodge Ram 1500 New Bod](<https://www.oedro.com/products/oedro-wheel-to-wheel-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-steel-nerf-bars-p-8861.html>)｜OEDRO
+  商品：OEEPRB-4005｜[OEDRO Dual Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Bod](<https://www.oedro.com/products/oedro-wheel-to-wheel-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-steel-nerf-bars-p-8861.html>)｜OEDRO
 - **问**：on a 2026 ranger 4x4 , whats the measurement from the step to the ground on stock vehicle height（2026-04-24）
   **答**：There isn’t a fixed ground-to-step measurement, as it depends on your truck setup. The two-step design is made to provide a lower, easier step compared to standard running boards.
   商品：OEEPRB-5003｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Ford Ranger Crew Cab, Bolt-On Nerf B](<https://www.oedro.com/products/oedro-6-inch-running-boards-compatible-with-2019-2026-ford-ranger-crew-cab-bolt-on-nerf-bars-with-two-tier-step-carbon-steel-side-stepsnerf-bars-step-rail-black-powder-coated-p-8747.html>)｜OEDRO
@@ -1013,12 +1010,6 @@
 - **问**：i have a ford 150 and when i measured the bed with the tail gate down it measured 66 inches will this cover fit（2026-08-19）
   **答**：If your F-150 has the standard 5.5-ft bed, this cover is compatible. A measurement of around 66 inches with the tailgate down can still correspond to the 5.5-ft bed, depending on how the bed was measured. Please confirm that your truck has a 5.5-ft bed before ordering.
   商品：OEEPTC-4007｜[5.5FT Truck Bed FRP Hard Tri-fold Tonneau Cover for 2015-2026 Ford F-150 F150 5.5 feet Bed](<https://www.oedro.com/products/oedro-55ft-2015-2024-ford-f150-tonneau-cover-4007-p-6756.html>)｜OEDRO
-- **问**：When it is folded all the way up to the cab does it have a option to stand up so you have the full length of the bed or do you have to remove the cover?（2026-01-12）
-  **答**：It has to remove the cover.
-  商品：OEEPTC-5002｜[OEDRO Low-Profile Hard Quad-Fold Tonneau Cover Compatible with Dodge Ram 1500 2009-2018, R](<https://www.oedro.com/products/oedro-low-profile-hard-quad-fold-tonneau-cover-compatible-with-dodge-ram-1500-2009-2018-ram-classic-1500-2019-2024-fit-for-2010-2026-dodge-ram-2500-3500-64ft-bed-without-rambox-one-handed-quick-release-drainage-design-p-9125.html>)｜OEDRO
-- **问**：I’m seeing that some Ram trucks being 1500’s and 2500’s with the 6.4 bed have different widths. How can I be sure that this will fit my 2024 Ram 2500 with the 6.4 bed?（2026-08-29）
-  **答**：Yes, this cover will fit your 2024 Ram 2500 with the 6.4-ft bed, as long as your truck does not have RamBox. This cover is specifically designed for the 2010–2026 Ram 2500/3500 with the 6.4-ft bed, so it is not a universal cover based only on bed length. The mounting system is designed for the specific bed dimensions of these models. If your truck is a standard 6.4-ft bed without RamBox, you can be confident this is the correct fit.
-  商品：OEEPTC-5002｜[OEDRO Low-Profile Hard Quad-Fold Tonneau Cover Compatible with Dodge Ram 1500 2009-2018, R](<https://www.oedro.com/products/oedro-low-profile-hard-quad-fold-tonneau-cover-compatible-with-dodge-ram-1500-2009-2018-ram-classic-1500-2019-2024-fit-for-2010-2026-dodge-ram-2500-3500-64ft-bed-without-rambox-one-handed-quick-release-drainage-design-p-9125.html>)｜OEDRO
 - **问**：Will it hold up to about 8 inches of snow?（2026-06-07）
   **答**：The OEDRO Low-Profile Hard Quad-Fold Tonneau Cover is designed to protect your truck bed and cargo from rain, dust, and light loads. While it can handle some snow accumulation, we do not recommend leaving heavy snow (such as 8 inches or more, especially wet snow) on the cover for extended periods, as excessive weight may strain the panels or hinges. For best performance and long-term durability, it’s advisable to remove heavy snow promptly.
   商品：OEEPTC-5005｜[OEDRO Low-Profile Hard Quad-Fold Tonneau Cover Compatible with Ford F-150 F150 2015-2026 5](<https://www.oedro.com/products/oedro-low-profile-hard-quad-fold-tonneau-cover-compatible-with-ford-f-150-f150-2015-2025-55ft-bed-one-handed-quick-release-drainage-design-p-8366.html>)｜OEDRO
@@ -1104,7 +1095,7 @@
   **答**：3/4Inches Shackle
   商品：YO03K04｜[OEDRO Front and Rear Bumper,Compatible for 2018-2026 Jeep Wrangler JL,Rock Crawler Bumper](<https://www.oedro.com/products/oedro-front-rock-crawler-bumper-rear-rock-crawler-bumper-for-2018-2019-jeep-wrangler-jl-not-for-jk-p-5463.html>)｜OEDRO
 
-## 材质和做工（38）
+## 材质和做工（36）
 
 - **问**：Good Day, I am trying to purchase Floor Mats for 2015-2020 Tesla Model S, Unique Black TPE All-Weather Guard Full Set Liners but I don't see an option to purchase it. can you please help me purchase this item?（2024-06-26）
   **答**：You need to select the vehicle fitmet before placing the order.It is on pre-sale now, estimates in stock on 20/07/2024. you can directly to place this order and wait serval time once we handle the stock in arrival.
@@ -1196,9 +1187,6 @@
 - **问**：Do they have a order that smells bad（2026-08-24）
   **答**：Our floor mats are made of premium TPE material, which is odorless and low in VOCs. They have little to no noticeable smell, even when newly unpacked.
   商品：OEIPFM-1288｜[OEDRO Floor Mats & Cargo Liner for Chevy Tahoe/GMC Yukon 7-Seaer 2026-2021 (Only for Bucke](<https://www.oedro.com/products/all-weather-tpe-floor-mats-cargo-liners-for-2021-2025-chevy-tahoe-gmc-yukon-all-weather-floor-liner-set-only-bucket-seats-models-p-6865.html>)｜OEDRO
-- **问**：Do they have a rubber order（2026-05-01）
-  **答**：All made with TPE Rubber material
-  商品：OEIPFM-1312｜[Floor Mats for Toyota Tacoma Double Cab 2024-2026 Auto Trans W/ Under-Seat Storage (NOT fo](<https://www.oedro.com/products/oedro-floor-mats-for-2024-2025-toyota-tacoma-double-cab-floor-liners-1312-p-7026.html>)｜OEDRO
 - **问**：Does this cover much of the OEM rubber floor mats or can the corner of the mats still be lifted to access the in floor storage compartments?（2026-11-22）
   **答**：Compatibility depends on the coverage and positioning of your second-row OEM rubber floor mats. If the floor mats extend into or interfere with the installation area of our under-seat storage box, this product will not be compatible with your setup. The installation area must remain clear to ensure proper fitment. We recommend checking the second-row floor mat coverage before purchasing.
   商品：OEIPSB-0013｜[OEDRO Under Seat Storage fits 2019-2026 Dodge Ram 1500 Crew Cab New Body Style (Not for Cl](<https://www.oedro.com/products/oedro-under-seat-storage-fits-2019-2026-dodge-ram-1500-crew-cab-new-body-style-not-for-classic-upgraded-rear-underseat-storage-truck-organizer-black-tool-box-p-9183.html>)｜OEDRO
@@ -1211,9 +1199,6 @@
 - **问**：Is the entire running board stainless steel ?（2024-04-26）
   **答**：Carbon steel
   商品：OETESS-0105｜[OEDRO Running Boards Compatible with 19-26 Chevy Silverado/GMC Sierra 1500 | Crew Cab 2020](<https://www.oedro.com/products/oedro-2019-2024-chevy-silverado-gmc-sierra-1500-crew-cab-running-boards-p-5621.html>)｜OEDRO
-- **问**：Hello... We are looking for floor mats with carpet, not rubber - do you have mats in carpet? Thank you... John（2024-04-03）
-  **答**：It made of TPE Material, please double check your vehicle model before place the order. thanks
-  商品：OETIFM-1067｜[OEDRO Floor Mats for Chrysler Pacifica 2017-2026 (No Hybrid Models),Fit 7 and 8 Passenger](<https://www.oedro.com/products/all-weather-tpe-floor-mats-for-2017-2024-chrysler-pacifica-no-hybrid-models-7-8-passenger-models-all-weather-full-set-p-5540.html>)｜OEDRO
 - **问**：I have a 2019 chevy silverado 1500 new body style. I was wondering if these floor mats would fit with the rubber floor in the truck? I understand they won't clip in.（2024-04-03）
   **答**：Please double check your truck is double cab style and whether it is Bench Seats.
   商品：OETIFM-1128｜[OEDRO Floor Mats Fit for 2019-2026 Chevrolet Silverado/Sierra 1500 2500HD 3500HD Double Ca](<https://www.oedro.com/products/all-weather-tpe-floor-mats-for-2019-2025-chevrolet-silverado-1500-gmc-sierra-1500-double-cab-w-1st-row-bench-seat-p-5643.html>)｜OEDRO
@@ -1221,7 +1206,7 @@
   **答**：Carbon steel
   商品：YR0501W012｜[Running Boards Side Steps For 2007-2021 Toyota Tundra CrewMax Cab, Textured Black Nerf Bar](<https://www.oedro.com/products/oedro-running-boards-compatible-for-2007-2020-toyota-tundra-crewmax-textured-black-side-step-6-inch-nerf-bars-p-5475.html>)｜OEDRO
 
-## 适不适配我的车（602）
+## 适不适配我的车（598）
 
 - **问**：Does this work with all weather floor mats?（2026-09-30）
   **答**：Thanks for your question. Compatibility depends on the design and coverage of your all-weather floor mats. Please confirm that your floor mats do not cover or interfere with the under-seat mounting area before installation. We recommend checking the installation area and ensuring there is enough clearance for the storage box brackets to fit securely.
@@ -1388,6 +1373,9 @@
 - **问**：would these fit a 2500 mega cab?（2025-07-24）
   **答**：It is not compatible.
   商品：OE-CEETSS-1006-YITA｜[YITAMOTOR Drop Side Steps Compatible with 2009-2018 Dodge Ram 1500 & 2010-2026 2500 3500 C](<https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-1006-p-6252.html>)｜YITAMOTOR
+- **问**：Would these fit 2024 ram 2500 crew cab new body style（2026-12-16）
+  **答**：Yes, these YITAMOTOR drop side steps fit the 2024 Ram 2500 Crew Cab, including the new body style.
+  商品：OE-CEETSS-1006-YITA｜[YITAMOTOR Drop Side Steps Compatible with 2009-2018 Dodge Ram 1500 & 2010-2026 2500 3500 C](<https://www.oedro.com/products/yitamotor-dodge-ram-1500-running-boards-1006-p-6252.html>)｜YITAMOTOR
 - **问**：Do these fit my 2024 crew cab properly?（2024-09-19）
   **答**：No, this doesn't fit to. you can use the website firstpage vehicles fitment tool to choice the corrected product on website.
   商品：OE-CEETSS-3021-yita｜[YITAMOTOR 6 inches Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 150](<https://www.oedro.com/products/yitamotor-chevy-silverado-1500-running-boards-3021-p-6242.html>)｜YITAMOTOR
@@ -1427,6 +1415,9 @@
 - **问**：I have a 2013 F150 SVT Raptor Crew Cab and it has the Sony Subwoofer underneath the rear passenger side seat. Does this fit my truck?（2026-08-12）
   **答**：Yes, the 2013 F-150 SVT Raptor Crew Cab with the factory Sony subwoofer should fit this floor mat set. The mats are designed for 2010–2014 F-150 SuperCrew/Crew Cab models with bucket seats, and the rear mat accommodates the under-seat subwoofer area.
   商品：OE-CIFMFM-1102-YITA｜[YITAMOTOR Floor Mats Compatible with 2010-2014 Ford F-150 F150 SuperCrew/Crew Cab with 1st](<https://www.oedro.com/products/yitamotor-ford-f150-black-floor-mats-1102-p-6308.html>)｜YITAMOTOR
+- **问**：will these mats fit 2025 Ram 1500 crew cab?（2024-06-11）
+  **答**：No related vehicles list to confirm yet.
+  商品：OE-CIFMFM-1104-YITA｜[YITAMOTOR For 2019-2024 Dodge Ram 1500 Crew Cab Floor Mats 1st 2nd Row Rubber Liner](<https://www.oedro.com/products/yitamotor-dodge-ram-1500-floor-mats-1104-p-6538.html>)｜YITAMOTOR
 - **问**：My 2020 crew cab Silverado LDZ has a rear storage under the backseat. Will these work?（2024-05-23）
   **答**：No fit to Rear Underseat Storage Box.
   商品：OE-CIFMFM-1105-YITA｜[YITAMOTOR Floor Mats Fit for 2019-2026 Chevrolet Silverado/GMC Sierra 1500 & 2020-2026 Che](<https://www.oedro.com/products/yitamotor-chevy-silverado-floor-mats-liner-1105-p-6457.html>)｜YITAMOTOR
@@ -1832,9 +1823,6 @@
 - **问**：Is your running boards have your company logo painted or cut outs? Some photos show it cut out some show it painted. We are interested in the three step running boards for our new 2026 tundra. I wait for your response. this is the 5th time i send a message, that is concerned ....Thank you.（2026-08-25）
   **答**：all of cut out
   商品：OEATRB-4014｜[OEDRO Three Raised Running Boards Compatible with 2022-2026 Toyota Tundra Crewmax Cab. Bed](<https://www.oedro.com/products/oedro-three-raised-running-boards-compatible-with-2022-2026-toyota-tundra-crewmax-cab-bed-access-side-steps-bolt-on-heavy-duty-carbon-steel-nerf-bar-side-rails-rock-sliders-p-10228.html>)｜OEDRO
-- **问**：Will these fit a 2021 Wrangler Rubicon with factory Rock Rails? If not what do you recommend? Thank you（2026-11-15）
-  **答**：Not comptible with factory Rock Rails, need to be removed it
-  商品：OEATRB-4018｜[OEDRO Three Raised Running Boards Compatible with 2018-2027 Jeep Wrangler JL 4 Door. Bed A](<https://www.oedro.com/products/oedro-three-raised-running-boards-compatible-with-2018-2026-jeep-wrangler-jl-4-door-bed-access-side-steps-bolt-on-heavy-duty-carbon-steel-nerf-bar-side-rails-rock-sliders-w-3-convex-platform-design-p-10234.html>)｜OEDRO
 - **问**：Will these work with the stock rock rails on my ‘26 Willy’s or do I have to choose one or the other?（2026-09-28）
   **答**：Thank you for your interest in OEDRO running boards. These running boards are not compatible with the factory rock rails on your 2026 Jeep Gladiator Willys when installed together. You will need to remove the factory rock rails to install our running boards.
   商品：OEATRB-6010｜[OEDRO Running Boards Compatible with 2020-2026 Jeep Gladiator JT 4-Door 6-Inch Two-Tier Si](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2020-2026-jeep-gladiator-jt-4-door-6-inch-two-tier-side-steps-black-powder-coated-nerf-bars-up-and-drop-down-step-bars-easy-access-p-10411.html>)｜OEDRO
@@ -1882,16 +1870,16 @@
   商品：OEEPRB-0143｜[OEDRO 6 inch Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew](<https://www.oedro.com/products/2019-2024-silverado-sierra-1500-2500-3500-crew-cab-running-boards-p-5772.html>)｜OEDRO
 - **问**：What front sensors are you referring to on my 2023 dodge ram rebel?（2024-03-12）
   **答**：This product doesn't connect about sensor and affect its installation.
-  商品：OEEPRB-0145｜[Running Boards for 2019-2026 Dodge Ram 1500 Crew Cab New Body (NOT for Classic ) Bolt-on S](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
+  商品：OEEPRB-0145｜[OEDRO Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not Class](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
 - **问**：I realize this running board is advertised for the Dodge Ram. However, do you have this same type for a 2017 chevrolet Silverado 1500 double cab?（2024-08-23）
   **答**：Not the same type, but you can refer to the #SKU=OEEPRB-0153,It fits to your vehicles fitment.
-  商品：OEEPRB-0145｜[Running Boards for 2019-2026 Dodge Ram 1500 Crew Cab New Body (NOT for Classic ) Bolt-on S](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
+  商品：OEEPRB-0145｜[OEDRO Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not Class](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
 - **问**：Will they fit on a 2500 Ram ?（2024-08-29）
   **答**：No, it won't. this running boards only fit to Dodge Ram 1500 Crew Cab only, thanks for waiting kindly.
-  商品：OEEPRB-0145｜[Running Boards for 2019-2026 Dodge Ram 1500 Crew Cab New Body (NOT for Classic ) Bolt-on S](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
+  商品：OEEPRB-0145｜[OEDRO Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not Class](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
 - **问**：Does this step come with a black step plate instead of red for the 2025 RAM 1500 Rebel 4 door Crew Cab? I know the plate can be removed and painted, but that will never be as good as the factory paint & powder coat.I am about to order these and Just want to know before I but. I see it available on the Jeep wrangler with black step plates.（2025-09-15）
   **答**：It can be painted to Black DIY. this type running boards doesn\'t have all-black one style on sale.
-  商品：OEEPRB-0145｜[Running Boards for 2019-2026 Dodge Ram 1500 Crew Cab New Body (NOT for Classic ) Bolt-on S](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
+  商品：OEEPRB-0145｜[OEDRO Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not Class](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
 - **问**：Will these fit a 2024 gmc Sierra 3500hd Double Cab Duramax engine（2024-02-22）
   **答**：Yes, it fits to.
   商品：OEEPRB-0150｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Doub](<https://www.oedro.com/products/oedro-2019-2024-silverado-sierra-double-cab-running-boards-0150-p-5799.html>)｜OEDRO
@@ -2035,16 +2023,16 @@
   商品：OEEPRB-2002｜[OEDRO Running Boards Steps Compatible with Chevy Colorado/GMC Canyon 2015-2026 Crew Cab -](<https://www.oedro.com/products/oedro-running-boards-steps-compatible-with-chevy-coloradogmc-canyon-2015-2025-crew-cab-drop-side-step-rails-dual-stage-textured-black-powder-coated-nerf-bars-p-7836.html>)｜OEDRO
 - **问**：Will it fit my 2020 ram classic with the factory lift（2025-10-15）
   **答**：Neither for classic not fit to factor lift.
-  商品：OEEPRB-2003｜[OEDRO Running Boards Compatible with 2019-2026 Ram 1500 New Body Crew Cab, Drop Down Side](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2025-ram-1500-new-body-crew-cab-drop-down-side-steps-rails-black-carbon-steel-nerf-bars-p-7838.html>)｜OEDRO
+  商品：OEEPRB-2003｜[OEDRO Running Boards Compatible with 2019-2027 Ram 1500 New Body Crew Cab, Drop Down Side](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2025-ram-1500-new-body-crew-cab-drop-down-side-steps-rails-black-carbon-steel-nerf-bars-p-7838.html>)｜OEDRO
 - **问**：Do these fit the RAM RHO trim level it is a wide body ram 1500 not sure if it’s the same underneath as a regular ram 1500. It shares a body with the ram TRX.（2026-05-07）
   **答**：Our running boards are not guaranteed to fit a wide-body RAM 1500 like RHO/TRX. They are designed for standard-width 2019–2026 RAM 1500 Crew Cab. If your RHO has the wide-body fenders, it likely won’t fit correctly.
-  商品：OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2026 Dodge Ram 1500 New Body](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜OEDRO
+  商品：OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜OEDRO
 - **问**：Yes can you tell me which set of running boards will fit a dodge 2500 diesel crew cab the year is a 2024（2026-05-10）
   **答**：This running boards listed on this page fit your 2024 Dodge 2500 Diesel Crew Cab. They are designed specifically for 2010–2026 Dodge Ram 2500/3500 Crew Cab models and will install directly using the factory mounting points. Product Link: <a href="https://www.oedro.com/products/running-boards-fits-2009-2018-dodge-ram-1500-crew-cab-2019-2024-dodge-ram-1500-classic-crew-cab-2010-2024-dodge-ram-25003500-crew-cab-side-steps-nerf-bar-p-7188.html">https://www.oedro.com/products/running-boards-fits-2009-2018-dodge-ram-1500-crew-cab-2019-2024-dodge-ram-1500-classic-crew-cab-2010-2024-dodge-ram-25003500-crew-cab-side-steps-nerf-bar-p-7188.html</a>
-  商品：OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2026 Dodge Ram 1500 New Body](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜OEDRO
+  商品：OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜OEDRO
 - **问**：I have a 2026 ram 1500 Laramie 4 door night edition. What are my running board options?（2026-09-05）
   **答**：Your 2026 Ram 1500 Laramie 4-door Night Edition is compatible with these OEDRO Tri Convex Platform Running Boards, as long as it is the Crew Cab with the 5\'7\" or 6\'4\" bed configuration. This model is designed for the 2019–2026 Ram 1500 New Body Crew Cab and is not compatible with the Ram 1500 Classic.
-  商品：OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2026 Dodge Ram 1500 New Body](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜OEDRO
+  商品：OEEPRB-3001｜[OEDRO Tri Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8388.html>)｜OEDRO
 - **问**：Will these fit a 2012 ram 2500 mega cab larame（2025-11-02）
   **答**：The mega cab as like extended crew cab, it exceed to the crew cab length, doesn\'t fit to.
   商品：OEEPRB-3002｜[OEDRO Tri Convex Platform Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2009-2018-dodge-ram-1500-crew-cab-2019-2024-ram-1500-classic-crew-cab-2010-2025-ram-2500-3500-bed-access-side-steps-two-stairs-nerf-bars-p-8429.html>)｜OEDRO
@@ -2062,7 +2050,7 @@
   商品：OEEPRB-3005｜[OEDRO Dual Concex Platform Running Boards Compatible with 2015-2026 Ford F150 SuperCrew Ca](<https://www.oedro.com/products/oedro-wheel-to-wheel-running-boards-compatible-with-2015-2025-ford-f150-supercrew-cab-2017-2024-f250-f350-super-duty-bed-access-side-steps-two-stairs-nerf-bars-black-powder-coated-p-8458.html>)｜OEDRO
 - **问**：If they had a 2026 2500 Mega Cab Ram left（2026-02-14）
   **答**：Sorry, it fits to Crrew Cab only
-  商品：OEEPRB-4005｜[OEDRO Dual Convex Platform Running Boards Compatible with 2019-2026 Dodge Ram 1500 New Bod](<https://www.oedro.com/products/oedro-wheel-to-wheel-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-steel-nerf-bars-p-8861.html>)｜OEDRO
+  商品：OEEPRB-4005｜[OEDRO Dual Convex Platform Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Bod](<https://www.oedro.com/products/oedro-wheel-to-wheel-running-boards-compatible-with-2019-2026-dodge-ram-1500-new-body-crew-cab-not-fit-1500-classic-bed-access-side-steps-steel-nerf-bars-p-8861.html>)｜OEDRO
 - **问**：I’m looking but can’t find running boards for my 2018 Chevy Silverado 3500 full crew cab with DEF tank under passenger side door（2026-04-27）
   **答**：No — it will NOT fit your 2018 Silverado 3500, and yes, your DEF tank can affect fitment depending on the design.
   商品：OEEPRB-5002｜[OEDRO Running Boards Side Steps Compatible with 2019-2026 Chevy Silverado GMC Sierra 1500](<https://www.oedro.com/products/oedro-running-boards-side-steps-compatible-with-2019-2026-chevy-silverado-gmc-sierra-1500-crew-cab-2020-2025-2500hd-3500hd-two-stairs-side-steps-bolt-on-nerf-bars-step-rail-black-p-8719.html>)｜OEDRO
@@ -2384,9 +2372,6 @@
 - **问**：I have a 2027 Nissan frontier sv with unit rack system. Will it fit（2026-11-22）
   **答**：Unfortunately, this tonneau cover is not compatible with the factory Utili-track system. Although it is designed for 2005–2027 Nissan Frontier models with a 5-foot bed, it does not support trucks equipped with the Utili-track system. We apologize for any inconvenience and recommend choosing a tonneau cover specifically designed to accommodate the factory Utili-track rails.
   商品：OEEPTC-4009｜[5FT Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Fit For 2005-2027 Nissan Frontier(NO](<https://www.oedro.com/products/oedro-5ft-2005-2024-nissan-frontier-tonneau-cover-4009-p-6758.html>)｜OEDRO
-- **问**：I don\'t see one for the ram box. Do you have one that will fit?（2026-02-02）
-  **答**：Sorry, there are not tonneau cover fit to Ram box.
-  商品：OEEPTC-5002｜[OEDRO Low-Profile Hard Quad-Fold Tonneau Cover Compatible with Dodge Ram 1500 2009-2018, R](<https://www.oedro.com/products/oedro-low-profile-hard-quad-fold-tonneau-cover-compatible-with-dodge-ram-1500-2009-2018-ram-classic-1500-2019-2024-fit-for-2010-2026-dodge-ram-2500-3500-64ft-bed-without-rambox-one-handed-quick-release-drainage-design-p-9125.html>)｜OEDRO
 - **问**：2026 dodge ram 1500 crew cab big horn , l have no rails ,but have factory spray in liner .will it fit ?thank you（2026-04-22）
   **答**：Yes — this cover will fit your 2026 Ram 1500 Crew Cab Big Horn with a 5.7 ft bed, as long as your truck is without RamBox. It installs using a clamp-on system, so you do NOT need bed rails, and a factory spray-in bedliner will not affect installation
   商品：OEEPTC-5003｜[OEDRO Low-Profile Hard Quad-Fold Tonneau Cover Compatible with 2019-2026 Dodge Ram 1500 Ne](<https://www.oedro.com/products/oedro-low-profile-hard-quad-fold-tonneau-cover-compatible-with-2019-2026-dodge-ram-1500-new-body-57ft-bed-without-rambox-one-handed-quick-release-drainage-design-p-9128.html>)｜OEDRO
@@ -2501,9 +2486,6 @@
 - **问**：Will bed rails work with this（2026-03-21）
   **答**：This cover installs using clamps on the inside of the bed rails. Because of this, it generally does not work with most bed rails or rack systems that share the same mounting area. For best fit and sealing, we recommend installing it on a truck without additional rail accessories.
   商品：OEEPTC-6014｜[OEDRO Low-Profile Hard Tri-Fold Tonneau Cover Compatible with 2015-2026 Chevy Colorado/GMC](<https://www.oedro.com/products/oedro-low-profile-hard-tri-fold-tonneau-cover-compatible-with-2015-2026-chevy-coloradogmc-canyon-52ft-bed-one-handed-quick-release-drainage-design-p-9078.html>)｜OEDRO
-- **问**：Do you have any soft roll up version for trucks with multi flex tailgate ?（2026-03-17）
-  **答**：Sorry, we don\'t have any tonneau cover compatible with multi flex tailgate.
-  商品：OEEPTC-7006｜[5.8ft Bed Soft Roll-Up Tonneau Cover Fits for 2019-2026 Chevy Silverado/GMC Sierra 1500 Cr](<https://www.oedro.com/products/oedro-2019-2024-chevy-gmc-1500-58ft-soft-roll-up-tonneau-cover-7006-p-7001.html>)｜OEDRO
 - **问**：Will this soft cover fit a new 2026 chevy colorado（2026-08-18）
   **答**：Crew Cab 5FT Bed will fit to.
   商品：OEEPTC-7007｜[5ft Bed Soft Roll-Up Tonneau Cover Fits for 2015-2026 Chevy Colorado & 2015-2026 GMC Canyo](<https://www.oedro.com/products/oedro-2015-2024-chevy-gmc-1500-52ft-soft-roll-up-tonneau-cover-7007-p-7004.html>)｜OEDRO
@@ -2615,9 +2597,6 @@
 - **问**：Is this compatible with the Oedro 2 in 1 under seat storage（2026-12-01）
   **答**：It compatible with the under seat storage.
   商品：OEIPFM-1285｜[OEDRO Floor Mats Fit for 2019-2026 Chevrolet Silverado GMC Sierra 1500 & 2020-2026 2500HD](<https://www.oedro.com/products/all-weather-tpe-floor-mats-liners-for-2019-2025-chevy-silverado-1500-gmc-sierra-1500-crew-cab-floor-liner-p-6986.html>)｜OEDRO
-- **问**：Do it fit cx 50 hybrid（2025-04-29）
-  **答**：Not fit to.
-  商品：OEIPFM-1291｜[Floor Mats Cargo Liner Fit for Mazda CX-50 2023-2026 TPE Floor Liners Set CX50 All Weather](<https://www.oedro.com/products/floor-mats-cargo-liner-fit-for-mazda-cx-50-2023-2025-tpe-floor-liners-set-cx50-all-weather-guard-waterproof-front-2nd-row-cargo-mat-p-6989.html>)｜OEDRO
 - **问**：Es compatible para rav4 hibrida 2026（2026-04-19）
   **答**：Not Compatible with 2026 rav4 hibrida.
   商品：OEIPFM-1293｜[OEDRO Floor Mats for 2019-2025 Toyota RAV4 (Not to Hybrid) Full Set,TPE All Weather Floor](<https://www.oedro.com/products/oedro-floor-mats-and-cargo-liner-set-for-2019-2024-toyota-rav4-1293-p-7015.html>)｜OEDRO
@@ -2642,9 +2621,6 @@
 - **问**：Can I make a small modification to get this liner kit to fit Hybrid Model 2025 Hyundai Santa Fe 6 seat Caligraphy.（2025-02-19）
   **答**：Actually, we do not recommend this operation as the process is complex and not aesthetically pleasing
   商品：OEIPFM-1313｜[Floor Mats & Trunk Mat with Backrest for 2024-2026 Hyundai Santa Fe (Not Hybrid) 6 Seat &](<https://www.oedro.com/products/floor-mats-trunk-mat-with-backrest-for-2024-2025-hyundai-santa-fe-not-hybrid-6-seat-7-seat-tpe-all-weather-guard-front-and-rear-row-full-set-liners-p-7031.html>)｜OEDRO
-- **问**：Will this fit the 2025 Hybrid Calligraphy with captain seat second row?（2025-08-23）
-  **答**：bench seat only
-  商品：OEIPFM-1317｜[Floor Mats & Cargo Liner for 2024–2026 Hyundai Santa Fe Hybrid 6/7-Seater(the 2rd Row benc](<https://www.oedro.com/products/floor-mats-and-cargo-liner-for-20242025-hyundai-santa-fe-hybrid-7-seater-custom-fit-tpe-all-weather-mats-with-backrest-protector-anti-slip-interior-accessories-p-7417.html>)｜OEDRO
 - **问**：Do they fit the 2026 Sport-L Hybrid CRV?（2025-09-05）
   **答**：Yes, it fits to.
   商品：OEIPFM-1321｜[All Weather TPE Floor Mats Full Set for 2023-2026 Honda CRV CR-V (Incl. Hybrid), All-Weath](<https://www.oedro.com/products/all-weather-tpe-floor-mats-for-2023-2025-honda-crv-cr-v-incl-hybrid-all-weather-tpe-floor-mats-and-cargo-liners-p-7424.html>)｜OEDRO
@@ -2803,25 +2779,25 @@
   商品：OETESS-0103｜[OEDRO 6 Inch Running Boards Compatible with 2009-2018 Dodge Ram 1500 Crew Cab,2019-2024 15](<https://www.oedro.com/products/oedro-2009-2022-dodge-ram-1500-2500-3500-running-boards-p-5619.html>)｜OEDRO
 - **问**：Do you know if this item will also fit the 2025 Ram Rebel Crew Cab?（2024-05-17）
   **答**：Not 2025 Car information to confirm now.
-  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
+  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
 - **问**：Will the running boards for the 19 ram 1500 quad cab new body fit a 19 ram 1500 crew cab?（2025-03-04）
   **答**：Fits to 2019-2025 dodge ram 1500 crew cab(4 full doors only)
-  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
+  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
 - **问**：The running boards say they fit a crew cab, do they fit a “guad” cab?（2025-04-01）
   **答**：Its fitment depend on its Year、Make 、Model、trim etc. factors. crew cab means the 4 door size=1:1.
-  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
+  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
 - **问**：Will these fit a 2024 Ram 1500 crew cab Laramie???（2025-04-11）
   **答**：Yes, it fits to.
-  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
+  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
 - **问**：Will this fit my 2021 big horn 4x2?（2025-09-01）
   **答**：Yes, this running boards is compatible with the 2021 Big Horn 4×2. However, you should avoid models that are explicitly made for \"Classic\" models or Quad Cab—those have different cab dimensions and mounting points. Please made sure that your cab is crew cab type.
-  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
+  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
 - **问**：Will these fit a 2025 Ram 1500 tradesman Quad Cab New body?（2025-12-16）
   **答**：Crew Cab only
-  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
+  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
 - **问**：Does this fit the Rebel trim 2026?（2026-08-31）
   **答**：Yes, if your cab type is crew cab, it will fits to 2026 Dodge Ram 1500 Rebel Crew Cab New Body
-  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2026 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
+  商品：OETESS-0104｜[OEDRO 6 Inch Running Boards Compatible with 2019-2027 Dodge Ram 1500 Crew Cab New Body (Ex](<https://www.oedro.com/products/oedro-2019-2021-dodge-ram-1500-crew-cab-new-body-running-boards-p-5620.html>)｜OEDRO
 - **问**：Is there a version of these that extend rearward to the leading edge of the rear wheel-well for a 2021 Silverado 1500 crew cab 4X4 with Duramax engine?（2024-03-05）
   **答**：Unfortunately, we can't confirm this because we don't test it ever before, thanks for waiting and best regards.
   商品：OETESS-0105｜[OEDRO Running Boards Compatible with 19-26 Chevy Silverado/GMC Sierra 1500 | Crew Cab 2020](<https://www.oedro.com/products/oedro-2019-2024-chevy-silverado-gmc-sierra-1500-crew-cab-running-boards-p-5621.html>)｜OEDRO
@@ -2948,9 +2924,6 @@
 - **问**：Will this fit the 2024 Ridgeline?（2024-02-18）
   **答**：No confirm yet.
   商品：OETIFM-1061｜[OEDRO Floor Mats Fit for 2017-2026 Honda Ridgeline Crew Cab (Front, Rear and 2nd Row Under](<https://www.oedro.com/products/oedro-custom-fit-floor-mats-for-2017-2019-honda-ridgeline-crew-cab-3-row-liner-set-front-2nd-seats-and-underseat-cargo-area-black-tpe-all-weather-guard-p-5501.html>)｜OEDRO
-- **问**：I ordered these and not sure how they work with the 8 passenger the piece front middle floor back and read floor mat go where the hooks are for the center seat（2024-05-10）
-  **答**：Via the hole to hold on the floor mat.
-  商品：OETIFM-1067｜[OEDRO Floor Mats for Chrysler Pacifica 2017-2026 (No Hybrid Models),Fit 7 and 8 Passenger](<https://www.oedro.com/products/all-weather-tpe-floor-mats-for-2017-2024-chrysler-pacifica-no-hybrid-models-7-8-passenger-models-all-weather-full-set-p-5540.html>)｜OEDRO
 - **问**：Do these mats fit 4 wheel drive models of HRV?（2024-09-19）
   **答**：Please make sure that the your vehicles' fitment range is 2016-2022 Honda HR-V HRV.
   商品：OETIFM-1072｜[Floor Mats Liner Fits for 2016-2022 Honda HR-V HRV, Black TPE All-Weather Guard Full Liner](<https://www.oedro.com/products/floor-mats-for-2016-2022-honda-hr-v-hrv-black-tpe-all-weather-guard-full-liner-set-p-5515.html>)｜OEDRO
@@ -3030,7 +3003,7 @@
   **答**：Yes, it fits to.
   商品：YR0801W001｜[OEDRO Flat Front & Rear Fender Flares Compatible with 2007-2018 Jeep Wrangler JK & JKU Unl](<https://www.oedro.com/products/oedro-solid-steel-fender-flares-competible-with-2007-2018-jeep-wrangler-jk-unlimited-off-road-front-rear-flat-4-pcs-set-p-5393.html>)｜OEDRO
 
-## 其他（309）
+## 其他（307）
 
 - **问**：My floor has a single hook for the floor mat on the driver side and the photo shows 2 holes. Do the mats come with new pins to click mat into or will the mats have 1 hole for the single hook（2024-06-17）
   **答**：Please check your vehicle fitment before placing the order. It as photo show only has two holes to hold into the floor.
@@ -3277,10 +3250,10 @@
   商品：OEEPRB-0135｜[Running Boards Side Steps for 2009-2018 Dodge Ram 1500 Crew Cab, 2010-2024 Ram 2500/3500,](<https://www.oedro.com/products/2009-2023-dodge-ram-1500-2500-3500-running-boards-p-5781.html>)｜OEDRO
 - **问**：How do they go on track?（2024-04-01）
   **答**：Offical tracking notice or email notice.
-  商品：OEEPRB-0137｜[6" Running Boards Side Steps for 2019-2026 Dodge RAM 1500 New Body Crew Cab](<https://www.oedro.com/products/oedro-2019-2023-dodge-ram-1500-crew-cab-new-body-running-boards-0137-p-5835.html>)｜OEDRO
+  商品：OEEPRB-0137｜[OEDRO 6" Running Boards for 2019-2027 Ram 1500 New Body Crew Cab – Heavy Duty Steel Side S](<https://www.oedro.com/products/oedro-2019-2023-dodge-ram-1500-crew-cab-new-body-running-boards-0137-p-5835.html>)｜OEDRO
 - **问**：Are the red end pieces removable? I would like it to be straight black（2026-08-11）
   **答**：Yes, the red end pieces can be painted black. You can customize the color to match your preference and achieve an all-black look.
-  商品：OEEPRB-0137｜[6" Running Boards Side Steps for 2019-2026 Dodge RAM 1500 New Body Crew Cab](<https://www.oedro.com/products/oedro-2019-2023-dodge-ram-1500-crew-cab-new-body-running-boards-0137-p-5835.html>)｜OEDRO
+  商品：OEEPRB-0137｜[OEDRO 6" Running Boards for 2019-2027 Ram 1500 New Body Crew Cab – Heavy Duty Steel Side S](<https://www.oedro.com/products/oedro-2019-2023-dodge-ram-1500-crew-cab-new-body-running-boards-0137-p-5835.html>)｜OEDRO
 - **问**：Does the colored part that’s red come in blue too match my truck and if so how do I order the blue（2024-03-11）
   **答**：It need to be changed via yourself DIY painted.
   商品：OEEPRB-0143｜[OEDRO 6 inch Running Boards Compatible with 2019-2026 Chevy Silverado/GMC Sierra 1500 Crew](<https://www.oedro.com/products/2019-2024-silverado-sierra-1500-2500-3500-crew-cab-running-boards-p-5772.html>)｜OEDRO
@@ -3298,19 +3271,19 @@
   商品：OEEPRB-0144｜[OEDRO 6 inch All Steel Running Boards Compatible with 2005-2023 Toyota Tacoma Double Cab,B](<https://www.oedro.com/products/2005-2022-toyota-tacoma-double-cab-running-boards-p-5773.html>)｜OEDRO
 - **问**：Is there a space between the rocker panels and the running boards?（2024-03-11）
   **答**：Yes, it has a small gap between the panel and the running boards.
-  商品：OEEPRB-0145｜[Running Boards for 2019-2026 Dodge Ram 1500 Crew Cab New Body (NOT for Classic ) Bolt-on S](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
+  商品：OEEPRB-0145｜[OEDRO Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not Class](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
 - **问**：Is there a space between the rocker panels and the running boards?（2024-03-11）
   **答**：The bull bar may interfere with front sensors.
-  商品：OEEPRB-0145｜[Running Boards for 2019-2026 Dodge Ram 1500 Crew Cab New Body (NOT for Classic ) Bolt-on S](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
+  商品：OEEPRB-0145｜[OEDRO Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not Class](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
 - **问**：Do you have this running board completely black? With out the red steps?（2025-05-21）
   **答**：Yes, you can refer to this link: <a href="https://www.oedro.com/products/2019-2025-dodge-ram-1500-crew-cab-running-boards-1003-p-6863.html">https://www.oedro.com/products/2019-2025-dodge-ram-1500-crew-cab-running-boards-1003-p-6863.html</a>
-  商品：OEEPRB-0145｜[Running Boards for 2019-2026 Dodge Ram 1500 Crew Cab New Body (NOT for Classic ) Bolt-on S](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
+  商品：OEEPRB-0145｜[OEDRO Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not Class](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
 - **问**：When painting the plates, what kind of paint should be used to ensure they hold up to the foot traffic?（2025-10-10）
   **答**：Not limited to it, you can ask local car reapir store to recommend.
-  商品：OEEPRB-0145｜[Running Boards for 2019-2026 Dodge Ram 1500 Crew Cab New Body (NOT for Classic ) Bolt-on S](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
+  商品：OEEPRB-0145｜[OEDRO Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not Class](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
 - **问**：Can I get this in the etorque blue instead of red?（2026-05-20）
   **答**：It can be painted DIY other color.
-  商品：OEEPRB-0145｜[Running Boards for 2019-2026 Dodge Ram 1500 Crew Cab New Body (NOT for Classic ) Bolt-on S](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
+  商品：OEEPRB-0145｜[OEDRO Running Boards Compatible with 2019-2027 Dodge Ram 1500 New Body Crew Cab (Not Class](<https://www.oedro.com/products/dodge-ram-1500-crew-cab-new-body-2019-2023-running-boards-p-5774.html>)｜OEDRO
 - **问**：When I purchase these do they come in a pair or is it 379.99 per step?（2024-02-20）
   **答**：a pair, you can use the 20% code: HVD20 when you are in payment.
   商品：OEEPRB-0146｜[Running Boards for 2009-2018 Dodge Ram 1500 Crew Cab, 2019-2024 Dodge Ram 1500 Classic, 20](<https://www.oedro.com/products/2009-2018-dodge-ram-crew-cab-running-boards-p-5775.html>)｜OEDRO
@@ -3365,6 +3338,9 @@
 - **问**：what is the diameter of the tubing（2025-07-29）
   **答**：about 1.5mm
   商品：OEEPRB-0172｜[OEDRO Dual 2-Stairs Step Running Boards Compatible with Jeep Gladiator JT 4 Door 2020-2027](<https://www.oedro.com/products/2020-2024-jeep-gladiator-jt-4-door-running-boards-0172-p-6752.html>)｜OEDRO
+- **问**：These running boards out directly to the main chassis of the truck（2026-12-13）
+  **答**：The OEDRO running boards are installed using vehicle-specific mounting brackets and bolt-on hardware, attaching to the truck\'s factory mounting points. They do not require drilling or cutting into the vehicle frame. This provides a secure and stable installation when properly mounted according to the included instructions.
+  商品：OEEPRB-2004｜[OEDRO Running Boards Fits to 2009-2018 Dodge Ram 1500 & 2019-2024 Ram 1500 Classic (Not Ne](<https://www.oedro.com/products/oedro-running-boards-fits-to-2009-2018-dodge-ram-1500-incl-2019-2024-1500-classic-2010-2025-dodge-ram-25003500-crew-cab-drop-down-side-steps-p-7883.html>)｜OEDRO
 - **问**：can i leave my rock rails on（2026-04-09）
   **答**：Sorry, it can\'t.
   商品：OEEPRB-2007｜[OEDRO Running Boards Compatible with 2018-2027 Jeep Wrangler JL JLU Unlimited 4 Doors, Dro](<https://www.oedro.com/products/oedro-running-boards-compatible-with-2018-2027-jeep-wrangler-jl-jlu-unlimited-4-doors-drop-down-side-steps-rails-black-steel-nerf-bars-p-8452.html>)｜OEDRO
@@ -3536,6 +3512,9 @@
 - **问**：Does the panel close to the back window flip up?（2026-07-02）
   **答**：No, the cover is designed for one-direction folding only. It folds sequentially from the tailgate toward the cab (rear window side). The panel near the cab does not open independently and will not flip upward on its own. This design ensures stability and secure locking during use while allowing easy access when folding the cover section by section from the rear.
   商品：OEEPTC-3026｜[OEDRO 5FT FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Fit for 2017-2026 Honda Ri](<https://www.oedro.com/products/oedro-frp-hard-tri-fold-tonneau-cover-fold-truck-bed-covers-fit-for-2017-2025-honda-ridgeline-with-5-feet-bed-p-7669.html>)｜OEDRO
+- **问**：Does this cover have an easy pull or pinch from one side to release the clamps to fold back.Do you have to go to both sides to release the locking clamps?（2026-12-13）
+  **答**：The cover is secured by clamps attached to the bed rails. Simply loosen the clamps to release the cover for folding. The hard tri-fold cover can be folded forward from the tailgate toward the cab until it rests flat near the cab. Please note that it is designed to fold flat and cannot be raised or secured in a vertical position. Always ensure the cover is properly secured before driving
+  商品：OEEPTC-3026｜[OEDRO 5FT FRP Hard Tri-fold Tonneau Cover Fold Truck Bed Covers Fit for 2017-2026 Honda Ri](<https://www.oedro.com/products/oedro-frp-hard-tri-fold-tonneau-cover-fold-truck-bed-covers-fit-for-2017-2025-honda-ridgeline-with-5-feet-bed-p-7669.html>)｜OEDRO
 - **问**：Is it able to be locked in different configurations? Can I open only one or two panels at a time and haul?（2026-02-22）
   **答**：Yes, this quad-fold cover can be folded in sections. You can open one, two, or three panels depending on your cargo needs. It can be secured in the folded position for hauling larger items. Please make sure to fasten the safety straps properly when driving with it partially open.
   商品：OEEPTC-3027｜[OEDRO Quad Fold Hard Truck Bed Tonneau Cover Fit for Dodge Ram 1500 Classic 2009-2024, Fit](<https://www.oedro.com/products/oedro-quad-fold-hard-truck-bed-tonneau-cover-fit-for-dodge-ram-1500-classic-2009-2024-fit-for-ram-1500-new-body-2019-2027-with-57ft-bed-black-p-7678.html>)｜OEDRO
@@ -3614,9 +3593,6 @@
 - **问**：Does it give me Full access to the Bed（2026-04-05）
   **答**：It provides most bed access when folded, but not 100% full access, since the front panel stays in place.
   商品：OEEPTC-5001｜[OEDRO Low-Profile Hard Quad-Fold Tonneau Cover Compatible with Dodge Ram 1500 2009-2018, F](<https://www.oedro.com/products/oedro-low-profile-hard-quad-fold-tonneau-cover-compatible-with-dodge-ram-1500-2009-2018-fit-for-ram-1500-classic-2019-2024-57ft-bed-without-rambox-one-handed-quick-release-drainage-design-p-8369.html>)｜OEDRO
-- **问**：do all the Oedro hard covers have interior LED lights?（2026-03-23）
-  **答**：Low profile toneau cover doesn\'t have LED light.
-  商品：OEEPTC-5002｜[OEDRO Low-Profile Hard Quad-Fold Tonneau Cover Compatible with Dodge Ram 1500 2009-2018, R](<https://www.oedro.com/products/oedro-low-profile-hard-quad-fold-tonneau-cover-compatible-with-dodge-ram-1500-2009-2018-ram-classic-1500-2019-2024-fit-for-2010-2026-dodge-ram-2500-3500-64ft-bed-without-rambox-one-handed-quick-release-drainage-design-p-9125.html>)｜OEDRO
 - **问**：Does the cover flip up against the cab for full usage of the bed?（2026-04-30）
   **答**：No, this quad-fold cover does not flip vertically against the cab. It folds forward in sections and rests on the bed rails, providing partial bed access but not a fully upright, cab-stored position.
   商品：OEEPTC-5003｜[OEDRO Low-Profile Hard Quad-Fold Tonneau Cover Compatible with 2019-2026 Dodge Ram 1500 Ne](<https://www.oedro.com/products/oedro-low-profile-hard-quad-fold-tonneau-cover-compatible-with-2019-2026-dodge-ram-1500-new-body-57ft-bed-without-rambox-one-handed-quick-release-drainage-design-p-9128.html>)｜OEDRO
@@ -3731,9 +3707,6 @@
 - **问**：Can these be used on vinyl floors?（2025-09-01）
   **答**：Sorry, they can\'t.
   商品：OEIPFM-1285｜[OEDRO Floor Mats Fit for 2019-2026 Chevrolet Silverado GMC Sierra 1500 & 2020-2026 2500HD](<https://www.oedro.com/products/all-weather-tpe-floor-mats-liners-for-2019-2025-chevy-silverado-1500-gmc-sierra-1500-crew-cab-floor-liner-p-6986.html>)｜OEDRO
-- **问**：I have the premium plus CX 50 with something called a cargo line. Does that mean that the cargo space is different than the regular cargo space or are they all the same? Just would not want the cargo face mat to be cut wrong（2026-03-12）
-  **答**：The mat will still fit the 2023–2025 Mazda CX-50, including the Premium Plus. However, if your vehicle already has a factory cargo liner or cargo accessory installed, there may be a small gap and it may not sit perfectly flush. For the best fit, it’s recommended to place the mat directly on the original cargo floor.
-  商品：OEIPFM-1291｜[Floor Mats Cargo Liner Fit for Mazda CX-50 2023-2026 TPE Floor Liners Set CX50 All Weather](<https://www.oedro.com/products/floor-mats-cargo-liner-fit-for-mazda-cx-50-2023-2025-tpe-floor-liners-set-cx50-all-weather-guard-waterproof-front-2nd-row-cargo-mat-p-6989.html>)｜OEDRO
 - **问**：Do you have mats in bage color for 2012 rav 4 base front back and trunk（2025-09-07）
   **答**：Not fit to.
   商品：OEIPFM-1293｜[OEDRO Floor Mats for 2019-2025 Toyota RAV4 (Not to Hybrid) Full Set,TPE All Weather Floor](<https://www.oedro.com/products/oedro-floor-mats-and-cargo-liner-set-for-2019-2024-toyota-rav4-1293-p-7015.html>)｜OEDRO
@@ -3896,12 +3869,6 @@
 - **问**：I want to make sure these mats will clip on to my Nissan Altima 4 door sedan - year 2023. I purchased other sets that did not clip in and were sent back to the Vendor because of safety issues with the mats moving around on the driver side. Thanks for your help（2026-04-20）
   **答**：Thanks for your question! Yes — these floor mats are designed to securely clip into the factory anchor points in your Nissan Altima, which helps prevent any movement on the driver side. However, there’s one important detail: This specific set is designed for 2019–2026 Nissan Altima models, so it will fit your 2023 Altima perfectly, including proper alignment with the retention clips. The mats feature snap-in clips that attach to the vehicle’s floor anchors, keeping them firmly in place and helping avoid the safety issue you experienced with loose mats. If your vehicle has the original factory retention posts (which most 2023 Altimas do), these mats will lock in securely and won’t slide around.
   商品：OETIFM-1058｜[OEDRO Floor Mats Fit for 2019-2025 2026 Nissan Altima Sedan Edition ONE/Platinum/S/SL/SR/S](<https://www.oedro.com/products/oedro-floor-mats-for-2019-2021-nissan-altima-p-5637.html>)｜OEDRO
-- **问**：For the Pacifica, does the second and third floor mats come in 2 pieces or 1?（2026-05-19）
-  **答**：Thank you for your question. To clarify, for this specific OEDRO full set for the 2017–2024 Chrysler Pacifica: The second-row and third-row mats are separate pieces. They are not one continuous rear liner. This design makes it easier to remove or adjust each row individually, which is especially convenient for vehicles with Stow‑n‑Go seats. Please feel free to reach out if you have any other questions!
-  商品：OETIFM-1067｜[OEDRO Floor Mats for Chrysler Pacifica 2017-2026 (No Hybrid Models),Fit 7 and 8 Passenger](<https://www.oedro.com/products/all-weather-tpe-floor-mats-for-2017-2024-chrysler-pacifica-no-hybrid-models-7-8-passenger-models-all-weather-full-set-p-5540.html>)｜OEDRO
-- **问**：Are these mats flat or are they recess to hold water and snow shush（2026-07-29）
-  **答**：No, these mats are not flat. They feature raised edges and deep channels to trap water, snow, mud, and spills while helping protect your carpet in all weather conditions.
-  商品：OETIFM-1067｜[OEDRO Floor Mats for Chrysler Pacifica 2017-2026 (No Hybrid Models),Fit 7 and 8 Passenger](<https://www.oedro.com/products/all-weather-tpe-floor-mats-for-2017-2024-chrysler-pacifica-no-hybrid-models-7-8-passenger-models-all-weather-full-set-p-5540.html>)｜OEDRO
 - **问**：Do these come in gray shades or only black?（2024-03-11）
   **答**：only black
   商品：OETIFM-1073｜[Floor Mats Liners for 2015-2020 Honda Fit, All-Weather Guard 1st & 2nd Row Liner Mat Set](<https://www.oedro.com/products/floor-mats-for-2015-2020-honda-fit-all-weather-guard-front-2nd-row-liner-set-p-5509.html>)｜OEDRO
