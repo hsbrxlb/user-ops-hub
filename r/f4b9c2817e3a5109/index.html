@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>OEDRO 工作灯（OEORL-2001）出图对比：GPT Image 2.6 vs Nano Banana 3</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --surface-muted: #eef1f5;
+      --ink: #16191f;
+      --ink-muted: #4b5260;
+      --border: #dde2ea;
+      --focus: #1d4ed8;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .page {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    .page-header {
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+    }
+
+    .refs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 148px));
+      gap: 12px;
+    }
+
+    .scene {
+      margin-top: 28px;
+    }
+
+    .scene h2 {
+      margin: 0 0 12px;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .pair {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      align-items: start;
+    }
+
+    figure {
+      margin: 0;
+    }
+
+    .shot-btn {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      overflow: hidden;
+      cursor: zoom-in;
+      transition: border-color 0.15s ease;
+    }
+
+    .shot-btn:hover {
+      border-color: #9aa3b2;
+    }
+
+    .shot-btn:focus-visible,
+    .lightbox-close:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .shot-btn img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: var(--surface-muted);
+    }
+
+    .missing-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      padding: 16px;
+      border: 1px dashed var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-size: 14px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    figcaption {
+      margin-top: 6px;
+      color: var(--ink-muted);
+      font-size: 14px;
+      line-height: 1.4;
+      overflow-wrap: anywhere;
+    }
+
+    dialog.lightbox {
+      width: 100%;
+      max-width: none;
+      height: 100%;
+      max-height: none;
+      margin: 0;
+      padding: 16px;
+      border: 0;
+      background: rgba(16, 19, 24, 0.94);
+      color: #f4f6f9;
+    }
+
+    dialog.lightbox[open] {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .lightbox-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      max-width: 1120px;
+    }
+
+    .lightbox-caption {
+      font-size: 14px;
+      line-height: 1.4;
+      color: #e4e8ef;
+    }
+
+    .lightbox-close {
+      flex: 0 0 auto;
+      min-width: 40px;
+      min-height: 40px;
+      padding: 0 12px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .lightbox-close:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .lightbox-img {
+      display: block;
+      max-width: 100%;
+      max-height: calc(100dvh - 96px);
+      width: auto;
+      height: auto;
+      border-radius: 4px;
+      background: #101318;
+      object-fit: contain;
+    }
+
+    @media (max-width: 600px) {
+      .page {
+        padding: 16px 12px 36px;
+      }
+
+      h1 {
+        font-size: 18px;
+        margin-bottom: 12px;
+      }
+
+      .refs {
+        grid-template-columns: repeat(2, minmax(0, 128px));
+        gap: 10px;
+      }
+
+      .scene {
+        margin-top: 22px;
+      }
+
+      .pair {
+        gap: 10px;
+      }
+
+      .missing-box {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <h1>OEDRO 工作灯（OEORL-2001）出图对比：GPT Image 2.6 vs Nano Banana 3</h1>
+      <div class="refs">
+        <figure>
+          <button type="button" class="shot-btn" data-full="img/ref-1.jpg" data-caption="官网实拍参考图 1">
+            <img src="img/ref-1.jpg" width="1200" height="1200" alt="OEDRO 工作灯 OEORL-2001 官网实拍参考图 1" decoding="async">
+          </button>
+          <figcaption>官网实拍参考 1</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="shot-btn" data-full="img/ref-2.jpg" data-caption="官网实拍参考图 2">
+            <img src="img/ref-2.jpg" width="1200" height="1200" alt="OEDRO 工作灯 OEORL-2001 官网实拍参考图 2" decoding="async">
+          </button>
+          <figcaption>官网实拍参考 2</figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <section class="scene" aria-labelledby="scene-1-title">
+      <h2 id="scene-1-title">场景一：傍晚车道装灯（竖图，同提示词）</h2>
+      <div class="pair">
+        <figure>
+          <button type="button" class="shot-btn" data-full="img/s1-gpt26.jpg" data-caption="场景一：GPT Image 2.6（sunburst high，$0.075）">
+            <img src="img/s1-gpt26.jpg" width="1152" height="1440" alt="场景一傍晚车道装灯 GPT Image 2.6 出图" decoding="async">
+          </button>
+          <figcaption>GPT Image 2.6（sunburst high，$0.075）</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="shot-btn" data-full="img/s1-nb3.jpg" data-caption="场景一：Nano Banana 3（3:4，免费配额）">
+            <img src="img/s1-nb3.jpg" width="864" height="1152" alt="场景一傍晚车道装灯 Nano Banana 3 出图" decoding="async">
+          </button>
+          <figcaption>Nano Banana 3（3:4，免费配额）</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="scene" aria-labelledby="scene-2-title">
+      <h2 id="scene-2-title">场景二：车库木桌工作灯（方图，同提示词）</h2>
+      <div class="pair">
+        <figure>
+          <button type="button" class="shot-btn" data-full="img/s2-gpt26.jpg" data-caption="场景二：GPT Image 2.6（flare low，$0.040）">
+            <img src="img/s2-gpt26.jpg" width="1152" height="1152" alt="场景二车库木桌工作灯 GPT Image 2.6 出图" decoding="async">
+          </button>
+          <figcaption>GPT Image 2.6（flare low，$0.040）</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="shot-btn" data-full="img/s2-nb3.jpg" data-caption="场景二：Nano Banana 3（1:1，免费配额）">
+            <img src="img/s2-nb3.jpg" width="1024" height="1024" alt="场景二车库木桌工作灯 Nano Banana 3 出图" decoding="async">
+          </button>
+          <figcaption>Nano Banana 3（1:1，免费配额）</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="scene" aria-labelledby="scene-3-title">
+      <h2 id="scene-3-title">场景三：近景细节（竖图）</h2>
+      <div class="pair">
+        <figure>
+          <button type="button" class="shot-btn" data-full="img/s3-gpt26.jpg" data-caption="场景三：GPT Image 2.6（flare medium，$0.066）">
+            <img src="img/s3-gpt26.jpg" width="1152" height="1440" alt="场景三近景细节 GPT Image 2.6 出图" decoding="async">
+          </button>
+          <figcaption>GPT Image 2.6（flare medium，$0.066）</figcaption>
+        </figure>
+        <figure>
+          <div class="missing-box">本次因服务器临时 503 满载未生成</div>
+          <figcaption>Nano Banana 3（未生成）</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-bar">
+      <span class="lightbox-caption" id="lightbox-caption"></span>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="关闭大图">×</button>
+    </div>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="">
+  </dialog>
+
+  <script>
+    (function () {
+      var dialog = document.getElementById('lightbox');
+      var fullImg = document.getElementById('lightbox-img');
+      var captionEl = document.getElementById('lightbox-caption');
+      var closeBtn = document.getElementById('lightbox-close');
+      var lastTrigger = null;
+
+      function openLightbox(btn) {
+        lastTrigger = btn;
+        fullImg.src = btn.dataset.full;
+        fullImg.alt = btn.querySelector('img').alt;
+        captionEl.textContent = btn.dataset.caption || '';
+        dialog.showModal();
+        closeBtn.focus();
+      }
+
+      document.querySelectorAll('.shot-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openLightbox(btn);
+        });
+      });
+
+      closeBtn.addEventListener('click', function () {
+        dialog.close();
+      });
+
+      dialog.addEventListener('click', function (event) {
+        if (event.target === dialog || event.target.classList.contains('lightbox-bar')) {
+          dialog.close();
+        }
+      });
+
+      dialog.addEventListener('close', function () {
+        fullImg.removeAttribute('src');
+        if (lastTrigger && typeof lastTrigger.focus === 'function') {
+          lastTrigger.focus({ preventScroll: true });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
