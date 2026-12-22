@@ -1,9 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T16:31:59+08:00",
+  "generated_at": "2026-12-22T10:42:45+08:00",
   "timezone": "Asia/Shanghai",
   "days": [
-    "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
@@ -17,7 +16,8 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "brands": {
     "OEDRO": {
@@ -45,22 +45,6 @@
         ]
       },
       "daily": [
-        {
-          "date": "2026-12-07",
-          "status": "complete",
-          "in_progress": false,
-          "member_authors": 2,
-          "member_messages": 7,
-          "returning_member_authors": 0,
-          "member_reply_to_member": 0,
-          "member_reply_to_team": 0,
-          "team_reply_to_member": 5,
-          "member_questions": 0,
-          "member_questions_with_team_reply": 0,
-          "team_messages": 6,
-          "pending_messages": 0,
-          "bot_messages": 3
-        },
         {
           "date": "2026-12-08",
           "status": "complete",
@@ -225,32 +209,32 @@
           "date": "2026-12-18",
           "status": "complete",
           "in_progress": false,
-          "member_authors": 1,
-          "member_messages": 3,
+          "member_authors": 0,
+          "member_messages": 0,
           "returning_member_authors": 0,
           "member_reply_to_member": 0,
-          "member_reply_to_team": 2,
-          "team_reply_to_member": 2,
-          "member_questions": 1,
-          "member_questions_with_team_reply": 1,
+          "member_reply_to_team": 0,
+          "team_reply_to_member": 0,
+          "member_questions": 0,
+          "member_questions_with_team_reply": 0,
           "team_messages": 7,
-          "pending_messages": 0,
+          "pending_messages": 3,
           "bot_messages": 0
         },
         {
           "date": "2026-12-19",
           "status": "complete",
           "in_progress": false,
-          "member_authors": 1,
-          "member_messages": 2,
-          "returning_member_authors": 1,
+          "member_authors": 0,
+          "member_messages": 0,
+          "returning_member_authors": 0,
           "member_reply_to_member": 0,
-          "member_reply_to_team": 1,
-          "team_reply_to_member": 1,
-          "member_questions": 1,
-          "member_questions_with_team_reply": 1,
+          "member_reply_to_team": 0,
+          "team_reply_to_member": 0,
+          "member_questions": 0,
+          "member_questions_with_team_reply": 0,
           "team_messages": 4,
-          "pending_messages": 0,
+          "pending_messages": 2,
           "bot_messages": 0
         },
         {
@@ -262,7 +246,7 @@
           "returning_member_authors": 0,
           "member_reply_to_member": 0,
           "member_reply_to_team": 0,
-          "team_reply_to_member": 1,
+          "team_reply_to_member": 0,
           "member_questions": 0,
           "member_questions_with_team_reply": 0,
           "team_messages": 1,
@@ -272,52 +256,68 @@
         {
           "date": "2026-12-21",
           "status": "complete",
+          "in_progress": false,
+          "member_authors": 3,
+          "member_messages": 3,
+          "returning_member_authors": 0,
+          "member_reply_to_member": 0,
+          "member_reply_to_team": 0,
+          "team_reply_to_member": 2,
+          "member_questions": 2,
+          "member_questions_with_team_reply": 2,
+          "team_messages": 5,
+          "pending_messages": 1,
+          "bot_messages": 0
+        },
+        {
+          "date": "2026-12-22",
+          "status": "complete",
           "in_progress": true,
           "member_authors": 2,
           "member_messages": 2,
           "returning_member_authors": 0,
           "member_reply_to_member": 0,
           "member_reply_to_team": 0,
-          "team_reply_to_member": 3,
+          "team_reply_to_member": 1,
           "member_questions": 1,
-          "member_questions_with_team_reply": 1,
-          "team_messages": 3,
+          "member_questions_with_team_reply": 0,
+          "team_messages": 2,
           "pending_messages": 0,
           "bot_messages": 0
         }
       ],
       "weeks": {
         "recent": {
-          "start": "2026-12-14",
-          "end": "2026-12-20",
+          "start": "2026-12-15",
+          "end": "2026-12-21",
           "status": "complete",
-          "member_authors": 5,
-          "member_messages": 12,
-          "returning_member_authors": 2,
+          "member_authors": 7,
+          "member_messages": 10,
+          "returning_member_authors": 1,
           "member_reply_to_member": 0,
-          "member_reply_to_team": 4,
-          "team_reply_to_member": 11,
+          "member_reply_to_team": 1,
+          "team_reply_to_member": 9,
           "member_questions": 7,
           "member_questions_with_team_reply": 7,
-          "team_messages": 31,
-          "pending_messages": 0,
+          "team_messages": 35,
+          "pending_messages": 6,
           "bot_messages": 0
         },
         "previous": {
-          "start": "2026-12-07",
-          "end": "2026-12-13",
+          "start": "2026-12-08",
+          "end": "2026-12-14",
           "status": "complete",
-          "member_authors": 7,
-          "member_messages": 12,
+          "member_authors": 5,
+          "member_messages": 5,
           "returning_member_authors": 0,
           "member_reply_to_member": 0,
           "member_reply_to_team": 0,
-          "team_reply_to_member": 11,
+          "team_reply_to_member": 6,
           "member_questions": 2,
           "member_questions_with_team_reply": 2,
-          "team_messages": 26,
+          "team_messages": 21,
           "pending_messages": 0,
-          "bot_messages": 3
+          "bot_messages": 0
         }
       },
       "channels": [
@@ -325,22 +325,6 @@
           "name": "garage-talk",
           "status": "complete",
           "daily": [
-            {
-              "date": "2026-12-07",
-              "status": "complete",
-              "in_progress": false,
-              "member_authors": 2,
-              "member_messages": 7,
-              "returning_member_authors": 0,
-              "member_reply_to_member": 0,
-              "member_reply_to_team": 0,
-              "team_reply_to_member": 5,
-              "member_questions": 0,
-              "member_questions_with_team_reply": 0,
-              "team_messages": 6,
-              "pending_messages": 0,
-              "bot_messages": 3
-            },
             {
               "date": "2026-12-08",
               "status": "complete",
@@ -505,32 +489,32 @@
               "date": "2026-12-18",
               "status": "complete",
               "in_progress": false,
-              "member_authors": 1,
-              "member_messages": 3,
+              "member_authors": 0,
+              "member_messages": 0,
               "returning_member_authors": 0,
               "member_reply_to_member": 0,
-              "member_reply_to_team": 2,
-              "team_reply_to_member": 2,
-              "member_questions": 1,
-              "member_questions_with_team_reply": 1,
+              "member_reply_to_team": 0,
+              "team_reply_to_member": 0,
+              "member_questions": 0,
+              "member_questions_with_team_reply": 0,
               "team_messages": 7,
-              "pending_messages": 0,
+              "pending_messages": 3,
               "bot_messages": 0
             },
             {
               "date": "2026-12-19",
               "status": "complete",
               "in_progress": false,
-              "member_authors": 1,
-              "member_messages": 2,
-              "returning_member_authors": 1,
+              "member_authors": 0,
+              "member_messages": 0,
+              "returning_member_authors": 0,
               "member_reply_to_member": 0,
-              "member_reply_to_team": 1,
-              "team_reply_to_member": 1,
-              "member_questions": 1,
-              "member_questions_with_team_reply": 1,
+              "member_reply_to_team": 0,
+              "team_reply_to_member": 0,
+              "member_questions": 0,
+              "member_questions_with_team_reply": 0,
               "team_messages": 4,
-              "pending_messages": 0,
+              "pending_messages": 2,
               "bot_messages": 0
             },
             {
@@ -542,7 +526,7 @@
               "returning_member_authors": 0,
               "member_reply_to_member": 0,
               "member_reply_to_team": 0,
-              "team_reply_to_member": 1,
+              "team_reply_to_member": 0,
               "member_questions": 0,
               "member_questions_with_team_reply": 0,
               "team_messages": 1,
@@ -552,103 +536,119 @@
             {
               "date": "2026-12-21",
               "status": "complete",
-              "in_progress": true,
-              "member_authors": 2,
-              "member_messages": 2,
+              "in_progress": false,
+              "member_authors": 3,
+              "member_messages": 3,
               "returning_member_authors": 0,
               "member_reply_to_member": 0,
               "member_reply_to_team": 0,
-              "team_reply_to_member": 3,
+              "team_reply_to_member": 2,
+              "member_questions": 2,
+              "member_questions_with_team_reply": 2,
+              "team_messages": 5,
+              "pending_messages": 1,
+              "bot_messages": 0
+            },
+            {
+              "date": "2026-12-22",
+              "status": "complete",
+              "in_progress": true,
+              "member_authors": 1,
+              "member_messages": 1,
+              "returning_member_authors": 0,
+              "member_reply_to_member": 0,
+              "member_reply_to_team": 0,
+              "team_reply_to_member": 1,
               "member_questions": 1,
-              "member_questions_with_team_reply": 1,
-              "team_messages": 3,
+              "member_questions_with_team_reply": 0,
+              "team_messages": 2,
               "pending_messages": 0,
               "bot_messages": 0
             }
           ],
           "weeks": {
             "recent": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
+              "start": "2026-12-15",
+              "end": "2026-12-21",
               "status": "complete",
-              "member_authors": 5,
-              "member_messages": 12,
-              "returning_member_authors": 2,
+              "member_authors": 7,
+              "member_messages": 10,
+              "returning_member_authors": 1,
               "member_reply_to_member": 0,
-              "member_reply_to_team": 4,
-              "team_reply_to_member": 11,
+              "member_reply_to_team": 1,
+              "team_reply_to_member": 9,
               "member_questions": 7,
               "member_questions_with_team_reply": 7,
-              "team_messages": 31,
-              "pending_messages": 0,
+              "team_messages": 35,
+              "pending_messages": 6,
               "bot_messages": 0
             },
             "previous": {
-              "start": "2026-12-07",
-              "end": "2026-12-13",
+              "start": "2026-12-08",
+              "end": "2026-12-14",
               "status": "complete",
-              "member_authors": 4,
-              "member_messages": 9,
+              "member_authors": 2,
+              "member_messages": 2,
               "returning_member_authors": 0,
               "member_reply_to_member": 0,
               "member_reply_to_team": 0,
-              "team_reply_to_member": 7,
+              "team_reply_to_member": 2,
               "member_questions": 1,
               "member_questions_with_team_reply": 1,
-              "team_messages": 18,
+              "team_messages": 13,
               "pending_messages": 0,
-              "bot_messages": 3
+              "bot_messages": 0
             }
           },
           "totals": {
-            "start": "2026-12-07",
-            "end": "2026-12-21",
+            "start": "2026-12-08",
+            "end": "2026-12-22",
             "status": "complete",
-            "member_authors": 11,
-            "member_messages": 23,
-            "returning_member_authors": 2,
+            "member_authors": 10,
+            "member_messages": 13,
+            "returning_member_authors": 1,
             "member_reply_to_member": 0,
-            "member_reply_to_team": 4,
-            "team_reply_to_member": 21,
+            "member_reply_to_team": 1,
+            "team_reply_to_member": 12,
             "member_questions": 9,
-            "member_questions_with_team_reply": 9,
-            "team_messages": 52,
-            "pending_messages": 0,
-            "bot_messages": 3,
+            "member_questions_with_team_reply": 8,
+            "team_messages": 50,
+            "pending_messages": 6,
+            "bot_messages": 0,
             "in_progress": true
           },
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
+              "start": "2026-12-19",
+              "end": "2026-12-21",
               "status": "complete",
-              "member_authors": 1,
-              "member_messages": 5,
-              "returning_member_authors": 1,
+              "member_authors": 3,
+              "member_messages": 3,
+              "returning_member_authors": 0,
               "member_reply_to_member": 0,
-              "member_reply_to_team": 3,
-              "team_reply_to_member": 4,
+              "member_reply_to_team": 0,
+              "team_reply_to_member": 2,
               "member_questions": 2,
               "member_questions_with_team_reply": 2,
-              "team_messages": 12,
-              "pending_messages": 0,
+              "team_messages": 10,
+              "pending_messages": 3,
               "bot_messages": 0
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
+              "start": "2026-11-22",
+              "end": "2026-12-21",
               "status": "complete",
-              "member_authors": 40,
-              "member_messages": 56,
-              "returning_member_authors": 3,
-              "member_reply_to_member": 5,
-              "member_reply_to_team": 4,
-              "team_reply_to_member": 46,
-              "member_questions": 19,
-              "member_questions_with_team_reply": 18,
-              "team_messages": 92,
-              "pending_messages": 4,
-              "bot_messages": 21
+              "member_authors": 35,
+              "member_messages": 47,
+              "returning_member_authors": 2,
+              "member_reply_to_member": 0,
+              "member_reply_to_team": 1,
+              "team_reply_to_member": 40,
+              "member_questions": 15,
+              "member_questions_with_team_reply": 14,
+              "team_messages": 97,
+              "pending_messages": 10,
+              "bot_messages": 19
             }
           }
         },
@@ -656,22 +656,6 @@
           "name": "Garage Stories",
           "status": "complete",
           "daily": [
-            {
-              "date": "2026-12-07",
-              "status": "complete",
-              "in_progress": false,
-              "member_authors": 0,
-              "member_messages": 0,
-              "returning_member_authors": 0,
-              "member_reply_to_member": 0,
-              "member_reply_to_team": 0,
-              "team_reply_to_member": 0,
-              "member_questions": 0,
-              "member_questions_with_team_reply": 0,
-              "team_messages": 0,
-              "pending_messages": 0,
-              "bot_messages": 0
-            },
             {
               "date": "2026-12-08",
               "status": "complete",
@@ -883,9 +867,25 @@
             {
               "date": "2026-12-21",
               "status": "complete",
-              "in_progress": true,
+              "in_progress": false,
               "member_authors": 0,
               "member_messages": 0,
+              "returning_member_authors": 0,
+              "member_reply_to_member": 0,
+              "member_reply_to_team": 0,
+              "team_reply_to_member": 0,
+              "member_questions": 0,
+              "member_questions_with_team_reply": 0,
+              "team_messages": 0,
+              "pending_messages": 0,
+              "bot_messages": 0
+            },
+            {
+              "date": "2026-12-22",
+              "status": "complete",
+              "in_progress": true,
+              "member_authors": 1,
+              "member_messages": 1,
               "returning_member_authors": 0,
               "member_reply_to_member": 0,
               "member_reply_to_team": 0,
@@ -899,8 +899,8 @@
           ],
           "weeks": {
             "recent": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
+              "start": "2026-12-15",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -915,8 +915,8 @@
               "bot_messages": 0
             },
             "previous": {
-              "start": "2026-12-07",
-              "end": "2026-12-13",
+              "start": "2026-12-08",
+              "end": "2026-12-14",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -932,11 +932,11 @@
             }
           },
           "totals": {
-            "start": "2026-12-07",
-            "end": "2026-12-21",
+            "start": "2026-12-08",
+            "end": "2026-12-22",
             "status": "complete",
-            "member_authors": 0,
-            "member_messages": 0,
+            "member_authors": 1,
+            "member_messages": 1,
             "returning_member_authors": 0,
             "member_reply_to_member": 0,
             "member_reply_to_team": 0,
@@ -950,8 +950,8 @@
           },
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
+              "start": "2026-12-19",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -966,8 +966,8 @@
               "bot_messages": 0
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
+              "start": "2026-11-22",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -987,22 +987,6 @@
           "name": "fitment-install-help",
           "status": "complete",
           "daily": [
-            {
-              "date": "2026-12-07",
-              "status": "complete",
-              "in_progress": false,
-              "member_authors": 0,
-              "member_messages": 0,
-              "returning_member_authors": 0,
-              "member_reply_to_member": 0,
-              "member_reply_to_team": 0,
-              "team_reply_to_member": 0,
-              "member_questions": 0,
-              "member_questions_with_team_reply": 0,
-              "team_messages": 0,
-              "pending_messages": 0,
-              "bot_messages": 0
-            },
             {
               "date": "2026-12-08",
               "status": "complete",
@@ -1214,6 +1198,22 @@
             {
               "date": "2026-12-21",
               "status": "complete",
+              "in_progress": false,
+              "member_authors": 0,
+              "member_messages": 0,
+              "returning_member_authors": 0,
+              "member_reply_to_member": 0,
+              "member_reply_to_team": 0,
+              "team_reply_to_member": 0,
+              "member_questions": 0,
+              "member_questions_with_team_reply": 0,
+              "team_messages": 0,
+              "pending_messages": 0,
+              "bot_messages": 0
+            },
+            {
+              "date": "2026-12-22",
+              "status": "complete",
               "in_progress": true,
               "member_authors": 0,
               "member_messages": 0,
@@ -1230,8 +1230,8 @@
           ],
           "weeks": {
             "recent": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
+              "start": "2026-12-15",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -1246,8 +1246,8 @@
               "bot_messages": 0
             },
             "previous": {
-              "start": "2026-12-07",
-              "end": "2026-12-13",
+              "start": "2026-12-08",
+              "end": "2026-12-14",
               "status": "complete",
               "member_authors": 3,
               "member_messages": 3,
@@ -1263,8 +1263,8 @@
             }
           },
           "totals": {
-            "start": "2026-12-07",
-            "end": "2026-12-21",
+            "start": "2026-12-08",
+            "end": "2026-12-22",
             "status": "complete",
             "member_authors": 3,
             "member_messages": 3,
@@ -1281,8 +1281,8 @@
           },
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
+              "start": "2026-12-19",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -1297,8 +1297,8 @@
               "bot_messages": 0
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
+              "start": "2026-11-22",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 4,
               "member_messages": 4,
@@ -1317,36 +1317,36 @@
       ],
       "periods": {
         "recent3": {
-          "start": "2026-12-18",
-          "end": "2026-12-20",
+          "start": "2026-12-19",
+          "end": "2026-12-21",
           "status": "complete",
-          "member_authors": 1,
-          "member_messages": 5,
-          "returning_member_authors": 1,
+          "member_authors": 3,
+          "member_messages": 3,
+          "returning_member_authors": 0,
           "member_reply_to_member": 0,
-          "member_reply_to_team": 3,
-          "team_reply_to_member": 4,
+          "member_reply_to_team": 0,
+          "team_reply_to_member": 2,
           "member_questions": 2,
           "member_questions_with_team_reply": 2,
-          "team_messages": 12,
-          "pending_messages": 0,
+          "team_messages": 10,
+          "pending_messages": 3,
           "bot_messages": 0
         },
         "recent30": {
-          "start": "2026-11-21",
-          "end": "2026-12-20",
+          "start": "2026-11-22",
+          "end": "2026-12-21",
           "status": "complete",
-          "member_authors": 44,
-          "member_messages": 60,
-          "returning_member_authors": 3,
-          "member_reply_to_member": 5,
-          "member_reply_to_team": 4,
-          "team_reply_to_member": 51,
-          "member_questions": 20,
-          "member_questions_with_team_reply": 19,
-          "team_messages": 102,
-          "pending_messages": 5,
-          "bot_messages": 21
+          "member_authors": 39,
+          "member_messages": 51,
+          "returning_member_authors": 2,
+          "member_reply_to_member": 0,
+          "member_reply_to_team": 1,
+          "team_reply_to_member": 45,
+          "member_questions": 16,
+          "member_questions_with_team_reply": 15,
+          "team_messages": 107,
+          "pending_messages": 11,
+          "bot_messages": 19
         }
       },
       "service": {
@@ -1357,26 +1357,26 @@
             "archived_public": "complete",
             "archived_private": "unavailable",
             "joined_private": "complete",
-            "history": "complete"
+            "history": "partial"
           },
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
-              "tickets_opened": 19,
-              "team_replies": 19
+              "start": "2026-12-19",
+              "end": "2026-12-21",
+              "tickets_opened": 17,
+              "team_replies": 9
             },
             "recent7": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
-              "tickets_opened": 51,
-              "team_replies": 55
+              "start": "2026-12-15",
+              "end": "2026-12-21",
+              "tickets_opened": 52,
+              "team_replies": 47
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
-              "tickets_opened": 226,
-              "team_replies": 290
+              "start": "2026-11-22",
+              "end": "2026-12-21",
+              "tickets_opened": 233,
+              "team_replies": 288
             }
           }
         },
@@ -1385,20 +1385,20 @@
           "covered_since": "2026-12-14",
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
+              "start": "2026-12-19",
+              "end": "2026-12-21",
               "conversations": null,
               "team_replies": null
             },
             "recent7": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
+              "start": "2026-12-15",
+              "end": "2026-12-21",
               "conversations": null,
-              "team_replies": 1
+              "team_replies": null
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
+              "start": "2026-11-22",
+              "end": "2026-12-21",
               "conversations": null,
               "team_replies": 1
             }
@@ -1409,18 +1409,18 @@
           "covered_since": "2026-12-09",
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
-              "handling_actions": 14
+              "start": "2026-12-19",
+              "end": "2026-12-21",
+              "handling_actions": 7
             },
             "recent7": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
-              "handling_actions": 47
+              "start": "2026-12-15",
+              "end": "2026-12-21",
+              "handling_actions": 39
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
+              "start": "2026-11-22",
+              "end": "2026-12-21",
               "handling_actions": 80
             }
           }
@@ -1457,22 +1457,6 @@
         ]
       },
       "daily": [
-        {
-          "date": "2026-12-07",
-          "status": "complete",
-          "in_progress": false,
-          "member_authors": 0,
-          "member_messages": 0,
-          "returning_member_authors": 0,
-          "member_reply_to_member": 0,
-          "member_reply_to_team": 0,
-          "team_reply_to_member": 0,
-          "member_questions": 0,
-          "member_questions_with_team_reply": 0,
-          "team_messages": 1,
-          "pending_messages": 0,
-          "bot_messages": 0
-        },
         {
           "date": "2026-12-08",
           "status": "complete",
@@ -1684,6 +1668,22 @@
         {
           "date": "2026-12-21",
           "status": "complete",
+          "in_progress": false,
+          "member_authors": 0,
+          "member_messages": 0,
+          "returning_member_authors": 0,
+          "member_reply_to_member": 0,
+          "member_reply_to_team": 0,
+          "team_reply_to_member": 0,
+          "member_questions": 0,
+          "member_questions_with_team_reply": 0,
+          "team_messages": 1,
+          "pending_messages": 0,
+          "bot_messages": 0
+        },
+        {
+          "date": "2026-12-22",
+          "status": "complete",
           "in_progress": true,
           "member_authors": 0,
           "member_messages": 0,
@@ -1700,36 +1700,36 @@
       ],
       "weeks": {
         "recent": {
-          "start": "2026-12-14",
-          "end": "2026-12-20",
+          "start": "2026-12-15",
+          "end": "2026-12-21",
           "status": "complete",
           "member_authors": 5,
-          "member_messages": 14,
+          "member_messages": 11,
           "returning_member_authors": 1,
           "member_reply_to_member": 1,
-          "member_reply_to_team": 5,
-          "team_reply_to_member": 14,
-          "member_questions": 8,
-          "member_questions_with_team_reply": 8,
-          "team_messages": 25,
+          "member_reply_to_team": 3,
+          "team_reply_to_member": 10,
+          "member_questions": 7,
+          "member_questions_with_team_reply": 7,
+          "team_messages": 20,
           "pending_messages": 2,
-          "bot_messages": 3
+          "bot_messages": 2
         },
         "previous": {
-          "start": "2026-12-07",
-          "end": "2026-12-13",
+          "start": "2026-12-08",
+          "end": "2026-12-14",
           "status": "complete",
           "member_authors": 5,
-          "member_messages": 10,
-          "returning_member_authors": 0,
+          "member_messages": 13,
+          "returning_member_authors": 1,
           "member_reply_to_member": 0,
-          "member_reply_to_team": 7,
-          "team_reply_to_member": 9,
-          "member_questions": 3,
-          "member_questions_with_team_reply": 2,
-          "team_messages": 22,
+          "member_reply_to_team": 9,
+          "team_reply_to_member": 13,
+          "member_questions": 4,
+          "member_questions_with_team_reply": 3,
+          "team_messages": 27,
           "pending_messages": 0,
-          "bot_messages": 2
+          "bot_messages": 3
         }
       },
       "channels": [
@@ -1737,22 +1737,6 @@
           "name": "general-chat",
           "status": "complete",
           "daily": [
-            {
-              "date": "2026-12-07",
-              "status": "complete",
-              "in_progress": false,
-              "member_authors": 0,
-              "member_messages": 0,
-              "returning_member_authors": 0,
-              "member_reply_to_member": 0,
-              "member_reply_to_team": 0,
-              "team_reply_to_member": 0,
-              "member_questions": 0,
-              "member_questions_with_team_reply": 0,
-              "team_messages": 1,
-              "pending_messages": 0,
-              "bot_messages": 0
-            },
             {
               "date": "2026-12-08",
               "status": "complete",
@@ -1964,6 +1948,22 @@
             {
               "date": "2026-12-21",
               "status": "complete",
+              "in_progress": false,
+              "member_authors": 0,
+              "member_messages": 0,
+              "returning_member_authors": 0,
+              "member_reply_to_member": 0,
+              "member_reply_to_team": 0,
+              "team_reply_to_member": 0,
+              "member_questions": 0,
+              "member_questions_with_team_reply": 0,
+              "team_messages": 1,
+              "pending_messages": 0,
+              "bot_messages": 0
+            },
+            {
+              "date": "2026-12-22",
+              "status": "complete",
               "in_progress": true,
               "member_authors": 0,
               "member_messages": 0,
@@ -1980,41 +1980,41 @@
           ],
           "weeks": {
             "recent": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
+              "start": "2026-12-15",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 5,
-              "member_messages": 13,
+              "member_messages": 10,
               "returning_member_authors": 1,
               "member_reply_to_member": 1,
-              "member_reply_to_team": 5,
-              "team_reply_to_member": 13,
-              "member_questions": 7,
-              "member_questions_with_team_reply": 7,
-              "team_messages": 24,
+              "member_reply_to_team": 3,
+              "team_reply_to_member": 9,
+              "member_questions": 6,
+              "member_questions_with_team_reply": 6,
+              "team_messages": 19,
               "pending_messages": 2,
-              "bot_messages": 3
+              "bot_messages": 2
             },
             "previous": {
-              "start": "2026-12-07",
-              "end": "2026-12-13",
+              "start": "2026-12-08",
+              "end": "2026-12-14",
               "status": "complete",
               "member_authors": 5,
-              "member_messages": 8,
-              "returning_member_authors": 0,
+              "member_messages": 11,
+              "returning_member_authors": 1,
               "member_reply_to_member": 0,
-              "member_reply_to_team": 7,
-              "team_reply_to_member": 6,
-              "member_questions": 2,
-              "member_questions_with_team_reply": 1,
-              "team_messages": 16,
+              "member_reply_to_team": 9,
+              "team_reply_to_member": 10,
+              "member_questions": 3,
+              "member_questions_with_team_reply": 2,
+              "team_messages": 21,
               "pending_messages": 0,
-              "bot_messages": 2
+              "bot_messages": 3
             }
           },
           "totals": {
-            "start": "2026-12-07",
-            "end": "2026-12-21",
+            "start": "2026-12-08",
+            "end": "2026-12-22",
             "status": "complete",
             "member_authors": 9,
             "member_messages": 21,
@@ -2031,34 +2031,34 @@
           },
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
+              "start": "2026-12-19",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
               "returning_member_authors": 0,
               "member_reply_to_member": 0,
               "member_reply_to_team": 0,
-              "team_reply_to_member": 1,
+              "team_reply_to_member": 0,
               "member_questions": 0,
               "member_questions_with_team_reply": 0,
-              "team_messages": 4,
+              "team_messages": 1,
               "pending_messages": 0,
               "bot_messages": 0
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
+              "start": "2026-11-22",
+              "end": "2026-12-21",
               "status": "complete",
-              "member_authors": 20,
-              "member_messages": 52,
+              "member_authors": 18,
+              "member_messages": 50,
               "returning_member_authors": 4,
               "member_reply_to_member": 15,
               "member_reply_to_team": 14,
-              "team_reply_to_member": 23,
-              "member_questions": 19,
-              "member_questions_with_team_reply": 10,
-              "team_messages": 52,
+              "team_reply_to_member": 22,
+              "member_questions": 17,
+              "member_questions_with_team_reply": 9,
+              "team_messages": 53,
               "pending_messages": 2,
               "bot_messages": 14
             }
@@ -2068,22 +2068,6 @@
           "name": "show-off",
           "status": "complete",
           "daily": [
-            {
-              "date": "2026-12-07",
-              "status": "complete",
-              "in_progress": false,
-              "member_authors": 0,
-              "member_messages": 0,
-              "returning_member_authors": 0,
-              "member_reply_to_member": 0,
-              "member_reply_to_team": 0,
-              "team_reply_to_member": 0,
-              "member_questions": 0,
-              "member_questions_with_team_reply": 0,
-              "team_messages": 0,
-              "pending_messages": 0,
-              "bot_messages": 0
-            },
             {
               "date": "2026-12-08",
               "status": "complete",
@@ -2295,6 +2279,22 @@
             {
               "date": "2026-12-21",
               "status": "complete",
+              "in_progress": false,
+              "member_authors": 0,
+              "member_messages": 0,
+              "returning_member_authors": 0,
+              "member_reply_to_member": 0,
+              "member_reply_to_team": 0,
+              "team_reply_to_member": 0,
+              "member_questions": 0,
+              "member_questions_with_team_reply": 0,
+              "team_messages": 0,
+              "pending_messages": 0,
+              "bot_messages": 0
+            },
+            {
+              "date": "2026-12-22",
+              "status": "complete",
               "in_progress": true,
               "member_authors": 0,
               "member_messages": 0,
@@ -2311,8 +2311,8 @@
           ],
           "weeks": {
             "recent": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
+              "start": "2026-12-15",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -2327,8 +2327,8 @@
               "bot_messages": 0
             },
             "previous": {
-              "start": "2026-12-07",
-              "end": "2026-12-13",
+              "start": "2026-12-08",
+              "end": "2026-12-14",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -2344,8 +2344,8 @@
             }
           },
           "totals": {
-            "start": "2026-12-07",
-            "end": "2026-12-21",
+            "start": "2026-12-08",
+            "end": "2026-12-22",
             "status": "complete",
             "member_authors": 0,
             "member_messages": 0,
@@ -2362,8 +2362,8 @@
           },
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
+              "start": "2026-12-19",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -2378,8 +2378,8 @@
               "bot_messages": 0
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
+              "start": "2026-11-22",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -2400,22 +2400,6 @@
           "status": "complete",
           "daily": [
             {
-              "date": "2026-12-07",
-              "status": "complete",
-              "in_progress": false,
-              "member_authors": 0,
-              "member_messages": 0,
-              "returning_member_authors": 0,
-              "member_reply_to_member": 0,
-              "member_reply_to_team": 0,
-              "team_reply_to_member": 0,
-              "member_questions": 0,
-              "member_questions_with_team_reply": 0,
-              "team_messages": 0,
-              "pending_messages": 0,
-              "bot_messages": 0
-            },
-            {
               "date": "2026-12-08",
               "status": "complete",
               "in_progress": false,
@@ -2626,6 +2610,22 @@
             {
               "date": "2026-12-21",
               "status": "complete",
+              "in_progress": false,
+              "member_authors": 0,
+              "member_messages": 0,
+              "returning_member_authors": 0,
+              "member_reply_to_member": 0,
+              "member_reply_to_team": 0,
+              "team_reply_to_member": 0,
+              "member_questions": 0,
+              "member_questions_with_team_reply": 0,
+              "team_messages": 0,
+              "pending_messages": 0,
+              "bot_messages": 0
+            },
+            {
+              "date": "2026-12-22",
+              "status": "complete",
               "in_progress": true,
               "member_authors": 0,
               "member_messages": 0,
@@ -2642,8 +2642,8 @@
           ],
           "weeks": {
             "recent": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
+              "start": "2026-12-15",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 1,
               "member_messages": 1,
@@ -2658,8 +2658,8 @@
               "bot_messages": 0
             },
             "previous": {
-              "start": "2026-12-07",
-              "end": "2026-12-13",
+              "start": "2026-12-08",
+              "end": "2026-12-14",
               "status": "complete",
               "member_authors": 1,
               "member_messages": 2,
@@ -2675,8 +2675,8 @@
             }
           },
           "totals": {
-            "start": "2026-12-07",
-            "end": "2026-12-21",
+            "start": "2026-12-08",
+            "end": "2026-12-22",
             "status": "complete",
             "member_authors": 1,
             "member_messages": 3,
@@ -2693,24 +2693,24 @@
           },
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
+              "start": "2026-12-19",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
               "returning_member_authors": 0,
               "member_reply_to_member": 0,
               "member_reply_to_team": 0,
-              "team_reply_to_member": 1,
+              "team_reply_to_member": 0,
               "member_questions": 0,
               "member_questions_with_team_reply": 0,
-              "team_messages": 1,
+              "team_messages": 0,
               "pending_messages": 0,
               "bot_messages": 0
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
+              "start": "2026-11-22",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 2,
               "member_messages": 12,
@@ -2731,22 +2731,6 @@
           "status": "complete",
           "daily": [
             {
-              "date": "2026-12-07",
-              "status": "complete",
-              "in_progress": false,
-              "member_authors": 0,
-              "member_messages": 0,
-              "returning_member_authors": 0,
-              "member_reply_to_member": 0,
-              "member_reply_to_team": 0,
-              "team_reply_to_member": 0,
-              "member_questions": 0,
-              "member_questions_with_team_reply": 0,
-              "team_messages": 0,
-              "pending_messages": 0,
-              "bot_messages": 0
-            },
-            {
               "date": "2026-12-08",
               "status": "complete",
               "in_progress": false,
@@ -2957,6 +2941,22 @@
             {
               "date": "2026-12-21",
               "status": "complete",
+              "in_progress": false,
+              "member_authors": 0,
+              "member_messages": 0,
+              "returning_member_authors": 0,
+              "member_reply_to_member": 0,
+              "member_reply_to_team": 0,
+              "team_reply_to_member": 0,
+              "member_questions": 0,
+              "member_questions_with_team_reply": 0,
+              "team_messages": 0,
+              "pending_messages": 0,
+              "bot_messages": 0
+            },
+            {
+              "date": "2026-12-22",
+              "status": "complete",
               "in_progress": true,
               "member_authors": 0,
               "member_messages": 0,
@@ -2973,8 +2973,8 @@
           ],
           "weeks": {
             "recent": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
+              "start": "2026-12-15",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -2989,8 +2989,8 @@
               "bot_messages": 0
             },
             "previous": {
-              "start": "2026-12-07",
-              "end": "2026-12-13",
+              "start": "2026-12-08",
+              "end": "2026-12-14",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -3006,8 +3006,8 @@
             }
           },
           "totals": {
-            "start": "2026-12-07",
-            "end": "2026-12-21",
+            "start": "2026-12-08",
+            "end": "2026-12-22",
             "status": "complete",
             "member_authors": 0,
             "member_messages": 0,
@@ -3024,8 +3024,8 @@
           },
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
+              "start": "2026-12-19",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -3040,8 +3040,8 @@
               "bot_messages": 0
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
+              "start": "2026-11-22",
+              "end": "2026-12-21",
               "status": "complete",
               "member_authors": 0,
               "member_messages": 0,
@@ -3060,34 +3060,34 @@
       ],
       "periods": {
         "recent3": {
-          "start": "2026-12-18",
-          "end": "2026-12-20",
+          "start": "2026-12-19",
+          "end": "2026-12-21",
           "status": "complete",
           "member_authors": 0,
           "member_messages": 0,
           "returning_member_authors": 0,
           "member_reply_to_member": 0,
           "member_reply_to_team": 0,
-          "team_reply_to_member": 2,
+          "team_reply_to_member": 0,
           "member_questions": 0,
           "member_questions_with_team_reply": 0,
-          "team_messages": 5,
+          "team_messages": 1,
           "pending_messages": 0,
           "bot_messages": 0
         },
         "recent30": {
-          "start": "2026-11-21",
-          "end": "2026-12-20",
+          "start": "2026-11-22",
+          "end": "2026-12-21",
           "status": "complete",
-          "member_authors": 20,
-          "member_messages": 64,
+          "member_authors": 18,
+          "member_messages": 62,
           "returning_member_authors": 4,
           "member_reply_to_member": 15,
           "member_reply_to_team": 14,
-          "team_reply_to_member": 35,
-          "member_questions": 23,
-          "member_questions_with_team_reply": 14,
-          "team_messages": 67,
+          "team_reply_to_member": 34,
+          "member_questions": 21,
+          "member_questions_with_team_reply": 13,
+          "team_messages": 68,
           "pending_messages": 2,
           "bot_messages": 17
         }
@@ -3104,20 +3104,20 @@
           },
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
+              "start": "2026-12-19",
+              "end": "2026-12-21",
               "tickets_opened": null,
               "team_replies": null
             },
             "recent7": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
+              "start": "2026-12-15",
+              "end": "2026-12-21",
               "tickets_opened": null,
               "team_replies": null
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
+              "start": "2026-11-22",
+              "end": "2026-12-21",
               "tickets_opened": null,
               "team_replies": null
             }
@@ -3128,20 +3128,20 @@
           "covered_since": null,
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
+              "start": "2026-12-19",
+              "end": "2026-12-21",
               "conversations": null,
               "team_replies": null
             },
             "recent7": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
+              "start": "2026-12-15",
+              "end": "2026-12-21",
               "conversations": null,
               "team_replies": null
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
+              "start": "2026-11-22",
+              "end": "2026-12-21",
               "conversations": null,
               "team_replies": null
             }
@@ -3152,18 +3152,18 @@
           "covered_since": "2026-12-07",
           "periods": {
             "recent3": {
-              "start": "2026-12-18",
-              "end": "2026-12-20",
+              "start": "2026-12-19",
+              "end": "2026-12-21",
               "handling_actions": 3
             },
             "recent7": {
-              "start": "2026-12-14",
-              "end": "2026-12-20",
+              "start": "2026-12-15",
+              "end": "2026-12-21",
               "handling_actions": 4
             },
             "recent30": {
-              "start": "2026-11-21",
-              "end": "2026-12-20",
+              "start": "2026-11-22",
+              "end": "2026-12-21",
               "handling_actions": 7
             }
           }
