@@ -1,8 +1,870 @@
 {
- "updated": "12-16 00:36 美东",
+ "updated": "12-22 00:39 美东",
  "brands": {
   "oedro": {
    "cards": [
+    {
+     "brand": "oedro",
+     "id": "c1f2a13d8a",
+     "et_date": "2026-12-20",
+     "et_time": "21:43",
+     "ts": "2026-12-21T02:43:37.901000+00:00",
+     "caption": "A little prep before sunset goes a long way.\n\nGot any winter off-road setup tips? \nShare them with fellow drivers on our Discord, link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2134846845138653555.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhMbsuqBrjy/",
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134846845138653555",
+       "views": 43,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhMbt1biUKO",
+       "views": 13,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "配文里有破折号（品牌口吻不用）"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "043a3434dc",
+     "et_date": "2026-12-20",
+     "et_time": "18:00",
+     "ts": "2026-12-20T23:00:04.487000+00:00",
+     "caption": "found the 10 mm socket. started the project. now the 12 mm has left the building. every garage has one of these Sundays.",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134785937188045230",
+       "views": 34,
+       "likes": 1,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "ccdf07438a",
+     "et_date": "2026-12-20",
+     "et_time": "16:15",
+     "ts": "2026-12-20T21:15:00.389000+00:00",
+     "caption": "https://www.instagram.com/fiska.wrx/reel/DgaV4blB5tR/",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134759495884800243",
+       "views": 36,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "5801321fd1",
+     "et_date": "2026-12-20",
+     "et_time": "16:15",
+     "ts": "2026-12-20T21:15:00.345000+00:00",
+     "caption": "'my old floor mats have seen better days.' the most relatable sentence of the week, courtesy of fiska.wrx. 😂",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134759495700263344",
+       "views": 64,
+       "likes": 0,
+       "comments": 1,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "5ce7c0b718",
+     "et_date": "2026-12-20",
+     "et_time": "14:30",
+     "ts": "2026-12-20T19:30:00.212000+00:00",
+     "caption": "toolbox, bed box or glovebox: where does the good flashlight live? and where does it actually end up?",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134733071027171455",
+       "views": 24,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "67459b0bb9",
+     "et_date": "2026-12-20",
+     "et_time": "13:30",
+     "ts": "2026-12-20T18:30:42.090000+00:00",
+     "caption": "monday's truck is never the same truck as friday's. what's the first thing that proves it on yours, a coffee ring or a boot print?",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_DhL3zsBgXEw.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhL3zsBgXEw",
+       "views": 18,
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhLjSZojnrI",
+       "views": 26,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-18 的帖几乎一样（重复图）",
+      "图和 12-13 的帖几乎一样（重复图）",
+      "图和 12-11 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "202ca07caf",
+     "et_date": "2026-12-20",
+     "et_time": "12:00",
+     "ts": "2026-12-20T17:00:02.719000+00:00",
+     "caption": "your rig goes everywhere, so the inside gets the dust, the spills and whatever the dogs drag in. 4r.dyota has the interior covered.",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2134695332806263082.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134695332806263082",
+       "views": 51,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "0dd70d8d11",
+     "et_date": "2026-12-20",
+     "et_time": "11:00",
+     "ts": "2026-12-20T16:00:21.491000+00:00",
+     "caption": "one muddy trail walk can mean a month of paw prints, unless the mats are on the job. @thebreemitchell's pups approve.",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_DhLSFQNDgSQ.jpg"
+     ],
+     "ratio": 0.563,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhLSFQNDgSQ",
+       "views": 18,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-19 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "1a0558f9b9",
+     "et_date": "2026-12-20",
+     "et_time": "03:22",
+     "ts": "2026-12-20T08:22:05.955000+00:00",
+     "caption": "Not sure if it’ll fit your truck? You don’t have to figure it out alone.\n\nConnect with real drivers, ask questions, and get fitment support from the OEDRO community.\n\nJoin us on Discord through the link in our bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_instagram_DhKdo3VBgzH.jpg"
+     ],
+     "ratio": 0.801,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhKdo3VBgzH/",
+       "likes": 2,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "193cd2daa3",
+     "et_date": "2026-12-19",
+     "et_time": "17:30",
+     "ts": "2026-12-19T22:30:01.204000+00:00",
+     "caption": "https://discord.gg/95JDW89pyG",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134415985805234365",
+       "views": 24,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "9b59e7e9e2",
+     "et_date": "2026-12-19",
+     "et_time": "17:30",
+     "ts": "2026-12-19T22:30:01.153000+00:00",
+     "caption": "got a winter truck story or a fitment question? bring it to garage-talk in our Discord. link's in the first reply.",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134415985591349699",
+       "views": 63,
+       "likes": 0,
+       "comments": 2,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "79d1f64ab0",
+     "et_date": "2026-12-19",
+     "et_time": "14:00",
+     "ts": "2026-12-19T19:00:02.782000+00:00",
+     "caption": "center console inventory check: a tire gauge, 3 ketchup packets and one glove that lost its partner. what's living in yours?",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134363144193786149",
+       "views": 19,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "2fd5716e70",
+     "et_date": "2026-12-19",
+     "et_time": "12:45",
+     "ts": "2026-12-19T17:45:00.253000+00:00",
+     "caption": "https://www.instagram.com/socalmangotango/reel/DgxdZHfgnWl/",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134344259218420002",
+       "views": 20,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "338ca99c31",
+     "et_date": "2026-12-19",
+     "et_time": "12:45",
+     "ts": "2026-12-19T17:45:00.207000+00:00",
+     "caption": "the mats barely made it into the Rubicon before the mud found them. one quick hose-down later, socalmangotango had them lying flat again.",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134344259025424540",
+       "views": 39,
+       "likes": 0,
+       "comments": 1,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "2f707236f2",
+     "et_date": "2026-12-19",
+     "et_time": "11:30",
+     "ts": "2026-12-19T16:30:00.420000+00:00",
+     "caption": "dogs plan the weekend, floor mats handle the paw prints. thebreemitchell shows how that goes!",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2134325385550508087.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134325385550508087",
+       "views": 57,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": [
+      "图和 12-20 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "b18b3c5647",
+     "et_date": "2026-12-19",
+     "et_time": "09:00",
+     "ts": "2026-12-19T14:00:03.615000+00:00",
+     "caption": "6:42 a.m. and the truck is wearing last night's frost like a coat. the scraper is somewhere in the cab. it's always somewhere in the cab.",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2134287650215567683",
+       "views": 48,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "b57db01cd1",
+     "et_date": "2026-12-19",
+     "et_time": "03:16",
+     "ts": "2026-12-19T08:16:52.813000+00:00",
+     "caption": "Winter can get messy, especially when snow starts piling up in your truck bed. ❄️\nHow do you keep yours protected? Let's talk in our Discord community. Link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_instagram_DhH4Pw6BKhy.jpg"
+     ],
+     "ratio": 0.801,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhH4Pw6BKhy/",
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-17 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "284384147e",
+     "et_date": "2026-12-18",
+     "et_time": "04:19",
+     "ts": "2026-12-18T09:19:52.122000+00:00",
+     "caption": "Our giveaway winners are in! The 3 Carhartt beanies go to @mountaindewwooke, @ashleysnativedesigns and cneat5 on X. Congrats! Thank you to everyone who joined. Winners, join our Discord (link in bio) and open a ticket in the ticket channel with your entry account, full name and U.S. address.\n\nMore fun is on the way 🏁\n#OEDRO #OEDROBuilt #TruckLife #GarageLife",
+     "images": [
+      "assets/tracker/oedro/oedro_instagram_DhFaqOwh2a8.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhFaqOwh2a8/",
+       "likes": 2,
+       "comments": 0
+      },
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/270866812786036",
+       "views": 592,
+       "likes": 1,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "253fd6aacc",
+     "et_date": "2026-12-18",
+     "et_time": "04:17",
+     "ts": "2026-12-18T09:17:51.964000+00:00",
+     "caption": "From late-night trails and camping to outdoor work and unexpected stops, a little extra light goes a long way.\n\nHow do you use yours? Join our Discord community. Link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_DhFyICUlL9q.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2133854245858443667",
+       "views": 28,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhFyICUlL9q",
+       "views": 19,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "2c4b7c390b",
+     "et_date": "2026-12-18",
+     "et_time": "04:16",
+     "ts": "2026-12-18T09:16:50.003000+00:00",
+     "caption": "Sometimes, the smallest upgrades make the biggest difference. 💡\nShow us your lighting setup on Discord. Link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_DhFyFOZFHMe.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2133853985975218549",
+       "views": 21,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhFyFOZFHMe",
+       "views": 9,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "0b97fa3841",
+     "et_date": "2026-12-18",
+     "et_time": "04:16",
+     "ts": "2026-12-18T09:16:18.575000+00:00",
+     "caption": "Cold nights, snowy trails, and more adventures ahead. ❄️\nShare your winter adventures in our Discord community. \n\nLink in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_DhFyCzElOvs.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2133853854156369969",
+       "views": 19,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhFyCzElOvs",
+       "views": 2,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "907c781443",
+     "et_date": "2026-12-18",
+     "et_time": "04:13",
+     "ts": "2026-12-18T09:13:31.730000+00:00",
+     "caption": "giveaway winners are in! our 3 Carhartt beanies go to mountaindewwooke and ashleysnativedesigns on Instagram, and cneat5 on X. congrats, and thank you to everyone who joined! winners, join https://discord.gg/95JDW89pyG and open a ticket in the ticket channel with your entry account, full name and US address\n#TruckLife",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_DhFZ7y8lJkc.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhFZ7y8lJkc",
+       "views": 5,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-20 的帖几乎一样（重复图）",
+      "图和 12-13 的帖几乎一样（重复图）",
+      "图和 12-11 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "66250b9df4",
+     "et_date": "2026-12-18",
+     "et_time": "04:11",
+     "ts": "2026-12-18T09:11:29.005000+00:00",
+     "caption": "@cneat5 discord https://discord.gg/95JDW89pyG",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2133852639612080186",
+       "views": 21,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "da2f6ec0bb",
+     "et_date": "2026-12-18",
+     "et_time": "04:09",
+     "ts": "2026-12-18T09:09:21.128000+00:00",
+     "caption": "giveaway winners are in! our 3 Carhartt beanies go to @cneat5, plus mountaindewwooke and ashleysnativedesigns on Instagram. congrats! winners, join our Discord (invite below) and open a ticket in the ticket channel with your account, full name and US address\n#OEDRO #OEDROBuilt",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2133852103256985655",
+       "views": 51,
+       "likes": 0,
+       "comments": 1,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "90646711ac",
+     "et_date": "2026-12-18",
+     "et_time": "02:24",
+     "ts": "2026-12-18T07:24:50.829000+00:00",
+     "caption": "Pack your gear, close the cover, and hit the road. Where's your next winter adventure? 🏔️\n\nJoin our Discord community through the link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_DhFNg8pmLR3.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhFNfyaGBIS/",
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhFNg8pmLR3",
+       "views": 12,
+       "likes": 12,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-17 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "0c8c16230c",
+     "et_date": "2026-12-17",
+     "et_time": "03:21",
+     "ts": "2026-12-17T08:21:05.143000+00:00",
+     "caption": "Winter can get messy, especially when snow starts piling up in your truck bed. ❄️\nHow do you keep yours protected?\n\nLet's talk in our Discord community. Link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2133477789487784362.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2133477789487784362",
+       "views": 66,
+       "likes": 1,
+       "comments": 1,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhCvI0PDX74",
+       "views": 24,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-19 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "d9c2479025",
+     "et_date": "2026-12-17",
+     "et_time": "03:19",
+     "ts": "2026-12-17T08:19:59.240000+00:00",
+     "caption": "Pack your gear, close the cover, and hit the road. Where's your next winter adventure? 🏔️\nJoin our Discord community through the link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2133477699306057762.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2133477699306057762",
+       "views": 31,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhCvAxXjcmf",
+       "views": 21,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-18 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "42a0e6dd5a",
+     "et_date": "2026-12-16",
+     "et_time": "22:16",
+     "ts": "2026-12-17T03:16:25.558000+00:00",
+     "caption": "Camping gear, tools, or everyday essentials? What's usually in your truck bed? 👀\nJoin our Discord community and share your setup! Link in bio.",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2133402427521188030.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhCMRa-hWg-/",
+       "likes": 2,
+       "comments": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2133402427521188030",
+       "views": 37,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhCMSX6CWfN",
+       "views": 16,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "8997998ee8",
+     "et_date": "2026-12-16",
+     "et_time": "05:46",
+     "ts": "2026-12-16T10:46:29.281000+00:00",
+     "caption": "Our Carhartt giveaway wraps up soon! We’ve got 3 beanies for 3 winners. 🏔️\n\nFollow us and leave any comment on this post to enter. Already entered? You’re all set.\n\nWe’ll draw the winners on Dec 17 in our Discord. That’s where you’ll claim your beanie too.",
+     "images": [
+      "assets/tracker/oedro/oedro_threads_DhAa_5GCfTl.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhAa-5kBjBA/",
+       "likes": 16,
+       "comments": 27
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhAa_5GCfTl",
+       "views": 8,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "oedro",
+     "id": "7b1d0f461f",
+     "et_date": "2026-12-16",
+     "et_time": "03:13",
+     "ts": "2026-12-16T08:13:15.479000+00:00",
+     "caption": "Same trail, different view. Winter night adventures hit differently when you can see more of what's ahead.\n\nLet's talk lighting setups in our Discord community. Link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2133113210970775606.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2133113210970775606",
+       "views": 17,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": [
+      "图和 12-15 的帖几乎一样（重复图）",
+      "配文和 12-15 的帖一字不差"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "07b6fcd8df",
+     "et_date": "2026-12-16",
+     "et_time": "03:13",
+     "ts": "2026-12-16T08:13:01.712000+00:00",
+     "caption": "Small lights, big adventures. A little extra visibility goes a long way on winter trails. ❄️\n\nNeed help with your lighting setup? Join our Discord community through the link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2133113153227735055.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2133113153227735055",
+       "views": 14,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": [
+      "图和 12-15 的帖几乎一样（重复图）",
+      "配文和 12-15 的帖一字不差"
+     ]
+    },
+    {
+     "brand": "oedro",
+     "id": "acfb5e0c55",
+     "et_date": "2026-12-16",
+     "et_time": "01:49",
+     "ts": "2026-12-16T06:49:49.608000+00:00",
+     "caption": "Different setups, different preferences. Where would you mount your off-road lights?\n\nA. Front Bumper\nB. A-Pillar\nC. Roof Rack\n\nDrop your pick below and share your setup in our Discord community. Link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2133113289345523986.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dg__5inmE9t/",
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2133113289345523986",
+       "views": 23,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/Dg__642mCiS",
+       "views": 6,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
     {
      "brand": "oedro",
      "id": "8614e19897",
@@ -25,12 +887,15 @@
       {
        "platform": "threads",
        "url": "https://www.threads.com/@oedroautoparts/post/Dg_rWpdibkN",
-       "views": 10,
-       "likes": 10,
+       "views": 13,
+       "likes": 1,
        "comments": 0
       }
      ],
-     "flags": []
+     "flags": [
+      "图和 12-16 的帖几乎一样（重复图）",
+      "配文和 12-16 的帖一字不差"
+     ]
     },
     {
      "brand": "oedro",
@@ -59,7 +924,10 @@
        "comments": 0
       }
      ],
-     "flags": []
+     "flags": [
+      "图和 12-16 的帖几乎一样（重复图）",
+      "配文和 12-16 的帖一字不差"
+     ]
     },
     {
      "brand": "oedro",
@@ -363,6 +1231,8 @@
       }
      ],
      "flags": [
+      "图和 12-20 的帖几乎一样（重复图）",
+      "图和 12-18 的帖几乎一样（重复图）",
       "图和 12-11 的帖几乎一样（重复图）"
      ]
     },
@@ -677,6 +1547,8 @@
       }
      ],
      "flags": [
+      "图和 12-20 的帖几乎一样（重复图）",
+      "图和 12-18 的帖几乎一样（重复图）",
       "图和 12-13 的帖几乎一样（重复图）"
      ]
     },
@@ -2284,6 +3156,744 @@
    "cards": [
     {
      "brand": "cozeware",
+     "id": "2e79acfb7a",
+     "et_date": "2026-12-21",
+     "et_time": "21:00",
+     "ts": "2026-12-22T02:00:42.234000+00:00",
+     "caption": "Let's talk about something we breathe every day but rarely think about.\n\nStuffy rooms? Dust and allergens? Lingering odors? Poor ventilation?\n\nWhat's your biggest indoor air concern? Tell us in the comments!\n\nWant to keep the conversation going? Join our Discord community through the link in bio.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhPCba8ikwH.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhO7lMQlGEX/",
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhPCba8ikwH",
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "b3eb46da6c",
+     "et_date": "2026-12-21",
+     "et_time": "19:20",
+     "ts": "2026-12-22T00:20:00+00:00",
+     "caption": "Every home has its own indoor air challenges. Whether it's dust, allergens, stale air, or not being able to open your windows, we want to hear about your experience. If you could fix one indoor air problem in your home, what would it be? Let's talk more in our Discord community! 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 39,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "ca5573420b",
+     "et_date": "2026-12-21",
+     "et_time": "13:00",
+     "ts": "2026-12-21T18:00:51.878000+00:00",
+     "caption": "need somewhere to complain about your freezing bedroom? say less.\n\nhttps://discord.com/invite/2Uk6dV3teP",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhOEqvmk5Xk.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhOEqvmk5Xk",
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-20 的帖几乎一样（重复图）",
+      "图和 12-19 的帖几乎一样（重复图）",
+      "图和 12-18 的帖几乎一样（重复图）",
+      "图和 12-13 的帖几乎一样（重复图）",
+      "图和 12-12 的帖几乎一样（重复图）",
+      "图和 11-27 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "cozeware",
+     "id": "57983b2128",
+     "et_date": "2026-12-21",
+     "et_time": "09:11",
+     "ts": "2026-12-21T14:11:38.063000+00:00",
+     "caption": "dear santa, forget the presents. my room needs fresh air.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhNqbz7FA-x.jpg"
+     ],
+     "ratio": 0.667,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhNqbz7FA-x",
+       "views": 5,
+       "likes": 5,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "7c460350c5",
+     "et_date": "2026-12-20",
+     "et_time": "20:00",
+     "ts": "2026-12-21T01:00:34.477000+00:00",
+     "caption": "Seasons change. Your comfort doesn't have to.\n\nFrom chilly winter mornings to warm summer afternoons, COZEWARE keeps your space comfortable all year round.\n\nWant more home comfort tips? Join our Discord community through the link in bio.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DhMWz19hN6g.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhMWz19hN6g/",
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhMP56qDDEX",
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "ce60f4c2c6",
+     "et_date": "2026-12-20",
+     "et_time": "19:50",
+     "ts": "2026-12-21T00:50:00+00:00",
+     "caption": "0:30 One system, comfort through every season. Enjoy heating and cooling with COZEWARE, no matter what the weather brings. Reels Cozeware 速推 打开下拉菜单 ​",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 327,
+       "likes": 2,
+       "comments": 1,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "08ce9766ae",
+     "et_date": "2026-12-20",
+     "et_time": "18:30",
+     "ts": "2026-12-20T23:30:28.314000+00:00",
+     "caption": "tip for the week: the window latch is the best draft detector in the house. hold the back of your hand near it on a cold morning.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhMFl_Agean.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhMFl_Agean",
+       "views": 24,
+       "likes": 24,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-21 的帖几乎一样（重复图）",
+      "图和 12-19 的帖几乎一样（重复图）",
+      "图和 12-18 的帖几乎一样（重复图）",
+      "图和 12-13 的帖几乎一样（重复图）",
+      "图和 12-12 的帖几乎一样（重复图）",
+      "图和 11-27 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "cozeware",
+     "id": "d5a00ab0c0",
+     "et_date": "2026-12-20",
+     "et_time": "18:00",
+     "ts": "2026-12-20T23:00:03.257000+00:00",
+     "caption": "You've refreshed your feed 20 times today. When was the last time you refreshed the air in your room?\n\nJust a little reminder from COZEWARE FreshFlow.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhMCHMwAmq6.jpg"
+     ],
+     "ratio": 0.733,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhMCHMwAmq6",
+       "views": 2,
+       "likes": 2,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "0bd19a8bff",
+     "et_date": "2026-12-19",
+     "et_time": "21:00",
+     "ts": "2026-12-20T02:00:26.614000+00:00",
+     "caption": "Fresh air should be an everyday luxury, not a compromise.\n\nMeet COZEWARE FreshFlow. Designed to bring filtered outdoor air into your home, even with your windows closed.\n\nA new era of fresh air starts here.\n\nDiscover FreshFlow through the link in our bio.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhJx96vgfFy.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhJx9iOlD1K/",
+       "likes": 3,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhJx96vgfFy",
+       "views": 3,
+       "likes": 3,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "4e4b6abd1d",
+     "et_date": "2026-12-19",
+     "et_time": "18:20",
+     "ts": "2026-12-19T23:20:00+00:00",
+     "caption": "What if fresh air didn't have to come with an open window? COZEWARE FreshFlow brings filtered outdoor air inside, helping your home feel fresher and more comfortable every day. Experience a new way to breathe. 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 149,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "fd31e2f386",
+     "et_date": "2026-12-19",
+     "et_time": "18:00",
+     "ts": "2026-12-19T23:00:57.058000+00:00",
+     "caption": "The only thing that should be dropping faster than your room temperature is your energy bill.\n\nMore comfort, less energy waste. Sounds like a win to us.\n\nWhat's your biggest concern when it comes to running your AC?",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhJda5EihYN.jpg"
+     ],
+     "ratio": 0.733,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhJda5EihYN",
+       "views": 3,
+       "likes": 3,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "b7c7ae462d",
+     "et_date": "2026-12-19",
+     "et_time": "17:15",
+     "ts": "2026-12-19T22:15:01.539000+00:00",
+     "caption": "window AC, mini split or FreshFlow question? our Discord has owners who've been there. https://discord.gg/2Uk6dV3teP",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhJYKhlDAC-.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhJYKhlDAC-",
+       "views": 6,
+       "likes": 6,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-21 的帖几乎一样（重复图）",
+      "图和 12-20 的帖几乎一样（重复图）",
+      "图和 12-18 的帖几乎一样（重复图）",
+      "图和 12-13 的帖几乎一样（重复图）",
+      "图和 12-12 的帖几乎一样（重复图）",
+      "图和 11-27 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "cozeware",
+     "id": "1ff1459254",
+     "et_date": "2026-12-19",
+     "et_time": "07:17",
+     "ts": "2026-12-19T12:17:00+00:00",
+     "caption": "A little luxury your home deserves every day: fresh air. COZEWARE FreshFlow brings filtered outdoor air inside, helps reduce CO₂ buildup, and operates quietly while your window stays closed. Make fresh air part of your daily routine. 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 149,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "85135332e3",
+     "et_date": "2026-12-19",
+     "et_time": "06:56",
+     "ts": "2026-12-19T11:56:52.603000+00:00",
+     "caption": "Fresh air is on the menu, every single day.\n\nEnjoy filtered outdoor air, reduced CO₂ buildup, and quiet everyday comfort without opening your window.\n\nYour daily dose of fresh air, served by COZEWARE FreshFlow.\n\nDiscover more through the link in our bio.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DhIRbEREbjl.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhIRbEREbjl/",
+       "likes": 2,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "e62f39b6df",
+     "et_date": "2026-12-18",
+     "et_time": "10:42",
+     "ts": "2026-12-18T15:42:15.931000+00:00",
+     "caption": "The weather outside can do whatever it wants.\n\nWe're keeping things comfortable inside.\n\nSpeaking of comfort, what's your go-to thermostat setting?",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhGGa_REijF.jpg"
+     ],
+     "ratio": 0.563,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhGGa_REijF",
+       "views": 2,
+       "likes": 2,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "87125c584f",
+     "et_date": "2026-12-18",
+     "et_time": "10:41",
+     "ts": "2026-12-18T15:41:29.788000+00:00",
+     "caption": "Cold mornings, hot afternoons, and everything in between.\n\nWith COZEWARE mini-split, your comfort doesn't have to change with the seasons.\n\nWhat's your ideal indoor temperature?",
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DhGGVWxpPr6.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhGGVWxpPr6/",
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "7d016d352b",
+     "et_date": "2026-12-18",
+     "et_time": "04:30",
+     "ts": "2026-12-18T09:30:01.193000+00:00",
+     "caption": "giveaway winners are in! our 3 UGG throw blankets go to joannaonthelake, its_sarah_707 and juliedelacruz550 on Instagram. congrats, and thank you to everyone who joined! winners, join https://discord.gg/2Uk6dV3teP, tap the Cozeware logo in verify, then open a ticket in the ticket channel with your entry account, full name and US address\n#HomeComfort",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhFb0lII5z-.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhFb0lII5z-",
+       "views": 16,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-21 的帖几乎一样（重复图）",
+      "图和 12-20 的帖几乎一样（重复图）",
+      "图和 12-19 的帖几乎一样（重复图）",
+      "图和 12-13 的帖几乎一样（重复图）",
+      "图和 12-12 的帖几乎一样（重复图）",
+      "图和 11-27 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "cozeware",
+     "id": "ae053f22fb",
+     "et_date": "2026-12-18",
+     "et_time": "04:28",
+     "ts": "2026-12-18T09:28:42.458000+00:00",
+     "caption": "Our giveaway winners are in! The 3 UGG throw blankets go to @joannaonthelake, @its_sarah_707 and @juliedelacruz550. Congrats! Thank you to everyone who joined. Winners, join our Discord (link in bio), tap the Cozeware logo in the verify channel, then open a ticket in the ticket channel with your entry account, full name and U.S. address.\n\nMore cozy things are on the way ☕\n#Cozeware #CozewareHome #HomeComfort #CozyHome",
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DhFbq-ApzDJ.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhFbq-ApzDJ/",
+       "likes": 6,
+       "comments": 1
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "867a637a79",
+     "et_date": "2026-12-17",
+     "et_time": "04:54",
+     "ts": "2026-12-17T09:54:00+00:00",
+     "caption": "Ever feel like your room needs fresh air, but opening the window just means letting in more dust, pollen, or outdoor pollution? That's where COZEWARE FreshFlow comes in. It brings filtered outdoor air into your home while helping purify the air you breathe, so you can enjoy a fresher indoor space without relying on an open window. Because a comfortable home isn't just about how it looks. It's also about how the air feels. What's your biggest indoor air concern: dust, stuffiness, lingering odors, or something else? 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 46,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "d6f53d4de1",
+     "et_date": "2026-12-17",
+     "et_time": "04:53",
+     "ts": "2026-12-17T09:53:42.293000+00:00",
+     "caption": "Fresh air shouldn't mean letting all the dust in. 🌿\n\nWhen the windows stay closed, stuffy air, lingering odors, and rising CO₂ can make a room feel less fresh than it should.\n\nCOZEWARE FreshFlow brings filtered outdoor air into your home while helping reduce dust, pollen, and other airborne particles.\n\nA little fresh air can make a big difference in how your space feels.\n\nWhat's one thing you wish you could improve about the air in your home?",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhC58u-GV-E.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhC5vLeG7IW/",
+       "likes": 2,
+       "comments": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2133501213358583849",
+       "views": 6,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhC58u-GV-E",
+       "views": 10,
+       "likes": 10,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "d8b9e2f68f",
+     "et_date": "2026-12-16",
+     "et_time": "06:02",
+     "ts": "2026-12-16T11:02:10.908000+00:00",
+     "caption": "Our UGG giveaway wraps up soon! We’re giving 3 of you a cozy throw, perfect for your next blanket fort. 🏠\n\nFollow us and leave any comment on this post to enter. Already entered? You’re all set.\n\nWe’ll draw the winners on Dec 17 in our Discord. That’s where you’ll claim your throw too.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhAqxixGUm0.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhAcx2BpyHl/",
+       "likes": 18,
+       "comments": 14
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2133186443220812065",
+       "views": 3,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhAqxixGUm0",
+       "views": 6,
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhAcyvbAf8c",
+       "views": 3,
+       "likes": 3,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "56ff844126",
+     "et_date": "2026-12-16",
+     "et_time": "03:47",
+     "ts": "2026-12-16T08:47:29.633000+00:00",
+     "caption": "Every space has its own personality. It deserves its own comfort, too.\n\nFrom your favorite hangout to your personal retreat, COZEWARE makes everyday moments more comfortable.\n\nShow us your comfort corner in our Discord community. Link in bio!",
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2133122152576753871.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhANXXEJyeP/",
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2133122152576753871",
+       "views": 3,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhANbwjknVl",
+       "views": 4,
+       "likes": 4,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "e57612d8bc",
+     "et_date": "2026-12-15",
+     "et_time": "05:27",
+     "ts": "2026-12-15T10:27:00+00:00",
+     "caption": "Some people train for the Olympics. Others accidentally fall asleep on the couch. Welcome to the COZEWARE Unofficial Home Olympics! This week's challenge: Best Accidental Nap Spot. Share your cozy corner, vote for your favorite, and settle the debate with fellow community members. Come hang out with us on Discord! 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 106,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "5997f3b8ba",
+     "et_date": "2026-12-15",
+     "et_time": "05:23",
+     "ts": "2026-12-15T10:23:46.610000+00:00",
+     "caption": "Welcome to the Unofficial Home Olympics.\n\nWeek 01: Best Accidental Nap Spot.\n\nYou said you were just resting your eyes. Somehow, it's two hours later.\n\nThe couch? Your favorite chair? Somewhere completely unexpected?\n\nTell us your best accidental nap spot in the comments, and join our Discord for more fun community moments.\n\nLink in bio!",
+     "images": [
+      "assets/tracker/cozeware/cozeware_x_2132784831511859233.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dg9zlrsmtQM/",
+       "likes": 3,
+       "comments": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2132784831511859233",
+       "views": 6,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "99c4b70aab",
+     "et_date": "2026-12-14",
+     "et_time": "05:16",
+     "ts": "2026-12-14T10:16:00+00:00",
+     "caption": "Your invisible roommate might be overstaying its welcome. Every breath adds CO₂ to your indoor air, and without enough ventilation, it can build up over time. COZEWARE FreshFlow helps reduce CO₂ buildup by bringing filtered outdoor air inside without opening your window. 多条影音内容 Cozeware 速推 打开下拉菜单 ​",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 120,
+       "likes": 0,
+       "comments": 0,
+       "shares": 1
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "30157dc578",
+     "et_date": "2026-12-14",
+     "et_time": "05:00",
+     "ts": "2026-12-14T10:00:02.216000+00:00",
+     "caption": "Imagine having a roommate who never leaves, takes up your air, and doesn't even pay rent.\n\nMeet CO₂.\n\nWithout proper ventilation, CO₂ can build up indoors without you noticing.\n\nCOZEWARE FreshFlow brings filtered outdoor air into your space, even with your window closed.\n\nTime to make room for fresh air. Discover FreshFlow through the link in our bio.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_Dg7MLQTG_3u.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dg7MLQTG_3u/",
+       "likes": 2,
+       "comments": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2132415307042238895",
+       "views": 3,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "36af2cc3ca",
+     "et_date": "2026-12-14",
+     "et_time": "03:09",
+     "ts": "2026-12-14T08:09:00+00:00",
+     "caption": "0:17 What if you could enjoy fresh outdoor air without opening your window? COZEWARE FreshFlow goes beyond traditional air purification by bringing filtered outdoor air directly into your space. Reels Cozeware 速推 打开下拉菜单 ​",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 68,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "badb6bfc78",
+     "et_date": "2026-12-14",
+     "et_time": "03:08",
+     "ts": "2026-12-14T08:08:25.461000+00:00",
+     "caption": "Clean air and fresh air aren't quite the same thing.\n\nWhile regular air purifiers filter existing indoor air, COZEWARE FreshFlow brings filtered outdoor air inside without opening your window.\n\nA fresher way to feel at home. Coming soon!",
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_Dg6_TdOJPRN.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/Dg6_TdOJPRN/",
+       "likes": 2,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "有开售或上线时间的说法，核对是否已定"
+     ]
+    },
+    {
+     "brand": "cozeware",
      "id": "acefc075a4",
      "et_date": "2026-12-13",
      "et_time": "11:36",
@@ -2324,6 +3934,10 @@
       }
      ],
      "flags": [
+      "图和 12-21 的帖几乎一样（重复图）",
+      "图和 12-20 的帖几乎一样（重复图）",
+      "图和 12-19 的帖几乎一样（重复图）",
+      "图和 12-18 的帖几乎一样（重复图）",
       "图和 12-12 的帖几乎一样（重复图）",
       "图和 11-27 的帖几乎一样（重复图）"
      ]
@@ -2598,6 +4212,10 @@
       }
      ],
      "flags": [
+      "图和 12-21 的帖几乎一样（重复图）",
+      "图和 12-20 的帖几乎一样（重复图）",
+      "图和 12-19 的帖几乎一样（重复图）",
+      "图和 12-18 的帖几乎一样（重复图）",
       "图和 12-13 的帖几乎一样（重复图）",
       "图和 11-27 的帖几乎一样（重复图）"
      ]
@@ -4549,6 +6167,10 @@
       }
      ],
      "flags": [
+      "图和 12-21 的帖几乎一样（重复图）",
+      "图和 12-20 的帖几乎一样（重复图）",
+      "图和 12-19 的帖几乎一样（重复图）",
+      "图和 12-18 的帖几乎一样（重复图）",
       "图和 12-13 的帖几乎一样（重复图）",
       "图和 12-12 的帖几乎一样（重复图）"
      ]
