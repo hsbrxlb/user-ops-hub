@@ -69,7 +69,7 @@
     return `<article class="tk-card"><div class="pc ${CLASS[look]}${short}" style="--pc-brand:${BRAND_COLOR[state.brand]}">
 <header class="pc-head"><span class="pc-avatar"><img src="${logo}" alt="" data-no-lightbox></span><span class="pc-id">${id}</span><span class="pc-more" aria-hidden="true">···</span></header>
 ${media(c)}${vtag}${look === 'instagram' ? actionsOf(look) : ''}${c.caption ? `<div class="pc-body"><p class="pc-caption">${esc(c.caption)}</p></div>` : ''}${look === 'instagram' ? '' : actionsOf(look)}</div>
-<div class="tk-foot">${plats.map(line).join('')}${c.flags.map((f) => `<p class="tk-warn">需要注意：${esc(f)}</p>`).join('')}</div></article>`;
+<div class="tk-foot">${plats.map(line).join('')}</div></article>`;
   };
 
   const render = () => {

@@ -55,7 +55,6 @@
 .tk-foot { padding: 10px 14px 14px; }
 .tk-line { margin: 0; color: #6b707c; font-size: 13px; line-height: 1.7; }
 .tk-line a::after { content: none; }
-.tk-warn { margin: 6px 0 0; color: #c0261d; font-size: 13px; line-height: 1.5; }
 
 @media (max-width: 760px) { .main-content.tracker-main { padding-top: 24px; } .tracker-day { margin-top: 32px; } }
 .tk-vtag { margin: 0; padding: 2px 14px 6px; color: #8a8f99; font-size: 13px; }
