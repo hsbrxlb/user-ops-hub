@@ -236,6 +236,147 @@
       vertical-align: middle;
     }
 
+    /* Visual 9:16 Storyboard Filmstrip */
+    .sb-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin: 22px 0 10px;
+    }
+    .sb-head h3 { margin: 0; }
+    .sb-hint {
+      font-size: 12.5px;
+      color: var(--ink-3);
+    }
+    .sb-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 0 0 28px;
+    }
+    .sb-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .sb-media {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      padding: 0;
+      border: 0;
+      background: var(--cinema);
+      cursor: zoom-in;
+      overflow: hidden;
+      text-align: left;
+    }
+    .sb-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.25s ease;
+    }
+    .sb-media img.pos-top {
+      object-position: 50% 18%;
+    }
+    .sb-media:hover img {
+      transform: scale(1.02);
+    }
+    .sb-vignette {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(12, 15, 18, 0.42) 0%,
+        rgba(12, 15, 18, 0) 20%,
+        rgba(12, 15, 18, 0) 58%,
+        rgba(12, 15, 18, 0.88) 88%,
+        rgba(12, 15, 18, 0.96) 100%
+      );
+      pointer-events: none;
+    }
+    .sb-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      padding: 3px 7px;
+      border-radius: 4px;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      pointer-events: none;
+    }
+    .sb-tag-ai {
+      background: rgba(247, 240, 223, 0.94);
+      color: var(--amber);
+    }
+    .sb-tag-real {
+      background: rgba(233, 242, 238, 0.94);
+      color: var(--sage);
+    }
+    .sb-num {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11px;
+      font-weight: 500;
+      color: rgba(244, 242, 236, 0.92);
+      background: rgba(12, 15, 18, 0.52);
+      padding: 2px 6px;
+      border-radius: 4px;
+      pointer-events: none;
+    }
+    .sb-overlay {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 14px;
+      color: #F4F2EC;
+      pointer-events: none;
+    }
+    .sb-kicker {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 9.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(244, 242, 236, 0.72);
+      margin-bottom: 3px;
+    }
+    .sb-caption {
+      font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: rgba(244, 242, 236, 0.96);
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+    }
+    .sb-meta {
+      padding: 10px 12px 12px;
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: var(--ink-2);
+    }
+    .sb-meta strong {
+      display: block;
+      font-family: "JetBrains Mono", "Noto Sans SC", sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
     /* Real NAS frame strip */
     .frame-strip {
       display: grid;
@@ -565,6 +706,28 @@
       .spec-grid { grid-template-columns: 1fr; }
       .phone-frame { margin: 0 auto; }
       .two-col { grid-template-columns: 1fr; }
+      .sb-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 560px) {
+      .sb-strip {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        gap: 12px;
+        margin: 0 -20px 24px;
+        padding: 0 20px 10px;
+      }
+      .sb-card {
+        flex: 0 0 74vw;
+        max-width: 290px;
+        scroll-snap-align: start;
+      }
+      .sb-hint::after {
+        content: "（左右滑动预览全片）";
+      }
     }
   </style>
 </head>
@@ -591,7 +754,7 @@
       </p>
       <div class="decision-box">
         <div>
-          <strong>待 Oliver 拍板：</strong>选定先做「方案 A」「方案 B」还是「两套同时出 720p 省积分试样」，以及字幕是否保留「极简数据 + 2 句锚点字」。确认前不生成任何视频帧，花费为 0。
+          <strong>待 Oliver 拍板：</strong>两套方案已补齐 6 张 9:16 电影级分镜静帧，按播放顺序与 NAS 实拍穿插排布。选定先做「方案 A」「方案 B」或「两套一起试 720p」，确认前不跑视频生成，花费为 0。
         </div>
         <div class="decision-meta">当前已消耗积分：0</div>
       </div>
@@ -667,7 +830,115 @@
         </div>
       </div>
 
-      <h3>实拍原片截帧预览（点击查看大图）</h3>
+      <div class="sb-head">
+        <h3>全片分镜视觉流（1 → 2 → 3 → 4 → 5 · 点击放大）</h3>
+        <span class="sb-hint">9:16 竖屏成片节奏预览</span>
+      </div>
+      <div class="sb-strip" aria-label="方案 A 完整竖屏分镜流">
+        <figure class="sb-card">
+          <button type="button" class="sb-media" data-full="img/sb-a1-wakeup.jpg" data-cap="方案 A · Shot 01（AI 补拍 · 00:00–00:02.5）：7:02 AM 关窗睡足 8 小时醒来揉太阳穴，冷蓝灰拂晓散射光，A24 胶片质感">
+            <img src="img/sb-a1-wakeup.jpg" alt="方案 A 分镜 1：7:02 AM 醒来头昏揉眼睛">
+            <span class="sb-vignette"></span>
+            <span class="sb-tag sb-tag-ai">【AI 补拍】</span>
+            <span class="sb-num">1/6</span>
+            <div class="sb-overlay">
+              <div class="sb-kicker">00:00 – 00:02.5</div>
+              <div class="sb-caption">8 hours of sleep. Still foggy.</div>
+            </div>
+          </button>
+          <figcaption class="sb-meta">
+            <strong>SHOT 01 · 开场痛点</strong>
+            睡足 8 小时，醒来仍像宿醉。
+          </figcaption>
+        </figure>
+
+        <figure class="sb-card">
+          <button type="button" class="sb-media" data-full="img/sb-a2-window.jpg" data-cap="方案 A · Shot 01B（AI 补拍氛围 · 00:02.5–00:04.0）：紧闭卧室窗缝底边微弱凝露，营造闷了一整晚的旧空气压迫感，自然过渡到 CO2 读数">
+            <img src="img/sb-a2-window.jpg" alt="方案 A 分镜 2：紧闭卧室窗清晨微凝露">
+            <span class="sb-vignette"></span>
+            <span class="sb-tag sb-tag-ai">【AI 补拍】</span>
+            <span class="sb-num">2/6</span>
+            <div class="sb-overlay">
+              <div class="sb-kicker">00:02.5 – 00:04.0</div>
+              <div class="sb-caption">Window shut all night.</div>
+            </div>
+          </button>
+          <figcaption class="sb-meta">
+            <strong>SHOT 01B · 情绪过场</strong>
+            紧闭窗缝微凝露，切入实测。
+          </figcaption>
+        </figure>
+
+        <figure class="sb-card">
+          <button type="button" class="sb-media" data-full="img/co2-red.jpg" data-cap="方案 A · Shot 02（真实实验实拍 · 00:04.0–00:07.5）：co2实验.mp4 实机 LED 亮红灯 1,936 ppm，底部黑底时间码由暗角遮罩无痕盖掉">
+            <img class="pos-top" src="img/co2-red.jpg" alt="方案 A 分镜 3：FreshFlow 实测 CO2 1936 ppm 红灯">
+            <span class="sb-vignette"></span>
+            <span class="sb-tag sb-tag-real">【真实实验实拍】</span>
+            <span class="sb-num">3/6</span>
+            <div class="sb-overlay">
+              <div class="sb-kicker">LIVE TEST · CO2</div>
+              <div class="sb-caption">1,936 ppm</div>
+            </div>
+          </button>
+          <figcaption class="sb-meta">
+            <strong>SHOT 02 · 红灯告警</strong>
+            <code>co2实验.mp4</code> 实测 1,936 ppm。
+          </figcaption>
+        </figure>
+
+        <figure class="sb-card">
+          <button type="button" class="sb-media" data-full="img/co2-mid.jpg" data-cap="方案 A · Shot 03（真实实验实拍 · 00:07.5–00:15.0）：6x 加速实拍，机身读数降到 765 ppm，灯条由红转暖黄">
+            <img class="pos-top" src="img/co2-mid.jpg" alt="方案 A 分镜 4：FreshFlow 实测 CO2 降至 765 ppm">
+            <span class="sb-vignette"></span>
+            <span class="sb-tag sb-tag-real">【真实实验实拍】</span>
+            <span class="sb-num">4/6</span>
+            <div class="sb-overlay">
+              <div class="sb-kicker">6× TIMELAPSE</div>
+              <div class="sb-caption">765 ppm · Window shut.</div>
+            </div>
+          </button>
+          <figcaption class="sb-meta">
+            <strong>SHOT 03 · 加速下行</strong>
+            数字肉眼滚降，关窗持续换风。
+          </figcaption>
+        </figure>
+
+        <figure class="sb-card">
+          <button type="button" class="sb-media" data-full="img/co2-green.jpg" data-cap="方案 A · Shot 04（真实实验实拍 · 00:15.0–00:19.0）：外置检测仪与机身同步转绿（789→542 ppm），留 4 秒纯画面">
+            <img class="pos-top" src="img/co2-green.jpg" alt="方案 A 分镜 5：FreshFlow 实测转绿灯">
+            <span class="sb-vignette"></span>
+            <span class="sb-tag sb-tag-real">【真实实验实拍】</span>
+            <span class="sb-num">5/6</span>
+            <div class="sb-overlay">
+              <div class="sb-kicker">AIR CLEARED</div>
+              <div class="sb-caption">542 ppm · Filtered air in.</div>
+            </div>
+          </button>
+          <figcaption class="sb-meta">
+            <strong>SHOT 04 · 达标转绿</strong>
+            灯条转绿，室内恢复清爽。
+          </figcaption>
+        </figure>
+
+        <figure class="sb-card">
+          <button type="button" class="sb-media" data-full="img/sb-a5-desk.jpg" data-cap="方案 A · Shot 05（AI 补拍 · 00:19.0–00:23.0）：同一男主在 5400K 清透晨光木桌前恢复专注，背景窗台装有按实机参考还原的 FreshFlow">
+            <img src="img/sb-a5-desk.jpg" alt="方案 A 分镜 6：清透晨光书桌与窗装 FreshFlow">
+            <span class="sb-vignette"></span>
+            <span class="sb-tag sb-tag-ai">【AI 补拍】</span>
+            <span class="sb-num">6/6</span>
+            <div class="sb-overlay">
+              <div class="sb-kicker">00:19.0 – 00:23.0</div>
+              <div class="sb-caption">Cozeware FreshFlow</div>
+            </div>
+          </button>
+          <figcaption class="sb-meta">
+            <strong>SHOT 05 · 晨光落版</strong>
+            同款男主 + 实机造型窗装。
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>实拍原片原始截帧（核对时间码与画面）</h3>
       <div class="frame-strip">
         <figure class="frame-card">
           <button type="button" data-full="img/co2-red.jpg" data-cap="co2实验.mp4 · 00:08–00:11.5：实机 LED 显示 1936 ppm 红灯（底部黑底时间码将用暗角遮罩无痕盖掉）">
@@ -822,7 +1093,115 @@
         </div>
       </div>
 
-      <h3>实拍原片截帧预览（点击查看大图）</h3>
+      <div class="sb-head">
+        <h3>全片分镜视觉流（1 → 2 → 3 → 4 → 5 · 点击放大）</h3>
+        <span class="sb-hint">9:16 竖屏成片节奏预览</span>
+      </div>
+      <div class="sb-strip" aria-label="方案 B 完整竖屏分镜流">
+        <figure class="sb-card">
+          <button type="button" class="sb-media" data-full="img/sb-b1-slump.jpg" data-cap="方案 B · Shot 01（AI 补拍 · 00:00–00:02.5）：下午 2:30 紧闭窗边居家办公，揉捏鼻梁略显疲惫，自然阴天平光">
+            <img src="img/sb-b1-slump.jpg" alt="方案 B 分镜 1：午后居家办公揉鼻梁疲惫">
+            <span class="sb-vignette"></span>
+            <span class="sb-tag sb-tag-ai">【AI 补拍】</span>
+            <span class="sb-num">1/6</span>
+            <div class="sb-overlay">
+              <div class="sb-kicker">00:00 – 00:02.5</div>
+              <div class="sb-caption">2:30 p.m. Room feels thick.</div>
+            </div>
+          </button>
+          <figcaption class="sb-meta">
+            <strong>SHOT 01 · 午后犯闷</strong>
+            居家办公头沉走神，不敢开窗。
+          </figcaption>
+        </figure>
+
+        <figure class="sb-card">
+          <button type="button" class="sb-media" data-full="img/sb-b2-glass.jpg" data-cap="方案 B · Shot 01B（AI 补拍氛围 · 00:02.5–00:04.0）：锁死的推拉窗玻璃特写，窗外阳光花粉飘散与室内闷气隔开">
+            <img src="img/sb-b2-glass.jpg" alt="方案 B 分镜 2：隔窗花粉与闷气微距">
+            <span class="sb-vignette"></span>
+            <span class="sb-tag sb-tag-ai">【AI 补拍】</span>
+            <span class="sb-num">2/6</span>
+            <div class="sb-overlay">
+              <div class="sb-kicker">00:02.5 – 00:04.0</div>
+              <div class="sb-caption">Open it: pollen &amp; noise.</div>
+            </div>
+          </button>
+          <figcaption class="sb-meta">
+            <strong>SHOT 01B · 隔窗两难</strong>
+            窗外花粉浮尘，窗内空气闷死。
+          </figcaption>
+        </figure>
+
+        <figure class="sb-card">
+          <button type="button" class="sb-media" data-full="img/smoke-opaque.jpg" data-cap="方案 B · Shot 02（真实实验实拍 · 00:04.0–00:08.5）：烟雾可视化实验满箱白烟不透光，居中 9:16 裁切天然去掉上下原片黑框字">
+            <img src="img/smoke-opaque.jpg" alt="方案 B 分镜 3：烟雾箱起点满箱白烟">
+            <span class="sb-vignette"></span>
+            <span class="sb-tag sb-tag-real">【真实实验实拍】</span>
+            <span class="sb-num">3/6</span>
+            <div class="sb-overlay">
+              <div class="sb-kicker">CHAMBER TEST</div>
+              <div class="sb-caption">00:00 elapsed.</div>
+            </div>
+          </button>
+          <figcaption class="sb-meta">
+            <strong>SHOT 02 · 浓烟起点</strong>
+            透明箱满烟不透光，极强钩子。
+          </figcaption>
+        </figure>
+
+        <figure class="sb-card">
+          <button type="button" class="sb-media" data-full="img/smoke-clear.jpg" data-cap="方案 B · Shot 02B（真实实验实拍 · 00:08.5–00:13.5）：48 秒实测时间彻底清透见底，零修补极简美术馆风">
+            <img src="img/smoke-clear.jpg" alt="方案 B 分镜 4：烟雾箱 48 秒清透见底">
+            <span class="sb-vignette"></span>
+            <span class="sb-tag sb-tag-real">【真实实验实拍】</span>
+            <span class="sb-num">4/6</span>
+            <div class="sb-overlay">
+              <div class="sb-kicker">CHAMBER TEST</div>
+              <div class="sb-caption">00:48 · Clear.</div>
+            </div>
+          </button>
+          <figcaption class="sb-meta">
+            <strong>SHOT 02B · 48 秒清场</strong>
+            实测整箱清透，一眼看懂换气力。
+          </figcaption>
+        </figure>
+
+        <figure class="sb-card">
+          <button type="button" class="sb-media" data-full="img/pm25-green.jpg" data-cap="方案 B · Shot 03（真实实验实拍 · 00:13.5–00:19.0）：切回真实居家上下推拉窗，FreshFlow Pro 读数从 131 降至 38 转绿">
+            <img class="pos-top" src="img/pm25-green.jpg" alt="方案 B 分镜 5：FreshFlow Pro 窗装 PM2.5 转绿">
+            <span class="sb-vignette"></span>
+            <span class="sb-tag sb-tag-real">【真实实验实拍】</span>
+            <span class="sb-num">5/6</span>
+            <div class="sb-overlay">
+              <div class="sb-kicker">VERTICAL WINDOW FIT</div>
+              <div class="sb-caption">PM2.5 down · Window shut.</div>
+            </div>
+          </button>
+          <figcaption class="sb-meta">
+            <strong>SHOT 03 · 窗装实证</strong>
+            卡在闭合推拉窗，红灯降绿。
+          </figcaption>
+        </figure>
+
+        <figure class="sb-card">
+          <button type="button" class="sb-media" data-full="img/sb-b4-flow.jpg" data-cap="方案 B · Shot 04（AI 补拍 · 00:19.0–00:22.0）：同款女主与书桌，午后暖斜光穿过水杯，窗上 FreshFlow 亮绿灯安静运行">
+            <img src="img/sb-b4-flow.jpg" alt="方案 B 分镜 6：午后清爽专注办公与窗装 FreshFlow">
+            <span class="sb-vignette"></span>
+            <span class="sb-tag sb-tag-ai">【AI 补拍】</span>
+            <span class="sb-num">6/6</span>
+            <div class="sb-overlay">
+              <div class="sb-kicker">00:19.0 – 00:22.0</div>
+              <div class="sb-caption">Fresh air in. Pollen out.</div>
+            </div>
+          </button>
+          <figcaption class="sb-meta">
+            <strong>SHOT 04 · 清爽落版</strong>
+            同款女主回神办公，绿灯静默。
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>实拍原片原始截帧（核对时间码与画面）</h3>
       <div class="frame-strip">
         <figure class="frame-card">
           <button type="button" data-full="img/smoke-opaque.jpg" data-cap="烟雾可视化实验.mp4 · 00:41：透明箱内浓烟完全不透光，居中 9:16 裁切会天然切掉顶部黑框和底部 2x SPEED">
@@ -1074,5 +1453,7 @@
     document.getElementById("lb-close").addEventListener("click", () => dlg.close());
     dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
   </script>
+  <script src="../../page-toc.js" defer></script>
+  <script src="../../lightbox.js" defer></script>
 </body>
 </html>
