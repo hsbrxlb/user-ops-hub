@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="robots" content="noindex, nofollow, noarchive"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="icon" href="data:,"/>
+<title>OEDRO 邀晒单邮件预览 · RcpTvh</title>
+<style>
+  :root {
+    --bg: #f5f1e9;
+    --paper: #fffdf8;
+    --ink: #1d1f27;
+    --muted: #565a66;
+    --line: #d6d0c4;
+    --accent: #1b529c;
+    --accent-hover: #143f79;
+    --mail-outer: #eee4d5;
+    --mail-body: #fcf7ed;
+    --mail-footer: #f0e4d3;
+    --mail-ink: #29231e;
+    --mail-sub: #4b4038;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 28px 16px 72px;
+  }
+  .topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .topbar h1 {
+    margin: 0;
+    font-size: 22px;
+    line-height: 1.3;
+    font-weight: 700;
+  }
+  .btn-klaviyo {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 16px;
+    border-radius: 6px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .btn-klaviyo:hover { background: var(--accent-hover); }
+  .meta-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 22px;
+  }
+  .meta-row {
+    display: grid;
+    grid-template-columns: 88px 1fr;
+    gap: 8px 12px;
+    padding: 6px 0;
+    border-bottom: 1px solid #ece7dc;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .meta-row:last-child { border-bottom: 0; }
+  .meta-label {
+    color: var(--muted);
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  .meta-val {
+    color: var(--ink);
+    overflow-wrap: anywhere;
+  }
+  .meta-val code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13px;
+    background: #f0ece3;
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+  .meta-val a {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+  .badge-draft {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: #e9e4d9;
+    color: #4a453c;
+    vertical-align: middle;
+  }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 22px 0 10px;
+  }
+  .section-head h2 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .mail-shell {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--mail-outer);
+    padding: 16px 12px 24px;
+  }
+  .mail-card {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    background: var(--mail-body);
+    color: var(--mail-ink);
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .mail-gutter { padding: 0 32px; }
+  .mail-logo { padding: 18px 32px 14px; }
+  .mail-logo img { display: block; width: 120px; height: auto; }
+  .mail-hero-copy { padding: 0 32px 22px; }
+  .mail-hero-copy h3 {
+    margin: 0 0 10px;
+    color: var(--mail-ink);
+    font-weight: 800;
+    font-size: 34px;
+    line-height: 38px;
+  }
+  .mail-p {
+    margin: 0 0 14px;
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--mail-sub);
+  }
+  .mail-cta {
+    display: inline-block;
+    padding: 15px 28px;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 6px;
+  }
+  .mail-subnote {
+    margin: 14px 0 0;
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--mail-sub);
+  }
+  .mail-photo {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    cursor: zoom-in;
+  }
+  .mail-body-1 { padding: 22px 32px 8px; }
+  .mail-body-2 { padding: 22px 32px 26px; }
+  .mail-link {
+    color: var(--accent);
+    font-weight: 700;
+    text-decoration: underline;
+  }
+  .mail-footer {
+    padding: 18px 32px 22px;
+    background: var(--mail-footer);
+    font-size: 13px;
+    line-height: 19px;
+    color: #584c43;
+  }
+  .mail-footer p { margin: 0 0 8px; }
+  .mail-footer p:last-child { margin-bottom: 0; }
+  .mail-placeholder {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px;
+    color: #6b6157;
+    background: rgba(0, 0, 0, 0.05);
+    padding: 1px 4px;
+    border-radius: 3px;
+  }
+  @media (max-width: 599px) {
+    .wrap { padding: 18px 12px 56px; }
+    .topbar h1 { font-size: 20px; }
+    .meta-row { grid-template-columns: 1fr; gap: 2px; padding: 8px 0; }
+    .mail-shell { padding: 0; border-radius: 8px; }
+    .mail-logo { padding: 16px 20px 12px; }
+    .mail-hero-copy { padding: 0 20px 18px; }
+    .mail-hero-copy h3 { font-size: 28px; line-height: 32px; }
+    .mail-body-1 { padding: 20px 20px 6px; }
+    .mail-body-2 { padding: 20px 20px 22px; }
+    .mail-footer { padding: 16px 20px 20px; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="topbar">
+    <h1>OEDRO 邀晒单邮件预览</h1>
+    <a class="btn-klaviyo" href="https://www.klaviyo.com/flow/RcpTvh/edit" target="_blank" rel="noopener noreferrer">打开 Klaviyo 流程</a>
+  </div>
+
+  <section class="meta-card" aria-label="邮件参数">
+    <h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">邮件参数</h2>
+    <div class="meta-row">
+      <div class="meta-label">状态</div>
+      <div class="meta-val"><span class="badge-draft">Draft 草稿</span> 流程 <code>RcpTvh</code> · 邮件动作 <code>UZQrrJ</code> · 模板 <code>XBtnCw</code></div>
+    </div>
+    <div class="meta-row">
+      <div class="meta-label">触发规则</div>
+      <div class="meta-val"><code>pay_success</code> 后等待 <strong>3 天</strong> · 同一人 30 天一次 · Smart Sending（16 小时）</div>
+    </div>
+    <div class="meta-row">
+      <div class="meta-label">发件人</div>
+      <div class="meta-val"><code>service@oedro.com</code>（沿用 OEDRO Giveaway R2 发件名）</div>
+    </div>
+    <div class="meta-row">
+      <div class="meta-label">主题</div>
+      <div class="meta-val"><strong>Film your install. You could win 1 item up to $150</strong></div>
+    </div>
+    <div class="meta-row">
+      <div class="meta-label">预览文</div>
+      <div class="meta-val">10 seconds of video is all it takes.</div>
+    </div>
+    <div class="meta-row">
+      <div class="meta-label">主按钮</div>
+      <div class="meta-val"><a href="https://discord.gg/HUKBUEdQ4H" target="_blank" rel="noopener noreferrer">https://discord.gg/HUKBUEdQ4H</a></div>
+    </div>
+    <div class="meta-row">
+      <div class="meta-label">模板编辑</div>
+      <div class="meta-val"><a href="https://www.klaviyo.com/email-editor/XBtnCw/edit" target="_blank" rel="noopener noreferrer">klaviyo.com/email-editor/XBtnCw/edit</a></div>
+    </div>
+  </section>
+
+  <div class="section-head">
+    <h2>邮件正文效果（600px 还原）</h2>
+  </div>
+
+  <section class="mail-shell" aria-label="邮件正文效果" lang="en">
+    <div class="mail-card">
+      <div class="mail-logo">
+        <img src="img/oedro-logo.png" alt="OEDRO" width="120"/>
+      </div>
+
+      <div class="mail-hero-copy">
+        <h3>Film your install. You could win 1 item up to $150</h3>
+        <p class="mail-p">3 winners every month. Each one picks 1 item on OEDRO.com, and we ship it free.</p>
+        <a class="mail-cta" href="https://discord.gg/HUKBUEdQ4H" target="_blank" rel="noopener noreferrer">Post your entry on Discord</a>
+        <p class="mail-subnote">Photos count too, and so do posts on social. Details below.</p>
+      </div>
+
+      <img class="mail-photo" src="img/oedro-invite-box.jpg" alt="A truck owner talks next to his black pickup with an OEDRO box at his feet." width="600"/>
+
+      <div class="mail-body-1">
+        <p class="mail-p">Hey <span class="mail-placeholder">{{ first_name|default:"there" }}</span>,</p>
+        <p class="mail-p">When your OEDRO order shows up and you put it on, film the install. Share it and you're in this month's Garage Stories round.</p>
+        <p class="mail-p">Here's the easy way to shoot it. Grab your phone before you open the box. Get the part coming out, the install, and your first look from the driver's seat. Dog supervising from the driveway? That counts as footage too.</p>
+        <p class="mail-p">Already installed? Show it on the job.</p>
+      </div>
+
+      <img class="mail-photo" src="img/oedro-invite-floor.jpg" alt="A hand presses a black OEDRO floor liner into the passenger footwell of a pickup." width="600"/>
+
+      <div class="mail-body-2">
+        <p class="mail-p">A video of 10 seconds or more ranks above photos, and one real thing you noticed helps a lot. Good, bad and funny all count.</p>
+        <p class="mail-p">Prefer social? Post it on Instagram, Facebook, X or Threads with #OEDROBuilt, tag OEDRO (@oedroautoparts, or OEDRO Office on Facebook) and write "Garage Stories entry". We'll ask before we share anything on our pages.</p>
+        <p class="mail-p"><a class="mail-link" href="https://discord.com/channels/1518518326551121980/1552631507993231521" target="_blank" rel="noopener noreferrer">Full rules are pinned in the Garage Stories thread</a></p>
+        <p class="mail-p">Question about your order? Email <a class="mail-link" href="mailto:service@oedro.com">service@oedro.com</a> and the team will take it from there.</p>
+        <p class="mail-p" style="margin-bottom:0;">Thanks for riding with us,<br/>The OEDRO crew</p>
+      </div>
+
+      <div class="mail-footer">
+        <p><strong>OEDRO</strong><br/><span class="mail-placeholder">{{ organization.full_address }}</span></p>
+        <p><span class="mail-placeholder">{% unsubscribe 'Unsubscribe from marketing emails' %}</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+<script defer src="../../page-toc.js?v=toc4"></script>
+<script defer src="../../lightbox.js?v=lb2"></script>
+</body>
+</html>
