@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OEDRO 深渊尾灯 Discord 投票看样</title>
+<link rel="icon" href="data:,">
+<style>
+:root{
+  --bg:#f4f6f9;
+  --surface:#ffffff;
+  --ink:#141c26;
+  --ink-2:#4c5767;
+  --line:#d9e0e8;
+  --accent:#b91c1c;
+  --accent-2:#1d4ed8;
+  --accent-bg:#eef3fb;
+  --dc-bg:#313338;
+  --dc-card:#2b2d31;
+  --dc-text:#dbdee1;
+  --dc-muted:#b5bac1;
+  --dc-white:#f2f3f5;
+  --dc-blurple:#5865f2;
+  --dc-line:#3f4147;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+}
+main{max-width:1120px;margin:0 auto;padding:36px 24px 88px}
+.kicker{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:14px;
+  font-weight:700;
+  color:var(--accent);
+  margin:0 0 10px;
+}
+.kicker::before{
+  content:"";
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:var(--accent);
+}
+h1{font-size:30px;line-height:1.25;margin:0 0 10px;letter-spacing:-0.015em}
+.lead{margin:0;font-size:16px;color:var(--ink-2);max-width:54em}
+section{margin-top:40px}
+h2{
+  font-size:21px;
+  line-height:1.35;
+  margin:0 0 16px;
+  padding-top:16px;
+  border-top:2px solid var(--ink);
+}
+/* 4-shot gallery */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px;
+}
+.shot{
+  background:#111317;
+  border-radius:12px;
+  overflow:hidden;
+  border:1px solid #23272f;
+  display:flex;
+  flex-direction:column;
+}
+.shot-btn{
+  display:block;
+  padding:0;
+  border:0;
+  background:#111317;
+  cursor:zoom-in;
+  width:100%;
+}
+.shot-btn img{
+  display:block;
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+}
+.shot-meta{
+  padding:12px 16px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  color:#f2f4f8;
+}
+.shot-title{font-size:15px;font-weight:700;margin:0}
+.shot-desc{font-size:13px;color:#b4bcc8;margin:2px 0 0}
+.shot-dl{
+  flex:none;
+  display:inline-flex;
+  align-items:center;
+  min-height:36px;
+  padding:4px 12px;
+  border-radius:7px;
+  border:1px solid #3c4350;
+  color:#f2f4f8;
+  font-size:13px;
+  text-decoration:none;
+  background:#1c2028;
+}
+.shot-dl:hover{background:#2a303c}
+/* Two-column preview layout */
+.row{
+  display:grid;
+  grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);
+  gap:24px;
+  align-items:start;
+}
+/* Discord dark preview */
+.dc{
+  background:var(--dc-bg);
+  border-radius:12px;
+  padding:18px 20px 22px;
+  color:var(--dc-text);
+  font:15px/1.45 "gg sans","Noto Sans",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+}
+.dc-chan{
+  font-size:13px;
+  color:var(--dc-muted);
+  margin:0 0 14px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--dc-line);
+}
+.dc-chan b{color:var(--dc-white);font-weight:600}
+.dc-msg{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 14px}
+.dc-av{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  background:#1f242d;
+  border:2px solid #dc2626;
+  color:#fff;
+  font-weight:800;
+  font-size:12px;
+  display:grid;
+  place-items:center;
+  letter-spacing:0.02em;
+}
+.dc-head{display:flex;align-items:baseline;gap:8px;margin:0 0 4px}
+.dc-who{font-weight:700;color:var(--dc-white)}
+.dc-tag{
+  font-size:12px;
+  font-weight:600;
+  color:#fff;
+  background:var(--dc-blurple);
+  padding:1px 6px;
+  border-radius:4px;
+}
+.dc-time{font-size:12px;color:var(--dc-muted)}
+.dc-txt{margin:0;white-space:pre-line;word-break:break-word;color:var(--dc-white)}
+.dc-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:4px;
+  margin-top:10px;
+  max-width:520px;
+  border-radius:8px;
+  overflow:hidden;
+}
+.dc-grid img{
+  display:block;
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  cursor:zoom-in;
+}
+/* Discord native poll */
+.poll{
+  margin-top:14px;
+  max-width:460px;
+  background:var(--dc-card);
+  border:1px solid var(--dc-line);
+  border-radius:10px;
+  padding:16px 18px 14px;
+}
+.poll-q{font-weight:700;color:var(--dc-white);font-size:16px;margin:0}
+.poll-hint{font-size:13px;color:var(--dc-muted);margin:3px 0 12px}
+.opt{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 12px;
+  margin-top:7px;
+  background:#383a40;
+  border-radius:7px;
+  color:var(--dc-white);
+  cursor:pointer;
+}
+.opt:has(input:checked){
+  box-shadow:inset 0 0 0 2px #94a9ff;
+  background:#454d72;
+}
+.opt input{width:18px;height:18px;flex:none;accent-color:#8197ff;margin:0}
+.poll-foot{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-top:14px;
+  font-size:13px;
+  color:var(--dc-muted);
+}
+.poll-foot button{
+  font:inherit;
+  font-weight:700;
+  background:var(--dc-blurple);
+  color:#fff;
+  border:0;
+  border-radius:6px;
+  min-height:38px;
+  padding:6px 18px;
+  cursor:pointer;
+}
+.poll-foot button:disabled{opacity:0.55;cursor:auto}
+/* Side panel */
+.panel{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:18px 20px;
+  min-width:0;
+}
+.panel h3{font-size:16px;margin:0 0 6px}
+.panel p{margin:0 0 10px;color:var(--ink-2);font-size:15px}
+.panel ul{margin:0 0 14px;padding:0;list-style:none}
+.panel li{padding:5px 0;border-bottom:1px solid #edf1f5;font-size:14px}
+.panel li:last-child{border-bottom:0}
+.badge{
+  display:inline-block;
+  font-size:12px;
+  font-weight:700;
+  padding:2px 8px;
+  border-radius:999px;
+  background:#fee2e2;
+  color:#991b1b;
+  margin-bottom:8px;
+}
+.badge-alt{background:#e8eff8;color:#1b4c86}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.actions button,.actions a{
+  display:inline-flex;
+  align-items:center;
+  min-height:40px;
+  padding:6px 12px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  background:#fff;
+  color:var(--accent-2);
+  font:inherit;
+  font-size:14px;
+  font-weight:600;
+  text-decoration:none;
+  cursor:pointer;
+}
+.actions button:hover,.actions a:hover{background:var(--accent-bg)}
+.copy-status{margin:10px 0 0;font-size:14px;color:var(--accent-2);font-weight:600}
+.copy-status:empty{display:none}
+.copy-fallback{
+  margin:8px 0 0;
+  padding:10px;
+  background:#f8fafc;
+  border:1px solid var(--line);
+  border-radius:8px;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+/* Lightbox dialog */
+dialog.lb{
+  padding:0;
+  border:0;
+  background:transparent;
+  max-width:94vw;
+  max-height:92vh;
+  overflow:visible;
+}
+dialog.lb::backdrop{background:rgba(10,12,16,0.88)}
+.lb-box{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+}
+.lb-box img{
+  display:block;
+  max-width:92vw;
+  max-height:82vh;
+  width:auto;
+  height:auto;
+  border-radius:10px;
+}
+.lb-bar{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:#f2f4f8;
+  font-size:14px;
+}
+.lb-bar button{
+  min-height:36px;
+  padding:4px 14px;
+  border-radius:7px;
+  border:1px solid #4b5563;
+  background:#1f242d;
+  color:#fff;
+  font:inherit;
+  cursor:pointer;
+}
+@media (max-width:840px){
+  main{padding:24px 16px 64px}
+  h1{font-size:24px}
+  .gallery,.row{grid-template-columns:1fr}
+  .dc{padding:14px}
+  .dc-msg{display:block}
+  .dc-av{display:none}
+  .poll{max-width:none}
+}
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">内部看样 · OEDRO Discord / #garage-talk · 尚未发出</p>
+  <h1>OEDRO 深渊尾灯（红光无限镜面）社区投票看样</h1>
+  <p class="lead">单次发帖附 4 张实景氛围图，紧跟 1 张原生单选投票卡（开放 3 天）。两版英文文案均已按 OEDRO 品牌口吻并通过本机 voice_gate 机检，拍板后即可直接发进 #garage-talk。</p>
+
+  <section id="photos">
+    <h2>01 · 四张氛围感实景大图（点击放大原图）</h2>
+    <div class="gallery">
+      <article class="shot">
+        <button type="button" class="shot-btn" data-zoom="0" aria-label="放大查看图 1">
+          <img src="img/oedro-abyss-tail-rain-night-1223.jpg" alt="雨夜加油站暗黑皮卡点亮红色深渊尾灯，湿沥青映出红光倒影">
+        </button>
+        <div class="shot-meta">
+          <div>
+            <p class="shot-title">图 1 · 雨夜加油站车尾</p>
+            <p class="shot-desc">首图钩子：湿沥青红光倒影，第一眼抓住眼球</p>
+          </div>
+          <a class="shot-dl" href="img/oedro-abyss-tail-rain-night-1223.jpg" download="oedro-abyss-tail-rain-night-1223.jpg">下载</a>
+        </div>
+      </article>
+
+      <article class="shot">
+        <button type="button" class="shot-btn" data-zoom="1" aria-label="放大查看图 2">
+          <img src="img/oedro-abyss-tail-closeup-1223.jpg" alt="蓝调傍晚车库门开启瞬间，左侧红光深渊尾灯近景特写展现多层无限纵深镜面">
+        </button>
+        <div class="shot-meta">
+          <div>
+            <p class="shot-title">图 2 · 蓝调车库开门特写</p>
+            <p class="shot-desc">核心灯效：近距离看清多层红光无限镜面纵深</p>
+          </div>
+          <a class="shot-dl" href="img/oedro-abyss-tail-closeup-1223.jpg" download="oedro-abyss-tail-closeup-1223.jpg">下载</a>
+        </div>
+      </article>
+
+      <article class="shot">
+        <button type="button" class="shot-btn" data-zoom="2" aria-label="放大查看图 3">
+          <img src="img/oedro-abyss-tail-dusk-camp-1223.jpg" alt="黄昏山地营地观景点，暗黑皮卡尾门放平露出保温箱与毛毯，双侧红光深渊尾灯点亮">
+        </button>
+        <div class="shot-meta">
+          <div>
+            <p class="shot-title">图 3 · 黄昏山地营地尾门</p>
+            <p class="shot-desc">户外上车氛围：露营实景里的深渊红光质感</p>
+          </div>
+          <a class="shot-dl" href="img/oedro-abyss-tail-dusk-camp-1223.jpg" download="oedro-abyss-tail-dusk-camp-1223.jpg">下载</a>
+        </div>
+      </article>
+
+      <article class="shot">
+        <button type="button" class="shot-btn" data-zoom="3" aria-label="放大查看图 4">
+          <img src="img/oedro-abyss-tail-overcast-day-1223.jpg" alt="阴天傍晚自家车道，暗黑皮卡熏黑深渊尾灯在自然光下依然呈现清晰红色多层纵深">
+        </button>
+        <div class="shot-meta">
+          <div>
+            <p class="shot-title">图 4 · 阴天车道白昼实拍</p>
+            <p class="shot-desc">打消顾虑：自然光下的熏黑灯壳与红光层次</p>
+          </div>
+          <a class="shot-dl" href="img/oedro-abyss-tail-overcast-day-1223.jpg" download="oedro-abyss-tail-overcast-day-1223.jpg">下载</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="primary">
+    <h2>02 · 主推发帖文案与单题投票预览（V1）</h2>
+    <div class="row">
+      <div class="dc">
+        <p class="dc-chan"><b># garage-talk</b> · OEDRO Discord</p>
+        <div class="dc-msg">
+          <div class="dc-av" aria-hidden="true">OEDRO</div>
+          <div>
+            <p class="dc-head"><span class="dc-who">OEDRO</span><span class="dc-tag">Team</span><span class="dc-time">Today</span></p>
+            <p class="dc-txt" id="copy-v1">our lab nerds built this red infinity mirror tail light concept and have been arguing all week over whether real truck owners would actually run it! mind helping us settle the bet in the poll below? 👀</p>
+            <div class="dc-grid">
+              <img src="img/oedro-abyss-tail-rain-night-1223.jpg" alt="图 1 雨夜" data-zoom="0">
+              <img src="img/oedro-abyss-tail-closeup-1223.jpg" alt="图 2 特写" data-zoom="1">
+              <img src="img/oedro-abyss-tail-dusk-camp-1223.jpg" alt="图 3 营地" data-zoom="2">
+              <img src="img/oedro-abyss-tail-overcast-day-1223.jpg" alt="图 4 白昼" data-zoom="3">
+            </div>
+            <div class="poll" role="group" aria-labelledby="poll-q">
+              <p class="poll-q" id="poll-q">Would you actually run these infinity mirror tail lights on your truck?</p>
+              <p class="poll-hint">Select one answer · 可在本页试点交互</p>
+              <label class="opt"><input type="radio" name="abyss-tail"><span id="opt-1">🔥 Instant install</span></label>
+              <label class="opt"><input type="radio" name="abyss-tail"><span id="opt-2">👀 Cool, depends on price</span></label>
+              <label class="opt"><input type="radio" name="abyss-tail"><span id="opt-3">☀️ Cool, need to see daytime brightness</span></label>
+              <label class="opt"><input type="radio" name="abyss-tail"><span id="opt-4">🙅 Too loud for my build</span></label>
+              <div class="poll-foot">
+                <span>3 days left</span>
+                <button type="button" class="vote" disabled>Vote</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <span class="badge">主推 · V1（恳求评理 + 轻松不卑不亢）</span>
+        <h3>中文大意</h3>
+        <p>我们实验室那帮技术宅鼓捣出这套红光无限镜面尾灯概念，为了真车主到底愿不愿意装车已经吵了一整周！方便在下面投票里帮我们定个输赢吗？👀</p>
+        <h3>单题投票设计（仅 1 题）</h3>
+        <ul>
+          <li><b>题目</b>：你真会把这套深渊镜面尾灯装到自己皮卡上吗？</li>
+          <li><b>1 · 🔥 Instant install</b> — 只要适配立马装</li>
+          <li><b>2 · 👀 Cool, depends on price</b> — 帅，看价格</li>
+          <li><b>3 · ☀️ Cool, need to see daytime brightness</b> — 好看，想先看大太阳下够不够亮</li>
+          <li><b>4 · 🙅 Too loud for my build</b> — 对我的风格太张扬了</li>
+        </ul>
+        <div class="delivery">
+          <div class="actions">
+            <button type="button" data-copy="copy-v1">复制主推文案 V1</button>
+            <button type="button" data-copy="poll-q">复制投票题目</button>
+            <button type="button" data-copy="opt-1">选项 1</button>
+            <button type="button" data-copy="opt-2">选项 2</button>
+            <button type="button" data-copy="opt-3">选项 3</button>
+            <button type="button" data-copy="opt-4">选项 4</button>
+          </div>
+          <p class="copy-status" role="status"></p>
+          <pre class="copy-fallback" hidden></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="backup">
+    <h2>03 · 备选文案预览（V2 · 更俏皮站队口吻）</h2>
+    <div class="row">
+      <div class="dc">
+        <p class="dc-chan"><b># garage-talk</b> · 备选开场</p>
+        <div class="dc-msg">
+          <div class="dc-av" aria-hidden="true">OEDRO</div>
+          <div>
+            <p class="dc-head"><span class="dc-who">OEDRO</span><span class="dc-tag">Team</span><span class="dc-time">Today</span></p>
+            <p class="dc-txt" id="copy-v2">the nerds in our lab cooked up this red infinity mirror tail light look, and half the team wants to build it while the other half is sweating! can you break the tie in the poll below and give us the honest verdict? 👇</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <span class="badge badge-alt">备选 · V2（团队对半开 + 邀社群一锤定音）</span>
+        <h3>中文大意</h3>
+        <p>实验室那帮技术宅做出这套红光无限镜面尾灯，现在团队里一半人吵着要做、另一半人直冒汗！来下面投票帮我们打破僵局、给句大实话行不？👇</p>
+        <div class="delivery">
+          <div class="actions">
+            <button type="button" data-copy="copy-v2">复制备选文案 V2</button>
+          </div>
+          <p class="copy-status" role="status"></p>
+          <pre class="copy-fallback" hidden></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog class="lb" id="lb" aria-label="放大查看原图">
+  <div class="lb-box">
+    <img id="lb-img" src="" alt="">
+    <div class="lb-bar">
+      <button type="button" id="lb-prev">上一张</button>
+      <span id="lb-cap"></span>
+      <button type="button" id="lb-next">下一张</button>
+      <button type="button" id="lb-close">关闭</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+const shots = [
+  { src: 'img/oedro-abyss-tail-rain-night-1223.jpg', label: '图 1 / 4 · 雨夜加油站车尾' },
+  { src: 'img/oedro-abyss-tail-closeup-1223.jpg', label: '图 2 / 4 · 蓝调车库开门特写' },
+  { src: 'img/oedro-abyss-tail-dusk-camp-1223.jpg', label: '图 3 / 4 · 黄昏山地营地尾门' },
+  { src: 'img/oedro-abyss-tail-overcast-day-1223.jpg', label: '图 4 / 4 · 阴天车道白昼实拍' }
+];
+const lb = document.getElementById('lb');
+const lbImg = document.getElementById('lb-img');
+const lbCap = document.getElementById('lb-cap');
+let current = 0;
+
+function openZoom(index) {
+  current = (index + shots.length) % shots.length;
+  lbImg.src = shots[current].src;
+  lbImg.alt = shots[current].label;
+  lbCap.textContent = shots[current].label;
+  if (!lb.open) lb.showModal();
+}
+
+document.querySelector('main').addEventListener('click', async (event) => {
+  const zoomTarget = event.target.closest('[data-zoom]');
+  if (zoomTarget) {
+    openZoom(Number(zoomTarget.dataset.zoom));
+    return;
+  }
+  const copyBtn = event.target.closest('[data-copy]');
+  if (!copyBtn) return;
+  const delivery = copyBtn.closest('.delivery');
+  const status = delivery.querySelector('.copy-status');
+  const fallback = delivery.querySelector('.copy-fallback');
+  const text = document.getElementById(copyBtn.dataset.copy).textContent;
+  try {
+    await navigator.clipboard.writeText(text);
+    fallback.hidden = true;
+    status.textContent = '已复制：' + text;
+  } catch {
+    status.textContent = '请手动复制下面的原文：';
+    fallback.textContent = text;
+    fallback.hidden = false;
+  }
+});
+
+document.getElementById('lb-prev').addEventListener('click', () => openZoom(current - 1));
+document.getElementById('lb-next').addEventListener('click', () => openZoom(current + 1));
+document.getElementById('lb-close').addEventListener('click', () => lb.close());
+lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
+document.addEventListener('keydown', (e) => {
+  if (!lb.open) return;
+  if (e.key === 'ArrowLeft') openZoom(current - 1);
+  if (e.key === 'ArrowRight') openZoom(current + 1);
+});
+
+for (const card of document.querySelectorAll('.poll')) {
+  const btn = card.querySelector('.vote');
+  const radios = [...card.querySelectorAll('input')];
+  card.addEventListener('change', () => { btn.disabled = false; });
+  btn.addEventListener('click', () => {
+    const voted = btn.textContent === 'Vote';
+    radios.forEach((r) => { r.disabled = voted; });
+    btn.textContent = voted ? 'Change vote' : 'Vote';
+  });
+}
+</script>
+</body>
+</html>
