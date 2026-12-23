@@ -1,8 +1,45 @@
 {
- "updated": "12-22 00:39 美东",
+ "updated": "12-23 00:40 美东",
  "brands": {
   "oedro": {
    "cards": [
+    {
+     "brand": "oedro",
+     "id": "3af20e0042",
+     "et_date": "2026-12-22",
+     "et_time": "02:11",
+     "ts": "2026-12-22T07:11:37.728000+00:00",
+     "caption": "Amber or white? Different winter conditions call for different lighting.\n\nWhich one do you prefer?\n\nJoin the conversation on our Discord community link in bio!",
+     "images": [
+      "assets/tracker/oedro/oedro_x_2135272289021391205.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhPfKeThZJG/",
+       "likes": 2,
+       "comments": 0
+      },
+      {
+       "platform": "x",
+       "url": "https://x.com/oedroautoparts/status/2135272289021391205",
+       "views": 42,
+       "likes": 1,
+       "comments": 0,
+       "shares": 0
+      },
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@oedroautoparts/post/DhPfLw8CZ_M",
+       "views": 9,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
     {
      "brand": "oedro",
      "id": "c1f2a13d8a",
@@ -439,7 +476,7 @@
       {
        "platform": "facebook",
        "url": "https://www.facebook.com/270866812786036",
-       "views": 592,
+       "views": 680,
        "likes": 1,
        "comments": 0,
        "shares": 0
@@ -3156,6 +3193,145 @@
    "cards": [
     {
      "brand": "cozeware",
+     "id": "0f2f323446",
+     "et_date": "2026-12-22",
+     "et_time": "23:00",
+     "ts": "2026-12-23T04:00:48.738000+00:00",
+     "caption": "My biggest motivation to finish work on time? Knowing my room is at the perfect temperature.\n\nAnyone else in a committed relationship with their AC?",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhRuHxEgGUF.jpg"
+     ],
+     "ratio": 0.8,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhRuHxEgGUF",
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "cd5885d2c2",
+     "et_date": "2026-12-22",
+     "et_time": "21:00",
+     "ts": "2026-12-23T02:00:05.841000+00:00",
+     "caption": "Comfort is about more than just temperature.\n\nCooling and fresh air come together with COZEWARE Aier, bringing a new perspective to everyday home comfort.\n\nCurious to learn more? Join our Discord community through the link in bio.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_instagram_DhRgTn8B8_W.jpg"
+     ],
+     "ratio": 0.562,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "instagram",
+       "url": "https://www.instagram.com/p/DhRgTn8B8_W/",
+       "likes": 0,
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "fedd8866bf",
+     "et_date": "2026-12-22",
+     "et_time": "20:20",
+     "ts": "2026-12-23T01:20:00+00:00",
+     "caption": "0:30 A comfortable home deserves more than just cool air. COZEWARE Aier brings cooling and fresh air together for a more complete comfort experience. Have questions? Let's talk in our Discord community:! Reels Cozeware 速推 打开下拉菜单 ​",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "facebook",
+       "url": "https://www.facebook.com/859351733932879",
+       "views": 35,
+       "likes": 0,
+       "comments": 0,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "4fd893101c",
+     "et_date": "2026-12-22",
+     "et_time": "20:00",
+     "ts": "2026-12-23T01:00:02.481000+00:00",
+     "caption": "Ever been in a room that's perfectly cool but still feels stuffy?\n\nTemperature isn't everything when it comes to comfort.\n\nThat's where COZEWARE Aier comes in.",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhRZbwsDJmA.jpg"
+     ],
+     "ratio": 0.563,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhRZbwsDJmA",
+       "comments": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
+     "id": "aca11b9196",
+     "et_date": "2026-12-22",
+     "et_time": "04:00",
+     "ts": "2026-12-22T09:00:06.631000+00:00",
+     "caption": "tell me your thermostat setting and i'll try not to judge you.\n\nhttps://discord.com/invite/2Uk6dV3teP",
+     "images": [
+      "assets/tracker/cozeware/cozeware_threads_DhPrlBHDWXK.jpg"
+     ],
+     "ratio": 1.0,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "threads",
+       "url": "https://www.threads.com/@cozeware/post/DhPrlBHDWXK",
+       "views": 5,
+       "likes": 5,
+       "comments": 0
+      }
+     ],
+     "flags": [
+      "图和 12-21 的帖几乎一样（重复图）",
+      "图和 12-20 的帖几乎一样（重复图）",
+      "图和 12-19 的帖几乎一样（重复图）",
+      "图和 12-18 的帖几乎一样（重复图）",
+      "图和 12-13 的帖几乎一样（重复图）",
+      "图和 12-12 的帖几乎一样（重复图）",
+      "图和 11-27 的帖几乎一样（重复图）"
+     ]
+    },
+    {
+     "brand": "cozeware",
+     "id": "0477419d2f",
+     "et_date": "2026-12-22",
+     "et_time": "02:46",
+     "ts": "2026-12-22T07:46:03.252000+00:00",
+     "caption": "giveaway winners are in! 3 UGG throw blankets go to joannaonthelake, its_sarah_707 and juliedelacruz550 on Instagram. congrats! winners, join our Discord (invite below), tap the logo in verify, then open a ticket with your account, full name and US address\n#Cozeware #CozewareHome",
+     "images": [],
+     "ratio": null,
+     "video": false,
+     "platforms": [
+      {
+       "platform": "x",
+       "url": "https://x.com/cozewareac/status/2135280692108161234",
+       "views": 4,
+       "likes": 0,
+       "comments": 1,
+       "shares": 0
+      }
+     ],
+     "flags": []
+    },
+    {
+     "brand": "cozeware",
      "id": "2e79acfb7a",
      "et_date": "2026-12-21",
      "et_time": "21:00",
@@ -3170,13 +3346,14 @@
       {
        "platform": "instagram",
        "url": "https://www.instagram.com/p/DhO7lMQlGEX/",
-       "likes": 0,
+       "likes": 1,
        "comments": 0
       },
       {
        "platform": "threads",
        "url": "https://www.threads.com/@cozeware/post/DhPCba8ikwH",
-       "likes": 1,
+       "views": 2,
+       "likes": 2,
        "comments": 0
       }
      ],
@@ -3196,7 +3373,7 @@
       {
        "platform": "facebook",
        "url": "https://www.facebook.com/859351733932879",
-       "views": 39,
+       "views": 129,
        "likes": 0,
        "comments": 0,
        "shares": 1
@@ -3224,6 +3401,7 @@
       }
      ],
      "flags": [
+      "图和 12-22 的帖几乎一样（重复图）",
       "图和 12-20 的帖几乎一样（重复图）",
       "图和 12-19 的帖几乎一样（重复图）",
       "图和 12-18 的帖几乎一样（重复图）",
@@ -3296,7 +3474,7 @@
       {
        "platform": "facebook",
        "url": "https://www.facebook.com/859351733932879",
-       "views": 327,
+       "views": 395,
        "likes": 2,
        "comments": 1,
        "shares": 0
@@ -3326,6 +3504,7 @@
       }
      ],
      "flags": [
+      "图和 12-22 的帖几乎一样（重复图）",
       "图和 12-21 的帖几乎一样（重复图）",
       "图和 12-19 的帖几乎一样（重复图）",
       "图和 12-18 的帖几乎一样（重复图）",
@@ -3400,7 +3579,7 @@
       {
        "platform": "facebook",
        "url": "https://www.facebook.com/859351733932879",
-       "views": 149,
+       "views": 184,
        "likes": 0,
        "comments": 0,
        "shares": 1
@@ -3453,6 +3632,7 @@
       }
      ],
      "flags": [
+      "图和 12-22 的帖几乎一样（重复图）",
       "图和 12-21 的帖几乎一样（重复图）",
       "图和 12-20 的帖几乎一样（重复图）",
       "图和 12-18 的帖几乎一样（重复图）",
@@ -3572,6 +3752,7 @@
       }
      ],
      "flags": [
+      "图和 12-22 的帖几乎一样（重复图）",
       "图和 12-21 的帖几乎一样（重复图）",
       "图和 12-20 的帖几乎一样（重复图）",
       "图和 12-19 的帖几乎一样（重复图）",
@@ -3934,6 +4115,7 @@
       }
      ],
      "flags": [
+      "图和 12-22 的帖几乎一样（重复图）",
       "图和 12-21 的帖几乎一样（重复图）",
       "图和 12-20 的帖几乎一样（重复图）",
       "图和 12-19 的帖几乎一样（重复图）",
@@ -4212,6 +4394,7 @@
       }
      ],
      "flags": [
+      "图和 12-22 的帖几乎一样（重复图）",
       "图和 12-21 的帖几乎一样（重复图）",
       "图和 12-20 的帖几乎一样（重复图）",
       "图和 12-19 的帖几乎一样（重复图）",
@@ -6167,6 +6350,7 @@
       }
      ],
      "flags": [
+      "图和 12-22 的帖几乎一样（重复图）",
       "图和 12-21 的帖几乎一样（重复图）",
       "图和 12-20 的帖几乎一样（重复图）",
       "图和 12-19 的帖几乎一样（重复图）",
