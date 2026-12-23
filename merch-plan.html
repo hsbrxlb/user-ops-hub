@@ -1,227 +1,405 @@
 <!DOCTYPE html>
-
 <html lang="zh-CN">
 <head>
 <meta content="noindex, nofollow, noarchive" name="robots"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="OEDRO 周边：九类单品的设计、材料、尺寸与生产排期。" name="description"/>
+<meta content="OEDRO 大使礼包 2.0 选款与实时预算页。" name="description"/>
 <link href="data:," rel="icon"/>
 <title>OEDRO 周边</title>
 <link href="base.css?v=hub27" rel="stylesheet"/>
 <link href="theme.css?v=hub27" rel="stylesheet"/>
 <link href="brand-plan.css?v=hub21" rel="stylesheet"/>
 <link href="hub-refresh.css?v=hub30" rel="stylesheet"/>
-<link rel="stylesheet" href="image-viewer.css?v=hub27"/>
-<link rel="stylesheet" href="merch-plan.css?v=1"/>
-<link rel="stylesheet" href="merch-collection.css?v=collection2"/>
-<link rel="preload" as="image" href="assets/merch-collection/cup/coffee-then-crawl.webp" fetchpriority="high">
-<link rel="preload" as="image" href="assets/merch-collection/cup/unleaded-for-me.webp" media="(min-width: 900px)">
-
 <style>
-/* ==========================================================
-   Editorial catalog — product figure groups
-   Scope: .mp-doc
-   ========================================================== */
+  /* OEDRO Merch 2.0 — editorial gallery + sticky budget bar */
+  .mk-doc {
+    max-width: 1180px;
+    padding-bottom: 72px;
+  }
+  .mk-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px 24px;
+    margin: 0 0 18px;
+  }
+  .mk-head h1 {
+    margin: 0;
+    font-size: clamp(28px, 3vw, 40px);
+    line-height: 1.15;
+    letter-spacing: var(--tracking-tight);
+    color: var(--text);
+  }
+  .mk-wordmark {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--accent);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .mk-wordmark:hover { text-decoration: underline; }
 
-.mp-doc {
-  --mp-gap: clamp(12px, 2vw, 24px);
-  --mp-block-space: clamp(24px, 4vw, 48px);
-  --mp-rule: 1px solid rgba(0, 0, 0, 0.12);
-  --mp-caption-color: rgba(0, 0, 0, 0.62);
-  --mp-caption-size: 0.8125rem;
-}
+  /* Sticky real-time budget bar */
+  .mk-bar {
+    position: sticky;
+    top: var(--topbar-height, 60px);
+    z-index: 30;
+    background: rgba(255, 252, 247, .96);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-1);
+    padding: 14px 18px;
+    margin: 0 0 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .mk-bar-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 20px;
+  }
+  .mk-metrics {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 20px;
+  }
+  .mk-total-wrap {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .mk-total-label {
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+  .mk-total {
+    font-family: var(--font-numerals);
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--text);
+    font-variant-numeric: tabular-nums;
+  }
+  .mk-total.is-over { color: var(--seal); }
+  .mk-cap {
+    font-size: 14px;
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .mk-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border-radius: var(--radius-chip);
+    font-size: 14px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    background: var(--surface-sunken);
+    color: var(--text-secondary);
+  }
+  .mk-chip.is-ok {
+    background: #dcebdd;
+    color: #22603a;
+  }
+  .mk-chip.is-over {
+    background: #f5ddd5;
+    color: #8f2f22;
+  }
+  .mk-bar-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 14px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+  }
+  .mk-seg {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .mk-seg-btn {
+    appearance: none;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text-secondary);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    min-height: 36px;
+    padding: 6px 12px;
+    border-radius: var(--radius-control);
+    cursor: pointer;
+    transition: background var(--motion-fast), border-color var(--motion-fast), color var(--motion-fast);
+  }
+  .mk-seg-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .mk-seg-btn.is-active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+  }
+  .mk-preset-group {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .mk-btn {
+    appearance: none;
+    border: 1px solid var(--border-strong);
+    background: transparent;
+    color: var(--text);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    min-height: 36px;
+    padding: 6px 12px;
+    border-radius: var(--radius-control);
+    cursor: pointer;
+    transition: background var(--motion-fast), border-color var(--motion-fast), color var(--motion-fast);
+  }
+  .mk-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .mk-btn.is-active {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent-hover);
+  }
+  .mk-btn-copy {
+    background: var(--text);
+    border-color: var(--text);
+    color: var(--on-accent);
+  }
+  .mk-btn-copy:hover {
+    background: #303542;
+    border-color: #303542;
+    color: var(--on-accent);
+  }
+  .mk-copy-msg {
+    font-size: 14px;
+    font-weight: 600;
+    color: #22603a;
+    min-height: 20px;
+  }
 
-/* ---------- Shared figure reset ---------- */
+  /* Category sections */
+  .mk-cat {
+    margin: 0 0 44px;
+    scroll-margin-top: 180px;
+    transition: opacity var(--motion-fast);
+  }
+  .mk-cat.is-excluded .mk-grid {
+    opacity: .55;
+  }
+  .mk-cat-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    margin: 0 0 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  .mk-cat-head h2 {
+    margin: 0;
+    font-size: clamp(19px, 2vw, 23px);
+    font-weight: 650;
+    color: var(--text);
+    display: inline-flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .mk-num {
+    font-family: var(--font-numerals);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+  }
+  .mk-cat-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .mk-price {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    font-variant-numeric: tabular-nums;
+  }
+  .mk-inc {
+    appearance: none;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text-secondary);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    min-height: 36px;
+    padding: 4px 12px;
+    border-radius: var(--radius-chip);
+    cursor: pointer;
+    transition: background var(--motion-fast), border-color var(--motion-fast), color var(--motion-fast);
+  }
+  .mk-inc.is-on {
+    background: #dcebdd;
+    border-color: #9fc7a6;
+    color: #22603a;
+  }
 
-.mp-doc .product-views,
-.mp-doc .pack-sequence,
-.mp-doc .pack-exploded,
-.mp-doc .pack-details {
-  display: grid;
-  gap: var(--mp-gap);
-  margin: 0 0 var(--mp-block-space);
-  padding: 0;
-  align-items: start;
-}
-
-.mp-doc .product-views figure,
-.mp-doc .pack-sequence figure,
-.mp-doc .pack-exploded figure,
-.mp-doc .pack-details figure {
-  margin: 0;
-  min-width: 0; /* allow grid tracks to shrink */
-  display: flex;
-  flex-direction: column;
-}
-
-/* Keep the original ratio: no fixed height, no object-fit crop */
-.mp-doc .product-views img,
-.mp-doc .pack-sequence img,
-.mp-doc .pack-exploded img,
-.mp-doc .pack-details img {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-}
-
-.mp-doc .product-views figcaption,
-.mp-doc .pack-sequence figcaption,
-.mp-doc .pack-exploded figcaption,
-.mp-doc .pack-details figcaption {
-  margin-top: 0.5em;
-  font-size: var(--mp-caption-size);
-  line-height: 1.5;
-  color: var(--mp-caption-color);
-  overflow-wrap: anywhere;
-}
-
-/* ---------- .product-views : 1 or 2 figures ---------- */
-
-.mp-doc .product-views {
-  grid-template-columns: 1fr;
-}
-
-.mp-doc .product-views:has(> figure:nth-of-type(2)) {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-/* ---------- .pack-sequence : 3 figures ---------- */
-
-.mp-doc .pack-sequence {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-/* ---------- .pack-exploded : 1 full-width figure ---------- */
-
-.mp-doc .pack-exploded {
-  grid-template-columns: 1fr;
-}
-
-/* ---------- .pack-details : 2 figures ---------- */
-
-.mp-doc .pack-details {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-/* ---------- .pack-specs : definition list ---------- */
-
-.mp-doc .pack-specs {
-  display: grid;
-  grid-template-columns: minmax(8em, max-content) minmax(0, 1fr);
-  column-gap: var(--mp-gap);
-  margin: 0 0 var(--mp-block-space);
-  padding: 0;
-  border-top: var(--mp-rule);
-}
-
-.mp-doc .pack-specs dt,
-.mp-doc .pack-specs dd {
-  margin: 0;
-  padding: 0.625em 0;
-  border-bottom: var(--mp-rule);
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-
-.mp-doc .pack-specs dt {
-  grid-column: 1;
-  font-weight: 600;
-}
-
-.mp-doc .pack-specs dd {
-  grid-column: 2;
-}
-
-/* Several dd under one dt: only the last dd gets the row rule */
-.mp-doc .pack-specs dd:has(+ dd) {
-  border-bottom: 0;
-  padding-bottom: 0;
-}
-
-.mp-doc .pack-specs dd + dd {
-  padding-top: 0.25em;
-}
-
-/* ---------- Bilingual typography ---------- */
-
-.mp-doc :is(.product-views, .pack-sequence, .pack-exploded, .pack-details) figcaption:lang(zh),
-.mp-doc .pack-specs :lang(zh) {
-  line-height: 1.7;
-  letter-spacing: 0.02em;
-  line-break: strict;
-  word-break: normal;
-}
-
-.mp-doc :is(.product-views, .pack-sequence, .pack-exploded, .pack-details) figcaption:lang(en),
-.mp-doc .pack-specs :lang(en) {
-  hyphens: auto;
-}
-
-/* ---------- Tablet: 3-up sequence becomes 2 + 1 ---------- */
-
-@media (max-width: 900px) {
-  .mp-doc .pack-sequence {
+  /* Variant cards */
+  .mk-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .mk-grid-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 780px;
   }
-}
-
-/* ---------- Mobile: stack everything ---------- */
-
-@media (max-width: 600px) {
-  .mp-doc .product-views,
-  .mp-doc .product-views:has(> figure:nth-of-type(2)),
-  .mp-doc .pack-sequence,
-  .mp-doc .pack-details {
-    grid-template-columns: 1fr;
+  .mk-card {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    transition: border-color var(--motion-fast), box-shadow var(--motion-fast);
+  }
+  .mk-card.is-picked {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px var(--accent-soft);
+  }
+  .mk-card.is-starred {
+    border-color: #c2820a;
+    box-shadow: 0 0 0 2px rgba(194, 130, 10, .18);
+  }
+  .mk-media {
+    position: relative;
+    display: block;
+    background: #f0ebe3;
+    overflow: hidden;
+    cursor: zoom-in;
+  }
+  .mk-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 240ms var(--ease-out);
+  }
+  .mk-media:hover img {
+    transform: scale(1.02);
+  }
+  .mk-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 3px 10px;
+    border-radius: var(--radius-chip);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.3;
+    pointer-events: none;
+  }
+  .mk-badge-star {
+    background: #c2820a;
+    color: #fffcf7;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .2);
+  }
+  .mk-badge-pref {
+    background: rgba(28, 31, 39, .82);
+    color: #fffcf7;
+  }
+  .mk-cap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 14px;
+    margin-top: auto;
+  }
+  .mk-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.35;
+    min-width: 0;
+  }
+  .mk-pick {
+    appearance: none;
+    flex: none;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--text-secondary);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    min-height: 34px;
+    padding: 4px 12px;
+    border-radius: var(--radius-control);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .mk-pick:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .mk-card.is-picked .mk-pick {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+  }
+  .mk-card.is-starred.is-picked .mk-pick {
+    background: #c2820a;
+    border-color: #c2820a;
+    color: #fffcf7;
   }
 
-  .mp-doc .pack-specs {
-    grid-template-columns: 1fr;
+  /* Summary footnote */
+  .mk-foot {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.7;
   }
 
-  .mp-doc .pack-specs dt,
-  .mp-doc .pack-specs dd {
-    grid-column: 1;
+  @media (max-width: 960px) {
+    .mk-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
-
-  .mp-doc .pack-specs dt {
-    padding-bottom: 0.125em;
-    border-bottom: 0;
+  @media (max-width: 640px) {
+    .mk-bar {
+      position: static;
+      padding: 12px 14px;
+      margin-bottom: 24px;
+    }
+    .mk-total { font-size: 28px; }
+    .mk-grid,
+    .mk-grid-2 {
+      grid-template-columns: 1fr;
+      max-width: none;
+      gap: 14px;
+    }
+    .mk-cat { scroll-margin-top: 76px; }
+    .mk-seg, .mk-preset-group { width: 100%; }
+    .mk-seg-btn { flex: 1 1 auto; text-align: center; }
   }
-
-  .mp-doc .pack-specs dd {
-    padding-top: 0;
-  }
-}
-
-/* ---------- Print ---------- */
-
-@media print {
-  .mp-doc .product-views figure,
-  .mp-doc .pack-sequence figure,
-  .mp-doc .pack-exploded figure,
-  .mp-doc .pack-details figure,
-  .mp-doc .pack-specs {
-    break-inside: avoid;
-  }
-}
-
-#content.mp .pack-exploded img {max-height:88vh;max-height:88svh;width:100%;object-fit:contain;background:#ede8df}
-#content.mp .pack-details figcaption,#content.mp .pack-exploded figcaption,#content.mp .pack-sequence figcaption {font-size:16px}
-#content.mp .pack-specs dd {margin-inline-start:0}
-#content.mp .goods-grid {grid-template-columns:1fr;gap:clamp(28px,4vw,60px)}
-#content.mp .goods-option {padding:0;border:0;background:transparent;box-shadow:none}
-#content.mp .product-views figure,#content.mp .product-views figure a {position:static;display:block;aspect-ratio:auto;height:auto;background:transparent}
-#content.mp .product-views figure img {position:static;display:block;inline-size:100%;block-size:auto;height:auto;object-fit:contain}
-#content.mp .product-views {margin-bottom:.8rem;align-items:start}
-#content.mp .product-views figcaption,#content.mp .goods-option summary {font-size:16px}
-#content.mp .goods-option h3 {font-size:clamp(22px,3vw,37px);line-height:1.1;margin:.5em 0}
-#content.mp .goods-option h3 span {display:inline;color:inherit;font:inherit}
-#content.mp .goods-option p {margin:.25em 0}
-
-
 </style>
 </head>
 <body data-page="merch-plan">
@@ -306,265 +484,904 @@
 <button aria-expanded="false" aria-label="打开导航" class="menu-button" type="button">☰</button>
 <div class="breadcrumb">海外用户运营 / <strong id="breadcrumb-page">OEDRO 周边</strong></div>
 </header>
-<main class="main-content brand-plan mp" id="content">
-<article class="plan-document mp-doc">
-<header class="mp-head" id="oedro-brand-title">
+<main class="main-content brand-plan" id="content">
+  <article class="mk-doc">
+    <header class="mk-head" id="oedro-brand-title">
+      <h1>OEDRO 周边</h1>
+      <a class="mk-wordmark" href="assets/merch-collection/brand/wordmark.svg" download="OEDRO-wordmark.svg">下载 OEDRO 字标 (SVG)</a>
+    </header>
 
-<h1>OEDRO 周边</h1>
+    <div class="mk-bar" aria-label="实时预算与组套方案">
+      <div class="mk-bar-top">
+        <div class="mk-metrics">
+          <div class="mk-total-wrap">
+            <span class="mk-total-label">200 套全含</span>
+            <span class="mk-total" id="mk-total">$8,544</span>
+            <span class="mk-cap">/ $10,000</span>
+          </div>
+          <span class="mk-chip is-ok" id="mk-diff">余 $1,456</span>
+          <span class="mk-chip" id="mk-count">已选 7 / 10 品</span>
+          <span class="mk-chip" id="mk-weight">单包 3.51 lb</span>
+        </div>
+      </div>
+      <div class="mk-bar-controls">
+        <div class="mk-seg" role="group" aria-label="组套与打包方案">
+          <button type="button" class="mk-seg-btn is-active" id="copack-cn" aria-pressed="true">国内组套海运（+$1,050，省 $1,300）</button>
+          <button type="button" class="mk-seg-btn" id="copack-us" aria-pressed="false">美国 Copacker（+$2,350）</button>
+        </div>
+        <div class="mk-preset-group">
+          <button type="button" class="mk-btn is-active" id="preset-safe">稳压 $10k 组合</button>
+          <button type="button" class="mk-btn" id="preset-all">全选 10 品</button>
+          <button type="button" class="mk-btn mk-btn-copy" id="copy-list">复制当前选款清单</button>
+          <span class="mk-copy-msg" id="copy-msg" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
 
-<p><a href="assets/merch-collection/brand/wordmark.svg" download="OEDRO-wordmark.svg">下载 OEDRO 字标 <span lang="en">Wordmark · SVG</span></a></p>
-</header>
-<nav class="mp-toc" aria-label="目录 Contents"><details class="goods-directory"><summary>选择单品与排期 <span lang="en">Collection index</span></summary>
-<ol>
-<li><a href="#cup"><span class="mp-toc-zh">保温咖啡杯</span></a></li>
-<li><a href="#scent"><span class="mp-toc-zh">车载香片</span></a></li>
-<li><a href="#hat"><span class="mp-toc-zh">帽子</span></a></li>
-<li><a href="#tee"><span class="mp-toc-zh">T 恤</span></a></li>
-<li><a href="#hoodie"><span class="mp-toc-zh">连帽卫衣</span></a></li>
-<li><a href="#tote"><span class="mp-toc-zh">托特包</span></a></li>
-<li><a href="#decal"><span class="mp-toc-zh">挡风玻璃贴</span></a></li>
-<li><a href="#grip"><span class="mp-toc-zh">磁吸折叠手机支架</span></a></li>
-<li><a href="#card"><span class="mp-toc-zh">随礼卡</span></a></li>
-<li class="mp-toc-next"><a href="#schedule"><span class="mp-toc-zh">排期</span></a></li>
-</ol>
-</details></nav>
-<section id="cup" class="goods-section">
-<h2>保温咖啡杯</h2>
-<!-- goods:cup:start -->
-<details class="goods-placement"><summary>杯量与杯架尺寸 <span lang="en">Capacity &amp; cupholder fit</span></summary><p>美国咖啡店常见的小杯为 12 美制液量盎司，约 355 mL，落在 350–400 mL 的目标范围。再大一档的 16 盎司约 473 mL。</p><p>市售杯架配件注明的适配内径有 2.5–3.0、2.57–3.5 和 2.6–3.8 英寸。两款杯底直径 2.46 英寸（6.25 厘米），从底部向上 1.18 英寸（3 厘米）以内，最宽处不超过 2.48 英寸（6.30 厘米）。量车上杯架最窄处和深度，留意限位卡爪；较深的杯架还需核对杯身宽度和车主手册。车型适配以实样为准。</p><p><a href="https://www.starbucks.com/menu/product/480/hot">咖啡店杯量</a> · <a href="https://rammount.com/products/rap-299">RAM 杯架适配范围</a></p></details>
-<div class="goods-grid">
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/cup/coffee-then-crawl.webp"><img src="assets/merch-collection/cup/coffee-then-crawl.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Coffee Then Crawl · Travel mug"></a></figure></div><h3><span lang="en">Coffee Then Crawl</span></h3><p>墨绿 · Forest · 355–365 mL · Ø62.5 mm base · SUS304 vacuum / PP lid</p><p>42 × 48 mm · 1 色丝印 / screen print · OEDRO 20 mm laser etch</p></div>
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/cup/unleaded-for-me.webp"><img src="assets/merch-collection/cup/unleaded-for-me.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Unleaded For Me · Travel mug"></a></figure></div><h3><span lang="en">Unleaded For Me</span></h3><p>雾蓝 · Slate · 355–365 mL · Ø62.5 mm base · SUS304 vacuum / PP lid</p><p>40 × 53 mm · 露钢激光刻印 / laser etch · OEDRO 20 mm</p></div>
-</div>
-<!-- goods:cup:end -->
-</section>
-<section id="scent" class="goods-section">
-<h2>车载香片</h2>
-<!-- goods:scent:start -->
+    <div id="catalog-root">
+      <section id="cat-01" class="mk-cat" data-cat-section="cat-01">
+        <div class="mk-cat-head">
+          <h2><span class="mk-num">01</span> Cleanup 水洗炭灰帽</h2>
+          <div class="mk-cat-actions">
+            <span class="mk-price">¥11.5 / 件</span>
+            <button type="button" class="mk-inc is-on" data-action="toggle-include" data-cat="cat-01" aria-pressed="true">已纳入礼包</button>
+          </div>
+        </div>
+        <div class="mk-grid" data-lightbox-group>
+        <figure class="mk-card is-picked" data-opt="A">
+          <a class="mk-media" href="assets/merch-v2/01-cleanup-a.jpg">
+            <img src="assets/merch-v2/01-cleanup-a.jpg" width="1200" height="960" loading="lazy" decoding="async" alt="Cleanup 水洗炭灰帽 方案 A · 复古皮卡山峰绣"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 A · 复古皮卡山峰绣</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-01" data-opt="A" aria-pressed="true">已选此款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="B">
+          <a class="mk-media" href="assets/merch-v2/01-cleanup-b.jpg">
+            <img src="assets/merch-v2/01-cleanup-b.jpg" width="1200" height="960" loading="lazy" decoding="async" alt="Cleanup 水洗炭灰帽 方案 B · 双圆越野灯星芒绣"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 B · 双圆越野灯星芒绣</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-01" data-opt="B" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="C">
+          <a class="mk-media" href="assets/merch-v2/01-cleanup-c.jpg">
+            <img src="assets/merch-v2/01-cleanup-c.jpg" width="1200" height="960" loading="lazy" decoding="async" alt="Cleanup 水洗炭灰帽 方案 C · 露营尾门指南针圆徽"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 C · 露营尾门指南针圆徽</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-01" data-opt="C" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section id="cat-02" class="mk-cat is-excluded" data-cat-section="cat-02">
+        <div class="mk-cat-head">
+          <h2><span class="mk-num">02</span> Trucker 卡车帽</h2>
+          <div class="mk-cat-actions">
+            <span class="mk-price">¥16 / 件</span>
+            <button type="button" class="mk-inc" data-action="toggle-include" data-cat="cat-02" aria-pressed="false">未纳入礼包</button>
+          </div>
+        </div>
+        <div class="mk-grid" data-lightbox-group>
+        <figure class="mk-card" data-opt="A">
+          <a class="mk-media" href="assets/merch-v2/02-trucker-a.jpg">
+            <img src="assets/merch-v2/02-trucker-a.jpg" width="1200" height="960" loading="lazy" decoding="async" alt="Trucker 卡车帽 方案 A · 深炭灰浅灰网皮卡"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 A · 深炭灰浅灰网皮卡</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-02" data-opt="A" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="B">
+          <a class="mk-media" href="assets/merch-v2/02-trucker-b.jpg">
+            <img src="assets/merch-v2/02-trucker-b.jpg" width="1200" height="960" loading="lazy" decoding="async" alt="Trucker 卡车帽 方案 B · 藏蓝米白网公路夕阳"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 B · 藏蓝米白网公路夕阳</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-02" data-opt="B" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card is-picked" data-opt="C">
+          <a class="mk-media" href="assets/merch-v2/02-trucker-c.jpg">
+            <img src="assets/merch-v2/02-trucker-c.jpg" width="1200" height="960" loading="lazy" decoding="async" alt="Trucker 卡车帽 方案 C · 陶土暖沙等高线皮卡"/>
+            <span class="mk-badge mk-badge-pref">偏好</span>
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 C · 陶土暖沙等高线皮卡</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-02" data-opt="C" aria-pressed="true">已选此款</button>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section id="cat-03" class="mk-cat is-excluded" data-cat-section="cat-03">
+        <div class="mk-cat-head">
+          <h2><span class="mk-num">03</span> 100% 纯羊毛围巾</h2>
+          <div class="mk-cat-actions">
+            <span class="mk-price">¥38 / 件</span>
+            <button type="button" class="mk-inc" data-action="toggle-include" data-cat="cat-03" aria-pressed="false">未纳入礼包</button>
+          </div>
+        </div>
+        <div class="mk-grid" data-lightbox-group>
+        <figure class="mk-card is-picked" data-opt="A">
+          <a class="mk-media" href="assets/merch-v2/03-scarf-a.jpg">
+            <img src="assets/merch-v2/03-scarf-a.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="100% 纯羊毛围巾 方案 A · 大尺寸深咖镂空绣标"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 A · 大尺寸深咖镂空绣标</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-03" data-opt="A" aria-pressed="true">已选此款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="B">
+          <a class="mk-media" href="assets/merch-v2/03-scarf-b.jpg">
+            <img src="assets/merch-v2/03-scarf-b.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="100% 纯羊毛围巾 方案 B · 宽幅米棕棉织带标"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 B · 宽幅米棕棉织带标</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-03" data-opt="B" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="C">
+          <a class="mk-media" href="assets/merch-v2/03-scarf-c.jpg">
+            <img src="assets/merch-v2/03-scarf-c.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="100% 纯羊毛围巾 方案 C · 提花横纹一体大字标"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 C · 提花横纹一体大字标</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-03" data-opt="C" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section id="cat-04" class="mk-cat" data-cat-section="cat-04">
+        <div class="mk-cat-head">
+          <h2><span class="mk-num">04</span> 500ml 亚光黑保温杯</h2>
+          <div class="mk-cat-actions">
+            <span class="mk-price">¥18.5 / 件</span>
+            <button type="button" class="mk-inc is-on" data-action="toggle-include" data-cat="cat-04" aria-pressed="true">已纳入礼包</button>
+          </div>
+        </div>
+        <div class="mk-grid" data-lightbox-group>
+        <figure class="mk-card is-picked" data-opt="A">
+          <a class="mk-media" href="assets/merch-v2/04-tumbler-a.jpg">
+            <img src="assets/merch-v2/04-tumbler-a.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="500ml 亚光黑保温杯 方案 A · 激光露银等高线皮卡"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 A · 激光露银等高线皮卡</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-04" data-opt="A" aria-pressed="true">已选此款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="B">
+          <a class="mk-media" href="assets/merch-v2/04-tumbler-b.jpg">
+            <img src="assets/merch-v2/04-tumbler-b.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="500ml 亚光黑保温杯 方案 B · 白橘里程牌越野圆灯"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 B · 白橘里程牌越野圆灯</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-04" data-opt="B" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="C">
+          <a class="mk-media" href="assets/merch-v2/04-tumbler-c.jpg">
+            <img src="assets/merch-v2/04-tumbler-c.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="500ml 亚光黑保温杯 方案 C · 白线 4×4 露营图腾"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 C · 白线 4×4 露营图腾</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-04" data-opt="C" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section id="cat-05" class="mk-cat is-excluded" data-cat-section="cat-05">
+        <div class="mk-cat-head">
+          <h2><span class="mk-num">05</span> 中厚毛圈 Hoodie</h2>
+          <div class="mk-cat-actions">
+            <span class="mk-price">¥54 / 件</span>
+            <button type="button" class="mk-inc" data-action="toggle-include" data-cat="cat-05" aria-pressed="false">未纳入礼包</button>
+          </div>
+        </div>
+        <div class="mk-grid" data-lightbox-group>
+        <figure class="mk-card" data-opt="A">
+          <a class="mk-media" href="assets/merch-v2/05-hoodie-a.jpg">
+            <img src="assets/merch-v2/05-hoodie-a.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="中厚毛圈 Hoodie 方案 A · 水洗炭灰左胸小绣"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 A · 水洗炭灰左胸小绣</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-05" data-opt="A" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card is-picked is-starred" data-opt="B">
+          <a class="mk-media" href="assets/merch-v2/05-hoodie-b.jpg">
+            <img src="assets/merch-v2/05-hoodie-b.jpg" width="1200" height="960" loading="lazy" decoding="async" alt="中厚毛圈 Hoodie 方案 B · 燕麦灰星空皮卡露营"/>
+            <span class="mk-badge mk-badge-star">★ 已暂选</span>
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 B · 燕麦灰星空皮卡露营</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-05" data-opt="B" aria-pressed="true">已选此款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="C">
+          <a class="mk-media" href="assets/merch-v2/05-hoodie-c.jpg">
+            <img src="assets/merch-v2/05-hoodie-c.jpg" width="1200" height="960" loading="lazy" decoding="async" alt="中厚毛圈 Hoodie 方案 C · 苔藓军绿胎纹皮卡绣"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 C · 苔藓军绿胎纹皮卡绣</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-05" data-opt="C" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section id="cat-06" class="mk-cat" data-cat-section="cat-06">
+        <div class="mk-cat-head">
+          <h2><span class="mk-num">06</span> 230g 美式复古短袖</h2>
+          <div class="mk-cat-actions">
+            <span class="mk-price">¥25 / 件</span>
+            <button type="button" class="mk-inc is-on" data-action="toggle-include" data-cat="cat-06" aria-pressed="true">已纳入礼包</button>
+          </div>
+        </div>
+        <div class="mk-grid" data-lightbox-group>
+        <figure class="mk-card is-picked" data-opt="A">
+          <a class="mk-media" href="assets/merch-v2/06-tee-a.jpg">
+            <img src="assets/merch-v2/06-tee-a.jpg" width="1200" height="960" loading="lazy" decoding="async" alt="230g 美式复古短袖 方案 A · 黑色晚霞皮卡大背印"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 A · 黑色晚霞皮卡大背印</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-06" data-opt="A" aria-pressed="true">已选此款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="B">
+          <a class="mk-media" href="assets/merch-v2/06-tee-b.jpg">
+            <img src="assets/merch-v2/06-tee-b.jpg" width="1200" height="960" loading="lazy" decoding="async" alt="230g 美式复古短袖 方案 B · 深炭灰工程蓝图白印"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 B · 深炭灰工程蓝图白印</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-06" data-opt="B" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="C">
+          <a class="mk-media" href="assets/merch-v2/06-tee-c.jpg">
+            <img src="assets/merch-v2/06-tee-c.jpg" width="1200" height="960" loading="lazy" decoding="async" alt="230g 美式复古短袖 方案 C · 浅麻灰复古车库徽章"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 C · 浅麻灰复古车库徽章</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-06" data-opt="C" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section id="cat-07" class="mk-cat" data-cat-section="cat-07">
+        <div class="mk-cat-head">
+          <h2><span class="mk-num">07</span> 40×80 加厚麂皮擦车毛巾</h2>
+          <div class="mk-cat-actions">
+            <span class="mk-price">¥8 / 件</span>
+            <button type="button" class="mk-inc is-on" data-action="toggle-include" data-cat="cat-07" aria-pressed="true">已纳入礼包</button>
+          </div>
+        </div>
+        <div class="mk-grid mk-grid-2" data-lightbox-group>
+        <figure class="mk-card is-picked" data-opt="A">
+          <a class="mk-media" href="assets/merch-v2/07-towel-a.jpg">
+            <img src="assets/merch-v2/07-towel-a.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="40×80 加厚麂皮擦车毛巾 方案 A · 深炭灰陶土橘包边"/>
+            <span class="mk-badge mk-badge-pref">偏好</span>
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 A · 深炭灰陶土橘包边</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-07" data-opt="A" aria-pressed="true">已选此款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="B">
+          <a class="mk-media" href="assets/merch-v2/07-towel-b.jpg">
+            <img src="assets/merch-v2/07-towel-b.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="40×80 加厚麂皮擦车毛巾 方案 B · 暖沙燕麦同色热压印"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 B · 暖沙燕麦同色热压印</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-07" data-opt="B" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section id="cat-08" class="mk-cat" data-cat-section="cat-08">
+        <div class="mk-cat-head">
+          <h2><span class="mk-num">08</span> MagSafe 磁吸 PopSocket</h2>
+          <div class="mk-cat-actions">
+            <span class="mk-price">¥5.5 / 件</span>
+            <button type="button" class="mk-inc is-on" data-action="toggle-include" data-cat="cat-08" aria-pressed="true">已纳入礼包</button>
+          </div>
+        </div>
+        <div class="mk-grid" data-lightbox-group>
+        <figure class="mk-card is-picked" data-opt="A">
+          <a class="mk-media" href="assets/merch-v2/08-popsocket-a.jpg">
+            <img src="assets/merch-v2/08-popsocket-a.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="MagSafe 磁吸 PopSocket 方案 A · 黑底座奶油复古皮卡"/>
+            <span class="mk-badge mk-badge-pref">偏好</span>
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 A · 黑底座奶油复古皮卡</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-08" data-opt="A" aria-pressed="true">已选此款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="B">
+          <a class="mk-media" href="assets/merch-v2/08-popsocket-b.jpg">
+            <img src="assets/merch-v2/08-popsocket-b.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="MagSafe 磁吸 PopSocket 方案 B · 磨砂白森林绿指南针"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 B · 磨砂白森林绿指南针</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-08" data-opt="B" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="C">
+          <a class="mk-media" href="assets/merch-v2/08-popsocket-c.jpg">
+            <img src="assets/merch-v2/08-popsocket-c.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="MagSafe 磁吸 PopSocket 方案 C · 黑底座亮橘胎纹等高线"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 C · 黑底座亮橘胎纹等高线</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-08" data-opt="C" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section id="cat-09" class="mk-cat" data-cat-section="cat-09">
+        <div class="mk-cat-head">
+          <h2><span class="mk-num">09</span> 中等尺寸户外车贴（2 张）</h2>
+          <div class="mk-cat-actions">
+            <span class="mk-price">¥2.5 / 套</span>
+            <button type="button" class="mk-inc is-on" data-action="toggle-include" data-cat="cat-09" aria-pressed="true">已纳入礼包</button>
+          </div>
+        </div>
+        <div class="mk-grid" data-lightbox-group>
+        <figure class="mk-card is-picked" data-opt="A">
+          <a class="mk-media" href="assets/merch-v2/09-sticker-a.jpg">
+            <img src="assets/merch-v2/09-sticker-a.jpg" width="1024" height="1024" loading="lazy" decoding="async" alt="中等尺寸户外车贴（2 张） 方案 A · 辛辣车主短梗文案组 A"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 A · 辛辣车主短梗文案组 A</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-09" data-opt="A" aria-pressed="true">已选此款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="B">
+          <a class="mk-media" href="assets/merch-v2/09-sticker-b.jpg">
+            <img src="assets/merch-v2/09-sticker-b.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="中等尺寸户外车贴（2 张） 方案 B · 复古邮票皮卡露营徽"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 B · 复古邮票皮卡露营徽</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-09" data-opt="B" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="C">
+          <a class="mk-media" href="assets/merch-v2/09-sticker-c.jpg">
+            <img src="assets/merch-v2/09-sticker-c.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="中等尺寸户外车贴（2 张） 方案 C · 美式幽默短梗文案组 B"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 C · 美式幽默短梗文案组 B</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-09" data-opt="C" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section id="cat-10" class="mk-cat" data-cat-section="cat-10">
+        <div class="mk-cat-head">
+          <h2><span class="mk-num">10</span> 白茶车载香薰片</h2>
+          <div class="mk-cat-actions">
+            <span class="mk-price">¥1.8 / 件</span>
+            <button type="button" class="mk-inc is-on" data-action="toggle-include" data-cat="cat-10" aria-pressed="true">已纳入礼包</button>
+          </div>
+        </div>
+        <div class="mk-grid" data-lightbox-group>
+        <figure class="mk-card is-picked" data-opt="A">
+          <a class="mk-media" href="assets/merch-v2/10-freshener-a.jpg">
+            <img src="assets/merch-v2/10-freshener-a.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="白茶车载香薰片 方案 A · 椭圆公模森林公路皮卡"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 A · 椭圆公模森林公路皮卡</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-10" data-opt="A" aria-pressed="true">已选此款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="B">
+          <a class="mk-media" href="assets/merch-v2/10-freshener-b.jpg">
+            <img src="assets/merch-v2/10-freshener-b.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="白茶车载香薰片 方案 B · 车尾门夕阳明信片造型"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 B · 车尾门夕阳明信片造型</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-10" data-opt="B" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        <figure class="mk-card" data-opt="C">
+          <a class="mk-media" href="assets/merch-v2/10-freshener-c.jpg">
+            <img src="assets/merch-v2/10-freshener-c.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt="白茶车载香薰片 方案 C · 拱门山野公路极简风"/>
+            
+          </a>
+          <figcaption class="mk-cap">
+            <span class="mk-label">方案 C · 拱门山野公路极简风</span>
+            <button type="button" class="mk-pick" data-action="pick" data-cat="cat-10" data-opt="C" aria-pressed="false">选这款</button>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+    </div>
 
-<div class="goods-grid">
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/scent/cedar-in-the-cab.webp"><img src="assets/merch-collection/scent/cedar-in-the-cab.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Cedar In The Cab · Air freshener"></a></figure></div><h3><span lang="en">Cedar In The Cab</span></h3><p>燕麦、墨绿、雾蓝 · Oat / pine / slate · 60 × 80 × 2 mm · cellulose fragrance board · cedar</p><p>46 × 48 mm · 双面 CMYK / two-sided print · OEDRO 16 mm</p></div>
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/scent/clear-the-cab.webp"><img src="assets/merch-collection/scent/clear-the-cab.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Clear The Cab · Air freshener"></a></figure></div><h3><span lang="en">Clear The Cab</span></h3><p>雾蓝 · Slate · 65 × 20 × 14 mm · 6063 aluminium / steel vent clip · EVA refill</p><p>29 × 11 mm · 露铝激光刻印 / laser etch · OEDRO 13 mm</p></div>
-</div>
-<!-- goods:scent:end -->
-</section>
-<section id="hat" class="goods-section">
-<h2>帽子</h2>
-<!-- goods:hat:start -->
-
-<div class="goods-grid">
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/hat/lunch-break-forever.webp"><img src="assets/merch-collection/hat/lunch-break-forever.webp" width="887" height="887" loading="lazy" decoding="async" alt="Lunch Break Forever · Cap"></a></figure></div><h3><span lang="en">Lunch Break Forever</span></h3><p>深橄榄 · Dark olive · 55–61 cm · 280 g/m² cotton front / 160 g/m² mesh</p><p>86 × 54 mm · 5 色织章 / woven patch · 周边绣线 800–1,200 针 / border stitches</p></div>
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/hat/gravel-shift.webp"><img src="assets/merch-collection/hat/gravel-shift.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="Gravel Shift · Cap"></a></figure></div><h3><span lang="en">Gravel Shift</span></h3><p>水洗橄榄灰 · Washed olive grey · 54–61 cm · 250 g/m² cotton twill</p><p>82 × 38 mm · 2 色平绣 / flat embroidery · 4,500–6,000 针 / stitches</p></div>
-</div>
-<!-- goods:hat:end -->
-</section>
-<section id="tee" class="goods-section">
-<h2>T 恤</h2>
-<!-- goods:tee:start -->
-
-<div class="goods-grid">
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/tee/wash-it-monday.webp"><img src="assets/merch-collection/tee/wash-it-monday.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Wash It Monday · T-shirt"></a></figure><figure><a href="assets/merch-on-body/wash-it-monday.webp"><img src="assets/merch-on-body/wash-it-monday.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Wash It Monday · On body"></a><figcaption>上身 · On body</figcaption></figure></div><h3><span lang="en">Wash It Monday</span></h3><p>墨绿 · Ink forest · 235 g/m² · 100% cotton · S–3XL</p><p>32 × 31 cm · 3 色水浆丝印 / water-based screen print</p></div>
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/tee/the-bed-is-booked.webp"><img src="assets/merch-collection/tee/the-bed-is-booked.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="The Bed Is Booked · T-shirt"></a></figure><figure><a href="assets/merch-on-body/the-bed-is-booked.webp"><img src="assets/merch-on-body/the-bed-is-booked.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="The Bed Is Booked · On body"></a><figcaption>上身 · On body</figcaption></figure></div><h3><span lang="en">The Bed Is Booked</span></h3><p>浅灰 · Light ash · 250 g/m² · 100% cotton · S–3XL</p><p>32 × 23 cm · 2 色水浆丝印 / water-based screen print</p></div>
-</div>
-<!-- goods:tee:end -->
-</section>
-<section id="hoodie" class="goods-section">
-<h2>连帽卫衣</h2>
-<!-- goods:hoodie:start -->
-
-<div class="goods-grid">
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/hoodie/one-more-log.webp"><img src="assets/merch-collection/hoodie/one-more-log.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="One More Log · Hoodie"></a></figure><figure><a href="assets/merch-on-body/one-more-log.webp"><img src="assets/merch-on-body/one-more-log.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="One More Log · On body"></a><figcaption>上身 · On body</figcaption></figure></div><h3><span lang="en">One More Log</span></h3><p>石墨灰 · Graphite · 360 g/m² · 70% cotton / 30% polyester · S–3XL</p><p>30 × 28 cm · 3 色水浆丝印 / water-based screen print</p></div>
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/hoodie/smells-like-my-weekend.webp"><img src="assets/merch-collection/hoodie/smells-like-my-weekend.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Smells Like My Weekend · Hoodie"></a></figure><figure><a href="assets/merch-on-body/smells-like-my-weekend.webp"><img src="assets/merch-on-body/smells-like-my-weekend.webp" width="1086" height="1448" loading="lazy" decoding="async" alt="Smells Like My Weekend · On body"></a><figcaption>上身 · On body</figcaption></figure><figure><a href="assets/merch-on-body/smells-like-my-weekend-back.webp"><img src="assets/merch-on-body/smells-like-my-weekend-back.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Smells Like My Weekend · Back"></a><figcaption>后背 · Back</figcaption></figure></div><h3><span lang="en">Smells Like My Weekend</span></h3><p>燕麦 · Oat · 410 g/m² · cotton French terry · S–3XL</p><p>前 32 × 29 cm / 后 32 × 48 cm · 2 色水浆丝印 / water-based screen print</p></div>
-</div>
-<!-- goods:hoodie:end -->
-</section>
-<section id="tote" class="goods-section">
-<h2>托特包</h2>
-<!-- goods:tote:start -->
-
-<div class="goods-grid">
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/tote/one-trip-more-chips.webp"><img src="assets/merch-collection/tote/one-trip-more-chips.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="One Trip More Chips · Canvas tote"></a></figure></div><h3><span lang="en">One Trip More Chips</span></h3><p>燕麦、雾蓝 · Oat / slate · 38 × 34 × 12 cm · 405 g/m² cotton canvas · open top</p><p>175 × 100 mm · 1 色丝印 / screen print · OEDRO 42 mm</p></div>
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/tote/dirt-road-groceries.webp"><img src="assets/merch-collection/tote/dirt-road-groceries.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Dirt Road Groceries · Canvas tote"></a></figure></div><h3><span lang="en">Dirt Road Groceries</span></h3><p>深橄榄 · Dark olive · 42 × 32 × 15 cm · 545 g/m² cotton canvas · zip top</p><p>110 × 40 mm · 2 色织章 / woven patch · OEDRO 48 × 13 mm</p></div>
-</div>
-<!-- goods:tote:end -->
-</section>
-<section id="decal" class="goods-section">
-<h2>挡风玻璃贴</h2>
-<!-- goods:decal:start -->
-<details class="goods-placement"><summary>车窗贴位置 <span lang="en">Placement by state</span></summary><p>加州和亚利桑那州前挡远离驾驶员的下角有 7 × 7 英寸（17.78 × 17.78 厘米）的贴纸区域，近侧只有 5 × 5 英寸（12.7 × 12.7 厘米），三款都超过近侧宽度。俄亥俄州允许前挡下角 6 英寸宽、4 英寸高，须避开车辆识别码。</p><p>佛州前挡只允许特定用途，纽约州前挡与后窗的贴纸须获授权。前挡或后窗受限时也要核对侧窗规定，特拉华州和内布拉斯加州对侧窗不透明标识另有限制。跨州使用可把两款背胶贴改贴在平滑工具箱上，静电款适合光滑玻璃。</p><p class="goods-laws"><a href="https://www.coalinga.com/DocumentCenter/View/2470/Window-Tint-Info">加州车辆法 §26708</a> · <a href="https://www.azleg.gov/ars/28/00959-01.htm">亚利桑那州法规 §28‑959.01</a> · <a href="https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0316/Sections/0316.2952.html">佛州法规 §316.2952</a> · <a href="https://www.nysenate.gov/legislation/laws/VAT/375">纽约州车辆及交通法 §375</a> · <a href="https://codes.ohio.gov/ohio-revised-code/section-4513.24">俄亥俄州规定</a> · <a href="https://delcode.delaware.gov/title21/c043/sc01/index.html#4309">特拉华州规定</a> · <a href="https://nebraskalegislature.gov/laws/statutes.php?statute=60-6,255">内布拉斯加州规定</a></p></details>
-<div class="goods-grid">
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/decal/the-cooler-rides-shotgun.webp"><img src="assets/merch-collection/decal/the-cooler-rides-shotgun.webp" width="1500" height="500" loading="lazy" decoding="async" alt="The Cooler Rides Shotgun · Window decal"></a></figure></div><h3><span lang="en">The Cooler Rides Shotgun</span></h3><p>象牙、砖红、橄榄 · Ivory / brick / olive · 145 × 43 mm · 76 μm white PVC · matte laminate</p><p>3 色印刷 / three-color print · 车外 / outside glass</p></div>
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/decal/trailhead-tax.webp"><img src="assets/merch-collection/decal/trailhead-tax.webp" width="1500" height="500" loading="lazy" decoding="async" alt="Trailhead Tax · Window decal"></a></figure></div><h3><span lang="en">Trailhead Tax</span></h3><p>米白、靛蓝 · Oat / indigo · 132 × 39 mm · 76 μm clear PVC · UV laminate</p><p>2 色印刷 / two-color print · 车外 / outside glass</p></div>
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/decal/dust-comes-standard.webp"><img src="assets/merch-collection/decal/dust-comes-standard.webp" width="1500" height="555" loading="lazy" decoding="async" alt="Dust Comes Standard · Window decal"></a></figure></div><h3><span lang="en">Dust Comes Standard</span></h3><p>麦黄、赭石 · Wheat / ochre · 130 × 48 mm · 175–190 μm static-cling PVC</p><p>2 色加白墨 / two colors + white · 车内反印 / inside glass</p></div>
-</div>
-<!-- goods:decal:end -->
-</section>
-<section id="grip" class="goods-section">
-<h2>磁吸折叠手机支架</h2>
-<!-- goods:grip:start -->
-
-<div class="goods-grid">
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/grip/gravel-dial.webp"><img src="assets/merch-collection/grip/gravel-dial.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Gravel Dial · Phone grip"></a></figure></div><h3><span lang="en">Gravel Dial</span></h3><p>墨绿 · Forest · Ø42 mm · 6063 aluminium / TPU · Ø56 mm magnetic base</p><p>27 × 24 mm · 露铝激光刻印 / laser etch · OEDRO 13.5 mm</p></div>
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/grip/hold-my-route.webp"><img src="assets/merch-collection/grip/hold-my-route.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Hold My Route · Phone grip"></a></figure></div><h3><span lang="en">Hold My Route</span></h3><p>燕麦 · Oat · 44 × 36 mm · ABS / TPU · Ø56 mm magnetic base</p><p>28 × 21 mm · 2 色移印 / pad print · OEDRO 13 mm</p></div>
-</div>
-<!-- goods:grip:end -->
-</section>
-<section id="card" class="goods-section">
-<h2>随礼卡</h2>
-<!-- goods:card:start -->
-
-<div class="goods-grid">
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/card/saved-you-a-camp-chair.webp"><img src="assets/merch-collection/card/saved-you-a-camp-chair.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Saved You A Camp Chair · Gift card"></a></figure></div><h3><span lang="en">Saved You A Camp Chair</span></h3><p>暖白、松绿 · Warm ivory / pine · 152.4 × 101.6 mm · 350 g/m² uncoated stock</p><p>125 × 59 mm · CMYK 正面 / digital front · OEDRO 19 mm</p></div>
-<div class="goods-option"><div class="product-views" data-image-group><figure><a href="assets/merch-collection/card/thanks-for-the-tow.webp"><img src="assets/merch-collection/card/thanks-for-the-tow.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Thanks For The Tow · Gift card"></a></figure></div><h3><span lang="en">Thanks For The Tow</span></h3><p>雾蓝、哑银 · Slate / matte silver · 88.9 × 50.8 mm · 440 g/m² duplex stock · R3 mm</p><p>65 × 23 mm · 1 色印刷加哑银箔 / one ink + foil · OEDRO 17 mm</p></div>
-</div>
-<!-- goods:card:end -->
-</section>
-<!-- packaging:start -->
-<style>
-#content .kit-section{scroll-margin-top:5rem}
-#content .kit-section h3{margin:2.3rem 0 .7rem;font-size:clamp(21px,2vw,29px);line-height:1.3}
-#content .kit-section p,#content .kit-section li{max-width:64em;font-size:16px;line-height:1.72}
-#content .kit-section .mp-intro{font-size:clamp(18px,1.7vw,22px);max-width:48em}
-#content .kit-section h2 .kit-en,#content .kit-section h3 .kit-en{display:block;font-weight:500;font-size:.67em;letter-spacing:.02em;color:var(--text-secondary);margin-top:.22em}
-#content .kit-views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,22px);margin:1rem 0 1.25rem}
-#content .kit-views img{border-radius:5px;background:var(--surface);width:100%;height:auto;object-fit:contain}
-#content .kit-views figcaption{font-size:16px;line-height:1.5;padding-top:6px}
-#content .kit-views figcaption strong{display:block;color:var(--text)}
-#content .kit-section .mp-spec a{white-space:normal}
-#content .kit-section a{overflow-wrap:anywhere}
-#content .kit-section table{display:table;width:100%;max-width:100%;margin:1.1rem 0 1.6rem;border-collapse:collapse;table-layout:fixed;color:var(--text);font-size:16px;font-variant-numeric:tabular-nums}
-#content .kit-section caption{text-align:left;font-size:17px;font-weight:650;padding:0 0 .6rem}
-#content .kit-section table :is(th,td){padding:9px 8px;border-bottom:1px solid var(--border);text-align:right;white-space:normal;line-height:1.48;vertical-align:top;font-size:inherit;overflow-wrap:anywhere}
-#content .kit-section table :is(th,td):first-child{width:40%;text-align:left;font-weight:500}
-#content .kit-section thead th,#content .kit-total tr:last-child{background:var(--surface-alt,var(--surface));font-weight:700}
-#content .kit-section .kit-fit table :is(th,td):first-child{width:32%}
-#content .kit-section .kit-fit table :is(th,td):nth-child(2){width:42%;text-align:left}
-#content .kit-section .kit-nav{display:flex;flex-wrap:wrap;gap:0 1.2rem;margin:1.3rem 0}
-#content .kit-section .kit-nav a{padding:.5rem 0;min-height:44px}
-@media(max-width:760px){#content .kit-views{grid-template-columns:minmax(0,1fr);gap:16px}#content .kit-section table :is(th,td){padding:8px 3px}#content .kit-section table :is(th,td):first-child{width:37%}}
-</style>
-<section id="packaging" class="mp-section kit-section">
-<h2>九件礼包的三种装法</h2>
-<nav aria-label="礼包方案" class="kit-nav"><a href="#kit-mailer">飞机盒</a><a href="#kit-rigid">磁吸盒</a><a href="#kit-tote">帆布袋</a><a href="#kit-fit">装箱尺寸</a><a href="#shipping">组装与运费</a><a href="#kit-budget">200 份总账</a></nav>
-<article id="kit-mailer"><h3>瓦楞邮寄盒</h3><div class="pack-sequence" data-image-group><figure><a href="assets/merch-pack/third/mailer/closed.webp"><img src="assets/merch-pack/third/mailer/closed.webp" width="1536" height="1024" loading="lazy" alt="瓦楞邮寄盒 · 礼盒闭合外观 · Exterior"></a><figcaption>礼盒闭合外观 · Exterior</figcaption></figure><figure><a href="assets/merch-pack/third/mailer/open.webp"><img src="assets/merch-pack/third/mailer/open.webp" width="1536" height="1024" loading="lazy" alt="瓦楞邮寄盒 · 开盖后第一层 · First look"></a><figcaption>开盖后第一层 · First look</figcaption></figure><figure><a href="assets/merch-pack/third/mailer/second.webp"><img src="assets/merch-pack/third/mailer/second.webp" width="1536" height="1024" loading="lazy" alt="瓦楞邮寄盒 · 取下第一层后的下层 · Second layer"></a><figcaption>取下第一层后的下层 · Second layer</figcaption></figure></div><div class="pack-exploded" data-image-group><figure><a href="assets/merch-pack/third/mailer/exploded.webp"><img src="assets/merch-pack/third/mailer/exploded.webp" width="1024" height="1536" loading="lazy" alt="瓦楞邮寄盒 · 九件物品与内衬装配关系 · Exploded assembly"></a><figcaption>九件物品与内衬装配关系 · Exploded assembly</figcaption></figure></div><div class="pack-details" data-image-group><figure><a href="assets/merch-pack/third/mailer/detail.webp"><img src="assets/merch-pack/third/mailer/detail.webp" width="1536" height="1024" loading="lazy" alt="瓦楞邮寄盒 · 帽冠支撑及杯身固定特写 · Retention details"></a><figcaption>帽冠支撑及杯身固定特写 · Retention details</figcaption></figure><figure><a href="assets/merch-pack/third/mailer/all.webp"><img src="assets/merch-pack/third/mailer/all.webp" width="1536" height="1024" loading="lazy" alt="瓦楞邮寄盒 · 九件物品与空盒内托合照 · All nine pieces"></a><figcaption>九件物品与空盒内托合照 · All nine pieces</figcaption></figure></div><p>帽冠有纸撑，杯身横卧在两道瓦楞导轨之间，杯前留出小件袋。</p><dl class="pack-specs"><dt>外尺寸 · Exterior</dt><dd>38 × 29 × 21 cm / 14.96 × 11.42 × 8.27 in</dd><dt>内尺寸 · Interior</dt><dd>36 × 27 × 19.5 cm / 14.17 × 10.63 × 7.68 in</dd><dt>材质与工艺 · Construction</dt><dd>B-flute kraft · 175/125/175 g/m² · 1-color flexo</dd><dt>内衬 · Insert</dt><dd>E-flute die-cut end stops · 350 g/m² crown support · 7 mm BC-flute bridge</dd><dt>装箱顺序 · Pack order</dt><dd>Flat tote → banded hoodie and tee → supported bridge → left cap and right horizontal mug → sealed scent and grip in pockets → postcard and decal in flat sleeve.</dd><dt>估计毛重 · Gross estimate</dt><dd>2.31 kg / 5.09 lb</dd><dt>200 套 · Estimated unit cost</dt><dd>¥16–34 · 含内衬和组装 / insert and assembly</dd><dt>起订量 · MOQ basis</dt><dd>100 stock mailers / 200 printed sleeves</dd><dt>运输 · Shipping</dt><dd>直接邮寄 / tape front tongue and both locking ears. Optional presentation overbox 41 × 32 × 24 cm; extra carton excluded.</dd></dl></article>
-<article id="kit-rigid"><h3>磁吸翻盖盒</h3><div class="pack-sequence" data-image-group><figure><a href="assets/merch-pack/third/rigid/closed.webp"><img src="assets/merch-pack/third/rigid/closed.webp" width="1536" height="1024" loading="lazy" alt="磁吸翻盖盒 · 礼盒闭合外观 · Exterior"></a><figcaption>礼盒闭合外观 · Exterior</figcaption></figure><figure><a href="assets/merch-pack/third/rigid/open.webp"><img src="assets/merch-pack/third/rigid/open.webp" width="1536" height="1024" loading="lazy" alt="磁吸翻盖盒 · 开盖后第一层 · First look"></a><figcaption>开盖后第一层 · First look</figcaption></figure><figure><a href="assets/merch-pack/third/rigid/second.webp"><img src="assets/merch-pack/third/rigid/second.webp" width="1536" height="1024" loading="lazy" alt="磁吸翻盖盒 · 取下第一层后的下层 · Second layer"></a><figcaption>取下第一层后的下层 · Second layer</figcaption></figure></div><div class="pack-exploded" data-image-group><figure><a href="assets/merch-pack/third/rigid/exploded.webp"><img src="assets/merch-pack/third/rigid/exploded.webp" width="1024" height="1536" loading="lazy" alt="磁吸翻盖盒 · 九件物品与内衬装配关系 · Exploded assembly"></a><figcaption>九件物品与内衬装配关系 · Exploded assembly</figcaption></figure></div><div class="pack-details" data-image-group><figure><a href="assets/merch-pack/third/rigid/detail.webp"><img src="assets/merch-pack/third/rigid/detail.webp" width="1536" height="1024" loading="lazy" alt="磁吸翻盖盒 · 帽冠支撑及杯身固定特写 · Retention details"></a><figcaption>帽冠支撑及杯身固定特写 · Retention details</figcaption></figure><figure><a href="assets/merch-pack/third/rigid/all.webp"><img src="assets/merch-pack/third/rigid/all.webp" width="1536" height="1024" loading="lazy" alt="磁吸翻盖盒 · 九件物品与空盒内托合照 · All nine pieces"></a><figcaption>九件物品与空盒内托合照 · All nine pieces</figcaption></figure></div><p>翻盖立起，帽冠和杯身同时入镜。</p><dl class="pack-specs"><dt>外尺寸 · Exterior</dt><dd>37 × 28 × 23 cm / 14.57 × 11.02 × 9.06 in</dd><dt>内尺寸 · Interior</dt><dd>36 × 27 × 22 cm / 14.17 × 10.63 × 8.66 in</dd><dt>材质与工艺 · Construction</dt><dd>2 mm greyboard · 1,200 g/m² target · 157 g/m² wrapped paper · blind or single foil stamp</dd><dt>内衬 · Insert</dt><dd>Removable paperboard tray · crown cradle · cup base socket and shoulder collar</dd><dt>装箱顺序 · Pack order</dt><dd>Folded tote → banded hoodie and tee in left bay → lift tray → supported cap above clothing → upright mug in right well → sealed scent and grip → flat card and decal.</dd><dt>估计毛重 · Gross estimate</dt><dd>3.03 kg / 6.68 lb</dd><dt>200 套 · Estimated unit cost</dt><dd>¥60–140 · 含内衬和组装 / insert and assembly</dd><dt>起订量 · MOQ basis</dt><dd>50 stock rigid boxes / fully custom run subject to quotation</dd><dt>运输 · Shipping</dt><dd>41 × 32 × 26.5 cm corrugated shipper; four corner guards and lid restraint.</dd></dl></article>
-<article id="kit-tote"><h3>拉链帆布袋</h3><div class="pack-sequence" data-image-group><figure><a href="assets/merch-pack/third/bag/closed.webp"><img src="assets/merch-pack/third/bag/closed.webp" width="1536" height="1024" loading="lazy" alt="拉链帆布袋 · 礼盒闭合外观 · Exterior"></a><figcaption>礼盒闭合外观 · Exterior</figcaption></figure><figure><a href="assets/merch-pack/third/bag/open.webp"><img src="assets/merch-pack/third/bag/open.webp" width="1536" height="1024" loading="lazy" alt="拉链帆布袋 · 开盖后第一层 · First look"></a><figcaption>开盖后第一层 · First look</figcaption></figure><figure><a href="assets/merch-pack/third/bag/second.webp"><img src="assets/merch-pack/third/bag/second.webp" width="1536" height="1024" loading="lazy" alt="拉链帆布袋 · 取下第一层后的下层 · Second layer"></a><figcaption>取下第一层后的下层 · Second layer</figcaption></figure></div><div class="pack-exploded" data-image-group><figure><a href="assets/merch-pack/third/bag/exploded.webp"><img src="assets/merch-pack/third/bag/exploded.webp" width="1024" height="1536" loading="lazy" alt="拉链帆布袋 · 九件物品与内衬装配关系 · Exploded assembly"></a><figcaption>九件物品与内衬装配关系 · Exploded assembly</figcaption></figure></div><div class="pack-details" data-image-group><figure><a href="assets/merch-pack/third/bag/detail.webp"><img src="assets/merch-pack/third/bag/detail.webp" width="1536" height="1024" loading="lazy" alt="拉链帆布袋 · 帽冠支撑及杯身固定特写 · Retention details"></a><figcaption>帽冠支撑及杯身固定特写 · Retention details</figcaption></figure><figure><a href="assets/merch-pack/third/bag/all.webp"><img src="assets/merch-pack/third/bag/all.webp" width="1536" height="1024" loading="lazy" alt="拉链帆布袋 · 九件物品与空盒内托合照 · All nine pieces"></a><figcaption>九件物品与空盒内托合照 · All nine pieces</figcaption></figure></div><p>先撑袋底、固定杯子，插入横梁，再在袋内转正帽子并装限位件，最后放窄折衣物。</p><dl class="pack-specs"><dt>外尺寸 · Exterior</dt><dd>42 × 32 × 15 cm / 16.54 × 12.60 × 5.91 in</dd><dt>内框净尺寸 · Insert</dt><dd>40.5 × 30.5 × 13.5 cm / 15.94 × 12.01 × 5.31 in</dd><dt>材质与工艺 · Construction</dt><dd>545 g/m² cotton canvas · zipper · two-color woven patch</dd><dt>内衬 · Insert</dt><dd>Removable split E-flute frame · 350 g/m² crown former · two mug end stops</dd><dt>装箱顺序 · Pack order</dt><dd>Open tote → insert frame → secure horizontal mug at lower left → fit crossbeam → set supported cap above mug → file narrow-folded clothes at right → insert postcard, decal, grip and sealed scent separately. The tote is item nine.</dd><dt>估计毛重 · Gross estimate</dt><dd>2.45 kg / 5.40 lb</dd><dt>200 套 · Estimated unit cost</dt><dd>¥18–36 + 帆布袋 / tote · 含内衬和组装 / insert and assembly</dd><dt>起订量 · MOQ basis</dt><dd>200 printed totes, mixed samples priced separately</dd><dt>运输 · Shipping</dt><dd>44.5 × 34 × 17.5 cm corrugated shipper; lift by the frame when placing the bag in the carton.</dd><dt>拉链净口 · Zip opening</dt><dd>36 cm opening / 14.17 in; 30 cm maximum flat insert length. Assemble split frame inside bag.</dd></dl></article>
-<h3 id="kit-fit">帽冠定净高，帽檐和杯托定底面</h3>
-<p>帽子向后收拢网片，保留挺括前片和弯帽檐；横放杯子后，纸托两端挡住杯底与杯盖。左仓留宽约 22 cm、进深 25 cm，右仓留宽约 11 cm，另留隔板、折边和手指取物的位置。按这套摆法，首样净内尺寸取 <strong>36 × 27 × 19.5 cm（14.2 × 10.6 × 7.7 in）</strong>。</p>
-<div class="kit-fit">
-<table><caption>九件试装包络 · 单位为厘米和升</caption><thead>
-<tr><th scope="col">物品</th><th scope="col">占位长 × 宽 × 高</th><th scope="col">包络体积（L）</th></tr></thead><tbody>
-<tr><th scope="row">卡车帽<br>Trucker cap</th><td>24 × 20 × 11.3</td><td>5.42</td></tr>
-<tr><th scope="row">12 oz 咖啡杯<br>Travel mug</th><td>17 × 9 × 9</td><td>1.38</td></tr>
-<tr><th scope="row">卫衣<br>Hoodie</th><td>34 × 25 × 3.5</td><td>2.98</td></tr>
-<tr><th scope="row">T 恤<br>T-shirt</th><td>27 × 21 × 2</td><td>1.13</td></tr>
-<tr><th scope="row">托特包<br>Canvas tote</th><td>24 × 18 × 1</td><td>0.43</td></tr>
-<tr><th scope="row">挡风玻璃贴<br>Windshield decal</th><td>15 × 5 × 0.2（护卡）</td><td>0.015</td></tr>
-<tr><th scope="row">香片<br>Air freshener</th><td>13.5 × 9.5 × 0.5</td><td>0.064</td></tr>
-<tr><th scope="row">气囊支架<br>Phone grip</th><td>8 × 8 × 1.5</td><td>0.096</td></tr>
-<tr><th scope="row">卡片<br>Insert card</th><td>15.24 × 10.16 × 0.1</td><td>0.015</td></tr></tbody>
-</table></div>
-<p>九件包络体积合计约 11.53 L，纸箱净空约 19.0 L。衣物和折袋平叠约 6.5 cm，承重纸桥约 0.7 cm，帽冠约 11.3 cm，顶部再留约 1 cm。纸桥的折脚直达箱底，支在衣物两侧；帽顶上方的压力经箱壁和侧边支撑传到底部。车贴护卡错开衣物最厚处，优先插入侧壁平袋。拉链袋试装目标为约 40.5 × 30.5 × 13.5 cm 的分体架。左仓净宽至少 24.4 cm，上段留 20.4 cm 给侧立帽子，下段留 8.8 cm 给带套横卧的杯子，纸梁与上下折边另占约 1 cm。右侧约 15 cm 宽放窄折衣物。瓦楞板分片折入，单片长边控制在 30 cm 内；先撑袋底、固定杯子，插入横梁，再在袋内转正帽子并装限位件，最后放窄折衣物。试样要能张开 13.5 cm、无挤压拉合拉链，按装满后的袋宽、厚度和封口高度反推外箱净空再定刀模。</p>
-
-<p>Coffee Then Crawl 杯身设计含盖高 15.8 ± 0.4 cm、最宽 7.6 cm。组套时取掉 8.5 × 8.5 × 17.5 cm 的来料单盒，保留防擦套，杯仓预留 17 × 9 × 9 cm。网帽前冠设计高 10.5 ± 0.5 cm，帽檐中心伸出 7.0 ± 0.3 cm、宽 18.0 ± 0.5 cm。按后网收拢后外廓留 24 × 20 × 11.3 cm。纸香片 6 × 8 cm，阻香封袋 9.5 × 13.5 cm；Gravel Dial 支架带托约 8 × 8 × 1.5 cm。14.5 × 4.3 cm 的车贴连离型纸平插护卡，Saved You A Camp Chair 随礼卡为 4 × 6 in。衣服折厚、帽子包络和装满后的箱重仍是估值。用最大码卫衣、实际帽撑和杯盖试装后再开刀模。</p>
-
-<h3>封箱与试寄</h3>
-<dl class="mp-spec">
-<div><dt>衣物与平件</dt><dd>卫衣和 T 恤分别平码、套纸带，卫衣放底部。Saved You A Camp Chair · 15.24 × 10.16 cm。帽冠用弧形纸撑托住前片，帽檐两侧留缝。</dd></div>
-<div><dt>杯与小件</dt><dd>磁吸支架保持吸附面有保护片，和卡片分开。杯身加防擦纸套，杯托从两端或两道折环限位。香片单独热封在阻隔袋里，与衣物和杯口分隔；气囊支架压平入小袋。车贴和护卡平插进封套，局部空隙用折叠牛皮纸填紧。</dd></div>
-<div><dt>首样验收</dt><dd>先装 10 套，涵盖最大、最小尺码；跌落用样另计备品。按最厚的 410 g/m²、3XL 卫衣实测折厚，盖合时帽顶保留间隙；需要加高时重新计泡。闭盒后向三个方向轻摇，应听不到硬物碰撞声。牺牲样做面、棱、角跌落和堆压检查，复开时帽前片无折痕、杯盖完好、香片无渗漏、贴膜无折线。量产前由承运商或实验室做 ISTA 3A 小包振动与冲击试验。</dd></div>
-<div><dt>开箱参考</dt><dd>苹果用成形纤维和瓦楞弹簧固定产品；欧舒丹的公关礼包用前锁纸盒和内托露出主件。这里把同一张瓦楞托同时用作承重隔板和开盖展示面。 <a href="https://www.apple.com/si/environment/pdf/Apple_Environmental_Progress_Report_2026.pdf#page=19">苹果包装设计</a> · <a href="https://www.johnsbyrne.com/inspiration/customer-successes/loccitane-pr-influencer-kit/">欧舒丹开箱实拍</a> · <a href="https://ista.org/test_procedures.php?test=3A">ISTA 3A</a> · <a href="https://fellowproducts.com/pages/carter-mugs">Fellow 杯型</a></dd></div>
-</dl>
-</section>
-<details class="goods-placement"><summary>内衬选材 · Insert options</summary><dl class="pack-specs"><dt>瓦楞刀卡 · Folded board</dt><dd>US$0.05–0.30 / unit, mid-volume EXW. Folded feet carry the tray load; the cup still needs opposing end stops.</dd><dt>模塑纸浆 · Molded pulp</dt><dd>US$0.15–0.80 / unit after tooling. Curved support for the crown; use an existing mold for a 200-set trial.</dd><dt>EVA · Die-cut foam</dt><dd>US$0.25–1.50 / unit, mid-volume EXW. Close-fitting cavities isolate the cup; a separate insert grade and thickness must be specified.</dd><dt>蜂窝纸 · Honeycomb wrap</dt><dd>US$0.10 / expanded foot at US$135 per 1,400 ft roll. A 2 ft sleeve costs about US$0.19. Separate end stops locate the mug.</dd></dl><p><a href="https://www.luxopacks.com/blog/packaging-inserts-eva-foam-molded-pulp-cardboard/">LuxoPacks · Insert costs</a> · <a href="https://www.uline.com/BL_4667/Honeycomb-Paper-Cushioning">Uline · Honeycomb roll</a></p></details>
-<!-- packaging:end -->
-<!-- shipping:start -->
-<section id="shipping" class="mp-section kit-section">
-<h2>2026 年 11 月 24 日 · 组装、美国寄送与总账</h2>
-<h3>谁来打包</h3>
-<dl class="mp-spec">
-<div><dt>组套仓 · 首选</dt><dd>九家分别送同一仓，按尺码拣齐九件，仓库留首件装箱照、重量和批次。预计 ¥6–15/套，共 ¥1,200–3,000，包材、运输另列。可一次交货代，也可按地址出库。</dd></div>
-<div><dt>上海办公室</dt><dd>按每套 6–9 分钟，另加收货盘点与复核 6–10 人时，合计 26–40 人时。按 ¥40–60/人时估 ¥1,040–2,400，送货代另约 ¥200–600。准备两张工作台、尺码周转箱、秤、卷尺、纸托、胶带、打印机和待发区。适合试样和复核。</dd></div>
-<div><dt>礼盒厂兼装</dt><dd>工费预留 ¥5–15/套，共 ¥1,000–3,000。可在同厂改盒和托，少转一次样；外厂来货清点、混尺码、代保管与逐票跨境需询价。选磁吸盒时优先问这条路线。</dd></div>
-</dl>
-<h3>可接来料的供应商</h3>
-<p>在 1688 搜“来料礼盒组装”“跨境云仓组套代发”，也可向现有货代和礼品公司询同一份工单。仓库通常按件、按套或按出库票数收费，200 套已经超过部分服务商的起订量。</p>
-<dl class="mp-spec">
-<div><dt>义乌 · HiSourcing</dt><dd>1 套起，前三件 US$0.20，超过三件的部分每件 US$0.05，九件 US$0.50，首张自供卡片按免费插卡计时为 US$0.45；外厂来料另按货值收 5%，中档货款 US$8,018 对应 US$400.90，加基本组套费共 US$490.90–500.90。可代发，运费另计。 <a href="https://www.hisourcing.com/kitting-assembly-services/">组套价目</a></dd></div>
-<div><dt>金华 · Milebond</dt><dd>50 套起，接 2–10 家来料。公开案例是 1,000 套、七件组装 ¥3/套。200 套九件、按尺码分装和逐址交运需询价。 <a href="https://www.milebond.com/services/kitting-assembly">来料与工费案例</a></dd></div>
-<div><dt>集货仓 · Bafubao</dt><dd>普货清点 ¥0.30/件、目检 ¥0.80/件、组套 ¥0.80、贴标 ¥1、出库 ¥1.50。九件逐件清点和目检合计 ¥13.20/套，未税、包材和运输另计；200 份起做条件需询价。 <a href="https://fracht-aus-china.de/en/services/china-warehouse/">仓内作业价</a></dd></div>
-<div><dt>深圳 · Pack Prep and Ship</dt><dd>组套 US$0.25/套起，组装无硬性起订量；该厂定制硬盒 500 个起。200 套可问现成盒或自供盒、按图组装和逐票寄送。 <a href="https://www.packprepandship.com/services/kitting-bundling/">组装与出货</a> · <a href="https://www.packprepandship.com/services/rigid-gift-boxes/">硬盒起订量</a></dd></div>
-<div><dt>包材 · 1688Box</dt><dd>该包装商公开标示飞机盒 ¥2–5（100 起）、磁吸盒 ¥15–40（50 起）、内托 ¥1–8（100 起）、腰封 ¥0.50–3（200 起）。这些是基础款，38 cm 成品盒、瓦楞等级、纸托、打样和税运需询价。 <a href="https://1688box.com/products">盒型价目</a></dd></div>
-</dl>
-<h3>给供应商的五个问题</h3>
-<ol class="mp-checks">
-<li>九家分批到货、一次做 200 套，收货点数、抽检或全检、尺码核对、库租的计费方式；自带供应商是否按货值收费。</li>
-<li>能否先装 10 套，提供最大码合盒后的三边、毛重和跌落前后照片？打样、开版、刀模、包材、人工、含税价如何分列？</li>
-<li>来货短少、错码、帽前片折痕或杯子碰伤，谁负责拍照、隔离、补装和补寄？每套能否追到装箱批次？</li>
-<li>能否收密封干式香片？需要哪份安全数据表，实际承运人如何书面确认香片、磁吸支架及磁吸盒的航空收运条件？分别报整批到美国仓和逐个住宅地址的价格。</li>
-<li>请用美西、中部、美东各一个匿名邮编同口径报价，列进口主体、税费支付方、仓内出库、末端、偏远附加、退件及理赔上限，并写明报价有效期。</li>
-</ol>
-<h3 id="kit-delivery">从中国寄到美国住宅</h3>
-<p>以飞机盒 38 × 29 × 21 cm、2.2 kg 为例。适用专线或商业快递时，长 × 宽 × 高除以 6,000 得 3.86 kg，除以 5,000 得 4.63 kg。这两类渠道取实重与体积重的较大值，再按对应档位进位。美国本土 48 州以外的地址单独报价。</p>
-<dl class="mp-spec">
-<div><dt>邮政小包／国际特快<br>ePacket / EMS</dt><dd>普通 e 邮宝对美限重 2 kg，2.2 kg 整套超限。EMS 按此箱三边及 2.5 kg 档，代理公开价约 ¥540–620/票，约 US$80–92，预计 7–15 个工作日。邮政交接环节较多，确认末端追踪和赔付。 <a href="https://my.ems.com.cn/pcp-web/intl/shipping/product/product_4.html">中国邮政限重</a> · <a href="https://my.ems.com.cn/pcp-web/intl/shipping/product/product_1.html">EMS 计重</a> · <a href="https://wjexpress.com/bjshow.asp?id=4032">首续重价一</a> · <a href="https://www.youdotdot.com/index/ems_jg/us.html">首续重价二</a></dd></div>
-<div><dt>跨境专线<br>Tracked direct line</dt><dd>飞机盒计泡约 3.86 kg，按两家公开 1、2 kg 档的增量外推，每份约 US$50–75。云途标准线对美约 8–15 个工作日；税费、住宅和异常重派逐项核价。 <a href="https://www.yunexpress.com/our-solutions/b2c/7">云途时效</a> · <a href="https://xmdropship.com/destination/usa/">XMDrop 重量档</a> · <a href="https://gpsourcing.gp-fulfillment.com/blog/china-to-usa-ddp-shipping-cost-per-kg-2026-guide.html">GP 重量档</a></dd></div>
-<div><dt>商业快递<br>Commercial express</dt><dd>按 5 kg 档，顺丰约 ¥1,141、DHL 约 ¥1,959（约 US$170–292/票基础价），预计 3–7 个工作日。适合急件或个别补寄；燃油、住宅、偏远及税费另核，破损留存外箱和照片。 <a href="https://www.sf-international.com/cms/cms-service/admin/file/get/d47b68236d174adea90e2ba383d072001488926341242949632.pdf">顺丰价表</a> · <a href="https://mydhlplus.dhl.com/content/dam/downloads/cn/en/rate-guide/service_and_rate_guide_cn_en_2026.pdf.coredownload.pdf">DHL 价表</a></dd></div>
-<div><dt>整批进口、本土派送<br>Bulk import + U.S. fulfillment</dt><dd>海运约 US$17–35/份、35–60 个日历日；空运约 US$34–60/份、8–17 个工作日。均含美国仓逐票出库和美国末端、进口税另列。海运需防潮防压，单次查验会影响整批；美国仓收货抽检，备品另订后可在当地补寄。 <a href="https://www.dtfulogistics.com/news/lcl-shipping-from-china-to-usa/">海运与空运区间</a> · <a href="https://www.usps.com/ship/ground-advantage.htm">美国地面派送</a></dd></div>
-<div><dt>包装仓代寄<br>Packing partner shipping</dt><dd>工厂交同一条专线时，按 US$50–75 线路费加 US$0–5 独立贴单交运，共约 US$50–80/份，组装后约 8–15 个工作日。工费已经含贴单时扣掉重复项；确认实际承运人、全程单号、税费与丢件赔付。</dd></div>
-</dl>
-<p>200 箱裸方约 4.63 m³、毛重约 440 kg，加外主箱或托盘后按 4.9–5.3 m³ 估。海运按 <a href="https://www.dtfulogistics.com/news/lcl-shipping-from-china-to-usa/">上海至洛杉矶拼箱分项</a>测算：每立方米 US$195–355 加整票固定费 US$350–725，含两端港杂、报关代理及到仓配送。洛杉矶示例的中档为 5.1 m³ × US$275 + US$538 = US$1,940.50；美东入仓另报头程。美国仓每份再加 US$1–3；USPS 住宅派送按 2026 年节日季商业价的 5 lb 档的近、中、远区 US$9.70／13.48／19.19。2.2 kg 离 5 lb 只差约 68 g，打样时连胶带一起称。拉链托特款估 2.3 kg，至少进 6 lb 档；磁吸盒体积超过 1 ft³，按美国邮政实测及进位规则另计体积重。</p>
-<p><a href="https://pe.usps.com/resources/PriceChange/Transportation-Related%20Time-Limited%202026%20Price%20Change%20-%20Notice123%20PDF.pdf">美国邮政分区价表</a> · <a href="https://onedaybundle.com/pricing/odb-pricing.pdf">美国仓起步价</a></p>
-<p>OEDRO 公开配送政策列有加州、得州、佐治亚州和新泽西州等履约仓点。若 2026 年 12 月 21–27 日从中国发出，海运到人约在 2027 年 1 月 25 日至 2 月 25 日，美国末端按实际交寄日更新费率。具体仓能否接推广品、逐票出库以及合同价需询价；报价需含到仓预约、入库、仓租、出库和末端。 <a href="https://www.oedro.com/article/Shipping---Return.html?aid=84">OEDRO 美国配送政策</a></p>
-<h3>入境申报与税款</h3>
-<p>截至 2026 年 11 月 24 日，美国继续暂停 800 美元以下商业小包的免税待遇。品牌礼包按商业推广品申报，列九件英文品名、材质、原产地、数量和有依据的价值。报关行按进口时适用税号、附加税与豁免条件核算；适用的中国商品可能另加 12.5% 的第 301 条关税。</p>
-<p>邮政新申报流程自 2026 年 7 月 24 日生效，部分邮件强制使用电子申报类别 13 的日期延至 2027 年 1 月 20 日。让报关行书面确认进口责任人和税费支付方；选完税交货（DDP）时，用书面到门价替换已经涵盖的运费、代理费和税款。香片提交成分与安全数据表（SDS）核承运，衣物核纤维和原产地标签，杯体、杯盖备食品接触材料文件。</p>
-<p><a href="https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b3d6e">美国海关免税指引</a> · <a href="https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41fa7f0">邮政新流程</a> · <a href="https://content.govdelivery.com/accounts/USDHSCBP/bulletins/42f29b6">电子申报延期</a> · <a href="https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887">第 301 条关税适用范围</a> · <a href="https://hts.usitc.gov/">美国现行税则</a></p>
-<h3 id="kit-budget">200 份要花多少钱</h3>
-<table><caption>九件货款 · 美元/件（各 200 件）</caption><thead>
-<tr><th scope="col">选款与批发价出处</th><th scope="col">低档</th><th scope="col">中档</th><th scope="col">高档</th></tr></thead><tbody>
-<tr><th scope="row"><a href="https://www.alibaba.com/product-introduction/12oz-travel-mug-stainless-steel-powder_1601082994356.html">砂岩保温杯</a><br>Sandstone Travel Mug</th><td>3.58</td><td>4.62</td><td>5.66</td></tr>
-<tr><th scope="row"><a href="https://www.made-in-china.com/video-channel/yibao-gift_bnQYSUqMANWw_Custom-Logo-Many-Scents-Air-Freshener-Wholesale-Hanging-Paper-Air-Fresheners.html">清晨雪松香片</a><br>First Light Cedar</th><td>0.25</td><td>0.45</td><td>0.65</td></tr>
-<tr><th scope="row"><a href="https://apparel.alibaba.com/product/mesh-back-breather-cap-workwear-wholesale">凹痕有故事卡车帽</a><br>Ask Me About That Dent</th><td>3.00</td><td>4.35</td><td>5.70</td></tr>
-<tr><th scope="row"><a href="https://turkiye.alibaba.com/product-detail/Mens-Tshirts-240gsm-Heavyweight-Oversized-100_1601809772543.html">土路账单 T 恤</a><br>The Dirt Was Free</th><td>6.50</td><td>8.00</td><td>9.50</td></tr>
-<tr><th scope="row"><a href="https://fuzhouruifengda.en.made-in-china.com/product/qaXpoCNTCtIl/China-Custom-100-Cotton-French-Terry-450-GSM-Double-Layer-Men-Puff-Print-Hoodie-Manufacturers-500GSM-Hoodies-Unisex-Custom-Logo.html">浅苔毛圈卫衣</a><br>Buff It Out Later</th><td>13.00</td><td>15.50</td><td>18.00</td></tr>
-<tr><th scope="row"><a href="https://www.alibaba.com/product-introduction/Wholesale-Heavy-Duty-Plain-Canvas-Tote_1600522562785.html">雾蓝侧袋托特</a><br>Blue Pocket Tote</th><td>2.50</td><td>3.50</td><td>4.50</td></tr>
-<tr><th scope="row"><a href="https://www.alibaba.com/product-introduction/UV-Resist-Outdoor-Auto-Vehicle-Use_1601370705248.html">尘土是收据车窗贴</a><br>Dirt Is a Receipt</th><td>0.30</td><td>0.52</td><td>0.75</td></tr>
-<tr><th scope="row"><a href="https://electronics.alibaba.com/product/custom-pop-phone-socket">沙丘磁吸气囊支架</a><br>Dune</th><td>2.00</td><td>2.75</td><td>3.50</td></tr>
-<tr><th scope="row"><a href="https://www.alibaba.com/product-introduction/300GSM-350GSM-Custom-Logo-Printed-Thank_1600448093904.html">公路明信片</a><br>Road Note Postcard</th><td>0.25</td><td>0.40</td><td>0.55</td></tr>
-<tr><th scope="row">九件合计</th><td>31.38</td><td>40.09</td><td>48.81</td></tr></tbody>
-</table>
-<p>货款按九款选品的同款 200 件询价区间估算。砂岩杯含字标和单盒估 ¥24–38，车贴估 ¥2–5，折美元后按美分取整。杯的同类款 50–499 件挂牌 US$3.98；235 g/m² T 恤参照 240 g/m² 空白款 US$4.03 加图案 US$2 起；410 g/m² 卫衣参照 450 g/m² 毛圈款 200 件档 US$11.30。表内预留对应印花、织章、包材和 200 件混尺码的差价，实际成品需询价。</p>
-<div class="kit-total">
-<table><caption>整批落地成本 · 美元，200 份</caption><thead>
-<tr><th scope="col">费用</th><th scope="col">低档</th><th scope="col">中档</th><th scope="col">高档</th></tr></thead><tbody>
-<tr><th scope="row">九类货款</th><td>6,276</td><td>8,018</td><td>9,762</td></tr>
-<tr><th scope="row">飞机盒、腰封与纸托</th><td>298</td><td>402</td><td>507</td></tr>
-<tr><th scope="row">国内仓组装与贴单</th><td>179</td><td>298</td><td>447</td></tr>
-<tr><th scope="row">国内送仓</th><td>134</td><td>231</td><td>328</td></tr>
-<tr><th scope="row">打样与制版预留</th><td>100</td><td>200</td><td>400</td></tr>
-<tr><th scope="row">海运、两端杂费、报关经纪与到仓</th><td>1,306</td><td>1,941</td><td>2,607</td></tr>
-<tr><th scope="row">美国仓操作</th><td>200</td><td>400</td><td>600</td></tr>
-<tr><th scope="row">美国住宅派送</th><td>1,940</td><td>2,696</td><td>3,838</td></tr>
-<tr><th scope="row">进口税额预留</th><td>1,255</td><td>2,806</td><td>4,881</td></tr>
-<tr><th scope="row">破损、漏件与补寄预留</th><td>351</td><td>680</td><td>1,169</td></tr>
-<tr><th scope="row">合计</th><td>12,039</td><td>17,672</td><td>24,539</td></tr></tbody>
-</table></div>
-<p>三档均用飞机盒。包材按每套 ¥10／13.5／17，组装按不另收货值服务费的仓估每套 ¥6／10／15，九家工厂和包材送同一仓共 ¥900／1,550／2,200。国内段以每美元 ¥6.7111 折算。进口税暂按货款的 20%／35%／50% 测算预算压力，实际金额由报关行分项核定。破损及补寄按前述各项小计的 3%／4%／5% 取整。每种恰好订 200 件时没有补货余量，预留金用于另购破损件和补寄。最终货值和实重按样品及正式报价更新。美仓低档以已有仓接受低费率为条件。 <a href="https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2">中国外汇交易中心</a></p>
-<p><strong>每份控制在 US$50 时，低档还差 US$10.20，中档差 US$38.36。</strong> 低档货款 US$6,276 加未税物流 US$3,446，已用去 US$9,722，留给包装、组装、进口税和补寄的金额只有 US$278；要把 200 份压到每份 US$50，需要更低的服装货价、仓配合同价或调整礼包件数。中档两件衣物共 US$23.50，占货款约 59%；保持印花、改用现货近色并同款混尺码，若拿到低档价，200 套可省 US$800。包材从中档飞机盒改低档约省 US$104。每票运费降低 US$1，全批省 US$200；美东收件人较多时，把东岸入仓的运费和末端区价一起比较。</p>
-<p>公开费率及供应商数量档查阅于 2026 年 11 月 24 日。最终价格待实装测量、承运审核和书面报价确认。</p>
-</section>
-<!-- shipping:end -->
-<section class="mp-section mp-decide" id="schedule-block" aria-labelledby="schedule"><h2 class="mp-subhead" id="schedule">2026 年排期</h2>
-<dl class="mp-spec mp-schedule"><div><dt>11/23–11/29</dt><dd>设计定稿，向供应商和代包装厂询价</dd></div><div><dt>11/30–12/06</dt><dd>选定供应商，寄样品</dd></div><div><dt>12/07–12/13</dt><dd>确认样品，走采购流程</dd></div><div><dt>12/14–12/20</dt><dd>开始生产，对接代包装厂</dd></div><div><dt>12/21–12/27</dt><dd>打包，寄出</dd></div></dl>
-</section>
-</article>
+    <footer class="mk-foot">
+      <p>测算口径：200 套、汇率 7.20、基础固定托特包 ¥32/套（重 0.60 kg 含外箱）、海运 $3.20/kg、关税按货值 35% 预留、美国尾程 ≤5 lb 按 $12.50/票、超 5 lb 按 $17.50/票。</p>
+    </footer>
+  </article>
 </main>
 </div>
 </div>
-<script src="app.js?v=hub39"></script>
 
-<script src="image-viewer.js?v=hub27"></script>
+<script src="app.js?v=hub39"></script>
+<script>
+(() => {
+  const FX = 7.20;
+  const QTY = 200;
+  const BUDGET_CAP = 10000;
+  const BASE_TOTE_RMB = 32;
+  const BASE_WEIGHT_KG = 0.60;
+  const OCEAN_USD_PER_KG = 3.20;
+  const TARIFF_RATE = 0.35;
+  const LAST_MILE_UNDER_5LB = 12.5;
+  const LAST_MILE_OVER_5LB = 17.5;
+  const KG_TO_LB = 2.20462;
+  const COPACK_FEE = { cn: 1050, us: 2350 };
+
+  const CATEGORIES = [
+  {
+    "id": "cat-01",
+    "num": "01",
+    "name": "Cleanup 水洗炭灰帽",
+    "unitRmb": 11.5,
+    "setupRmb": 0,
+    "weightKg": 0.11,
+    "defaultIncluded": true,
+    "defaultPick": "A",
+    "options": [
+      {
+        "key": "A",
+        "label": "方案 A · 复古皮卡山峰绣",
+        "badge": ""
+      },
+      {
+        "key": "B",
+        "label": "方案 B · 双圆越野灯星芒绣",
+        "badge": ""
+      },
+      {
+        "key": "C",
+        "label": "方案 C · 露营尾门指南针圆徽",
+        "badge": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-02",
+    "num": "02",
+    "name": "Trucker 卡车帽",
+    "unitRmb": 16,
+    "setupRmb": 0,
+    "weightKg": 0.11,
+    "defaultIncluded": false,
+    "defaultPick": "C",
+    "options": [
+      {
+        "key": "A",
+        "label": "方案 A · 深炭灰浅灰网皮卡",
+        "badge": ""
+      },
+      {
+        "key": "B",
+        "label": "方案 B · 藏蓝米白网公路夕阳",
+        "badge": ""
+      },
+      {
+        "key": "C",
+        "label": "方案 C · 陶土暖沙等高线皮卡",
+        "badge": "pref"
+      }
+    ]
+  },
+  {
+    "id": "cat-03",
+    "num": "03",
+    "name": "100% 纯羊毛围巾",
+    "unitRmb": 38,
+    "setupRmb": 0,
+    "weightKg": 0.32,
+    "defaultIncluded": false,
+    "defaultPick": "A",
+    "options": [
+      {
+        "key": "A",
+        "label": "方案 A · 大尺寸深咖镂空绣标",
+        "badge": ""
+      },
+      {
+        "key": "B",
+        "label": "方案 B · 宽幅米棕棉织带标",
+        "badge": ""
+      },
+      {
+        "key": "C",
+        "label": "方案 C · 提花横纹一体大字标",
+        "badge": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-04",
+    "num": "04",
+    "name": "500ml 亚光黑保温杯",
+    "unitRmb": 18.5,
+    "setupRmb": 0,
+    "weightKg": 0.36,
+    "defaultIncluded": true,
+    "defaultPick": "A",
+    "options": [
+      {
+        "key": "A",
+        "label": "方案 A · 激光露银等高线皮卡",
+        "badge": ""
+      },
+      {
+        "key": "B",
+        "label": "方案 B · 白橘里程牌越野圆灯",
+        "badge": ""
+      },
+      {
+        "key": "C",
+        "label": "方案 C · 白线 4×4 露营图腾",
+        "badge": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-05",
+    "num": "05",
+    "name": "中厚毛圈 Hoodie",
+    "unitRmb": 54,
+    "setupRmb": 300,
+    "weightKg": 0.62,
+    "defaultIncluded": false,
+    "defaultPick": "B",
+    "options": [
+      {
+        "key": "A",
+        "label": "方案 A · 水洗炭灰左胸小绣",
+        "badge": ""
+      },
+      {
+        "key": "B",
+        "label": "方案 B · 燕麦灰星空皮卡露营",
+        "badge": "star"
+      },
+      {
+        "key": "C",
+        "label": "方案 C · 苔藓军绿胎纹皮卡绣",
+        "badge": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-06",
+    "num": "06",
+    "name": "230g 美式复古短袖",
+    "unitRmb": 25,
+    "setupRmb": 200,
+    "weightKg": 0.28,
+    "defaultIncluded": true,
+    "defaultPick": "A",
+    "options": [
+      {
+        "key": "A",
+        "label": "方案 A · 黑色晚霞皮卡大背印",
+        "badge": ""
+      },
+      {
+        "key": "B",
+        "label": "方案 B · 深炭灰工程蓝图白印",
+        "badge": ""
+      },
+      {
+        "key": "C",
+        "label": "方案 C · 浅麻灰复古车库徽章",
+        "badge": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-07",
+    "num": "07",
+    "name": "40×80 加厚麂皮擦车毛巾",
+    "unitRmb": 8,
+    "setupRmb": 50,
+    "weightKg": 0.16,
+    "defaultIncluded": true,
+    "defaultPick": "A",
+    "options": [
+      {
+        "key": "A",
+        "label": "方案 A · 深炭灰陶土橘包边",
+        "badge": "pref"
+      },
+      {
+        "key": "B",
+        "label": "方案 B · 暖沙燕麦同色热压印",
+        "badge": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-08",
+    "num": "08",
+    "name": "MagSafe 磁吸 PopSocket",
+    "unitRmb": 5.5,
+    "setupRmb": 0,
+    "weightKg": 0.04,
+    "defaultIncluded": true,
+    "defaultPick": "A",
+    "options": [
+      {
+        "key": "A",
+        "label": "方案 A · 黑底座奶油复古皮卡",
+        "badge": "pref"
+      },
+      {
+        "key": "B",
+        "label": "方案 B · 磨砂白森林绿指南针",
+        "badge": ""
+      },
+      {
+        "key": "C",
+        "label": "方案 C · 黑底座亮橘胎纹等高线",
+        "badge": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-09",
+    "num": "09",
+    "name": "中等尺寸户外车贴（2 张）",
+    "unitRmb": 2.5,
+    "setupRmb": 0,
+    "weightKg": 0.02,
+    "defaultIncluded": true,
+    "defaultPick": "A",
+    "options": [
+      {
+        "key": "A",
+        "label": "方案 A · 辛辣车主短梗文案组 A",
+        "badge": ""
+      },
+      {
+        "key": "B",
+        "label": "方案 B · 复古邮票皮卡露营徽",
+        "badge": ""
+      },
+      {
+        "key": "C",
+        "label": "方案 C · 美式幽默短梗文案组 B",
+        "badge": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-10",
+    "num": "10",
+    "name": "白茶车载香薰片",
+    "unitRmb": 1.8,
+    "setupRmb": 0,
+    "weightKg": 0.02,
+    "defaultIncluded": true,
+    "defaultPick": "A",
+    "options": [
+      {
+        "key": "A",
+        "label": "方案 A · 椭圆公模森林公路皮卡",
+        "badge": ""
+      },
+      {
+        "key": "B",
+        "label": "方案 B · 车尾门夕阳明信片造型",
+        "badge": ""
+      },
+      {
+        "key": "C",
+        "label": "方案 C · 拱门山野公路极简风",
+        "badge": ""
+      }
+    ]
+  }
+];
+
+  const state = { copack: 'cn', cats: {} };
+  for (const c of CATEGORIES) {
+    state.cats[c.id] = { included: c.defaultIncluded, pick: c.defaultPick };
+  }
+
+  const $ = (id) => document.getElementById(id);
+  const totalEl = $('mk-total');
+  const diffEl = $('mk-diff');
+  const countEl = $('mk-count');
+  const weightEl = $('mk-weight');
+  const cnBtn = $('copack-cn');
+  const usBtn = $('copack-us');
+  const safeBtn = $('preset-safe');
+  const allBtn = $('preset-all');
+  const copyBtn = $('copy-list');
+  const copyMsg = $('copy-msg');
+  const root = $('catalog-root');
+
+  const fmtUsd = (n) => '$' + Math.round(n).toLocaleString('en-US');
+
+  function calc() {
+    let unitRmb = BASE_TOTE_RMB;
+    let setupRmb = 0;
+    let weightKg = BASE_WEIGHT_KG;
+    let count = 0;
+    for (const c of CATEGORIES) {
+      if (!state.cats[c.id].included) continue;
+      count += 1;
+      unitRmb += c.unitRmb;
+      setupRmb += c.setupRmb;
+      weightKg += c.weightKg;
+    }
+    const goodsUsd = (unitRmb * QTY + setupRmb) / FX;
+    const weightLb = weightKg * KG_TO_LB;
+    const over5lb = weightLb > 5.0;
+    const oceanUsd = weightKg * QTY * OCEAN_USD_PER_KG;
+    const tariffUsd = goodsUsd * TARIFF_RATE;
+    const lastMileUsd = QTY * (over5lb ? LAST_MILE_OVER_5LB : LAST_MILE_UNDER_5LB);
+    const copackUsd = COPACK_FEE[state.copack];
+    const totalUsd = goodsUsd + oceanUsd + tariffUsd + lastMileUsd + copackUsd;
+    return { count, goodsUsd, oceanUsd, tariffUsd, lastMileUsd, copackUsd, totalUsd, weightLb, over5lb };
+  }
+
+  function render() {
+    const t = calc();
+    const over = t.totalUsd > BUDGET_CAP;
+    const diff = BUDGET_CAP - t.totalUsd;
+
+    totalEl.textContent = fmtUsd(t.totalUsd);
+    totalEl.classList.toggle('is-over', over);
+
+    diffEl.textContent = over ? `超 ${fmtUsd(-diff)}` : `余 ${fmtUsd(diff)}`;
+    diffEl.classList.toggle('is-over', over);
+    diffEl.classList.toggle('is-ok', !over);
+
+    countEl.textContent = `已选 ${t.count} / ${CATEGORIES.length} 品`;
+
+    weightEl.textContent = t.over5lb
+      ? `单包 ${t.weightLb.toFixed(2)} lb（超 5 lb 跳档）`
+      : `单包 ${t.weightLb.toFixed(2)} lb`;
+    weightEl.classList.toggle('is-over', t.over5lb);
+    weightEl.classList.toggle('is-ok', !t.over5lb);
+
+    cnBtn.classList.toggle('is-active', state.copack === 'cn');
+    cnBtn.setAttribute('aria-pressed', String(state.copack === 'cn'));
+    usBtn.classList.toggle('is-active', state.copack === 'us');
+    usBtn.setAttribute('aria-pressed', String(state.copack === 'us'));
+
+    const isSafe = CATEGORIES.every((c) => state.cats[c.id].included === c.defaultIncluded);
+    const isAll = CATEGORIES.every((c) => state.cats[c.id].included);
+    safeBtn.classList.toggle('is-active', isSafe);
+    allBtn.classList.toggle('is-active', isAll);
+
+    for (const c of CATEGORIES) {
+      const st = state.cats[c.id];
+      const sec = root.querySelector(`[data-cat-section="${c.id}"]`);
+      if (!sec) continue;
+      sec.classList.toggle('is-excluded', !st.included);
+      const incBtn = sec.querySelector('[data-action="toggle-include"]');
+      if (incBtn) {
+        incBtn.classList.toggle('is-on', st.included);
+        incBtn.setAttribute('aria-pressed', String(st.included));
+        incBtn.textContent = st.included ? '已纳入礼包' : '未纳入礼包';
+      }
+      sec.querySelectorAll('.mk-card').forEach((card) => {
+        const picked = card.dataset.opt === st.pick;
+        card.classList.toggle('is-picked', picked);
+        const btn = card.querySelector('[data-action="pick"]');
+        if (btn) {
+          btn.setAttribute('aria-pressed', String(picked));
+          btn.textContent = picked ? '已选此款' : '选这款';
+        }
+      });
+    }
+  }
+
+  root.addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-action]');
+    if (!btn) return;
+    const catId = btn.dataset.cat;
+    if (!state.cats[catId]) return;
+    if (btn.dataset.action === 'pick') {
+      state.cats[catId].pick = btn.dataset.opt;
+    } else if (btn.dataset.action === 'toggle-include') {
+      state.cats[catId].included = !state.cats[catId].included;
+    }
+    copyMsg.textContent = '';
+    render();
+  });
+
+  cnBtn.addEventListener('click', () => { state.copack = 'cn'; copyMsg.textContent = ''; render(); });
+  usBtn.addEventListener('click', () => { state.copack = 'us'; copyMsg.textContent = ''; render(); });
+  safeBtn.addEventListener('click', () => {
+    for (const c of CATEGORIES) state.cats[c.id].included = c.defaultIncluded;
+    copyMsg.textContent = '';
+    render();
+  });
+  allBtn.addEventListener('click', () => {
+    for (const c of CATEGORIES) state.cats[c.id].included = true;
+    copyMsg.textContent = '';
+    render();
+  });
+
+  function buildList() {
+    const t = calc();
+    const packLabel = state.copack === 'cn' ? '国内组套海运（+$1,050）' : '美国 Copacker（+$2,350）';
+    const lines = [
+      'OEDRO 大使礼包 2.0 选款清单（200 套）',
+      `组套方案：${packLabel}`,
+      `预估总价：${fmtUsd(t.totalUsd)} / $10,000（单包 ${t.weightLb.toFixed(2)} lb）`,
+      '',
+      '纳入单品：',
+    ];
+    for (const c of CATEGORIES) {
+      const st = state.cats[c.id];
+      if (!st.included) continue;
+      const opt = c.options.find((o) => o.key === st.pick) || c.options[0];
+      const mark = opt.badge === 'star' ? ' [★ 已暂选]' : opt.badge === 'pref' ? ' [偏好]' : '';
+      lines.push(`- ${c.num} ${c.name}：${opt.label}${mark}`);
+    }
+    const skipped = CATEGORIES.filter((c) => !state.cats[c.id].included).map((c) => `${c.num} ${c.name}`);
+    if (skipped.length) {
+      lines.push('', `暂未纳入：${skipped.join('、')}`);
+    }
+    return lines.join('
+');
+  }
+
+  copyBtn.addEventListener('click', async () => {
+    const text = buildList();
+    try {
+      await navigator.clipboard.writeText(text);
+      copyMsg.textContent = '已复制清单';
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      ta.remove();
+      copyMsg.textContent = ok ? '已复制清单' : '复制受限，请手动选择';
+    }
+    setTimeout(() => { if (copyMsg.textContent === '已复制清单') copyMsg.textContent = ''; }, 2600);
+  });
+
+  render();
+})();
+</script>
 <script src="page-toc.js?v=toc4" defer></script>
 <script src="lightbox.js?v=lb2" defer></script>
 </body>

@@ -54,31 +54,18 @@ async function checkPlan(plan) {
     assert.ok(fs.existsSync(path.join(root, reference.asset)), `${plan.id}: referenced image exists ${reference.asset}`);
   }
   if (plan.id === 'merch-plan') {
-    for (const category of ['cup', 'scent', 'hat', 'tee', 'hoodie', 'tote', 'decal', 'grip', 'card']) {
-      assert.ok(ids.has(category), 'merch-plan: missing product category ' + category);
-      const start = '<!-- goods:' + category + ':start -->';
-      const end = '<!-- goods:' + category + ':end -->';
-      const catalog = html.split(start)[1]?.split(end)[0] || '';
-      const expected = category === 'decal' ? 3 : 2;
-      const photos = [...catalog.matchAll(/<img src="(assets\/merch-collection\/[^"]+\.webp)"/g)];
-      assert.equal(new Set(photos.map(match => match[1])).size, expected, 'merch-plan: unexpected number of alternatives for ' + category);
-      const options = catalog.split('<div class="goods-option">').slice(1);
-      assert.equal(options.length, expected, 'merch-plan: expected a product description for each variant');
-      for (const option of options) {
-        assert.match(option, /<h3>(?:<span lang="en">)?[^<]+[\s\S]*?<p>[^<]+<\/p>/, 'merch-plan: product name and specifications');
-        assert.doesNotMatch(option, /goods-rfq|goods-copy|下载规格文本/, 'merch-plan: keep supplier tools out of product cards');
-      }
-
+    const v2Counts = {
+      'cat-01': 3, 'cat-02': 3, 'cat-03': 3, 'cat-04': 3, 'cat-05': 3,
+      'cat-06': 3, 'cat-07': 2, 'cat-08': 3, 'cat-09': 3, 'cat-10': 3
+    };
+    for (const [category, expected] of Object.entries(v2Counts)) {
+      assert.ok(ids.has(category), 'merch-plan: missing v2 category ' + category);
+      const section = html.match(new RegExp(`<section id="${category}"[\\s\\S]*?<\\/section>`))?.[0] || '';
+      const photos = [...section.matchAll(/<img src="(assets\/merch-v2\/[^"]+\.jpg)"/g)];
+      assert.equal(new Set(photos.map(match => match[1])).size, expected, 'merch-plan: unexpected number of variants for ' + category);
     }
-    for (const region of ['packaging', 'shipping']) {
-      const start = '<!-- ' + region + ':start -->';
-      const end = '<!-- ' + region + ':end -->';
-      assert.equal(html.split(start).length, 2, 'merch-plan: one opening marker ' + region);
-      assert.equal(html.split(end).length, 2, 'merch-plan: one closing marker ' + region);
-      assert.ok(html.indexOf(start) < html.indexOf(end), 'merch-plan: ordered markers ' + region);
-    }
+    assert.doesNotMatch(body, /义乌羚尚|永康叙诚|兴勇|赵雷|嘉佑信|焕驰洁|云轩|雅淘|Nano Banana|GPT Image|NB3|GPT 2\.6/i, 'merch-plan: no vendor names or model comparisons');
     assert.doesNotMatch(body, /更早的设计稿|assets\/(merch-trucker|merch-atlas|merch-oedro)\//, 'merch-plan: retired product galleries stay off page');
-    assert.ok(ids.has('schedule'), 'merch-plan: dated schedule is accessible');
   }
   if (plan.id === 'social-brand') {
     assert.match(html, /<h3>模拟评论与回复<\/h3>/, 'social-brand: illustrative comment examples remain distinguishable from testimony');
