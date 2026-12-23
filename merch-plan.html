@@ -1356,8 +1356,7 @@
     if (skipped.length) {
       lines.push('', `暂未纳入：${skipped.join('、')}`);
     }
-    return lines.join('
-');
+    return lines.join('\n');
   }
 
   copyBtn.addEventListener('click', async () => {
