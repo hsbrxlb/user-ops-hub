@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Cozeware FreshFlow · 两条短视频脚本与视觉规格（审片稿）</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F6F4EF;
+      --surface: #FFFFFF;
+      --surface-muted: #EFECE5;
+      --ink: #171A1C;
+      --ink-2: #4A525A;
+      --ink-3: #717A82;
+      --line: #DFDBD2;
+      --sage: #275E49;
+      --sage-soft: #E9F2EE;
+      --coral: #B8423A;
+      --coral-soft: #FAECEB;
+      --amber: #8F6216;
+      --amber-soft: #F7F0DF;
+      --cinema: #101417;
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Sans SC", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px 80px;
+    }
+
+    /* Top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: #F6F4EF;
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand-mark {
+      font-family: "Plus Jakarta Sans", "Noto Sans SC", sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--ink-2);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      padding-bottom: 2px;
+      border-bottom: 2px solid transparent;
+    }
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--sage);
+      border-bottom-color: var(--sage);
+    }
+
+    /* Header */
+    .page-head {
+      padding: 40px 0 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    .kicker {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      color: var(--sage);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(24px, 3.6vw, 34px);
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+    .lead {
+      margin: 0;
+      max-width: 760px;
+      color: var(--ink-2);
+      font-size: 15px;
+    }
+
+    /* Decision callout */
+    .decision-box {
+      margin-top: 24px;
+      padding: 16px 20px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--sage);
+      border-radius: var(--radius);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px 24px;
+      align-items: center;
+    }
+    .decision-box strong { color: var(--ink); }
+    .decision-meta {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      color: var(--sage);
+      background: var(--sage-soft);
+      padding: 6px 10px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    /* Sections */
+    section {
+      padding-top: 44px;
+    }
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+    h2 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.3;
+      font-weight: 700;
+    }
+    .sec-meta {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      color: var(--ink-3);
+    }
+    h3 {
+      margin: 26px 0 12px;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Comparison table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-muted);
+      font-weight: 600;
+      color: var(--ink);
+      font-size: 13px;
+    }
+    tr:last-child td { border-bottom: 0; }
+
+    /* Director note */
+    .director-note {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 22px;
+    }
+    .director-note p { margin: 0 0 8px; color: var(--ink-2); }
+    .director-note p:last-child { margin-bottom: 0; }
+
+    /* Split bar */
+    .split-bar {
+      display: flex;
+      height: 10px;
+      border-radius: 4px;
+      overflow: hidden;
+      background: var(--surface-muted);
+      margin: 12px 0 6px;
+    }
+    .split-real { background: var(--sage); }
+    .split-ai { background: #9CA6AE; }
+    .split-legend {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--ink-2);
+    }
+    .dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 2px;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    /* Real NAS frame strip */
+    .frame-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 14px 0 24px;
+    }
+    .frame-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin: 0;
+    }
+    .frame-card button {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: #0F1215;
+      cursor: zoom-in;
+    }
+    .frame-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .frame-card figcaption {
+      padding: 10px 12px;
+      font-size: 13px;
+      color: var(--ink-2);
+      line-height: 1.45;
+    }
+    .frame-card figcaption strong {
+      display: block;
+      color: var(--ink);
+      font-size: 13px;
+      margin-bottom: 2px;
+    }
+
+    /* Shot cards */
+    .shot-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .shot {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .shot-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 11px 16px;
+      background: var(--surface-muted);
+      border-bottom: 1px solid var(--line);
+    }
+    .shot-id {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+    .src-tag {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+    .src-real {
+      background: var(--sage-soft);
+      color: var(--sage);
+    }
+    .src-ai {
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+    .shot-body {
+      padding: 16px;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 16px 24px;
+    }
+    .field-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-3);
+      margin-bottom: 4px;
+    }
+    .vo-en {
+      font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink);
+      margin: 0 0 6px;
+      line-height: 1.5;
+    }
+    .vo-zh {
+      font-size: 13.5px;
+      color: var(--ink-2);
+      margin: 0 0 12px;
+    }
+    .onscreen-line {
+      font-family: "JetBrains Mono", "Inter", monospace;
+      font-size: 13px;
+      background: #14181B;
+      color: #F4F2EC;
+      padding: 8px 11px;
+      border-radius: 4px;
+      line-height: 1.5;
+    }
+    .onscreen-none {
+      font-size: 13px;
+      color: var(--ink-3);
+      font-style: italic;
+    }
+    .tech-block p {
+      margin: 0 0 8px;
+      font-size: 13.5px;
+      color: var(--ink-2);
+    }
+    .tech-block p:last-child { margin-bottom: 0; }
+    .tech-block strong { color: var(--ink); }
+
+    /* Safe-zone & typography mockup */
+    .spec-grid {
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .phone-frame {
+      width: 270px;
+      aspect-ratio: 9 / 16;
+      background: var(--cinema);
+      border-radius: 18px;
+      border: 6px solid #262B30;
+      position: relative;
+      overflow: hidden;
+      color: #F4F2EC;
+      font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+    }
+    .phone-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 20%;
+      opacity: 0.78;
+    }
+    .phone-mask {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(12, 15, 18, 0.55) 0%,
+        rgba(12, 15, 18, 0) 24%,
+        rgba(12, 15, 18, 0) 62%,
+        rgba(12, 15, 18, 0.94) 84%,
+        rgba(12, 15, 18, 0.99) 100%
+      );
+    }
+    .zone-top {
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 12%;
+      border-bottom: 1px dashed rgba(255,255,255,0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      color: rgba(255,255,255,0.65);
+    }
+    .zone-telemetry {
+      position: absolute;
+      top: 15%; left: 16px; right: 54px;
+    }
+    .tel-kicker {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      color: rgba(244, 242, 236, 0.72);
+    }
+    .tel-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      color: #F4F2EC;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 2px;
+    }
+    .tel-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #D95B5B;
+      display: inline-block;
+    }
+    .zone-sub {
+      position: absolute;
+      bottom: 22%;
+      left: 16px;
+      right: 54px;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.4;
+      color: rgba(244, 242, 236, 0.92);
+    }
+    .zone-bottom {
+      position: absolute;
+      bottom: 0; left: 0; right: 0; height: 19%;
+      border-top: 1px dashed rgba(255,255,255,0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 12px;
+      font-size: 10px;
+      color: rgba(255,255,255,0.65);
+    }
+    .zone-right {
+      position: absolute;
+      top: 48%; right: 6px;
+      width: 34px;
+      height: 32%;
+      border: 1px dashed rgba(255,255,255,0.25);
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      writing-mode: vertical-rl;
+      font-size: 9px;
+      color: rgba(255,255,255,0.55);
+    }
+
+    /* Two-column spec cards */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+    .info-card h4 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .info-card p, .info-card li {
+      font-size: 13.5px;
+      color: var(--ink-2);
+    }
+    .info-card ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .info-card li { margin-bottom: 5px; }
+
+    /* Lightbox dialog */
+    dialog#lightbox {
+      padding: 0;
+      border: 0;
+      background: transparent;
+      max-width: 92vw;
+      max-height: 92vh;
+    }
+    dialog#lightbox::backdrop {
+      background: rgba(12, 15, 18, 0.84);
+    }
+    .lb-inner {
+      background: #14181B;
+      border-radius: 8px;
+      overflow: hidden;
+      color: #F4F2EC;
+    }
+    .lb-inner img {
+      display: block;
+      max-width: 88vw;
+      max-height: 76vh;
+      width: auto;
+      height: auto;
+    }
+    .lb-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 10px 14px;
+      font-size: 13px;
+    }
+    .lb-close {
+      background: #2A3036;
+      color: #F4F2EC;
+      border: 0;
+      border-radius: 4px;
+      padding: 5px 10px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    code {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12.5px;
+      background: var(--surface-muted);
+      padding: 1px 5px;
+      border-radius: 3px;
+      color: var(--ink);
+    }
+
+    @media (max-width: 820px) {
+      .decision-box { grid-template-columns: 1fr; }
+      .shot-body { grid-template-columns: 1fr; }
+      .spec-grid { grid-template-columns: 1fr; }
+      .phone-frame { margin: 0 auto; }
+      .two-col { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-mark">Cozeware FreshFlow · 竖屏短视频审片稿</div>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#overview">总览对比</a>
+        <a href="#concept-a">方案 A · 睡足 8 小时还是昏</a>
+        <a href="#concept-b">方案 B · 关窗避花粉却闷晕</a>
+        <a href="#specs">字幕与视觉硬规格</a>
+        <a href="#credits">试样与省积分计划</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <div class="kicker">PRE-PRODUCTION TREATMENT · 9:16 VERTICAL · IG REELS / SHORTS / X</div>
+      <h1>Cozeware FreshFlow 两套竖屏短视频方案</h1>
+      <p class="lead">
+        按「审定剧本与视觉规格后，才动用积分试样」执行。两套方案全部采用电影级自然光叙事 + 65% 以上 NAS 实拍实验原片，无电视购物口吻、无假笑演员指机器、无黄色大字条。所有对外英文台词与画面字均已通过 <code>voice_gate.py</code> 机检。
+      </p>
+      <div class="decision-box">
+        <div>
+          <strong>待 Oliver 拍板：</strong>选定先做「方案 A」「方案 B」还是「两套同时出 720p 省积分试样」，以及字幕是否保留「极简数据 + 2 句锚点字」。确认前不生成任何视频帧，花费为 0。
+        </div>
+        <div class="decision-meta">当前已消耗积分：0</div>
+      </div>
+    </div>
+
+    <!-- OVERVIEW -->
+    <section id="overview">
+      <div class="sec-head">
+        <h2>1. 两套方案总览对比</h2>
+        <span class="sec-meta">均面向 IG Reels / YouTube Shorts / X</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>维度</th>
+              <th>方案 A：《睡足 8 小时还是头昏》</th>
+              <th>方案 B：《关窗避花粉，屋里却闷得发晕》</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>直击痛点</strong></td>
+              <td>关窗睡足 8 小时醒来仍像宿醉、脑子发沉、上午没精神——其实整晚都在吸高浓度 CO2</td>
+              <td>下午 2:30 居家办公嗓子发干、头闷走神，开窗全是花粉和车流噪音，关窗空气又死气沉沉</td>
+            </tr>
+            <tr>
+              <td><strong>成片时长</strong></td>
+              <td>23 秒（9:16 竖屏，24fps 电影帧率）</td>
+              <td>22 秒（9:16 竖屏，24fps 电影帧率）</td>
+            </tr>
+            <tr>
+              <td><strong>实拍 vs AI 比例</strong></td>
+              <td><strong>65% NAS 实拍</strong>（15.0s） / 35% AI 补镜（8.0s，共 2 镜）</td>
+              <td><strong>68% NAS 实拍</strong>（15.0s） / 32% AI 补镜（7.0s，共 2 镜）</td>
+            </tr>
+            <tr>
+              <td><strong>核心 NAS 原片</strong></td>
+              <td><code>co2实验.mp4</code>（实测 CO2 从 1,936 ppm 红灯一路降到 765 / 542 ppm 绿灯）</td>
+              <td><code>烟雾可视化实验.mp4</code>（48 秒浓烟箱彻底清透）+ <code>pm2.5实验.mp4</code>（窗装实机 131 降至 38）</td>
+            </tr>
+            <tr>
+              <td><strong>光影气质</strong></td>
+              <td>A24 独立片晨间氛围：冷蓝灰未亮卧室暗调 → 真实窗边自然光 → 5400K 清透木桌晨光</td>
+              <td>阴天窗边平光 + 暖屏反光的午后疲惫 → 美术馆级纯灰极简实验箱 → 柔和午后暖斜光书桌</td>
+            </tr>
+            <tr>
+              <td><strong>品牌定位校验</strong></td>
+              <td>主打「关窗引入过滤新风 + 净化器不换气不降 CO2」；无分贝承诺、无医疗宣称</td>
+              <td>主打 FreshFlow Pro「上下推拉窗原位安装、花粉灰尘挡在窗外、密闭空间快速换气过滤」</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CONCEPT A -->
+    <section id="concept-a">
+      <div class="sec-head">
+        <h2>2. 方案 A：《The 8-Hour Hangover》睡足 8 小时还是头昏</h2>
+        <span class="sec-meta">23 秒 · 65% 实拍 / 35% AI · CO2 与睡眠质量</span>
+      </div>
+
+      <div class="director-note">
+        <p><strong>中文大白话思路：</strong>跳过口号与长篇科普。前 4 秒拍大多数人都经历过的糟心瞬间——早上 7 点闹钟响，明明睡够 8 小时，坐在床边揉眼睛还是头重脚轻。第 4 秒直接切到真实卧室窗台上的 FreshFlow，屏幕实测 <code>1,936 ppm</code> 红灯，用 7.5 秒加速实拍亲眼看着数字掉回 <code>542 ppm</code> 绿灯，最后回到清透晨光里的安静深呼吸。整条片像一段有质感的独立短片，看完自然会想：「原来早起犯困是因为屋里缺新风。」</p>
+        <div class="split-bar" aria-label="方案 A 素材占比：65% 实拍，35% AI">
+          <div class="split-real" style="width: 65%"></div>
+          <div class="split-ai" style="width: 35%"></div>
+        </div>
+        <div class="split-legend">
+          <span><span class="dot" style="background: var(--sage)"></span>NAS 实拍原片：15.0s（65%）· <code>co2实验.mp4</code></span>
+          <span><span class="dot" style="background: #9CA6AE"></span>即梦 Seedance 2.5 补镜：8.0s（35%）· 开场 4.0s + 收尾 4.0s</span>
+        </div>
+      </div>
+
+      <h3>实拍原片截帧预览（点击查看大图）</h3>
+      <div class="frame-strip">
+        <figure class="frame-card">
+          <button type="button" data-full="img/co2-red.jpg" data-cap="co2实验.mp4 · 00:08–00:11.5：实机 LED 显示 1936 ppm 红灯（底部黑底时间码将用暗角遮罩无痕盖掉）">
+            <img src="img/co2-red.jpg" alt="FreshFlow 实测 CO2 1936 ppm 红灯截帧">
+          </button>
+          <figcaption>
+            <strong>Shot 2 实拍切入点（00:08）</strong>
+            实机屏幕 1936 ppm 红灯警告。底部黑条用暗色渐隐无痕遮蔽。
+          </figcaption>
+        </figure>
+        <figure class="frame-card">
+          <button type="button" data-full="img/co2-mid.jpg" data-cap="co2实验.mp4 · 00:40 附近：延时加速段，实机读数已降至 765 ppm，外置检测仪同步下行">
+            <img src="img/co2-mid.jpg" alt="FreshFlow 实测 CO2 降至 765 ppm 截帧">
+          </button>
+          <figcaption>
+            <strong>Shot 3 加速中段（00:40）</strong>
+            6 倍速实拍，机身读数降到 765 ppm，灯条由红转暖黄。
+          </figcaption>
+        </figure>
+        <figure class="frame-card">
+          <button type="button" data-full="img/co2-green.jpg" data-cap="co2实验.mp4 · 00:58–01:02：外置检测仪 AQI 25 / CO2 789→542 ppm，机身底部状态灯转为绿色">
+            <img src="img/co2-green.jpg" alt="FreshFlow 实测 CO2 转为绿灯截帧">
+          </button>
+          <figcaption>
+            <strong>Shot 3 尾段转绿（00:58）</strong>
+            状态灯条变绿，外置表与机身同步进入舒适绿区。
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>逐镜脚本与光影机位规格</h3>
+      <div class="shot-list">
+        <article class="shot">
+          <div class="shot-top">
+            <span class="shot-id">SHOT 01 · 00:00 – 00:04（4.0s）</span>
+            <span class="src-tag src-ai">AI 补镜 · Seedance 2.5（720p 试样）</span>
+          </div>
+          <div class="shot-body">
+            <div>
+              <div class="field-label">英文原声 VO（已过 voice_gate）</div>
+              <p class="vo-en">“You slept 8 hours. You didn't even stay up late. So why does your head still feel heavy?”</p>
+              <p class="vo-zh">中文意思：你睡足了 8 个小时，昨晚也没熬夜，可为什么早上起来脑子还是沉甸甸的？</p>
+              <div class="field-label">画面动态字（HyperFrames · 00:00.4–00:03.4）</div>
+              <div class="onscreen-line">8 hours of sleep. Still foggy.</div>
+            </div>
+            <div class="tech-block">
+              <p><strong>画面与调度：</strong>早上 7:02 的紧闭卧室。人物坐在床沿背光侧颜，手肘撑膝盖缓慢揉太阳穴，不看镜头、零表演感。</p>
+              <p><strong>机位与光影：</strong>35mm 变形宽银幕质感（f/1.8 浅景深），冷灰蓝拂晓窗缝散射光（6500K）压低饱和度，床头关灯的深暗部留颗粒质感（Kodak 2383 柔和电影胶片感）。</p>
+              <p><strong>声音设计：</strong>极轻的卧室低频环境底噪 + 手机闹钟刚按停后的寂静 + 一声轻微吐气；人声近麦低语，无背景音乐轰炸。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot">
+          <div class="shot-top">
+            <span class="shot-id">SHOT 02 · 00:04 – 00:07.5（3.5s）</span>
+            <span class="src-tag src-real">NAS 实拍 · co2实验.mp4（00:08.0 – 00:11.5）</span>
+          </div>
+          <div class="shot-body">
+            <div>
+              <div class="field-label">英文原声 VO</div>
+              <p class="vo-en">“With the bedroom window shut all night, CO2 climbs fast. You spend hours breathing the same stale air.”</p>
+              <p class="vo-zh">中文意思：卧室窗户关一整晚，二氧化碳升得很快，你好几个小时都在反复吸同一屋闷掉的旧空气。</p>
+              <div class="field-label">画面动态字（左上安全区 · 实时数据层）</div>
+              <div class="onscreen-line">CO2 1,936 ppm</div>
+            </div>
+            <div class="tech-block">
+              <p><strong>实拍裁切与去黑框：</strong>16:9 原片放大至 142% 并向上平移 11%，让 FreshFlow 银色面板（1936 红灯）与顶部检测仪稳居画面中上部；底部原生黑底时间码 <code>04:24:833</code> 被底部暗色渐隐层（<code>#0C0F12</code> 0%→15% 不透明再 34% 渐透）完全吞没。</p>
+              <p><strong>调色衔接：</strong>实拍原片微降高光刺眼度，轻微拉冷阴影与 Shot 01 衔接，保留红色灯条真实发色。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot">
+          <div class="shot-top">
+            <span class="shot-id">SHOT 03 · 00:07.5 – 00:15.0（7.5s）</span>
+            <span class="src-tag src-real">NAS 实拍 · co2实验.mp4（00:12 – 00:58 · 6x 顺滑加速）</span>
+          </div>
+          <div class="shot-body">
+            <div>
+              <div class="field-label">英文原声 VO</div>
+              <p class="vo-en">“A purifier cleans dust. It doesn't bring in new air. FreshFlow pulls filtered outdoor air inside while the window stays closed.”</p>
+              <p class="vo-zh">中文意思：空气净化器负责清灰尘，没办法给你换进新空气。FreshFlow 能在关着窗的情况下，把过滤后的室外新风送进屋里。</p>
+              <div class="field-label">画面动态字（随实机灯条同步跳动）</div>
+              <div class="onscreen-line">CO2 1,936 ppm → 765 ppm → 542 ppm（画面仅显示单组数字平滑滚降，不用箭头符号）<br>Window shut. Filtered outdoor air in.</div>
+            </div>
+            <div class="tech-block">
+              <p><strong>视觉节奏：</strong>6 倍速平滑延时，观众肉眼看到实机屏幕与外置检测仪数字一路往下掉，机身底部的 LED 状态条从暗红 → 暖黄 → 清翠绿真实变色。</p>
+              <p><strong>声音设计：</strong>切入一缕柔和克制的微风白噪与极低频氛围钢琴单音（A24 风格留白配乐，整体压在人声下 -20 LUFS）。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot">
+          <div class="shot-top">
+            <span class="shot-id">SHOT 04 · 00:15.0 – 00:19.0（4.0s）</span>
+            <span class="src-tag src-real">NAS 实拍 · co2实验.mp4（00:48.0 – 00:52.0 宽景）</span>
+          </div>
+          <div class="shot-body">
+            <div>
+              <div class="field-label">英文原声 VO</div>
+              <p class="vo-en">“The window stays shut, the street stays quiet, and the room finally feels awake when you do.”</p>
+              <p class="vo-zh">中文意思：窗户依旧关着，街上的动静挡在外面，早上你醒来的时候，整个屋子也终于跟着清醒了。</p>
+              <div class="field-label">画面动态字</div>
+              <div class="onscreen-none">本镜不加任何字幕——留 4 秒纯画面，让观众看清机器紧贴上下推拉窗的真实安装形态与窗外晨光。</div>
+            </div>
+            <div class="tech-block">
+              <p><strong>画面要点：</strong>直接用 <code>co2实验.mp4</code> 00:48 处的宽景实拍，展示机器稳稳卡在白色上下推拉窗内、窗扇闭合密封、窗外绿树阳光自然透入。</p>
+              <p><strong>调色过渡：</strong>色温由前段的冷灰逐步回暖至自然晨光中性色（5200K），呼应情绪转晴。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot">
+          <div class="shot-top">
+            <span class="shot-id">SHOT 05 · 00:19.0 – 00:23.0（4.0s）</span>
+            <span class="src-tag src-ai">AI 补镜 · Seedance 2.5（720p 试样）</span>
+          </div>
+          <div class="shot-body">
+            <div>
+              <div class="field-label">英文原声 VO（20.8s 轻声落幅）</div>
+              <p class="vo-en">“FreshFlow by Cozeware.”</p>
+              <p class="vo-zh">中文意思：Cozeware FreshFlow。</p>
+              <div class="field-label">画面动态字（最后 1.8s 底部安全区淡入）</div>
+              <div class="onscreen-line">Cozeware FreshFlow<br>Filtered outdoor air. Window shut.</div>
+            </div>
+            <div class="tech-block">
+              <p><strong>画面与调度：</strong>同一卧室窗边原木书桌。5400K 清透晨光斜洒在桌面和咖啡杯上，同款主角（保持人物着装延续）从容翻开笔记本、轻轻吸一口气，眼神清爽，全程不看镜头、不摆广告笑脸。</p>
+              <p><strong>机位与光影：</strong>50mm 定焦中近景，轻微呼吸感推镜（3% 慢推），干净自然的高光滚落。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONCEPT B -->
+    <section id="concept-b">
+      <div class="sec-head">
+        <h2>3. 方案 B：《Sealed Window, Invisible Dust》关窗避花粉，屋里却闷得发晕</h2>
+        <span class="sec-meta">22 秒 · 68% 实拍 / 32% AI · 过敏季 / 居家办公 + 烟雾清场实证</span>
+      </div>
+
+      <div class="director-note">
+        <p><strong>中文大白话思路：</strong>专打美国过敏季、城市临街和居家办公人群的真实两难——下午两点半脑子发昏、喉咙发干，但一开窗就是花粉、尾气和噪音；不开窗又像坐在闷罐里。第 4 秒切入极有视觉冲击力的真实「亚克力透明箱浓烟实验」：居中竖屏裁切天然切掉黑框，一箱白茫茫的烟在 48 秒真实时间里被吸得通透见底，再顺滑切回真实窗台上的 FreshFlow Pro 实拍。全程不靠台词吹牛，光看浓烟消失的画面就能让人停下来看完。</p>
+        <div class="split-bar" aria-label="方案 B 素材占比：68% 实拍，32% AI">
+          <div class="split-real" style="width: 68%"></div>
+          <div class="split-ai" style="width: 32%"></div>
+        </div>
+        <div class="split-legend">
+          <span><span class="dot" style="background: var(--sage)"></span>NAS 实拍原片：15.0s（68%）· <code>烟雾可视化实验.mp4</code> 9.5s + <code>pm2.5实验.mp4</code> 5.5s</span>
+          <span><span class="dot" style="background: #9CA6AE"></span>即梦 Seedance 2.5 补镜：7.0s（32%）· 开场 4.0s + 收尾 3.0s</span>
+        </div>
+      </div>
+
+      <h3>实拍原片截帧预览（点击查看大图）</h3>
+      <div class="frame-strip">
+        <figure class="frame-card">
+          <button type="button" data-full="img/smoke-opaque.jpg" data-cap="烟雾可视化实验.mp4 · 00:41：透明箱内浓烟完全不透光，居中 9:16 裁切会天然切掉顶部黑框和底部 2x SPEED">
+            <img src="img/smoke-opaque.jpg" alt="烟雾可视化实验满箱白烟截帧">
+          </button>
+          <figcaption>
+            <strong>Shot 2 起点（00:41）</strong>
+            满箱白雾不透光。9:16 居中裁切天然去掉上下原片字。
+          </figcaption>
+        </figure>
+        <figure class="frame-card">
+          <button type="button" data-full="img/smoke-mid.jpg" data-cap="烟雾可视化实验.mp4 · 00:48：开机后烟雾剧烈翻涌变薄，机身轮廓迅速浮现">
+            <img src="img/smoke-mid.jpg" alt="烟雾可视化实验清场中段截帧">
+          </button>
+          <figcaption>
+            <strong>Shot 2 中段（00:48）</strong>
+            烟雾肉眼可见迅速变薄，FreshFlow 机身清晰浮出。
+          </figcaption>
+        </figure>
+        <figure class="frame-card">
+          <button type="button" data-full="img/smoke-clear.jpg" data-cap="烟雾可视化实验.mp4 · 00:61：不到 50 秒真实时间，透明箱彻底清澈见底">
+            <img src="img/smoke-clear.jpg" alt="烟雾可视化实验清澈见底截帧">
+          </button>
+          <figcaption>
+            <strong>Shot 2 终点（00:61）</strong>
+            48 秒实测时间彻底清透，视觉冲击力极强。
+          </figcaption>
+        </figure>
+        <figure class="frame-card">
+          <button type="button" data-full="img/pm25-green.jpg" data-cap="pm2.5实验.mp4 · 01:30：切回真实家居窗台，FreshFlow Pro 稳坐闭合的上下推拉窗中，读数降到 38 转绿">
+            <img src="img/pm25-green.jpg" alt="FreshFlow Pro 窗装 PM2.5 实拍转绿截帧">
+          </button>
+          <figcaption>
+            <strong>Shot 3 窗装实证（01:30）</strong>
+            从实验箱切回真实居家上下推拉窗，红灯降绿。
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>逐镜脚本与光影机位规格</h3>
+      <div class="shot-list">
+        <article class="shot">
+          <div class="shot-top">
+            <span class="shot-id">SHOT 01 · 00:00 – 00:04（4.0s）</span>
+            <span class="src-tag src-ai">AI 补镜 · Seedance 2.5（720p 试样）</span>
+          </div>
+          <div class="shot-body">
+            <div>
+              <div class="field-label">英文原声 VO（已过 voice_gate）</div>
+              <p class="vo-en">“It's 2:30 p.m. Your throat feels scratchy, your focus is gone, and opening the window only brings in pollen and street noise.”</p>
+              <p class="vo-zh">中文意思：下午两点半，嗓子发干、注意力早就散了，可一开窗进来的全是花粉和马路噪音。</p>
+              <div class="field-label">画面动态字（00:00.4–00:03.2）</div>
+              <div class="onscreen-line">2:30 p.m. Window shut. Room feels thick.</div>
+            </div>
+            <div class="tech-block">
+              <p><strong>画面与调度：</strong>下午紧闭窗边的居家书桌。主角对着笔记本微微皱眉、轻捏鼻梁，侧头看了一眼窗外刮风晃动的树影（暗示花粉与噪音），无奈回头继续盯屏幕。</p>
+              <p><strong>机位与光影：</strong>35mm 轻微手持呼吸感，阴天冷灰窗光（5800K）与暖色电脑屏幕光在面部形成细微冷暖反差，整体偏低对比闷感。</p>
+              <p><strong>声音设计：</strong>闷在玻璃外的远景车声、几下缓慢的键盘敲击声 + 轻咳清嗓。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot">
+          <div class="shot-top">
+            <span class="shot-id">SHOT 02 · 00:04 – 00:13.5（9.5s）</span>
+            <span class="src-tag src-real">NAS 实拍 · 烟雾可视化实验.mp4（00:40 – 00:62 · 2.3x 顺滑加速）</span>
+          </div>
+          <div class="shot-body">
+            <div>
+              <div class="field-label">英文原声 VO</div>
+              <p class="vo-en">“When a room stays sealed, fine dust and stale air just sit there with you. Watch what happens when FreshFlow starts moving filtered air through the space.”</p>
+              <p class="vo-zh">中文意思：屋子一关死，细灰和闷气就一直陪着你待在原地。看看 FreshFlow 开始把过滤后的空气带起来时，画面会发生什么。</p>
+              <div class="field-label">画面动态字（左上角极简计时，同步实拍真实耗时）</div>
+              <div class="onscreen-line">Chamber test. 48 seconds elapsed.（实时从 00:00 跳到 00:48）</div>
+            </div>
+            <div class="tech-block">
+              <p><strong>实拍裁切与天然去黑框：</strong><code>烟雾可视化实验.mp4</code> 里的透明箱居中位于 <code>x=33%–70%, y=20%–91%</code>，原生黑底时间码在顶部 <code>y=2%–14%</code>，<code>2x SPEED</code> 在底部 <code>y=92%–98%</code>。竖屏 9:16 居中微放大 1.18 倍后，上下原生字被 100% 裁到画外，得到零杂质的极简美术馆风实拍画面！</p>
+              <p><strong>调色质感：</strong>轻微压深黑丝绒桌布、提亮亚克力边缘反光，让白雾消散的层次像 Dieter Rams / Braun 工业设计纪录片。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot">
+          <div class="shot-top">
+            <span class="shot-id">SHOT 03 · 00:13.5 – 00:19.0（5.5s）</span>
+            <span class="src-tag src-real">NAS 实拍 · pm2.5实验.mp4（00:28–00:31 切 01:28–01:30.5）</span>
+          </div>
+          <div class="shot-body">
+            <div>
+              <div class="field-label">英文原声 VO</div>
+              <p class="vo-en">“FreshFlow Pro fits right in a vertical sliding window. Pollen and dust stay outside, and your room gets steady filtered air while the window stays shut.”</p>
+              <p class="vo-zh">中文意思：FreshFlow Pro 直接装在上下推拉窗里。花粉和灰尘挡在窗外，窗户不用开缝，屋里也能持续换进过滤后的新风。</p>
+              <div class="field-label">画面动态字（底部安全区单行说明）</div>
+              <div class="onscreen-line">Vertical sliding window fit. Window stays shut.</div>
+            </div>
+            <div class="tech-block">
+              <p><strong>实拍剪辑点：</strong>前 2.5s 取 <code>pm2.5实验.mp4</code> 00:28 近景（红灯读数 131），硬切或 6 帧叠化到 01:28 宽景（读数降至 38 转黄绿灯、整机稳卡在闭合窗扇里）。同样用底部暗色渐隐层无痕覆盖底部时间码。</p>
+              <p><strong>声音设计：</strong>空气流动的轻柔吸气声自然过渡到干净的环境余韵。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot">
+          <div class="shot-top">
+            <span class="shot-id">SHOT 04 · 00:19.0 – 00:22.0（3.0s）</span>
+            <span class="src-tag src-ai">AI 补镜 · Seedance 2.5（720p 试样）</span>
+          </div>
+          <div class="shot-body">
+            <div>
+              <div class="field-label">英文原声 VO（20.0s 轻声落幅）</div>
+              <p class="vo-en">“Cozeware FreshFlow Pro.”</p>
+              <p class="vo-zh">中文意思：Cozeware FreshFlow Pro。</p>
+              <div class="field-label">画面动态字（最后 1.6s 淡入）</div>
+              <div class="onscreen-line">Cozeware FreshFlow Pro<br>Fresh air in. Pollen out.</div>
+            </div>
+            <div class="tech-block">
+              <p><strong>画面与调度：</strong>下午三点半，干净柔和的斜阳照在书桌一角。50mm 浅景深特写：主角肩膀放松，手指平稳回到键盘敲字，玻璃杯里的水微微反光，一派清爽安静。</p>
+              <p><strong>结尾留白：</strong>不加「Buy Now / Link in Bio」廉价大按钮，靠平台置顶评论与主页链接承接。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TYPOGRAPHY & VISUAL SPECS -->
+    <section id="specs">
+      <div class="sec-head">
+        <h2>4. 字幕决策、排版与后期硬规格</h2>
+        <span class="sec-meta">1080 × 1920 竖屏画布 · HyperFrames 合成标准</span>
+      </div>
+
+      <div class="spec-grid">
+        <div class="phone-frame" aria-label="9:16 手机安全区与字幕排版示意">
+          <img class="phone-bg" src="img/co2-red.jpg" alt="竖屏安全区底图示例">
+          <div class="phone-mask"></div>
+          <div class="zone-top">顶部状态栏禁区（0% – 12%）</div>
+          <div class="zone-telemetry">
+            <div class="tel-kicker">LIVE TEST · CO2</div>
+            <div class="tel-num"><span class="tel-dot"></span>1,936 ppm</div>
+          </div>
+          <div class="zone-sub">Window shut. Filtered outdoor air in.</div>
+          <div class="zone-right">平台右侧按钮避让区</div>
+          <div class="zone-bottom">底部 19% 暗色渐隐区（吞没原片黑条 + 避开平台文案遮挡）</div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>规格项</th>
+                <th>精确参数（基于 1080 × 1920 画布）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>要不要加全程 VO 字幕？</strong></td>
+                <td><strong>不加传统全程黄色/大块跟读字幕。</strong>只在 3 个关键节点出极简字：① 前 3 秒痛点钩子（抓静音刷屏）；② 实拍实验段实时数据/计时；③ 结尾 1.8 秒品牌落版。如果 IG/YouTube 需要无障碍字幕，走平台自带 CC 轨道，不把整条电影感画面糊死。</td>
+              </tr>
+              <tr>
+                <td><strong>字体搭配</strong></td>
+                <td>锚点文案与落版：<code>Plus Jakarta Sans</code> Medium (500)，字距 <code>-0.01em</code>；<br>实验读数与计时器：<code>JetBrains Mono</code> Medium (500)，强制 <code>font-variant-numeric: tabular-nums</code>（数字跳动不左右晃动）。</td>
+              </tr>
+              <tr>
+                <td><strong>字号（px）</strong></td>
+                <td>实验大读数：<code>64px</code>；标签小字：<code>24px</code>（大写，字距 <code>0.12em</code>）；<br>锚点与落版句：<code>38px</code>（行高 <code>1.32</code>），单行不超过 7 个英文词。</td>
+              </tr>
+              <tr>
+                <td><strong>色彩与透明度</strong></td>
+                <td>主字色：暖纸白 <code>#F4F2EC</code>，透明度 <code>92%</code>（不用刺眼纯白 <code>#FFFFFF</code>）；<br>次级标签：<code>#F4F2EC</code> 透明度 <code>72%</code>；CO2 警戒点：<code>#D95B5B</code>；达标绿点：<code>#4BA37B</code>。</td>
+              </tr>
+              <tr>
+                <td><strong>安全区坐标</strong></td>
+                <td>数据层：<code>Y: 14% – 22%</code>，<code>X: 72px</code> 左对齐，右侧严格留空 <code>160px</code> 避开点赞/评论图标；<br>锚点/落版层：<code>Y: 73% – 79%</code>，避开底部 20% 平台标题与进度条遮挡。</td>
+              </tr>
+              <tr>
+                <td><strong>阴影与入场动效</strong></td>
+                <td>阴影：极轻柔 <code>0 2px 14px rgba(0, 0, 0, 0.42)</code>（严禁黑描边、严禁荧光底块）；<br>入场缓动：<code>cubic-bezier(0.22, 1, 0.36, 1)</code>，280ms 淡入并上浮 8px，退场 200ms 轻淡出。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="info-card">
+          <h4>原片黑底时间码处理（0 违和感）</h4>
+          <ul>
+            <li><strong>co2实验.mp4 &amp; pm2.5实验.mp4：</strong>原生黑条在画面最底部居中（<code>y=84%–97%</code>）。竖屏放大 1.42 倍上移后，配合底部 <code>#0C0F12</code> 暗色线性渐隐，黑条完全消失，同时给结尾安全区留出克制的电影暗角。</li>
+            <li><strong>烟雾可视化实验.mp4：</strong>原生黑条在顶部、<code>2x SPEED</code> 在底部，透明实验箱恰好居正中。9:16 居中裁切直接把上下文字全部切在画面之外，无需任何遮盖或修补。</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h4>调色与声音统一标准</h4>
+          <ul>
+            <li><strong>画面质感：</strong>24fps 电影帧率输出；实拍 30fps 原片做干净帧率转换并统一加极轻微 35mm 细腻颗粒（3% 强度），抹平实拍与 AI 补镜之间的数码断层。</li>
+            <li><strong>声音响度：</strong>人声响度目标 <code>-16 LUFS</code>，环境底噪与克制配乐压至 <code>-34 LUFS</code> 以下；成片交付前必跑 <code>video-sound-check</code> 查爆音、静音与口播节奏。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREDITS & EXECUTION PLAN -->
+    <section id="credits">
+      <div class="sec-head">
+        <h2>5. 过审后的省积分试样与交付流程</h2>
+        <span class="sec-meta">遵循 Oliver 18:50 铁律 · 确认前 0 消耗</span>
+      </div>
+      <div class="two-col">
+        <div class="info-card">
+          <h4>第一步：即梦 720p 省积分试样（郭旭东技巧）</h4>
+          <ul>
+            <li>两套方案各只需要生成 <strong>2 段 3–4 秒的 AI 补镜</strong>（卧室早起/清晨书桌，或午后办公/清爽键盘），其余 65%–68% 全部用现成 NAS 实拍，直接省掉大半生成成本。</li>
+            <li>提交 Seedance 2.5 时统一先跑 <strong>720p</strong>，并附带一段 2 秒竖屏黑屏参考视频（<code>720x1280, 24fps</code>）压低积分消耗；确认动态和光影达到电影质感后，才转正片。</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h4>第二步：HyperFrames 合成 + 独立严审</h4>
+          <ul>
+            <li>过审的补镜与实拍原片进 HyperFrames 精确对齐时间轴，叠加上面定好的极简动态字与 CO2 / 计时读数。</li>
+            <li>成片导出后走独立 <code>video-sound-check</code> + 逐秒抽帧实看：一旦发现台词僵、字幕丑、穿帮或 AI 味重，当场打回重做，绝不凑数交付。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="lightbox" aria-label="实拍原片大图预览">
+    <div class="lb-inner">
+      <img id="lb-img" src="" alt="">
+      <div class="lb-bar">
+        <span id="lb-cap"></span>
+        <button type="button" class="lb-close" id="lb-close">关闭</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    const dlg = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lb-img");
+    const lbCap = document.getElementById("lb-cap");
+    document.querySelectorAll("[data-full]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        lbImg.src = btn.getAttribute("data-full");
+        lbImg.alt = btn.getAttribute("data-cap") || "";
+        lbCap.textContent = btn.getAttribute("data-cap") || "";
+        dlg.showModal();
+      });
+    });
+    document.getElementById("lb-close").addEventListener("click", () => dlg.close());
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+  </script>
+</body>
+</html>
