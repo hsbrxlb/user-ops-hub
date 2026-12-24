@@ -11,7 +11,7 @@
 <link href="base.css?v=hub27" rel="stylesheet"/>
 <link href="theme.css?v=hub27" rel="stylesheet"/>
 <link href="hub-refresh.css?v=hub30" rel="stylesheet"/>
-<link href="video-storyboards.css?v=vs3" rel="stylesheet"/>
+<link href="video-storyboards.css?v=vs4" rel="stylesheet"/>
 </head>
 <body data-page="video-oedro-projector-worklight" data-nav-parent="video-storyboards">
 <a class="skip-link" href="#content">跳到正文</a>
@@ -101,29 +101,51 @@
     <h1>OEDRO 透镜工作灯对比</h1>
   </header>
 
-  <section class="video-hero-panel" aria-label="成片预览">
-    <div class="video-player-frame">
-      <video controls playsinline preload="metadata" poster="assets/video-storyboards/oedro-projector-worklight/final-poster.jpg">
-        <source src="assets/video-storyboards/oedro-projector-worklight/final-preview.mp4" type="video/mp4">
-      </video>
+  <section class="video-ab-panel" aria-label="音轨 A/B 对比预览">
+    <div class="video-ab-head">
+      <h2>音轨 A/B 公平对比 · OEORL-2001 20s 雨夜正片</h2>
+      <p class="video-ab-sub">完全相同 1080×1920 画面与字幕，仅替换音轨；两版已统一响度至 -12.5 LUFS（防音量作弊）</p>
     </div>
-    <div class="video-hero-meta">
-      <h2>成片预览 · OEORL-2001 雨夜对比正片（带声）</h2>
-      <div class="video-meta-specs">
-        <span class="video-spec-tag">9:16 · 1080×1920</span>
-        <span class="video-spec-tag">20.0s · 24fps</span>
-        <span class="video-spec-tag">-12.5 LUFS · -1.2 dBTP</span>
-        <span class="video-spec-tag">Seedance 2.6 + HyperFrames</span>
-      </div>
-      <ul class="video-notes-list">
-        <li><strong>画面锚定：</strong>7 镜全由下方已审核分镜图做首帧锚定（Seedance 2.6 1080P），镜 3/5/7 锁死 OEORL-2001 五穹顶实体外观，零屏幕界面、零模型乱码字。</li>
-        <li><strong>字幕审美：</strong>摒弃 TikTok 大白字/黑边/黄底胶囊，采用汽车暗调电影感极简标题——上 1/3 暗部安全区落位（避开 IG/TikTok/Shorts 顶栏、右栏和底栏 UI），微距等宽副标 + 柔和渐变护底，绝不遮挡水平截止线。</li>
-        <li><strong>立体声配声：</strong>融合 7 镜原生同步拟音（开关机械咔哒、雨打车顶、碎石泥路、泥靴踩水洼）+ Dreamina SeedMusic 1.0 暗调工业感器乐底噪，分镜毫秒对位混音，过 <code>video-sound-check</code> 零静音零削波。</li>
-        <li><strong>反手搓与口吻质检：</strong>直接复用 HyperFrames 官方 Registry 组件（<code>grain-overlay</code>、<code>vignette</code>、<code>tracking-in</code>、<code>soft-blur-in</code>）；全部画面英文已过 <code>voice_gate.py --brand OEDRO --channel social</code> 与 9/9 WCAG AA 对比度检测。</li>
-      </ul>
-      <div class="video-actions">
-        <a class="video-download-link" href="assets/video-storyboards/oedro-projector-worklight/final-preview.mp4" download="oedro-projector-worklight-oeorl2001.mp4">下载预览 MP4</a>
-      </div>
+    <div class="video-ab-grid">
+      <article class="video-ab-card">
+        <div class="video-ab-card-head">
+          <div class="video-ab-label"><span class="video-ab-badge">A 版</span>即梦原生拟音 + SeedMusic 配乐</div>
+          <p class="video-ab-desc">Seedance 2.6 分镜原声 + 器乐混音，声场偏居中（L/R +0.85），动态平缓（3.8 LU）。</p>
+        </div>
+        <div class="video-player-frame">
+          <video controls playsinline preload="metadata" poster="assets/video-storyboards/oedro-projector-worklight/final-poster.jpg">
+            <source src="assets/video-storyboards/oedro-projector-worklight/final-preview.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="video-meta-specs">
+          <span class="video-spec-tag">-12.5 LUFS · -1.2 dBTP</span>
+          <span class="video-spec-tag">LRA 3.8 LU</span>
+          <span class="video-spec-tag">Side/Mid -10.8 dB</span>
+        </div>
+        <div class="video-actions">
+          <a class="video-download-link" href="assets/video-storyboards/oedro-projector-worklight/final-preview.mp4" download="oedro-projector-worklight-oeorl2001-A-dreamina.mp4">下载 A 版 MP4</a>
+        </div>
+      </article>
+
+      <article class="video-ab-card is-new">
+        <div class="video-ab-card-head">
+          <div class="video-ab-label"><span class="video-ab-badge">B 版 · 新</span>ChatGPT 6.3 Astra 立体声分层生成</div>
+          <p class="video-ab-desc">OpenAI 原生 Sound 48kHz/24-bit 立体声，宽声场（L/R +0.62），1.21s 开关与 15.21s 踩水点位精准。</p>
+        </div>
+        <div class="video-player-frame">
+          <video controls playsinline preload="metadata" poster="assets/video-storyboards/oedro-projector-worklight/final-poster.jpg">
+            <source src="assets/video-storyboards/oedro-projector-worklight/final-preview-codex-stereo.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="video-meta-specs">
+          <span class="video-spec-tag">-12.5 LUFS · -1.2 dBTP</span>
+          <span class="video-spec-tag">LRA 5.8 LU</span>
+          <span class="video-spec-tag">Side/Mid -6.1 dB</span>
+        </div>
+        <div class="video-actions">
+          <a class="video-download-link" href="assets/video-storyboards/oedro-projector-worklight/final-preview-codex-stereo.mp4" download="oedro-projector-worklight-oeorl2001-B-codex-stereo.mp4">下载 B 版 MP4</a>
+        </div>
+      </article>
     </div>
   </section>
 
