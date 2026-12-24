@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <title>X / Threads 样稿（图文对照）· 12-24</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f5f0;
+      --ink: #1e1c19;
+      --muted: #5d564e;
+      --rule: #d8d2c6;
+      --oedro: #8a3f1b;
+      --cozeware: #2d5c4e;
+      --surface: #ece9e1;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 15px/1.65 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    }
+
+    main {
+      width: min(100% - 40px, 980px);
+      margin-inline: auto;
+      padding: 48px 0 72px;
+    }
+
+    header {
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--ink);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(22px, 3vw, 28px);
+      font-weight: 650;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .sample {
+      display: grid;
+      grid-template-columns: minmax(260px, 360px) 1fr;
+      gap: 32px;
+      padding: 36px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .photo-wrap {
+      display: block;
+      text-decoration: none;
+    }
+
+    .photo-wrap img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+    }
+
+    .sample-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .brand {
+      font-size: 13px;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .brand.oedro { color: var(--oedro); }
+    .brand.cozeware { color: var(--cozeware); }
+
+    .copy-btn {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: transparent;
+      color: var(--ink);
+      font: 500 12px/1 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      padding: 7px 12px;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--ink);
+    }
+
+    .en {
+      margin: 0 0 18px;
+      font-size: 18px;
+      line-height: 1.5;
+      font-weight: 450;
+      letter-spacing: -0.005em;
+    }
+
+    .zh {
+      margin: 0 0 18px;
+      padding-left: 14px;
+      border-left: 2px solid var(--rule);
+      color: #3a352f;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .note {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    footer {
+      padding-top: 24px;
+      color: var(--muted);
+      font-size: 12.5px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    @media (max-width: 720px) {
+      main {
+        width: min(100% - 28px, 980px);
+        padding: 28px 0 48px;
+      }
+      .sample {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 28px 0;
+      }
+      .en {
+        font-size: 16.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>X / Threads 样稿（配图 · 英文 · 中文）</h1>
+      <p class="meta">2026-12-24 · OEDRO 2 条 / Cozeware 2 条 · OpenAI Image API 2.6 实耗 $0.23</p>
+    </header>
+
+    <section class="sample" id="oedro-1">
+      <a class="photo-wrap" href="img/oedro-steps-1224.jpg" target="_blank" rel="noopener">
+        <img src="img/oedro-steps-1224.jpg" width="1152" height="1440" alt="OEDRO 双阶下沉踏板实拍感配图">
+      </a>
+      <div>
+        <div class="sample-head">
+          <span class="brand oedro">OEDRO · 01 · 下沉踏板</span>
+          <button class="copy-btn" type="button" data-copy="en-oedro-1">复制英文</button>
+        </div>
+        <p class="en" id="en-oedro-1">Tall trucks and SUVs look great until your shorter passenger tries to climb in after dinner. These 2-stair bolt-on steps drop 3.5 inches, hold up to 550 lbs per side, and bolt straight into factory holes with no drilling. What are you stepping into right now?</p>
+        <p class="zh">高底盘皮卡和 SUV 看起来很帅，但个子娇小的乘客吃完晚饭上车就费劲了。这款双阶免打孔踏板下沉 3.5 英寸，单侧承重 550 磅，直接锁原厂孔位。你现在开的是什么车？</p>
+        <p class="note">已把原稿里的 “your mom” 改为 “your shorter passenger”，并补上 SUV 场景。配图以本机 OEDRO F-150 踏板官方图锚定，成本 $0.059。</p>
+      </div>
+    </section>
+
+    <section class="sample" id="oedro-2">
+      <a class="photo-wrap" href="img/oedro-liners-1224.jpg" target="_blank" rel="noopener">
+        <img src="img/oedro-liners-1224.jpg" width="1152" height="1440" alt="OEDRO SUV 全天候脚垫与 10mm 空套筒槽">
+      </a>
+      <div>
+        <div class="sample-head">
+          <span class="brand oedro">OEDRO · 02 · SUV 脚垫 &amp; 用车梗</span>
+          <button class="copy-btn" type="button" data-copy="en-oedro-2">复制英文</button>
+        </div>
+        <p class="en" id="en-oedro-2">Winter rule for the garage: wet boots stay on the tray, slush stays off the SUV carpet, and the 10 mm socket still refuses to show up until you buy a spare.</p>
+        <p class="zh">冬天车库铁律：湿靴子停在脚垫托盘里，雪泥别沾 SUV 地毯，而那颗 10mm 套筒永远要等你买了备用的才会自己现身。</p>
+        <p class="note">面向日常 SUV / 轿车车主，不局限于皮卡。配图以 Crosstrek 脚垫官方图锚定，红色套筒架留空一格呼应 10mm 梗，成本 $0.060。</p>
+      </div>
+    </section>
+
+    <section class="sample" id="cozeware-1">
+      <a class="photo-wrap" href="img/cozeware-freshflow-1224.jpg" target="_blank" rel="noopener">
+        <img src="img/cozeware-freshflow-1224.jpg" width="1152" height="1440" alt="Cozeware FreshFlow 装在关闭的卧室推拉窗上">
+      </a>
+      <div>
+        <div class="sample-head">
+          <span class="brand cozeware">Cozeware · 01 · FreshFlow</span>
+          <button class="copy-btn" type="button" data-copy="en-cz-1">复制英文</button>
+        </div>
+        <p class="en" id="en-cz-1">3 p.m. in a closed-up bedroom and the air feels thick enough to slice. Cracking a window lets the freeze straight in, so FreshFlow pulls filtered outdoor air through while the sash stays shut.</p>
+        <p class="zh">下午三点关着窗的卧室闷得像能切开一样。开条窗缝冷风直往里灌，FreshFlow 能在窗户关紧的情况下把过滤后的室外新风引进来。</p>
+        <p class="note">保持新风机定位（关窗引进过滤室外新风，非净化器）。配图以 FreshFlow 实拍 3/4 图锚定，过窗桥压在关闭下窗扇下，成本 $0.059。</p>
+      </div>
+    </section>
+
+    <section class="sample" id="cozeware-2">
+      <a class="photo-wrap" href="img/cozeware-coats-1224.jpg" target="_blank" rel="noopener">
+        <img src="img/cozeware-coats-1224.jpg" width="1152" height="1440" alt="冬天木椅上堆着两件外套和一条围巾，旁边是结霜推拉窗">
+      </a>
+      <div>
+        <div class="sample-head">
+          <span class="brand cozeware">Cozeware · 02 · 居家小梗</span>
+          <button class="copy-btn" type="button" data-copy="en-cz-2">复制英文</button>
+        </div>
+        <p class="en" id="en-cz-2">Winter house rule: the chair holding 2 coats and a scarf belongs to the coats now. Also, the back of your hand near the window latch is still the cheapest draft detector in town.</p>
+        <p class="zh">冬天居家铁律：堆着 2 件外套和 1 条围巾的那把椅子，现在归外套所有了。另外，把手背凑到窗锁旁边，依然是最便宜好用的漏风检测仪。</p>
+        <p class="note">审图时发现画面为 2 件外套 + 1 条围巾，已同步修正英文数字（原 “3 coats”）。无产品强植，成本 $0.051。</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>全部 4 条英文均已通过 voice_gate.py</span>
+      <span>临时审稿页（noindex，未入导航），用完可删</span>
+    </footer>
+  </main>
+
+  <script>
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = document.getElementById(btn.dataset.copy);
+        if (!target) return;
+        navigator.clipboard.writeText(target.innerText.trim()).then(() => {
+          const old = btn.textContent;
+          btn.textContent = '已复制';
+          setTimeout(() => { btn.textContent = old; }, 1400);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
