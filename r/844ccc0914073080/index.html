@@ -235,8 +235,8 @@
       font-variant-numeric: tabular-nums;
     }
 
-    /* Lightbox */
-    .lightbox {
+    /* Lightbox (prefixed mlb-* to avoid class collision with shared lightbox.js) */
+    .mlightbox {
       position: fixed;
       inset: 0;
       z-index: 100;
@@ -245,14 +245,14 @@
       align-items: center;
       justify-content: center;
       padding: 28px 64px;
-      background: rgba(20, 18, 15, 0.92);
+      background: rgba(20, 18, 15, 0.94);
     }
 
-    .lightbox[hidden] {
+    .mlightbox[hidden] {
       display: none;
     }
 
-    .lightbox-img {
+    .mlb-img {
       max-width: min(92vw, 1180px);
       max-height: 82vh;
       width: auto;
@@ -261,46 +261,50 @@
       background: var(--surface);
     }
 
-    .lightbox-caption {
+    .mlb-caption {
       margin: 14px 0 0;
       color: #f6f5f0;
       font-size: 14px;
       text-align: center;
     }
 
-    .lb-close,
-    .lb-nav {
+    .mlb-close,
+    .mlb-nav {
       position: fixed;
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
       border: 0;
-      background: transparent;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.16);
       color: #f6f5f0;
       cursor: pointer;
       line-height: 1;
-      padding: 12px;
-      opacity: 0.85;
+      padding: 0;
     }
 
-    .lb-close:hover,
-    .lb-nav:hover,
-    .lb-close:focus-visible,
-    .lb-nav:focus-visible {
-      opacity: 1;
+    .mlb-close:hover,
+    .mlb-nav:hover,
+    .mlb-close:focus-visible,
+    .mlb-nav:focus-visible {
+      background: rgba(255, 255, 255, 0.28);
     }
 
-    .lb-close {
+    .mlb-close {
       top: 14px;
       right: 18px;
-      font-size: 34px;
+      font-size: 28px;
     }
 
-    .lb-nav {
+    .mlb-nav {
       top: 50%;
       transform: translateY(-50%);
-      font-size: 46px;
+      font-size: 32px;
     }
 
-    .lb-prev { left: 12px; }
-    .lb-next { right: 12px; }
+    .mlb-prev { left: 16px; }
+    .mlb-next { right: 16px; }
 
     @media (max-width: 900px) {
       .final-grid {
@@ -332,17 +336,18 @@
         grid-template-columns: 1fr;
       }
 
-      .lightbox {
+      .mlightbox {
         padding: 20px 14px;
       }
 
-      .lb-nav {
-        font-size: 36px;
-        padding: 8px;
+      .mlb-nav {
+        width: 42px;
+        height: 42px;
+        font-size: 28px;
       }
 
-      .lb-prev { left: 4px; }
-      .lb-next { right: 4px; }
+      .mlb-prev { left: 8px; }
+      .mlb-next { right: 8px; }
     }
   </style>
 </head>
@@ -647,12 +652,12 @@
     </details>
   </main>
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="大图预览" hidden>
-    <button class="lb-close" id="lb-close" type="button" aria-label="关闭">&times;</button>
-    <button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="上一张">&#8249;</button>
-    <img class="lightbox-img" id="lb-img" src="" alt="">
-    <p class="lightbox-caption" id="lb-caption"></p>
-    <button class="lb-nav lb-next" id="lb-next" type="button" aria-label="下一张">&#8250;</button>
+  <div class="mlightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="大图预览" hidden>
+    <button class="mlb-close" id="lb-close" type="button" aria-label="关闭">&times;</button>
+    <button class="mlb-nav mlb-prev" id="lb-prev" type="button" aria-label="上一张">&#8249;</button>
+    <img class="mlb-img" id="lb-img" src="" alt="">
+    <p class="mlb-caption" id="lb-caption"></p>
+    <button class="mlb-nav mlb-next" id="lb-next" type="button" aria-label="下一张">&#8250;</button>
   </div>
 
   <script>
