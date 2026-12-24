@@ -91,6 +91,13 @@
       "parent": "video-storyboards"
     },
     {
+      "id": "video-oedro-projector-worklight",
+      "label": "OEDRO 透镜工作灯对比",
+      "file": "video-oedro-projector-worklight.html",
+      "group": "社媒内容",
+      "parent": "video-storyboards"
+    },
+    {
       "id": "skills",
       "label": "可复用Skills",
       "file": "skills.html",
