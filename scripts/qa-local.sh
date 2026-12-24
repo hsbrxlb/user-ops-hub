@@ -24,7 +24,9 @@ root=$PWD
 changed_light=1
 if [[ $# == 0 ]]; then
   # Auto-shrink public images over the size limit (originals go to build-artifacts/originals, git-ignored).
-  python3 -B scripts/compress-public-images.py
+  py_pil=python3
+  "$py_pil" -c 'import PIL' 2>/dev/null || { [[ -x /usr/bin/python3 ]] && /usr/bin/python3 -c 'import PIL' 2>/dev/null && py_pil=/usr/bin/python3; }
+  "$py_pil" -B scripts/compress-public-images.py
   git diff --quiet refs/remotes/origin/main -- apps/light-research 2>/dev/null && changed_light=0
 elif [[ $# == 2 ]]; then
   git diff --quiet "$1" "$2" -- apps/light-research 2>/dev/null && changed_light=0
@@ -88,10 +90,104 @@ if [[ $changed_light == 1 ]]; then
   rsync -a --exclude=node_modules --exclude='.next*' "$srcdir/apps/light-research" "$lr_src/apps/"
   ( light_research "$lr_src" "$jobs_dir" ) >"$jobs_dir/light.log" 2>&1 & light_pid=$!
 fi
+browser_audit_gate() {
+  local audit_script="${HOME:-}/.agents/skills/webpage-check/scripts/audit_page.py"
+  [[ -f $audit_script ]] || return 0
+  local audit_py=''
+  if command -v python3 >/dev/null 2>&1 && python3 -c 'import playwright' 2>/dev/null; then
+    audit_py=python3
+  elif [[ -x /usr/bin/python3 ]] && /usr/bin/python3 -c 'import playwright' 2>/dev/null; then
+    audit_py=/usr/bin/python3
+  else
+    return 0
+  fi
+
+  local -a raw_html=()
+  if [[ $# == 2 ]]; then
+    while IFS= read -r f; do
+      [[ -n $f ]] && raw_html+=("$f")
+    done < <(git diff --name-only --diff-filter=AM "$1" "$2" -- '*.html' 2>/dev/null || true)
+  else
+    if git rev-parse --verify -q refs/remotes/origin/main >/dev/null 2>&1; then
+      while IFS= read -r f; do
+        [[ -n $f ]] && raw_html+=("$f")
+      done < <(git diff --name-only --diff-filter=AM refs/remotes/origin/main...HEAD -- '*.html' 2>/dev/null || true)
+    fi
+    while IFS= read -r f; do
+      [[ -n $f ]] && raw_html+=("$f")
+    done < <(git diff --name-only --diff-filter=AM HEAD -- '*.html' 2>/dev/null || true)
+    while IFS= read -r f; do
+      [[ -n $f ]] && raw_html+=("$f")
+    done < <(git ls-files --others --exclude-standard -- '*.html' 2>/dev/null || true)
+  fi
+
+  local -a targets=()
+  local seen_list='|' f
+  for f in "${raw_html[@]+"${raw_html[@]}"}"; do
+    [[ $seen_list == *"|$f|"* ]] && continue
+    seen_list+="$f|"
+    [[ -f "$scratch/public-dist/$f" ]] || continue
+    targets+=("$f")
+    if (( ${#targets[@]} >= 3 )); then break; fi
+  done
+
+  [[ ${#targets[@]} -gt 0 ]] || return 0
+
+  "$audit_py" - "$scratch/public-dist" "$audit_script" "$work/audit" "${targets[@]}" <<'PY'
+import functools, http.server, socketserver, subprocess, sys, threading
+from pathlib import Path
+from urllib.parse import quote
+
+dist_dir, audit_script, out_root, *targets = sys.argv[1:]
+
+class QuietHandler(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, fmt, *args):
+        pass
+
+class ThreadingHTTPServer(socketserver.ThreadingMixIn, http.server.HTTPServer):
+    daemon_threads = True
+    allow_reuse_address = True
+    request_queue_size = 128
+
+handler = functools.partial(QuietHandler, directory=dist_dir)
+server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+port = server.server_address[1]
+thread = threading.Thread(target=server.serve_forever, daemon=True)
+thread.start()
+
+rc = 0
+try:
+    for idx, rel in enumerate(targets, 1):
+        url = f"http://127.0.0.1:{port}/{quote(rel)}"
+        out_dir = Path(out_root) / f"page-{idx}"
+        res = subprocess.run(
+            [sys.executable, audit_script, url, "--out-dir", str(out_dir)],
+            capture_output=True,
+            text=True,
+            timeout=90,
+        )
+        if res.returncode != 0:
+            rc = res.returncode if res.returncode in (1, 2) else 1
+            sys.stderr.write(f"Browser audit blocked {rel} (exit {res.returncode}):\n")
+            if res.stdout:
+                sys.stderr.write(res.stdout)
+            if res.stderr:
+                sys.stderr.write(res.stderr)
+        else:
+            print(f"Browser audit passed: {rel}")
+finally:
+    server.shutdown()
+    server.server_close()
+
+sys.exit(rc)
+PY
+}
+
 fail=0
 wait "$copy_pid" || { fail=1; cat "$jobs_dir/copy.log" >&2; }
 wait "$site_pid" || { fail=1; cat "$jobs_dir/site.log" >&2; }
 if [[ -n $light_pid ]]; then wait "$light_pid" || { fail=1; cat "$jobs_dir/light.log" >&2; }; fi
 [[ $fail == 0 ]] || { echo 'Local Hub QA failed.' >&2; exit 1; }
+browser_audit_gate "$@" || { echo 'Local Hub QA failed: browser audit gate blocked.' >&2; exit 1; }
 [[ -z $light_pid ]] && echo 'apps/light-research unchanged from base: skipped its build and tests (LIGHT_RESEARCH_QA=all forces them).'
 echo "Local Hub QA passed in ${SECONDS}s."
