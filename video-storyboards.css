@@ -2,6 +2,115 @@
   max-width: 1180px;
 }
 
+.video-hero-panel {
+  display: grid;
+  grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  margin: 0 0 24px;
+  padding: 20px;
+  border: 1px solid var(--border, #d8d1c5);
+  border-radius: 8px;
+  background: var(--surface, #fffdf9);
+}
+
+.video-player-frame {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #05070a;
+  border: 1px solid rgba(28, 25, 21, 0.14);
+  box-shadow: 0 10px 28px rgba(16, 18, 20, 0.12);
+}
+
+.video-player-frame video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #05070a;
+}
+
+.video-hero-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.video-hero-meta h2 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.3;
+  color: var(--text, #1c1915);
+}
+
+.video-meta-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.video-spec-tag {
+  font-size: 12px;
+  line-height: 1.3;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border, #d8d1c5);
+  background: #f7f1e7;
+  color: var(--text, #1c1915);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.video-notes-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--text, #1c1915);
+}
+
+.video-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.video-download-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 6px;
+  border: 1px solid var(--text, #1c1915);
+  background: var(--text, #1c1915);
+  color: var(--surface, #fffdf9);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.video-download-link:hover {
+  opacity: 0.88;
+}
+
+@media (max-width: 760px) {
+  .video-hero-panel {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .video-player-frame {
+    max-width: 340px;
+    margin: 0 auto;
+  }
+}
+
 .storyboard-tabs {
   display: flex;
   flex-wrap: wrap;

@@ -11,7 +11,7 @@
 <link href="base.css?v=hub27" rel="stylesheet"/>
 <link href="theme.css?v=hub27" rel="stylesheet"/>
 <link href="hub-refresh.css?v=hub30" rel="stylesheet"/>
-<link href="video-storyboards.css?v=vs2" rel="stylesheet"/>
+<link href="video-storyboards.css?v=vs3" rel="stylesheet"/>
 </head>
 <body data-page="video-oedro-projector-worklight" data-nav-parent="video-storyboards">
 <a class="skip-link" href="#content">跳到正文</a>
@@ -100,6 +100,32 @@
   <header class="page-heading">
     <h1>OEDRO 透镜工作灯对比</h1>
   </header>
+
+  <section class="video-hero-panel" aria-label="成片预览">
+    <div class="video-player-frame">
+      <video controls playsinline preload="metadata" poster="assets/video-storyboards/oedro-projector-worklight/final-poster.jpg">
+        <source src="assets/video-storyboards/oedro-projector-worklight/final-preview.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="video-hero-meta">
+      <h2>成片预览 · OEORL-2001 雨夜对比正片（带声）</h2>
+      <div class="video-meta-specs">
+        <span class="video-spec-tag">9:16 · 1080×1920</span>
+        <span class="video-spec-tag">20.0s · 24fps</span>
+        <span class="video-spec-tag">-12.5 LUFS · -1.2 dBTP</span>
+        <span class="video-spec-tag">Seedance 2.6 + HyperFrames</span>
+      </div>
+      <ul class="video-notes-list">
+        <li><strong>画面锚定：</strong>7 镜全由下方已审核分镜图做首帧锚定（Seedance 2.6 1080P），镜 3/5/7 锁死 OEORL-2001 五穹顶实体外观，零屏幕界面、零模型乱码字。</li>
+        <li><strong>字幕审美：</strong>摒弃 TikTok 大白字/黑边/黄底胶囊，采用汽车暗调电影感极简标题——上 1/3 暗部安全区落位（避开 IG/TikTok/Shorts 顶栏、右栏和底栏 UI），微距等宽副标 + 柔和渐变护底，绝不遮挡水平截止线。</li>
+        <li><strong>立体声配声：</strong>融合 7 镜原生同步拟音（开关机械咔哒、雨打车顶、碎石泥路、泥靴踩水洼）+ Dreamina SeedMusic 1.0 暗调工业感器乐底噪，分镜毫秒对位混音，过 <code>video-sound-check</code> 零静音零削波。</li>
+        <li><strong>反手搓与口吻质检：</strong>直接复用 HyperFrames 官方 Registry 组件（<code>grain-overlay</code>、<code>vignette</code>、<code>tracking-in</code>、<code>soft-blur-in</code>）；全部画面英文已过 <code>voice_gate.py --brand OEDRO --channel social</code> 与 9/9 WCAG AA 对比度检测。</li>
+      </ul>
+      <div class="video-actions">
+        <a class="video-download-link" href="assets/video-storyboards/oedro-projector-worklight/final-preview.mp4" download="oedro-projector-worklight-oeorl2001.mp4">下载预览 MP4</a>
+      </div>
+    </div>
+  </section>
 
   <details class="product-detail storyboard-facts">
     <summary>透镜 vs 反光杯真实差别与卖点速查</summary>
