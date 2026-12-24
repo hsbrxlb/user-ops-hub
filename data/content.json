@@ -78,6 +78,19 @@
       "group": "社媒内容"
     },
     {
+      "id": "video-storyboards",
+      "label": "视频分镜",
+      "file": "video-freshflow-sleep.html",
+      "group": "社媒内容"
+    },
+    {
+      "id": "video-freshflow-sleep",
+      "label": "FreshFlow 睡眠与脑雾",
+      "file": "video-freshflow-sleep.html",
+      "group": "社媒内容",
+      "parent": "video-storyboards"
+    },
+    {
       "id": "skills",
       "label": "可复用Skills",
       "file": "skills.html",
