@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="referrer" content="no-referrer">
-  <title>OEDRO 大使礼包选稿</title>
+  <title>OEDRO 大使礼包定案</title>
   <link rel="icon" href="data:,">
   <style>
     :root {
@@ -37,9 +37,9 @@
     }
 
     main {
-      width: min(100% - 48px, 1340px);
+      width: min(100% - 48px, 1280px);
       margin-inline: auto;
-      padding: 40px 0 88px;
+      padding: 36px 0 88px;
     }
 
     header {
@@ -47,9 +47,10 @@
       flex-wrap: wrap;
       align-items: baseline;
       justify-content: space-between;
-      gap: 12px 24px;
+      gap: 10px 24px;
       padding-bottom: 18px;
       border-bottom: 2px solid var(--ink);
+      margin-bottom: 36px;
     }
 
     h1 {
@@ -66,75 +67,16 @@
       font-variant-numeric: tabular-nums;
     }
 
-    .jump {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      display: flex;
-      gap: 4px 18px;
-      overflow-x: auto;
-      padding: 14px 0;
-      background: rgba(246, 245, 240, 0.94);
-      border-bottom: 1px solid var(--rule);
-      scrollbar-width: none;
-    }
-
-    .jump::-webkit-scrollbar { display: none; }
-
-    .jump a {
-      flex: 0 0 auto;
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 14px;
-      white-space: nowrap;
-      padding: 4px 0;
-    }
-
-    .jump a:hover,
-    .jump a:focus-visible {
-      color: var(--ink);
-    }
-
-    .cat {
-      padding: 44px 0 12px;
-      border-bottom: 1px solid var(--rule);
-      scroll-margin-top: 56px;
-    }
-
-    .cat:last-of-type {
-      border-bottom: 0;
-    }
-
-    .cat-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 20px;
-    }
-
-    .cat-head h2 {
-      margin: 0;
-      font-size: clamp(18px, 2vw, 22px);
-      font-weight: 650;
-      letter-spacing: -0.01em;
-    }
-
-    .cat-count {
-      font-size: 13px;
-      color: var(--muted);
-      font-variant-numeric: tabular-nums;
-      white-space: nowrap;
-    }
-
-    .grid {
+    /* Final 10 showcase */
+    .final-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px 20px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 40px 28px;
     }
 
-    .card {
+    .final-card {
       margin: 0;
+      scroll-margin-top: 28px;
     }
 
     .img-trigger {
@@ -146,6 +88,10 @@
       background: var(--surface);
       cursor: zoom-in;
       overflow: hidden;
+    }
+
+    .img-trigger.white {
+      background: #ffffff;
     }
 
     .img-trigger:focus-visible {
@@ -163,32 +109,129 @@
       transition: transform 0.2s ease;
     }
 
-    .img-trigger.square img {
-      aspect-ratio: 1 / 1;
-    }
-
     .img-trigger.white img {
       background: #ffffff;
     }
 
-    .img-trigger:hover img {
-      transform: scale(1.018);
+    .img-trigger.square img {
+      aspect-ratio: 1 / 1;
     }
 
-    .card figcaption {
+    .img-trigger:hover img {
+      transform: scale(1.016);
+    }
+
+    .final-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px 16px;
+      margin-top: 12px;
+      padding-top: 2px;
+    }
+
+    .final-meta h2 {
+      margin: 0;
+      font-size: clamp(17px, 1.6vw, 19px);
+      font-weight: 650;
+      letter-spacing: -0.01em;
+    }
+
+    .final-spec {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .final-spec strong {
+      color: var(--accent);
+      font-weight: 650;
+      margin-right: 6px;
+    }
+
+    /* Collapsed unselected archive */
+    .archive {
+      margin-top: 72px;
+      padding-top: 24px;
+      border-top: 1px solid var(--rule);
+    }
+
+    .archive summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      list-style: none;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 8px 0;
+      user-select: none;
+    }
+
+    .archive summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .archive summary::before {
+      content: "+";
+      display: inline-grid;
+      place-items: center;
+      width: 22px;
+      height: 22px;
+      border: 1px solid var(--rule);
+      font-size: 15px;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .archive[open] summary::before {
+      content: "−";
+    }
+
+    .archive summary:hover,
+    .archive summary:focus-visible {
+      color: var(--ink);
+    }
+
+    .archive-body {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+
+    .archive-cat h3 {
+      margin: 0 0 14px;
+      font-size: 15px;
+      font-weight: 650;
+      color: var(--muted);
+    }
+
+    .archive-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px 18px;
+    }
+
+    .archive-card {
+      margin: 0;
+    }
+
+    .archive-card figcaption {
       display: flex;
       align-items: baseline;
-      gap: 10px;
-      margin-top: 10px;
+      gap: 8px;
+      margin-top: 8px;
       font-size: 14px;
-      line-height: 1.45;
-      color: var(--ink);
+      color: var(--muted);
     }
 
     .code {
       flex: 0 0 auto;
       font-weight: 650;
-      color: var(--accent);
+      color: var(--ink);
       font-variant-numeric: tabular-nums;
     }
 
@@ -234,7 +277,7 @@
       cursor: pointer;
       line-height: 1;
       padding: 12px;
-      opacity: 0.82;
+      opacity: 0.85;
     }
 
     .lb-close:hover,
@@ -259,25 +302,34 @@
     .lb-prev { left: 12px; }
     .lb-next { right: 12px; }
 
-    @media (max-width: 960px) {
-      .grid {
+    @media (max-width: 900px) {
+      .final-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .archive-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
     @media (max-width: 640px) {
       main {
-        width: min(100% - 28px, 1340px);
-        padding: 28px 0 64px;
+        width: min(100% - 28px, 1280px);
+        padding: 24px 0 64px;
       }
 
-      .cat {
-        padding: 32px 0 8px;
+      header {
+        margin-bottom: 24px;
+        padding-right: 76px;
       }
 
-      .grid {
+      .final-grid {
+        gap: 28px;
+      }
+
+      .archive-grid {
         grid-template-columns: 1fr;
-        gap: 22px;
       }
 
       .lightbox {
@@ -297,292 +349,302 @@
 <body>
   <main>
     <header>
-      <h1>OEDRO 大使礼包选稿</h1>
-      <p class="summary">12-24 · 10 品全齐 · 共 30 张</p>
+      <h1>OEDRO 大使礼包定案</h1>
+      <p class="summary">12-24 · 10 品最终定案</p>
     </header>
 
-    <nav class="jump" aria-label="品类目录">
-      <a href="#cleanup">水洗帽</a>
-      <a href="#trucker">卡车网帽</a>
-      <a href="#scarf">羊毛围巾</a>
-      <a href="#tumbler">保温杯</a>
-      <a href="#tee">短袖</a>
-      <a href="#popsocket">手机支架</a>
-      <a href="#sticker">车贴</a>
-      <a href="#freshener">香薰片</a>
-      <a href="#hoodie">卫衣</a>
-      <a href="#towel">擦车巾</a>
-    </nav>
+    <section class="final-grid" aria-label="最终定案 10 品">
+      <article class="final-card" id="cleanup">
+        <button class="img-trigger" type="button" data-lb-group="final" data-lb-src="img/cleanup-a.jpg" data-lb-caption="01 · Cleanup 水洗帽 · 定案 A · 复古皮卡平绣 · 水平字标">
+          <img src="img/cleanup-a.jpg" width="1280" height="1024" alt="01 Cleanup 水洗帽定案 A：深炭灰水洗帽正面复古皮卡与日出山脉平绣，背面水平 OeDRO PRO">
+        </button>
+        <div class="final-meta">
+          <h2>01 · Cleanup 水洗帽</h2>
+          <p class="final-spec"><strong>定案 A</strong>复古皮卡平绣 · 水平字标</p>
+        </div>
+      </article>
 
-    <section class="cat" id="cleanup">
-      <div class="cat-head">
-        <h2>01 · Cleanup 水洗帽</h2>
-        <span class="cat-count">3 / 3</span>
-      </div>
-      <div class="grid">
-        <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/cleanup-a.jpg" data-lb-caption="水洗帽 A · 复古皮卡与日出山脉平绣">
-            <img src="img/cleanup-a.jpg" width="1280" height="1024" alt="Cleanup 水洗帽 A：深炭灰水洗帽正面复古皮卡与日出山脉刺绣，背面 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">A</span><span>复古皮卡与日出山脉平绣</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/cleanup-b.jpg" data-lb-caption="水洗帽 B · 双圆射灯越野线稿平绣">
-            <img src="img/cleanup-b.jpg" width="1280" height="1024" alt="Cleanup 水洗帽 B：深炭灰水洗帽正面双圆射灯越野车灯线稿刺绣，背面 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">B</span><span>双圆射灯越野线稿平绣</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/cleanup-c.jpg" data-lb-caption="水洗帽 C · 罗盘山峰与车头正面徽章">
-            <img src="img/cleanup-c.jpg" width="1280" height="1024" alt="Cleanup 水洗帽 C：深炭灰水洗帽正面罗盘山峰与车头徽章刺绣，背面 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">C</span><span>罗盘山峰与车头正面徽章</span></figcaption>
-        </figure>
-      </div>
+      <article class="final-card" id="trucker">
+        <button class="img-trigger" type="button" data-lb-group="final" data-lb-src="img/trucker-c.jpg" data-lb-caption="02 · Trucker 卡车网帽 · 定案 C · 陶土砖红拼燕麦网">
+          <img src="img/trucker-c.jpg" width="1280" height="1024" alt="02 Trucker 卡车网帽定案 C：陶土砖红拼燕麦网帽，正面半齿轮皮卡，背面 OeDRO PRO">
+        </button>
+        <div class="final-meta">
+          <h2>02 · Trucker 卡车网帽</h2>
+          <p class="final-spec"><strong>定案 C</strong>陶土砖红拼燕麦网</p>
+        </div>
+      </article>
+
+      <article class="final-card" id="scarf">
+        <button class="img-trigger" type="button" data-lb-group="final" data-lb-src="img/scarf-a.jpg" data-lb-caption="03 · 纯羊毛围巾 · 定案 A · 深棕线条绣标与小皮卡">
+          <img src="img/scarf-a.jpg" width="1152" height="1152" loading="lazy" alt="03 纯羊毛围巾定案 A：燕麦米灰羊毛围巾下缘深棕线条刺绣 OeDRO PRO 与小皮卡">
+        </button>
+        <div class="final-meta">
+          <h2>03 · 纯羊毛围巾</h2>
+          <p class="final-spec"><strong>定案 A</strong>深棕线条绣标配小皮卡</p>
+        </div>
+      </article>
+
+      <article class="final-card" id="tumbler">
+        <button class="img-trigger" type="button" data-lb-group="final" data-lb-src="img/tumbler-b-dragon.jpg" data-lb-caption="04 · 500ml 保温杯 · 定案 B · 公路路牌 · 带龙原标">
+          <img src="img/tumbler-b-dragon.jpg" width="1152" height="1152" loading="lazy" alt="04 500ml 保温杯定案 B：亚光黑保温杯正面公路路牌 500 ML 配陶土橘与官方带龙 OeDRO PRO 原标">
+        </button>
+        <div class="final-meta">
+          <h2>04 · 500ml 保温杯</h2>
+          <p class="final-spec"><strong>定案 B</strong>公路路牌陶土橘 · 带龙原标</p>
+        </div>
+      </article>
+
+      <article class="final-card" id="tee">
+        <button class="img-trigger" type="button" data-lb-group="final" data-lb-src="img/tee-a.jpg" data-lb-caption="05 · 230g 复古短袖 · 定案 A · 黑色 · 后背沙漠日落皮卡">
+          <img src="img/tee-a.jpg" width="1280" height="1024" loading="lazy" alt="05 230g 复古短袖定案 A：黑色前胸小标，后背沙漠日落暖橘皮卡与 OeDRO PRO">
+        </button>
+        <div class="final-meta">
+          <h2>05 · 230g 复古短袖</h2>
+          <p class="final-spec"><strong>定案 A</strong>黑色 · 后背沙漠日落皮卡</p>
+        </div>
+      </article>
+
+      <article class="final-card" id="popsocket">
+        <button class="img-trigger white" type="button" data-lb-group="final" data-lb-src="img/popsocket-bruno.jpg" data-lb-caption="06 · MagSafe PopSocket · 定案 · 可爱简约 Bruno 吉祥物款">
+          <img src="img/popsocket-bruno.jpg" width="1152" height="1152" loading="lazy" alt="06 MagSafe PopSocket 定案：黑色磁吸底座，暖米白顶盖简约 Bruno 公牛吉祥物头像与 OeDRO PRO">
+        </button>
+        <div class="final-meta">
+          <h2>06 · MagSafe PopSocket</h2>
+          <p class="final-spec"><strong>定案</strong>简约 Bruno 吉祥物款</p>
+        </div>
+      </article>
+
+      <article class="final-card" id="sticker">
+        <button class="img-trigger white" type="button" data-lb-group="final" data-lb-src="img/sticker-a-5pack.jpg" data-lb-caption="07 · 户外车贴（5 枚一套） · 定案 A · 四枚越野梗 + 带龙徽章贴">
+          <img src="img/sticker-a-5pack.jpg" width="1440" height="1152" loading="lazy" alt="07 户外车贴定案 A 5 枚一套：四枚美式幽默越野梗贴纸配第 5 枚官方带龙 OeDRO PRO 盾牌徽章贴">
+        </button>
+        <div class="final-meta">
+          <h2>07 · 户外车贴（5 枚一套）</h2>
+          <p class="final-spec"><strong>定案 A</strong>四枚越野梗 + 带龙徽章贴</p>
+        </div>
+      </article>
+
+      <article class="final-card" id="freshener">
+        <button class="img-trigger" type="button" data-lb-group="final" data-lb-src="img/freshener-b.jpg" data-lb-caption="08 · 车载香薰片（白茶） · 定案 B · 皮卡尾门异形轮廓">
+          <img src="img/freshener-b.jpg" width="1024" height="1024" loading="lazy" alt="08 车载香薰片定案 B：皮卡尾门异形轮廓与日出暖橘山路，白茶">
+        </button>
+        <div class="final-meta">
+          <h2>08 · 车载香薰片（白茶）</h2>
+          <p class="final-spec"><strong>定案 B</strong>皮卡尾门异形轮廓</p>
+        </div>
+      </article>
+
+      <article class="final-card" id="hoodie">
+        <button class="img-trigger" type="button" data-lb-group="final" data-lb-src="img/hoodie-a.jpg" data-lb-caption="09 · Hoodie 卫衣 · 定案 A · 深炭灰 · 山脊皮卡背印">
+          <img src="img/hoodie-a.jpg" width="1440" height="1152" loading="lazy" alt="09 Hoodie 卫衣定案 A：深炭灰 280g 落肩卫衣，左胸山峰小标，后背陶土橘山脊皮卡">
+        </button>
+        <div class="final-meta">
+          <h2>09 · Hoodie 卫衣</h2>
+          <p class="final-spec"><strong>定案 A</strong>深炭灰 · 陶土橘山脊皮卡</p>
+        </div>
+      </article>
+
+      <article class="final-card" id="towel">
+        <button class="img-trigger" type="button" data-lb-group="final" data-lb-src="img/towel-a-dragon.jpg" data-lb-caption="10 · 40×80 麂皮擦车巾 · 定案 A · 深炭灰陶土橘包边 · 带龙原标">
+          <img src="img/towel-a-dragon.jpg" width="1152" height="1152" loading="lazy" alt="10 40×80 麂皮擦车巾定案 A：深炭灰麂皮巾配陶土橘包边与右下角官方带龙 OeDRO PRO 原标">
+        </button>
+        <div class="final-meta">
+          <h2>10 · 40×80 麂皮擦车巾</h2>
+          <p class="final-spec"><strong>定案 A</strong>深炭灰陶土橘包边 · 带龙原标</p>
+        </div>
+      </article>
     </section>
 
-    <section class="cat" id="trucker">
-      <div class="cat-head">
-        <h2>02 · Trucker Hat 卡车网帽</h2>
-        <span class="cat-count">3 / 3</span>
-      </div>
-      <div class="grid">
-        <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/trucker-a.jpg" data-lb-caption="卡车网帽 A · 炭黑拼灰网与车头大灯徽章">
-            <img src="img/trucker-a.jpg" width="1280" height="1024" alt="Trucker Hat A：炭黑拼浅灰网帽正面车头大灯徽章，背面 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">A</span><span>炭黑拼灰网 · 车头大灯徽章</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/trucker-b.jpg" data-lb-caption="卡车网帽 B · 复古藏蓝拼燕麦网与日落皮卡">
-            <img src="img/trucker-b.jpg" width="1280" height="1024" alt="Trucker Hat B：复古藏蓝拼燕麦网帽正面日落皮卡，背面 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">B</span><span>复古藏蓝拼燕麦网 · 日落皮卡</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/trucker-c.jpg" data-lb-caption="卡车网帽 C · 陶土砖红拼燕麦网与半齿轮皮卡">
-            <img src="img/trucker-c.jpg" width="1280" height="1024" alt="Trucker Hat C：陶土砖红拼燕麦网帽正面半齿轮等高线皮卡，背面 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">C</span><span>陶土砖红拼燕麦网 · 半齿轮皮卡</span></figcaption>
-        </figure>
-      </div>
-    </section>
+    <details class="archive" data-no-toc>
+      <summary>查看其余未选备选方案（21 张）</summary>
+      <div class="archive-body">
+        <div class="archive-cat">
+          <h3>01 · Cleanup 水洗帽</h3>
+          <div class="archive-grid">
+            <figure class="archive-card">
+              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/cleanup-b.jpg" data-lb-caption="未选 · 水洗帽 B · 双圆射灯越野线稿平绣">
+                <img src="img/cleanup-b.jpg" width="1280" height="1024" loading="lazy" alt="Cleanup 水洗帽 B：深炭灰水洗帽正面双圆射灯线稿刺绣">
+              </button>
+              <figcaption><span class="code">B</span><span>双圆射灯越野线稿平绣</span></figcaption>
+            </figure>
+            <figure class="archive-card">
+              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/cleanup-c.jpg" data-lb-caption="未选 · 水洗帽 C · 罗盘山峰与车头正面徽章">
+                <img src="img/cleanup-c.jpg" width="1280" height="1024" loading="lazy" alt="Cleanup 水洗帽 C：深炭灰水洗帽正面罗盘山峰与车头徽章">
+              </button>
+              <figcaption><span class="code">C</span><span>罗盘山峰与车头正面徽章</span></figcaption>
+            </figure>
+          </div>
+        </div>
 
-    <section class="cat" id="scarf">
-      <div class="cat-head">
-        <h2>03 · 纯羊毛围巾</h2>
-        <span class="cat-count">3 / 3</span>
-      </div>
-      <div class="grid">
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/scarf-a.jpg" data-lb-caption="羊毛围巾 A · 大号深棕线条绣标与小皮卡">
-            <img src="img/scarf-a.jpg" width="1152" height="1152" loading="lazy" alt="燕麦米灰纯羊毛围巾 A：下缘大号深棕线条刺绣 OeDRO PRO 配小皮卡">
-          </button>
-          <figcaption><span class="code">A</span><span>大号深棕线条绣标与小皮卡</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/scarf-b.jpg" data-lb-caption="羊毛围巾 B · 宽幅焦糖皮标压印山脉">
-            <img src="img/scarf-b.jpg" width="1152" height="1152" loading="lazy" alt="燕麦米灰纯羊毛围巾 B：下缘宽幅焦糖皮标压印 OeDRO PRO 与山脉">
-          </button>
-          <figcaption><span class="code">B</span><span>宽幅焦糖皮标压印山脉</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/scarf-c.jpg" data-lb-caption="羊毛围巾 C · 宽条纹双色织带字标">
-            <img src="img/scarf-c.jpg" width="1152" height="1152" loading="lazy" alt="燕麦米灰纯羊毛围巾 C：下缘双色宽条纹织带 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">C</span><span>宽条纹双色织带字标</span></figcaption>
-        </figure>
-      </div>
-    </section>
+        <div class="archive-cat">
+          <h3>02 · Trucker 卡车网帽</h3>
+          <div class="archive-grid">
+            <figure class="archive-card">
+              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/trucker-a.jpg" data-lb-caption="未选 · 卡车网帽 A · 炭黑拼灰网与车头大灯徽章">
+                <img src="img/trucker-a.jpg" width="1280" height="1024" loading="lazy" alt="Trucker Hat A：炭黑拼浅灰网帽正面车头大灯徽章">
+              </button>
+              <figcaption><span class="code">A</span><span>炭黑拼灰网 · 车头大灯徽章</span></figcaption>
+            </figure>
+            <figure class="archive-card">
+              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/trucker-b.jpg" data-lb-caption="未选 · 卡车网帽 B · 复古藏蓝拼燕麦网与日落皮卡">
+                <img src="img/trucker-b.jpg" width="1280" height="1024" loading="lazy" alt="Trucker Hat B：复古藏蓝拼燕麦网帽正面日落皮卡">
+              </button>
+              <figcaption><span class="code">B</span><span>复古藏蓝拼燕麦网 · 日落皮卡</span></figcaption>
+            </figure>
+          </div>
+        </div>
 
-    <section class="cat" id="tumbler">
-      <div class="cat-head">
-        <h2>04 · 500ml 保温杯</h2>
-        <span class="cat-count">3 / 3</span>
-      </div>
-      <div class="grid">
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/tumbler-a.jpg" data-lb-caption="保温杯 A · 激光露银山脉皮卡线稿">
-            <img src="img/tumbler-a.jpg" width="1152" height="1152" loading="lazy" alt="亚光黑 500ml 保温杯 A：激光露银山脉皮卡线稿与 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">A</span><span>激光露银山脉皮卡线稿</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/tumbler-b.jpg" data-lb-caption="保温杯 B · 公路路牌 500 ML 与陶土橘标">
-            <img src="img/tumbler-b.jpg" width="1152" height="1152" loading="lazy" alt="亚光黑 500ml 保温杯 B：公路路牌 500 ML 配陶土橘 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">B</span><span>公路路牌 500 ML 与陶土橘标</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/tumbler-c.jpg" data-lb-caption="保温杯 C · 单色竖排四枚户外图标">
-            <img src="img/tumbler-c.jpg" width="1152" height="1152" loading="lazy" alt="亚光黑 500ml 保温杯 C：单色竖排四枚皮卡户外图标与 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">C</span><span>单色竖排四枚户外图标</span></figcaption>
-        </figure>
-      </div>
-    </section>
+        <div class="archive-cat">
+          <h3>03 · 纯羊毛围巾</h3>
+          <div class="archive-grid">
+            <figure class="archive-card">
+              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/scarf-b.jpg" data-lb-caption="未选 · 羊毛围巾 B · 宽幅焦糖皮标压印山脉">
+                <img src="img/scarf-b.jpg" width="1152" height="1152" loading="lazy" alt="燕麦米灰纯羊毛围巾 B：宽幅焦糖皮标压印山脉">
+              </button>
+              <figcaption><span class="code">B</span><span>宽幅焦糖皮标压印山脉</span></figcaption>
+            </figure>
+            <figure class="archive-card">
+              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/scarf-c.jpg" data-lb-caption="未选 · 羊毛围巾 C · 宽条纹双色织带字标">
+                <img src="img/scarf-c.jpg" width="1152" height="1152" loading="lazy" alt="燕麦米灰纯羊毛围巾 C：宽条纹双色织带字标">
+              </button>
+              <figcaption><span class="code">C</span><span>宽条纹双色织带字标</span></figcaption>
+            </figure>
+          </div>
+        </div>
 
-    <section class="cat" id="tee">
-      <div class="cat-head">
-        <h2>05 · 230g 复古短袖</h2>
-        <span class="cat-count">3 / 3</span>
-      </div>
-      <div class="grid">
-        <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/tee-a.jpg" data-lb-caption="短袖 A · 黑色款 · 后背沙漠日落皮卡">
-            <img src="img/tee-a.jpg" width="1280" height="1024" loading="lazy" alt="复古短袖 A：黑色前胸小标，后背沙漠日落皮卡印花">
-          </button>
-          <figcaption><span class="code">A</span><span>黑色 · 后背沙漠日落皮卡</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/tee-b.jpg" data-lb-caption="短袖 B · 深炭灰款 · 后背皮卡三视图蓝图">
-            <img src="img/tee-b.jpg" width="1280" height="1024" loading="lazy" alt="复古短袖 B：深炭灰前胸小标，后背皮卡三视图蓝图">
-          </button>
-          <figcaption><span class="code">B</span><span>深炭灰 · 后背皮卡三视图蓝图</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/tee-c.jpg" data-lb-caption="短袖 C · 浅麻灰款 · 后背复古越野徽章">
-            <img src="img/tee-c.jpg" width="1280" height="1024" loading="lazy" alt="复古短袖 C：浅麻灰前胸小标，后背 EST. ON THE TRAIL 复古皮卡徽章">
-          </button>
-          <figcaption><span class="code">C</span><span>浅麻灰 · 后背复古越野徽章</span></figcaption>
-        </figure>
-      </div>
-    </section>
+        <div class="archive-cat">
+          <h3>04 · 500ml 保温杯</h3>
+          <div class="archive-grid">
+            <figure class="archive-card">
+              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/tumbler-a.jpg" data-lb-caption="未选 · 保温杯 A · 激光露银山脉皮卡线稿">
+                <img src="img/tumbler-a.jpg" width="1152" height="1152" loading="lazy" alt="亚光黑 500ml 保温杯 A：激光露银山脉皮卡线稿">
+              </button>
+              <figcaption><span class="code">A</span><span>激光露银山脉皮卡线稿</span></figcaption>
+            </figure>
+            <figure class="archive-card">
+              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/tumbler-c.jpg" data-lb-caption="未选 · 保温杯 C · 单色竖排四枚户外图标">
+                <img src="img/tumbler-c.jpg" width="1152" height="1152" loading="lazy" alt="亚光黑 500ml 保温杯 C：单色竖排四枚户外图标">
+              </button>
+              <figcaption><span class="code">C</span><span>单色竖排四枚户外图标</span></figcaption>
+            </figure>
+          </div>
+        </div>
 
-    <section class="cat" id="popsocket">
-      <div class="cat-head">
-        <h2>06 · MagSafe PopSocket 手机支架</h2>
-        <span class="cat-count">3 / 3</span>
-      </div>
-      <div class="grid">
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/popsocket-a.jpg" data-lb-caption="PopSocket A · 黑底座 · 奶油米复古皮卡公路">
-            <img src="img/popsocket-a.jpg" width="1024" height="1024" loading="lazy" alt="MagSafe PopSocket A：黑色磁吸底座，顶盖奶油米底复古皮卡公路线稿">
-          </button>
-          <figcaption><span class="code">A</span><span>黑底座 · 奶油米复古皮卡公路</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/popsocket-b.jpg" data-lb-caption="PopSocket B · 白底座 · 墨绿橘山路徽章">
-            <img src="img/popsocket-b.jpg" width="1024" height="1024" loading="lazy" alt="MagSafe PopSocket B：白色磁吸底座，顶盖墨绿与陶土橘山路皮卡徽章">
-          </button>
-          <figcaption><span class="code">B</span><span>白底座 · 墨绿橘山路徽章</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/popsocket-c.jpg" data-lb-caption="PopSocket C · 黑底座 · 哑光等高线橘色胎纹">
-            <img src="img/popsocket-c.jpg" width="1152" height="1152" loading="lazy" alt="MagSafe PopSocket C：黑色磁吸底座，顶盖哑光等高线橘色胎纹与 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">C</span><span>黑底座 · 哑光等高线橘色胎纹</span></figcaption>
-        </figure>
-      </div>
-    </section>
+        <div class="archive-cat">
+          <h3>05 · 230g 复古短袖</h3>
+          <div class="archive-grid">
+            <figure class="archive-card">
+              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/tee-b.jpg" data-lb-caption="未选 · 短袖 B · 深炭灰 · 后背皮卡三视图蓝图">
+                <img src="img/tee-b.jpg" width="1280" height="1024" loading="lazy" alt="复古短袖 B：深炭灰后背皮卡三视图蓝图">
+              </button>
+              <figcaption><span class="code">B</span><span>深炭灰 · 后背皮卡三视图蓝图</span></figcaption>
+            </figure>
+            <figure class="archive-card">
+              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/tee-c.jpg" data-lb-caption="未选 · 短袖 C · 浅麻灰 · 后背复古越野徽章">
+                <img src="img/tee-c.jpg" width="1280" height="1024" loading="lazy" alt="复古短袖 C：浅麻灰后背复古越野徽章">
+              </button>
+              <figcaption><span class="code">C</span><span>浅麻灰 · 后背复古越野徽章</span></figcaption>
+            </figure>
+          </div>
+        </div>
 
-    <section class="cat" id="sticker">
-      <div class="cat-head">
-        <h2>07 · 户外车贴（Medium Stickers）</h2>
-        <span class="cat-count">3 / 3</span>
-      </div>
-      <div class="grid">
-        <figure class="card">
-          <button class="img-trigger square white" type="button" data-lb-src="img/sticker-a.jpg" data-lb-caption="车贴 A · 四枚美式幽默越野梗">
-            <img src="img/sticker-a.jpg" width="1152" height="1152" loading="lazy" alt="户外车贴 A：四枚美式幽默皮卡越野梗贴纸套装">
-          </button>
-          <figcaption><span class="code">A</span><span>四枚美式幽默越野梗</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger square white" type="button" data-lb-src="img/sticker-b.jpg" data-lb-caption="车贴 B · 四枚辛辣态度皮卡梗">
-            <img src="img/sticker-b.jpg" width="1152" height="1152" loading="lazy" alt="户外车贴 B：四枚辛辣态度皮卡文案贴纸套装">
-          </button>
-          <figcaption><span class="code">B</span><span>四枚辛辣态度皮卡梗</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/sticker-c.jpg" data-lb-caption="车贴 C · 复古邮票与皮卡露营徽章">
-            <img src="img/sticker-c.jpg" width="1152" height="1152" loading="lazy" alt="户外车贴 C：复古邮票盾牌与皮卡露营徽章贴纸套装">
-          </button>
-          <figcaption><span class="code">C</span><span>复古邮票与皮卡露营徽章</span></figcaption>
-        </figure>
-      </div>
-    </section>
+        <div class="archive-cat">
+          <h3>06 · MagSafe PopSocket</h3>
+          <div class="archive-grid">
+            <figure class="archive-card">
+              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/popsocket-a.jpg" data-lb-caption="未选 · PopSocket A · 黑底座 · 奶油米复古皮卡公路">
+                <img src="img/popsocket-a.jpg" width="1024" height="1024" loading="lazy" alt="MagSafe PopSocket A：奶油米复古皮卡公路线稿">
+              </button>
+              <figcaption><span class="code">A</span><span>黑底座 · 奶油米复古皮卡公路</span></figcaption>
+            </figure>
+            <figure class="archive-card">
+              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/popsocket-b.jpg" data-lb-caption="未选 · PopSocket B · 白底座 · 墨绿橘山路徽章">
+                <img src="img/popsocket-b.jpg" width="1024" height="1024" loading="lazy" alt="MagSafe PopSocket B：白底座墨绿陶土橘山路徽章">
+              </button>
+              <figcaption><span class="code">B</span><span>白底座 · 墨绿橘山路徽章</span></figcaption>
+            </figure>
+            <figure class="archive-card">
+              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/popsocket-c.jpg" data-lb-caption="未选 · PopSocket C · 黑底座 · 哑光等高线橘色胎纹">
+                <img src="img/popsocket-c.jpg" width="1152" height="1152" loading="lazy" alt="MagSafe PopSocket C：哑光等高线橘色胎纹">
+              </button>
+              <figcaption><span class="code">C</span><span>黑底座 · 哑光等高线橘色胎纹</span></figcaption>
+            </figure>
+          </div>
+        </div>
 
-    <section class="cat" id="freshener">
-      <div class="cat-head">
-        <h2>08 · 车载香薰片（白茶）</h2>
-        <span class="cat-count">3 / 3</span>
-      </div>
-      <div class="grid">
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/freshener-a.jpg" data-lb-caption="香薰片 A · 竖椭圆林间皮卡">
-            <img src="img/freshener-a.jpg" width="1152" height="1152" loading="lazy" alt="车载香薰片 A：竖椭圆白茶棉纸卡林间皮卡插画">
-          </button>
-          <figcaption><span class="code">A</span><span>竖椭圆林间皮卡</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/freshener-b.jpg" data-lb-caption="香薰片 B · 皮卡尾门异形轮廓">
-            <img src="img/freshener-b.jpg" width="1024" height="1024" loading="lazy" alt="车载香薰片 B：皮卡尾门异形轮廓日出山路">
-          </button>
-          <figcaption><span class="code">B</span><span>皮卡尾门异形轮廓</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/freshener-c.jpg" data-lb-caption="香薰片 C · 深墨绿双框拱门">
-            <img src="img/freshener-c.jpg" width="1024" height="1024" loading="lazy" alt="车载香薰片 C：深墨绿双框拱门白茶">
-          </button>
-          <figcaption><span class="code">C</span><span>深墨绿双框拱门</span></figcaption>
-        </figure>
-      </div>
-    </section>
+        <div class="archive-cat">
+          <h3>07 · 户外车贴</h3>
+          <div class="archive-grid">
+            <figure class="archive-card">
+              <button class="img-trigger square white" type="button" data-lb-group="archive" data-lb-src="img/sticker-b.jpg" data-lb-caption="未选 · 车贴 B · 四枚辛辣态度皮卡梗">
+                <img src="img/sticker-b.jpg" width="1152" height="1152" loading="lazy" alt="户外车贴 B：四枚辛辣态度皮卡文案贴纸套装">
+              </button>
+              <figcaption><span class="code">B</span><span>四枚辛辣态度皮卡梗</span></figcaption>
+            </figure>
+            <figure class="archive-card">
+              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/sticker-c.jpg" data-lb-caption="未选 · 车贴 C · 复古邮票与皮卡露营徽章">
+                <img src="img/sticker-c.jpg" width="1152" height="1152" loading="lazy" alt="户外车贴 C：复古邮票盾牌与皮卡露营徽章">
+              </button>
+              <figcaption><span class="code">C</span><span>复古邮票与皮卡露营徽章</span></figcaption>
+            </figure>
+          </div>
+        </div>
 
-    <section class="cat" id="hoodie">
-      <div class="cat-head">
-        <h2>09 · Hoodie 卫衣</h2>
-        <span class="cat-count">3 / 3</span>
-      </div>
-      <div class="grid">
-        <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/hoodie-a.jpg" data-lb-caption="卫衣 A · 深炭灰落肩 · 山脊皮卡背印">
-            <img src="img/hoodie-a.jpg" width="1440" height="1152" loading="lazy" alt="Hoodie A：深炭灰水洗落肩卫衣，左胸山峰小标，后背山脊线皮卡">
-          </button>
-          <figcaption><span class="code">A</span><span>深炭灰 · 山脊皮卡背印</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/hoodie-b.jpg" data-lb-caption="卫衣 B · 暂选 · 燕麦灰落肩 · 后背星空皮卡露营">
-            <img src="img/hoodie-b.jpg" width="1280" height="1024" loading="lazy" alt="Hoodie B 暂选：燕麦灰落肩卫衣，前胸小标，后背星空皮卡露营">
-          </button>
-          <figcaption><span class="code">B · 暂选</span><span>燕麦灰 · 后背星空皮卡露营</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/hoodie-c.jpg" data-lb-caption="卫衣 C · 备选 · 橄榄绿落肩 · 胸前皮卡胎纹徽章">
-            <img src="img/hoodie-c.jpg" width="1280" height="1024" loading="lazy" alt="Hoodie C 备选：橄榄绿落肩卫衣，胸前单色皮卡胎纹徽章">
-          </button>
-          <figcaption><span class="code">C · 备选</span><span>橄榄绿 · 胸前皮卡胎纹徽章</span></figcaption>
-        </figure>
-      </div>
-    </section>
+        <div class="archive-cat">
+          <h3>08 · 车载香薰片（白茶）</h3>
+          <div class="archive-grid">
+            <figure class="archive-card">
+              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/freshener-a.jpg" data-lb-caption="未选 · 香薰片 A · 竖椭圆林间皮卡">
+                <img src="img/freshener-a.jpg" width="1152" height="1152" loading="lazy" alt="车载香薰片 A：竖椭圆林间皮卡">
+              </button>
+              <figcaption><span class="code">A</span><span>竖椭圆林间皮卡</span></figcaption>
+            </figure>
+            <figure class="archive-card">
+              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/freshener-c.jpg" data-lb-caption="未选 · 香薰片 C · 深墨绿双框拱门">
+                <img src="img/freshener-c.jpg" width="1024" height="1024" loading="lazy" alt="车载香薰片 C：深墨绿双框拱门">
+              </button>
+              <figcaption><span class="code">C</span><span>深墨绿双框拱门</span></figcaption>
+            </figure>
+          </div>
+        </div>
 
-    <section class="cat" id="towel">
-      <div class="cat-head">
-        <h2>10 · 40×80 麂皮擦车巾</h2>
-        <span class="cat-count">3 / 3</span>
+        <div class="archive-cat">
+          <h3>09 · Hoodie 卫衣</h3>
+          <div class="archive-grid">
+            <figure class="archive-card">
+              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/hoodie-b.jpg" data-lb-caption="未选 · 卫衣 B · 燕麦灰 · 后背星空皮卡露营">
+                <img src="img/hoodie-b.jpg" width="1280" height="1024" loading="lazy" alt="Hoodie B：燕麦灰落肩卫衣，后背星空皮卡露营">
+              </button>
+              <figcaption><span class="code">B</span><span>燕麦灰 · 后背星空皮卡露营</span></figcaption>
+            </figure>
+            <figure class="archive-card">
+              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/hoodie-c.jpg" data-lb-caption="未选 · 卫衣 C · 橄榄绿 · 胸前皮卡胎纹徽章">
+                <img src="img/hoodie-c.jpg" width="1280" height="1024" loading="lazy" alt="Hoodie C：橄榄绿落肩卫衣，胸前皮卡胎纹徽章">
+              </button>
+              <figcaption><span class="code">C</span><span>橄榄绿 · 胸前皮卡胎纹徽章</span></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="archive-cat">
+          <h3>10 · 40×80 麂皮擦车巾</h3>
+          <div class="archive-grid">
+            <figure class="archive-card">
+              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/towel-b.jpg" data-lb-caption="未选 · 擦车巾 B · 蓝灰平顺麂皮角部直印">
+                <img src="img/towel-b.jpg" width="1152" height="1152" loading="lazy" alt="擦车巾 B：蓝灰平顺麂皮角部直印">
+              </button>
+              <figcaption><span class="code">B</span><span>蓝灰平顺麂皮角部直印</span></figcaption>
+            </figure>
+            <figure class="archive-card">
+              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/towel-c.jpg" data-lb-caption="未选 · 擦车巾 C · 暖沙米同色压印">
+                <img src="img/towel-c.jpg" width="1024" height="1024" loading="lazy" alt="擦车巾 C：暖沙米同色压印">
+              </button>
+              <figcaption><span class="code">C</span><span>暖沙米同色压印</span></figcaption>
+            </figure>
+          </div>
+        </div>
       </div>
-      <div class="grid">
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/towel-a.jpg" data-lb-caption="擦车巾 A · 深炭灰配陶土橘包边（偏向）">
-            <img src="img/towel-a.jpg" width="1024" height="1024" loading="lazy" alt="擦车巾 A：深炭灰配陶土橘包边与右下角 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">A · 偏向</span><span>深炭灰配陶土橘包边</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/towel-b.jpg" data-lb-caption="擦车巾 B · 蓝灰平顺麂皮角部直印">
-            <img src="img/towel-b.jpg" width="1152" height="1152" loading="lazy" alt="擦车巾 B：蓝灰平顺麂皮绒角部单色直印皮卡与 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">B</span><span>蓝灰平顺麂皮角部直印</span></figcaption>
-        </figure>
-        <figure class="card">
-          <button class="img-trigger square" type="button" data-lb-src="img/towel-c.jpg" data-lb-caption="擦车巾 C · 暖沙米同色压印">
-            <img src="img/towel-c.jpg" width="1024" height="1024" loading="lazy" alt="擦车巾 C：暖沙米同色压印 OeDRO PRO">
-          </button>
-          <figcaption><span class="code">C</span><span>暖沙米同色压印</span></figcaption>
-        </figure>
-      </div>
-    </section>
+    </details>
   </main>
 
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="大图预览" hidden>
@@ -594,27 +656,34 @@
   </div>
 
   <script>
-    const triggers = Array.from(document.querySelectorAll('.img-trigger'));
+    const allTriggers = Array.from(document.querySelectorAll('.img-trigger'));
     const lightbox = document.getElementById('lightbox');
     const lbImg = document.getElementById('lb-img');
     const lbCaption = document.getElementById('lb-caption');
     const lbClose = document.getElementById('lb-close');
     const lbPrev = document.getElementById('lb-prev');
     const lbNext = document.getElementById('lb-next');
+    let activeGroup = [];
     let currentIndex = -1;
     let lastTrigger = null;
+    let savedScrollY = 0;
 
     function showSlide(index) {
-      currentIndex = (index + triggers.length) % triggers.length;
-      const el = triggers[currentIndex];
+      if (!activeGroup.length) return;
+      currentIndex = (index + activeGroup.length) % activeGroup.length;
+      const el = activeGroup[currentIndex];
       lbImg.src = el.dataset.lbSrc;
       lbImg.alt = el.dataset.lbCaption || '';
-      lbCaption.textContent = `${el.dataset.lbCaption || ''}  (${currentIndex + 1} / ${triggers.length})`;
+      lbCaption.textContent = `${el.dataset.lbCaption || ''}  (${currentIndex + 1} / ${activeGroup.length})`;
     }
 
-    function openLightbox(index, trigger) {
+    function openLightbox(trigger) {
+      const groupName = trigger.dataset.lbGroup || 'final';
+      activeGroup = allTriggers.filter((btn) => (btn.dataset.lbGroup || 'final') === groupName);
+      const idx = activeGroup.indexOf(trigger);
       lastTrigger = trigger;
-      showSlide(index);
+      savedScrollY = window.scrollY;
+      showSlide(idx < 0 ? 0 : idx);
       lightbox.hidden = false;
       document.body.classList.add('lb-open');
       lbClose.focus({ preventScroll: true });
@@ -628,11 +697,14 @@
       if (lastTrigger) {
         lastTrigger.focus({ preventScroll: true });
       }
+      if (Math.abs(window.scrollY - savedScrollY) > 1) {
+        window.scrollTo({ top: savedScrollY, behavior: 'instant' });
+      }
       lastTrigger = null;
     }
 
-    triggers.forEach((btn, idx) => {
-      btn.addEventListener('click', () => openLightbox(idx, btn));
+    allTriggers.forEach((btn) => {
+      btn.addEventListener('click', () => openLightbox(btn));
     });
 
     lbClose.addEventListener('click', closeLightbox);
