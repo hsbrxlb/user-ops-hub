@@ -95,10 +95,6 @@
       color: var(--ink);
     }
 
-    .jump a.gap {
-      color: var(--accent);
-    }
-
     .cat {
       padding: 44px 0 12px;
       border-bottom: 1px solid var(--rule);
@@ -129,11 +125,6 @@
       color: var(--muted);
       font-variant-numeric: tabular-nums;
       white-space: nowrap;
-    }
-
-    .cat-count.gap {
-      color: var(--accent);
-      font-weight: 600;
     }
 
     .grid {
@@ -199,21 +190,6 @@
       font-weight: 650;
       color: var(--accent);
       font-variant-numeric: tabular-nums;
-    }
-
-    .slot-empty {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      aspect-ratio: 5 / 4;
-      border: 1px dashed var(--rule);
-      background: transparent;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .slot-empty.square {
-      aspect-ratio: 1 / 1;
     }
 
     /* Lightbox */
@@ -322,7 +298,7 @@
   <main>
     <header>
       <h1>OEDRO 大使礼包选稿</h1>
-      <p class="summary">12-24 · 8 品齐备 / 2 品待补 · 共 28 张</p>
+      <p class="summary">12-24 · 10 品全齐 · 共 30 张</p>
     </header>
 
     <nav class="jump" aria-label="品类目录">
@@ -334,8 +310,8 @@
       <a href="#popsocket">手机支架</a>
       <a href="#sticker">车贴</a>
       <a href="#freshener">香薰片</a>
-      <a href="#hoodie" class="gap">卫衣（缺）</a>
-      <a href="#towel" class="gap">擦车巾（缺）</a>
+      <a href="#hoodie">卫衣</a>
+      <a href="#towel">擦车巾</a>
     </nav>
 
     <section class="cat" id="cleanup">
@@ -557,31 +533,34 @@
     <section class="cat" id="hoodie">
       <div class="cat-head">
         <h2>09 · Hoodie 卫衣</h2>
-        <span class="cat-count gap">2 / 3 · 缺 1 套新稿</span>
+        <span class="cat-count">3 / 3</span>
       </div>
       <div class="grid">
         <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/hoodie-b.jpg" data-lb-caption="卫衣暂选 · 燕麦灰落肩 · 后背星空皮卡露营">
-            <img src="img/hoodie-b.jpg" width="1280" height="1024" loading="lazy" alt="Hoodie 暂选：燕麦灰落肩卫衣，前胸小标，后背星空皮卡露营">
+          <button class="img-trigger" type="button" data-lb-src="img/hoodie-a.jpg" data-lb-caption="卫衣 A · 深炭灰落肩 · 山脊皮卡背印">
+            <img src="img/hoodie-a.jpg" width="1440" height="1152" loading="lazy" alt="Hoodie A：深炭灰水洗落肩卫衣，左胸山峰小标，后背山脊线皮卡">
           </button>
-          <figcaption><span class="code">暂选</span><span>燕麦灰 · 后背星空皮卡露营</span></figcaption>
+          <figcaption><span class="code">A</span><span>深炭灰 · 山脊皮卡背印</span></figcaption>
         </figure>
         <figure class="card">
-          <button class="img-trigger" type="button" data-lb-src="img/hoodie-c.jpg" data-lb-caption="卫衣备选 · 橄榄绿落肩 · 胸前皮卡胎纹徽章">
-            <img src="img/hoodie-c.jpg" width="1280" height="1024" loading="lazy" alt="Hoodie 备选：橄榄绿落肩卫衣，胸前单色皮卡胎纹徽章">
+          <button class="img-trigger" type="button" data-lb-src="img/hoodie-b.jpg" data-lb-caption="卫衣 B · 暂选 · 燕麦灰落肩 · 后背星空皮卡露营">
+            <img src="img/hoodie-b.jpg" width="1280" height="1024" loading="lazy" alt="Hoodie B 暂选：燕麦灰落肩卫衣，前胸小标，后背星空皮卡露营">
           </button>
-          <figcaption><span class="code">备选</span><span>橄榄绿 · 胸前皮卡胎纹徽章</span></figcaption>
+          <figcaption><span class="code">B · 暂选</span><span>燕麦灰 · 后背星空皮卡露营</span></figcaption>
         </figure>
-        <div class="card">
-          <div class="slot-empty">待补 1 套新稿</div>
-        </div>
+        <figure class="card">
+          <button class="img-trigger" type="button" data-lb-src="img/hoodie-c.jpg" data-lb-caption="卫衣 C · 备选 · 橄榄绿落肩 · 胸前皮卡胎纹徽章">
+            <img src="img/hoodie-c.jpg" width="1280" height="1024" loading="lazy" alt="Hoodie C 备选：橄榄绿落肩卫衣，胸前单色皮卡胎纹徽章">
+          </button>
+          <figcaption><span class="code">C · 备选</span><span>橄榄绿 · 胸前皮卡胎纹徽章</span></figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="cat" id="towel">
       <div class="cat-head">
         <h2>10 · 40×80 麂皮擦车巾</h2>
-        <span class="cat-count gap">2 / 3 · 缺 1 套</span>
+        <span class="cat-count">3 / 3</span>
       </div>
       <div class="grid">
         <figure class="card">
@@ -591,14 +570,17 @@
           <figcaption><span class="code">A · 偏向</span><span>深炭灰配陶土橘包边</span></figcaption>
         </figure>
         <figure class="card">
+          <button class="img-trigger square" type="button" data-lb-src="img/towel-b.jpg" data-lb-caption="擦车巾 B · 蓝灰平顺麂皮角部直印">
+            <img src="img/towel-b.jpg" width="1152" height="1152" loading="lazy" alt="擦车巾 B：蓝灰平顺麂皮绒角部单色直印皮卡与 OeDRO PRO">
+          </button>
+          <figcaption><span class="code">B</span><span>蓝灰平顺麂皮角部直印</span></figcaption>
+        </figure>
+        <figure class="card">
           <button class="img-trigger square" type="button" data-lb-src="img/towel-c.jpg" data-lb-caption="擦车巾 C · 暖沙米同色压印">
             <img src="img/towel-c.jpg" width="1024" height="1024" loading="lazy" alt="擦车巾 C：暖沙米同色压印 OeDRO PRO">
           </button>
           <figcaption><span class="code">C</span><span>暖沙米同色压印</span></figcaption>
         </figure>
-        <div class="card">
-          <div class="slot-empty square">待补 1 套（平顺麂皮质感）</div>
-        </div>
       </div>
     </section>
   </main>
