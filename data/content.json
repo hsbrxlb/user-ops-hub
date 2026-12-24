@@ -98,6 +98,13 @@
       "parent": "video-storyboards"
     },
     {
+      "id": "video-oedro-projector-worklight-v2",
+      "label": "OEDRO 透镜工作灯 v2（40s 16镜）",
+      "file": "video-oedro-projector-worklight-v2.html",
+      "group": "社媒内容",
+      "parent": "video-storyboards"
+    },
+    {
       "id": "skills",
       "label": "可复用Skills",
       "file": "skills.html",
