@@ -19,14 +19,15 @@ for (const item of nav.filter(item => item.id !== 'home' && !item.reserved && !i
 }
 assert.equal((homeMain.match(/class="section home-directory"/g) || []).length, 9);
 assert.ok(read('context.html').includes("location.replace('index.html')"));
+assert.ok(read('video-oedro-projector-worklight.html').includes("location.replace('video-oedro-projector-worklight-v2.html')"));
 assert.ok(home.includes('base.css') && home.includes('theme.css'), 'keep existing visual system');
 assert.ok(home.includes('class="menu-button"') && home.includes('class="skip-link"'));
 
 
-for (const [id, label] of Object.entries({"mascot": "OEDRO 吉祥物", "merch-plan": "OEDRO 周边", "ugc-activity": "OEDRO 车主故事征集", "campaigns-oedro": "OEDRO 年末抽奖", "campaigns-cozeware": "Cozeware 年末抽奖", "user-segments-oedro": "OEDRO 用户分层"})) assert.equal(nav.find(item => item.id === id)?.label, label);
+for (const [id, label] of Object.entries({"mascot": "OEDRO 吉祥物", "merch-plan": "OEDRO 周边", "ugc-activity": "OEDRO 车主故事征集", "campaigns-oedro": "OEDRO 年末抽奖", "campaigns-cozeware": "Cozeware 年末抽奖", "user-segments-oedro": "OEDRO 用户分层", "video-oedro-projector-worklight-v2": "OEDRO 透镜工作灯"})) assert.equal(nav.find(item => item.id === id)?.label, label);
 assert.deepEqual(nav.filter(item => !item.parent).map(item => item.id), ["home", "daily-ops", "content-guides", "content-review", "studio", "comics-gallery", "tracker-oedro", "tracker-cozeware", "content-pool", "ad-tests", "video-storyboards", "skills", "social-brand", "brand-voice-system", "brand-voice-cozeware", "mascot", "mascot-cozeware", "merch-plan", "merch-cozeware", "products", "products-cozeware", "discord-activity", "discord-community", "discord-community-cozeware", "newsletter", "newsletter-cozeware", "email-templates", "email-templates-cozeware", "ugc-engine", "loyalty", "loyalty-cozeware", "repurchase", "promotions", "ugc-plan", "ugc-weekly", "giveaway-r1", "giveaway-r2-prizes", "ugc-activity", "campaigns-oedro", "campaigns-cozeware", "survey-index", "survey-tonneau", "survey-order", "survey-lamp", "customer-analytics", "first-outreach", "competitor-experience", "research", "user-segments-oedro", "ai-dev", "ai-dev-survey", "ai-dev-bruno", "ai-dev-site", "ai-dev-guides", "ai-dev-flipbooks", "ai-dev-light", "ai-dev-voice", "ai-dev-hub"]);
 // Sub-pages sit directly after their parent and only one level deep.
-const branches = { "content-guides": ["content-guides-oedro", "content-guides-cozeware"], "video-storyboards": ["video-freshflow-sleep", "video-oedro-projector-worklight", "video-oedro-projector-worklight-v2"], mascot: ["mascot-friends"], "products-cozeware": ["freshflow"], "discord-community": ["discord-invite-plan"],
+const branches = { "content-guides": ["content-guides-oedro", "content-guides-cozeware"], "video-storyboards": ["video-freshflow-sleep", "video-oedro-projector-worklight-v2"], mascot: ["mascot-friends"], "products-cozeware": ["freshflow"], "discord-community": ["discord-invite-plan"],
   "campaigns-oedro": [1, 2, 3, 4].map(n => `campaigns-oedro-r${n}`), "campaigns-cozeware": [1, 2, 3, 4].map(n => `campaigns-cozeware-r${n}`) };
 for (const [parent, children] of Object.entries(branches)) {
   assert.deepEqual(nav.filter(item => item.parent === parent).map(item => item.id), children, parent + ' children');
@@ -40,7 +41,7 @@ assert.match(read('campaign-oedro-r2.html'), /<details class="nav-children" open
 assert.match(read('mascot-friends.html'), /data-page="mascot" class="nav-ancestor"[^]*data-page="mascot-friends" class="active nav-child" aria-current="page"/);
 assert.deepEqual([...new Set(nav.map(item => item.group).filter(Boolean))], ["社媒内容", "品牌与产品", "社区与邮件", "会员与复购", "活动", "调研", "用户与市场研究", "AI 开发成果"]);
 const staticPages = read('app.js').match(/const staticContentPage = \[([^\]]+)\]/)[1];
-for (const id of ['first-outreach', 'discord-invite-plan', 'ugc-activity', 'comics-gallery', 'skills', 'video-freshflow-sleep', 'video-oedro-projector-worklight', 'video-oedro-projector-worklight-v2']) {
+for (const id of ['first-outreach', 'discord-invite-plan', 'ugc-activity', 'comics-gallery', 'skills', 'video-freshflow-sleep', 'video-oedro-projector-worklight-v2']) {
   const html = read(`${id}.html`);
   assert.ok(html.includes(`data-page="${id}"`));
   assert.ok(staticPages.includes(`'${id}'`), 'static pages retain their content during navigation loading');
