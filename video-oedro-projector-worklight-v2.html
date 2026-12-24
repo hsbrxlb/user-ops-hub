@@ -11,7 +11,7 @@
 <link href="base.css?v=hub27" rel="stylesheet"/>
 <link href="theme.css?v=hub27" rel="stylesheet"/>
 <link href="hub-refresh.css?v=hub30" rel="stylesheet"/>
-<link href="video-storyboards.css?v=vs6" rel="stylesheet"/>
+<link href="video-storyboards.css?v=vs8" rel="stylesheet"/>
 </head>
 <body data-page="video-oedro-projector-worklight-v2" data-nav-parent="video-storyboards">
 <a class="skip-link" href="#content">跳到正文</a>
@@ -101,21 +101,25 @@
     <h1>OEDRO 透镜工作灯 v2（49s · 16 镜）</h1>
   </header>
 
-  <section class="video-ab-panel" aria-label="49 秒正片预览（竖屏 9:16 与横屏 16:9）">
+  <section class="video-ab-panel" aria-label="49 秒正片预览（横屏 16:9 与竖屏 9:16）">
     <div class="video-dual-grid">
-      <article class="video-dual-card">
-        <h2 class="video-dual-title">竖屏 9:16 版</h2>
-        <p class="video-dual-sub">IG Reels / Threads / Shorts</p>
-        <div class="video-player-frame">
-          <video controls playsinline preload="metadata" poster="assets/video-storyboards/oedro-projector-worklight-v2/s04.jpg" src="assets/video-storyboards/oedro-projector-worklight-v2/final-preview-9x16.mp4?v=49s"></video>
+      <article class="video-dual-card is-wide-card">
+        <div class="video-dual-head">
+          <h2 class="video-dual-title">横屏 16:9 版</h2>
+          <p class="video-dual-sub">YouTube / 官网产品页 / Facebook / 投屏</p>
+        </div>
+        <div class="video-player-frame is-wide">
+          <video controls playsinline preload="metadata" width="1280" height="720" poster="assets/video-storyboards/oedro-projector-worklight-v2/poster-16x9.jpg" src="assets/video-storyboards/oedro-projector-worklight-v2/final-preview-16x9.mp4?v=49s"></video>
         </div>
       </article>
 
-      <article class="video-dual-card">
-        <h2 class="video-dual-title">横屏 16:9 版</h2>
-        <p class="video-dual-sub">YouTube / 官网产品页 / Facebook / 投屏</p>
-        <div class="video-player-frame is-wide">
-          <video controls playsinline preload="metadata" poster="assets/video-storyboards/oedro-projector-worklight-v2/poster-16x9.jpg" src="assets/video-storyboards/oedro-projector-worklight-v2/final-preview-16x9.mp4?v=49s"></video>
+      <article class="video-dual-card is-vertical-card">
+        <div class="video-dual-head">
+          <h2 class="video-dual-title">竖屏 9:16 版</h2>
+          <p class="video-dual-sub">IG Reels / Threads / Shorts</p>
+        </div>
+        <div class="video-player-frame is-vertical">
+          <video controls playsinline preload="metadata" width="720" height="1280" poster="assets/video-storyboards/oedro-projector-worklight-v2/s04.jpg" src="assets/video-storyboards/oedro-projector-worklight-v2/final-preview-9x16.mp4?v=49s"></video>
         </div>
       </article>
     </div>
@@ -286,8 +290,8 @@
 </div>
 </div>
 
-<div class="storyboard-lightbox" id="storyboard-lightbox" role="dialog" aria-modal="true" aria-label="分镜大图">
-  <img id="sb-lb-img" src="" alt="" data-no-zoom>
+<div class="storyboard-lightbox" id="storyboard-lightbox" role="dialog" aria-modal="true" aria-label="分镜大图" data-no-lightbox>
+  <img id="sb-lb-img" src="" alt="" data-no-zoom data-no-lightbox>
   <div class="storyboard-lb-caption">
     <p class="storyboard-note" id="sb-lb-note"></p>
     <p class="storyboard-sub" id="sb-lb-sub"></p>
@@ -306,13 +310,16 @@
   const lbImg = document.getElementById('sb-lb-img');
   const lbNote = document.getElementById('sb-lb-note');
   const lbSub = document.getElementById('sb-lb-sub');
+  const closeBtn = document.getElementById('sb-lb-close');
   const btns = Array.from(document.querySelectorAll('.storyboard-frame-btn'));
   let currentIndex = 0;
   let touchStartX = 0;
+  let opener = null;
 
   function openLightbox(index) {
     currentIndex = (index + btns.length) % btns.length;
     const btn = btns[currentIndex];
+    if (!lb.classList.contains('open')) opener = btn;
     const shot = btn.closest('.storyboard-shot');
     const img = btn.querySelector('img');
     lbImg.src = img.getAttribute('src');
@@ -320,10 +327,19 @@
     lbNote.textContent = shot.querySelector('.storyboard-note').textContent;
     lbSub.textContent = shot.querySelector('.storyboard-sub').textContent;
     lb.classList.add('open');
+    document.documentElement.classList.add('sb-lb-lock');
+    closeBtn.focus({ preventScroll: true });
   }
 
   function closeLightbox() {
+    if (!lb.classList.contains('open')) return;
     lb.classList.remove('open');
+    document.documentElement.classList.remove('sb-lb-lock');
+    const target = opener;
+    opener = null;
+    if (target && target.focus) {
+      try { target.focus({ preventScroll: true }); } catch (e) {}
+    }
   }
 
   btns.forEach((btn) => {
@@ -332,7 +348,7 @@
 
   document.getElementById('sb-lb-prev').addEventListener('click', () => openLightbox(currentIndex - 1));
   document.getElementById('sb-lb-next').addEventListener('click', () => openLightbox(currentIndex + 1));
-  document.getElementById('sb-lb-close').addEventListener('click', closeLightbox);
+  closeBtn.addEventListener('click', closeLightbox);
   lb.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
   lb.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
   lb.addEventListener('touchend', (e) => {

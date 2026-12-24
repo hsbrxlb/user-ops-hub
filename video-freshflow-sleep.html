@@ -11,7 +11,7 @@
 <link href="base.css?v=hub27" rel="stylesheet"/>
 <link href="theme.css?v=hub27" rel="stylesheet"/>
 <link href="hub-refresh.css?v=hub30" rel="stylesheet"/>
-<link href="video-storyboards.css?v=vs7" rel="stylesheet"/>
+<link href="video-storyboards.css?v=vs8" rel="stylesheet"/>
 </head>
 <body data-page="video-freshflow-sleep" data-nav-parent="video-storyboards">
 <a class="skip-link" href="#content">跳到正文</a>
@@ -384,8 +384,8 @@
 </div>
 </div>
 
-<div class="storyboard-lightbox" id="storyboard-lightbox" role="dialog" aria-modal="true" aria-label="分镜大图">
-  <img id="sb-lb-img" src="" alt="" data-no-zoom>
+<div class="storyboard-lightbox" id="storyboard-lightbox" role="dialog" aria-modal="true" aria-label="分镜大图" data-no-lightbox>
+  <img id="sb-lb-img" src="" alt="" data-no-zoom data-no-lightbox>
   <div class="storyboard-lb-caption">
     <p class="storyboard-note" id="sb-lb-note"></p>
     <p class="storyboard-sub" id="sb-lb-sub"></p>
@@ -420,9 +420,11 @@
   const lbImg = document.getElementById('sb-lb-img');
   const lbNote = document.getElementById('sb-lb-note');
   const lbSub = document.getElementById('sb-lb-sub');
+  const closeBtn = document.getElementById('sb-lb-close');
   let currentBoard = 'a';
   let currentIndex = 0;
   let touchStartX = 0;
+  let opener = null;
 
   function boardButtons(key) {
     return Array.from(boards[key].querySelectorAll('.storyboard-frame-btn'));
@@ -433,6 +435,7 @@
     currentBoard = key;
     currentIndex = (index + btns.length) % btns.length;
     const btn = btns[currentIndex];
+    if (!lb.classList.contains('open')) opener = btn;
     const shot = btn.closest('.storyboard-shot');
     const img = btn.querySelector('img');
     lbImg.src = img.getAttribute('src');
@@ -441,10 +444,19 @@
     lbSub.textContent = shot.querySelector('.storyboard-sub').textContent;
     lb.classList.toggle('is-wide', key === 'b');
     lb.classList.add('open');
+    document.documentElement.classList.add('sb-lb-lock');
+    closeBtn.focus({ preventScroll: true });
   }
 
   function closeLightbox() {
+    if (!lb.classList.contains('open')) return;
     lb.classList.remove('open');
+    document.documentElement.classList.remove('sb-lb-lock');
+    const target = opener;
+    opener = null;
+    if (target && target.focus) {
+      try { target.focus({ preventScroll: true }); } catch (e) {}
+    }
   }
 
   document.querySelectorAll('.storyboard-frame-btn').forEach((btn) => {
@@ -455,7 +467,7 @@
 
   document.getElementById('sb-lb-prev').addEventListener('click', () => openLightbox(currentBoard, currentIndex - 1));
   document.getElementById('sb-lb-next').addEventListener('click', () => openLightbox(currentBoard, currentIndex + 1));
-  document.getElementById('sb-lb-close').addEventListener('click', closeLightbox);
+  closeBtn.addEventListener('click', closeLightbox);
   lb.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
   lb.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
   lb.addEventListener('touchend', (e) => {
