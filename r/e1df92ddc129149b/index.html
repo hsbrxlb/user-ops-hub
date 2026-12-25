@@ -5,31 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Shopping on OEDRO</title>
+<link rel="icon" href="data:,">
 <style>
 :root {
   color-scheme: light;
-  --bg: #f7f6f2;
+  --bg: #f6f5f1;
   --surface: #ffffff;
-  --surface-subtle: #f1efe9;
-  --surface-selected: #eef4fa;
-  --ink: #1b1c19;
-  --ink-muted: #5a5c54;
-  --ink-soft: #6f7168;
-  --line: #e4e0d7;
-  --line-strong: #c9c3b8;
+  --surface-subtle: #efede7;
+  --surface-studio: #f7f6f4;
+  --surface-selected: #eef4fb;
+  --surface-ai: #f5f9ff;
+  --ink: #181a17;
+  --ink-muted: #565851;
+  --ink-soft: #6c6e66;
+  --line: #e2dfd6;
+  --line-strong: #c8c3b7;
   --brand: #0e4d8a;
   --brand-hover: #0a3c6d;
-  --brand-ring: rgba(14, 77, 138, 0.16);
+  --brand-soft: rgba(14, 77, 138, 0.1);
+  --brand-ring: rgba(14, 77, 138, 0.18);
   --error: #b42318;
   --error-bg: #fef3f2;
   --error-line: #fecdca;
   --ok: #146c43;
   --ok-bg: #edf7f1;
+  --ok-line: #b7dec7;
+  --radius-xl: 22px;
   --radius-card: 18px;
-  --radius-option: 13px;
+  --radius-media: 14px;
+  --radius-opt: 14px;
   --radius-btn: 11px;
-  --shadow-card: 0 1px 2px rgba(20, 22, 18, 0.04), 0 8px 24px rgba(20, 22, 18, 0.035);
-  --shadow-lift: 0 2px 6px rgba(20, 22, 18, 0.05), 0 10px 26px rgba(14, 77, 138, 0.07);
+  --shadow-card: 0 1px 2px rgba(20, 22, 18, 0.04), 0 12px 32px rgba(20, 22, 18, 0.045);
+  --shadow-lift: 0 4px 14px rgba(14, 77, 138, 0.09), 0 1px 3px rgba(20, 22, 18, 0.05);
+  --shadow-ai: 0 1px 2px rgba(14, 77, 138, 0.06), 0 8px 26px rgba(14, 77, 138, 0.08);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -46,37 +54,30 @@ html, body {
   overflow-x: hidden;
 }
 
-button, textarea, input {
-  font: inherit;
-  color: inherit;
-}
-
-button {
-  cursor: pointer;
-}
-
-[hidden] {
-  display: none !important;
-}
+button, textarea, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
 
 :focus-visible {
   outline: 2.5px solid var(--brand);
   outline-offset: 2px;
 }
 
-/* Sticky thin top bar */
+/* Sticky Top Navigation */
 .topbar {
   position: sticky;
   top: 0;
-  z-index: 30;
-  background: rgba(247, 246, 242, 0.94);
+  z-index: 40;
+  background: rgba(246, 245, 241, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
 
 .topbar-inner {
-  max-width: 780px;
+  max-width: 860px;
   margin: 0 auto;
-  height: 58px;
+  height: 60px;
   padding: 0 20px;
   display: flex;
   align-items: center;
@@ -87,8 +88,8 @@ button {
 .brand-mark {
   display: flex;
   align-items: center;
-  gap: 12px;
-  min-width: 0;
+  gap: 10px;
+  flex: none;
 }
 
 .brand-logo {
@@ -98,11 +99,80 @@ button {
   object-fit: contain;
 }
 
-.step-meta {
+.step-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.step-node {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
   font-size: 14px;
   font-weight: 500;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.step-node:disabled { cursor: default; }
+.step-node:not(:disabled):hover { background: var(--surface-subtle); color: var(--ink); }
+
+.step-node .node-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  font-weight: 650;
+  background: var(--surface-subtle);
+  color: var(--ink-muted);
+  border: 1px solid var(--line-strong);
+  line-height: 1;
+}
+
+.step-node .node-dot svg {
+  width: 12px;
+  height: 12px;
+  display: block;
+}
+
+.step-node.is-active {
+  background: var(--surface-selected);
+  border-color: rgba(14, 77, 138, 0.22);
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.step-node.is-active .node-dot {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+
+.step-node.is-done {
+  color: var(--ink-muted);
+}
+
+.step-node.is-done .node-dot {
+  background: var(--ok-bg);
+  border-color: var(--ok-line);
+  color: var(--ok);
+}
+
+.step-meta {
+  font-size: 14px;
+  font-weight: 550;
   color: var(--ink-muted);
   white-space: nowrap;
+  flex: none;
 }
 
 .progress-track {
@@ -118,139 +188,246 @@ button {
   background: var(--brand);
   transform-origin: left center;
   transform: scaleX(0);
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Single-column vertical flow */
+/* Main Shell */
 .shell {
-  max-width: 720px;
+  max-width: 820px;
   margin: 0 auto;
-  padding: 24px 20px 64px;
+  padding: 24px 20px 72px;
 }
 
-/* Atmospheric top visual strip — never a dark left column */
-.hero-band {
-  position: relative;
-  border-radius: var(--radius-card);
+/* Welcome Hero */
+.hero-card {
+  margin: 0 0 18px;
+  border-radius: var(--radius-xl);
   overflow: hidden;
   background: #dfe4e8;
   border: 1px solid var(--line);
-  margin-bottom: 24px;
-  transition: opacity 0.25s ease;
+  box-shadow: var(--shadow-card);
 }
 
-.hero-band img {
+.hero-card img {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
-  max-height: 290px;
+  max-height: 340px;
   height: auto;
   object-fit: cover;
-  object-position: 66% 58%;
+  object-position: 64% 58%;
 }
 
-.hero-band.compact img {
-  aspect-ratio: auto;
-  height: 112px;
-  object-position: 66% 56%;
+.hero-copy {
+  padding: 4px 2px 18px;
 }
 
-.hero-band.compact {
-  margin-bottom: 18px;
-}
-
-.hero-intro {
-  margin-bottom: 24px;
-}
-
-.hero-intro h1 {
-  margin: 0 0 8px;
-  font-size: clamp(28px, 4.5vw, 38px);
-  font-weight: 650;
+.hero-copy h1 {
+  margin: 0 0 6px;
+  font-size: clamp(28px, 4.5vw, 40px);
+  font-weight: 680;
   letter-spacing: -0.03em;
-  line-height: 1.12;
+  line-height: 1.1;
   color: var(--ink);
 }
 
-.hero-intro p {
+.hero-copy p {
   margin: 0;
   font-size: 16px;
   color: var(--ink-muted);
   max-width: 58ch;
 }
 
-/* Completed answer trail */
-.trail {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-bottom: 18px;
+/* 4-Tile Studio Product Gallery on Welcome */
+.showcase-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 22px;
 }
 
-.trail-row {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 14px;
-  padding: 12px 16px;
-  border-radius: 12px;
-  background: var(--surface-subtle);
-  border: 1px solid transparent;
+.showcase-tile {
+  border-radius: var(--radius-media);
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: 0 1px 2px rgba(20, 22, 18, 0.03);
 }
 
-.trail-text {
-  min-width: 0;
-  flex: 1;
+.showcase-tile .tile-media {
+  aspect-ratio: 16 / 9;
+  background: var(--surface-studio);
+  overflow: hidden;
 }
 
-.trail-q {
+.showcase-tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.showcase-tile span {
+  display: block;
+  padding: 8px 10px;
   font-size: 14px;
-  color: var(--ink-muted);
-  margin: 0 0 2px;
-}
-
-.trail-a {
-  font-size: 15px;
   font-weight: 550;
   color: var(--ink);
-  margin: 0;
-  overflow-wrap: anywhere;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-.trail-edit {
-  border: 0;
-  background: transparent;
-  color: var(--brand);
+/* Live Context Trail */
+.trail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.trail-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  padding: 6px 8px 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
   font-size: 14px;
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(20, 22, 18, 0.03);
+}
+
+.trail-chip strong {
   font-weight: 600;
-  padding: 6px 10px;
-  border-radius: 8px;
-  flex: none;
-  min-height: 36px;
+  color: var(--ink-muted);
   white-space: nowrap;
 }
 
-.trail-edit:hover {
-  background: var(--surface-selected);
+.trail-chip .chip-val {
+  font-weight: 550;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 240px;
 }
 
-/* Active question card */
+.trail-chip button {
+  border: 0;
+  background: var(--surface-subtle);
+  color: var(--brand);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  min-height: 28px;
+  flex: none;
+}
+
+.trail-chip button:hover { background: var(--surface-selected); }
+
+/* Main Question Card */
 .card {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: var(--radius-card);
-  padding: clamp(22px, 4vw, 34px);
+  border-radius: var(--radius-xl);
+  padding: clamp(22px, 3.8vw, 34px);
   box-shadow: var(--shadow-card);
-  animation: rise 0.18s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: rise 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 @keyframes rise {
-  from { opacity: 0.2; transform: translateY(6px); }
+  from { opacity: 0.2; transform: translateY(8px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
+/* Contextual Studio Media Banner inside Question Card */
+.step-banner {
+  margin: 0 0 20px;
+  border-radius: var(--radius-media);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface-studio);
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.step-banner-media {
+  background: var(--surface-studio);
+  overflow: hidden;
+}
+
+.step-banner-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.step-banner-side {
+  padding: 16px 20px;
+  background: linear-gradient(180deg, #fbfaf7 0%, #f5f3ee 100%);
+  border-left: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.banner-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--surface-selected);
+  color: var(--brand);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.banner-tag svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  display: block;
+}
+
+.banner-note {
+  margin: 0;
+  font-size: 15px;
+  color: var(--ink);
+  font-weight: 550;
+  line-height: 1.38;
+}
+
+.banner-sub {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+
+.live-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--brand);
+}
+
 .card-kicker {
-  margin: 0 0 10px;
+  margin: 0 0 8px;
   font-size: 14px;
   font-weight: 600;
   color: var(--brand);
@@ -258,10 +435,10 @@ button {
 
 .card h2 {
   margin: 0;
-  font-size: clamp(21px, 3vw, 26px);
-  font-weight: 650;
-  letter-spacing: -0.022em;
-  line-height: 1.24;
+  font-size: clamp(22px, 3vw, 28px);
+  font-weight: 670;
+  letter-spacing: -0.025em;
+  line-height: 1.22;
   color: var(--ink);
   outline: none;
   text-wrap: balance;
@@ -273,7 +450,49 @@ button {
   color: var(--ink-muted);
 }
 
-/* Option grids & tactile pills */
+/* AI Intelligent UI Reflection Bubble */
+.ai-bubble {
+  margin: 18px 0 0;
+  padding: 15px 18px;
+  border-radius: 16px;
+  background: var(--surface-ai);
+  border: 1px solid rgba(14, 77, 138, 0.2);
+  box-shadow: var(--shadow-ai);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  animation: rise 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ai-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: var(--brand);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex: none;
+  box-shadow: 0 2px 8px rgba(14, 77, 138, 0.28);
+}
+
+.ai-mark svg { width: 17px; height: 17px; display: block; }
+
+.ai-body { min-width: 0; flex: 1; }
+.ai-text {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 550;
+  color: #132c47;
+  line-height: 1.44;
+}
+.ai-meta {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #46607d;
+}
+
+/* Option Grids */
 .options {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -281,12 +500,8 @@ button {
   margin-top: 22px;
 }
 
-.options.single-row {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.options.stack {
-  grid-template-columns: 1fr;
+.options.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .opt {
@@ -294,160 +509,435 @@ button {
   display: flex;
   align-items: center;
   gap: 12px;
-  min-height: 54px;
-  padding: 12px 15px;
-  border-radius: var(--radius-option);
+  min-height: 62px;
+  padding: 13px 14px;
+  border-radius: var(--radius-opt);
   border: 1px solid var(--line-strong);
   background: var(--surface);
   text-align: left;
-  font-size: 15px;
-  font-weight: 500;
-  line-height: 1.3;
-  color: var(--ink);
   transition: border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
 }
 
+.opt.rich {
+  align-items: flex-start;
+  padding: 14px 15px;
+}
+
+.opt.buyer-card {
+  min-height: 74px;
+  padding: 16px 18px;
+}
+
 @media (hover: hover) {
-  .opt:hover {
+  .opt:hover,
+  .studio-opt:hover {
     border-color: var(--brand);
-    background: #f9fbfe;
+    background: #fafcff;
     box-shadow: var(--shadow-lift);
     transform: translateY(-1px);
   }
 }
 
-.opt:active {
-  transform: translateY(0);
-}
+.opt:active, .studio-opt:active { transform: translateY(0); }
 
 .opt[aria-pressed="true"] {
   border-color: var(--brand);
   background: var(--surface-selected);
-  box-shadow: 0 0 0 1px var(--brand);
+  box-shadow: 0 0 0 1px var(--brand), var(--shadow-lift);
   color: #092c50;
 }
 
-.opt-control {
-  width: 18px;
-  height: 18px;
+.opt-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--surface-subtle);
+  color: #2c312b;
+  display: grid;
+  place-items: center;
+  flex: none;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.opt[aria-pressed="true"] .opt-icon {
+  background: var(--brand);
+  color: #fff;
+}
+
+.opt-icon svg { width: 19px; height: 19px; display: block; }
+
+.opt-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.opt-label {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.opt[aria-pressed="true"] .opt-label { color: #092c50; }
+
+.opt-sub {
+  font-size: 14px;
+  color: var(--ink-muted);
+  line-height: 1.32;
+}
+
+.opt-check {
+  width: 19px;
+  height: 19px;
   border-radius: 50%;
   border: 1.5px solid #96978d;
+  background: #fff;
   flex: none;
   display: grid;
   place-items: center;
-  background: #ffffff;
-  transition: border-color 0.16s ease, background-color 0.16s ease;
+  margin-left: auto;
 }
 
-.opt-control.multi {
-  border-radius: 5px;
-}
+.opt-check.multi { border-radius: 6px; }
 
-.opt[aria-pressed="true"] .opt-control {
+.opt[aria-pressed="true"] .opt-check {
   background: var(--brand);
   border-color: var(--brand);
 }
 
-.opt[aria-pressed="true"] .opt-control::after {
+.opt[aria-pressed="true"] .opt-check::after {
   content: "";
   width: 9px;
   height: 5px;
-  border-left: 2px solid #ffffff;
-  border-bottom: 2px solid #ffffff;
+  border-left: 2px solid #fff;
+  border-bottom: 2px solid #fff;
   transform: rotate(-45deg) translate(0.5px, -0.5px);
 }
 
-.opt-label {
-  min-width: 0;
-  overflow-wrap: anywhere;
+/* Studio Image-Backed Selection Gallery (Q3 Deciding Factor) */
+.studio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 22px;
 }
 
-/* Conversational nested follow-up panel */
-.followup-panel {
-  margin-top: 18px;
-  padding: 20px;
-  border-radius: 14px;
-  background: var(--surface-subtle);
-  border: 1px solid var(--line);
-  animation: rise 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+.studio-opt {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  text-align: left;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
 }
 
-.followup-panel h3 {
-  margin: 0;
-  font-size: 17px;
-  font-weight: 600;
+.studio-opt[aria-pressed="true"] {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 1px var(--brand), var(--shadow-lift);
+  background: var(--surface-selected);
+}
+
+.studio-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--surface-studio);
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.studio-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.studio-body {
+  padding: 12px 13px 13px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  flex: 1;
+}
+
+.studio-copy { min-width: 0; }
+
+.studio-title {
+  display: block;
+  font-size: 15px;
+  font-weight: 620;
   color: var(--ink);
+  line-height: 1.28;
+}
+
+.studio-opt[aria-pressed="true"] .studio-title { color: #092c50; }
+
+.studio-sub {
+  display: block;
+  margin-top: 3px;
+  font-size: 14px;
+  color: var(--ink-muted);
   line-height: 1.3;
 }
 
-/* Text response */
-.textarea-wrap {
-  margin-top: 20px;
+.secondary-opt-row {
+  margin-top: 10px;
 }
 
-.field-label {
-  display: block;
-  margin: 0 0 8px;
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--ink-muted);
-}
-
-textarea {
+.secondary-opt-row .opt {
   width: 100%;
-  min-height: 126px;
-  resize: vertical;
-  padding: 14px 16px;
-  border-radius: var(--radius-option);
-  border: 1px solid var(--line-strong);
+  min-height: 52px;
+  border-style: dashed;
+  background: #faf9f6;
+}
+
+/* Interactive Visual Shopping Journey Stepper (Q4) */
+.journey-stepper {
+  margin-top: 20px;
+  padding: 14px 12px;
+  border-radius: 16px;
+  background: var(--surface-studio);
+  border: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  position: relative;
+}
+
+.journey-step {
+  position: relative;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: 12px;
+  padding: 10px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+  color: var(--ink-muted);
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.journey-step:hover { background: var(--surface); border-color: var(--line-strong); }
+
+.journey-step .j-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
   background: var(--surface);
-  font-size: 16px;
-  line-height: 1.48;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  border: 1.5px solid var(--line-strong);
+  display: grid;
+  place-items: center;
+  color: var(--ink-muted);
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
 }
 
-textarea:focus {
-  outline: none;
+.journey-step .j-circle svg { width: 16px; height: 16px; display: block; }
+
+.journey-step .j-lbl {
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.2;
+}
+
+.journey-step.is-active {
+  background: var(--surface);
   border-color: var(--brand);
-  box-shadow: 0 0 0 3px var(--brand-ring);
+  color: var(--brand);
+  box-shadow: 0 2px 10px rgba(14, 77, 138, 0.1);
 }
 
-textarea[aria-invalid="true"] {
+.journey-step.is-active .j-circle {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+  transform: scale(1.06);
+}
+
+/* Follow-up Conversational Card (Q4 Nested Probe) */
+.followup-panel {
+  margin-top: 18px;
+  padding: 20px;
+  border-radius: 18px;
+  background: var(--surface-ai);
+  border: 1px solid rgba(14, 77, 138, 0.24);
+  box-shadow: var(--shadow-ai);
+  animation: rise 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.followup-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.followup-head h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 650;
+  color: #102a45;
+  line-height: 1.32;
+}
+
+.followup-head p {
+  margin: 3px 0 0;
+  font-size: 14px;
+  color: #46607d;
+}
+
+.chip-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.quick-chip {
+  min-height: 44px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  border: 1px solid rgba(14, 77, 138, 0.25);
+  background: #fff;
+  color: #102a45;
+  font-size: 15px;
+  font-weight: 550;
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.quick-chip:hover {
+  border-color: var(--brand);
+  background: var(--surface-selected);
+}
+
+.quick-chip[aria-pressed="true"] {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+
+/* Visual Recap Strip on Q5 */
+.recap-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border-radius: 16px;
+  background: var(--surface-studio);
+  border: 1px solid var(--line);
+}
+
+.recap-thumb {
+  width: 96px;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  flex: none;
+}
+
+.recap-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.recap-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+  flex: 1;
+}
+
+.recap-pill {
+  font-size: 14px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.recap-pill b { color: var(--ink-muted); font-weight: 550; margin-right: 4px; }
+
+/* OpenAI-style Rounded Composer (Q5) */
+.composer {
+  margin-top: 18px;
+  border-radius: 18px;
+  border: 1.5px solid var(--line-strong);
+  background: var(--surface);
+  overflow: hidden;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.composer:focus-within {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 4px var(--brand-ring);
+}
+
+.composer.has-error {
   border-color: var(--error);
-  box-shadow: 0 0 0 3px rgba(180, 35, 24, 0.12);
+  box-shadow: 0 0 0 4px rgba(180, 35, 24, 0.1);
 }
 
-.char-row {
+.composer textarea {
+  display: block;
+  width: 100%;
+  min-height: 128px;
+  resize: vertical;
+  border: 0;
+  background: transparent;
+  padding: 16px 18px 10px;
+  font-size: 16px;
+  line-height: 1.5;
+  outline: none;
+}
+
+.composer-foot {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  margin-top: 8px;
-  min-height: 20px;
+  gap: 10px;
+  padding: 10px 14px 12px 18px;
+  border-top: 1px solid var(--line);
+  background: #fbfaf8;
+  flex-wrap: wrap;
 }
 
 .char-count {
   font-size: 14px;
   color: var(--ink-soft);
-  margin-left: auto;
 }
 
 .error-box {
   margin-top: 12px;
   padding: 11px 14px;
-  border-radius: 10px;
+  border-radius: 12px;
   background: var(--error-bg);
   border: 1px solid var(--error-line);
   color: var(--error);
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 550;
 }
 
-.error-box[hidden] {
-  display: none;
-}
-
-/* Actions bar */
+/* Action Bar */
 .actions {
   display: flex;
   align-items: center;
@@ -471,59 +961,84 @@ textarea[aria-invalid="true"] {
   transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
-.btn-primary {
-  background: var(--brand);
-  color: #ffffff;
+.btn-primary { background: var(--brand); color: #fff; }
+.btn-primary:hover:not(:disabled) { background: var(--brand-hover); }
+.btn-primary:disabled { background: #d8d4cb; color: #64665f; cursor: default; }
+
+.btn-ghost { background: transparent; color: var(--ink-muted); border-color: var(--line-strong); }
+.btn-ghost:hover { background: var(--surface-subtle); color: var(--ink); }
+
+.btn-text { background: transparent; color: var(--ink-muted); padding: 10px 12px; }
+.btn-text:hover { background: var(--surface-subtle); color: var(--ink); }
+
+/* Completion Summary Card */
+.done-banner {
+  margin: 0 0 20px;
+  border-radius: var(--radius-media);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface-studio);
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
 }
 
-.btn-primary:hover:not(:disabled) {
-  background: var(--brand-hover);
+.done-banner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
 
-.btn-primary:disabled {
-  background: #d8d4cb;
-  color: #65665f;
-  cursor: default;
+.done-banner-copy {
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #f2f8f4;
+  border-left: 1px solid var(--ok-line);
 }
 
-.btn-ghost {
-  background: transparent;
-  color: var(--ink-muted);
-  border-color: var(--line-strong);
-}
-
-.btn-ghost:hover {
-  background: var(--surface-subtle);
-  color: var(--ink);
-}
-
-.btn-text {
-  background: transparent;
-  color: var(--ink-muted);
-  padding: 10px 12px;
-}
-
-.btn-text:hover {
-  color: var(--ink);
-  background: var(--surface-subtle);
-}
-
-/* Completion receipt */
-.receipt-badge {
-  margin-top: 18px;
+.done-head {
   display: inline-flex;
   align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--ok);
+  margin-bottom: 6px;
+}
+
+.done-head .status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--ok);
+}
+
+.receipt-panel {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border-radius: 15px;
+  background: var(--ok-bg);
+  border: 1px solid var(--ok-line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
-  padding: 10px 12px 10px 16px;
-  border-radius: 12px;
-  background: var(--ok-bg);
-  border: 1px solid #b7dec7;
+}
+
+.receipt-label {
+  margin: 0 0 2px;
+  font-size: 14px;
+  color: var(--ink-muted);
 }
 
 .receipt-code {
+  margin: 0;
   font-family: ui-monospace, "SF Mono", Menlo, monospace;
-  font-size: 15px;
+  font-size: 20px;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: var(--ok);
@@ -531,90 +1046,90 @@ textarea[aria-invalid="true"] {
 
 .copy-btn {
   border: 1px solid #9fd0b4;
-  background: #ffffff;
+  background: #fff;
   color: var(--ok);
-  border-radius: 8px;
-  min-height: 36px;
-  padding: 6px 12px;
+  border-radius: 10px;
+  min-height: 40px;
+  padding: 8px 14px;
   font-size: 14px;
   font-weight: 600;
   white-space: nowrap;
 }
 
-.copy-btn:hover {
-  background: #e1f2e8;
-}
+.copy-btn:hover { background: #e1f2e8; }
 
-.receipt-note {
-  margin: 12px 0 0;
-  font-size: 14px;
-  color: var(--ink-muted);
-}
-
-.summary-list {
-  margin: 22px 0 0;
-  padding: 0;
-  list-style: none;
-  border-top: 1px solid var(--line);
-}
-
-.summary-list li {
+.recap-grid {
   display: grid;
-  grid-template-columns: minmax(150px, 38%) 1fr;
-  gap: 12px;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--line);
-  font-size: 15px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 20px;
 }
 
-.summary-list strong {
+.recap-cell {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 13px 15px;
+  background: #fbfaf7;
+}
+
+.recap-cell.full { grid-column: 1 / -1; }
+
+.recap-cell strong {
+  display: block;
+  font-size: 14px;
   font-weight: 550;
   color: var(--ink-muted);
+  margin-bottom: 3px;
 }
 
-.summary-list span {
+.recap-cell span {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
   color: var(--ink);
   overflow-wrap: anywhere;
 }
 
-.status-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--ok);
-  flex: none;
-}
-
-.done-head {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 8px;
-}
-
-.done-head span {
+.receipt-note {
+  margin: 14px 0 0;
   font-size: 14px;
-  font-weight: 600;
-  color: var(--ok);
+  color: var(--ink-muted);
+  line-height: 1.48;
 }
 
-/* Mobile refinements */
-@media (max-width: 640px) {
-  .topbar-inner { padding: 0 16px; height: 54px; }
-  .shell { padding: 16px 14px 48px; }
-  .hero-band img { aspect-ratio: 16 / 9; height: auto; max-height: 210px; object-position: 68% 58%; }
-  .hero-band.compact img { aspect-ratio: auto; height: 84px; object-position: 68% 56%; }
-  .options, .options.single-row { grid-template-columns: 1fr; }
-  .summary-list li { grid-template-columns: 1fr; gap: 3px; }
-  .trail-row { padding: 10px 12px; }
+/* Responsive */
+@media (max-width: 720px) {
+  .step-nav .node-lbl { display: none; }
+  .options.cols-3, .studio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .step-banner, .done-banner { grid-template-columns: 1fr; }
+  .step-banner-side, .done-banner-copy { border-left: 0; border-top: 1px solid var(--line); padding: 14px 16px; }
+  .done-banner-copy { border-top-color: var(--ok-line); }
+  .showcase-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .topbar-inner { padding: 0 14px; height: 54px; gap: 8px; }
+  .step-nav { gap: 4px; }
+  .step-node { padding: 4px; }
+  .step-node .node-dot { width: 24px; height: 24px; }
+  .shell { padding: 14px 14px 56px; }
+  .hero-card img { max-height: 220px; }
+  .options, .options.cols-3, .studio-grid, .recap-grid { grid-template-columns: 1fr; }
+  .journey-stepper { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px; padding: 10px 6px; }
+  .journey-step { padding: 7px 2px; gap: 4px; }
+  .journey-step .j-circle { width: 30px; height: 30px; }
+  .journey-step .j-lbl { font-size: 14px; }
+  .recap-bar { flex-direction: column; align-items: flex-start; }
+  .recap-thumb { width: 100%; max-height: 150px; }
+  .trail-chip { max-width: 100%; }
+  .trail-chip .chip-val { max-width: 150px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .card, .followup-panel { animation: none; }
-  .progress-fill, .opt, .btn { transition: none; }
+  .card, .ai-bubble, .followup-panel { animation: none; }
+  .progress-fill, .opt, .studio-opt, .journey-step, .quick-chip, .btn { transition: none; }
 }
 </style>
-  <link rel="icon" href="data:,">
 </head>
 <body data-no-toc data-no-lightbox>
 <header class="topbar">
@@ -622,7 +1137,8 @@ textarea[aria-invalid="true"] {
     <div class="brand-mark">
       <img class="brand-logo" src="assets/oedro-logo.png" alt="OEDRO">
     </div>
-    <span class="step-meta" id="stepMeta">5 short questions</span>
+    <nav class="step-nav" id="stepNav" aria-label="Survey progress"></nav>
+    <span class="step-meta" id="stepMeta">5 questions</span>
   </div>
   <div class="progress-track" aria-hidden="true">
     <div class="progress-fill" id="progressFill"></div>
@@ -630,16 +1146,23 @@ textarea[aria-invalid="true"] {
 </header>
 
 <main class="shell" id="app">
-  <figure class="hero-band" id="heroBand" style="margin-left:0;margin-right:0;margin-top:0;">
-    <img src="assets/oedro-hero.webp" width="1600" height="900" alt="White pickup truck equipped with OEDRO bed cover beside a mountain lake">
-  </figure>
+  <div id="heroWrap">
+    <figure class="hero-card">
+      <img src="assets/oedro-hero.webp" width="1600" height="900" alt="White pickup truck equipped with OEDRO bed cover beside a mountain lake">
+    </figure>
+    <section class="hero-copy">
+      <h1>Shopping on OEDRO</h1>
+      <p>Think back to the last time you bought something on oedro.com.</p>
+    </section>
+    <div class="showcase-strip" aria-label="Featured OEDRO gear">
+      <div class="showcase-tile"><div class="tile-media"><img src="assets/shop-liner.jpg" width="1280" height="720" alt="3D molded truck floor liners"></div><span>Floor Liners</span></div>
+      <div class="showcase-tile"><div class="tile-media"><img src="assets/shop-tonneau.jpg" width="1280" height="720" alt="Aluminum tri-fold truck bed cover"></div><span>Bed Covers</span></div>
+      <div class="showcase-tile"><div class="tile-media"><img src="assets/shop-steps.jpg" width="1280" height="720" alt="Bolt-on steel dual drop running boards"></div><span>Running Boards</span></div>
+      <div class="showcase-tile"><div class="tile-media"><img src="assets/shop-lights.jpg" width="1280" height="720" alt="Square 4-inch off-road LED work light pods"></div><span>LED Lights</span></div>
+    </div>
+  </div>
 
-  <section class="hero-intro" id="introBanner">
-    <h1>Shopping on OEDRO</h1>
-    <p>Think back to the last time you bought something on oedro.com.</p>
-  </section>
-
-  <div class="trail" id="trail" aria-label="Previous answers"></div>
+  <div class="trail" id="trail" aria-label="Your answers so far"></div>
   <div id="stage"></div>
 </main>
 
@@ -650,13 +1173,68 @@ textarea[aria-invalid="true"] {
   'use strict';
 
   const core = ['sources', 'influence', 'deciding', 'friction', 'improve'];
+  const stepShort = {
+    sources: 'Research',
+    influence: 'Influence',
+    deciding: 'Deciding',
+    friction: 'Friction',
+    improve: 'Feedback'
+  };
+
+  // Studio renders (all matching seamless #F7F6F4 studio lighting)
+  const ART = {
+    liner: 'assets/shop-liner.jpg',
+    tonneau: 'assets/shop-tonneau.jpg',
+    steps: 'assets/shop-steps.jpg',
+    lights: 'assets/shop-lights.jpg',
+    fitment: 'assets/shop-fitment.jpg',
+    unboxing: 'assets/shop-unboxing.jpg'
+  };
+
+  // Crisp 1.6px stroke modern Lucide icons
+  const ICONS = {
+    sparkle: '<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 3v4M21 5h-4"/>',
+    check: '<path d="M20 6 9 17l-5-5"/>',
+    x: '<path d="M18 6 6 18M6 6l12 12"/>',
+    search: '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
+    video: '<rect x="2" y="5" width="14" height="14" rx="2"/><path d="m16 10 6-3v10l-6-3z"/>',
+    social: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/>',
+    forum: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
+    friends: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/>',
+    support: '<path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>',
+    reviews: '<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3 1.2-6.8-5-4.9 6.9-1z"/>',
+    other: '<circle cx="12" cy="12" r="9"/><path d="M9 12h.01M12 12h.01M15 12h.01" stroke-width="2.4"/>',
+    none: '<circle cx="12" cy="12" r="9"/><path d="m5.7 5.7 12.6 12.6"/>',
+    site: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/>',
+    self: '<circle cx="12" cy="8" r="4"/><path d="M6 21v-1a6 6 0 0 1 12 0v1"/>',
+    fit: '<path d="M3 7h18v10H3z"/><path d="M7 7v4M11 7v3M15 7v4M19 7v3"/>',
+    details: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/>',
+    fees: '<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/>',
+    discount: '<path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/>',
+    arrival: '<rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 4v4h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>',
+    checkout: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',
+    cart: '<circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/>',
+    smile: '<circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/>'
+  };
+
+  function svg(name) {
+    return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ''}</svg>`;
+  }
+
+  const JOURNEY_STEPS = [
+    { id: 'browse', label: 'Browse', icon: 'search', frictions: ['other'] },
+    { id: 'fit', label: 'Fitment', icon: 'fit', frictions: ['fit'] },
+    { id: 'details', label: 'Details', icon: 'details', frictions: ['details'] },
+    { id: 'cart', label: 'Cart', icon: 'cart', frictions: ['fees', 'discount'] },
+    { id: 'checkout', label: 'Checkout', icon: 'arrival', frictions: ['arrival', 'checkout'] }
+  ];
 
   const stages = {
     buyer: {
       title: 'Have you bought anything on oedro.com?',
       choices: [
-        ['yes', 'Yes, I have'],
-        ['no', 'No, I haven’t']
+        { id: 'yes', label: 'Yes, I have', sub: 'Takes about 1 minute', icon: 'check' },
+        { id: 'no', label: 'No, I haven’t', sub: 'Skip this survey', icon: 'x' }
       ]
     },
     sources: {
@@ -664,126 +1242,207 @@ textarea[aria-invalid="true"] {
       hint: 'Choose all that apply.',
       multi: true,
       exclusive: 'none',
+      cols: 3,
       choices: [
-        ['search', 'Search results'],
-        ['video', 'Videos'],
-        ['social', 'Social media'],
-        ['forum', 'Online forums'],
-        ['friends', 'Friends or family'],
-        ['support', 'Customer service'],
-        ['reviews', 'Reviews on oedro.com'],
-        ['other', 'Something else'],
-        ['none', 'I didn’t look for advice']
+        { id: 'search', label: 'Search results', icon: 'search' },
+        { id: 'video', label: 'Videos', icon: 'video' },
+        { id: 'social', label: 'Social media', icon: 'social' },
+        { id: 'forum', label: 'Online forums', icon: 'forum' },
+        { id: 'friends', label: 'Friends or family', icon: 'friends' },
+        { id: 'support', label: 'Customer service', icon: 'support' },
+        { id: 'reviews', label: 'Reviews on oedro.com', icon: 'reviews' },
+        { id: 'other', label: 'Something else', icon: 'other' },
+        { id: 'none', label: 'No advice needed', icon: 'none' }
       ]
     },
     influence: {
       title: 'Who or what influenced your choice most?',
       choices: [
-        ['owner', 'Reviews from other vehicle owners'],
-        ['creator', 'A creator or professional reviewer'],
-        ['personal', 'Someone I know'],
-        ['support', 'Customer service'],
-        ['site', 'Information on oedro.com'],
-        ['self', 'My own judgment'],
-        ['other', 'Something else']
-      ]
+        { id: 'owner', label: 'Other vehicle owners', sub: 'Photos and real-world reviews', icon: 'reviews' },
+        { id: 'creator', label: 'Creator or reviewer', sub: 'Install walkthroughs or tests', icon: 'video' },
+        { id: 'personal', label: 'Someone I know', sub: 'Word of mouth or referral', icon: 'friends' },
+        { id: 'support', label: 'Customer service', sub: 'Chat, email, or phone help', icon: 'support' },
+        { id: 'site', label: 'Info on oedro.com', sub: 'Specs, fit notes, and photos', icon: 'site' },
+        { id: 'self', label: 'My own judgment', sub: 'I knew what I wanted', icon: 'self' }
+      ],
+      extraChoice: { id: 'other', label: 'Something else', icon: 'other' }
     },
     deciding: {
       title: 'What most convinced you to buy?',
-      choices: [
-        ['fit', 'Fit for my vehicle'],
-        ['price', 'Price'],
-        ['delivery', 'Delivery timing'],
-        ['returns', 'Return policy'],
-        ['quality', 'Expected quality'],
-        ['reputation', 'Reputation'],
-        ['other', 'Something else']
-      ]
+      studioCards: [
+        { id: 'fit', label: 'Fit for my vehicle', sub: 'Clear year, cab & bed match', img: ART.fitment, alt: 'Measuring tape resting flat along a pickup truck bed rail' },
+        { id: 'quality', label: 'Expected quality', sub: 'Materials, finish & build', img: ART.steps, alt: 'Textured black bolt-on dual-step truck running boards' },
+        { id: 'delivery', label: 'Delivery timing', sub: 'Fast, predictable arrival', img: ART.unboxing, alt: 'Neatly packed mounting brackets and stainless hardware inside shipping box' },
+        { id: 'price', label: 'Price', sub: 'Strong value for the build', img: ART.liner, alt: 'Pair of custom-fit matte-black 3D molded pickup floor liners' },
+        { id: 'returns', label: 'Return policy', sub: 'Easy returns if fit is off', img: ART.tonneau, alt: 'Silver crew-cab pickup with sleek tri-fold aluminum tonneau cover' },
+        { id: 'reputation', label: 'Reputation', sub: 'Trusted brand and reviews', img: ART.lights, alt: 'Pair of 4-inch off-road LED projector work light pods' }
+      ],
+      extraChoice: { id: 'other', label: 'Something else', icon: 'other' }
     },
     friction: {
       title: 'What made it hardest to place your order?',
+      hint: 'Tap a stage above or choose what slowed you down.',
       choices: [
-        ['fit', 'Checking fit'],
-        ['details', 'Finding product details'],
-        ['fees', 'Shipping charges or tax'],
-        ['discount', 'Using a discount'],
-        ['arrival', 'Finding the arrival date'],
-        ['checkout', 'Checkout steps'],
-        ['other', 'Something else'],
-        ['none', 'Nothing got in the way']
+        { id: 'fit', label: 'Checking fit', sub: 'Confirming cab, trim, or bed', icon: 'fit' },
+        { id: 'details', label: 'Finding product details', sub: 'Dimensions, photos, or install', icon: 'details' },
+        { id: 'fees', label: 'Shipping or tax', sub: 'Unexpected added charges', icon: 'fees' },
+        { id: 'discount', label: 'Using a discount', sub: 'Promo code or eligibility', icon: 'discount' },
+        { id: 'arrival', label: 'Arrival date', sub: 'When it would actually arrive', icon: 'arrival' },
+        { id: 'checkout', label: 'Checkout steps', sub: 'Sign-in, address, or payment', icon: 'checkout' },
+        { id: 'other', label: 'Something else', sub: 'A different friction point', icon: 'other' },
+        { id: 'none', label: 'Nothing got in the way', sub: 'Smooth from start to finish', icon: 'smile' }
       ]
     },
     improve: {
       title: 'What’s one thing we could improve about shopping on oedro.com?',
-      hint: 'Share one moment or suggestion from your visit.',
       text: true
     }
   };
 
   const probes = {
-    fit: [
-      'What made fit hard to confirm?',
-      [
+    fit: {
+      title: 'What made checking fit tricky?',
+      choices: [
         ['picker', 'My vehicle wasn’t listed'],
-        ['config', 'I couldn’t tell which cab or trim to choose'],
-        ['page', 'The fit information was unclear'],
-        ['tool', 'The fit checker gave an unclear result']
+        ['config', 'Unclear cab or trim option'],
+        ['page', 'Unclear fit notes'],
+        ['tool', 'Confusing fit checker result']
       ]
-    ],
-    details: [
-      'What product detail was hard to find?',
-      [
+    },
+    details: {
+      title: 'Which detail was hardest to find?',
+      choices: [
         ['dimensions', 'Dimensions'],
-        ['images', 'Photos of the part installed'],
-        ['installation', 'Installation instructions'],
-        ['included', 'What comes in the box']
+        ['images', 'Installed photos'],
+        ['installation', 'Install instructions'],
+        ['included', 'What’s in the box']
       ]
-    ],
-    fees: [
-      'When did you first see the charge that made you pause?',
-      [
+    },
+    fees: {
+      title: 'When did that charge surprise you?',
+      choices: [
         ['page', 'On the product page'],
         ['cart', 'In the cart'],
         ['checkout', 'At checkout']
       ]
-    ],
-    discount: [
-      'What happened when you tried to use the discount?',
-      [
-        ['find', 'I couldn’t find where to enter it'],
-        ['invalid', 'The code didn’t work'],
-        ['terms', 'I couldn’t tell what qualified'],
-        ['total', 'The savings were different from what I expected']
+    },
+    discount: {
+      title: 'What went wrong with the discount?',
+      choices: [
+        ['find', 'Couldn’t find the code box'],
+        ['invalid', 'Code didn’t apply'],
+        ['terms', 'Unclear what qualified'],
+        ['total', 'Total didn’t match expected']
       ]
-    ],
-    arrival: [
-      'What delivery information were you looking for?',
-      [
-        ['date', 'An estimated arrival date'],
-        ['ship', 'When the order would ship'],
-        ['zip', 'Delivery timing for my ZIP code']
+    },
+    arrival: {
+      title: 'What delivery info did you need?',
+      choices: [
+        ['date', 'Estimated arrival date'],
+        ['ship', 'When it would ship'],
+        ['zip', 'Timing for my ZIP code']
       ]
-    ],
-    checkout: [
-      'Where in checkout did you get stuck?',
-      [
-        ['account', 'Signing in or checking out as a guest'],
-        ['address', 'Entering my shipping address'],
-        ['delivery', 'Choosing a shipping option'],
-        ['payment', 'Getting the payment step to work']
+    },
+    checkout: {
+      title: 'Which checkout step slowed you down?',
+      choices: [
+        ['account', 'Sign-in or guest checkout'],
+        ['address', 'Entering shipping address'],
+        ['delivery', 'Picking a shipping option'],
+        ['payment', 'Payment step']
       ]
-    ],
-    other: ['What got in your way?', null]
+    },
+    other: {
+      title: 'What got in your way?',
+      choices: null
+    }
   };
 
-  const summaryLabels = {
-    sources: 'Research sources',
-    influence: 'Main influence',
-    deciding: 'Deciding factor',
-    friction: 'Main friction',
-    detail: 'Specific detail',
-    improve: 'Suggestion'
-  };
+  const JUNK_WORDS = new Set([
+    'test', 'testing', 'tester', 'demo', 'sample', 'asdf', 'asdfg', 'asdfgh', 'asdfghj', 'asdfghjk', 'asdfghjkl',
+    'qwer', 'qwert', 'qwerty', 'qwertyu', 'qwertyui', 'zxcv', 'zxcvb', 'zxcvbn', 'hjkl', 'fghj', 'poiuy', 'lkjh',
+    'idk', 'idc', 'none', 'nothing', 'nope', 'nil', 'null', 'na', 'n/a', 'unk', 'unknown', 'unsure',
+    'ok', 'okay', 'yes', 'no', 'abc', 'abcd', 'abcde', 'xyz', 'foo', 'bar', 'blah', 'stuff', 'whatever',
+    '无', '没有', '不知道', '不确定', '测试', '随便', '略'
+  ]);
+
+  function isKeyboardMash(s) {
+    const lower = s.toLowerCase().replace(/[\s._-]+/g, '');
+    if (lower.length < 4) return false;
+    const rows = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm', 'poiuytrewq', 'lkjhgfdsa', 'mnbvcxz', '1234567890', '0987654321'];
+    return rows.some(row => row.includes(lower));
+  }
+
+  function checkText(value) {
+    const v = String(value || '').trim();
+    if (!v) return '';
+    if (/\S+@\S+\.\S+|(?:\+?1[ .-]?)?(?:\([2-9]\d{2}\)|\b[2-9]\d{2})[ .-]?\d{3}[ .-]?\d{4}\b|(?:\d[ .-]?){10,}|\border\s*(?:number|id|#)\s*[:#-]?\s*\w*\d/iu.test(v)) {
+      return 'Leave out email addresses, phone numbers, or order numbers.';
+    }
+    const compact = v.replace(/\s+/g, '');
+    const lower = compact.toLowerCase();
+    const hasLetter = /[\p{L}\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u.test(v);
+    if (!hasLetter) {
+      return 'Add a few words about shopping on oedro.com, or click Skip.';
+    }
+    if (JUNK_WORDS.has(v.toLowerCase()) || JUNK_WORDS.has(lower) || isKeyboardMash(compact)) {
+      return 'Share a specific moment from your visit, or click Skip.';
+    }
+    if (/^(.)\1{2,}$/u.test(compact) || (/^(.{1,4})\1{1,}$/u.test(compact) && compact.length >= 4)) {
+      return 'Share a specific moment from your visit, or click Skip.';
+    }
+    const cjkCount = (v.match(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/gu) || []).length;
+    const latinCount = (v.match(/[a-zA-Z]/g) || []).length;
+    if (cjkCount < 2 && latinCount < 2) {
+      return 'Add a few words about shopping on oedro.com, or click Skip.';
+    }
+    return '';
+  }
+
+  function makeCode() {
+    const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    const buf = new Uint8Array(6);
+    if (window.crypto && crypto.getRandomValues) crypto.getRandomValues(buf);
+    else for (let i = 0; i < 6; i++) buf[i] = Math.floor(Math.random() * 256);
+    let out = '';
+    for (const n of buf) out += chars[n % chars.length];
+    return 'OEDRO-SHOP-' + out;
+  }
+
+  function labelFor(stepId, val) {
+    if (stepId === 'detail') {
+      const p = probes[answers.friction];
+      if (!p || !p.choices) return val;
+      const found = [...p.choices, ['other', 'Something else'], ['unknown', 'I don’t remember']].find(([id]) => id === val);
+      return found ? found[1] : val;
+    }
+    if (stepId === 'deciding') {
+      const found = stages.deciding.studioCards.find(c => c.id === val);
+      if (found) return found.label;
+      if (val === 'other') return 'Something else';
+      return val;
+    }
+    const q = stages[stepId];
+    if (!q) return val;
+    const all = [...(q.choices || []), ...(q.extraChoice ? [q.extraChoice] : [])];
+    if (Array.isArray(val)) return val.map(v => (all.find(o => o.id === v)?.label) || v).join(', ');
+    return all.find(o => o.id === val)?.label || val;
+  }
+
+  function decidingArt(val) {
+    return stages.deciding.studioCards.find(c => c.id === val)?.img || ART.unboxing;
+  }
+
+  function activeJourneyIndex() {
+    if (!answers.friction || answers.friction === 'none') return -1;
+    return JOURNEY_STEPS.findIndex(j => j.frictions.includes(answers.friction));
+  }
+
+  function esc(v) {
+    return String(v ?? '').replace(/[&<>"']/g, c => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[c]));
+  }
 
   const answers = {};
   let current = 'buyer';
@@ -791,86 +1450,24 @@ textarea[aria-invalid="true"] {
   let suggestionDraft = '';
   let detailDraft = '';
   let sessionCode = makeCode();
+  let errorText = '';
 
-  const heroBand = document.getElementById('heroBand');
-  const introBanner = document.getElementById('introBanner');
-  const trailEl = document.getElementById('trail');
-  const stageEl = document.getElementById('stage');
+  const stepNav = document.getElementById('stepNav');
   const stepMeta = document.getElementById('stepMeta');
   const progressFill = document.getElementById('progressFill');
-
-  function makeCode() {
-    const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-    let out = '';
-    const buf = new Uint8Array(6);
-    if (window.crypto && crypto.getRandomValues) {
-      crypto.getRandomValues(buf);
-      for (const n of buf) out += chars[n % chars.length];
-    } else {
-      for (let i = 0; i < 6; i++) out += chars[Math.floor(Math.random() * chars.length)];
-    }
-    return 'OEDRO-SHOP-' + out;
-  }
-
-  function el(tag, parent, className, text) {
-    const node = document.createElement(tag);
-    if (className) node.className = className;
-    if (text !== undefined) node.textContent = text;
-    if (parent) parent.append(node);
-    return node;
-  }
-
-  function btn(parent, label, className, onClick) {
-    const b = el('button', parent, className, label);
-    b.type = 'button';
-    b.addEventListener('click', onClick);
-    return b;
-  }
-
-  function labelFor(stepId, val) {
-    if (stepId === 'detail') {
-      const f = answers.friction;
-      const probe = probes[f];
-      if (!probe || !probe[1]) return val;
-      const found = [...probe[1], ['other', 'Something else'], ['unknown', 'I don’t remember']].find(([id]) => id === val);
-      return found ? found[1] : val;
-    }
-    const q = stages[stepId];
-    if (!q || !q.choices) return val;
-    if (Array.isArray(val)) {
-      return val.map(v => (q.choices.find(([id]) => id === v) || [, v])[1]).join(', ');
-    }
-    const found = q.choices.find(([id]) => id === val);
-    return found ? found[1] : val;
-  }
-
-  function checkText(value) {
-    const v = value.trim();
-    if (!v) return '';
-    if (/\S+@\S+\.\S+|(?:\+?1[ .-]?)?(?:\([2-9]\d{2}\)|\b[2-9]\d{2})[ .-]?\d{3}[ .-]?\d{4}\b|(?:\d[ .-]?){10,}|\border (?:number|id)\s*[:#-]?\s*\w*\d/iu.test(v)) {
-      return 'Please leave out email addresses, phone numbers, or order numbers.';
-    }
-    const compact = v.replace(/\s+/g, '');
-    const repeatedPattern = /^([\p{L}\p{N}]{1,4})\1{1,}$/iu.test(compact) && compact.length >= 4;
-    const onlyDigitsOrPunct = !/[a-zA-Z]{2,}/.test(v);
-    const junkWord = /^(?:test|asdf|qwer|zxcv|aaa+|bbb+|xxx+|1234|1212|0000|na|n\/a|idk)$/i.test(compact);
-    if (repeatedPattern || onlyDigitsOrPunct || junkWord) {
-      return 'Add a few words about shopping on oedro.com, or click Skip.';
-    }
-    return '';
-  }
-
-  function saveDraft() {
-    const ta = stageEl.querySelector('textarea');
-    if (!ta) return;
-    if (current === 'improve') suggestionDraft = ta.value;
-    else detailDraft = ta.value;
-  }
+  const heroWrap = document.getElementById('heroWrap');
+  const trailEl = document.getElementById('trail');
+  const stageEl = document.getElementById('stage');
 
   function go(step, showDetail = false) {
-    saveDraft();
+    const ta = stageEl.querySelector('textarea');
+    if (ta) {
+      if (current === 'improve') suggestionDraft = ta.value;
+      else detailDraft = ta.value;
+    }
     current = step;
     detailOpen = showDetail;
+    errorText = '';
     render();
     const h = stageEl.querySelector('h2');
     if (h) h.focus({ preventScroll: true });
@@ -885,31 +1482,28 @@ textarea[aria-invalid="true"] {
     go('buyer', false);
   }
 
-  function renderTrail() {
-    trailEl.replaceChildren();
-    if (current === 'buyer' || current === 'done' || current === 'ineligible') return;
-    const idx = core.indexOf(current);
-    for (let i = 0; i < idx; i++) {
-      const id = core[i];
-      if (answers[id] === undefined) continue;
-      const row = el('div', trailEl, 'trail-row');
-      const text = el('div', row, 'trail-text');
-      el('p', text, 'trail-q', stages[id].title);
-      let display = labelFor(id, answers[id]);
-      if (id === 'friction' && answers.detail) {
-        display += ' — ' + labelFor('detail', answers.detail);
-      }
-      el('p', text, 'trail-a', display);
-      btn(row, 'Change', 'trail-edit', () => {
-        go(id, id === 'friction' && answers.friction && answers.friction !== 'none');
-      });
-    }
-  }
-
   function updateChrome() {
     const isStart = current === 'buyer';
-    heroBand.hidden = !isStart;
-    introBanner.hidden = !isStart;
+    heroWrap.hidden = !isStart;
+
+    const activeIdx = core.indexOf(current);
+    stepNav.replaceChildren();
+    if (activeIdx >= 0 || current === 'done') {
+      core.forEach((id, i) => {
+        const done = answers[id] !== undefined && (current === 'done' || i < activeIdx);
+        const isCurrent = current === id;
+        const canJump = done || (i <= activeIdx && activeIdx >= 0);
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'step-node' + (isCurrent ? ' is-active' : done ? ' is-done' : '');
+        b.disabled = !canJump || isCurrent;
+        b.innerHTML = `<span class="node-dot">${done ? svg('check') : (i + 1)}</span><span class="node-lbl">${stepShort[id]}</span>`;
+        if (canJump && !isCurrent) {
+          b.addEventListener('click', () => go(id, id === 'friction' && answers.friction && answers.friction !== 'none'));
+        }
+        stepNav.append(b);
+      });
+    }
 
     if (isStart) {
       stepMeta.textContent = '5 short questions';
@@ -918,51 +1512,463 @@ textarea[aria-invalid="true"] {
       stepMeta.textContent = 'Completed';
       progressFill.style.transform = 'scaleX(1)';
     } else if (current === 'ineligible') {
-      stepMeta.textContent = 'Preview ended';
-      progressFill.style.transform = 'scaleX(0.15)';
+      stepMeta.textContent = 'Ended';
+      progressFill.style.transform = 'scaleX(0.12)';
     } else {
-      const idx = core.indexOf(current);
-      stepMeta.textContent = 'Question ' + (idx + 1) + ' of ' + core.length;
-      progressFill.style.transform = 'scaleX(' + ((idx + 1) / core.length) + ')';
+      stepMeta.textContent = `${activeIdx + 1} / ${core.length}`;
+      progressFill.style.transform = `scaleX(${(activeIdx + 1) / core.length})`;
     }
   }
 
-  function renderOptions(parent, list, options = {}) {
-    const wrap = el('div', parent, 'options' + (options.singleRow ? ' single-row' : ''));
-    wrap.setAttribute('role', 'group');
-    for (const [id, label] of list) {
-      const isSelected = options.multi
-        ? Array.isArray(options.value) && options.value.includes(id)
-        : options.value === id;
-      const b = btn(wrap, '', 'opt', () => options.onPick(id));
-      b.dataset.value = id;
-      b.setAttribute('aria-pressed', String(isSelected));
-      const ctrl = el('span', b, 'opt-control' + (options.multi ? ' multi' : ''));
-      ctrl.setAttribute('aria-hidden', 'true');
-      el('span', b, 'opt-label', label);
+  function renderTrail() {
+    trailEl.replaceChildren();
+    if (current === 'buyer' || current === 'done' || current === 'ineligible') return;
+    const idx = core.indexOf(current);
+    for (let i = 0; i < idx; i++) {
+      const id = core[i];
+      if (answers[id] === undefined) continue;
+      let val = labelFor(id, answers[id]);
+      if (id === 'friction' && answers.detail) val += ` (${labelFor('detail', answers.detail)})`;
+      const chip = document.createElement('div');
+      chip.className = 'trail-chip';
+      chip.innerHTML = `<strong>${stepShort[id]}</strong><span class="chip-val">${esc(val)}</span><button type="button">Edit</button>`;
+      chip.querySelector('button').addEventListener('click', () => {
+        go(id, id === 'friction' && answers.friction && answers.friction !== 'none');
+      });
+      trailEl.append(chip);
     }
-    return wrap;
+  }
+
+  function renderBuyer() {
+    stageEl.innerHTML = `<section class="card">
+      <h2 tabindex="-1">${esc(stages.buyer.title)}</h2>
+      <div class="options" role="group">
+        ${stages.buyer.choices.map(c => `
+          <button type="button" class="opt buyer-card" data-pick="${c.id}" aria-pressed="false">
+            <span class="opt-icon">${svg(c.icon)}</span>
+            <span class="opt-text">
+              <span class="opt-label">${esc(c.label)}</span>
+              <span class="opt-sub">${esc(c.sub)}</span>
+            </span>
+          </button>`).join('')}
+      </div>
+    </section>`;
+    stageEl.querySelectorAll('[data-pick]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        answers.buyer = btn.dataset.pick;
+        go(btn.dataset.pick === 'yes' ? 'sources' : 'ineligible', false);
+      });
+    });
+  }
+
+  function renderSources() {
+    const q = stages.sources;
+    const sel = Array.isArray(answers.sources) ? answers.sources : [];
+    stageEl.innerHTML = `<section class="card">
+      <div class="step-banner">
+        <div class="step-banner-media"><img src="${ART.tonneau}" width="1280" height="720" alt="Silver pickup truck with matte-black tri-fold aluminum tonneau cover"></div>
+        <div class="step-banner-side">
+          <span class="banner-tag">${svg('search')} Research stage</span>
+          <p class="banner-note">Where shoppers check fit, quality, and real reviews before ordering.</p>
+          <span class="live-count" id="sourceCount">${sel.length ? `${sel.length} selected` : 'Pick one or more'}</span>
+        </div>
+      </div>
+      <p class="card-kicker">Question 1 of 5</p>
+      <h2 tabindex="-1">${esc(q.title)}</h2>
+      <p class="card-hint">${esc(q.hint)}</p>
+      <div class="options cols-3" role="group">
+        ${q.choices.map(c => `
+          <button type="button" class="opt" data-pick="${c.id}" aria-pressed="${sel.includes(c.id)}">
+            <span class="opt-icon">${svg(c.icon)}</span>
+            <span class="opt-text"><span class="opt-label">${esc(c.label)}</span></span>
+            <span class="opt-check multi" aria-hidden="true"></span>
+          </button>`).join('')}
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="contBtn" ${sel.length ? '' : 'disabled'}>Continue</button>
+        <button type="button" class="btn btn-ghost" id="backBtn">Back</button>
+      </div>
+    </section>`;
+
+    const contBtn = stageEl.querySelector('#contBtn');
+    const countEl = stageEl.querySelector('#sourceCount');
+    stageEl.querySelectorAll('[data-pick]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.pick;
+        const prev = Array.isArray(answers.sources) ? answers.sources : [];
+        if (id === q.exclusive) {
+          answers.sources = prev.includes(id) ? [] : [id];
+        } else {
+          const rest = prev.filter(x => x !== q.exclusive);
+          answers.sources = rest.includes(id) ? rest.filter(x => x !== id) : [...rest, id];
+        }
+        stageEl.querySelectorAll('[data-pick]').forEach(b => {
+          b.setAttribute('aria-pressed', String(answers.sources.includes(b.dataset.pick)));
+        });
+        contBtn.disabled = answers.sources.length === 0;
+        countEl.textContent = answers.sources.length ? `${answers.sources.length} selected` : 'Pick one or more';
+      });
+    });
+    contBtn.addEventListener('click', () => go('influence', false));
+    stageEl.querySelector('#backBtn').addEventListener('click', () => go('buyer', false));
+  }
+
+  function renderInfluence() {
+    const q = stages.influence;
+    const fromSources = answers.sources?.length ? labelFor('sources', answers.sources) : '';
+    const reflectLine = answers.sources?.includes('none')
+      ? 'You jumped straight in without looking for outside advice. Who mattered most once you landed?'
+      : fromSources
+        ? `Based on your research picks (${fromSources}), which voice carried the final weight?`
+        : 'Think about the single voice that helped you feel confident ordering.';
+
+    stageEl.innerHTML = `<section class="card">
+      <div class="step-banner">
+        <div class="step-banner-media"><img src="${ART.lights}" width="1280" height="720" alt="Square 4-inch off-road LED projector light pods"></div>
+        <div class="step-banner-side">
+          <span class="banner-tag">${svg('sparkle')} Context reflection</span>
+          <p class="banner-note">${esc(reflectLine)}</p>
+        </div>
+      </div>
+      <p class="card-kicker">Question 2 of 5</p>
+      <h2 tabindex="-1">${esc(q.title)}</h2>
+      <div class="options" role="group">
+        ${q.choices.map(c => `
+          <button type="button" class="opt rich" data-pick="${c.id}" aria-pressed="${answers.influence === c.id}">
+            <span class="opt-icon">${svg(c.icon)}</span>
+            <span class="opt-text">
+              <span class="opt-label">${esc(c.label)}</span>
+              <span class="opt-sub">${esc(c.sub)}</span>
+            </span>
+          </button>`).join('')}
+      </div>
+      <div class="secondary-opt-row">
+        <button type="button" class="opt" data-pick="${q.extraChoice.id}" aria-pressed="${answers.influence === q.extraChoice.id}">
+          <span class="opt-icon">${svg(q.extraChoice.icon)}</span>
+          <span class="opt-text"><span class="opt-label">${esc(q.extraChoice.label)}</span></span>
+        </button>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn-ghost" id="backBtn">Back</button>
+      </div>
+    </section>`;
+
+    stageEl.querySelectorAll('[data-pick]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        answers.influence = btn.dataset.pick;
+        go('deciding', false);
+      });
+    });
+    stageEl.querySelector('#backBtn').addEventListener('click', () => go('sources', false));
+  }
+
+  function renderDeciding() {
+    const q = stages.deciding;
+    stageEl.innerHTML = `<section class="card">
+      <p class="card-kicker">Question 3 of 5</p>
+      <h2 tabindex="-1">${esc(q.title)}</h2>
+      <div class="studio-grid" role="group">
+        ${q.studioCards.map(c => `
+          <button type="button" class="studio-opt" data-pick="${c.id}" aria-pressed="${answers.deciding === c.id}">
+            <div class="studio-thumb"><img src="${c.img}" width="1280" height="720" alt="${esc(c.alt)}"></div>
+            <div class="studio-body">
+              <div class="studio-copy">
+                <span class="studio-title">${esc(c.label)}</span>
+                <span class="studio-sub">${esc(c.sub)}</span>
+              </div>
+              <span class="opt-check" aria-hidden="true"></span>
+            </div>
+          </button>`).join('')}
+      </div>
+      <div class="secondary-opt-row">
+        <button type="button" class="opt" data-pick="${q.extraChoice.id}" aria-pressed="${answers.deciding === q.extraChoice.id}">
+          <span class="opt-icon">${svg(q.extraChoice.icon)}</span>
+          <span class="opt-text"><span class="opt-label">${esc(q.extraChoice.label)}</span></span>
+        </button>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn-ghost" id="backBtn">Back</button>
+      </div>
+    </section>`;
+
+    stageEl.querySelectorAll('[data-pick]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        answers.deciding = btn.dataset.pick;
+        go('friction', false);
+      });
+    });
+    stageEl.querySelector('#backBtn').addEventListener('click', () => go('influence', false));
+  }
+
+  function renderFriction() {
+    const q = stages.friction;
+    const jIdx = activeJourneyIndex();
+    const probe = detailOpen && answers.friction && probes[answers.friction];
+
+    let probeHtml = '';
+    if (probe) {
+      if (probe.choices) {
+        const all = [...probe.choices, ['other', 'Something else'], ['unknown', 'I don’t remember']];
+        probeHtml = `<div class="followup-panel">
+          <div class="followup-head">
+            <span class="ai-mark" aria-hidden="true">${svg('sparkle')}</span>
+            <div>
+              <h3>${esc(probe.title)}</h3>
+              <p>Got it — ${esc(labelFor('friction', answers.friction).toLowerCase())} slowed things down. Tap the closest match.</p>
+            </div>
+          </div>
+          <div class="chip-grid" role="group">
+            ${all.map(([id, lbl]) => `<button type="button" class="quick-chip" data-detail="${id}" aria-pressed="${answers.detail === id}">${esc(lbl)}</button>`).join('')}
+          </div>
+          <div class="actions" style="margin-top:16px;">
+            <button type="button" class="btn btn-text" id="skipDetail">Skip detail</button>
+          </div>
+        </div>`;
+      } else {
+        probeHtml = `<div class="followup-panel">
+          <div class="followup-head">
+            <span class="ai-mark" aria-hidden="true">${svg('sparkle')}</span>
+            <div>
+              <h3>${esc(probe.title)}</h3>
+              <p>Share one quick line so we know where to look.</p>
+            </div>
+          </div>
+          <div class="composer${errorText ? ' has-error' : ''}" style="margin-top:14px;">
+            <textarea id="detailField" maxlength="240" placeholder="Describe what got in the way…">${esc(detailDraft)}</textarea>
+            <div class="composer-foot">
+              <span class="char-count" id="detailCount">${detailDraft.length} / 240</span>
+              <div style="display:flex;gap:8px;">
+                <button type="button" class="btn btn-text" id="skipDetail">Skip</button>
+                <button type="button" class="btn btn-primary" id="saveDetail">Continue</button>
+              </div>
+            </div>
+          </div>
+          ${errorText ? `<div class="error-box" role="alert">${esc(errorText)}</div>` : ''}
+        </div>`;
+      }
+    }
+
+    stageEl.innerHTML = `<section class="card">
+      <p class="card-kicker">Question 4 of 5</p>
+      <h2 tabindex="-1">${esc(q.title)}</h2>
+      <p class="card-hint">${esc(q.hint)}</p>
+      <div class="journey-stepper" role="group" aria-label="Shopping journey stages">
+        ${JOURNEY_STEPS.map((j, idx) => `
+          <button type="button" class="journey-step${idx === jIdx ? ' is-active' : ''}" data-jstep="${j.id}">
+            <span class="j-circle">${svg(j.icon)}</span>
+            <span class="j-lbl">${esc(j.label)}</span>
+          </button>`).join('')}
+      </div>
+      <div class="options" role="group">
+        ${q.choices.map(c => `
+          <button type="button" class="opt rich" data-pick="${c.id}" aria-pressed="${answers.friction === c.id}">
+            <span class="opt-icon">${svg(c.icon)}</span>
+            <span class="opt-text">
+              <span class="opt-label">${esc(c.label)}</span>
+              <span class="opt-sub">${esc(c.sub)}</span>
+            </span>
+          </button>`).join('')}
+      </div>
+      ${probeHtml}
+      <div class="actions">
+        <button type="button" class="btn btn-ghost" id="backBtn">Back</button>
+      </div>
+    </section>`;
+
+    stageEl.querySelectorAll('[data-jstep]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const j = JOURNEY_STEPS.find(x => x.id === btn.dataset.jstep);
+        if (!j) return;
+        const target = j.frictions[0];
+        if (answers.friction !== target) { delete answers.detail; detailDraft = ''; }
+        answers.friction = target;
+        detailOpen = true;
+        errorText = '';
+        render();
+        const fp = stageEl.querySelector('.followup-panel');
+        if (fp) fp.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      });
+    });
+
+    stageEl.querySelectorAll('[data-pick]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.pick;
+        if (answers.friction !== id) { delete answers.detail; detailDraft = ''; }
+        answers.friction = id;
+        errorText = '';
+        if (id === 'none') {
+          go('improve', false);
+        } else {
+          detailOpen = true;
+          render();
+          const fp = stageEl.querySelector('.followup-panel');
+          if (fp) fp.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    });
+
+    stageEl.querySelectorAll('[data-detail]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        answers.detail = btn.dataset.detail;
+        go('improve', false);
+      });
+    });
+
+    const skipDetail = stageEl.querySelector('#skipDetail');
+    if (skipDetail) skipDetail.addEventListener('click', () => { delete answers.detail; detailDraft = ''; go('improve', false); });
+
+    const detailField = stageEl.querySelector('#detailField');
+    if (detailField) {
+      const cnt = stageEl.querySelector('#detailCount');
+      detailField.addEventListener('input', () => {
+        detailDraft = detailField.value;
+        cnt.textContent = `${detailField.value.length} / 240`;
+        if (errorText) {
+          errorText = '';
+          stageEl.querySelector('.composer')?.classList.remove('has-error');
+          stageEl.querySelector('.error-box')?.remove();
+        }
+      });
+      stageEl.querySelector('#saveDetail').addEventListener('click', () => {
+        const prob = checkText(detailField.value);
+        if (prob) {
+          errorText = prob;
+          render();
+          stageEl.querySelector('#detailField')?.focus();
+          return;
+        }
+        const clean = detailField.value.trim();
+        if (clean) answers.detail = clean;
+        else delete answers.detail;
+        go('improve', false);
+      });
+    }
+
+    stageEl.querySelector('#backBtn').addEventListener('click', () => go('deciding', false));
+  }
+
+  function renderImprove() {
+    const fLabel = answers.friction && answers.friction !== 'none' ? labelFor('friction', answers.friction) : '';
+    const dLabel = answers.detail ? labelFor('detail', answers.detail) : '';
+    const promptLine = fLabel
+      ? `Since ${fLabel.toLowerCase()}${dLabel ? ` (${dLabel.toLowerCase()})` : ''} stood out, what would make that step clearer next time?`
+      : 'Glad ordering went smoothly. Is there one small detail that would make your next visit even easier?';
+    const placeholder = fLabel === 'Checking fit'
+      ? 'For example, clearer cab and bed-length photos right next to the fit picker…'
+      : fLabel === 'Arrival date'
+        ? 'For example, showing estimated delivery by ZIP code before cart…'
+        : 'For example, clearer installed photos or faster checkout steps…';
+
+    stageEl.innerHTML = `<section class="card">
+      <div class="recap-bar">
+        <div class="recap-thumb"><img src="${decidingArt(answers.deciding)}" width="1280" height="720" alt="${esc(labelFor('deciding', answers.deciding || ''))}"></div>
+        <div class="recap-pills">
+          ${answers.deciding ? `<span class="recap-pill"><b>Top reason</b>${esc(labelFor('deciding', answers.deciding))}</span>` : ''}
+          ${answers.influence ? `<span class="recap-pill"><b>Influence</b>${esc(labelFor('influence', answers.influence))}</span>` : ''}
+          ${answers.friction ? `<span class="recap-pill"><b>Hardest part</b>${esc(labelFor('friction', answers.friction))}</span>` : ''}
+        </div>
+      </div>
+      <p class="card-kicker">Question 5 of 5</p>
+      <h2 tabindex="-1">${esc(stages.improve.title)}</h2>
+      <div class="ai-bubble">
+        <span class="ai-mark" aria-hidden="true">${svg('sparkle')}</span>
+        <div class="ai-body">
+          <p class="ai-text">${esc(promptLine)}</p>
+          <p class="ai-meta">Optional follow-up based on your earlier answers.</p>
+        </div>
+      </div>
+      <div class="composer${errorText ? ' has-error' : ''}">
+        <textarea id="improveField" maxlength="240" aria-label="Your suggestion" placeholder="${esc(placeholder)}">${esc(suggestionDraft)}</textarea>
+        <div class="composer-foot">
+          <span class="char-count" id="improveCount">${suggestionDraft.length} / 240</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-text" id="skipBtn">Skip</button>
+            <button type="button" class="btn btn-primary" id="finishBtn">Finish survey</button>
+          </div>
+        </div>
+      </div>
+      ${errorText ? `<div class="error-box" role="alert">${esc(errorText)}</div>` : ''}
+      <div class="actions">
+        <button type="button" class="btn btn-ghost" id="backBtn">Back</button>
+      </div>
+    </section>`;
+
+    const ta = stageEl.querySelector('#improveField');
+    const cnt = stageEl.querySelector('#improveCount');
+    ta.addEventListener('input', () => {
+      suggestionDraft = ta.value;
+      cnt.textContent = `${ta.value.length} / 240`;
+      if (errorText) {
+        errorText = '';
+        stageEl.querySelector('.composer')?.classList.remove('has-error');
+        stageEl.querySelector('.error-box')?.remove();
+      }
+    });
+    stageEl.querySelector('#finishBtn').addEventListener('click', () => {
+      const prob = checkText(ta.value);
+      if (prob) {
+        errorText = prob;
+        render();
+        stageEl.querySelector('#improveField')?.focus();
+        return;
+      }
+      const clean = ta.value.trim();
+      if (clean) answers.improve = clean;
+      else delete answers.improve;
+      go('done', false);
+    });
+    stageEl.querySelector('#skipBtn').addEventListener('click', () => {
+      delete answers.improve;
+      suggestionDraft = '';
+      go('done', false);
+    });
+    stageEl.querySelector('#backBtn').addEventListener('click', () => {
+      go('friction', Boolean(answers.friction && answers.friction !== 'none'));
+    });
   }
 
   function renderDone() {
-    const card = el('section', stageEl, 'card');
-    const head = el('div', card, 'done-head');
-    el('span', head, 'status-dot').setAttribute('aria-hidden', 'true');
-    el('span', head, '', 'Response saved locally');
+    const entries = [
+      ['Research sources', answers.sources ? labelFor('sources', answers.sources) : ''],
+      ['Main influence', answers.influence ? labelFor('influence', answers.influence) : ''],
+      ['Deciding factor', answers.deciding ? labelFor('deciding', answers.deciding) : ''],
+      ['Hardest step', answers.friction ? labelFor('friction', answers.friction) + (answers.detail ? ` — ${labelFor('detail', answers.detail)}` : '') : ''],
+      ['Suggestion', answers.improve || '', true]
+    ].filter(([, v]) => Boolean(v));
 
-    const h = el('h2', card, '', 'Thanks for sharing how it went.');
-    h.tabIndex = -1;
-    el('p', card, 'card-hint', 'This short feedback survey carries no gift card or reward. Here is your reference ID.');
+    stageEl.innerHTML = `<section class="card">
+      <div class="done-banner">
+        <img src="${decidingArt(answers.deciding)}" width="1280" height="720" alt="OEDRO studio showcase">
+        <div class="done-banner-copy">
+          <div class="done-head"><span class="status-dot" aria-hidden="true"></span><span>Response recorded</span></div>
+          <h2 tabindex="-1">Thanks for sharing how it went.</h2>
+          <p class="card-hint" style="margin-top:6px;">Your feedback helps make shopping on oedro.com clearer.</p>
+        </div>
+      </div>
+      <div class="receipt-panel">
+        <div>
+          <p class="receipt-label">Reference ID</p>
+          <p class="receipt-code" id="codeVal">${esc(sessionCode)}</p>
+        </div>
+        <button type="button" class="copy-btn" id="copyBtn">Copy ID</button>
+      </div>
+      <div class="recap-grid">
+        ${entries.map(([k, v, full]) => `<div class="recap-cell${full ? ' full' : ''}"><strong>${esc(k)}</strong><span>${esc(v)}</span></div>`).join('')}
+      </div>
+      <p class="receipt-note">Preview mode: answers stay inside this browser tab. Live responses connect to oedro-order-survey.onrender.com.</p>
+      <div class="actions">
+        <button type="button" class="btn btn-ghost" id="restartBtn">Start over</button>
+      </div>
+    </section>`;
 
-    const badge = el('div', card, 'receipt-badge');
-    el('span', badge, 'receipt-code', sessionCode);
-    const copyBtn = btn(badge, 'Copy ID', 'copy-btn', async () => {
+    const copyBtn = stageEl.querySelector('#copyBtn');
+    copyBtn.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(sessionCode);
         copyBtn.textContent = 'Copied';
       } catch {
         const range = document.createRange();
-        range.selectNodeContents(badge.querySelector('.receipt-code'));
+        range.selectNodeContents(document.getElementById('codeVal'));
         const sel = window.getSelection();
         sel.removeAllRanges();
         sel.addRange(range);
@@ -970,216 +1976,29 @@ textarea[aria-invalid="true"] {
       }
       setTimeout(() => { copyBtn.textContent = 'Copy ID'; }, 2000);
     });
-
-    el('p', card, 'receipt-note', 'Preview mode: answers stay inside this browser tab. Live responses connect to oedro-order-survey.onrender.com.');
-
-    const ul = el('ul', card, 'summary-list');
-    for (const key of ['sources', 'influence', 'deciding', 'friction', 'detail', 'improve']) {
-      if (answers[key] === undefined || answers[key] === '') continue;
-      const li = el('li', ul);
-      el('strong', li, '', summaryLabels[key]);
-      el('span', li, '', key === 'improve' ? answers[key] : labelFor(key, answers[key]));
-    }
-
-    const actions = el('div', card, 'actions');
-    btn(actions, 'Start over', 'btn btn-ghost', restart);
+    stageEl.querySelector('#restartBtn').addEventListener('click', restart);
   }
 
   function renderIneligible() {
-    const card = el('section', stageEl, 'card');
-    const h = el('h2', card, '', 'Thanks for stopping by.');
-    h.tabIndex = -1;
-    el('p', card, 'card-hint', 'This survey is for shoppers who have placed an order on oedro.com.');
-    const actions = el('div', card, 'actions');
-    btn(actions, 'Back', 'btn btn-ghost', restart);
-  }
-
-  function renderQuestion() {
-    const q = stages[current];
-    const card = el('section', stageEl, 'card');
-    if (current !== 'buyer') {
-      el('p', card, 'card-kicker', 'Question ' + (core.indexOf(current) + 1) + ' of ' + core.length);
-    }
-    const h = el('h2', card, '', q.title);
-    h.tabIndex = -1;
-    if (q.hint) el('p', card, 'card-hint', q.hint);
-
-    if (q.choices) {
-      let contBtn = null;
-      renderOptions(card, q.choices, {
-        multi: q.multi,
-        singleRow: current === 'buyer',
-        value: answers[current],
-        onPick: (id) => {
-          if (current === 'buyer') {
-            answers.buyer = id;
-            go(id === 'yes' ? 'sources' : 'ineligible', false);
-            return;
-          }
-          if (q.multi) {
-            const prev = Array.isArray(answers[current]) ? answers[current] : [];
-            if (id === q.exclusive) {
-              answers[current] = prev.includes(id) ? [] : [id];
-            } else {
-              const filtered = prev.filter(x => x !== q.exclusive);
-              answers[current] = filtered.includes(id)
-                ? filtered.filter(x => x !== id)
-                : [...filtered, id];
-            }
-            for (const b of card.querySelectorAll('.opt')) {
-              b.setAttribute('aria-pressed', String(answers[current].includes(b.dataset.value)));
-            }
-            if (contBtn) contBtn.disabled = answers[current].length === 0;
-            return;
-          }
-          if (current === 'friction') {
-            if (answers.friction !== id) {
-              delete answers.detail;
-              detailDraft = '';
-            }
-            answers.friction = id;
-            if (id === 'none') {
-              go('improve', false);
-            } else {
-              detailOpen = true;
-              render();
-              const subH = stageEl.querySelector('.followup-panel h3');
-              if (subH) subH.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-            }
-            return;
-          }
-          answers[current] = id;
-          go(core[core.indexOf(current) + 1], false);
-        }
-      });
-
-      if (current === 'friction' && detailOpen && probes[answers.friction]) {
-        const [probeTitle, probeChoices] = probes[answers.friction];
-        const panel = el('div', card, 'followup-panel');
-        el('h3', panel, '', probeTitle);
-        if (probeChoices) {
-          el('p', panel, 'card-hint', 'Optional quick detail.');
-          renderOptions(panel, [...probeChoices, ['other', 'Something else'], ['unknown', 'I don’t remember']], {
-            value: answers.detail,
-            onPick: (id) => {
-              answers.detail = id;
-              go('improve', false);
-            }
-          });
-          const subActs = el('div', panel, 'actions');
-          btn(subActs, 'Skip detail', 'btn btn-text', () => {
-            delete answers.detail;
-            go('improve', false);
-          });
-        } else {
-          const wrap = el('div', panel, 'textarea-wrap');
-          const lbl = el('label', wrap, 'field-label', 'Optional detail');
-          lbl.htmlFor = 'detailField';
-          const ta = el('textarea', wrap);
-          ta.id = 'detailField';
-          ta.maxLength = 240;
-          ta.placeholder = 'Describe what got in the way…';
-          ta.value = detailDraft;
-          const err = el('div', wrap, 'error-box');
-          err.hidden = true;
-          err.setAttribute('role', 'alert');
-          ta.addEventListener('input', () => {
-            detailDraft = ta.value;
-            err.hidden = true;
-            ta.removeAttribute('aria-invalid');
-          });
-          const subActs = el('div', panel, 'actions');
-          btn(subActs, 'Continue', 'btn btn-primary', () => {
-            const problem = checkText(ta.value);
-            if (problem) {
-              err.textContent = problem;
-              err.hidden = false;
-              ta.setAttribute('aria-invalid', 'true');
-              ta.focus();
-              return;
-            }
-            const clean = ta.value.trim();
-            if (clean) answers.detail = clean;
-            else delete answers.detail;
-            go('improve', false);
-          });
-          btn(subActs, 'Skip detail', 'btn btn-text', () => {
-            delete answers.detail;
-            detailDraft = '';
-            go('improve', false);
-          });
-        }
-      }
-
-      if (current !== 'buyer') {
-        const acts = el('div', card, 'actions');
-        if (q.multi) {
-          contBtn = btn(acts, 'Continue', 'btn btn-primary', () => go(core[core.indexOf(current) + 1], false));
-          contBtn.disabled = !(Array.isArray(answers[current]) && answers[current].length);
-        }
-        if (core.indexOf(current) > 0) {
-          btn(acts, 'Back', 'btn btn-ghost', () => go(core[core.indexOf(current) - 1], false));
-        } else {
-          btn(acts, 'Back', 'btn btn-ghost', () => go('buyer', false));
-        }
-      }
-      return;
-    }
-
-    if (q.text) {
-      const wrap = el('div', card, 'textarea-wrap');
-      const lbl = el('label', wrap, 'field-label', 'Your note (optional)');
-      lbl.htmlFor = 'improveField';
-      const ta = el('textarea', wrap);
-      ta.id = 'improveField';
-      ta.maxLength = 240;
-      ta.placeholder = 'For example, clearer bed-fit photos or shipping dates on the product page…';
-      ta.value = suggestionDraft;
-      const counterRow = el('div', wrap, 'char-row');
-      const count = el('span', counterRow, 'char-count', ta.value.length + ' / 240');
-      const err = el('div', wrap, 'error-box');
-      err.hidden = true;
-      err.setAttribute('role', 'alert');
-      ta.addEventListener('input', () => {
-        suggestionDraft = ta.value;
-        count.textContent = ta.value.length + ' / 240';
-        err.hidden = true;
-        ta.removeAttribute('aria-invalid');
-      });
-
-      const acts = el('div', card, 'actions');
-      btn(acts, 'Finish survey', 'btn btn-primary', () => {
-        const problem = checkText(ta.value);
-        if (problem) {
-          err.textContent = problem;
-          err.hidden = false;
-          ta.setAttribute('aria-invalid', 'true');
-          ta.focus();
-          return;
-        }
-        const clean = ta.value.trim();
-        if (clean) answers.improve = clean;
-        else delete answers.improve;
-        go('done', false);
-      });
-      btn(acts, 'Skip', 'btn btn-text', () => {
-        delete answers.improve;
-        suggestionDraft = '';
-        go('done', false);
-      });
-      btn(acts, 'Back', 'btn btn-ghost', () => {
-        go('friction', Boolean(answers.friction && answers.friction !== 'none'));
-      });
-    }
+    stageEl.innerHTML = `<section class="card">
+      <h2 tabindex="-1">Thanks for stopping by.</h2>
+      <p class="card-hint">This survey is for shoppers who have placed an order on oedro.com.</p>
+      <div class="actions"><button type="button" class="btn btn-ghost" id="backStart">Back</button></div>
+    </section>`;
+    stageEl.querySelector('#backStart').addEventListener('click', restart);
   }
 
   function render() {
     updateChrome();
     renderTrail();
-    stageEl.replaceChildren();
-    if (current === 'done') renderDone();
-    else if (current === 'ineligible') renderIneligible();
-    else renderQuestion();
+    if (current === 'buyer') renderBuyer();
+    else if (current === 'sources') renderSources();
+    else if (current === 'influence') renderInfluence();
+    else if (current === 'deciding') renderDeciding();
+    else if (current === 'friction') renderFriction();
+    else if (current === 'improve') renderImprove();
+    else if (current === 'done') renderDone();
+    else renderIneligible();
   }
 
   render();
