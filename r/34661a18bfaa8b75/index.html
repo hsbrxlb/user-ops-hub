@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>6 Months in a Wrangler JL: How OEDRO Floor Mats Held Up | OEDRO</title>
+  <style>
+    :root {
+      --canvas: #FAFAF7;
+      --surface: #FFFFFF;
+      --tint: #F3EFE7;
+      --ink: #1F2421;
+      --ink-soft: #4F5752;
+      --ink-muted: #666E68;
+      --rule: #E4DFD5;
+      --accent: #B84A14;
+      --accent-hover: #963B0E;
+      --accent-soft: #FAF0E9;
+      --radius: 12px;
+      --max-article: 760px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Songti SC", serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--canvas);
+      color: var(--ink);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 16.5px;
+      line-height: 1.72;
+      background: var(--canvas);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* Page shell: centered reading column with subtle desktop margin rail */
+    .page-shell {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    /* Top concise Chinese summary for Oliver — aligned flush with article card */
+    .brief-bar {
+      margin: 0 0 22px;
+      background: var(--tint);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 16px 20px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--ink);
+    }
+
+    .brief-row {
+      margin: 0;
+    }
+
+    .brief-row + .brief-row {
+      margin-top: 6px;
+    }
+
+    .brief-row strong {
+      color: var(--ink);
+      font-weight: 600;
+      margin-right: 6px;
+    }
+
+    /* Mobile TOC toggle (hidden on desktop) */
+    .mobile-toc {
+      display: none;
+      max-width: var(--max-article);
+      margin: 0 auto 20px;
+    }
+
+    .mobile-toc-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .mobile-toc-list {
+      display: none;
+      margin: 8px 0 0;
+      padding: 10px 14px;
+      list-style: none;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+    }
+
+    .mobile-toc-list.open {
+      display: block;
+    }
+
+    .mobile-toc-list a {
+      display: block;
+      padding: 7px 4px;
+      font-size: 15px;
+      text-decoration: none;
+      color: var(--ink-soft);
+    }
+
+    .mobile-toc-list a:hover {
+      color: var(--accent);
+    }
+
+    .article-column {
+      min-width: 0;
+    }
+
+    /* Layout grid with quiet sticky outline on wide screens */
+    .editorial-grid {
+      display: grid;
+      grid-template-columns: minmax(0, var(--max-article)) 200px;
+      gap: 36px;
+      justify-content: center;
+      align-items: start;
+    }
+
+    .side-outline {
+      position: sticky;
+      top: 28px;
+      padding: 16px 0 16px 18px;
+      border-left: 1px solid var(--rule);
+    }
+
+    .side-outline-title {
+      margin: 0 0 10px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .side-outline nav {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .side-outline a {
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--ink-soft);
+      text-decoration: none;
+      padding: 2px 0;
+      transition: color 0.15s ease;
+    }
+
+    .side-outline a:hover,
+    .side-outline a.active {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Main article card — warm, calm, mock OEDRO Blog */
+    .article-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .blog-masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 28px;
+      border-bottom: 1px solid var(--rule);
+      background: #FCFBF9;
+    }
+
+    .brand-mark {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--ink);
+    }
+
+    .blog-category {
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* 16:9 hero image */
+    .hero-figure {
+      margin: 0;
+      background: #1C201E;
+      position: relative;
+      cursor: zoom-in;
+      overflow: hidden;
+    }
+
+    .hero-figure img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.25s ease;
+    }
+
+    .hero-figure:hover img {
+      transform: scale(1.015);
+    }
+
+    .hero-trigger {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: zoom-in;
+    }
+
+    .article-body {
+      padding: 36px 40px 44px;
+    }
+
+    h1.article-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 34px;
+      line-height: 1.22;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .zh-gist-title {
+      margin: 12px 0 28px;
+      padding: 8px 0 8px 14px;
+      border-left: 2px solid var(--rule);
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--ink-soft);
+    }
+
+    .article-body p {
+      margin: 0 0 18px;
+      max-width: 65ch;
+      font-size: 16.5px;
+      line-height: 1.78;
+      color: var(--ink);
+    }
+
+    .article-body h2 {
+      margin: 40px 0 10px;
+      font-family: var(--font-serif);
+      font-size: 24px;
+      line-height: 1.3;
+      font-weight: 700;
+      color: var(--ink);
+      scroll-margin-top: 24px;
+    }
+
+    .zh-gist {
+      margin: 0 0 18px;
+      padding: 6px 0 6px 12px;
+      border-left: 2px solid #D9D2C5;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--ink-soft);
+    }
+
+    /* Uniform 9:16 vertical stills gallery (kept separate from 16:9 hero) */
+    .stills-section {
+      margin: 34px 0 8px;
+    }
+
+    .stills-heading {
+      margin: 0 0 14px;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .stills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .still-card {
+      margin: 0;
+      background: #F7F5F0;
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .still-btn {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: #1B1E1D;
+      cursor: zoom-in;
+      overflow: hidden;
+    }
+
+    .still-btn img {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: contain;
+      background: #1B1E1D;
+    }
+
+    .still-card figcaption {
+      padding: 10px 14px;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--ink-soft);
+      background: var(--surface);
+      border-top: 1px solid var(--rule);
+    }
+
+    /* Responsive 16:9 YouTube Facade + Live Embed */
+    .video-block {
+      margin: 26px 0 24px;
+    }
+
+    .video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #181B1A;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--rule);
+    }
+
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .yt-facade {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      padding: 0;
+      border: 0;
+      background: #181B1A;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .yt-facade img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.84);
+      transition: filter 0.2s ease, transform 0.25s ease;
+    }
+
+    .yt-facade:hover img {
+      filter: brightness(0.92);
+      transform: scale(1.015);
+    }
+
+    .yt-play-btn {
+      position: relative;
+      z-index: 2;
+      width: 68px;
+      height: 48px;
+      border-radius: 12px;
+      background: rgba(184, 74, 20, 0.95);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .yt-facade:hover .yt-play-btn {
+      background: #9E3E10;
+      transform: scale(1.06);
+    }
+
+    .yt-play-btn::after {
+      content: "";
+      display: block;
+      margin-left: 4px;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-width: 10px 0 10px 18px;
+      border-color: transparent transparent transparent #FFFFFF;
+    }
+
+    .video-caption {
+      margin: 10px 0 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* Clean Discord CTA block */
+    .cta-box {
+      margin-top: 32px;
+      padding: 24px 26px;
+      background: var(--accent-soft);
+      border: 1px solid #EAD3C5;
+      border-radius: 12px;
+    }
+
+    .cta-box p {
+      margin: 0 0 16px;
+      max-width: none;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--ink);
+    }
+
+    .cta-btn {
+      display: inline-block;
+      padding: 12px 22px;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-size: 15.5px;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      background: var(--accent-hover);
+      color: #FFFFFF;
+    }
+
+    .page-footer {
+      margin: 20px 0 0;
+      text-align: center;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* Native Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(20, 23, 21, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: 1080px;
+      max-height: 90vh;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 78vh;
+      width: auto;
+      height: auto;
+      border-radius: 6px;
+      object-fit: contain;
+      background: #141715;
+    }
+
+    .lightbox-caption {
+      margin: 12px 0 0;
+      font-size: 14.5px;
+      color: #ECE9E2;
+      text-align: center;
+      max-width: 720px;
+    }
+
+    .lightbox-controls {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .lb-btn {
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-family: var(--font-sans);
+      font-size: 14.5px;
+      cursor: pointer;
+    }
+
+    .lb-btn:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .lb-counter {
+      font-size: 14px;
+      color: #D8D4CB;
+      min-width: 48px;
+      text-align: center;
+    }
+
+    /* Mobile responsiveness */
+    @media (max-width: 1024px) {
+      .editorial-grid {
+        grid-template-columns: minmax(0, var(--max-article));
+        gap: 0;
+      }
+
+      .side-outline {
+        display: none;
+      }
+
+      .mobile-toc {
+        display: block;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-shell {
+        padding: 16px 12px 48px;
+      }
+
+      .brief-bar {
+        padding: 14px 16px;
+        font-size: 14.5px;
+      }
+
+      .blog-masthead {
+        padding: 14px 20px;
+      }
+
+      .article-body {
+        padding: 24px 20px 32px;
+      }
+
+      h1.article-title {
+        font-size: 26px;
+      }
+
+      .article-body h2 {
+        font-size: 21px;
+        margin-top: 32px;
+      }
+
+      .stills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .still-card figcaption {
+        padding: 8px 10px;
+        font-size: 14px;
+      }
+
+      .cta-box {
+        padding: 20px 18px;
+      }
+
+      .cta-btn {
+        display: block;
+        text-align: center;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <div class="mobile-toc">
+      <button type="button" class="mobile-toc-btn" id="mobileTocBtn" aria-expanded="false" aria-controls="mobileTocList">
+        <span>跳转本页章节</span>
+        <span aria-hidden="true">▾</span>
+      </button>
+      <ul class="mobile-toc-list" id="mobileTocList"></ul>
+    </div>
+
+    <div class="editorial-grid">
+      <div class="article-column">
+        <aside class="brief-bar" aria-label="给 Oliver 的速览">
+          <p class="brief-row"><strong>是谁</strong>Gerson（OneLife4wd，Jeep Wrangler JL 车主），已书面授权转发和上博客。</p>
+          <p class="brief-row"><strong>发哪</strong>oedro.com/guides/（真实 6 个月评测，不挂折扣码、不推销）。</p>
+          <p class="brief-row"><strong>影响</strong>上线后 Q4 的 10% KPI 就闭环了，随后把文章链接发回给 Gerson。</p>
+        </aside>
+
+        <article class="article-card" id="top">
+        <header class="blog-masthead">
+          <span class="brand-mark">OEDRO</span>
+          <span class="blog-category">Owner Stories</span>
+        </header>
+
+        <figure class="hero-figure">
+          <button type="button" class="hero-trigger" data-lb-index="0" aria-label="放大查看头图">
+            <img src="images/hero_yt.jpg" width="1280" height="720" alt="Gerson from OneLife4wd kneeling beside his muddy Jeep Wrangler JL driver door with an OEDRO floor mat inside">
+          </button>
+        </figure>
+
+        <div class="article-body">
+          <h1 class="article-title">6 Months of Mud, Sand, and Trail Days with OEDRO Floor Mats</h1>
+          <p class="zh-gist-title">半年泥巴、沙地和越野实测：OEDRO 牧马人脚垫到底扛不扛造。</p>
+
+          <p>Monday morning, and you're still pulling Sunday's trail dirt out of the Jeep.</p>
+
+          <p>Gerson from OneLife4wd knows that routine well. He drives a Wrangler JL every day, takes it off-road, hauls family camping gear, hits the beach, and lets real life land on the floor. 6 months ago, he put a set of OEDRO floor mats into that Jeep and started driving like he always does. This month, he pulled the driver mat out on camera to see what held up.</p>
+
+          <p>His quick verdict? After 6 months of mud, sand, and spilled kid snacks, one rinse later the mat still looked new.</p>
+
+          <h2 id="what-stood-out" data-toc="半年实测亮点">What stood out after half a year</h2>
+          <p class="zh-gist">核心好评：导水槽好用、泥靴踩上去不打滑、一拎就冲干净、柔软贴合且比竞品便宜。</p>
+
+          <p>Gerson didn't baby these mats for a review. His 13-minute check-in on YouTube walks through what matters once the new-mat smell is long gone.</p>
+
+          <p>The water channels stood out right away. Rainwater and muddy puddle runoff stay routed on the mat instead of pooling around your boots. He also pointed out the grippy surface under his muddy hiking boots, since earlier mats from other brands felt slick when wet. Lifting the whole mat out takes seconds too, so when a kid spills a snack in the back or up front, the mess comes out with the mat instead of soaking into the carpet.</p>
+
+          <p>He liked the flexible rubber-like feel that bends easily when pulling the mat out and drops straight back in, along with full coverage in the rear row. On top of that, he noted the price came in lower than competing brands he'd looked at.</p>
+
+          <section class="stills-section" aria-labelledby="stills-title">
+            <h2 id="stills-title" data-toc="4 张实拍画面" style="margin-top: 28px;">4 moments from his 6-month check-in</h2>
+            <p class="zh-gist">4 张竖屏实拍截取自 40 秒剪辑版，点击任意图片可放大。</p>
+            <div class="stills-grid">
+              <figure class="still-card">
+                <button type="button" class="still-btn" data-lb-index="1" aria-label="放大查看第 1 张实拍">
+                  <img src="images/gerson_frame_8s.jpg" width="1080" height="1920" loading="lazy" alt="Close-up of OEDRO Wrangler JL floor mat covered in trail mud and pine needles">
+                </button>
+                <figcaption>0:08 泥泞标牌与导水槽特写</figcaption>
+              </figure>
+
+              <figure class="still-card">
+                <button type="button" class="still-btn" data-lb-index="2" aria-label="放大查看第 2 张实拍">
+                  <img src="images/gerson_frame_15s.jpg" width="1080" height="1920" loading="lazy" alt="Gerson lifting the muddy driver-side OEDRO floor mat out of his Jeep Wrangler JL">
+                </button>
+                <figcaption>0:15 整张主驾脚垫轻松拎出</figcaption>
+              </figure>
+
+              <figure class="still-card">
+                <button type="button" class="still-btn" data-lb-index="3" aria-label="放大查看第 3 张实拍">
+                  <img src="images/gerson_frame_22s.jpg" width="1080" height="1920" loading="lazy" alt="Rinsing off an OEDRO floor mat outdoors after 6 months of off-road use">
+                </button>
+                <figcaption>0:22 越野水坑里直接冲洗</figcaption>
+              </figure>
+
+              <figure class="still-card">
+                <button type="button" class="still-btn" data-lb-index="4" aria-label="放大查看第 4 张实拍">
+                  <img src="images/gerson_frame_30s.jpg" width="1080" height="1920" loading="lazy" alt="Muddy hiking boot on the textured OEDRO floor mat surface inside a Wrangler JL">
+                </button>
+                <figcaption>0:30 泥靴踩在防滑纹理表面</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <h2 id="flood-and-notes" data-toc="进水真相与2条建议">The flood mistake and his 2 honest notes</h2>
+          <p class="zh-gist">进水是因为车底排水塞没装，不是脚垫问题；他另提了 2 条改进建议：前缘再高一点、可选配排水塞套装。</p>
+
+          <p>If you spot the title of Gerson's video, you already know his Jeep took on water during an off-road recovery. He's completely upfront about the reason. The factory drain plugs on the Jeep were left out, so water came straight up from underneath. That mistake was on the open drain plugs, not the floor mats.</p>
+
+          <p>We asked Gerson to tell it straight, good and bad, and he gave us 2 clear notes we appreciate. The front edge of the driver mat could reach a little higher up the footwell. He also thinks a drain plug kit as an add-on would be a handy extra for trail days when small parts get misplaced.</p>
+
+          <p>We heard both notes loud and clear. Honest 6-month feedback from someone actually using the mats beats a shiny day-1 unboxing photo every time.</p>
+
+          <h2 id="watch-full" data-toc="完整视频与社区">Watch the full check-in and share yours</h2>
+          <p class="zh-gist">13 分钟 YouTube 原片（西语配音带英文字幕），底部引导车主去 Discord 晒图交流。</p>
+
+          <p>Gerson's full video is in Spanish with English captions on his YouTube channel, OneLife4wd.</p>
+
+          <div class="video-block">
+            <div class="video-frame" id="ytContainer">
+              <button type="button" class="yt-facade" id="ytPlayBtn" aria-label="播放 YouTube 原视频（13:03）">
+                <img src="images/hero_yt.jpg" width="1280" height="720" loading="lazy" alt="Gerson OneLife4wd YouTube review thumbnail">
+                <span class="yt-play-btn" aria-hidden="true"></span>
+              </button>
+            </div>
+            <p class="video-caption">
+              <a href="https://www.youtube.com/watch?v=q2sy50RImrE" target="_blank" rel="noopener noreferrer">Open on YouTube</a> · 13:03 · Spanish audio with English captions
+            </p>
+          </div>
+
+          <div class="cta-box">
+            <p>How long have your mats or liners been riding with you, and what's the worst mess they've held back? Swap photos and trail stories with other Jeep and truck owners in our Discord community.</p>
+            <a class="cta-btn" href="https://discord.gg/CXM9tuFqG7" target="_blank" rel="noopener noreferrer">Join the OEDRO Discord</a>
+          </div>
+        </div>
+      </article>
+
+      <footer class="page-footer">
+        OEDRO Blog 审阅预览 · 无折扣码版
+      </footer>
+      </div>
+
+      <aside class="side-outline" aria-label="章节导航">
+        <p class="side-outline-title">本页章节</p>
+        <nav id="desktopTocNav"></nav>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Native Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览">
+    <div class="lightbox-inner">
+      <img class="lightbox-img" id="lbImg" src="" alt="">
+      <p class="lightbox-caption" id="lbCaption"></p>
+      <div class="lightbox-controls">
+        <button type="button" class="lb-btn" id="lbPrev" aria-label="上一张">上一张</button>
+        <span class="lb-counter" id="lbCounter">1 / 5</span>
+        <button type="button" class="lb-btn" id="lbNext" aria-label="下一张">下一张</button>
+        <button type="button" class="lb-btn" id="lbClose" aria-label="关闭预览">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var headings = Array.prototype.slice.call(document.querySelectorAll('.article-body h2[id]'));
+      var desktopNav = document.getElementById('desktopTocNav');
+      var mobileList = document.getElementById('mobileTocList');
+      var mobileBtn = document.getElementById('mobileTocBtn');
+
+      headings.forEach(function (h) {
+        var label = h.getAttribute('data-toc') || h.textContent.trim();
+        var href = '#' + h.id;
+
+        var dLink = document.createElement('a');
+        dLink.href = href;
+        dLink.textContent = label;
+        desktopNav.appendChild(dLink);
+
+        var li = document.createElement('li');
+        var mLink = document.createElement('a');
+        mLink.href = href;
+        mLink.textContent = label;
+        mLink.addEventListener('click', function () {
+          mobileList.classList.remove('open');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        });
+        li.appendChild(mLink);
+        mobileList.appendChild(li);
+      });
+
+      if (mobileBtn) {
+        mobileBtn.addEventListener('click', function () {
+          var isOpen = mobileList.classList.toggle('open');
+          mobileBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      }
+
+      // Active section tracking
+      var desktopLinks = Array.prototype.slice.call(desktopNav.querySelectorAll('a'));
+      function updateActive() {
+        var scrollPos = window.scrollY + 120;
+        var activeIndex = 0;
+        headings.forEach(function (h, idx) {
+          if (h.offsetTop <= scrollPos) activeIndex = idx;
+        });
+        desktopLinks.forEach(function (a, idx) {
+          a.classList.toggle('active', idx === activeIndex);
+        });
+      }
+      window.addEventListener('scroll', updateActive, { passive: true });
+      updateActive();
+
+      // Lightbox with exact scrollY preservation
+      var slides = [
+        { src: 'images/hero_yt.jpg', caption: '头图（16:9）：Gerson 与 Wrangler JL 泥地脚垫实拍（取自 YouTube 原片封面）' },
+        { src: 'images/gerson_frame_8s.jpg', caption: '0:08 泥泞 OEDRO 标牌与导水槽特写' },
+        { src: 'images/gerson_frame_15s.jpg', caption: '0:15 整张主驾脚垫从车内拎出' },
+        { src: 'images/gerson_frame_22s.jpg', caption: '0:22 在越野水坑里直接冲洗' },
+        { src: 'images/gerson_frame_30s.jpg', caption: '0:30 泥靴踩在防滑纹理表面' }
+      ];
+
+      var lb = document.getElementById('lightbox');
+      var lbImg = document.getElementById('lbImg');
+      var lbCaption = document.getElementById('lbCaption');
+      var lbCounter = document.getElementById('lbCounter');
+      var lbPrev = document.getElementById('lbPrev');
+      var lbNext = document.getElementById('lbNext');
+      var lbClose = document.getElementById('lbClose');
+      var currentIndex = 0;
+      var savedScrollY = 0;
+      var lastTrigger = null;
+
+      function showSlide(index) {
+        currentIndex = (index + slides.length) % slides.length;
+        var item = slides[currentIndex];
+        lbImg.src = item.src;
+        lbImg.alt = item.caption;
+        lbCaption.textContent = item.caption;
+        lbCounter.textContent = (currentIndex + 1) + ' / ' + slides.length;
+      }
+
+      function openLb(index, triggerEl) {
+        savedScrollY = window.scrollY;
+        lastTrigger = triggerEl || null;
+        showSlide(index);
+        lb.classList.add('open');
+        lbClose.focus();
+      }
+
+      // Click-to-load YouTube embed
+      var ytPlayBtn = document.getElementById('ytPlayBtn');
+      var ytContainer = document.getElementById('ytContainer');
+      if (ytPlayBtn && ytContainer) {
+        ytPlayBtn.addEventListener('click', function () {
+          var iframe = document.createElement('iframe');
+          iframe.src = 'https://www.youtube-nocookie.com/embed/q2sy50RImrE?autoplay=1';
+          iframe.title = 'My Jeep FLOODED Because of This Mistake (6 Months with OEDRO Floor Mats)';
+          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          iframe.allowFullscreen = true;
+          ytContainer.innerHTML = '';
+          ytContainer.appendChild(iframe);
+        });
+      }
+
+      function closeLb() {
+        lb.classList.remove('open');
+        window.scrollTo({ top: savedScrollY, left: 0, behavior: 'instant' });
+        if (lastTrigger && typeof lastTrigger.focus === 'function') {
+          lastTrigger.focus({ preventScroll: true });
+        }
+      }
+
+      document.querySelectorAll('[data-lb-index]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openLb(parseInt(btn.getAttribute('data-lb-index'), 10), btn);
+        });
+      });
+
+      lbPrev.addEventListener('click', function () { showSlide(currentIndex - 1); });
+      lbNext.addEventListener('click', function () { showSlide(currentIndex + 1); });
+      lbClose.addEventListener('click', closeLb);
+
+      lb.addEventListener('click', function (e) {
+        if (e.target === lb) closeLb();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (!lb.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLb();
+        else if (e.key === 'ArrowLeft') showSlide(currentIndex - 1);
+        else if (e.key === 'ArrowRight') showSlide(currentIndex + 1);
+      });
+    })();
+  </script>
+</body>
+</html>
