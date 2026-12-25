@@ -620,8 +620,8 @@ button { cursor: pointer; }
 
 .extra-row {
   border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 13px 15px;
+  border-radius: 15px;
+  padding: 10px 14px 10px 10px;
   background: var(--surface);
   display: flex;
   align-items: center;
@@ -634,19 +634,63 @@ button { cursor: pointer; }
   background: #f9fafb;
   border-style: dashed;
   border-color: var(--line-strong);
+  padding: 12px 14px;
 }
 
 .extra-head {
   display: flex;
   align-items: center;
-  gap: 12px;
-  min-width: 210px;
+  gap: 13px;
+  min-width: 220px;
   flex: 1;
 }
 
+.extra-thumb-btn {
+  position: relative;
+  flex: none;
+  width: 128px;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--surface-studio);
+  display: block;
+  transition: border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.extra-thumb-btn:hover {
+  border-color: var(--brand);
+  box-shadow: 0 2px 10px rgba(14, 77, 138, 0.14);
+}
+
+.extra-thumb-btn img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.extra-zoom-dot {
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(27, 28, 25, 0.14);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.extra-zoom-dot svg { width: 12px; height: 12px; display: block; }
+
 .extra-label {
   font-size: 15px;
-  font-weight: 550;
+  font-weight: 560;
   color: var(--ink);
   line-height: 1.3;
 }
@@ -869,30 +913,14 @@ button { cursor: pointer; }
 
 .copy-btn:hover { background: #e1f2e8; }
 
-.qc-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-  margin-top: 16px;
+.summary-dl {
+  margin: 22px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
 }
 
-.qc-item {
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  padding: 12px 14px;
-  background: var(--surface-studio);
-}
-
-.qc-k { font-size: 14px; color: var(--ink-muted); margin: 0 0 2px; }
-.qc-v { font-size: 15px; font-weight: 650; color: var(--ink); margin: 0; }
-.qc-v.ok { color: var(--ok); }
-.qc-v.warn { color: var(--warn); }
-
-.receipt-note {
-  margin: 14px 0 0;
-  font-size: 14px;
-  color: var(--ink-muted);
-  line-height: 1.48;
+.summary-dl .dec-row {
+  grid-template-columns: minmax(140px, 38%) 1fr;
 }
 
 dialog.zoom-modal {
@@ -951,9 +979,11 @@ dialog.zoom-modal::backdrop {
   .sec-pill { font-size: 14px; padding: 4px 8px; }
   .options, .studio-grid { grid-template-columns: 1fr; }
   .options.scale { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .qc-grid { grid-template-columns: 1fr; }
-  .dec-row { grid-template-columns: 1fr; gap: 4px; }
-  .extra-row { flex-direction: column; align-items: stretch; gap: 10px; }
+  .dec-row, .summary-dl .dec-row { grid-template-columns: 1fr; gap: 4px; }
+  .dec-row .trail-edit { justify-self: start; padding-left: 0; }
+  .extra-row { flex-direction: column; align-items: stretch; gap: 10px; padding: 10px; }
+  .extra-head { min-width: 0; }
+  .extra-thumb-btn { width: 108px; }
   .extra-segs { display: grid; grid-template-columns: repeat(3, 1fr); }
   .seg-btn { padding: 8px 6px; text-align: center; }
 }
@@ -995,13 +1025,13 @@ dialog.zoom-modal::backdrop {
   </div>
 </dialog>
 
-<noscript>Turn on JavaScript to preview this survey.</noscript>
+<noscript>Turn on JavaScript to complete this survey.</noscript>
 
 <script>
 (() => {
   'use strict';
 
-  const BANK = [{"id": "country", "section": "Your truck", "type": "single", "text": "Where do you live?", "options": [{"id": "us", "label": "United States"}, {"id": "elsewhere", "label": "Outside the US"}], "required": true, "exit": ["elsewhere"]}, {"id": "adult", "section": "Your truck", "type": "single", "text": "Are you 18 or older?", "options": [{"id": "yes", "label": "Yes"}, {"id": "no", "label": "No"}], "required": true, "exit": ["no"]}, {"id": "pickup", "section": "Your truck", "type": "single", "text": "Do you own or lease a pickup?", "options": [{"id": "own", "label": "I own one"}, {"id": "lease", "label": "I lease one"}, {"id": "borrow", "label": "I drive someone else’s pickup"}, {"id": "no", "label": "I don’t drive a pickup"}], "required": true, "exit": ["borrow", "no"]}, {"id": "vehicle", "section": "Your truck", "type": "text", "text": "What’s the year, make and model of your pickup?", "required": true, "hint": "Use the pickup you drive most.", "placeholder": "Year, make and model"}, {"id": "bed", "section": "Your truck", "type": "single", "text": "How long is the inside of your truck bed?", "options": [{"id": "compact", "label": "About 4½ feet"}, {"id": "short", "label": "5 to 5¾ feet"}, {"id": "standard", "label": "6 to 6¾ feet"}, {"id": "long", "label": "About 8 feet"}, {"id": "other", "label": "Another length"}, {"id": "unknown", "label": "I’d have to measure"}], "required": true, "hint": "Measure from the front wall to the closed tailgate."}, {"id": "fitment", "section": "Your truck", "type": "text", "text": "What else do you know about your truck’s bed and cab?", "hint": "Include the cab style, factory bed length or inside measurements if you know them.", "placeholder": "Cab style or bed dimensions"}, {"id": "rails", "section": "Your truck", "type": "multi", "text": "What’s built into the sides of your bed?", "options": [{"id": "rails", "label": "Factory cargo rails"}, {"id": "bins", "label": "Built-in storage bins"}, {"id": "caps", "label": "Protective rail caps"}, {"id": "other", "label": "Other hardware"}, {"id": "none", "label": "Nothing on the rails", "exclusive": true}, {"id": "unknown", "label": "I’m not sure", "exclusive": true}]}, {"id": "setup", "section": "Bed use", "type": "single", "text": "What covers your truck bed right now?", "options": [{"id": "open", "label": "It’s open"}, {"id": "flatsoft", "label": "A soft flat cover"}, {"id": "flathard", "label": "A hard flat cover"}, {"id": "cap", "label": "A cap, topper or raised lid"}, {"id": "other", "label": "Another setup"}]}, {"id": "recent", "section": "Bed use", "type": "multi", "text": "Which bed accessories have you bought in the past year?", "options": [{"id": "cover", "label": "A cover or cap"}, {"id": "liner", "label": "A liner or mat"}, {"id": "rack", "label": "A rack"}, {"id": "storage", "label": "Boxes or drawers"}, {"id": "lights", "label": "Lights"}, {"id": "other", "label": "Something else"}, {"id": "none", "label": "None", "exclusive": true}]}, {"id": "cargo", "section": "Bed use", "type": "multi", "text": "What have you carried in the bed in the past month?", "options": [{"id": "tools", "label": "Tools or materials"}, {"id": "camp", "label": "Camping gear"}, {"id": "food", "label": "Groceries or coolers"}, {"id": "bike", "label": "Bikes"}, {"id": "pets", "label": "Dogs"}, {"id": "fish", "label": "Fishing gear"}, {"id": "motor", "label": "Motorcycles or ATVs"}, {"id": "big", "label": "Furniture or bulky loads"}, {"id": "other", "label": "Something else"}, {"id": "none", "label": "Nothing", "exclusive": true}]}, {"id": "incident", "section": "Bed use", "type": "text", "text": "When did your bed setup last get in the way?", "hint": "Describe a recent load or trip where it slowed you down.", "probe": true}, {"id": "experience", "section": "Bed use", "type": "single", "text": "Have you used a truck cap on a pickup you owned or leased?", "options": [{"id": "current", "label": "I use one now"}, {"id": "former", "label": "I used to have one"}, {"id": "never", "label": "I’ve never had one"}], "required": true, "hint": "Count hard shells, soft toppers and raised lids that sit above the bed rails."}, {"id": "familiar", "section": "Bed use", "type": "single", "text": "How familiar were you with truck caps before today?", "options": [{"id": "looked", "label": "I’ve shopped for one"}, {"id": "seen", "label": "I’ve seen them on trucks"}, {"id": "new", "label": "They’re new to me"}], "showIf": [{"q": "experience", "in": ["never"]}]}, {"id": "likelihood", "section": "Bed use", "type": "single", "text": "How likely are you to buy a cap in the next two years?", "options": [{"id": "1", "label": "Very unlikely"}, {"id": "2", "label": "Unlikely"}, {"id": "3", "label": "Unsure"}, {"id": "4", "label": "Likely"}, {"id": "5", "label": "Very likely"}], "scale": true}, {"id": "drivers", "section": "Bed use", "type": "multi", "text": "What could make a cap worth having?", "options": [{"id": "height", "label": "Room for taller gear"}, {"id": "camp", "label": "Sleeping in the bed"}, {"id": "weather", "label": "Keeping gear dry"}, {"id": "lock", "label": "Locking up tools"}, {"id": "rack", "label": "Carrying gear on top"}, {"id": "looks", "label": "How it looks"}, {"id": "other", "label": "Another reason"}, {"id": "nothing", "label": "Nothing would", "exclusive": true}], "max": 3}, {"id": "barriers", "section": "Bed use", "type": "multi", "text": "What could put you off buying a cap?", "options": [{"id": "price", "label": "The price"}, {"id": "tall", "label": "Less space for tall loads"}, {"id": "visibility", "label": "Rear visibility"}, {"id": "noise", "label": "Wind noise"}, {"id": "fuel", "label": "Fuel use"}, {"id": "weight", "label": "Hard to remove"}, {"id": "install", "label": "Installation"}, {"id": "style", "label": "How it looks"}, {"id": "need", "label": "I don’t need one"}, {"id": "none", "label": "No concerns", "exclusive": true}], "max": 3}, {"id": "recall", "section": "Shopping", "type": "text", "text": "Name any cap brands, websites or shops that come to mind.", "hint": "Include makers, online stores or local dealers you know."}, {"id": "budget", "section": "Shopping", "type": "money", "text": "What’s the most you’d spend on a cap for your truck?", "hint": "Count just the cap, before shipping, tax or installation. Enter 0 if you wouldn’t buy one."}, {"id": "channel", "section": "Shopping", "type": "single", "text": "Where would you look first for a cap?", "options": [{"id": "amazon", "label": "Amazon"}, {"id": "brand", "label": "The cap maker’s website"}, {"id": "parts", "label": "An auto parts website"}, {"id": "shop", "label": "A local truck accessory shop"}, {"id": "dealer", "label": "A truck dealer"}, {"id": "used", "label": "A secondhand seller"}, {"id": "other", "label": "Somewhere else"}, {"id": "unsure", "label": "I’m not sure"}, {"id": "none", "label": "I wouldn’t shop for one"}]}, {"id": "recognition", "section": "Shopping", "type": "multi", "text": "Which names did you recognize before today?", "options": [{"id": "leer", "label": "LEER"}, {"id": "are", "label": "A.R.E."}, {"id": "snug", "label": "SnugTop"}, {"id": "smart", "label": "SmartCap"}, {"id": "alu", "label": "Alu-Cab"}, {"id": "arb", "label": "ARB"}, {"id": "westin", "label": "Westin"}, {"id": "ovs", "label": "Overland Vehicle Systems"}, {"id": "black", "label": "Black River"}, {"id": "softopper", "label": "Softopper"}, {"id": "none", "label": "None of these", "exclusive": true}], "shuffle": true}, {"id": "bought", "section": "Shopping", "type": "single", "text": "Where did you get your most recent cap?", "options": [{"id": "amazon", "label": "Amazon"}, {"id": "brand", "label": "The cap maker’s website"}, {"id": "parts", "label": "An auto parts website"}, {"id": "shop", "label": "A local truck accessory shop"}, {"id": "dealer", "label": "A truck dealer"}, {"id": "used", "label": "A secondhand seller"}, {"id": "other", "label": "Somewhere else"}, {"id": "included", "label": "It came with the truck"}, {"id": "unknown", "label": "I don’t remember"}], "showIf": [{"q": "experience", "in": ["current", "former"]}]}, {"id": "paid", "section": "Shopping", "type": "money", "text": "What did that cap cost you, including installation?", "showIf": [{"q": "experience", "in": ["current", "former"]}], "hint": "Choose “Not sure” if it came with the truck."}, {"id": "paid_install", "section": "Shopping", "text": "How much of that total went toward installation?", "type": "money", "showIf": [{"q": "experience", "in": ["current", "former"]}], "hint": "Enter 0 if you installed it yourself. If the cost was bundled, choose “Not sure”."}, {"id": "installer", "section": "Shopping", "type": "single", "text": "Who installed that cap?", "options": [{"id": "me", "label": "I did it alone"}, {"id": "help", "label": "I had help"}, {"id": "shop", "label": "A shop or dealer"}, {"id": "included", "label": "It came installed"}, {"id": "unknown", "label": "I don’t know"}], "showIf": [{"q": "experience", "in": ["current", "former"]}]}, {"id": "owner_issue", "section": "Shopping", "type": "text", "text": "What did you like least about your most recent cap?", "showIf": [{"q": "experience", "in": ["current", "former"]}], "hint": "Share the biggest annoyance you ran into, or skip if none."}, {"id": "removed", "section": "Shopping", "type": "text", "text": "Why did you stop using a cap?", "showIf": [{"q": "experience", "in": ["former"]}]}, {"id": "concept", "section": "Four designs", "type": "single", "text": "Which setup would you choose for your truck?", "options": [{"id": "raised", "label": "Raised hard lid"}, {"id": "side", "label": "Metal side-door cap"}, {"id": "windows", "label": "Fixed-window hard cap"}, {"id": "soft", "label": "Folding soft topper"}, {"id": "keep", "label": "Keep my current setup"}, {"id": "none", "label": "None of these"}], "art": true, "shuffle": true, "hint": "Assume all four fit your truck and cost the same."}, {"id": "reason", "section": "Four designs", "type": "text", "text": "What mattered most in that choice?", "hint": "Think about the last load you carried.", "showIf": [{"q": "concept", "in": ["raised", "side", "windows", "soft", "keep", "none"]}]}, {"id": "concept_price", "section": "Four designs", "type": "money", "text": "What’s the most you’d pay for this design?", "showIf": [{"q": "concept", "in": ["raised", "side", "windows", "soft"]}], "hint": "Cap only, before shipping, tax or installation. Enter 0 if you’d pass."}, {"id": "consider", "section": "Four designs", "type": "single", "text": "Would you buy this design for your truck?", "showIf": [{"q": "concept", "in": ["raised", "side", "windows", "soft"]}], "options": [{"id": "yes", "label": "Yes, I’d buy it"}, {"id": "compare", "label": "I’d compare other options"}, {"id": "keep", "label": "I’d keep my current setup"}, {"id": "no", "label": "I wouldn’t buy a cap"}]}, {"id": "included", "section": "Four designs", "type": "text", "text": "What would you expect the price of that cap to include?", "showIf": [{"q": "consider", "in": ["yes", "compare"]}]}, {"id": "priorities", "section": "Four designs", "type": "multi", "text": "Which features matter most to you?", "options": [{"id": "water", "label": "Keeping water out"}, {"id": "dust", "label": "Keeping dust out"}, {"id": "lock", "label": "Secure locks"}, {"id": "load", "label": "Roof load capacity"}, {"id": "remove", "label": "Easy removal"}, {"id": "side", "label": "Side access"}, {"id": "space", "label": "Interior height"}, {"id": "glass", "label": "Windows"}, {"id": "style", "label": "A good match for my truck"}, {"id": "price", "label": "Price"}, {"id": "warranty", "label": "Warranty"}, {"id": "none", "label": "None of these", "exclusive": true}], "max": 3}, {"id": "height", "section": "Four designs", "type": "single", "text": "How high would you want the top to sit?", "options": [{"id": "low", "label": "Just above the bed rails"}, {"id": "mid", "label": "Halfway up the cab"}, {"id": "level", "label": "Even with the cab roof"}, {"id": "high", "label": "Above the cab roof"}, {"id": "variable", "label": "Adjustable"}, {"id": "none", "label": "No preference"}]}, {"id": "clearance", "section": "Four designs", "type": "single", "text": "How much room would you need under a closed cover?", "hint": "Measure from the bed floor to the top of the hardest item to fit.", "options": [{"id": "under18", "label": "Under 18 inches"}, {"id": "18to24", "label": "18 to under 24 inches"}, {"id": "24to30", "label": "24 to under 30 inches"}, {"id": "30to36", "label": "30 to under 36 inches"}, {"id": "36to48", "label": "36 to under 48 inches"}, {"id": "48plus", "label": "48 inches or more"}, {"id": "none", "label": "Height hasn’t been a problem"}, {"id": "unknown", "label": "I’m not sure"}]}, {"id": "windows", "section": "Four designs", "type": "single", "text": "What kind of side windows would you want?", "options": [{"id": "solid", "label": "No windows"}, {"id": "fixed", "label": "Fixed glass"}, {"id": "sliding", "label": "Sliding windows"}, {"id": "unsure", "label": "No preference"}]}, {"id": "doors", "section": "Four designs", "type": "single", "text": "Where would you want a door for loading gear?", "options": [{"id": "rear", "label": "Only at the back"}, {"id": "driver", "label": "Back and driver’s side"}, {"id": "passenger", "label": "Back and passenger side"}, {"id": "both", "label": "Back and both sides"}, {"id": "none", "label": "No preference"}]}, {"id": "material", "section": "Four designs", "type": "single", "text": "Which material would you prefer?", "options": [{"id": "aluminum", "label": "Aluminum"}, {"id": "fiberglass", "label": "Fiberglass"}, {"id": "composite", "label": "Composite or hard plastic"}, {"id": "steel", "label": "Steel"}, {"id": "fabric", "label": "Canvas or vinyl"}, {"id": "none", "label": "No preference"}]}, {"id": "looks", "section": "Four designs", "type": "text", "text": "What would make a cap look out of place on your truck?"}, {"id": "extras", "section": "Storage", "type": "grid", "text": "When would you want each of these extras?", "options": [{"id": "now", "label": "From day one"}, {"id": "later", "label": "I’d add it later"}, {"id": "pass", "label": "I’d pass"}], "rows": [{"id": "panels", "label": "Pegboard or MOLLE side panels"}, {"id": "rails", "label": "Rails to lock bins in place"}, {"id": "bike", "label": "A bike mount"}, {"id": "roof", "label": "Roof rack or crossbars"}, {"id": "boxes", "label": "Side storage boxes"}, {"id": "lighting", "label": "Interior lights"}, {"id": "drawers", "label": "Slide-out drawers or tray"}, {"id": "attention", "label": "For this row, choose “I’d pass”"}]}, {"id": "mounts", "section": "Storage", "type": "single", "text": "Would built-in mounting points affect which cap you buy?", "options": [{"id": "must", "label": "I’d only buy a cap with them"}, {"id": "tip", "label": "They’d tip my choice"}, {"id": "nice", "label": "Other features matter more"}, {"id": "none", "label": "They wouldn’t matter"}, {"id": "pass", "label": "I wouldn’t buy either"}], "hint": "At the same price, one cap has mounting points for storage accessories."}, {"id": "gear", "section": "Storage", "type": "text", "text": "What would you attach to those mounting points?", "showIf": [{"q": "mounts", "in": ["must", "tip", "nice"]}]}, {"id": "locations", "section": "Storage", "type": "multi", "text": "Where would you want storage mounts?", "options": [{"id": "side", "label": "Inside the side walls"}, {"id": "roof", "label": "On the roof"}, {"id": "floor", "label": "Along the bed floor"}, {"id": "rear", "label": "By the tailgate"}, {"id": "none", "label": "Nowhere", "exclusive": true}]}, {"id": "opening", "section": "Opening & fit", "type": "single", "text": "How would you want to open the rear hatch of that hard cap?", "options": [{"id": "manual", "label": "By hand with gas struts"}, {"id": "lever", "label": "With a crank or lever"}, {"id": "power", "label": "With a powered button"}, {"id": "either", "label": "Either manual or powered"}, {"id": "no", "label": "I wouldn’t use a rear hatch"}], "showIf": [{"q": "concept", "in": ["side", "windows"]}]}, {"id": "premium", "section": "Opening & fit", "type": "single", "text": "How much extra would you pay to power just the rear hatch?", "options": [{"id": "zero", "label": "Nothing extra"}, {"id": "low", "label": "$1–$250"}, {"id": "mid", "label": "$251–$500"}, {"id": "high", "label": "$501–$1,000"}, {"id": "top", "label": "More than $1,000"}, {"id": "unknown", "label": "Not sure"}], "hint": "Assume it works offline, stops at obstructions and opens by hand during a power outage.", "showIf": [{"q": "concept", "in": ["side", "windows"]}, {"q": "opening", "in": ["manual", "lever", "power", "either"]}]}, {"id": "lid_opening", "section": "Opening & fit", "type": "single", "text": "How would you want to lift the whole raised lid?", "options": [{"id": "manual", "label": "By hand with gas struts"}, {"id": "lever", "label": "With a crank or lever"}, {"id": "power", "label": "With a powered button"}, {"id": "either", "label": "Either manual or powered"}, {"id": "no", "label": "I wouldn’t use a lifting lid"}], "showIf": [{"q": "concept", "in": ["raised"]}], "hint": "The entire windowless, half-height shell pivots up in one piece."}, {"id": "lid_premium", "section": "Opening & fit", "type": "single", "text": "How much extra would you pay to lift the whole lid with one button?", "options": [{"id": "zero", "label": "Nothing extra"}, {"id": "low", "label": "$1–$250"}, {"id": "mid", "label": "$251–$500"}, {"id": "high", "label": "$501–$1,000"}, {"id": "top", "label": "More than $1,000"}, {"id": "unknown", "label": "Not sure"}], "hint": "Assume it works offline, stops at obstructions and opens by hand during a power outage.", "showIf": [{"q": "concept", "in": ["raised"]}, {"q": "lid_opening", "in": ["manual", "lever", "power", "either"]}]}, {"id": "install", "section": "Opening & fit", "type": "single", "text": "How would you want the cap installed?", "options": [{"id": "solo", "label": "At home by myself"}, {"id": "help", "label": "At home with a helper"}, {"id": "shop", "label": "At a local shop"}, {"id": "dealer", "label": "At the dealer"}, {"id": "mobile", "label": "By a mobile installer"}, {"id": "no", "label": "I wouldn’t install one"}]}, {"id": "time", "section": "Opening & fit", "type": "single", "text": "How long would you spend installing it at home?", "options": [{"id": "short", "label": "Under 30 minutes"}, {"id": "hour", "label": "30 to 60 minutes"}, {"id": "two", "label": "Over 1 hour, up to 2 hours"}, {"id": "more", "label": "More than 2 hours"}, {"id": "unknown", "label": "Not sure"}], "showIf": [{"q": "install", "in": ["solo", "help"]}]}, {"id": "fee", "section": "Opening & fit", "type": "single", "text": "What would you pay for professional installation?", "options": [{"id": "zero", "label": "Nothing"}, {"id": "low", "label": "$1–$100"}, {"id": "mid", "label": "$101–$200"}, {"id": "high", "label": "$201–$400"}, {"id": "top", "label": "Over $400"}, {"id": "unknown", "label": "Not sure"}, {"id": "pass", "label": "I wouldn’t buy a cap"}]}, {"id": "frequency", "section": "Opening & fit", "type": "single", "text": "How often would you take it off?", "options": [{"id": "never", "label": "I’d leave it on"}, {"id": "year", "label": "Once or twice a year"}, {"id": "month", "label": "About once a month"}, {"id": "often", "label": "More than once a month"}, {"id": "unknown", "label": "Not sure"}], "showIf": [{"q": "install", "in": ["solo", "help", "shop", "dealer", "mobile"]}]}, {"id": "concern", "section": "Opening & fit", "type": "text", "text": "What concerns you most about installing or using a cap?", "probe": true}, {"id": "last", "section": "Opening & fit", "type": "text", "text": "If we got one thing right about a truck cap, what should it be?", "probe": true}, {"id": "summary", "section": "Opening & fit", "type": "single", "text": "Does this reflect what you told us?", "options": [{"id": "yes", "label": "Yes, finish my review"}], "required": true, "summary": true}];
+  const BANK = [{"id": "country", "section": "Your truck", "type": "single", "text": "Where do you live?", "options": [{"id": "us", "label": "United States"}, {"id": "elsewhere", "label": "Outside the US"}], "required": true, "exit": ["elsewhere"]}, {"id": "adult", "section": "Your truck", "type": "single", "text": "Are you 18 or older?", "options": [{"id": "yes", "label": "Yes"}, {"id": "no", "label": "No"}], "required": true, "exit": ["no"]}, {"id": "pickup", "section": "Your truck", "type": "single", "text": "Do you own or lease a pickup?", "options": [{"id": "own", "label": "I own one"}, {"id": "lease", "label": "I lease one"}, {"id": "borrow", "label": "I drive someone else’s pickup"}, {"id": "no", "label": "I don’t drive a pickup"}], "required": true, "exit": ["borrow", "no"]}, {"id": "vehicle", "section": "Your truck", "type": "text", "text": "What’s the year, make and model of your pickup?", "required": true, "hint": "Use the pickup you drive most.", "placeholder": "Year, make and model"}, {"id": "bed", "section": "Your truck", "type": "single", "text": "How long is the inside of your truck bed?", "options": [{"id": "compact", "label": "About 4½ feet"}, {"id": "short", "label": "5 to 5¾ feet"}, {"id": "standard", "label": "6 to 6¾ feet"}, {"id": "long", "label": "About 8 feet"}, {"id": "other", "label": "Another length"}, {"id": "unknown", "label": "I’d have to measure"}], "required": true, "hint": "Measure from the front wall to the closed tailgate."}, {"id": "fitment", "section": "Your truck", "type": "text", "text": "What else do you know about your truck’s bed and cab?", "hint": "Include the cab style, factory bed length or inside measurements if you know them.", "placeholder": "Cab style or bed dimensions"}, {"id": "rails", "section": "Your truck", "type": "multi", "text": "What’s built into the sides of your bed?", "options": [{"id": "rails", "label": "Factory cargo rails"}, {"id": "bins", "label": "Built-in storage bins"}, {"id": "caps", "label": "Protective rail caps"}, {"id": "other", "label": "Other hardware"}, {"id": "none", "label": "Nothing on the rails", "exclusive": true}, {"id": "unknown", "label": "I’m not sure", "exclusive": true}]}, {"id": "setup", "section": "Bed use", "type": "single", "text": "What covers your truck bed right now?", "options": [{"id": "open", "label": "It’s open"}, {"id": "flatsoft", "label": "A soft flat cover"}, {"id": "flathard", "label": "A hard flat cover"}, {"id": "cap", "label": "A cap, topper or raised lid"}, {"id": "other", "label": "Another setup"}]}, {"id": "recent", "section": "Bed use", "type": "multi", "text": "Which bed accessories have you bought in the past year?", "options": [{"id": "cover", "label": "A cover or cap"}, {"id": "liner", "label": "A liner or mat"}, {"id": "rack", "label": "A rack"}, {"id": "storage", "label": "Boxes or drawers"}, {"id": "lights", "label": "Lights"}, {"id": "other", "label": "Something else"}, {"id": "none", "label": "None", "exclusive": true}]}, {"id": "cargo", "section": "Bed use", "type": "multi", "text": "What have you carried in the bed in the past month?", "options": [{"id": "tools", "label": "Tools or materials"}, {"id": "camp", "label": "Camping gear"}, {"id": "food", "label": "Groceries or coolers"}, {"id": "bike", "label": "Bikes"}, {"id": "pets", "label": "Dogs"}, {"id": "fish", "label": "Fishing gear"}, {"id": "motor", "label": "Motorcycles or ATVs"}, {"id": "big", "label": "Furniture or bulky loads"}, {"id": "other", "label": "Something else"}, {"id": "none", "label": "Nothing", "exclusive": true}]}, {"id": "incident", "section": "Bed use", "type": "text", "text": "When did your bed setup last get in the way?", "hint": "Describe a recent load or trip where it slowed you down.", "probe": true}, {"id": "experience", "section": "Bed use", "type": "single", "text": "Have you used a truck cap on a pickup you owned or leased?", "options": [{"id": "current", "label": "I use one now"}, {"id": "former", "label": "I used to have one"}, {"id": "never", "label": "I’ve never had one"}], "required": true, "hint": "Count hard shells, soft toppers and raised lids that sit above the bed rails."}, {"id": "familiar", "section": "Bed use", "type": "single", "text": "How familiar were you with truck caps before today?", "options": [{"id": "looked", "label": "I’ve shopped for one"}, {"id": "seen", "label": "I’ve seen them on trucks"}, {"id": "new", "label": "They’re new to me"}], "showIf": [{"q": "experience", "in": ["never"]}]}, {"id": "likelihood", "section": "Bed use", "type": "single", "text": "How likely are you to buy a cap in the next two years?", "options": [{"id": "1", "label": "Very unlikely"}, {"id": "2", "label": "Unlikely"}, {"id": "3", "label": "Unsure"}, {"id": "4", "label": "Likely"}, {"id": "5", "label": "Very likely"}], "scale": true}, {"id": "drivers", "section": "Bed use", "type": "multi", "text": "What could make a cap worth having?", "options": [{"id": "height", "label": "Room for taller gear"}, {"id": "camp", "label": "Sleeping in the bed"}, {"id": "weather", "label": "Keeping gear dry"}, {"id": "lock", "label": "Locking up tools"}, {"id": "rack", "label": "Carrying gear on top"}, {"id": "looks", "label": "How it looks"}, {"id": "other", "label": "Another reason"}, {"id": "nothing", "label": "Nothing would", "exclusive": true}], "max": 3}, {"id": "barriers", "section": "Bed use", "type": "multi", "text": "What could put you off buying a cap?", "options": [{"id": "price", "label": "The price"}, {"id": "tall", "label": "Less space for tall loads"}, {"id": "visibility", "label": "Rear visibility"}, {"id": "noise", "label": "Wind noise"}, {"id": "fuel", "label": "Fuel use"}, {"id": "weight", "label": "Hard to remove"}, {"id": "install", "label": "Installation"}, {"id": "style", "label": "How it looks"}, {"id": "need", "label": "I don’t need one"}, {"id": "none", "label": "No concerns", "exclusive": true}], "max": 3}, {"id": "recall", "section": "Shopping", "type": "text", "text": "Name any cap brands, websites or shops that come to mind.", "hint": "Include makers, online stores or local dealers you know."}, {"id": "budget", "section": "Shopping", "type": "money", "text": "What’s the most you’d spend on a cap for your truck?", "hint": "Count just the cap, before shipping, tax or installation. Enter 0 if you wouldn’t buy one."}, {"id": "channel", "section": "Shopping", "type": "single", "text": "Where would you look first for a cap?", "options": [{"id": "amazon", "label": "Amazon"}, {"id": "brand", "label": "The cap maker’s website"}, {"id": "parts", "label": "An auto parts website"}, {"id": "shop", "label": "A local truck accessory shop"}, {"id": "dealer", "label": "A truck dealer"}, {"id": "used", "label": "A secondhand seller"}, {"id": "other", "label": "Somewhere else"}, {"id": "unsure", "label": "I’m not sure"}, {"id": "none", "label": "I wouldn’t shop for one"}]}, {"id": "recognition", "section": "Shopping", "type": "multi", "text": "Which names did you recognize before today?", "options": [{"id": "leer", "label": "LEER"}, {"id": "are", "label": "A.R.E."}, {"id": "snug", "label": "SnugTop"}, {"id": "smart", "label": "SmartCap"}, {"id": "alu", "label": "Alu-Cab"}, {"id": "arb", "label": "ARB"}, {"id": "westin", "label": "Westin"}, {"id": "ovs", "label": "Overland Vehicle Systems"}, {"id": "black", "label": "Black River"}, {"id": "softopper", "label": "Softopper"}, {"id": "none", "label": "None of these", "exclusive": true}], "shuffle": true}, {"id": "bought", "section": "Shopping", "type": "single", "text": "Where did you get your most recent cap?", "options": [{"id": "amazon", "label": "Amazon"}, {"id": "brand", "label": "The cap maker’s website"}, {"id": "parts", "label": "An auto parts website"}, {"id": "shop", "label": "A local truck accessory shop"}, {"id": "dealer", "label": "A truck dealer"}, {"id": "used", "label": "A secondhand seller"}, {"id": "other", "label": "Somewhere else"}, {"id": "included", "label": "It came with the truck"}, {"id": "unknown", "label": "I don’t remember"}], "showIf": [{"q": "experience", "in": ["current", "former"]}]}, {"id": "paid", "section": "Shopping", "type": "money", "text": "What did that cap cost you, including installation?", "showIf": [{"q": "experience", "in": ["current", "former"]}], "hint": "Choose “Not sure” if it came with the truck."}, {"id": "paid_install", "section": "Shopping", "text": "How much of that total went toward installation?", "type": "money", "showIf": [{"q": "experience", "in": ["current", "former"]}], "hint": "Enter 0 if you installed it yourself. If the cost was bundled, choose “Not sure”."}, {"id": "installer", "section": "Shopping", "type": "single", "text": "Who installed that cap?", "options": [{"id": "me", "label": "I did it alone"}, {"id": "help", "label": "I had help"}, {"id": "shop", "label": "A shop or dealer"}, {"id": "included", "label": "It came installed"}, {"id": "unknown", "label": "I don’t know"}], "showIf": [{"q": "experience", "in": ["current", "former"]}]}, {"id": "owner_issue", "section": "Shopping", "type": "text", "text": "What did you like least about your most recent cap?", "showIf": [{"q": "experience", "in": ["current", "former"]}], "hint": "Share the biggest annoyance you ran into."}, {"id": "removed", "section": "Shopping", "type": "text", "text": "Why did you stop using a cap?", "showIf": [{"q": "experience", "in": ["former"]}]}, {"id": "concept", "section": "Four designs", "type": "single", "text": "Which setup would you choose for your truck?", "options": [{"id": "raised", "label": "Raised hard lid"}, {"id": "side", "label": "Metal side-door cap"}, {"id": "windows", "label": "Fixed-window hard cap"}, {"id": "soft", "label": "Folding soft topper"}, {"id": "keep", "label": "Keep my current setup"}, {"id": "none", "label": "None of these"}], "art": true, "shuffle": true, "hint": "Assume all four fit your truck and cost the same."}, {"id": "reason", "section": "Four designs", "type": "text", "text": "What mattered most in that choice?", "hint": "Think about the last load you carried.", "showIf": [{"q": "concept", "in": ["raised", "side", "windows", "soft", "keep", "none"]}]}, {"id": "concept_price", "section": "Four designs", "type": "money", "text": "What’s the most you’d pay for this design?", "showIf": [{"q": "concept", "in": ["raised", "side", "windows", "soft"]}], "hint": "Cap only, before shipping, tax or installation. Enter 0 if you’d pass."}, {"id": "consider", "section": "Four designs", "type": "single", "text": "Would you buy this design for your truck?", "showIf": [{"q": "concept", "in": ["raised", "side", "windows", "soft"]}], "options": [{"id": "yes", "label": "Yes, I’d buy it"}, {"id": "compare", "label": "I’d compare other options"}, {"id": "keep", "label": "I’d keep my current setup"}, {"id": "no", "label": "I wouldn’t buy a cap"}]}, {"id": "included", "section": "Four designs", "type": "text", "text": "What would you expect the price of that cap to include?", "showIf": [{"q": "consider", "in": ["yes", "compare"]}]}, {"id": "priorities", "section": "Four designs", "type": "multi", "text": "Which features matter most to you?", "options": [{"id": "water", "label": "Keeping water out"}, {"id": "dust", "label": "Keeping dust out"}, {"id": "lock", "label": "Secure locks"}, {"id": "load", "label": "Roof load capacity"}, {"id": "remove", "label": "Easy removal"}, {"id": "side", "label": "Side access"}, {"id": "space", "label": "Interior height"}, {"id": "glass", "label": "Windows"}, {"id": "style", "label": "A good match for my truck"}, {"id": "price", "label": "Price"}, {"id": "warranty", "label": "Warranty"}, {"id": "none", "label": "None of these", "exclusive": true}], "max": 3}, {"id": "height", "section": "Four designs", "type": "single", "text": "How high would you want the top to sit?", "options": [{"id": "low", "label": "Just above the bed rails"}, {"id": "mid", "label": "Halfway up the cab"}, {"id": "level", "label": "Even with the cab roof"}, {"id": "high", "label": "Above the cab roof"}, {"id": "variable", "label": "Adjustable"}, {"id": "none", "label": "No preference"}]}, {"id": "clearance", "section": "Four designs", "type": "single", "text": "How much room would you need under a closed cover?", "hint": "Measure from the bed floor to the top of the hardest item to fit.", "options": [{"id": "under18", "label": "Under 18 inches"}, {"id": "18to24", "label": "18 to under 24 inches"}, {"id": "24to30", "label": "24 to under 30 inches"}, {"id": "30to36", "label": "30 to under 36 inches"}, {"id": "36to48", "label": "36 to under 48 inches"}, {"id": "48plus", "label": "48 inches or more"}, {"id": "none", "label": "Height hasn’t been a problem"}, {"id": "unknown", "label": "I’m not sure"}]}, {"id": "windows", "section": "Four designs", "type": "single", "text": "What kind of side windows would you want?", "options": [{"id": "solid", "label": "No windows"}, {"id": "fixed", "label": "Fixed glass"}, {"id": "sliding", "label": "Sliding windows"}, {"id": "unsure", "label": "No preference"}]}, {"id": "doors", "section": "Four designs", "type": "single", "text": "Where would you want a door for loading gear?", "options": [{"id": "rear", "label": "Only at the back"}, {"id": "driver", "label": "Back and driver’s side"}, {"id": "passenger", "label": "Back and passenger side"}, {"id": "both", "label": "Back and both sides"}, {"id": "none", "label": "No preference"}]}, {"id": "material", "section": "Four designs", "type": "single", "text": "Which material would you prefer?", "options": [{"id": "aluminum", "label": "Aluminum"}, {"id": "fiberglass", "label": "Fiberglass"}, {"id": "composite", "label": "Composite or hard plastic"}, {"id": "steel", "label": "Steel"}, {"id": "fabric", "label": "Canvas or vinyl"}, {"id": "none", "label": "No preference"}]}, {"id": "looks", "section": "Four designs", "type": "text", "text": "What would make a cap look out of place on your truck?"}, {"id": "extras", "section": "Storage", "type": "grid", "text": "When would you want each of these extras?", "options": [{"id": "now", "label": "From day one"}, {"id": "later", "label": "I’d add it later"}, {"id": "pass", "label": "I’d pass"}], "rows": [{"id": "panels", "label": "Pegboard or MOLLE side panels"}, {"id": "rails", "label": "Rails to lock bins in place"}, {"id": "bike", "label": "A bike mount"}, {"id": "roof", "label": "Roof rack or crossbars"}, {"id": "boxes", "label": "Side storage boxes"}, {"id": "lighting", "label": "Interior lights"}, {"id": "drawers", "label": "Slide-out drawers or tray"}, {"id": "attention", "label": "For this row, choose “I’d pass”"}]}, {"id": "mounts", "section": "Storage", "type": "single", "text": "Would built-in mounting points affect which cap you buy?", "options": [{"id": "must", "label": "I’d only buy a cap with them"}, {"id": "tip", "label": "They’d tip my choice"}, {"id": "nice", "label": "Other features matter more"}, {"id": "none", "label": "They wouldn’t matter"}, {"id": "pass", "label": "I wouldn’t buy either"}], "hint": "At the same price, one cap has mounting points for storage accessories."}, {"id": "gear", "section": "Storage", "type": "text", "text": "What would you attach to those mounting points?", "showIf": [{"q": "mounts", "in": ["must", "tip", "nice"]}]}, {"id": "locations", "section": "Storage", "type": "multi", "text": "Where would you want storage mounts?", "options": [{"id": "side", "label": "Inside the side walls"}, {"id": "roof", "label": "On the roof"}, {"id": "floor", "label": "Along the bed floor"}, {"id": "rear", "label": "By the tailgate"}, {"id": "none", "label": "Nowhere", "exclusive": true}]}, {"id": "opening", "section": "Opening & fit", "type": "single", "text": "How would you want to open the rear hatch of that hard cap?", "options": [{"id": "manual", "label": "By hand with gas struts"}, {"id": "lever", "label": "With a crank or lever"}, {"id": "power", "label": "With a powered button"}, {"id": "either", "label": "Either manual or powered"}, {"id": "no", "label": "I wouldn’t use a rear hatch"}], "showIf": [{"q": "concept", "in": ["side", "windows"]}]}, {"id": "premium", "section": "Opening & fit", "type": "single", "text": "How much extra would you pay to power just the rear hatch?", "options": [{"id": "zero", "label": "Nothing extra"}, {"id": "low", "label": "$1–$250"}, {"id": "mid", "label": "$251–$500"}, {"id": "high", "label": "$501–$1,000"}, {"id": "top", "label": "More than $1,000"}, {"id": "unknown", "label": "Not sure"}], "hint": "Assume it works offline, stops at obstructions and opens by hand during a power outage.", "showIf": [{"q": "concept", "in": ["side", "windows"]}, {"q": "opening", "in": ["manual", "lever", "power", "either"]}]}, {"id": "lid_opening", "section": "Opening & fit", "type": "single", "text": "How would you want to lift the whole raised lid?", "options": [{"id": "manual", "label": "By hand with gas struts"}, {"id": "lever", "label": "With a crank or lever"}, {"id": "power", "label": "With a powered button"}, {"id": "either", "label": "Either manual or powered"}, {"id": "no", "label": "I wouldn’t use a lifting lid"}], "showIf": [{"q": "concept", "in": ["raised"]}], "hint": "The entire windowless, half-height shell pivots up in one piece."}, {"id": "lid_premium", "section": "Opening & fit", "type": "single", "text": "How much extra would you pay to lift the whole lid with one button?", "options": [{"id": "zero", "label": "Nothing extra"}, {"id": "low", "label": "$1–$250"}, {"id": "mid", "label": "$251–$500"}, {"id": "high", "label": "$501–$1,000"}, {"id": "top", "label": "More than $1,000"}, {"id": "unknown", "label": "Not sure"}], "hint": "Assume it works offline, stops at obstructions and opens by hand during a power outage.", "showIf": [{"q": "concept", "in": ["raised"]}, {"q": "lid_opening", "in": ["manual", "lever", "power", "either"]}]}, {"id": "install", "section": "Opening & fit", "type": "single", "text": "How would you want the cap installed?", "options": [{"id": "solo", "label": "At home by myself"}, {"id": "help", "label": "At home with a helper"}, {"id": "shop", "label": "At a local shop"}, {"id": "dealer", "label": "At the dealer"}, {"id": "mobile", "label": "By a mobile installer"}, {"id": "no", "label": "I wouldn’t install one"}]}, {"id": "time", "section": "Opening & fit", "type": "single", "text": "How long would you spend installing it at home?", "options": [{"id": "short", "label": "Under 30 minutes"}, {"id": "hour", "label": "30 to 60 minutes"}, {"id": "two", "label": "Over 1 hour, up to 2 hours"}, {"id": "more", "label": "More than 2 hours"}, {"id": "unknown", "label": "Not sure"}], "showIf": [{"q": "install", "in": ["solo", "help"]}]}, {"id": "fee", "section": "Opening & fit", "type": "single", "text": "What would you pay for professional installation?", "options": [{"id": "zero", "label": "Nothing"}, {"id": "low", "label": "$1–$100"}, {"id": "mid", "label": "$101–$200"}, {"id": "high", "label": "$201–$400"}, {"id": "top", "label": "Over $400"}, {"id": "unknown", "label": "Not sure"}, {"id": "pass", "label": "I wouldn’t buy a cap"}]}, {"id": "frequency", "section": "Opening & fit", "type": "single", "text": "How often would you take it off?", "options": [{"id": "never", "label": "I’d leave it on"}, {"id": "year", "label": "Once or twice a year"}, {"id": "month", "label": "About once a month"}, {"id": "often", "label": "More than once a month"}, {"id": "unknown", "label": "Not sure"}], "showIf": [{"q": "install", "in": ["solo", "help", "shop", "dealer", "mobile"]}]}, {"id": "concern", "section": "Opening & fit", "type": "text", "text": "What concerns you most about installing or using a cap?", "probe": true}, {"id": "last", "section": "Opening & fit", "type": "text", "text": "If we got one thing right about a truck cap, what should it be?", "probe": true}, {"id": "summary", "section": "Opening & fit", "type": "single", "text": "Does this reflect what you told us?", "options": [{"id": "yes", "label": "Yes, finish my review"}], "required": true, "summary": true}];
 
   const STUDIO_ART = {
     hero: 'assets/cap-base.jpg',
@@ -1009,7 +1039,7 @@ dialog.zoom-modal::backdrop {
     concept: {
       side: { src: 'assets/concept-side.jpg', desc: 'Cab height with solid metal side doors that lift upward on both sides.' },
       raised: { src: 'assets/concept-raised.jpg', desc: 'Windowless half-height hard shell. The entire lid tilts up from the front.' },
-      windows: { src: 'assets/concept-windows.jpg', desc: 'Cab height with flush fixed glass sides. Load gear through the rear.' },
+      windows: { src: 'assets/win-fixed.jpg', desc: 'Cab height with flush dark-tinted fixed glass sides. Load gear through the rear.' },
       soft: { src: 'assets/concept-soft.jpg', desc: 'Weatherproof canvas top on a folding aluminum frame.' }
     },
     height: {
@@ -1021,8 +1051,17 @@ dialog.zoom-modal::backdrop {
     },
     windows: {
       solid: { src: 'assets/height-level.jpg', desc: 'Solid metal side panels with no side glass.' },
-      fixed: { src: 'assets/concept-windows.jpg', desc: 'One-piece flush dark-tinted fixed side glass.' },
+      fixed: { src: 'assets/win-fixed.jpg', desc: 'One-piece flush dark-tinted fixed side glass.' },
       sliding: { src: 'assets/win-sliding.jpg', desc: 'Framed glass with a sliding vented pane.' }
+    },
+    extras: {
+      panels: { src: 'assets/extra-panels.jpg', desc: 'Laser-cut matte-black steel MOLLE/pegboard organizer panel mounted inside the cap wall.' },
+      rails: { src: 'assets/extra-rails.jpg', desc: 'Brushed aluminum L-track cargo rails with tie-down rings along the truck bed walls.' },
+      bike: { src: 'assets/extra-bike.jpg', desc: 'Matte-black fork-mount rack holding a bike securely upright inside the bed.' },
+      roof: { src: 'assets/extra-roof.jpg', desc: 'Low-profile matte-black aluminum roof rack crossbars bolted onto the cap roof rails.' },
+      boxes: { src: 'assets/extra-boxes.jpg', desc: 'Lockable matte-black gullwing side-access storage toolbox built into the cap side bay.' },
+      lighting: { src: 'assets/extra-lighting.jpg', desc: 'Recessed warm-white LED light strips illuminating the interior ceiling rails.' },
+      drawers: { src: 'assets/extra-drawers.jpg', desc: 'Dual weatherproof slide-out storage drawers pulled open over the tailgate.' }
     },
     doors: {
       rear: { src: 'assets/doors-rear.jpg', desc: 'Rear lift-up hatch open only.' },
@@ -1424,10 +1463,17 @@ dialog.zoom-modal::backdrop {
   function renderExtrasGrid(q) {
     return `<div class="extras-list">${q.rows.map(r => {
       const isAtt = r.id === 'attention';
+      const art = !isAtt && STUDIO_ART.extras[r.id];
       const chosen = draft.grid?.[r.id] || '';
+      const media = art
+        ? `<button type="button" class="extra-thumb-btn" data-zoom-q="extras" data-zoom-id="${r.id}" aria-label="Enlarge ${esc(r.label)}">
+            <img src="${art.src}" width="1280" height="720" alt="${esc(r.label)}">
+            <span class="extra-zoom-dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg></span>
+          </button>`
+        : `<span class="icon-pill">${iconSvg(r.id)}</span>`;
       return `<div class="extra-row${isAtt ? ' is-attention' : ''}" data-row="${r.id}">
         <div class="extra-head">
-          <span class="icon-pill">${iconSvg(r.id)}</span>
+          ${media}
           <span class="extra-label">${esc(r.label)}</span>
         </div>
         <div class="extra-segs" role="group" aria-label="${esc(r.label)}">
@@ -1450,8 +1496,8 @@ dialog.zoom-modal::backdrop {
 
   function renderControls(q) {
     if (q.summary) return renderSummary();
-    if (STUDIO_ART[q.id]) return renderStudioOptions(q);
     if (q.type === 'grid') return renderExtrasGrid(q);
+    if (STUDIO_ART[q.id]) return renderStudioOptions(q);
     if (q.type === 'text') {
       const single = ['vehicle', 'recall', 'fitment'].includes(q.id);
       const ph = q.id === 'vehicle' ? 'e.g. 2021 Ford F-150' : q.id === 'recall' ? 'e.g. LEER, A.R.E., SmartCap, local shop…' : 'Your answer';
@@ -1484,18 +1530,17 @@ dialog.zoom-modal::backdrop {
   }
 
   function renderDone() {
-    const durationSec = Math.max(1, Math.round((Date.now() - startedAt) / 1000));
-    const mins = Math.floor(durationSec / 60);
-    const secs = durationSec % 60;
-    const durText = mins > 0 ? `${mins}m ${secs}s` : `${secs}s`;
-    const attText = attentionPassed === true ? 'Passed' : attentionPassed === false ? 'Flagged' : 'Not reached';
-    const attCls = attentionPassed === true ? 'ok' : attentionPassed === false ? 'warn' : '';
-    const count = Object.keys(answers).length;
+    const pickIds = ['vehicle', 'bed', 'setup', 'experience', 'concept', 'height', 'windows', 'doors', 'budget', 'install'];
+    const summaryRows = pickIds.map(id => {
+      const item = getQ(id);
+      const ans = answers[id];
+      if (!item || !ans || ans.skipped) return '';
+      return `<div class="dec-row"><dt>${esc(item.text)}</dt><dd>${esc(describe(item, ans))}</dd></div>`;
+    }).join('');
 
     app.innerHTML = `<section class="card">
       <div class="done-kicker"><span class="done-dot" aria-hidden="true"></span><span>Survey complete</span></div>
       <h2 tabindex="-1" id="qHeading">Thanks for sharing your experience.</h2>
-      <p class="q-hint">Save or copy your completion code below to verify your submission.</p>
 
       <div class="code-panel">
         <div>
@@ -1505,22 +1550,7 @@ dialog.zoom-modal::backdrop {
         <button type="button" class="copy-btn" id="copyCodeBtn">Copy code</button>
       </div>
 
-      <div class="qc-grid">
-        <div class="qc-item">
-          <p class="qc-k">Attention check</p>
-          <p class="qc-v ${attCls}">${attText}</p>
-        </div>
-        <div class="qc-item">
-          <p class="qc-k">Time spent</p>
-          <p class="qc-v">${durText} (${count} answers)</p>
-        </div>
-        <div class="qc-item">
-          <p class="qc-k">Blocked junk entries</p>
-          <p class="qc-v">${junkBlocks}</p>
-        </div>
-      </div>
-
-      <p class="receipt-note">Preview mode: responses stay in this browser tab. Production launches link this unique completion code, respondent ID, duration, and attention-check status directly inside PostgreSQL on oedro-order-survey.onrender.com for Prolific or Amazon gift-card verification.</p>
+      ${summaryRows ? `<dl class="summary-dl">${summaryRows}</dl>` : ''}
 
       <div class="actions">
         <button type="button" class="btn btn-ghost" data-action="reset">Start again</button>
@@ -1638,12 +1668,15 @@ dialog.zoom-modal::backdrop {
 
   function openZoom(qId, optId) {
     const art = STUDIO_ART[qId]?.[optId];
-    const opt = getQ(qId)?.options?.find(o => o.id === optId);
-    if (!art || !opt) return;
+    const q = getQ(qId);
+    const item = q?.type === 'grid'
+      ? q.rows?.find(r => r.id === optId)
+      : q?.options?.find(o => o.id === optId);
+    if (!art || !item) return;
     lastScrollBeforeZoom = window.scrollY;
-    modalTitle.textContent = opt.label;
+    modalTitle.textContent = item.label;
     modalImg.src = art.src;
-    modalImg.alt = opt.label;
+    modalImg.alt = item.label;
     modalDesc.textContent = art.desc;
     zoomDialog.showModal();
   }
