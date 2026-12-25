@@ -4,14 +4,195 @@
 <meta content="noindex, nofollow, noarchive" name="robots"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="FreshFlow 一竖一横两条独立故事分镜（竖屏 9:16 冬晨卧室睡眠 + 横屏 16:9 客厅午后脑雾与过敏季）与 A/B 立体声试听。" name="description"/>
+<meta content="FreshFlow Pro V4 两条独立电影感分镜：竖屏 9:16《That Green Light Lied》与横屏 16:9《3 P.M. Through the Glass》，含 A/B 立体声试听。" name="description"/>
 <meta content="#f7f1e7" name="theme-color"/>
 <link href="data:," rel="icon"/>
-<title>FreshFlow 睡眠与脑雾｜海外用户运营 Hub</title>
+<title>FreshFlow Pro V4 分镜｜海外用户运营 Hub</title>
 <link href="base.css?v=hub27" rel="stylesheet"/>
 <link href="theme.css?v=hub27" rel="stylesheet"/>
 <link href="hub-refresh.css?v=hub30" rel="stylesheet"/>
 <link href="video-storyboards.css?v=vs8" rel="stylesheet"/>
+<style>
+.v4-story-section {
+  margin-top: 32px;
+  scroll-margin-top: 76px;
+}
+.v4-story-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 16px;
+  margin: 0 0 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border, #d8d1c5);
+}
+.v4-story-head h2 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.3;
+  color: var(--text, #1c1915);
+}
+.v4-story-meta {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted, #625b52);
+  font-variant-numeric: tabular-nums;
+}
+.v4-grid-9x16 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px 18px;
+}
+.v4-grid-16x9 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px 20px;
+}
+.v4-shot {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.v4-frame-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--border, #d8d1c5);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f2ece2;
+  cursor: zoom-in;
+  aspect-ratio: 9 / 16;
+}
+.v4-frame-btn.is-wide {
+  aspect-ratio: 16 / 9;
+}
+.v4-frame-btn:focus-visible {
+  outline: 2px solid var(--text, #1c1915);
+  outline-offset: 2px;
+}
+.v4-frame-btn img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.v4-shot figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.v4-shot-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text, #1c1915);
+}
+.v4-shot-angle {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted, #575048);
+}
+.v4-shot-vo {
+  margin: 2px 0 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--text, #1c1915);
+  font-style: italic;
+}
+.v4-ab-panel {
+  margin: 0 0 28px;
+  padding: 20px;
+  border: 1px solid var(--border, #d8d1c5);
+  border-radius: 10px;
+  background: var(--surface, #fffdf9);
+}
+.v4-ab-panel h2 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  line-height: 1.3;
+  color: var(--text, #1c1915);
+}
+.v4-ab-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.v4-ab-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 16px;
+  border: 1px solid var(--border, #d8d1c5);
+  border-radius: 8px;
+  background: #fcf9f3;
+  min-width: 0;
+}
+.v4-ab-card.is-primary {
+  border-color: var(--text, #1c1915);
+  background: #fffdf9;
+}
+.v4-ab-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text, #1c1915);
+}
+.v4-ab-desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted, #575048);
+}
+.v4-ab-card audio {
+  width: 100%;
+  height: 42px;
+  display: block;
+}
+.storyboard-main {
+  max-width: 1220px;
+}
+#storyboard-lightbox .storyboard-lb-caption {
+  max-width: 720px;
+}
+#storyboard-lightbox .v4-lb-title {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #f7f4ee;
+}
+#storyboard-lightbox .v4-lb-angle {
+  margin: 0 0 4px;
+  font-size: 14px;
+  color: #d6d0c6;
+}
+#storyboard-lightbox .v4-lb-vo {
+  margin: 0;
+  font-size: 14px;
+  color: #ffffff;
+  font-style: italic;
+}
+@media (max-width: 1100px) {
+  .v4-grid-9x16 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .v4-grid-16x9 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .v4-ab-grid { grid-template-columns: 1fr; }
+  .v4-grid-9x16 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
+  .v4-grid-16x9 { grid-template-columns: 1fr; gap: 22px; }
+}
+@media (max-width: 480px) {
+  .v4-grid-9x16 { grid-template-columns: 1fr; gap: 24px; }
+  .v4-ab-panel { padding: 16px; }
+}
+</style>
 </head>
 <body data-page="video-freshflow-sleep" data-nav-parent="video-storyboards">
 <a class="skip-link" href="#content">跳到正文</a>
@@ -94,288 +275,282 @@
 <div class="workspace">
 <header class="topbar">
 <button aria-expanded="false" aria-label="打开导航" class="menu-button" type="button">☰</button>
-<div class="breadcrumb">海外用户运营 / <strong id="breadcrumb-page">FreshFlow 睡眠与脑雾</strong></div>
+<div class="breadcrumb">海外用户运营 / <strong id="breadcrumb-page">FreshFlow Pro V4 分镜</strong></div>
 </header>
 <main class="main-content storyboard-main" id="content">
   <header class="page-heading">
-    <h1>FreshFlow 双片独立分镜（竖屏 9:16 睡眠 · 横屏 16:9 脑雾与过敏季）</h1>
+    <h1>FreshFlow Pro V4 双片独立分镜</h1>
   </header>
 
-  <section class="video-ab-panel" aria-label="纯环境音与英文旁白 A/B 试听">
-    <div class="video-ab-head">
-      <h2>声音路线 A/B 试听（20s 样本 · 统一 -14.5 LUFS）</h2>
-    </div>
-    <div class="video-ab-grid">
-      <article class="video-ab-card">
-        <div class="video-ab-card-head">
-          <div class="video-ab-label"><span class="video-ab-badge">A 轨</span>纯立体声环境音</div>
-          <p class="video-ab-desc">冬晨卧室空间感、开窗寒风与窗锁拟音、FreshFlow 柔和新风与窗外晨鸟。</p>
-        </div>
-        <audio class="audio-ab-player" controls preload="metadata" src="assets/video-storyboards/freshflow-sleep/ab-ambient-only-v3.mp3"></audio>
-        <div class="video-meta-specs">
-          <span class="video-spec-tag">-14.8 LUFS · 48kHz 立体声</span>
-          <span class="video-spec-tag">无旁白</span>
-        </div>
+  <section class="v4-ab-panel" aria-label="A/B 立体声试听">
+    <h2>A/B 声音试听（20s 样本）</h2>
+    <div class="v4-ab-grid">
+      <article class="v4-ab-card">
+        <p class="v4-ab-title">A 轨 · 纯立体声环境音</p>
+        <p class="v4-ab-desc">室内空间声场、窗锁与柔和新风（-14.8 LUFS）。</p>
+        <audio controls preload="metadata" src="assets/video-storyboards/freshflow-sleep/ab-ambient-only-v3.mp3"></audio>
       </article>
-
-      <article class="video-ab-card is-new">
-        <div class="video-ab-card-head">
-          <div class="video-ab-label"><span class="video-ab-badge">B 轨 · 试听</span>温暖英文旁白 + 清晰环境音</div>
-          <p class="video-ab-desc">美式女声旁白（Cozeware 两音节 coze-ware），句间留 0.6s 气口，环境音清晰留在旁白下方 -11 dB。</p>
-        </div>
-        <audio class="audio-ab-player" controls preload="metadata" src="assets/video-storyboards/freshflow-sleep/ab-vo-ambient-mix-v3.mp3"></audio>
-        <div class="video-meta-specs">
-          <span class="video-spec-tag">-14.5 LUFS · 48kHz 立体声</span>
-          <span class="video-spec-tag">Cozeware = coze-ware</span>
-        </div>
+      <article class="v4-ab-card is-primary">
+        <p class="v4-ab-title">B 轨 · 英文旁白 + 环境音</p>
+        <p class="v4-ab-desc">两音节 coze-ware 读音，环境音保留在旁白下方 -11 dB（-14.5 LUFS）。</p>
+        <audio controls preload="metadata" src="assets/video-storyboards/freshflow-sleep/ab-vo-ambient-mix-v3.mp3"></audio>
       </article>
     </div>
   </section>
 
-  <div class="storyboard-tabs" role="tablist" aria-label="独立故事分镜">
-    <button class="storyboard-tab" id="tab-a" role="tab" aria-selected="true" aria-controls="board-a">片 1 · 竖屏 9:16 卧室冬晨睡眠（12 镜 · 38s · Reels / TikTok / X）</button>
-    <button class="storyboard-tab" id="tab-b" role="tab" aria-selected="false" aria-controls="board-b">片 2 · 横屏 16:9 客厅午后脑雾与过敏季（12 镜 · 40s · YouTube / 官网 / FB）</button>
-  </div>
-
-  <section id="board-a" class="storyboard-board" role="tabpanel" aria-labelledby="tab-a">
-    <h2 class="storyboard-chapter-head">第一段 · 冬晨醒来闷沉 &amp; 开窗受冻两难 <span>0–12.5s · 镜 1–4</span></h2>
-    <div class="storyboard-grid">
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn" type="button" data-board="a" data-index="0" aria-label="放大片 1 镜 1">
-          <img src="assets/video-storyboards/freshflow-sleep/v01.jpg" alt="明亮北欧卧室里，30 岁女士冬晨刚醒坐床边轻按太阳穴，窗外白雪桦树" loading="eager" decoding="async" data-no-zoom>
-        </button>
-        <figcaption>
-          <p class="storyboard-note">镜 1（0–3s）· 35mm 明亮冬晨中景 · 睡醒仍带倦意轻按眉心，窗外飘雪</p>
-          <p class="storyboard-sub">8 hours in bed. Still waking up foggy.</p>
-        </figcaption>
-      </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn" type="button" data-board="a" data-index="1" aria-label="放大片 1 镜 2">
-          <img src="assets/video-storyboards/freshflow-sleep/v02.jpg" alt="洁净白窗玻璃上的薄雾水汽被轻轻擦开一道，露出窗外明朗雪林" loading="eager" decoding="async" data-no-zoom>
-        </button>
-        <figcaption>
-          <p class="storyboard-note">镜 2（3–6s）· 85mm 玻璃特写 · 拭去薄雾露出冬晨白雪桦林</p>
-          <p class="storyboard-sub">Window shut tight against the freezing air.</p>
-        </figcaption>
-      </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn" type="button" data-board="a" data-index="2" aria-label="放大片 1 镜 3">
-          <img src="assets/video-storyboards/freshflow-sleep/v03.jpg" alt="推开卧室下窗扇一条缝，清冽冬风吹扬白纱帘，女士拢紧米白开衫缩肩" loading="eager" decoding="async" data-no-zoom>
-        </button>
-        <figcaption>
-          <p class="storyboard-note">镜 3（6–9.5s）· 50mm 开窗对比 · 推开一道缝，寒风灌入吹扬纱帘</p>
-          <p class="storyboard-sub">Crack it open, and winter rushes right in.</p>
-        </figcaption>
-      </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn" type="button" data-board="a" data-index="3" aria-label="放大片 1 镜 4">
-          <img src="assets/video-storyboards/freshflow-sleep/v04.jpg" alt="女士将白色下窗扇拉回扣紧窗锁，窗纱垂落静止" loading="eager" decoding="async" data-no-zoom>
-        </button>
-        <figcaption>
-          <p class="storyboard-note">镜 4（9.5–12.5s）· 50mm 关窗停滞 · 拉回窗扇扣紧锁扣，室内再次密闭</p>
-          <p class="storyboard-sub">Shut it back, and the room goes stale again.</p>
-        </figcaption>
-      </figure>
+  <section class="v4-story-section" id="story-1">
+    <div class="v4-story-head">
+      <h2>片 1 · 竖屏 9:16《That Green Light Lied》</h2>
+      <p class="v4-story-meta">12 镜 · 约 42s · Reels / TikTok / X</p>
     </div>
-
-    <h2 class="storyboard-chapter-head">第二段 · FreshFlow 窗装工艺 &amp; 静音过滤新风 <span>12.5–25.5s · 镜 5–8</span></h2>
-    <div class="storyboard-grid">
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn" type="button" data-board="a" data-index="4" aria-label="放大片 1 镜 5">
-          <img src="assets/video-storyboards/freshflow-sleep/v05.jpg" alt="女士双手轻松托起烤面包机般小巧的哑光白 Cozeware FreshFlow 放上浅木卧室窗台" loading="lazy" decoding="async" data-no-zoom>
+    <div class="v4-grid-9x16" data-board-group="a">
+      <figure class="v4-shot">
+        <button class="v4-frame-btn" type="button" data-board="a" data-index="0" aria-label="放大片 1 01 · 绿灯假象">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s1-01.jpg" alt="明亮北欧卧室角落里，纯白圆柱净化器顶部亮着一盏安静绿点" loading="eager" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 5（12.5–16s）· 50mm 比例锚定 · 双手轻松托起小巧机身放上窗台</p>
-          <p class="storyboard-sub">Lift it in 2 hands. Set it right on the sill.</p>
+          <p class="v4-shot-title">01 · 绿灯假象</p>
+          <p class="v4-shot-angle">85mm 阳光微距：北欧卧室角落的白色净化器亮着安静绿点</p>
+          <p class="v4-shot-vo">“That green light says the room is clean.”</p>
         </figcaption>
       </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn" type="button" data-board="a" data-index="5" aria-label="放大片 1 镜 6">
-          <img src="assets/video-storyboards/freshflow-sleep/v06.jpg" alt="白色垂直推拉下窗扇稳稳压合在 FreshFlow 机背过窗桥上，严密隔绝窗外冬雪" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn" type="button" data-board="a" data-index="1" aria-label="放大片 1 02 · 睡醒仍闷沉">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s1-02.jpg" alt="晨光北欧主卧中，年轻夫妻坐床边轻按太阳穴显出闷沉倦意" loading="eager" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 6（16–19s）· 85mm 密封特写 · 下窗扇严丝合缝压合过窗桥，隔绝冬雪</p>
-          <p class="storyboard-sub">The sash closes snug onto the bridge. Window stays sealed.</p>
+          <p class="v4-shot-title">02 · 睡醒仍闷沉</p>
+          <p class="v4-shot-angle">35mm 晨光全景：夫妻坐床边轻揉太阳穴，右窗紧闭</p>
+          <p class="v4-shot-vo">“8 hours of sleep. Both waking up heavy-headed anyway.”</p>
         </figcaption>
       </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn" type="button" data-board="a" data-index="6" aria-label="放大片 1 镜 7">
-          <img src="assets/video-storyboards/freshflow-sleep/v07.jpg" alt="高调晨光下 FreshFlow 哑光白竖孔格栅、浅灰面板微绿灯与底边 COZEWARE 工艺微距" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn" type="button" data-board="a" data-index="2" aria-label="放大片 1 03 · 静止窗纱">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s1-03.jpg" alt="低角度仰拍紧闭双层推拉窗旁的亚麻白纱帘，笔直静止无风" loading="eager" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 7（19–22.5s）· 100mm 工艺微距 · 哑光竖孔格栅、微绿灯条与 COZEWARE 字标</p>
-          <p class="storyboard-sub">Filtered outdoor air, drawn in quietly while you sleep.</p>
+          <p class="v4-shot-title">03 · 静止窗纱</p>
+          <p class="v4-shot-angle">低机位仰拍：白纱帘垂落笔直，整夜毫无流动</p>
+          <p class="v4-shot-vo">“Not a single breeze all night.”</p>
         </figcaption>
       </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn" type="button" data-board="a" data-index="7" aria-label="放大片 1 镜 8">
-          <img src="assets/video-storyboards/freshflow-sleep/v08.jpg" alt="晨光卧室窗台上小巧 FreshFlow 轻柔送风，拂动一旁雪白亚麻薄纱帘" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn" type="button" data-board="a" data-index="3" aria-label="放大片 1 04 · 停滞水汽">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s1-04.jpg" alt="浅橡木床头柜上陶杯热咖啡的细白水汽笔直上升，纹丝不动" loading="eager" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 8（22.5–25.5s）· 85mm 气流 B-roll · 柔和新风轻拂白纱帘，室内暖阳流动</p>
-          <p class="storyboard-sub">Fresh air moving softly all through the night.</p>
+          <p class="v4-shot-title">04 · 停滞水汽</p>
+          <p class="v4-shot-angle">85mm 桌面微距：陶杯热气垂直上升，停在死寂空气里</p>
+          <p class="v4-shot-vo">“Even the air feels stuck.”</p>
         </figcaption>
       </figure>
-    </div>
-
-    <h2 class="storyboard-chapter-head">第三段 · 暖阳清醒对比 &amp; 竖屏英雄定版 <span>25.5–38s · 镜 9–12</span></h2>
-    <div class="storyboard-grid">
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn" type="button" data-board="a" data-index="8" aria-label="放大片 1 镜 9">
-          <img src="assets/video-storyboards/freshflow-sleep/v09.jpg" alt="清晨无雾洁净窗玻璃透进金色冬日阳光，洒在燕麦色亚麻床品与尤加利花瓶上" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn" type="button" data-board="a" data-index="4" aria-label="放大片 1 05 · 目光迟疑">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s1-05.jpg" alt="女士穿米白针织开衫站在卧室中央，安静从净化器绿点望向紧闭的窗" loading="lazy" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 9（25.5–28.5s）· 50mm 晨光 B-roll · 窗面无雾通透，冬阳洒满浅色床品</p>
-          <p class="storyboard-sub">Clear glass. Crisp morning light.</p>
+          <p class="v4-shot-title">05 · 目光迟疑</p>
+          <p class="v4-shot-angle">50mm 侧身中景：女士从绿灯净化器望向紧闭右窗</p>
+          <p class="v4-shot-vo">“A purifier cleans the air inside. It never brings fresh air in.”</p>
         </figcaption>
       </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn" type="button" data-board="a" data-index="9" aria-label="放大片 1 镜 10">
-          <img src="assets/video-storyboards/freshflow-sleep/v10.jpg" alt="明亮暖阳卧室里女士微笑拉开白纱帘舒展伸懒腰，窗角小巧 FreshFlow 自然融入" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn" type="button" data-board="a" data-index="5" aria-label="放大片 1 06 · 上窗台">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s1-06.jpg" alt="女士双手轻松托起烤面包机大小的哑光白 FreshFlow Pro 放上右侧窗台" loading="lazy" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 10（28.5–32s）· 35mm 清醒对比 · 拉开纱帘迎暖阳舒展，窗角静立机器</p>
-          <p class="storyboard-sub">Wake up clear-headed, even in mid-winter.</p>
+          <p class="v4-shot-title">06 · 上窗台</p>
+          <p class="v4-shot-angle">左前 3/4 中景：双手把小巧 FreshFlow Pro 稳放右窗台</p>
+          <p class="v4-shot-vo">“FreshFlow Pro sits right on the sill.”</p>
         </figcaption>
       </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn" type="button" data-board="a" data-index="10" aria-label="放大片 1 镜 11">
-          <img src="assets/video-storyboards/freshflow-sleep/v11.jpg" alt="晨光窗边女士手捧热茶微笑望向晴雪，肤色通透健康" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn" type="button" data-board="a" data-index="6" aria-label="放大片 1 07 · 窗扇压合">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s1-07.jpg" alt="白色垂直推拉下窗扇稳稳压合在 FreshFlow Pro 左侧过窗桥与封条上" loading="lazy" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 11（32–35s）· 50mm 居家特写 · 捧热茶望冬日晴雪，松弛神清气爽</p>
-          <p class="storyboard-sub">Warm room. Fresh air. Zero icy draft.</p>
+          <p class="v4-shot-title">07 · 窗扇压合</p>
+          <p class="v4-shot-angle">85mm 密封特写：下窗扇顺滑落压左侧过窗桥与封条</p>
+          <p class="v4-shot-vo">“The sash closes snug over the bridge. Window stays sealed.”</p>
         </figcaption>
       </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn" type="button" data-board="a" data-index="11" aria-label="放大片 1 镜 12">
-          <img src="assets/video-storyboards/freshflow-sleep/v12.jpg" alt="高调通透晨光卧室一隅，小巧 FreshFlow 稳坐窗台右侧，白纱轻扬，上方留白" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn" type="button" data-board="a" data-index="7" aria-label="放大片 1 08 · 工艺微距">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s1-08.jpg" alt="晨光下 FreshFlow Pro 竖孔格栅、右上暖灰面板微绿灯、底边字标与顶置遥控器微距" loading="lazy" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 12（35–38s）· 50mm 竖屏定版 · 晨光窗台静立机器，上方大片洁净留白</p>
-          <p class="storyboard-sub">Cozeware FreshFlow.</p>
+          <p class="v4-shot-title">08 · 工艺微距</p>
+          <p class="v4-shot-angle">100mm 细节微距：竖孔格栅、右上暖灰面板与顶部遥控器</p>
+          <p class="v4-shot-vo">“Filtered outdoor air, moving quietly while the window stays closed.”</p>
+        </figcaption>
+      </figure>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn" type="button" data-board="a" data-index="8" aria-label="放大片 1 09 · 纱帘轻扬">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s1-09.jpg" alt="明亮晨光穿透白纱帘，柔和过滤新风让亚麻纱帘轻轻向室内扬起" loading="lazy" decoding="async" data-no-zoom>
+        </button>
+        <figcaption>
+          <p class="v4-shot-title">09 · 纱帘轻扬</p>
+          <p class="v4-shot-angle">85mm 逆光低角度：白纱帘随过滤新风柔和飘起</p>
+          <p class="v4-shot-vo">“The room starts breathing again.”</p>
+        </figcaption>
+      </figure>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn" type="button" data-board="a" data-index="9" aria-label="放大片 1 10 · 晨光清冽">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s1-10.jpg" alt="斜射冬晨阳光穿过洁净玻璃洒在浅橡木窗台与干尤加利陶瓷花瓶上" loading="lazy" decoding="async" data-no-zoom>
+        </button>
+        <figcaption>
+          <p class="v4-shot-title">10 · 晨光清冽</p>
+          <p class="v4-shot-angle">50mm 窗台微距：斜射晨光穿过尤加利枝与橡木窗台</p>
+          <p class="v4-shot-vo">“Clean is one job. Fresh is another.”</p>
+        </figcaption>
+      </figure>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn" type="button" data-board="a" data-index="10" aria-label="放大片 1 11 · 清醒咖啡">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s1-11.jpg" alt="男士精神饱满微笑端起热咖啡，细白蒸汽随清风横向飘过阳光" loading="lazy" decoding="async" data-no-zoom>
+        </button>
+        <figcaption>
+          <p class="v4-shot-title">11 · 清醒咖啡</p>
+          <p class="v4-shot-angle">50mm 暖阳特写：男士神清气爽微笑端杯，热气横飘</p>
+          <p class="v4-shot-vo">“Same bedroom. Completely different morning.”</p>
+        </figcaption>
+      </figure>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn" type="button" data-board="a" data-index="11" aria-label="放大片 1 12 · 英雄定版">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s1-12.jpg" alt="明亮通透的北欧卧室全景，左侧净化器呼应右侧窗台小巧的 FreshFlow Pro" loading="lazy" decoding="async" data-no-zoom>
+        </button>
+        <figcaption>
+          <p class="v4-shot-title">12 · 英雄定版</p>
+          <p class="v4-shot-angle">35mm 建筑全景：左角落净化器呼应右窗台 FreshFlow Pro</p>
+          <p class="v4-shot-vo">“Cozeware FreshFlow Pro. Fresh air, windows closed.”</p>
         </figcaption>
       </figure>
     </div>
   </section>
 
-  <section id="board-b" class="storyboard-board" role="tabpanel" aria-labelledby="tab-b" hidden>
-    <h2 class="storyboard-chapter-head">第一段 · 下午 3 点脑雾 &amp; 过敏季不敢开窗 <span>0–13s · 镜 1–4</span></h2>
-    <div class="storyboard-grid is-wide">
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn is-wide" type="button" data-board="b" data-index="0" aria-label="放大片 2 镜 1">
-          <img src="assets/video-storyboards/freshflow-sleep/h01.jpg" alt="明亮现代书房里年轻男士坐在浅橡木桌纸本与茶杯前轻按眉心显出午后脑雾" loading="lazy" decoding="async" data-no-zoom>
-        </button>
-        <figcaption>
-          <p class="storyboard-note">镜 1（0–3.5s）· 35mm 书房宽画幅 · 午后 3 点纸本与热茶旁按眉心犯困，零电子屏</p>
-          <p class="storyboard-sub">3 p.m. in a closed study, and the room feels heavy.</p>
-        </figcaption>
-      </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn is-wide" type="button" data-board="b" data-index="1" aria-label="放大片 2 镜 2">
-          <img src="assets/video-storyboards/freshflow-sleep/h02.jpg" alt="紧闭洁净窗玻璃外，明媚春阳逆光照亮绿树枝头飘浮的金色花粉与飞絮" loading="lazy" decoding="async" data-no-zoom>
-        </button>
-        <figcaption>
-          <p class="storyboard-note">镜 2（3.5–6.5s）· 100mm 窗外微距 · 紧闭窗外春阳逆光，金色花粉飞絮飘浮</p>
-          <p class="storyboard-sub">Spring pollen drifting right outside the glass.</p>
-        </figcaption>
-      </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn is-wide" type="button" data-board="b" data-index="2" aria-label="放大片 2 镜 3">
-          <img src="assets/video-storyboards/freshflow-sleep/h03.jpg" alt="明亮大窗客厅里太太站在窗锁前望着窗外花粉犹豫未开窗，沙发上小女孩揉眼金毛趴卧" loading="lazy" decoding="async" data-no-zoom>
-        </button>
-        <figcaption>
-          <p class="storyboard-note">镜 3（6.5–10s）· 35mm 客厅痛点 · 窗外花粉不敢开窗，沙发上孩子揉眼金毛犯懒</p>
-          <p class="storyboard-sub">Too much pollen to open up. Too stuffy to stay shut.</p>
-        </figcaption>
-      </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn is-wide" type="button" data-board="b" data-index="3" aria-label="放大片 2 镜 4">
-          <img src="assets/video-storyboards/freshflow-sleep/h04.jpg" alt="紧闭窗边浅木圆桌上米色信纸与琴叶榕大叶纹丝不动" loading="lazy" decoding="async" data-no-zoom>
-        </button>
-        <figcaption>
-          <p class="storyboard-note">镜 4（10–13s）· 85mm 静止 B-roll · 琴叶榕叶片与桌面纸页纹丝不动</p>
-          <p class="storyboard-sub">Still leaves. Same indoor air all afternoon.</p>
-        </figcaption>
-      </figure>
+  <section class="v4-story-section" id="story-2">
+    <div class="v4-story-head">
+      <h2>片 2 · 横屏 16:9《3 P.M. Through the Glass》</h2>
+      <p class="v4-story-meta">12 镜 · 约 44s · YouTube / 官网 / Facebook</p>
     </div>
-
-    <h2 class="storyboard-chapter-head">第二段 · 双手上窗台 &amp; 过滤花粉送新风 <span>13–26.5s · 镜 5–8</span></h2>
-    <div class="storyboard-grid is-wide">
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn is-wide" type="button" data-board="b" data-index="4" aria-label="放大片 2 镜 5">
-          <img src="assets/video-storyboards/freshflow-sleep/h05.jpg" alt="阳光客厅里夫妻笑着将烤面包机大小的小巧哑光白 FreshFlow 双手轻松放上窗台" loading="lazy" decoding="async" data-no-zoom>
+    <div class="v4-grid-16x9" data-board-group="b">
+      <figure class="v4-shot">
+        <button class="v4-frame-btn is-wide" type="button" data-board="b" data-index="0" aria-label="放大片 2 01 · 下午三点脑雾">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s2-01.jpg" alt="春日阳光洒满的建筑师工作室，设计师在橡木绘图桌前轻揉眉心" loading="lazy" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 5（13–16.5s）· 50mm 比例锚定 · 双手轻松把烤面包机级小巧机身放上客厅窗台</p>
-          <p class="storyboard-sub">Toaster-sized. Sets right on the sill with zero wall drilling.</p>
+          <p class="v4-shot-title">01 · 下午三点脑雾</p>
+          <p class="v4-shot-angle">35mm 建筑全景：建筑师伏案画图揉眉心</p>
+          <p class="v4-shot-vo">“3 p.m. Brain fog hits hard in a closed studio.”</p>
         </figcaption>
       </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn is-wide" type="button" data-board="b" data-index="5" aria-label="放大片 2 镜 6">
-          <img src="assets/video-storyboards/freshflow-sleep/h06.jpg" alt="白色垂直推拉下窗扇稳稳压合在 FreshFlow 过窗桥上，将窗外春日花粉挡在玻璃外" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn is-wide" type="button" data-board="b" data-index="1" aria-label="放大片 2 02 · 角落空转">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s2-02.jpg" alt="午后窗影斜落在橡木地板上，白色圆柱净化器安静站在角落" loading="lazy" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 6（16.5–19.5s）· 85mm 密封特写 · 下窗扇严密合拢过窗桥，花粉隔绝室外</p>
-          <p class="storyboard-sub">The vertical sash seals over the bridge. Pollen stays outside.</p>
+          <p class="v4-shot-title">02 · 角落空转</p>
+          <p class="v4-shot-angle">50mm 阳光中景：白色净化器独自在角落循环室内旧气</p>
+          <p class="v4-shot-vo">“A regular purifier spins what's already in the room.”</p>
         </figcaption>
       </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn is-wide" type="button" data-board="b" data-index="6" aria-label="放大片 2 镜 7">
-          <img src="assets/video-storyboards/freshflow-sleep/h07.jpg" alt="午后阳光下 FreshFlow 正面竖孔格栅、浅灰面板微绿灯与底边 COZEWARE 宽画幅特写" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn is-wide" type="button" data-board="b" data-index="2" aria-label="放大片 2 03 · 窗外花粉云">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s2-03.jpg" alt="紧闭窗玻璃外，明媚春阳逆光照亮白花树枝间翻飞的金色花粉" loading="lazy" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 7（19.5–23s）· 100mm 机身特写 · 午后柔光勾勒竖孔格栅与微绿指示灯</p>
-          <p class="storyboard-sub">Fresh outdoor air, filtered before it reaches the room.</p>
+          <p class="v4-shot-title">03 · 窗外花粉云</p>
+          <p class="v4-shot-angle">100mm 逆光微距：春阳照亮玻璃外漂浮的金色花粉</p>
+          <p class="v4-shot-vo">“Open the window? Spring pollen is waiting outside.”</p>
         </figcaption>
       </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn is-wide" type="button" data-board="b" data-index="7" aria-label="放大片 2 镜 8">
-          <img src="assets/video-storyboards/freshflow-sleep/h08.jpg" alt="窗台 FreshFlow 送出的柔和新风轻轻吹起书桌便签角与窗边龟背竹嫩绿叶尖" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn is-wide" type="button" data-board="b" data-index="3" aria-label="放大片 2 04 · 犹豫停手">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s2-04.jpg" alt="设计师右手悬停在紧闭的金属窗锁旁，透过玻璃看见金色花粉漂浮" loading="lazy" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 8（23–26.5s）· 85mm 气流可视化 · 柔和新风轻拂书桌便签角与龟背竹叶尖</p>
-          <p class="storyboard-sub">Gentle fresh airflow you can actually feel.</p>
+          <p class="v4-shot-title">04 · 犹豫停手</p>
+          <p class="v4-shot-angle">85mm 锁扣特写：右手悬停在窗锁旁一英寸，不敢开窗</p>
+          <p class="v4-shot-vo">“Too stuffy to stay closed. Too much pollen to open up.”</p>
         </figcaption>
       </figure>
-    </div>
-
-    <h2 class="storyboard-chapter-head">第三段 · 专心工作 &amp; 全家明亮客厅对比 + 横幅定版 <span>26.5–40s · 镜 9–12</span></h2>
-    <div class="storyboard-grid is-wide">
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn is-wide" type="button" data-board="b" data-index="8" aria-label="放大片 2 镜 9">
-          <img src="assets/video-storyboards/freshflow-sleep/h09.jpg" alt="阳光书房里男士神清气爽专注在纸本手绘草图，身旁闭窗台小巧 FreshFlow 轻拂白纱" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn is-wide" type="button" data-board="b" data-index="4" aria-label="放大片 2 05 · 放上右窗台">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s2-05.jpg" alt="穿橄榄绿亚麻衬衫的设计师双手将 FreshFlow Pro 放上右侧窗台" loading="lazy" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 9（26.5–30s）· 35mm 书房对比 · 午后恢复专注手绘，身旁闭窗台安静送风</p>
-          <p class="storyboard-sub">Clear focus right through the 3 p.m. slump.</p>
+          <p class="v4-shot-title">05 · 放上右窗台</p>
+          <p class="v4-shot-angle">左前 3/4 中景：双手把 FreshFlow Pro 稳妥放上右侧窗台</p>
+          <p class="v4-shot-vo">“So he sets FreshFlow Pro right into the sill.”</p>
         </figcaption>
       </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn is-wide" type="button" data-board="b" data-index="9" aria-label="放大片 2 镜 10">
-          <img src="assets/video-storyboards/freshflow-sleep/h10.jpg" alt="明亮开阔的阳光客厅里年轻夫妻陪 5 岁女孩搭原木积木，金毛欢快陪伴，背景闭窗台静立 FreshFlow" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn is-wide" type="button" data-board="b" data-index="5" aria-label="放大片 2 06 · 压合密封">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s2-06.jpg" alt="设计师单手拉下白色窗扇，严密压合在 FreshFlow Pro 左侧过窗桥上" loading="lazy" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 10（30–33.5s）· 35mm 全家客厅对比 · 夫妻与孩子金毛地毯搭积木，闭窗纱帘微扬</p>
-          <p class="storyboard-sub">Fresh air across the living room while every window stays shut.</p>
+          <p class="v4-shot-title">06 · 压合密封</p>
+          <p class="v4-shot-angle">85mm 密封特写：下窗扇利落合拢在左侧过窗桥上方</p>
+          <p class="v4-shot-vo">“The sash seals straight over the bridge.”</p>
         </figcaption>
       </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn is-wide" type="button" data-board="b" data-index="10" aria-label="放大片 2 镜 11">
-          <img src="assets/video-storyboards/freshflow-sleep/h11.jpg" alt="午后暖阳里微笑的小女孩把木积木递给妈妈，肤色通透温暖，背景绿叶轻摇" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn is-wide" type="button" data-board="b" data-index="6" aria-label="放大片 2 07 · 花粉隔绝">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s2-07.jpg" alt="逆光窗框特写，金色春季花粉被挡在紧闭玻璃外，右侧 FreshFlow Pro 机身整洁" loading="lazy" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 11（33.5–36.5s）· 50mm 温馨特写 · 暖阳下母女递积木欢笑，绿叶轻摇</p>
-          <p class="storyboard-sub">Easy comfort for everyone in the room.</p>
+          <p class="v4-shot-title">07 · 花粉隔绝</p>
+          <p class="v4-shot-angle">85mm 逆光边界：金色花粉被牢牢挡在紧闭玻璃与窗桥外</p>
+          <p class="v4-shot-vo">“Pollen stays outside the glass.”</p>
         </figcaption>
       </figure>
-      <figure class="storyboard-shot">
-        <button class="storyboard-frame-btn is-wide" type="button" data-board="b" data-index="11" aria-label="放大片 2 镜 12">
-          <img src="assets/video-storyboards/freshflow-sleep/h12.jpg" alt="通透明亮现代客厅宽幅定版，小巧 FreshFlow 稳坐右侧白窗台，左侧大片暖白建筑留白" loading="lazy" decoding="async" data-no-zoom>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn is-wide" type="button" data-board="b" data-index="7" aria-label="放大片 2 08 · 机身细节">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s2-08.jpg" alt="午后春光下 FreshFlow Pro 正面格栅、右上暖灰面板微绿灯与顶置白遥控器特写" loading="lazy" decoding="async" data-no-zoom>
         </button>
         <figcaption>
-          <p class="storyboard-note">镜 12（36.5–40s）· 35mm 官网横幅定版 · 右侧窗台静立机器，左侧大片洁净留白</p>
-          <p class="storyboard-sub">Cozeware FreshFlow.</p>
+          <p class="v4-shot-title">08 · 机身细节</p>
+          <p class="v4-shot-angle">100mm 春光微距：竖孔格栅、右上暖灰面板与顶部遥控器</p>
+          <p class="v4-shot-vo">“Filtered outdoor air, pulled straight in through a sealed window.”</p>
+        </figcaption>
+      </figure>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn is-wide" type="button" data-board="b" data-index="8" aria-label="放大片 2 09 · 琴叶榕微颤">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s2-09.jpg" alt="阳光穿透琴叶榕油亮绿叶，叶片随过滤新风轻轻颤动" loading="lazy" decoding="async" data-no-zoom>
+        </button>
+        <figcaption>
+          <p class="v4-shot-title">09 · 琴叶榕微颤</p>
+          <p class="v4-shot-angle">85mm 逆光 B-roll：琴叶榕叶片随新风轻轻晃动</p>
+          <p class="v4-shot-vo">“A steady breeze you can actually notice.”</p>
+        </figcaption>
+      </figure>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn is-wide" type="button" data-board="b" data-index="9" aria-label="放大片 2 10 · 草图纸角轻扬">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s2-10.jpg" alt="橡木绘图桌上建筑图纸一角轻盈翘起，一旁是木尺、铅笔与手冲玻璃壶" loading="lazy" decoding="async" data-no-zoom>
+        </button>
+        <figcaption>
+          <p class="v4-shot-title">10 · 草图纸角轻扬</p>
+          <p class="v4-shot-angle">85mm 桌面微距：图纸边角随微风轻翘，旁置手冲壶</p>
+          <p class="v4-shot-vo">“No stuffy stall. No pollen blowing across the desk.”</p>
+        </figcaption>
+      </figure>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn is-wide" type="button" data-board="b" data-index="10" aria-label="放大片 2 11 · 恢复专注">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s2-11.jpg" alt="设计师神清气爽深呼吸露微笑，稳稳沿木尺在草图上落下清晰铅笔线" loading="lazy" decoding="async" data-no-zoom>
+        </button>
+        <figcaption>
+          <p class="v4-shot-title">11 · 恢复专注</p>
+          <p class="v4-shot-angle">50mm 人物特写：深呼吸微笑抬眼，执笔沿木尺落下利落线条</p>
+          <p class="v4-shot-vo">“Deep breath. Clear head. Back to work.”</p>
+        </figcaption>
+      </figure>
+      <figure class="v4-shot">
+        <button class="v4-frame-btn is-wide" type="button" data-board="b" data-index="11" aria-label="放大片 2 12 · 工作室定版">
+          <img src="assets/video-storyboards/freshflow-sleep/v4-s2-12.jpg" alt="通透明亮的春日工作室宽幅全景，FreshFlow Pro 安静集成在右侧窗台" loading="lazy" decoding="async" data-no-zoom>
+        </button>
+        <figcaption>
+          <p class="v4-shot-title">12 · 工作室定版</p>
+          <p class="v4-shot-angle">35mm 宽幅全景：白墙留白，右窗台安静融入 FreshFlow Pro</p>
+          <p class="v4-shot-vo">“Cozeware FreshFlow Pro. Fresh air, windows closed.”</p>
         </figcaption>
       </figure>
     </div>
@@ -384,11 +559,12 @@
 </div>
 </div>
 
-<div class="storyboard-lightbox" id="storyboard-lightbox" role="dialog" aria-modal="true" aria-label="分镜大图" data-no-lightbox>
-  <img id="sb-lb-img" src="" alt="" data-no-zoom data-no-lightbox>
+<div class="storyboard-lightbox" id="storyboard-lightbox" role="dialog" aria-modal="true" aria-label="分镜大图" hidden>
+  <img id="sb-lb-img" src="" alt="" data-no-zoom>
   <div class="storyboard-lb-caption">
-    <p class="storyboard-note" id="sb-lb-note"></p>
-    <p class="storyboard-sub" id="sb-lb-sub"></p>
+    <p class="v4-lb-title" id="sb-lb-title"></p>
+    <p class="v4-lb-angle" id="sb-lb-angle"></p>
+    <p class="v4-lb-vo" id="sb-lb-vo"></p>
   </div>
   <div class="storyboard-lb-bar">
     <button class="storyboard-lb-btn" id="sb-lb-prev" type="button">上一镜</button>
@@ -400,85 +576,79 @@
 <script src="app.js?v=hub40"></script>
 <script>
 (() => {
-  const tabs = { a: document.getElementById('tab-a'), b: document.getElementById('tab-b') };
-  const boards = { a: document.getElementById('board-a'), b: document.getElementById('board-b') };
-
-  function selectBoard(key) {
-    for (const k of ['a', 'b']) {
-      const active = k === key;
-      tabs[k].setAttribute('aria-selected', String(active));
-      boards[k].hidden = !active;
-    }
-    history.replaceState(null, '', '#' + key);
-  }
-
-  tabs.a.addEventListener('click', () => selectBoard('a'));
-  tabs.b.addEventListener('click', () => selectBoard('b'));
-  if (location.hash === '#b') selectBoard('b');
-
   const lb = document.getElementById('storyboard-lightbox');
   const lbImg = document.getElementById('sb-lb-img');
-  const lbNote = document.getElementById('sb-lb-note');
-  const lbSub = document.getElementById('sb-lb-sub');
+  const lbTitle = document.getElementById('sb-lb-title');
+  const lbAngle = document.getElementById('sb-lb-angle');
+  const lbVo = document.getElementById('sb-lb-vo');
   const closeBtn = document.getElementById('sb-lb-close');
+  const groups = {
+    a: Array.from(document.querySelectorAll('[data-board-group="a"] .v4-frame-btn')),
+    b: Array.from(document.querySelectorAll('[data-board-group="b"] .v4-frame-btn'))
+  };
   let currentBoard = 'a';
   let currentIndex = 0;
+  let savedScrollY = 0;
+  let lastTrigger = null;
   let touchStartX = 0;
-  let opener = null;
 
-  function boardButtons(key) {
-    return Array.from(boards[key].querySelectorAll('.storyboard-frame-btn'));
-  }
-
-  function openLightbox(key, index) {
-    const btns = boardButtons(key);
+  function renderSlide(key, index) {
+    const btns = groups[key];
     currentBoard = key;
     currentIndex = (index + btns.length) % btns.length;
     const btn = btns[currentIndex];
-    if (!lb.classList.contains('open')) opener = btn;
-    const shot = btn.closest('.storyboard-shot');
+    const shot = btn.closest('.v4-shot');
     const img = btn.querySelector('img');
     lbImg.src = img.getAttribute('src');
     lbImg.alt = img.alt;
-    lbNote.textContent = shot.querySelector('.storyboard-note').textContent;
-    lbSub.textContent = shot.querySelector('.storyboard-sub').textContent;
+    lbTitle.textContent = (key === 'a' ? '片 1 · ' : '片 2 · ') + shot.querySelector('.v4-shot-title').textContent;
+    lbAngle.textContent = shot.querySelector('.v4-shot-angle').textContent;
+    lbVo.textContent = shot.querySelector('.v4-shot-vo').textContent;
     lb.classList.toggle('is-wide', key === 'b');
+  }
+
+  function openLightbox(key, index, triggerEl) {
+    if (!lb.classList.contains('open')) {
+      savedScrollY = window.scrollY;
+      lastTrigger = triggerEl || document.activeElement;
+    }
+    renderSlide(key, index);
+    lb.hidden = false;
     lb.classList.add('open');
-    document.documentElement.classList.add('sb-lb-lock');
     closeBtn.focus({ preventScroll: true });
   }
 
   function closeLightbox() {
     if (!lb.classList.contains('open')) return;
     lb.classList.remove('open');
-    document.documentElement.classList.remove('sb-lb-lock');
-    const target = opener;
-    opener = null;
-    if (target && target.focus) {
-      try { target.focus({ preventScroll: true }); } catch (e) {}
+    lb.hidden = true;
+    const y = savedScrollY;
+    if (lastTrigger && typeof lastTrigger.focus === 'function') {
+      lastTrigger.focus({ preventScroll: true });
     }
+    window.scrollTo({ top: y, behavior: 'instant' });
   }
 
-  document.querySelectorAll('.storyboard-frame-btn').forEach((btn) => {
+  document.querySelectorAll('.v4-frame-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
-      openLightbox(btn.dataset.board, Number(btn.dataset.index));
+      openLightbox(btn.dataset.board, Number(btn.dataset.index), btn);
     });
   });
 
-  document.getElementById('sb-lb-prev').addEventListener('click', () => openLightbox(currentBoard, currentIndex - 1));
-  document.getElementById('sb-lb-next').addEventListener('click', () => openLightbox(currentBoard, currentIndex + 1));
+  document.getElementById('sb-lb-prev').addEventListener('click', () => renderSlide(currentBoard, currentIndex - 1));
+  document.getElementById('sb-lb-next').addEventListener('click', () => renderSlide(currentBoard, currentIndex + 1));
   closeBtn.addEventListener('click', closeLightbox);
   lb.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
   lb.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
   lb.addEventListener('touchend', (e) => {
     const dx = e.changedTouches[0].clientX - touchStartX;
-    if (Math.abs(dx) > 40) openLightbox(currentBoard, currentIndex + (dx < 0 ? 1 : -1));
+    if (Math.abs(dx) > 40) renderSlide(currentBoard, currentIndex + (dx < 0 ? 1 : -1));
   }, { passive: true });
   document.addEventListener('keydown', (e) => {
     if (!lb.classList.contains('open')) return;
     if (e.key === 'Escape') closeLightbox();
-    if (e.key === 'ArrowLeft') openLightbox(currentBoard, currentIndex - 1);
-    if (e.key === 'ArrowRight') openLightbox(currentBoard, currentIndex + 1);
+    if (e.key === 'ArrowLeft') renderSlide(currentBoard, currentIndex - 1);
+    if (e.key === 'ArrowRight') renderSlide(currentBoard, currentIndex + 1);
   });
 })();
 </script>
