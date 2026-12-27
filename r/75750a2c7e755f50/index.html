@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>品牌影像与交互样片 | OEDRO &amp; Cozeware</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --bg: #f5f4f0;
+      --surface: #fcfbf8;
+      --stage: #111316;
+      --ink: #191c1f;
+      --ink-muted: #4d545e;
+      --border: #e2dfd7;
+      --border-strong: #c8c3b8;
+      --oedro: #c44a16;
+      --cozeware: #1c766e;
+      --focus: #1d4ed8;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 40px 28px 88px;
+    }
+
+    .page-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .page-title {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 650;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .page-date {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .work {
+      padding-top: 56px;
+    }
+
+    .work + .work {
+      margin-top: 64px;
+      border-top: 1px solid var(--border);
+    }
+
+    .work-head {
+      margin-bottom: 20px;
+      padding-left: 14px;
+      border-left: 3px solid var(--brand-accent, var(--oedro));
+    }
+
+    .work--oedro {
+      --brand-accent: var(--oedro);
+    }
+
+    .work--cozeware {
+      --brand-accent: var(--cozeware);
+    }
+
+    .work-title {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 650;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .work-caption {
+      margin: 8px 0 0;
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+    }
+
+    .film-stage {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--stage);
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .film-video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: var(--stage);
+    }
+
+    video:fullscreen,
+    video:-webkit-full-screen {
+      object-fit: contain !important;
+      width: 100% !important;
+      height: 100% !important;
+      aspect-ratio: auto !important;
+      background: #000 !important;
+    }
+
+    .stills-wrap {
+      margin-top: 22px;
+    }
+
+    .stills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .still-card {
+      margin: 0;
+    }
+
+    .still-link {
+      display: block;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      text-decoration: none;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+
+    .still-link:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+
+    .still-link:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .still-link img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #e9e6de;
+    }
+
+    .still-caption {
+      margin-top: 8px;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--ink-muted);
+    }
+
+    .sheet-row {
+      margin-top: 18px;
+    }
+
+    .sheet-card {
+      margin: 0;
+    }
+
+    .sheet-card--tall {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .still-link {
+        transition: none;
+      }
+      .still-link:hover {
+        transform: none;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        padding: 64px 16px 56px;
+      }
+
+      .page-header {
+        padding-bottom: 18px;
+      }
+
+      .page-title {
+        font-size: 23px;
+      }
+
+      .work {
+        padding-top: 38px;
+      }
+
+      .work + .work {
+        margin-top: 44px;
+      }
+
+      .work-head {
+        margin-bottom: 16px;
+        padding-left: 12px;
+      }
+
+      .work-title {
+        font-size: 19px;
+      }
+
+      .work-caption {
+        font-size: 14px;
+      }
+
+      .film-stage {
+        border-radius: 8px;
+      }
+
+      .stills-wrap {
+        margin-top: 16px;
+      }
+
+      .stills-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .sheet-row {
+        margin-top: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <h1 class="page-title">品牌影像与交互样片</h1>
+      <p class="page-date">OEDRO &amp; Cozeware &ensp; 2026-12-27</p>
+    </header>
+
+    <section class="work work--oedro" aria-labelledby="oedro-oeorl2001">
+      <div class="work-head">
+        <h2 class="work-title" id="oedro-oeorl2001">OEDRO 五透镜工作灯（OEORL-2001）</h2>
+        <p class="work-caption">压铸灯体结构拆解、五透镜光型切线与双灯实光表现，20 秒有声成片。</p>
+      </div>
+
+      <div class="film-stage">
+        <video
+          class="film-video"
+          controls
+          playsinline
+          preload="none"
+          poster="img/w1-02-exploded.webp"
+          width="1920"
+          height="1080"
+          aria-label="OEDRO 五透镜工作灯 OEORL-2001 完整样片"
+        >
+          <source src="video/oedro-oeorl2001-keynote.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="stills-wrap" data-lightbox-group="oedro-keynote">
+        <div class="stills-grid">
+          <figure class="still-card">
+            <a class="still-link" href="img/w1-01-silhouette.webp">
+              <img src="img/w1-01-silhouette.webp" width="1920" height="1080" alt="OEDRO 五透镜工作灯深色灯体轮廓光" decoding="async">
+            </a>
+            <figcaption class="still-caption">灯体轮廓光</figcaption>
+          </figure>
+          <figure class="still-card">
+            <a class="still-link" href="img/w1-02-exploded.webp">
+              <img src="img/w1-02-exploded.webp" width="1920" height="1080" alt="OEDRO 五透镜工作灯镜头与铜板结构拆解" decoding="async">
+            </a>
+            <figcaption class="still-caption">五透镜结构拆解</figcaption>
+          </figure>
+          <figure class="still-card">
+            <a class="still-link" href="img/w1-03-beam.webp">
+              <img src="img/w1-03-beam.webp" width="1920" height="1080" alt="OEDRO 五透镜工作灯平直切线光束" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">平直切线光束</figcaption>
+          </figure>
+          <figure class="still-card">
+            <a class="still-link" href="img/w1-04-endcard.webp">
+              <img src="img/w1-04-endcard.webp" width="1920" height="1080" alt="OEDRO 五透镜工作灯双灯定格画面" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">双灯片尾定格</figcaption>
+          </figure>
+        </div>
+
+        <div class="sheet-row">
+          <figure class="sheet-card sheet-card--tall">
+            <a class="still-link" href="img/w1-contact.webp">
+              <img src="img/w1-contact.webp" width="1944" height="2200" alt="OEDRO 五透镜工作灯八镜分镜总览" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">八镜分镜总览</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="work work--cozeware" aria-labelledby="cozeware-freshflow-pro">
+      <div class="work-head">
+        <h2 class="work-title" id="cozeware-freshflow-pro">Cozeware FreshFlow Pro 窗式新风机</h2>
+        <p class="work-caption">卧室窗台实景、机身三层滤网剖面与洁净气流循环展示，16 秒有声成片。</p>
+      </div>
+
+      <div class="film-stage">
+        <video
+          class="film-video"
+          controls
+          playsinline
+          preload="none"
+          poster="img/w2-02-cutaway.webp"
+          width="1920"
+          height="1080"
+          aria-label="Cozeware FreshFlow Pro 窗式新风机完整样片"
+        >
+          <source src="video/cozeware-freshflow-pro.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="stills-wrap" data-lightbox-group="cozeware-freshflow">
+        <div class="stills-grid">
+          <figure class="still-card">
+            <a class="still-link" href="img/w2-01-window.webp">
+              <img src="img/w2-01-window.webp" width="1920" height="1080" alt="Cozeware FreshFlow Pro 卧室窗台安装实景" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">卧室窗台实景</figcaption>
+          </figure>
+          <figure class="still-card">
+            <a class="still-link" href="img/w2-02-cutaway.webp">
+              <img src="img/w2-02-cutaway.webp" width="1920" height="1080" alt="Cozeware FreshFlow Pro 内部三层滤网剖面展示" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">三层滤网剖面</figcaption>
+          </figure>
+          <figure class="still-card">
+            <a class="still-link" href="img/w2-03-airflow.webp">
+              <img src="img/w2-03-airflow.webp" width="1920" height="1080" alt="Cozeware FreshFlow Pro 室内洁净气流示意" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">洁净气流循环</figcaption>
+          </figure>
+          <figure class="still-card">
+            <a class="still-link" href="img/w2-04-endcard.webp">
+              <img src="img/w2-04-endcard.webp" width="1920" height="1080" alt="Cozeware FreshFlow Pro 窗景片尾画面" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">窗景片尾定格</figcaption>
+          </figure>
+        </div>
+
+        <div class="sheet-row">
+          <figure class="sheet-card">
+            <a class="still-link" href="img/w2-contact.webp">
+              <img src="img/w2-contact.webp" width="3230" height="918" alt="Cozeware FreshFlow Pro 八镜分镜总览" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">八镜分镜总览</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="work work--oedro" aria-labelledby="oedro-survey-g2">
+      <div class="work-head">
+        <h2 class="work-title" id="oedro-survey-g2">OEDRO 3D 互动问卷（雨夜驾驶版）</h2>
+        <p class="work-caption">从车库选车、雨夜街景路牌答题、跨桥送货到安装与山顶收尾，60 秒完整流程录屏。</p>
+      </div>
+
+      <div class="film-stage">
+        <video
+          class="film-video"
+          controls
+          playsinline
+          preload="none"
+          poster="img/w3-04-highway.webp"
+          width="1920"
+          height="1080"
+          aria-label="OEDRO 3D 互动问卷雨夜驾驶版全程录屏"
+        >
+          <source src="video/oedro-survey-g2-rain.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="stills-wrap" data-lightbox-group="oedro-survey">
+        <div class="stills-grid">
+          <figure class="still-card">
+            <a class="still-link" href="img/w3-01-billboard.webp">
+              <img src="img/w3-01-billboard.webp" width="1920" height="1080" alt="OEDRO 3D 互动问卷雨夜街景路牌答题" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">雨夜路牌答题</figcaption>
+          </figure>
+          <figure class="still-card">
+            <a class="still-link" href="img/w3-02-garage.webp">
+              <img src="img/w3-02-garage.webp" width="1920" height="1080" alt="OEDRO 3D 互动问卷车库选车开场" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">车库选车开场</figcaption>
+          </figure>
+          <figure class="still-card">
+            <a class="still-link" href="img/w3-03-checkout.webp">
+              <img src="img/w3-03-checkout.webp" width="1920" height="1080" alt="OEDRO 3D 互动问卷雨夜加油站结账环节" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">雨夜加油站结账</figcaption>
+          </figure>
+          <figure class="still-card">
+            <a class="still-link" href="img/w3-04-highway.webp">
+              <img src="img/w3-04-highway.webp" width="1920" height="1080" alt="OEDRO 3D 互动问卷钢架桥送货卡车同行" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">跨桥送货同行</figcaption>
+          </figure>
+          <figure class="still-card">
+            <a class="still-link" href="img/w3-05-install.webp">
+              <img src="img/w3-05-install.webp" width="1920" height="1080" alt="OEDRO 3D 互动问卷雨夜车库工具台安装" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">车库工具台安装</figcaption>
+          </figure>
+          <figure class="still-card">
+            <a class="still-link" href="img/w3-06-finale.webp">
+              <img src="img/w3-06-finale.webp" width="1920" height="1080" alt="OEDRO 3D 互动问卷山顶俯瞰小镇收尾画面" decoding="async" loading="lazy">
+            </a>
+            <figcaption class="still-caption">山顶小镇收尾</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const videos = [...document.querySelectorAll('video')];
+      videos.forEach((video) => {
+        video.addEventListener('play', () => {
+          videos.forEach((other) => {
+            if (other !== video && !other.paused) other.pause();
+          });
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Enter' && e.key !== ' ') return;
+        const link = e.target instanceof Element ? e.target.closest('a.still-link') : null;
+        const img = link ? link.querySelector('img') : null;
+        if (!img) return;
+        e.preventDefault();
+        img.click();
+      });
+    })();
+  </script>
+  <script src="../../page-toc.js?v=toc4" defer></script>
+  <script src="../../lightbox.js?v=lb2" defer></script>
+</body>
+</html>
