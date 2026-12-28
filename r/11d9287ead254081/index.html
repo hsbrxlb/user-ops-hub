@@ -3,191 +3,884 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="referrer" content="no-referrer">
-  <title>OEDRO F-150 下沉踏板补拍单</title>
-  <link rel="icon" href="data:,">
+  <title>OEDRO 广州车间拍摄单</title>
+  <link rel="icon" href="../../assets/brand/oedro-logo-official.png" type="image/png">
   <style>
     :root {
       color-scheme: light;
-      --paper: #f5f5f2;
-      --ink: #201d19;
-      --muted: #5c544a;
-      --accent: #85431f;
-      --rule: #d5ccbe;
-      --soft: #ebeae3;
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --ink: #171614;
+      --sub: #57524a;
+      --line: #e2ddd4;
+      --accent: #0e4d92;
+      --accent-tint: #eef3f9;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
-      background: var(--paper);
+      background: var(--bg);
       color: var(--ink);
-      font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Noto Sans SC", sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
     }
 
     main {
-      width: min(100% - 64px, 920px);
-      margin-inline: auto;
-      padding: 66px 0 90px;
+      width: min(100% - 48px, 1180px);
+      margin: 0 auto;
+      padding: 40px 0 84px;
     }
 
-    header {
-      padding: 0 0 30px;
-      border-bottom: 3px solid var(--accent);
+    /* Header */
+    .page-head {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 24px;
     }
 
-    h1, h2, h3, p, ul, ol, dl, dd { margin: 0; }
-    h1 { font-size: clamp(32px, 5vw, 58px); line-height: 1.15; letter-spacing: -.025em; }
-    h2 { font-size: clamp(24px, 3vw, 32px); line-height: 1.25; margin-bottom: 16px; }
-    h3 { font-size: 18px; line-height: 1.4; }
-    header p { margin-top: 16px; font-size: 18px; color: var(--muted); }
-    section + section { border-top: 1px solid var(--rule); }
-    section { padding: 32px 0; }
-    section > p + p, h3 + p { margin-top: 6px; }
-    ol, ul { padding-left: 1.45em; }
-    li + li { margin-top: 8px; }
-    a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-    .skip { position: absolute; top: 10px; left: 16px; padding: 8px 12px; background: var(--ink); color: var(--paper); transform: translateY(-150%); z-index: 100; }
-    .skip:focus { transform: none; }
-
-    .setup { display: grid; grid-template-columns: 6.5em minmax(0,1fr); gap: 10px 20px; }
-    .setup dt { font-weight: 700; }
-    .setup dd { color: var(--muted); }
-    .shots { list-style: none; padding: 0; margin-top: 14px; }
-    .shots > li { display: grid; grid-template-columns: 134px minmax(0,1fr); gap: 14px; padding: 14px 0; border-top: 1px solid var(--rule); margin: 0; }
-    .cue { font-variant-numeric: tabular-nums; font-size: 14px; color: var(--accent); font-weight: 700; align-self: start; }
-    .shots p { color: var(--muted); }
-    .measurements { display: grid; gap: 0; }
-    .measurements > div { display: grid; grid-template-columns: 11.25em minmax(0,1fr); gap: 10px 20px; padding: 12px 0; border-top: 1px solid var(--rule); }
-    .measurements dt { font-weight: 700; }
-    .note { background: var(--soft); padding: 12px 16px; margin-top: 15px; }
-    .owner-list { margin: 10px 0; }
-    .format { overflow-wrap: anywhere; }
-    summary { min-height: 44px; padding: 8px 0; font-weight: 700; color: var(--accent); cursor: pointer; }
-    summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-    details[open] summary { margin-bottom: 10px; }
-    .ptoc-rail .ptoc-list li, .ptoc-panel .ptoc-list li { margin: 0; }
-    .ptoc-rail .ptoc-title { font-size: 14px; }
-    .ptoc-panel .ptoc-list a { min-height: 44px; }
-    .ptoc-btn span { display: none; }
-    .ptoc-btn { background: var(--paper); color: var(--ink); }
-
-    @media (max-width: 680px) {
-      main { width: min(100% - 40px, 920px); padding-top: 76px; padding-bottom: 54px; }
-      section { padding: 26px 0; }
-      .setup, .shots > li, .measurements > div { grid-template-columns: 1fr; gap: 3px; }
-      .setup dd + dt { margin-top: 10px; }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
     }
 
-    @media screen and (min-width: 1100px) {
-      section:last-child { min-height: calc(100vh - 300px); }
+    .brand-logo {
+      display: block;
+      width: 88px;
+      height: 26px;
+      object-fit: contain;
     }
 
-    @media print {
-      main { width: auto; padding: 0; }
-      section { padding: 16px 0; }
-      .shots > li, .measurements > div { break-inside: avoid; }
-      .skip { display: none; }
+    h1 {
+      margin: 0;
+      font-size: clamp(24px, 2.8vw, 32px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .head-fact {
+      margin: 0;
+      font-size: 16px;
+      color: var(--sub);
+    }
+
+    /* Jump bar + 9:16 safe-frame toggle */
+    .control-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 36px;
+    }
+
+    .jump-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .jump-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 15px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .jump-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .crop-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--sub);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .crop-btn:hover {
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .crop-btn[aria-pressed="true"] {
+      background: var(--accent-tint);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Shoot Sections */
+    .shoot {
+      padding: 0 0 48px;
+    }
+
+    .shoot + .shoot {
+      padding-top: 44px;
+      border-top: 1px solid var(--line);
+    }
+
+    .shoot-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 20px;
+      margin-bottom: 20px;
+    }
+
+    .shoot-head h2 {
+      margin: 0;
+      font-size: clamp(20px, 2.2vw, 25px);
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .shoot-specs {
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px 18px;
+      font-size: 15px;
+      color: var(--sub);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .shoot-specs strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* 2-Up Visual Shot Cards */
+    .shot-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px 28px;
+    }
+
+    .shot {
+      margin: 0;
+      display: grid;
+      gap: 10px;
+      align-content: start;
+    }
+
+    .shot-frame {
+      position: relative;
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      border-radius: 10px;
+      background: #1b1917;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      cursor: zoom-in;
+    }
+
+    .shot-frame img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.28s ease;
+    }
+
+    .shot-frame:hover img {
+      transform: scale(1.018);
+    }
+
+    /* 9:16 vertical center safe-frame guide */
+    .crop-guide {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.18s ease;
+    }
+
+    .show-crop .crop-guide {
+      opacity: 1;
+    }
+
+    .crop-guide::before,
+    .crop-guide::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 34.18%;
+      background: rgba(16, 15, 13, 0.54);
+    }
+
+    .crop-guide::before {
+      left: 0;
+      border-right: 1.5px dashed rgba(255, 255, 255, 0.9);
+    }
+
+    .crop-guide::after {
+      right: 0;
+      border-left: 1.5px dashed rgba(255, 255, 255, 0.9);
+    }
+
+    .shot-meta {
+      display: grid;
+      gap: 3px;
+      padding: 0 2px;
+    }
+
+    .shot-line1 {
+      margin: 0;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 16px;
+      line-height: 1.4;
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .shot-num {
+      flex: none;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .shot-line2 {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.4;
+      color: var(--sub);
+    }
+
+    /* Compact 3-Item Must-Shoot Strip */
+    .must-strip {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: 10px 20px;
+      align-items: baseline;
+    }
+
+    .must-label {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .must-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px 20px;
+    }
+
+    .must-list li {
+      position: relative;
+      padding-left: 14px;
+      font-size: 15px;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+
+    .must-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62em;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    /* Compact Delivery Footer */
+    .handoff-bar {
+      margin-top: 12px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: 8px 20px;
+      align-items: baseline;
+      font-size: 15px;
+      color: var(--sub);
+    }
+
+    .handoff-bar strong {
+      color: var(--ink);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .handoff-bar p {
+      margin: 0;
+    }
+
+    /* TOC overrides for clean legibility */
+    .ptoc-rail .ptoc-title {
+      font-size: 14px;
+    }
+
+    .ptoc-rail .ptoc-list li,
+    .ptoc-panel .ptoc-list li {
+      margin: 0;
+    }
+
+    .ptoc-panel .ptoc-list a {
+      min-height: 44px;
+    }
+
+    .ptoc-btn {
+      background: var(--surface);
+      color: var(--ink);
+    }
+
+    .ptoc-btn span {
+      display: none;
+    }
+
+    /* Native Page Lightbox */
+    .sb-lb {
+      position: fixed;
+      inset: 0;
+      z-index: 2147483100;
+      background: rgba(16, 15, 13, 0.94);
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+
+    .sb-lb[hidden] {
+      display: none;
+    }
+
+    .sb-lb-box {
+      width: min(100%, 1160px);
+      max-height: 92vh;
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto;
+      gap: 14px;
+      color: #f7f6f2;
+    }
+
+    .sb-lb-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sb-lb-counter {
+      font-size: 15px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sb-lb-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sb-lb-btn {
+      appearance: none;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(247, 246, 242, 0.32);
+      background: rgba(247, 246, 242, 0.1);
+      color: #f7f6f2;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .sb-lb-btn:hover {
+      background: rgba(247, 246, 242, 0.22);
+    }
+
+    .sb-lb-stage {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .sb-lb-stage img {
+      max-width: 100%;
+      max-height: 72vh;
+      width: auto;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+    }
+
+    .sb-lb-cap {
+      display: grid;
+      gap: 4px;
+      text-align: center;
+    }
+
+    .sb-lb-line1 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .sb-lb-line2 {
+      font-size: 15px;
+      color: #cfc9be;
+    }
+
+    /* Mobile */
+    @media (max-width: 860px) {
+      main {
+        width: min(100% - 36px, 680px);
+        padding: 66px 0 60px;
+      }
+
+      .page-head {
+        margin-bottom: 18px;
+      }
+
+      .control-bar {
+        margin-bottom: 28px;
+        padding-bottom: 16px;
+      }
+
+      .shoot {
+        padding-bottom: 36px;
+      }
+
+      .shoot + .shoot {
+        padding-top: 32px;
+      }
+
+      .shot-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+      }
+
+      .must-strip {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+      }
+
+      .must-list {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 6px;
+      }
+
+      .handoff-bar {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 6px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .shot-frame img,
+      .crop-guide,
+      .jump-link,
+      .crop-btn,
+      .sb-lb-btn {
+        transition: none;
+      }
     }
   </style>
-  <script src="../../page-toc.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#setup">跳到开拍准备</a>
-  <main id="content">
-    <header>
-      <h1>OEDRO F-150<br>下沉踏板补拍单</h1>
-      <p>主拍同一辆 F-150 换装前后怎么下车。镜头跟住第一只脚，看它落在哪里，有没有停顿、看一眼或重新踩。</p>
+  <main id="workshopMain">
+    <header class="page-head">
+      <div class="brand-row">
+        <img class="brand-logo" src="../../assets/brand/oedro-logo-official.png" alt="OEDRO" width="88" height="26" data-no-lightbox>
+        <h1>广州车间拍摄单</h1>
+      </div>
+      <p class="head-fact">现场实车：Ford F-150、Ford Bronco。4 组均以 9:16 竖拍优先，中景留 16:9 安全区。</p>
     </header>
 
-    <section aria-labelledby="setup">
-      <h2 id="setup" tabindex="-1">开拍准备</h2>
-      <dl class="setup">
-        <dt>车辆和样件</dt>
-        <dd>同一辆 F-150、同一侧前门、同一个人、同一双鞋。先拍车辆原本的状态，有原厂踏板就按平时踩，没有侧踏就拍实际怎么下来。记录年款、驾驶室、轮胎和悬架状态、原车有无侧踏及换装的型号。</dd>
-        <dt>机位和安全</dt>
-        <dd>车停在平整干燥的地面，熄火挂 P 挡并拉驻车制动。三脚架放车侧略偏车头，竖拍时把上身、门槛、踏面和地面都留在画里。标记车轮与脚架位置，记下机位高度和焦距。样件由安装人员复核后再上脚。</dd>
-        <dt>时间和道具</dt>
-        <dd>预留约 40 分钟，安装另计。摆位和原车动作 15 分钟，装后复拍 10 分钟，采访及第二组 15 分钟。带手机或相机、三脚架、地贴和日常鞋。选拍换鞋时加带工作靴。</dd>
-      </dl>
+    <div class="control-bar">
+      <nav class="jump-nav" aria-label="拍摄分组">
+        <a href="#shoot-1" class="jump-link">01 座椅下收纳</a>
+        <a href="#shoot-2" class="jump-link">02 货箱盖夹具</a>
+        <a href="#shoot-3" class="jump-link">03 两款工作灯对照</a>
+        <a href="#shoot-4" class="jump-link">04 F-150 踏板补拍</a>
+      </nav>
+      <button type="button" class="crop-btn" id="cropToggle" aria-pressed="false">9:16 安全框</button>
+    </div>
+
+    <section class="shoot" id="shoot-1" aria-labelledby="h-shoot-1">
+      <div class="shoot-head">
+        <h2 id="h-shoot-1">01 座椅下收纳</h2>
+        <p class="shoot-specs">
+          <strong>F-150</strong>
+          <span>15–20s</span>
+          <span>9:16 竖拍优先，留 16:9 安全区</span>
+        </p>
+      </div>
+
+      <div class="shot-grid">
+        <figure class="shot">
+          <button type="button" class="shot-frame" data-index="0" aria-label="放大查看座椅下收纳第 1 镜">
+            <img src="img/s1a.webp" alt="从 F-150 后门拍摄翻起后排座椅，保留黑色脚垫直接放入座椅下收纳盒" width="1280" height="720" loading="eager" data-no-lightbox>
+            <span class="crop-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-meta">
+            <p class="shot-line1"><span class="shot-num">镜 1</span><span>后门中景，翻起座椅直接放收纳盒</span></p>
+            <p class="shot-line2">保留脚垫不拆，一镜看清收纳盒能否放平</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-frame" data-index="1" aria-label="放大查看座椅下收纳第 2 镜">
+            <img src="img/s1b.webp" alt="低机位特写收纳盒底部与脚垫边缘平贴无翘边，座椅落下锁紧" width="1280" height="720" loading="eager" data-no-lightbox>
+            <span class="crop-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-meta">
+            <p class="shot-line1"><span class="shot-num">镜 2</span><span>低机位贴边，慢扫脚垫接缝并合椅</span></p>
+            <p class="shot-line2">拍实盒底与垫边接触处，座椅放下锁紧</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="must-strip">
+        <p class="must-label">必拍细节</p>
+        <ul class="must-list">
+          <li>垫边无翘起顶卡，遇干涉实拍位置</li>
+          <li>座椅放下锁紧后再重新抬起</li>
+          <li>可拆小格单独取出展示再归位</li>
+        </ul>
+      </div>
     </section>
 
-    <section aria-labelledby="main-shots">
-      <h2 id="main-shots">主片分镜</h2>
-      <p>30 秒竖片。现场每条把动作拍完整，前后各留 2 秒。前后对照保持同一构图和真实速度。</p>
-      <ol class="shots">
-        <li>
-          <div class="cue">01　00:00–00:08</div>
-          <div><h3>原车下车整段</h3><p>从人坐在车里开门拍到双脚落地。拍两条，让人按平时的节奏下车。保留实际出现的低头、脚在空中找位置或落脚后调整。没有这些动作就用完整自然的一条。</p></div>
-        </li>
-        <li>
-          <div class="cue">02　00:08–00:16</div>
-          <div><h3>装好后同机位复拍</h3><p>按地贴和机位记录复位。人在同一坐姿开始，同样拍到双脚落地。剪辑顺接同一个动作位置，例如第一只脚越过门槛的一刻。字幕标「原车」和「装好后」。</p></div>
-        </li>
-        <li>
-          <div class="cue">03　00:16–00:22</div>
-          <div><h3>第一脚落点对照</h3><p>前后各补一条固定的斜侧近景，裁到膝盖以下，门槛、鞋、落脚处和地面同框。跟住脚越过门槛到碰到踏面或地面的过程。每个安装状态都先拍完这一条再动踏板。</p></div>
-        </li>
-        <li>
-          <div class="cue">04　00:22–00:30</div>
-          <div><h3>车主自己的换装原因</h3><p>请车主讲一件亲历的小事。问「你当初为什么想换？换之前下车哪一步别扭？现在第一脚踩哪？」留一句具体原话。由车间人员演示时，用装好后的完整下车动作收尾。</p></div>
-        </li>
-      </ol>
-      <p class="note">车已装好且缺同车原厂素材时，拍当前装车的完整下车和落脚特写，字幕标「当前安装」。原车对照使用同一辆车换装前的实拍片段。</p>
+    <section class="shoot" id="shoot-2" aria-labelledby="h-shoot-2">
+      <div class="shoot-head">
+        <h2 id="h-shoot-2">02 货箱盖夹具</h2>
+        <p class="shoot-specs">
+          <strong>F-150</strong>
+          <span>15–20s</span>
+          <span>9:16 竖拍优先，留 16:9 安全区</span>
+        </p>
+      </div>
+
+      <div class="shot-grid">
+        <figure class="shot">
+          <button type="button" class="shot-frame" data-index="2" aria-label="放大查看货箱盖夹具第 1 镜">
+            <img src="img/s2a.webp" alt="F-150 尾门打开后45度全景，卷尺拉货箱前壁到尾门内侧并掀开末折板" width="1280" height="720" loading="lazy" data-no-lightbox>
+            <span class="crop-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-meta">
+            <p class="shot-line1"><span class="shot-num">镜 1</span><span>尾门打开全景，卷尺拉货箱内长</span></p>
+            <p class="shot-line2">前壁拉到尾门内侧定格读数，掀开末折板</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-frame" data-index="3" aria-label="放大查看货箱盖夹具第 2 镜">
+            <img src="img/s2b.webp" alt="货箱内侧仰拍特写，手扣黑色快拆夹具锁紧导轨并避开滑轨固定扣" width="1280" height="720" loading="lazy" data-no-lightbox>
+            <span class="crop-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-meta">
+            <p class="shot-line1"><span class="shot-num">镜 2</span><span>内侧仰拍特写，手扣夹具锁紧导轨</span></p>
+            <p class="shot-line2">拍清夹口避开滑轨扣，顺带露排水管走向</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="must-strip">
+        <p class="must-label">必拍细节</p>
+        <ul class="must-list">
+          <li>卷尺起止点与读数同框定格 2 秒</li>
+          <li>夹具锁紧后与滑轨扣间隙清楚</li>
+          <li>侧面一镜拍完开尾门、折盖、复位</li>
+        </ul>
+      </div>
     </section>
 
-    <section aria-labelledby="extra">
-      <h2 id="extra">第二组镜头 · 二选一</h2>
-      <ul>
-        <li><strong>A　换鞋对照。</strong> 同一人从同一前门下车，穿日常鞋和宽底工作靴各拍一条。踏板和机位保持固定。重点拍两种鞋怎么落下、鞋尖和鞋跟各落在哪里。</li>
-        <li><strong>B　后排下车。</strong> 拍后排乘客从坐定到双脚落地，侧面中景一条、后踏面落脚近景一条。前后版本齐全时，用同一乘客、同一双鞋、同一后门做对照。只有装后素材时，拍后排乘客怎样找到落点。</li>
-      </ul>
+    <section class="shoot" id="shoot-3" aria-labelledby="h-shoot-3">
+      <div class="shoot-head">
+        <h2 id="h-shoot-3">03 两款工作灯对照</h2>
+        <p class="shoot-specs">
+          <strong>Bronco / F-150</strong>
+          <span>15–20s</span>
+          <span>9:16 竖拍优先，留 16:9 安全区</span>
+        </p>
+      </div>
+
+      <div class="shot-grid">
+        <figure class="shot">
+          <button type="button" class="shot-frame" data-index="4" aria-label="放大查看两款工作灯对照第 1 镜">
+            <img src="img/s3a.webp" alt="Bronco 机盖旁同高度并排对比 4 寸方形 OEORL-2001 与 5 寸 OEORL-2002 工作灯" width="1280" height="720" loading="lazy" data-no-lightbox>
+            <span class="crop-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-meta">
+            <p class="shot-line1"><span class="shot-num">镜 1</span><span>同位同高，4 寸与 5 寸灯同框对比</span></p>
+            <p class="shot-line2">OEORL-2001 与 OEORL-2002 并排露灯体支架</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-frame" data-index="5" aria-label="放大查看两款工作灯对照第 2 镜">
+            <img src="img/s3b.webp" alt="暗场固定机位从 Bronco 机盖后方实拍工作灯照射近中远三组反光路锥光型" width="1280" height="720" loading="lazy" data-no-lightbox>
+            <span class="crop-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-meta">
+            <p class="shot-line1"><span class="shot-num">镜 2</span><span>暗场固定机位，同曝光切灯照路锥</span></p>
+            <p class="shot-line2">锁死曝光依次点亮，对比近中远铺光宽度</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="must-strip">
+        <p class="must-label">必拍细节</p>
+        <ul class="must-list">
+          <li>两灯同高度同角度，锁死手动曝光</li>
+          <li>暗场摆近、中、远三组反光路锥</li>
+          <li>补 2 秒线束插头与支架锁紧近景</li>
+        </ul>
+      </div>
     </section>
 
-    <section aria-labelledby="reuse">
-      <h2 id="reuse">原片可复用镜头</h2>
-      <dl class="measurements">
-        <div><dt>00:13–00:22</dt><dd>鞋跟、鞋尖悬出，适合接在落脚特写后。</dd></div>
-        <div><dt>00:22–00:28</dt><dd>后门上车，适合给第二组后排下车补交代。</dd></div>
-        <div><dt>00:28–00:41</dt><dd>离地、踏面到门槛、前后踏面的长度和平面进深。</dd></div>
-        <div><dt>00:42–01:11</dt><dd>够车顶、后排取物、够货箱。按成片需要取一段。</dd></div>
-      </dl>
-      <p class="note">原片的读数对应片中那辆车、那款踏板和那双鞋。换车、换款或换了影响高度的配置，尺寸取这次实测值。原片为横版，剪到竖版时保留鞋、尺和数据字幕的完整画面。</p>
+    <section class="shoot" id="shoot-4" aria-labelledby="h-shoot-4">
+      <div class="shoot-head">
+        <h2 id="h-shoot-4">04 F-150 踏板补拍</h2>
+        <p class="shoot-specs">
+          <strong>F-150</strong>
+          <span>20–30s</span>
+          <span>9:16 竖拍优先，留 16:9 安全区</span>
+        </p>
+      </div>
+
+      <div class="shot-grid">
+        <figure class="shot">
+          <button type="button" class="shot-frame" data-index="6" aria-label="放大查看 F-150 踏板补拍第 1 镜">
+            <img src="img/s4a.webp" alt="车侧偏前三脚架固定机位，拍摄 F-150 车主开门跨过门槛踩下沉踏板下车" width="1280" height="720" loading="lazy" data-no-lightbox>
+            <span class="crop-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-meta">
+            <p class="shot-line1"><span class="shot-num">镜 1</span><span>车侧偏前三脚架，开门下车整段</span></p>
+            <p class="shot-line2">同车同人同鞋拍装前后，留真实落脚反应</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-frame" data-index="7" aria-label="放大查看 F-150 踏板补拍第 2 镜">
+            <img src="img/s4b.webp" alt="膝盖以下斜侧近景，日常运动鞋踩实 F-150 黑色冲孔下沉踏面" width="1280" height="720" loading="lazy" data-no-lightbox>
+            <span class="crop-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-meta">
+            <p class="shot-line1"><span class="shot-num">镜 2</span><span>膝下斜侧近景，第一脚踩实踏面</span></p>
+            <p class="shot-line2">门槛、鞋底、踏面、地面同框看清踩踏进深</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="must-strip">
+        <p class="must-label">必拍细节</p>
+        <ul class="must-list">
+          <li>地贴标车轮与脚架，前后机位不变</li>
+          <li>原车与装后各拍一条，可加拍工作靴</li>
+          <li>换车或换款时补录离地与踏面进深</li>
+        </ul>
+      </div>
     </section>
 
-    <section aria-labelledby="measurement">
-      <h2 id="measurement">量尺备查</h2>
-      <details>
-        <summary>换车或换款时查看量尺起止点</summary>
-        <dl class="measurements">
-          <div><dt>地面到踏面</dt><dd>零点放在落脚点正下方的地面，垂直量到前门落脚处踏面上表面。尺和落脚点放在同一测量平面。</dd></div>
-          <div><dt>踏面到门槛</dt><dd>零点对踏面上表面，垂直量到同一前门的门槛上表面，取上车时脚跨过的门槛处。两个点前后错开时，用水平尺把门槛高度引到竖尺。</dd></div>
-          <div><dt>有效踏面进深</dt><dd>尺沿自然放鞋的鞋尖到鞋跟方向横放。起点和终点取这条线上连续、平整、能承托鞋底的两边。踏面的圆角、斜坡和边框留在测量线外。</dd></div>
-          <div><dt>鞋外底长度</dt><dd>同一只鞋平放，量鞋尖到鞋跟的外底全长。进深除以鞋外底长度，得到这双鞋的尺度参考。鞋底实际踩住多少，由自然踩上去的俯拍展示。</dd></div>
-        </dl>
-        <p class="note">三组踏板尺寸各录一条端点同框和一条读数特写，复量一次。补录鞋外底长度的读数。原车有侧踏时也按同口径测量。原车没有侧踏时，可另拍地面直量到门槛。记录原始单位，剪辑统一用英寸，换算后统一取一位小数。</p>
-      </details>
-    </section>
-
-    <section aria-labelledby="owner">
-      <h2 id="owner">车主用手机复拍</h2>
-      <ol class="owner-list">
-        <li>找人用手机竖拍，站在车侧，从你坐在车内拍到两脚落地。</li>
-        <li>补拍鞋落在踏面上的近景。手里有同一辆车换装前的素材，就把原车下车的那段接到前面。</li>
-        <li>用自己的话说一句当初为什么换。随片附上年款、驾驶室和踏板型号。</li>
-      </ol>
-    </section>
-
-    <section aria-labelledby="handoff">
-      <h2 id="handoff">交给剪辑</h2>
-      <ul>
-        <li><strong>原片。</strong> 9:16，至少 1080 × 1920，30 fps。各镜头单交，保留原声。文件名写镜号、原车或装后、拍摄次数，例如 <span class="format">03_after_step_take02.mp4</span>。</li>
-        <li><strong>拍摄记录。</strong> 附车辆和样件信息、是否有同车换装前素材、第二组选了哪项，以及车主原话对应的镜号。画面避开车牌、VIN、工牌和屏幕。</li>
-        <li><strong>成片。</strong> 前后对照版约 30 秒，另交一份无字幕净版。当前装车单拍可剪成 15–20 秒。第二组原片单交，可独立剪辑。</li>
-      </ul>
-    </section>
+    <footer class="handoff-bar" aria-label="交片规格">
+      <strong>交片规格</strong>
+      <p>9:16（至少 1080×1920，30 fps）保留原声分镜单交，画面避开车牌、VIN 与工牌，随片附车型年款与样件型号。</p>
+    </footer>
   </main>
-  <script src="../../lightbox.js" defer></script>
+
+  <div class="sb-lb" id="sbLightbox" role="dialog" aria-modal="true" aria-label="参考图大图" hidden>
+    <div class="sb-lb-box">
+      <div class="sb-lb-bar">
+        <span class="sb-lb-counter" id="sbLbCounter">1 / 8</span>
+        <div class="sb-lb-actions">
+          <button type="button" class="sb-lb-btn" id="sbLbPrev" aria-label="上一张">上一张</button>
+          <button type="button" class="sb-lb-btn" id="sbLbNext" aria-label="下一张">下一张</button>
+          <button type="button" class="sb-lb-btn" id="sbLbClose" aria-label="关闭大图">关闭</button>
+        </div>
+      </div>
+      <div class="sb-lb-stage">
+        <img id="sbLbImg" src="" alt="" data-no-lightbox>
+      </div>
+      <div class="sb-lb-cap">
+        <div class="sb-lb-line1" id="sbLbLine1"></div>
+        <div class="sb-lb-line2" id="sbLbLine2"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const main = document.getElementById('workshopMain');
+      const cropToggle = document.getElementById('cropToggle');
+
+      cropToggle.addEventListener('click', () => {
+        const next = cropToggle.getAttribute('aria-pressed') !== 'true';
+        cropToggle.setAttribute('aria-pressed', String(next));
+        main.classList.toggle('show-crop', next);
+      });
+
+      const lb = document.getElementById('sbLightbox');
+      const lbImg = document.getElementById('sbLbImg');
+      const lbCounter = document.getElementById('sbLbCounter');
+      const lbLine1 = document.getElementById('sbLbLine1');
+      const lbLine2 = document.getElementById('sbLbLine2');
+      const lbPrev = document.getElementById('sbLbPrev');
+      const lbNext = document.getElementById('sbLbNext');
+      const lbClose = document.getElementById('sbLbClose');
+
+      const shots = Array.from(document.querySelectorAll('.shot-frame')).map((btn) => {
+        const fig = btn.closest('.shot');
+        const sectionTitle = btn.closest('.shoot').querySelector('h2').textContent.trim();
+        const img = btn.querySelector('img');
+        const num = fig.querySelector('.shot-num').textContent.trim();
+        const desc = fig.querySelector('.shot-line1 span:last-child').textContent.trim();
+        const line2 = fig.querySelector('.shot-line2').textContent.trim();
+        return {
+          src: img.getAttribute('src'),
+          alt: img.getAttribute('alt'),
+          line1: sectionTitle + '  ' + num + '  ' + desc,
+          line2: line2
+        };
+      });
+
+      let curIdx = 0;
+      let lastTrigger = null;
+      let savedScrollY = 0;
+
+      function renderLb(index) {
+        if (!shots.length) return;
+        curIdx = (index + shots.length) % shots.length;
+        const shot = shots[curIdx];
+        lbImg.src = shot.src;
+        lbImg.alt = shot.alt;
+        lbCounter.textContent = (curIdx + 1) + ' / ' + shots.length;
+        lbLine1.textContent = shot.line1;
+        lbLine2.textContent = shot.line2;
+      }
+
+      function openLb(index, triggerEl) {
+        savedScrollY = window.scrollY;
+        lastTrigger = triggerEl || null;
+        renderLb(index);
+        lb.hidden = false;
+        lbClose.focus({ preventScroll: true });
+      }
+
+      function closeLb() {
+        if (lb.hidden) return;
+        lb.hidden = true;
+        if (lastTrigger && typeof lastTrigger.focus === 'function') {
+          lastTrigger.focus({ preventScroll: true });
+        }
+        if (Math.abs(window.scrollY - savedScrollY) > 1) {
+          window.scrollTo({ top: savedScrollY, behavior: 'instant' });
+        }
+      }
+
+      document.querySelectorAll('.shot-frame').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          openLb(Number(btn.dataset.index), btn);
+        });
+      });
+
+      lbPrev.addEventListener('click', () => renderLb(curIdx - 1));
+      lbNext.addEventListener('click', () => renderLb(curIdx + 1));
+      lbClose.addEventListener('click', closeLb);
+
+      lb.addEventListener('click', (e) => {
+        if (e.target === lb) closeLb();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (lb.hidden) return;
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          closeLb();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          renderLb(curIdx - 1);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          renderLb(curIdx + 1);
+        } else if (e.key === 'Tab') {
+          const focusables = [lbPrev, lbNext, lbClose];
+          const first = focusables[0];
+          const last = focusables[focusables.length - 1];
+          if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+          } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+          }
+        }
+      });
+    })();
+  </script>
+  <script src="../../page-toc.js?v=toc4" defer></script>
+  <script src="../../lightbox.js?v=lb2" defer></script>
 </body>
 </html>
