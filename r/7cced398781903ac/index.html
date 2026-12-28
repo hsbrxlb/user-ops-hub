@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>OEDRO 工作灯 9:16 商业成片样片对照</title>
+  <link rel="icon" href="../../assets/brand/oedro-logo-official.png" type="image/png">
+  <style>
+    :root {
+      --bg: #0b0e12;
+      --surface: #131820;
+      --surface-2: #1a212c;
+      --border: rgba(255, 255, 255, 0.10);
+      --text: #eef2f6;
+      --muted: #a2b0c2;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 18% 0%, rgba(245, 158, 11, 0.08), transparent 42%), var(--bg);
+    }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 44px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px 24px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(24px, 3vw, 32px);
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 680px;
+    }
+
+    .date-tag {
+      font-size: 14px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      white-space: nowrap;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card--primary {
+      border-color: rgba(245, 158, 11, 0.38);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .badge--accent {
+      background: var(--accent-soft);
+      color: #fbbf24;
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+
+    .duration {
+      font-size: 14px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.3;
+      font-weight: 700;
+    }
+
+    .card-desc {
+      margin: 0;
+      font-size: 16px;
+      color: var(--muted);
+    }
+
+    .stage {
+      width: 100%;
+      background: #05070a;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stage video {
+      display: block;
+      width: 100%;
+      max-height: 620px;
+      aspect-ratio: 9 / 16;
+      object-fit: contain;
+      background: #05070a;
+    }
+
+    video:fullscreen,
+    video:-webkit-full-screen {
+      object-fit: contain !important;
+      width: 100% !important;
+      height: 100% !important;
+      max-height: none !important;
+      aspect-ratio: auto !important;
+      background: #000 !important;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 9px 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      background: #242e3d;
+      border-color: rgba(245, 158, 11, 0.55);
+      outline: none;
+    }
+
+    .btn--primary {
+      background: var(--accent);
+      color: #0b0e12;
+      border-color: var(--accent);
+    }
+
+    .btn--primary:hover,
+    .btn--primary:focus-visible {
+      background: #fbbf24;
+      border-color: #fbbf24;
+    }
+
+    .specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 4px;
+    }
+
+    .chip {
+      font-size: 14px;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--muted);
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .meta-list {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .meta-list li + li {
+      margin-top: 6px;
+    }
+
+    @media (max-width: 820px) {
+      .wrap {
+        padding: 20px 14px 36px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .stage video {
+        max-height: 74vh;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div>
+        <span class="eyebrow">OEDRO · OEORL-2001 5透镜工作灯</span>
+        <h1>9:16 商业成片样片 vs 原实拍对比版</h1>
+        <p class="subtitle">左为基于现有 3D 与实拍素材精剪配音的 25 秒商业样片，右为此前完整实拍竖屏对比版。</p>
+      </div>
+      <span class="date-tag">2026-12-28 · 清理日 2027-01-11</span>
+    </header>
+
+    <section class="grid" aria-label="成片与原片对照">
+      <article class="card card--primary">
+        <div class="card-head">
+          <span class="badge badge--accent">商业成片样片</span>
+          <span class="duration">25.0s · 9:16</span>
+        </div>
+        <h2>实拍 + 3D 混剪商业版</h2>
+        <p class="card-desc">暗路起雾痛点开场，切入 3D 5透镜点亮与切线展示，接实拍雨夜切线收尾；含美式男声旁白、动感配乐、环境音效与防静音字幕。</p>
+        <div class="stage">
+          <video id="vid-commercial" controls playsinline preload="metadata" poster="poster-commercial.jpg">
+            <source src="oedro-worklight-commercial-9x16.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="controls">
+          <button type="button" class="btn btn--primary" data-sound="vid-commercial">有声播放</button>
+          <button type="button" class="btn" data-full="vid-commercial">全屏看原画</button>
+        </div>
+        <div class="specs">
+          <span class="chip">1080×1920 · 30fps</span>
+          <span class="chip">-14.0 LUFS / -1.7 dBTP</span>
+          <span class="chip">Andrew 美式男声</span>
+          <span class="chip">12.9 MB</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <span class="badge">原片参考</span>
+          <span class="duration">48.8s · 9:16</span>
+        </div>
+        <h2>原实拍雨夜对比竖屏版</h2>
+        <p class="card-desc">此前生成的完整 49 秒雨夜对比竖屏原片（已压缩至 9.5 MB 网页秒开），同屏对照画面节奏、切线效果与信息密度。</p>
+        <div class="stage">
+          <video id="vid-original" controls playsinline preload="metadata" poster="poster-original.jpg">
+            <source src="oedro-worklight-real-original-9x16-web.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="controls">
+          <button type="button" class="btn" data-sound="vid-original">有声播放</button>
+          <button type="button" class="btn" data-full="vid-original">全屏看原画</button>
+        </div>
+        <div class="specs">
+          <span class="chip">720×1280 · 24fps</span>
+          <span class="chip">完整实拍对比</span>
+          <span class="chip">9.5 MB</span>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <details>
+        <summary>参数与清理口径（2026-12-28）</summary>
+        <ul class="meta-list">
+          <li>商业样片：25.00 秒，1080×1920，30fps，H.264 +faststart，综合响度 -14.0 LUFS，真实峰值 -1.7 dBTP，零静音断层。</li>
+          <li>配音：Edge Neural en-US-AndrewMultilingualNeural（OEDRO 统一读作 oh-EE-dro），英文台词通过品牌口吻机检。</li>
+          <li>声音结构：人声旁白 + 108 BPM 原声吉他与低音律动（5.58 秒 5透镜点亮节拍起势，旁白自动避让）+ 雨夜环境音与开关/冲击音效。</li>
+          <li>页面属性：无索引审稿页，预计 2027-01-11 复查下线。</li>
+        </ul>
+      </details>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const videos = Array.from(document.querySelectorAll('video'));
+
+      function pauseOthers(active) {
+        videos.forEach((v) => {
+          if (v !== active && !v.paused) v.pause();
+        });
+      }
+
+      videos.forEach((v) => {
+        v.addEventListener('play', () => pauseOthers(v));
+      });
+
+      document.querySelectorAll('[data-sound]').forEach((btn) => {
+        const vid = document.getElementById(btn.dataset.sound);
+        if (!vid) return;
+        function syncLabel() {
+          if (vid.paused) {
+            btn.textContent = '有声播放';
+          } else {
+            btn.textContent = vid.muted ? '取消静音' : '静音';
+          }
+        }
+        btn.addEventListener('click', () => {
+          if (vid.paused) {
+            vid.muted = false;
+            pauseOthers(vid);
+            vid.play().catch(() => {});
+          } else {
+            vid.muted = !vid.muted;
+          }
+          syncLabel();
+        });
+        vid.addEventListener('play', syncLabel);
+        vid.addEventListener('pause', syncLabel);
+        vid.addEventListener('volumechange', syncLabel);
+      });
+
+      document.querySelectorAll('[data-full]').forEach((btn) => {
+        const vid = document.getElementById(btn.dataset.full);
+        if (!vid) return;
+        btn.addEventListener('click', () => {
+          if (vid.requestFullscreen) {
+            vid.requestFullscreen().catch(() => {});
+          } else if (vid.webkitEnterFullscreen) {
+            vid.webkitEnterFullscreen();
+          }
+        });
+      });
+    })();
+  </script>
+  <script src="../../page-toc.js" defer></script>
+  <script src="../../lightbox.js" defer></script>
+</body>
+</html>
