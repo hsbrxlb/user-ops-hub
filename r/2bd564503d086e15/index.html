@@ -1,0 +1,1293 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <title>OEDRO 品牌与社群概念片分镜</title>
+  <link rel="icon" href="../../assets/brand/oedro-logo-official.png" type="image/png">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f5f0;
+      --surface: #ece8df;
+      --card: #fbfaf7;
+      --ink: #1c1a17;
+      --muted: #585249;
+      --rule: #d6cfc3;
+      --brand: #0e4d92;
+      --accent: #8a3f1b;
+      --focus: #0e4d92;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scrollbar-gutter: stable;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Noto Sans SC", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--brand);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    main {
+      width: min(100% - 48px, 1180px);
+      margin: 0 auto;
+      padding: 40px 0 88px;
+    }
+
+    /* Header */
+    .page-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px 24px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand-logo {
+      display: block;
+      width: 100px;
+      height: 30px;
+      object-fit: contain;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(24px, 2.6vw, 30px);
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .head-meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .status-line {
+      margin: 18px 0 0;
+      font-size: 16px;
+      color: var(--ink);
+    }
+
+    .status-line strong {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section {
+      padding: 40px 0 0;
+      scroll-margin-top: 24px;
+    }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(20px, 2vw, 24px);
+      line-height: 1.3;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .crop-toggle {
+      appearance: none;
+      border: 1px solid var(--rule);
+      background: var(--card);
+      color: var(--ink);
+      border-radius: 6px;
+      padding: 7px 14px;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.3;
+      cursor: pointer;
+      white-space: nowrap;
+      min-height: 38px;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .crop-toggle:hover {
+      border-color: var(--ink);
+    }
+
+    .crop-toggle[aria-pressed="true"] {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #ffffff;
+    }
+
+    /* Tables */
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      background: var(--card);
+      border: 1px solid var(--rule);
+    }
+
+    .compare-table th,
+    .compare-table td {
+      text-align: left;
+      vertical-align: top;
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .compare-table thead th {
+      background: var(--surface);
+      font-weight: 650;
+      color: var(--ink);
+      font-size: 15px;
+    }
+
+    .compare-table tbody th {
+      width: 148px;
+      font-weight: 600;
+      color: var(--muted);
+      background: #f3f0e8;
+      white-space: nowrap;
+    }
+
+    .compare-table tr:last-child th,
+    .compare-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    /* Concept production spec strip */
+    .spec-list {
+      margin: 0 0 24px;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      background: var(--card);
+    }
+
+    .spec-item {
+      padding: 14px 16px;
+      border-right: 1px solid var(--rule);
+    }
+
+    .spec-item:last-child {
+      border-right: 0;
+    }
+
+    .spec-item dt {
+      margin: 0 0 4px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .spec-item dd {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    /* Storyboard grid */
+    .board-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px 24px;
+    }
+
+    .shot {
+      margin: 0;
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .shot-media {
+      position: relative;
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: #171512;
+      cursor: zoom-in;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+    }
+
+    .shot-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+
+    .shot-media:hover img {
+      transform: scale(1.015);
+    }
+
+    /* 9:16 center vertical crop overlay (31.64% width of 16:9 frame) */
+    .safe-guide {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.18s ease;
+    }
+
+    .show-crop .safe-guide {
+      opacity: 1;
+    }
+
+    .safe-guide::before,
+    .safe-guide::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 34.18%;
+      background: rgba(16, 15, 13, 0.56);
+    }
+
+    .safe-guide::before {
+      left: 0;
+      border-right: 1.5px dashed rgba(255, 255, 255, 0.92);
+    }
+
+    .safe-guide::after {
+      right: 0;
+      border-left: 1.5px dashed rgba(255, 255, 255, 0.92);
+    }
+
+    .shot-body {
+      padding: 16px 18px 18px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .shot-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--surface);
+      padding-bottom: 8px;
+    }
+
+    .shot-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .shot-time {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .shot-visual {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    .shot-lines {
+      margin: 0;
+      padding: 10px 12px;
+      background: var(--surface);
+      border-radius: 4px;
+      display: grid;
+      gap: 8px;
+      font-size: 15px;
+    }
+
+    .line-row {
+      display: grid;
+      gap: 2px;
+    }
+
+    .line-tag {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .line-en {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .line-zh {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .shot-audio {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* Audio stack list */
+    .audio-grid {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px 20px;
+      padding: 18px 20px;
+      background: var(--card);
+      border: 1px solid var(--rule);
+    }
+
+    .audio-item h3 {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .audio-item p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* Decision block */
+    .decision-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .decision-list li {
+      padding: 14px 18px;
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-left: 3px solid var(--brand);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .decision-list strong {
+      color: var(--ink);
+    }
+
+    .page-foot {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Rich Storyboard Lightbox */
+    .sb-lb {
+      position: fixed;
+      inset: 0;
+      z-index: 2147483100;
+      background: rgba(18, 16, 14, 0.93);
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+
+    .sb-lb[hidden] {
+      display: none;
+    }
+
+    .sb-lb-box {
+      width: min(100%, 1140px);
+      max-height: 92vh;
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto;
+      gap: 14px;
+      color: #f6f5f0;
+    }
+
+    .sb-lb-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sb-lb-counter {
+      font-size: 15px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sb-lb-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sb-lb-btn {
+      appearance: none;
+      border: 1px solid rgba(246, 245, 240, 0.35);
+      background: rgba(246, 245, 240, 0.1);
+      color: #f6f5f0;
+      border-radius: 6px;
+      padding: 7px 14px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      min-height: 38px;
+      white-space: nowrap;
+    }
+
+    .sb-lb-btn:hover {
+      background: rgba(246, 245, 240, 0.22);
+    }
+
+    .sb-lb-stage {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .sb-lb-stage img {
+      max-width: 100%;
+      max-height: 68vh;
+      width: auto;
+      height: auto;
+      display: block;
+      border-radius: 4px;
+    }
+
+    .sb-lb-cap {
+      background: rgba(28, 26, 23, 0.92);
+      border: 1px solid rgba(246, 245, 240, 0.18);
+      border-radius: 6px;
+      padding: 12px 16px;
+      display: grid;
+      gap: 4px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .sb-lb-cap-title {
+      font-weight: 650;
+      color: #ffffff;
+    }
+
+    .sb-lb-cap-en {
+      color: #e9e4da;
+    }
+
+    .sb-lb-cap-zh {
+      color: #bfb8ab;
+      font-size: 14px;
+    }
+
+    /* Responsive breakpoints */
+    @media (max-width: 1120px) {
+      main {
+        width: min(100% - 32px, 980px);
+        padding: 28px 0 72px;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .board-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .spec-list {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .spec-item {
+        border-right: 0;
+        border-bottom: 1px solid var(--rule);
+      }
+
+      .spec-item:last-child {
+        border-bottom: 0;
+      }
+
+      .audio-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .compare-table,
+      .compare-table thead,
+      .compare-table tbody,
+      .compare-table tr,
+      .compare-table th,
+      .compare-table td {
+        display: block;
+        width: 100%;
+      }
+
+      .compare-table thead {
+        display: none;
+      }
+
+      .compare-table tr {
+        border-bottom: 2px solid var(--rule);
+      }
+
+      .compare-table tr:last-child {
+        border-bottom: 0;
+      }
+
+      .compare-table tbody th {
+        width: 100%;
+        padding: 10px 14px 6px;
+        border-bottom: 0;
+        white-space: normal;
+        font-size: 14px;
+        color: var(--accent);
+      }
+
+      .compare-table td {
+        padding: 8px 14px 12px;
+        border-bottom: 1px dashed var(--rule);
+      }
+
+      .compare-table td:last-child {
+        border-bottom: 0;
+      }
+
+      .compare-table td::before {
+        content: attr(data-col);
+        display: block;
+        font-size: 14px;
+        font-weight: 650;
+        color: var(--brand);
+        margin-bottom: 3px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .shot-media img,
+      .safe-guide {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <header class="page-head">
+      <div class="brand-lockup">
+        <img class="brand-logo" src="../../assets/brand/oedro-logo-official.png" alt="OEDRO" width="100" height="30" data-no-lightbox>
+        <h1>OEDRO 品牌与社群概念片分镜</h1>
+      </div>
+      <p class="head-meta">2026-12-28</p>
+    </header>
+
+    <p class="status-line">
+      <strong>静态分镜定稿（零视频额度消耗）</strong>：点击任意分镜图可全屏查看并左右翻页；选定方案后再启动动态视频生成。
+    </p>
+
+    <section id="overview">
+      <div class="sec-head">
+        <h2>双方案对照</h2>
+      </div>
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>维度</th>
+            <th>方案 A：Built for Real Miles（推荐首发）</th>
+            <th>方案 B：Ask the Garage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>核心立意</th>
+            <td data-col="方案 A：Built for Real Miles（推荐首发）">把 OEDRO 定位成陪普通车主日常通勤、带娃、露营和走夜路的实用品牌，打破只卖皮卡硬核件的窄印象。</td>
+            <td data-col="方案 B：Ask the Garage">把 OEDRO 和亚马逊白牌卖家的最大差别拍透：买前有 4,000+ 真车主帮核车型，装车卡壳有人回话。</td>
+          </tr>
+          <tr>
+            <th>片长与节拍</th>
+            <td data-col="方案 A：Built for Real Miles（推荐首发）">30 秒（6 镜，每镜 4 至 6 秒，留出真实环境音与情绪递进）</td>
+            <td data-col="方案 B：Ask the Garage">25 秒（6 镜，每镜 4 至 5 秒，开场痛点强共鸣、后段干脆利落）</td>
+          </tr>
+          <tr>
+            <th>画幅与渠道</th>
+            <td data-col="方案 A：Built for Real Miles（推荐首发）">主出 9:16 竖屏（IG Reels / TikTok / YouTube Shorts），同源裁出 16:9 横屏（X $50 视频测试 / YouTube / Facebook / Discord）。</td>
+            <td data-col="方案 B：Ask the Garage">主出 9:16 竖屏（IG Reels / TikTok / Shorts），兼出 1:1 与 16:9（X 互动测试 / Facebook / Discord 欢迎视频）。</td>
+          </tr>
+          <tr>
+            <th>出镜车型</th>
+            <td data-col="方案 A：Built for Real Miles（推荐首发）">全车型覆盖：日常跨界 SUV（Crosstrek）、家用 SUV（4Runner）、皮卡（Tacoma）、Jeep Wrangler、车库多车同框。</td>
+            <td data-col="方案 B：Ask the Garage">全车型覆盖：皮卡（Tacoma / F-150）、日常跨界 SUV、Jeep Gladiator、社区多车同框。</td>
+          </tr>
+          <tr>
+            <th>实拍核对产品</th>
+            <td data-col="方案 A：Built for Real Miles（推荐首发）">TPE 全天候脚垫、软质卷帘后斗盖、OEORL-2001 4 寸方形五透镜工作灯。</td>
+            <td data-col="方案 B：Ask the Garage">TPE 全天候脚垫、双阶下沉圆管踏板、F-150 五边形下沉踏板、OEORL-2001 方形工作灯。</td>
+          </tr>
+          <tr>
+            <th>视觉与声音</th>
+            <td data-col="方案 A：Built for Real Miles（推荐首发）">35mm 纪实生活电影质感；沉稳邻家美式旁白 + 原声吉他鼓点 + 实录车门/碎石/尾门拟音。</td>
+            <td data-col="方案 B：Ask the Garage">明快车库纪实节奏剪辑；轻松机智老友口吻旁白 + 轻快吉他节奏 + 卷尺/棘轮扳手/击掌拟音。</td>
+          </tr>
+          <tr>
+            <th>建议定位</th>
+            <td data-col="方案 A：Built for Real Miles（推荐首发）">首选作为 2027 开年品牌主片与 X $50 投放首测，立住「全车型 + 真实车主」的品牌气质。</td>
+            <td data-col="方案 B：Ask the Garage">紧随其后做第二支或同步上线，专打 Discord 拉新与「怕买错配件」的冷启动转化。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="concept-a">
+      <div class="sec-head">
+        <h2>方案 A：Built for Real Miles（30 秒，推荐首发）</h2>
+        <button type="button" class="crop-toggle" data-target="gridA" aria-pressed="false">显示 9:16 竖屏安全框</button>
+      </div>
+
+      <dl class="spec-list">
+        <div class="spec-item">
+          <dt>画幅与导出规格</dt>
+          <dd>9:16 竖屏母版（1080×1920）+ 16:9 横屏（1920×1080），H.264 MP4，30fps，主体居中构图确保双画幅不裁头脚。</dd>
+        </div>
+        <div class="spec-item">
+          <dt>视觉色调与镜头语言</dt>
+          <dd>清晨薄雾 → 周末日光 → 午后斜阳 → 蓝调暮色 → 暖灯车库，按真实一天的时间线推进，全实景无棚拍感。</dd>
+        </div>
+        <div class="spec-item">
+          <dt>声画与字幕编排</dt>
+          <dd>前 8 秒保留高存在感实录环境音与轻指弹，第 10 秒鼓点柔和进入，第 25 秒吉他单和弦收干净；画面叠无框白字英文字幕。</dd>
+        </div>
+      </dl>
+
+      <div class="board-grid" id="gridA">
+        <figure class="shot">
+          <button type="button" class="shot-media" data-lb-index="0" aria-label="放大查看 A1 早通勤脚垫分镜">
+            <img src="img/a1.webp" alt="清晨车道女车主穿短靴踏上黑色 OEDRO 跨界 SUV 脚垫" width="1440" height="810" loading="eager" data-no-lightbox>
+            <span class="safe-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-body">
+            <div class="shot-top">
+              <h3 class="shot-title" data-no-toc>A1 早通勤（跨界 SUV 脚垫）</h3>
+              <span class="shot-time">0:00–0:04</span>
+            </div>
+            <p class="shot-visual">清晨薄雾车道，上班族女车主手拿保温杯跨进深灰 Crosstrek，短靴稳踩进带高边导流纹的 OEDRO 全天候脚垫。</p>
+            <div class="shot-lines">
+              <div class="line-row">
+                <span class="line-tag">英文旁白 VO</span>
+                <span class="line-en">Most ads show trucks that never leave a studio.</span>
+                <span class="line-zh">大多数车品广告里的车，从没开出过摄影棚。</span>
+              </div>
+              <div class="line-row">
+                <span class="line-tag">画面字幕</span>
+                <span class="line-en">6:40 a.m. Before the first sip.</span>
+                <span class="line-zh">早上 6:40，第一口咖啡还没喝。</span>
+              </div>
+            </div>
+            <p class="shot-audio">拟音与配乐：清晨鸟鸣 + 车门清脆关门声 + 保温杯放进杯架闷响；极轻原声吉他起音。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-media" data-lb-index="1" aria-label="放大查看 A2 家用 SUV 载娃与狗分镜">
+            <img src="img/a2.webp" alt="周末公园停车场爸爸在白色 4Runner 后门旁帮穿足球鞋的儿子系鞋带，金毛犬探头" width="1440" height="810" loading="lazy" data-no-lightbox>
+            <span class="safe-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-body">
+            <div class="shot-top">
+              <h3 class="shot-title" data-no-toc>A2 周末接送（家用 SUV）</h3>
+              <span class="shot-time">0:04–0:09</span>
+            </div>
+            <p class="shot-visual">阳光公园停车场，爸爸蹲在白色家用 SUV 敞开的后门旁帮小男孩系足球鞋带，金毛犬凑在脚边，车内黑色脚垫清晰利落。</p>
+            <div class="shot-lines">
+              <div class="line-row">
+                <span class="line-tag">英文旁白 VO</span>
+                <span class="line-en">Real cars do the school run, haul the dog, and eat highway miles all week.</span>
+                <span class="line-zh">真车每天接送孩子、载着狗，一周跑完几百英里高速。</span>
+              </div>
+              <div class="line-row">
+                <span class="line-tag">画面字幕</span>
+                <span class="line-en">School run. Muddy cleats. Dog hair.</span>
+                <span class="line-zh">上学路、泥球鞋、一车狗毛。</span>
+              </div>
+            </div>
+            <p class="shot-audio">拟音与配乐：远处球场轻声欢笑 + 金毛喘息声；原声吉他扫弦开始铺节奏。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-media" data-lb-index="2" aria-label="放大查看 A3 周末装车后斗盖分镜">
+            <img src="img/a3.webp" alt="午后车道男车主在深蓝皮卡后斗旁拉合 OEDRO 黑色软质卷帘后斗盖" width="1440" height="810" loading="lazy" data-no-lightbox>
+            <span class="safe-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-body">
+            <div class="shot-top">
+              <h3 class="shot-title" data-no-toc>A3 周五出发（皮卡软质卷帘盖）</h3>
+              <span class="shot-time">0:09–0:14</span>
+            </div>
+            <p class="shot-visual">午后斜阳下的住宅车道，男车主双手把 OEDRO 黑色软质卷帘盖顺着边轨推平盖住露营收纳箱与折叠椅，动作利落。</p>
+            <div class="shot-lines">
+              <div class="line-row">
+                <span class="line-tag">英文旁白 VO</span>
+                <span class="line-en">Friday comes around, you roll the cover shut, and everything stays dry.</span>
+                <span class="line-zh">一到周五傍晚，顺手拉上后斗盖，整车装备干干净净。</span>
+              </div>
+              <div class="line-row">
+                <span class="line-tag">画面字幕</span>
+                <span class="line-en">Friday evening. Packed in 2 minutes.</span>
+                <span class="line-zh">周五傍晚，2 分钟装车走人。</span>
+              </div>
+            </div>
+            <p class="shot-audio">拟音与配乐：卷帘沿轨道滑行声 + 尾门「咔哒」锁扣声；温暖鼓点正式切入。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-media" data-lb-index="3" aria-label="放大查看 A4 暮色林道 Jeep 工作灯分镜">
+            <img src="img/a4.webp" alt="蓝调暮色林间碎石路上，橄榄绿 Jeep Wrangler 前杠点亮一对 OEDRO OEORL-2001 方形工作灯" width="1440" height="810" loading="lazy" data-no-lightbox>
+            <span class="safe-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-body">
+            <div class="shot-top">
+              <h3 class="shot-title" data-no-toc>A4 暮色林道（Jeep 方形工作灯）</h3>
+              <span class="shot-time">0:14–0:19</span>
+            </div>
+            <p class="shot-visual">蓝调黄昏的碎石林道，橄榄绿 Wrangler 前杠一对 OEDRO OEORL-2001 五透镜工作灯照亮碎石路面，车主下车查看前方路况。</p>
+            <div class="shot-lines">
+              <div class="line-row">
+                <span class="line-tag">英文旁白 VO</span>
+                <span class="line-en">And when the trail runs past sunset, good light gets you back without guessing.</span>
+                <span class="line-zh">天黑还没下山的时候，一对靠谱的车灯让你不用摸黑猜路。</span>
+              </div>
+              <div class="line-row">
+                <span class="line-tag">画面字幕</span>
+                <span class="line-en">Past sunset. Still easy to see.</span>
+                <span class="line-zh">日落之后，前路照样清晰。</span>
+              </div>
+            </div>
+            <p class="shot-audio">拟音与配乐：开关清脆「啪嗒」声 + 靴底踩碎石沙沙声；吉他和声推到饱满段落。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-media" data-lb-index="4" aria-label="放大查看 A5 社区车库小聚多车型分镜">
+            <img src="img/a5.webp" alt="黄金时刻开放式美式车库前停着皮卡、银色 SUV 与深绿 Jeep，四位车主围在尾门旁喝咖啡聊改装件" width="1440" height="810" loading="lazy" data-no-lightbox>
+            <span class="safe-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-body">
+            <div class="shot-top">
+              <h3 class="shot-title" data-no-toc>A5 车主车库聚会（全车型同框）</h3>
+              <span class="shot-time">0:19–0:25</span>
+            </div>
+            <p class="shot-visual">暖黄串灯下的美式开放车库，白色皮卡、银色 SUV 和深绿 Jeep 同框停放，四位普通车主端着咖啡围在尾门旁拿扳手交流改装件。</p>
+            <div class="shot-lines">
+              <div class="line-row">
+                <span class="line-tag">英文旁白 VO</span>
+                <span class="line-en">Over 4,000 drivers hang out in our garage, swapping real builds and honest advice.</span>
+                <span class="line-zh">超过 4,000 位真车主泡在我们的线上车库里，晒真实改法，给实在建议。</span>
+              </div>
+              <div class="line-row">
+                <span class="line-tag">画面字幕</span>
+                <span class="line-en">Over 4,000 real drivers. Trucks, SUVs, Jeeps, daily cars.</span>
+                <span class="line-zh">超过 4,000 位真车主：皮卡、SUV、Jeep、日常通勤车。</span>
+              </div>
+            </div>
+            <p class="shot-audio">拟音与配乐：低声轻松笑谈 + 扳手轻落尾门金属声；配乐温暖托底准备收尾。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-media" data-lb-index="5" aria-label="放大查看 A6 暮色车库品牌落版分镜">
+            <img src="img/a6.webp" alt="蓝色暮色下的双车位暖灯车库与皮卡、SUV 远景，上下留出干净暗部空间供后期叠加 OEDRO 落版" width="1440" height="810" loading="lazy" data-no-lightbox>
+            <span class="safe-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-body">
+            <div class="shot-top">
+              <h3 class="shot-title" data-no-toc>A6 暮色落版（品牌与社群收尾）</h3>
+              <span class="shot-time">0:25–0:30</span>
+            </div>
+            <p class="shot-visual">中远景暮色车库，皮卡与跨界 SUV 并排停在暖灯门前；上下干净暗部在剪辑后期叠矢量 OEDRO 标志与社群引导，原画面零杂字。</p>
+            <div class="shot-lines">
+              <div class="line-row">
+                <span class="line-tag">英文旁白 VO</span>
+                <span class="line-en">Zero showroom fluff. Built for real miles. OEDRO.</span>
+                <span class="line-zh">不搞展厅花架子，为真实里程而生。OEDRO。</span>
+              </div>
+              <div class="line-row">
+                <span class="line-tag">后期落版字</span>
+                <span class="line-en">Built for real miles. Join over 4,000 owners in the OEDRO garage.</span>
+                <span class="line-zh">为真实里程而生。加入超过 4,000 位车主的 OEDRO 车库。</span>
+              </div>
+            </div>
+            <p class="shot-audio">拟音与配乐：原声吉他最后一个干净和弦自然延音淡出。</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="concept-b">
+      <div class="sec-head">
+        <h2>方案 B：Ask the Garage（25 秒，社群转化向）</h2>
+        <button type="button" class="crop-toggle" data-target="gridB" aria-pressed="false">显示 9:16 竖屏安全框</button>
+      </div>
+
+      <dl class="spec-list">
+        <div class="spec-item">
+          <dt>画幅与导出规格</dt>
+          <dd>9:16 竖屏母版（1080×1920）+ 1:1 方屏与 16:9 横屏同源剪出，适合社媒信息流与 Discord 新人欢迎帖。</dd>
+        </div>
+        <div class="spec-item">
+          <dt>叙事钩子与反差</dt>
+          <dd>开场 4 秒直戳买车品最大痛点「怕买错车型退货折腾」，后 21 秒用真实车主装脚垫、装踏板、装灯击掌建立信任。</dd>
+        </div>
+        <div class="spec-item">
+          <dt>声画节奏</dt>
+          <dd>开场纯干声卷尺缩回 + 轻叹，第 4 秒拍点进轻快吉他鼓点，卡着扳手、踩踏板、击掌的物理动作切镜。</dd>
+        </div>
+      </dl>
+
+      <div class="board-grid" id="gridB">
+        <figure class="shot">
+          <button type="button" class="shot-media" data-lb-index="6" aria-label="放大查看 B1 车道选件犯难分镜">
+            <img src="img/b1.webp" alt="周六上午车道男车主蹲在灰色皮卡旁拉卷尺量门槛，手里拿着背面朝镜头的手机皱眉琢磨车型适配" width="1440" height="810" loading="lazy" data-no-lightbox>
+            <span class="safe-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-body">
+            <div class="shot-top">
+              <h3 class="shot-title" data-no-toc>B1 选件犯难（买错焦虑钩子）</h3>
+              <span class="shot-time">0:00–0:04</span>
+            </div>
+            <p class="shot-visual">周六车道，穿灰卫衣的车主蹲在皮卡门槛旁拉卷尺比划尺寸，手机仅露背面防屏幕穿帮，微皱眉的神情一眼戳中网购配件痛点。</p>
+            <div class="shot-lines">
+              <div class="line-row">
+                <span class="line-tag">英文旁白 VO</span>
+                <span class="line-en">Ordering car parts online shouldn't feel like guessing a riddle.</span>
+                <span class="line-zh">网购汽车配件，不该像猜谜语一样碰运气。</span>
+              </div>
+              <div class="line-row">
+                <span class="line-tag">画面字幕</span>
+                <span class="line-en">Double cab or crew cab? Guess wrong, ship it back.</span>
+                <span class="line-zh">双排还是大双排？买错就得打包退货。</span>
+              </div>
+            </div>
+            <p class="shot-audio">拟音与配乐：卷尺「唰」缩回声 + 轻叹一声，短促静音留出反差。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-media" data-lb-index="7" aria-label="放大查看 B2 车库装脚垫严丝合缝分镜">
+            <img src="img/b2.webp" alt="明亮家庭车库里女车主跪在白色跨界 SUV 门旁，双手把 OEDRO 黑色立体脚垫放入脚坑，面带轻松笑容" width="1440" height="810" loading="lazy" data-no-lightbox>
+            <span class="safe-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-body">
+            <div class="shot-top">
+              <h3 class="shot-title" data-no-toc>B2 一放即合（日常 SUV 脚垫）</h3>
+              <span class="shot-time">0:04–0:08</span>
+            </div>
+            <p class="shot-visual">阳光车库里，女车主拆开牛皮纸箱，轻松把 OEDRO 立体全天候脚垫对准白色跨界 SUV 脚坑放进去，严丝合缝露出笑意。</p>
+            <div class="shot-lines">
+              <div class="line-row">
+                <span class="line-tag">英文旁白 VO</span>
+                <span class="line-en">Ask in our garage first, and somebody running your exact trim already checked the fit.</span>
+                <span class="line-zh">下单前先在车库群里问一嘴，开同款配置的车主早就替你核过合不合身。</span>
+              </div>
+              <div class="line-row">
+                <span class="line-tag">画面字幕</span>
+                <span class="line-en">Drop it in. Clips right into place.</span>
+                <span class="line-zh">放进去，咔哒卡准原位。</span>
+              </div>
+            </div>
+            <p class="shot-audio">拟音与配乐：纸箱打开声 + 脚垫卡扣按实「咔嗒」声；轻快吉他鼓点起拍。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-media" data-lb-index="8" aria-label="放大查看 B3 车库合力装踏板分镜">
+            <img src="img/b3.webp" alt="敞开车库纸板上两位好友蹲在灰色 Jeep Gladiator 旁，一人托住 OEDRO 黑色圆管下沉踏板，一人用棘轮扳手紧固" width="1440" height="810" loading="lazy" data-no-lightbox>
+            <span class="safe-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-body">
+            <div class="shot-top">
+              <h3 class="shot-title" data-no-toc>B3 车库搭把手（Jeep 双阶踏板）</h3>
+              <span class="shot-time">0:08–0:13</span>
+            </div>
+            <p class="shot-visual">敞开车库铺着纸板，两位好友蹲在灰色 Jeep Gladiator 侧裙下合力对准原车孔位，一人托住 OEDRO 圆管下沉踏板，一人用棘轮扳手紧固。</p>
+            <div class="shot-lines">
+              <div class="line-row">
+                <span class="line-tag">英文旁白 VO</span>
+                <span class="line-en">Side steps on a Wrangler or an F-150? Bolt-on brackets, zero drilling, and real install photos from owners who just did it.</span>
+                <span class="line-zh">Wrangler 或 F-150 装侧踏板？原孔直装免打孔，群里还有刚装完的车主实拍图照着来。</span>
+              </div>
+              <div class="line-row">
+                <span class="line-tag">画面字幕</span>
+                <span class="line-en">Bolt on. Zero drilling. Done before lunch.</span>
+                <span class="line-zh">原孔直装，免打孔，午饭前搞定。</span>
+              </div>
+            </div>
+            <p class="shot-audio">拟音与配乐：棘轮扳手清脆「咔咔咔」连续拧紧声卡在音乐拍点上。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-media" data-lb-index="9" aria-label="放大查看 B4 工装靴踩实 F-150 踏板分镜">
+            <img src="img/b4.webp" alt="低角度日光近景，棕色工装靴稳稳踩在银色 Ford F-150 新装好的 OEDRO 黑色磨砂五边形下沉踏板上" width="1440" height="810" loading="lazy" data-no-lightbox>
+            <span class="safe-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-body">
+            <div class="shot-top">
+              <h3 class="shot-title" data-no-toc>B4 一脚踩实（F-150 下沉踏板）</h3>
+              <span class="shot-time">0:13–0:17</span>
+            </div>
+            <p class="shot-visual">低机位日光特写，棕色工装靴扎实踩在银色 F-150 的 OEDRO 五边形冲孔踏板上，金属质感与地面孔洞光影一目了然。</p>
+            <div class="shot-lines">
+              <div class="line-row">
+                <span class="line-tag">英文旁白 VO</span>
+                <span class="line-en">No faceless storefront disappearing after checkout.</span>
+                <span class="line-zh">彻底告别付完钱就失联的无名网店。</span>
+              </div>
+              <div class="line-row">
+                <span class="line-tag">画面字幕</span>
+                <span class="line-en">Solid underfoot from day 1.</span>
+                <span class="line-zh">装上第一天，脚下就稳得住。</span>
+              </div>
+            </div>
+            <p class="shot-audio">拟音与配乐：工装靴踩上厚钢踏板的沉实闷响 + 节奏吉他衔接推高。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-media" data-lb-index="10" aria-label="放大查看 B5 傍晚试灯碰拳分镜">
+            <img src="img/b5.webp" alt="傍晚暖灯车库前，白色皮卡前杠亮起一对 OEDRO OEORL-2001 方形工作灯，一男一女两位车主笑着碰拳" width="1440" height="810" loading="lazy" data-no-lightbox>
+            <span class="safe-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-body">
+            <div class="shot-top">
+              <h3 class="shot-title" data-no-toc>B5 试灯收工（车库碰拳时刻）</h3>
+              <span class="shot-time">0:17–0:21</span>
+            </div>
+            <p class="shot-visual">傍晚暖灯车库外，白色皮卡前杠一对 OEDRO 方形五透镜工作灯柔和亮起，一男一女两位车主相视一笑轻碰拳头，背后工作台摆着工具包。</p>
+            <div class="shot-lines">
+              <div class="line-row">
+                <span class="line-tag">英文旁白 VO</span>
+                <span class="line-en">Real parts, real owners, and a garage that actually answers back.</span>
+                <span class="line-zh">真配件、真车主，还有一个真会回你消息的车库社群。</span>
+              </div>
+              <div class="line-row">
+                <span class="line-tag">画面字幕</span>
+                <span class="line-en">Got a question? Real people answer back.</span>
+                <span class="line-zh">有疑问？真车主和团队直接回你。</span>
+              </div>
+            </div>
+            <p class="shot-audio">拟音与配乐：轻快碰拳声 + 自然笑声，鼓点收束进尾声。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="shot">
+          <button type="button" class="shot-media" data-lb-index="11" aria-label="放大查看 B6 落日社区车库邀请落版分镜">
+            <img src="img/b6.webp" alt="暖色日落余晖下美式车道并排停着皮卡、白色 SUV 与蓝色越野车，几位车主在敞开的尾门旁端着饮品轻松聊天" width="1440" height="810" loading="lazy" data-no-lightbox>
+            <span class="safe-guide" aria-hidden="true"></span>
+          </button>
+          <figcaption class="shot-body">
+            <div class="shot-top">
+              <h3 class="shot-title" data-no-toc>B6 落日邀请（社群开张落版）</h3>
+              <span class="shot-time">0:21–0:25</span>
+            </div>
+            <p class="shot-visual">暖金落日下的邻里车道，皮卡、白色 SUV 与蓝色越野车并排停放，车主们靠在尾门边轻松说笑，上方干净暖色天空用于后期叠 OEDRO 标与社群入口。</p>
+            <div class="shot-lines">
+              <div class="line-row">
+                <span class="line-tag">英文旁白 VO</span>
+                <span class="line-en">Pull into the OEDRO garage! Bring whatever you drive.</span>
+                <span class="line-zh">把车开进 OEDRO 车库吧！不管你开什么车都欢迎。</span>
+              </div>
+              <div class="line-row">
+                <span class="line-tag">后期落版字</span>
+                <span class="line-en">Real parts. Real owners. Pull into the OEDRO garage!</span>
+                <span class="line-zh">真配件，真车主，开进 OEDRO 车库。</span>
+              </div>
+            </div>
+            <p class="shot-audio">拟音与配乐：干净利落的电吉他扫弦收尾。</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="production">
+      <div class="sec-head">
+        <h2>制作路线、音频规格与成本对照</h2>
+      </div>
+
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>对照项</th>
+            <th>路线一：即梦 Seedance 2.0 图生视频 + 剪映精剪（推荐）</th>
+            <th>路线二：Blender 3D 产品镜头 + 真实 B-Roll 混剪</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>工作流</th>
+            <td data-col="路线一：即梦 Seedance 2.0 图生视频 + 剪映精剪（推荐）">直接用本页过审的 6 张静态关键帧做图生视频（5 秒/镜，每镜抽 2 版择优），配合剪映本地精剪、分层拟音、旁白与矢量落版。</td>
+            <td data-col="路线二：Blender 3D 产品镜头 + 真实 B-Roll 混剪">外包或建模团队用 CAD/3D 渲染产品特写，再拼广州车间/红人实拍生活素材，后期统一调色与声画合成。</td>
+          </tr>
+          <tr>
+            <th>预计耗费</th>
+            <td data-col="路线一：即梦 Seedance 2.0 图生视频 + 剪映精剪（推荐）">每支 6 镜约 12 次生成（含备选），即梦会员积分约 360–600 分（折合约 ¥25–¥50 / 支），无额外外包费。</td>
+            <td data-col="路线二：Blender 3D 产品镜头 + 真实 B-Roll 混剪">单支 3D 渲染 + 剪辑外包约 ¥3,000–¥8,000（或内部视觉 3–5 个工作日排期），修改重渲成本高。</td>
+          </tr>
+          <tr>
+            <th>交付周期</th>
+            <td data-col="路线一：即梦 Seedance 2.0 图生视频 + 剪映精剪（推荐）">点头后 4–6 小时出首版完整有声成片（含 9:16 + 16:9 双画幅导出）。</td>
+            <td data-col="路线二：Blender 3D 产品镜头 + 真实 B-Roll 混剪">约 5–10 天（依赖车间补拍、3D 模型贴图与多轮审片）。</td>
+          </tr>
+          <tr>
+            <th>画质与风险</th>
+            <td data-col="路线一：即梦 Seedance 2.0 图生视频 + 剪映精剪（推荐）">已锁死真实产品外观与人物光影，人物和场景自然连贯；个别快动作手部需抽 2 版筛除形变。</td>
+            <td data-col="路线二：Blender 3D 产品镜头 + 真实 B-Roll 混剪">纯产品结构 100% 精准，但 3D 镜头容易带棚拍冷硬感，与实拍生活段拼接时质感难统一。</td>
+          </tr>
+          <tr>
+            <th>主推交付格式</th>
+            <td data-col="路线一：即梦 Seedance 2.0 图生视频 + 剪映精剪（推荐）">同源双导出：9:16 主母版（1080×1920，IG Reels / TikTok / Shorts）+ 16:9 横屏（1920×1080，X $50 测试 / YouTube / FB / Discord），H.264 MP4 / 30fps / -14 LUFS 响度对齐。</td>
+            <td data-col="路线二：Blender 3D 产品镜头 + 真实 B-Roll 混剪">同样需双画幅渲染，但 3D 构图横竖切换通常需单独重新布机位，工时翻倍。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="audio-grid">
+        <div class="audio-item">
+          <h3 data-no-toc>第 1 层：真人美式旁白（VO）</h3>
+          <p>温暖沉稳、带一点邻家车库感的 35–42 岁美式口音，自然语速不赶拍，拒绝夸张电台播音腔；成片前逐句过品牌口吻核对。</p>
+        </div>
+        <div class="audio-item">
+          <h3 data-no-toc>第 2 层：分段动态配乐（BGM）</h3>
+          <p>原声吉他配轻鼓点（无版权商用库），开场保留 4–8 秒真实环境音，鼓点随后切入，人声出现时自动压低 8–10 dB 不抢词。</p>
+        </div>
+        <div class="audio-item">
+          <h3 data-no-toc>第 3 层：真实物理拟音（Foley SFX）</h3>
+          <p>车门闷响、卷尺缩回、脚垫卡扣、尾门锁紧、棘轮扳手「咔咔」、工装靴踩踏板、碎石脚步声，让画面摸得着重量。</p>
+        </div>
+        <div class="audio-item">
+          <h3 data-no-toc>第 4 层：硬压无框字幕与落版</h3>
+          <p>剪映/矢量后期直接压干净无框英文字幕（居中靠下、避开 Reels/TikTok 底部按钮区），片尾叠官方清晰 OEDRO 矢量标志，不让视频模型手写字。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="decision">
+      <div class="sec-head">
+        <h2>拍板选项</h2>
+      </div>
+      <ol class="decision-list">
+        <li><strong>选项 1（推荐）</strong>：用路线一（即梦 Seedance 2.0 + 剪映）把 <strong>方案 A《Built for Real Miles》</strong> 做成 9:16 + 16:9 完整有声成片，直接跑 X $50 视频测试与 IG Reels。</li>
+        <li><strong>选项 2</strong>：把 <strong>方案 B《Ask the Garage》</strong> 作为首支，主打社群拉新与「买前核车型」信任感，同步挂进 Discord 欢迎区与社媒置顶。</li>
+        <li><strong>选项 3</strong>：A 与 B 两支同步开拍；如有任意单镜想换车型、产品或调整台词，报镜号（如 A3 / B4）更换对应静态关键帧，定妥后启动生成。</li>
+      </ol>
+    </section>
+
+    <footer class="page-foot">
+      OEDRO 品牌与社群概念片分镜审阅页，2026-12-28，复查清理日 2027-01-11
+    </footer>
+  </main>
+
+  <!-- Rich Storyboard Lightbox -->
+  <div class="sb-lb" id="sbLightbox" role="dialog" aria-modal="true" aria-label="分镜大图查看" hidden>
+    <div class="sb-lb-box">
+      <div class="sb-lb-bar">
+        <span class="sb-lb-counter" id="sbLbCounter">1 / 12</span>
+        <div class="sb-lb-actions">
+          <button type="button" class="sb-lb-btn" id="sbLbPrev">上一镜</button>
+          <button type="button" class="sb-lb-btn" id="sbLbNext">下一镜</button>
+          <button type="button" class="sb-lb-btn" id="sbLbClose">关闭</button>
+        </div>
+      </div>
+      <div class="sb-lb-stage">
+        <img id="sbLbImg" src="" alt="" data-no-lightbox>
+      </div>
+      <div class="sb-lb-cap">
+        <div class="sb-lb-cap-title" id="sbLbTitle"></div>
+        <div class="sb-lb-cap-en" id="sbLbEn"></div>
+        <div class="sb-lb-cap-zh" id="sbLbZh"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      /* 1. 9:16 vertical safe-frame crop preview toggle */
+      document.querySelectorAll('.crop-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const grid = document.getElementById(btn.dataset.target);
+          if (!grid) return;
+          const next = btn.getAttribute('aria-pressed') !== 'true';
+          btn.setAttribute('aria-pressed', String(next));
+          btn.textContent = next ? '隐藏 9:16 竖屏安全框' : '显示 9:16 竖屏安全框';
+          grid.classList.toggle('show-crop', next);
+        });
+      });
+
+      /* 2. Storyboard Lightbox with zero scrollY drift */
+      const triggers = Array.from(document.querySelectorAll('.shot-media[data-lb-index]'));
+      const shots = triggers.map((btn) => {
+        const fig = btn.closest('.shot');
+        const img = btn.querySelector('img');
+        const title = fig.querySelector('.shot-title').textContent;
+        const time = fig.querySelector('.shot-time').textContent;
+        const ens = Array.from(fig.querySelectorAll('.line-en')).map((el) => el.textContent);
+        const zhs = Array.from(fig.querySelectorAll('.line-zh')).map((el) => el.textContent);
+        return {
+          src: img.getAttribute('src'),
+          alt: img.getAttribute('alt'),
+          title: title + '（' + time + '）',
+          en: 'VO: ' + ens[0] + '  |  字幕: ' + (ens[1] || ''),
+          zh: zhs[0] + ' / ' + (zhs[1] || '')
+        };
+      });
+
+      const lb = document.getElementById('sbLightbox');
+      const lbImg = document.getElementById('sbLbImg');
+      const lbCounter = document.getElementById('sbLbCounter');
+      const lbTitle = document.getElementById('sbLbTitle');
+      const lbEn = document.getElementById('sbLbEn');
+      const lbZh = document.getElementById('sbLbZh');
+      const lbPrev = document.getElementById('sbLbPrev');
+      const lbNext = document.getElementById('sbLbNext');
+      const lbClose = document.getElementById('sbLbClose');
+
+      let curIndex = 0;
+      let lastTrigger = null;
+      let savedScrollY = 0;
+
+      function renderLb(index) {
+        curIndex = (index + shots.length) % shots.length;
+        const item = shots[curIndex];
+        lbImg.src = item.src;
+        lbImg.alt = item.alt;
+        lbCounter.textContent = (curIndex + 1) + ' / ' + shots.length;
+        lbTitle.textContent = item.title;
+        lbEn.textContent = item.en;
+        lbZh.textContent = item.zh;
+      }
+
+      function openLb(index, triggerEl) {
+        savedScrollY = window.scrollY;
+        lastTrigger = triggerEl || null;
+        renderLb(index);
+        lb.hidden = false;
+        lbClose.focus({ preventScroll: true });
+      }
+
+      function closeLb() {
+        if (lb.hidden) return;
+        lb.hidden = true;
+        if (lastTrigger && typeof lastTrigger.focus === 'function') {
+          lastTrigger.focus({ preventScroll: true });
+        }
+        if (Math.abs(window.scrollY - savedScrollY) > 1) {
+          window.scrollTo({ top: savedScrollY, behavior: 'instant' });
+        }
+      }
+
+      triggers.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          openLb(Number(btn.dataset.lbIndex), btn);
+        });
+      });
+
+      lbPrev.addEventListener('click', () => renderLb(curIndex - 1));
+      lbNext.addEventListener('click', () => renderLb(curIndex + 1));
+      lbClose.addEventListener('click', closeLb);
+
+      lb.addEventListener('click', (e) => {
+        if (e.target === lb) closeLb();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (lb.hidden) return;
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          closeLb();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          renderLb(curIndex - 1);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          renderLb(curIndex + 1);
+        } else if (e.key === 'Tab') {
+          const focusables = [lbPrev, lbNext, lbClose];
+          const first = focusables[0];
+          const last = focusables[focusables.length - 1];
+          if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+          } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+          }
+        }
+      });
+    })();
+  </script>
+  <script src="../../page-toc.js?v=toc4" defer></script>
+  <script src="../../lightbox.js?v=lb2" defer></script>
+</body>
+</html>
