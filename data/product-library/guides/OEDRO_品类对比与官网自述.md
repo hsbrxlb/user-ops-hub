@@ -1,6 +1,6 @@
 # OEDRO 品类对比与官网自述的区别点
 
-更新于 2026-12-21。来源：https://www.oedro.com/。
+更新于 2026-12-28。来源：https://www.oedro.com/。
 上半部分是官网上同一品类里 OEDRO、OEDRO PRO、YITAMOTOR 的价格、材质、质保写法对照；下半部分是商品页自己写的“和别的产品有什么不同”的原句。本机没有核过的具体竞品对比数据，所以不写竞品名和竞品价格。
 价格、库存是更新当天的官网快照，对外引用前打开链接核一眼；官网没写的不补，各页写法不一致的照原样并列。本指南每周一随整站重抓更新。
 
@@ -10,35 +10,35 @@
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| OEDRO | 120 | $94.99–$444.43 | Carbon Steel（67）、Carbon steel（43）、Alloy steel（4） | 1 Year（95） |
-| YITAMOTOR | 164 | $99.99–$339.99 | Stainless Steel（82）、Carbon Steel（28）、Stainless steel（22） | 1 Year（163） |
+| OEDRO | 126 | $94.99–$399.99 | Carbon Steel（73）、Carbon steel（44）、Steel（3） | 1 Year（101） |
+| YITAMOTOR | 163 | $99.99–$339.99 | Stainless Steel（81）、Carbon Steel（28）、Stainless steel（22） | 1 Year（162） |
 | OEDRO PRO | 6 | $599.99–$599.99 | Carbon Steel; Nylon（6） | 3 Years（6） |
 
 ### 货箱盖
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| OEDRO | 145 | $174.99–$699.99 | Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（84）、Fiber Reinforced Plastic (FRP Fiberglass）)& Aluminum Frame（18）、PP Honeycomb Aluminum（11） | 1 Year（144） |
-| YITAMOTOR | 131 | $189.99–$699.99 | Double layer pvc on the top, solid alloy structured frame（30）、Fiberglass Reinforced Polymer（29）、Polyvinyl Chloride (PVC)（17） | 1 Year（125） |
+| OEDRO | 146 | $174.99–$699.99 | Polyvinyl chloride (pvc); 6063 aluminum alloy bracket（84）、Fiber Reinforced Plastic (FRP Fiberglass）)& Aluminum Frame（19）、PP Honeycomb Aluminum（12） | 1 Year（145） |
+| YITAMOTOR | 129 | $189.99–$699.99 | Double layer pvc on the top, solid alloy structured frame（29）、Fiberglass Reinforced Polymer（28）、Polyvinyl Chloride (PVC)（17） | 1 Year（123） |
 
 ### 脚垫与后备箱垫
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| OEDRO | 126 | $49.99–$179.99 | Thermoplastic elastomer（107）、TPE（18） | 2 Years（92） |
-| YITAMOTOR | 140 | $39.99–$239.99 | TPE（140） | 2 Years（140） |
+| OEDRO | 128 | $49.99–$179.99 | Thermoplastic elastomer（108）、TPE（19） | 2 Years（96） |
+| YITAMOTOR | 142 | $39.99–$239.99 | TPE（142） | 2 Years（142） |
 
 ### 前大灯总成
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| YITAMOTOR | 80 | $99.99–$329.99 | Oem grade plastic housing; Polycarbonate lens（55）、Abs plastic housing; Polycarbonate lens（24） | 1 Year（80） |
+| YITAMOTOR | 78 | $99.99–$329.99 | Oem grade plastic housing; Polycarbonate lens（53）、Abs plastic housing; Polycarbonate lens（24） | 1 Year（78） |
 
 ### 农机与通用工具
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| YITAMOTOR | 67 | $79.99–$1,249.99 | Coated welded steel（14）、Alloy steel（9）、Steel（8） | 1 Year（53） |
+| YITAMOTOR | 68 | $79.99–$1,249.99 | Coated welded steel（14）、Steel（9）、Alloy steel（9） | 1 Year（54） |
 
 ### 拖车后视镜
 
@@ -69,7 +69,7 @@
 
 | 品牌 | 件数 | 价格区间 | 常见材质 | 商品页质保写法 |
 | --- | --- | --- | --- | --- |
-| OEDRO | 2 | $159.99–$169.99 |  |  |
+| OEDRO | 2 | $144.00–$153.00 |  |  |
 
 ### 散热器
 
@@ -82,7 +82,7 @@
 以下是官网商品页对自家产品和“别的产品”做的对比表述，原句照录；它们是官网的宣传说法，不是第三方测试。
 
 - The PC lens features higher transmittance than other materials,which provides a clearer & brighter lighting so that you can enjoy a pleasant & safe drive.
-  - 出现在 44 个商品页，例：[OE-AULIAL-0024](<https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html>)；[OE-AULIAL-0025](<https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html>)；[OE-YTLLHL-0136](<https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html>)
+  - 出现在 42 个商品页，例：[OE-AULIAL-0024](<https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html>)；[OE-AULIAL-0025](<https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html>)；[OE-YTLLHL-0136](<https://www.oedro.com/products/yitamotor-headlight-assembly-compatible-with-1994-1999-chevy-ck-1500-2500-3500-head-light-replacement-headlamp-with-corner-lights-black-housing-amber-reflector-pair-p-10187.html>)
 - Functional Quad-Fold Design: More flexible than traditional tri-fold covers, this hard quad-fold design allows up to 3/4 access to your truck bed; It is ideal for hauling bulky tools and outdoor gear
   - 出现在 18 个商品页，例：[OE-YTEPTC-0029](<https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-dodge-ram-2500-3500-2010-2025-with-64-ft-bed-without-rambox-p-8284.html>)；[OE-YTEPTC-0029](<https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-dodge-ram-2500-3500-2010-2025-with-64-ft-bed-without-rambox-p-8284.html>)；[OE-YTEPTC-0034](<https://www.oedro.com/products/yitamotor-low-profile-hard-quad-fold-truck-bed-tonneau-cover-compatible-with-2015-2025-chevy-coloradogmc-canyon-with-52-ft-bed-p-8304.html>)
 - Space-Saving Design: Unlike bulky alternatives, this pickup bed cover's quad-fold design offers a space-saving solution for your truck bed; Quickly access your gear by folding up the cover without losing valuable space
