@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
-  <title>OEDRO 深渊灯 3D 建模包</title>
+  <title>OEDRO 深渊灯 V2 双模演示与 Discord 投票包</title>
   <link rel="icon" href="data:,">
   <style>
     :root {
@@ -19,7 +19,7 @@
       --border-strong: #c8c3b8;
       --oedro: #c44a16;
       --oedro-hover: #a63d10;
-      --oedro-soft: rgba(196, 74, 22, 0.08);
+      --oedro-soft: rgba(196, 74, 22, 0.09);
       --focus: #1d4ed8;
     }
 
@@ -105,7 +105,6 @@
       color: var(--ink-muted);
     }
 
-    /* Full-width 16:9 hero video stage */
     .film-stage {
       width: 100%;
       aspect-ratio: 16 / 9;
@@ -132,7 +131,114 @@
       background: #000 !important;
     }
 
-    /* Wide high-res 16:9 gallery */
+    /* Interactive Dual-Mode Switcher */
+    .compare-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    .compare-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 16px;
+      margin-bottom: 18px;
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .mode-btn {
+      min-height: 42px;
+      padding: 0 18px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--ink);
+      font: 500 15px/1 inherit;
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .mode-btn:hover {
+      background: var(--surface-soft);
+      border-color: var(--ink-muted);
+    }
+
+    .mode-btn[aria-pressed="true"] {
+      background: var(--oedro);
+      border-color: var(--oedro);
+      color: #ffffff;
+    }
+
+    .compare-note {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-muted);
+    }
+
+    .compare-single {
+      position: relative;
+    }
+
+    .compare-single[hidden],
+    .compare-split[hidden] {
+      display: none;
+    }
+
+    .compare-frame {
+      display: block;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--stage);
+      text-decoration: none;
+    }
+
+    .compare-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      background: var(--stage);
+    }
+
+    .compare-caption {
+      margin: 12px 0 0;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .compare-split {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .compare-split figure {
+      margin: 0;
+    }
+
+    .compare-split figcaption {
+      margin-top: 8px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* Mounts & Gallery grids */
+    .mounts-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
     .stills-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -159,6 +265,8 @@
     }
 
     .still-link:focus-visible,
+    .compare-frame:focus-visible,
+    .mode-btn:focus-visible,
     .copy-btn:focus-visible,
     .jump-link:focus-visible {
       outline: 2px solid var(--focus);
@@ -182,7 +290,7 @@
       font-variant-numeric: tabular-nums;
     }
 
-    .still-num {
+    .still-name {
       color: var(--ink);
       font-weight: 600;
       margin-right: 8px;
@@ -277,10 +385,6 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .poll-media--video {
-      grid-template-columns: minmax(0, 520px);
-    }
-
     .poll-thumb {
       margin: 0;
     }
@@ -307,35 +411,6 @@
       margin-top: 6px;
       font-size: 14px;
       color: var(--ink-muted);
-    }
-
-    .poll-video-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px 16px;
-      margin-top: 8px;
-    }
-
-    .jump-link {
-      display: inline-flex;
-      align-items: center;
-      min-height: 36px;
-      padding: 0 12px;
-      border: 1px solid var(--oedro);
-      border-radius: 8px;
-      color: var(--oedro);
-      font-size: 14px;
-      font-weight: 500;
-      text-decoration: none;
-      white-space: nowrap;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-
-    .jump-link:hover {
-      background: var(--oedro);
-      color: #ffffff;
     }
 
     .poll-copy-box {
@@ -387,12 +462,18 @@
         scroll-behavior: auto;
       }
       .still-link,
-      .copy-btn,
-      .jump-link {
+      .mode-btn,
+      .copy-btn {
         transition: none;
       }
       .still-link:hover {
         transform: none;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .mounts-grid {
+        grid-template-columns: minmax(0, 1fr);
       }
     }
 
@@ -421,20 +502,20 @@
         font-size: 19px;
       }
 
-      .stills-grid {
+      .compare-box {
+        padding: 16px;
+      }
+
+      .compare-split,
+      .stills-grid,
+      .poll-media--2,
+      .poll-media--3,
+      .poll-media--4 {
         grid-template-columns: minmax(0, 1fr);
-        gap: 18px;
       }
 
       .poll-card {
         padding: 18px 16px;
-      }
-
-      .poll-media--2,
-      .poll-media--3,
-      .poll-media--4,
-      .poll-media--video {
-        grid-template-columns: minmax(0, 1fr);
       }
 
       .poll-copy-box {
@@ -446,14 +527,14 @@
 <body>
   <main class="page">
     <header class="page-header">
-      <h1 class="page-title">OEDRO 深渊灯 3D 建模包</h1>
+      <h1 class="page-title">OEDRO 深渊灯 V2 双模演示与 Discord 投票包</h1>
       <p class="page-date">2026-12-28</p>
     </header>
 
-    <section class="section" aria-labelledby="multi-vehicle-film">
+    <section class="section" aria-labelledby="dual-mode-film">
       <div class="section-head">
-        <h2 class="section-title" id="multi-vehicle-film">25 秒多车型 3D 大片</h2>
-        <p class="section-spec">25 秒 · 1920×1080 · 24fps · 立体声 -14.0 LUFS｜微距点亮 → 皮卡中网 → 越野林道 → 跨界车库 → 双灯镜面定格</p>
+        <h2 class="section-title" id="dual-mode-film">28 秒双模切换 3D 样片</h2>
+        <p class="section-spec">1920×1080 · 24fps · 立体声 -14.0 LUFS｜夜间工作灯铺路、开关切换深渊光圈、中网/A 柱支架/车顶灯条三套安装位与双灯镜面定格</p>
       </div>
 
       <div class="film-stage">
@@ -462,373 +543,416 @@
           controls
           playsinline
           preload="metadata"
-          poster="img/abyss-25s-poster.jpg"
+          poster="img/abyss-v2-poster.jpg"
           width="1920"
           height="1080"
-          aria-label="OEDRO 深渊灯 25 秒多车型 3D 硬件宣传大片"
+          aria-label="OEDRO 深渊灯 V2 双模 28 秒 3D 演示样片"
         >
-          <source src="video/abyss-multi-vehicle-25s.mp4" type="video/mp4">
+          <source src="video/abyss-dual-mode-v2.mp4" type="video/mp4">
         </video>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="ignition-video">
+    <section class="section" aria-labelledby="dual-mode-compare">
       <div class="section-head">
-        <h2 class="section-title" id="ignition-video">8 秒微距视差亮灯（投票素材）</h2>
-        <p class="section-spec">8 秒 · 1920×1080 · 24fps，聚焦单灯 8 层深渊逐级点亮与视差变化。</p>
+        <h2 class="section-title" id="dual-mode-compare">主灯开 ↔ 深渊氛围模式（同机位对比）</h2>
       </div>
 
-      <div class="film-stage">
-        <video
-          class="film-video"
-          controls
-          playsinline
-          preload="metadata"
-          poster="img/abyss-video-poster.jpg"
-          width="1920"
-          height="1080"
-          aria-label="OEDRO 深渊灯 8 秒 3D 视差亮灯演示视频"
-        >
-          <source src="video/abyss-parallax-demo.mp4" type="video/mp4">
-        </video>
+      <div class="compare-box">
+        <div class="compare-bar">
+          <div class="mode-switch" role="group" aria-label="切换双模演示状态">
+            <button type="button" class="mode-btn" data-mode="beam" aria-pressed="true">主灯开 · 真实铺路照明</button>
+            <button type="button" class="mode-btn" data-mode="abyss" aria-pressed="false">主灯关 · 深渊氛围光圈</button>
+            <button type="button" class="mode-btn" data-mode="split" aria-pressed="false">双图并排对比</button>
+          </div>
+          <p class="compare-note" id="compare-live-note">当前：主灯开（白光工作灯照亮林道，外圈深渊自然稀释）</p>
+        </div>
+
+        <div class="compare-single" id="compare-single-panel" data-lightbox-group="dual-mode-single">
+          <a class="compare-frame" id="compare-single-link" href="img/dual-mode-beam-on.webp">
+            <img
+              id="compare-single-img"
+              src="img/dual-mode-beam-on.webp"
+              width="1920"
+              height="1080"
+              alt="同机位主工作灯开启状态：中间白光光束照亮夜间林道，外圈琥珀深渊被高亮主光自然冲淡"
+              decoding="async"
+              data-lightbox
+            >
+          </a>
+          <p class="compare-caption" id="compare-single-caption">中间 5800K 主工作灯开启，真实白光穿透夜雾照亮前方湿滑林道，外圈深渊光环按真实光学规律被主光冲淡。</p>
+        </div>
+
+        <div class="compare-split" id="compare-split-panel" hidden data-lightbox-group="dual-mode-split">
+          <figure>
+            <a class="compare-frame" href="img/dual-mode-beam-on.webp">
+              <img src="img/dual-mode-beam-on.webp" width="1920" height="1080" alt="主灯开启：白光工作灯铺路，外圈稀释" decoding="async" loading="lazy" data-lightbox>
+            </a>
+            <figcaption>主灯开：高输出白光林道主照明（外圈自然冲淡）</figcaption>
+          </figure>
+          <figure>
+            <a class="compare-frame" href="img/dual-mode-abyss-off.webp">
+              <img src="img/dual-mode-abyss-off.webp" width="1920" height="1080" alt="主灯关闭：中间潜行暗态，外圈 8 层深渊光圈清晰呈现" decoding="async" loading="lazy" data-lightbox>
+            </a>
+            <figcaption>主灯关：露营/黄昏/日行态，8 层深渊隧道清晰通透</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="renders-gallery">
+    <section class="section" aria-labelledby="lineup-mounts">
       <div class="section-head">
-        <h2 class="section-title" id="renders-gallery">多车型 1080p 渲染图（12 张）</h2>
+        <h2 class="section-title" id="lineup-mounts">产品线扩展安装位（中网 / A 柱支架 / 车顶灯条）</h2>
       </div>
 
-      <div class="stills-grid" data-lightbox-group="abyss-renders">
+      <div class="mounts-grid" data-lightbox-group="abyss-mounts">
         <figure class="still-card">
-          <a class="still-link" href="img/01_pickup_front_macro_amber_on.jpg">
-            <img src="img/01_pickup_front_macro_amber_on.jpg" width="1920" height="1080" alt="图 01 皮卡前杠特写，琥珀光深渊灯点亮状态" decoding="async" loading="lazy" data-lightbox>
+          <a class="still-link" href="img/mount-grille.webp">
+            <img src="img/mount-grille.webp" width="1920" height="1080" alt="皮卡中网双灯嵌入式安装效果，夜间湿地面反射琥珀深渊光圈" decoding="async" loading="lazy" data-lightbox>
           </a>
-          <figcaption class="still-caption"><span class="still-num">图 01</span>皮卡前杠特写（琥珀光点亮）</figcaption>
+          <figcaption class="still-caption"><span class="still-name">皮卡中网 / 前杠双灯</span>夜间湿路面反射，保留原厂格栅比例</figcaption>
         </figure>
 
         <figure class="still-card">
-          <a class="still-link" href="img/02_pickup_front_daytime_off.jpg">
-            <img src="img/02_pickup_front_daytime_off.jpg" width="1920" height="1080" alt="图 02 皮卡前杠日间状态，熏黑灯罩熄灭外观" decoding="async" loading="lazy" data-lightbox>
+          <a class="still-link" href="img/mount-ditch-bracket.webp">
+            <img src="img/mount-ditch-bracket.webp" width="1920" height="1080" alt="越野车 A 柱引擎盖支架周围灯，折弯钢支架配合深渊双模灯体" decoding="async" loading="lazy" data-lightbox>
           </a>
-          <figcaption class="still-caption"><span class="still-num">图 02</span>皮卡前杠日间（熏黑熄灭）</figcaption>
+          <figcaption class="still-caption"><span class="still-name">A 柱 / 引擎盖支架周围灯</span>折弯钢支架外倾 16 度，兼顾侧向林道照明与近距深渊辨识</figcaption>
         </figure>
 
         <figure class="still-card">
-          <a class="still-link" href="img/03_pickup_front_macro_white6000k_on.jpg">
-            <img src="img/03_pickup_front_macro_white6000k_on.jpg" width="1920" height="1080" alt="图 03 皮卡前杠特写，6000K 纯白光点亮状态" decoding="async" loading="lazy" data-lightbox>
+          <a class="still-link" href="img/mount-roof-bar.webp">
+            <img src="img/mount-roof-bar.webp" width="1920" height="1080" alt="越野车顶行李架 4 灯位深渊灯条，配合 A 柱支架灯形成完整家族前脸" decoding="async" loading="lazy" data-lightbox>
           </a>
-          <figcaption class="still-caption"><span class="still-num">图 03</span>皮卡前杠特写（6000K 白光）</figcaption>
-        </figure>
-
-        <figure class="still-card">
-          <a class="still-link" href="img/04_pickup_34_dusk_full_build.jpg">
-            <img src="img/04_pickup_34_dusk_full_build.jpg" width="1920" height="1080" alt="图 04 全尺寸皮卡黄昏四分之三视角，前杠双灯点亮" decoding="async" loading="lazy" data-lightbox>
-          </a>
-          <figcaption class="still-caption"><span class="still-num">图 04</span>全尺寸皮卡整车（前杠双灯）</figcaption>
-        </figure>
-
-        <figure class="still-card">
-          <a class="still-link" href="img/05_suv_front_bumper_trail_dusk.jpg">
-            <img src="img/05_suv_front_bumper_trail_dusk.jpg" width="1920" height="1080" alt="图 05 越野 SUV 林道黄昏整车效果，前杠嵌装深渊灯" decoding="async" loading="lazy" data-lightbox>
-          </a>
-          <figcaption class="still-caption"><span class="still-num">图 05</span>越野 SUV 整车（林道黄昏）</figcaption>
-        </figure>
-
-        <figure class="still-card">
-          <a class="still-link" href="img/06_suv_running_board_step_abyss.jpg">
-            <img src="img/06_suv_running_board_step_abyss.jpg" width="1920" height="1080" alt="图 06 SUV 脚踏板嵌入式深渊迎宾灯，琥珀光照亮湿地面" decoding="async" loading="lazy" data-lightbox>
-          </a>
-          <figcaption class="still-caption"><span class="still-num">图 06</span>SUV 脚踏迎宾灯（琥珀光）</figcaption>
-        </figure>
-
-        <figure class="still-card">
-          <a class="still-link" href="img/07_suv_running_board_violet_show.jpg">
-            <img src="img/07_suv_running_board_violet_show.jpg" width="1920" height="1080" alt="图 07 SUV 脚踏板嵌入式深渊迎宾灯，展示紫光版本" decoding="async" loading="lazy" data-lightbox>
-          </a>
-          <figcaption class="still-caption"><span class="still-num">图 07</span>SUV 脚踏迎宾灯（展示紫光）</figcaption>
-        </figure>
-
-        <figure class="still-card">
-          <a class="still-link" href="img/08_pickup_grille_pair_night.jpg">
-            <img src="img/08_pickup_grille_pair_night.jpg" width="1920" height="1080" alt="图 08 皮卡中网双灯嵌入式安装，夜间车库效果" decoding="async" loading="lazy" data-lightbox>
-          </a>
-          <figcaption class="still-caption"><span class="still-num">图 08</span>皮卡中网双灯（夜间车库）</figcaption>
-        </figure>
-
-        <figure class="still-card">
-          <a class="still-link" href="img/09_pickup_rear_bumper_red_fmvss108.jpg">
-            <img src="img/09_pickup_rear_bumper_red_fmvss108.jpg" width="1920" height="1080" alt="图 09 皮卡后杠双侧红光深渊灯，与尾灯呼应" decoding="async" loading="lazy" data-lightbox>
-          </a>
-          <figcaption class="still-caption"><span class="still-num">图 09</span>皮卡后杠红光（尾灯联动）</figcaption>
-        </figure>
-
-        <figure class="still-card">
-          <a class="still-link" href="img/10_pickup_chase_rack_side_dusk.jpg">
-            <img src="img/10_pickup_chase_rack_side_dusk.jpg" width="1920" height="1080" alt="图 10 皮卡货箱龙门架侧板嵌装琥珀光深渊灯，日落逆光" decoding="async" loading="lazy" data-lightbox>
-          </a>
-          <figcaption class="still-caption"><span class="still-num">图 10</span>皮卡货箱龙门架侧装（日落）</figcaption>
-        </figure>
-
-        <figure class="still-card">
-          <a class="still-link" href="img/11_sedan_lower_fog_night_rain.jpg">
-            <img src="img/11_sedan_lower_fog_night_rain.jpg" width="1920" height="1080" alt="图 11 运动轿车前雾灯位安装深渊灯，城市雨夜湿路面反光" decoding="async" loading="lazy" data-lightbox>
-          </a>
-          <figcaption class="still-caption"><span class="still-num">图 11</span>运动轿车前雾灯位（雨夜）</figcaption>
-        </figure>
-
-        <figure class="still-card">
-          <a class="still-link" href="img/12_crossover_urban_garage_34.jpg">
-            <img src="img/12_crossover_urban_garage_34.jpg" width="1920" height="1080" alt="图 12 城市跨界 SUV 地下车库四分之三视角，前杠装深渊灯" decoding="async" loading="lazy" data-lightbox>
-          </a>
-          <figcaption class="still-caption"><span class="still-num">图 12</span>城市跨界 SUV（地下车库）</figcaption>
+          <figcaption class="still-caption"><span class="still-name">车顶行李架 4 灯位深渊灯条</span>高置远射主照明叠加 4 组联动深渊光圈</figcaption>
         </figure>
       </div>
     </section>
 
     <section class="section" aria-labelledby="discord-polls">
       <div class="section-head">
-        <h2 class="section-title" id="discord-polls">Discord 投票文案（6 期）</h2>
+        <h2 class="section-title" id="discord-polls">Discord 内部投票包（6 期）</h2>
+        <p class="section-spec">仅限 OEDRO Discord 社群内部小范围复测使用，不发公开社媒与广告；英文文案均已通过 OEDRO voice_gate 机检</p>
       </div>
 
       <div class="polls-list">
         <article class="poll-card" aria-labelledby="poll-1">
           <div class="poll-top">
             <div class="poll-heading-group">
-              <h3 class="poll-title" id="poll-1">第 1 期：熏黑灯罩熄灯质感</h3>
-              <span class="poll-day">Day 0（首日发布）</span>
+              <h3 class="poll-title" id="poll-1">第 1 期：双模光学取舍接受度</h3>
+              <span class="poll-day">Day 0</span>
             </div>
             <button type="button" class="copy-btn" data-copy-target="copy-poll-1">复制英文</button>
           </div>
 
           <div class="poll-media poll-media--2" data-lightbox-group="poll-1">
             <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/01_pickup_front_macro_amber_on.jpg">
-                <img src="img/01_pickup_front_macro_amber_on.jpg" width="1920" height="1080" alt="第 1 期配图：图 01 琥珀光点亮" decoding="async" loading="lazy">
+              <a class="poll-thumb-link" href="img/dual-mode-beam-on.webp">
+                <img src="img/dual-mode-beam-on.webp" width="1920" height="1080" alt="第 1 期配图：主工作灯开启状态" decoding="async" loading="lazy" data-lightbox>
               </a>
-              <figcaption class="poll-thumb-label">图 01 琥珀光点亮</figcaption>
+              <figcaption class="poll-thumb-label">主灯开（真实白光铺路）</figcaption>
             </figure>
             <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/02_pickup_front_daytime_off.jpg">
-                <img src="img/02_pickup_front_daytime_off.jpg" width="1920" height="1080" alt="第 1 期配图：图 02 日间熏黑熄灭" decoding="async" loading="lazy">
+              <a class="poll-thumb-link" href="img/dual-mode-abyss-off.webp">
+                <img src="img/dual-mode-abyss-off.webp" width="1920" height="1080" alt="第 1 期配图：主灯关闭后的深渊光圈状态" decoding="async" loading="lazy" data-lightbox>
               </a>
-              <figcaption class="poll-thumb-label">图 02 日间熏黑熄灭</figcaption>
+              <figcaption class="poll-thumb-label">主灯关（深渊氛围光圈）</figcaption>
             </figure>
           </div>
 
           <div class="poll-copy-box" id="copy-poll-1">
-            <p class="poll-caption-en">Here's the Abyss concept lit at dusk and switched off in daylight.</p>
-            <p class="poll-question-en">Does the smoked lens pass your lights-off test?</p>
+            <p class="poll-caption-en">In real life, the center white worklight beam washes out the amber Abyss ring while it's on, and the deep Abyss halo takes over once you switch the main beam off at camp or dusk.</p>
+            <p class="poll-question-en">Does that dual-mode setup work for how you'd actually run these?</p>
             <ol class="poll-options">
-              <li>Yep, I'd run it</li>
-              <li>I'm on the fence</li>
-              <li>I'd pass</li>
+              <li>Yes, bright trail beam first and Abyss halo parked</li>
+              <li>I'd want the Abyss ring brighter alongside the main beam</li>
+              <li>I only care about the white worklight output</li>
+              <li>Not my style either way</li>
             </ol>
           </div>
-          <p class="poll-gist"><strong>中文大意：</strong>对比黄昏亮灯与白天熄灯效果，测用户是否接受熏黑灯罩关灯后的外观。</p>
+          <p class="poll-gist"><strong>中文对照：</strong>如实告知主灯开启时会冲淡深渊圈、露营或黄昏关主灯后深渊光圈绽放，测车主是否接受这套双模实用逻辑。</p>
         </article>
 
         <article class="poll-card" aria-labelledby="poll-2">
           <div class="poll-top">
             <div class="poll-heading-group">
-              <h3 class="poll-title" id="poll-2">第 2 期：琥珀光 vs 6000K 白光</h3>
+              <h3 class="poll-title" id="poll-2">第 2 期：下一批优先扩展安装位</h3>
               <span class="poll-day">Day 2</span>
             </div>
             <button type="button" class="copy-btn" data-copy-target="copy-poll-2">复制英文</button>
           </div>
 
-          <div class="poll-media poll-media--2" data-lightbox-group="poll-2">
+          <div class="poll-media poll-media--3" data-lightbox-group="poll-2">
             <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/01_pickup_front_macro_amber_on.jpg">
-                <img src="img/01_pickup_front_macro_amber_on.jpg" width="1920" height="1080" alt="第 2 期配图：图 01 琥珀光" decoding="async" loading="lazy">
+              <a class="poll-thumb-link" href="img/mount-grille.webp">
+                <img src="img/mount-grille.webp" width="1920" height="1080" alt="第 2 期配图：皮卡中网双灯" decoding="async" loading="lazy" data-lightbox>
               </a>
-              <figcaption class="poll-thumb-label">图 01 琥珀光</figcaption>
+              <figcaption class="poll-thumb-label">中网双灯</figcaption>
             </figure>
             <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/03_pickup_front_macro_white6000k_on.jpg">
-                <img src="img/03_pickup_front_macro_white6000k_on.jpg" width="1920" height="1080" alt="第 2 期配图：图 03 6000K 白光" decoding="async" loading="lazy">
+              <a class="poll-thumb-link" href="img/mount-ditch-bracket.webp">
+                <img src="img/mount-ditch-bracket.webp" width="1920" height="1080" alt="第 2 期配图：A 柱支架周围灯" decoding="async" loading="lazy" data-lightbox>
               </a>
-              <figcaption class="poll-thumb-label">图 03 6000K 白光</figcaption>
+              <figcaption class="poll-thumb-label">A 柱支架灯</figcaption>
+            </figure>
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/mount-roof-bar.webp">
+                <img src="img/mount-roof-bar.webp" width="1920" height="1080" alt="第 2 期配图：车顶行李架灯条" decoding="async" loading="lazy" data-lightbox>
+              </a>
+              <figcaption class="poll-thumb-label">车顶灯条</figcaption>
             </figure>
           </div>
 
           <div class="poll-copy-box" id="copy-poll-2">
-            <p class="poll-caption-en">All we changed on this Abyss mockup was the light color.</p>
-            <p class="poll-question-en">Which color would you run on your rig?</p>
+            <p class="poll-caption-en">We're planning where this dual-mode Abyss family should go next after the front bumper, and we'd love your take.</p>
+            <p class="poll-question-en">Which mount would you bolt on your rig first?</p>
             <ol class="poll-options">
-              <li>Amber</li>
-              <li>6000K white</li>
+              <li>Grille pods</li>
+              <li>A-pillar ditch bracket pods</li>
+              <li>Roof rack light bar</li>
+              <li>Rear chase lights</li>
             </ol>
           </div>
-          <p class="poll-gist"><strong>中文大意：</strong>同角度仅切换光色，测车主更偏爱琥珀光还是 6000K 纯白光。</p>
+          <p class="poll-gist"><strong>中文对照：</strong>直接对标车顶灯、A 柱支架灯、中网灯与后部追光灯，排出前杠之后第一顺位扩展产品。</p>
         </article>
 
         <article class="poll-card" aria-labelledby="poll-3">
           <div class="poll-top">
             <div class="poll-heading-group">
-              <h3 class="poll-title" id="poll-3">第 3 期：深渊隧道深度偏好</h3>
-              <span class="poll-day">Day 5</span>
+              <h3 class="poll-title" id="poll-3">第 3 期：深渊氛围光圈光色偏好</h3>
+              <span class="poll-day">Day 4</span>
             </div>
             <button type="button" class="copy-btn" data-copy-target="copy-poll-3">复制英文</button>
           </div>
 
-          <div class="poll-media poll-media--video">
+          <div class="poll-media poll-media--2" data-lightbox-group="poll-3">
             <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/abyss-video-poster.jpg">
-                <img src="img/abyss-video-poster.jpg" width="1920" height="1080" alt="第 3 期配图：8 秒 3D 视差亮灯视频封面帧" decoding="async" loading="lazy">
+              <a class="poll-thumb-link" href="img/01_pickup_front_macro_amber_on.jpg">
+                <img src="img/01_pickup_front_macro_amber_on.jpg" width="1920" height="1080" alt="第 3 期配图：琥珀光深渊光圈特写" decoding="async" loading="lazy" data-lightbox>
               </a>
-              <div class="poll-video-row">
-                <figcaption class="poll-thumb-label">配套素材：8 秒 3D 视差亮灯视频</figcaption>
-                <a class="jump-link" href="#ignition-video">跳回页首播放视频</a>
-              </div>
+              <figcaption class="poll-thumb-label">琥珀光圈</figcaption>
+            </figure>
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/03_pickup_front_macro_white6000k_on.jpg">
+                <img src="img/03_pickup_front_macro_white6000k_on.jpg" width="1920" height="1080" alt="第 3 期配图：6000K 纯白深渊光圈特写" decoding="async" loading="lazy" data-lightbox>
+              </a>
+              <figcaption class="poll-thumb-label">纯白光圈</figcaption>
             </figure>
           </div>
 
           <div class="poll-copy-box" id="copy-poll-3">
-            <p class="poll-caption-en">Watch the back ring as the camera moves in this 3D render of the Abyss light.</p>
-            <p class="poll-question-en">How much of that tunnel effect would you want on your bumper?</p>
+            <p class="poll-caption-en">With the main worklight off at dusk or camp, the outer Abyss ring becomes the signature look.</p>
+            <p class="poll-question-en">Which halo color would you run?</p>
             <ol class="poll-options">
-              <li>I'd run it as shown</li>
-              <li>I'd tone it down</li>
-              <li>I'd skip it</li>
+              <li>Amber</li>
+              <li>Crisp white</li>
+              <li>Ice blue</li>
+              <li>Switchable color</li>
             </ol>
           </div>
-          <p class="poll-gist"><strong>中文大意：</strong>配 8 秒 3D 视差演示视频，看用户想要原版深渊层深效果还是调弱一些。</p>
+          <p class="poll-gist"><strong>中文对照：</strong>关主灯进入氛围态时，测用户更偏爱琥珀、纯白、冰蓝还是可切换多色光圈。</p>
         </article>
 
         <article class="poll-card" aria-labelledby="poll-4">
           <div class="poll-top">
             <div class="poll-heading-group">
-              <h3 class="poll-title" id="poll-4">第 4 期：最搭车型投票</h3>
-              <span class="poll-day">Day 7</span>
+              <h3 class="poll-title" id="poll-4">第 4 期：车主车型与加装意愿</h3>
+              <span class="poll-day">Day 6</span>
             </div>
             <button type="button" class="copy-btn" data-copy-target="copy-poll-4">复制英文</button>
           </div>
 
-          <div class="poll-media poll-media--4" data-lightbox-group="poll-4">
+          <div class="poll-media poll-media--2" data-lightbox-group="poll-4">
             <figure class="poll-thumb">
               <a class="poll-thumb-link" href="img/04_pickup_34_dusk_full_build.jpg">
-                <img src="img/04_pickup_34_dusk_full_build.jpg" width="1920" height="1080" alt="第 4 期配图：图 04 全尺寸皮卡" decoding="async" loading="lazy">
+                <img src="img/04_pickup_34_dusk_full_build.jpg" width="1920" height="1080" alt="第 4 期配图：全尺寸皮卡整车" decoding="async" loading="lazy" data-lightbox>
               </a>
-              <figcaption class="poll-thumb-label">图 04 全尺寸皮卡</figcaption>
+              <figcaption class="poll-thumb-label">全尺寸皮卡</figcaption>
             </figure>
             <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/05_suv_front_bumper_trail_dusk.jpg">
-                <img src="img/05_suv_front_bumper_trail_dusk.jpg" width="1920" height="1080" alt="第 4 期配图：图 05 越野 SUV" decoding="async" loading="lazy">
+              <a class="poll-thumb-link" href="img/mount-roof-bar.webp">
+                <img src="img/mount-roof-bar.webp" width="1920" height="1080" alt="第 4 期配图：越野 SUV 支架与车顶套装" decoding="async" loading="lazy" data-lightbox>
               </a>
-              <figcaption class="poll-thumb-label">图 05 越野 SUV</figcaption>
-            </figure>
-            <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/11_sedan_lower_fog_night_rain.jpg">
-                <img src="img/11_sedan_lower_fog_night_rain.jpg" width="1920" height="1080" alt="第 4 期配图：图 11 运动轿车" decoding="async" loading="lazy">
-              </a>
-              <figcaption class="poll-thumb-label">图 11 运动轿车</figcaption>
-            </figure>
-            <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/12_crossover_urban_garage_34.jpg">
-                <img src="img/12_crossover_urban_garage_34.jpg" width="1920" height="1080" alt="第 4 期配图：图 12 城市跨界 SUV" decoding="async" loading="lazy">
-              </a>
-              <figcaption class="poll-thumb-label">图 12 城市跨界 SUV</figcaption>
+              <figcaption class="poll-thumb-label">越野 SUV 整车扩展</figcaption>
             </figure>
           </div>
 
           <div class="poll-copy-box" id="copy-poll-4">
-            <p class="poll-question-en">Which ride wears the Abyss lights best?</p>
+            <p class="poll-caption-en">We're deciding which trucks and SUVs should get custom fitment brackets first, and every vote helps us get the lineup right!</p>
+            <p class="poll-question-en">What do you drive, and would you run dual-mode Abyss pods on it?</p>
             <ol class="poll-options">
-              <li>Full-size pickup</li>
-              <li>Trail SUV</li>
-              <li>Sport sedan</li>
-              <li>Urban crossover</li>
+              <li>Full-size pickup, count me in</li>
+              <li>Mid-size truck or trail SUV, count me in</li>
+              <li>Daily SUV or crossover, maybe</li>
+              <li>I'd skip auxiliary pods on my rig</li>
             </ol>
           </div>
-          <p class="poll-gist"><strong>中文大意：</strong>四车同台（全尺寸皮卡、越野 SUV、运动轿车、城市跨界车），投出最搭深渊灯的车型。</p>
+          <p class="poll-gist"><strong>中文对照：</strong>按车型细分统计首批专车专用支架的开模优先级与真实装车意愿。</p>
         </article>
 
         <article class="poll-card" aria-labelledby="poll-5">
           <div class="poll-top">
             <div class="poll-heading-group">
-              <h3 class="poll-title" id="poll-5">第 5 期：前杠之外的安装位</h3>
-              <span class="poll-day">Day 10</span>
+              <h3 class="poll-title" id="poll-5">第 5 期：照明性能与深渊美学权重</h3>
+              <span class="poll-day">Day 8</span>
             </div>
             <button type="button" class="copy-btn" data-copy-target="copy-poll-5">复制英文</button>
           </div>
 
-          <div class="poll-media poll-media--3" data-lightbox-group="poll-5">
+          <div class="poll-media poll-media--2" data-lightbox-group="poll-5">
             <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/08_pickup_grille_pair_night.jpg">
-                <img src="img/08_pickup_grille_pair_night.jpg" width="1920" height="1080" alt="第 5 期配图：图 08 皮卡中网双灯" decoding="async" loading="lazy">
+              <a class="poll-thumb-link" href="img/dual-mode-beam-on.webp">
+                <img src="img/dual-mode-beam-on.webp" width="1920" height="1080" alt="第 5 期配图：功能照明优先视角" decoding="async" loading="lazy" data-lightbox>
               </a>
-              <figcaption class="poll-thumb-label">图 08 前中网</figcaption>
+              <figcaption class="poll-thumb-label">功能照明铺路表现</figcaption>
             </figure>
             <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/09_pickup_rear_bumper_red_fmvss108.jpg">
-                <img src="img/09_pickup_rear_bumper_red_fmvss108.jpg" width="1920" height="1080" alt="第 5 期配图：图 09 皮卡后杠红光" decoding="async" loading="lazy">
+              <a class="poll-thumb-link" href="img/02_pickup_front_daytime_off.jpg">
+                <img src="img/02_pickup_front_daytime_off.jpg" width="1920" height="1080" alt="第 5 期配图：白天熄灯熏黑潜行外观" decoding="async" loading="lazy" data-lightbox>
               </a>
-              <figcaption class="poll-thumb-label">图 09 后杠红光</figcaption>
-            </figure>
-            <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/10_pickup_chase_rack_side_dusk.jpg">
-                <img src="img/10_pickup_chase_rack_side_dusk.jpg" width="1920" height="1080" alt="第 5 期配图：图 10 皮卡货箱龙门架侧装" decoding="async" loading="lazy">
-              </a>
-              <figcaption class="poll-thumb-label">图 10 货箱龙门架</figcaption>
+              <figcaption class="poll-thumb-label">日间熄灯熏黑质感</figcaption>
             </figure>
           </div>
 
           <div class="poll-copy-box" id="copy-poll-5">
-            <p class="poll-question-en">Besides the front bumper, where would you mount a pair of Abyss lights on your truck?</p>
+            <p class="poll-caption-en">If our engineers have to trade a little housing depth between the center projector and the outer infinity ring, we want your call.</p>
+            <p class="poll-question-en">What matters more when you buy auxiliary pods?</p>
             <ol class="poll-options">
-              <li>Front grille</li>
-              <li>Rear bumper with red lights</li>
-              <li>Bed chase rack</li>
+              <li>Maximum real trail throw first</li>
+              <li>Balanced worklight beam and clean Abyss halo</li>
+              <li>Distinctive Abyss look for meets and camp</li>
+              <li>Clean stealth look when switched off</li>
             </ol>
           </div>
-          <p class="poll-gist"><strong>中文大意：</strong>除前杠外，测皮卡车主最想加装在前中网、红光后杠还是货箱龙门架。</p>
+          <p class="poll-gist"><strong>中文对照：</strong>让车主在灯壳深度受限时替工程团队拍板：铺路照度优先、性能与光圈平衡，还是露营辨识度/熄灯潜行感优先。</p>
         </article>
 
         <article class="poll-card" aria-labelledby="poll-6">
           <div class="poll-top">
             <div class="poll-heading-group">
-              <h3 class="poll-title" id="poll-6">第 6 期：脚踏迎宾灯配色</h3>
-              <span class="poll-day">Day 12</span>
+              <h3 class="poll-title" id="poll-6">第 6 期：单灯定价与套装购买意愿</h3>
+              <span class="poll-day">Day 10</span>
             </div>
             <button type="button" class="copy-btn" data-copy-target="copy-poll-6">复制英文</button>
           </div>
 
-          <div class="poll-media poll-media--2" data-lightbox-group="poll-6">
-            <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/06_suv_running_board_step_abyss.jpg">
-                <img src="img/06_suv_running_board_step_abyss.jpg" width="1920" height="1080" alt="第 6 期配图：图 06 脚踏迎宾灯琥珀光" decoding="async" loading="lazy">
-              </a>
-              <figcaption class="poll-thumb-label">图 06 琥珀光</figcaption>
-            </figure>
-            <figure class="poll-thumb">
-              <a class="poll-thumb-link" href="img/07_suv_running_board_violet_show.jpg">
-                <img src="img/07_suv_running_board_violet_show.jpg" width="1920" height="1080" alt="第 6 期配图：图 07 脚踏迎宾灯展示紫光" decoding="async" loading="lazy">
-              </a>
-              <figcaption class="poll-thumb-label">图 07 展示紫光</figcaption>
-            </figure>
-          </div>
-
           <div class="poll-copy-box" id="copy-poll-6">
-            <p class="poll-caption-en">It's dark, and the one puddle in the parking lot is right under your door.</p>
-            <p class="poll-question-en">Which Abyss lights would you pick for your running boards?</p>
+            <p class="poll-caption-en">Last poll for this round, and we're really glad you're weighing in on the kit options!</p>
+            <p class="poll-question-en">How would you rather buy a dual-mode Abyss setup?</p>
             <ol class="poll-options">
-              <li>Amber</li>
-              <li>Violet</li>
-              <li>I'd skip the step lights</li>
+              <li>Single pair of pods under 150 dollars</li>
+              <li>Pods with vehicle-specific bracket and harness kit</li>
+              <li>Full matched bundle with ditch pods and roof bar</li>
+              <li>Waiting to see real trail night footage first</li>
             </ol>
           </div>
-          <p class="poll-gist"><strong>中文大意：</strong>切入雨夜车门积水场景，测脚踏迎宾灯更选琥珀光、展示紫光还是不装。</p>
+          <p class="poll-gist"><strong>中文对照：</strong>摸底车主最愿意买单的 SKU 形态：150 美元内单对灯、含专车支架与线束的完整套装、A 柱+车顶全家桶，或观望实车夜拍表现。</p>
         </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="vehicle-gallery">
+      <div class="section-head">
+        <h2 class="section-title" id="vehicle-gallery">多车型与细节参考图（6 张精选）</h2>
+      </div>
+
+      <div class="stills-grid" data-lightbox-group="abyss-renders">
+        <figure class="still-card">
+          <a class="still-link" href="img/01_pickup_front_macro_amber_on.jpg">
+            <img src="img/01_pickup_front_macro_amber_on.jpg" width="1920" height="1080" alt="皮卡前杠特写，琥珀光深渊灯点亮状态" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-name">前杠特写</span>琥珀光 8 层无限镜点亮</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/02_pickup_front_daytime_off.jpg">
+            <img src="img/02_pickup_front_daytime_off.jpg" width="1920" height="1080" alt="皮卡前杠日间状态，熏黑灯罩熄灭外观" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-name">日间熄灯</span>熏黑灯罩潜行外观</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/03_pickup_front_macro_white6000k_on.jpg">
+            <img src="img/03_pickup_front_macro_white6000k_on.jpg" width="1920" height="1080" alt="皮卡前杠特写，6000K 纯白光深渊光圈" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-name">光色对照</span>6000K 纯白深渊光圈</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/04_pickup_34_dusk_full_build.jpg">
+            <img src="img/04_pickup_34_dusk_full_build.jpg" width="1920" height="1080" alt="全尺寸皮卡黄昏四分之三视角，前杠双灯点亮" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-name">全尺寸皮卡</span>前杠双灯整车比例</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/09_pickup_rear_bumper_red_fmvss108.jpg">
+            <img src="img/09_pickup_rear_bumper_red_fmvss108.jpg" width="1920" height="1080" alt="皮卡后杠双侧红光深渊灯，与尾灯呼应" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-name">后杠红光</span>合规红光尾灯联动参考</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/10_pickup_chase_rack_side_dusk.jpg">
+            <img src="img/10_pickup_chase_rack_side_dusk.jpg" width="1920" height="1080" alt="皮卡货箱龙门架侧板嵌装琥珀光深渊灯" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-name">货箱龙门架</span>后部追光支架位参考</figcaption>
+        </figure>
       </div>
     </section>
   </main>
 
   <script>
     (() => {
+      // Interactive Dual-Mode Switcher
+      const MODES = {
+        beam: {
+          src: 'img/dual-mode-beam-on.webp',
+          alt: '同机位主工作灯开启状态：中间白光光束照亮夜间林道，外圈琥珀深渊被高亮主光自然冲淡',
+          note: '当前：主灯开（白光工作灯照亮林道，外圈深渊自然稀释）',
+          caption: '中间 5800K 主工作灯开启，真实白光穿透夜雾照亮前方湿滑林道，外圈深渊光环按真实光学规律被主光冲淡。',
+        },
+        abyss: {
+          src: 'img/dual-mode-abyss-off.webp',
+          alt: '同机位主灯关闭状态：中间透镜暗态潜行，外圈 8 层琥珀深渊隧道清晰通透',
+          note: '当前：主灯关（露营/黄昏/日行态，8 层深渊光圈清晰呈现）',
+          caption: '关闭中间主照明后，中央投射透镜退回深邃熏黑态，外圈 8 层无限镜深渊光圈清晰绽放。',
+        },
+      };
+
+      const modeBtns = [...document.querySelectorAll('.mode-btn')];
+      const singlePanel = document.getElementById('compare-single-panel');
+      const splitPanel = document.getElementById('compare-split-panel');
+      const singleLink = document.getElementById('compare-single-link');
+      const singleImg = document.getElementById('compare-single-img');
+      const liveNote = document.getElementById('compare-live-note');
+      const singleCaption = document.getElementById('compare-single-caption');
+
+      modeBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const m = btn.dataset.mode;
+          modeBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+          if (m === 'split') {
+            singlePanel.hidden = true;
+            splitPanel.hidden = false;
+            liveNote.textContent = '当前：双图并排对比（左：主灯开铺路｜右：主灯关深渊光圈）';
+          } else {
+            const cfg = MODES[m];
+            if (!cfg) return;
+            splitPanel.hidden = true;
+            singlePanel.hidden = false;
+            singleLink.href = cfg.src;
+            singleImg.src = cfg.src;
+            singleImg.alt = cfg.alt;
+            liveNote.textContent = cfg.note;
+            singleCaption.textContent = cfg.caption;
+          }
+        });
+      });
+
       document.addEventListener('keydown', (e) => {
         if (e.key !== 'Enter' && e.key !== ' ') return;
-        const link = e.target instanceof Element ? e.target.closest('a.still-link, a.poll-thumb-link') : null;
+        const link = e.target instanceof Element ? e.target.closest('a.still-link, a.poll-thumb-link, a.compare-frame') : null;
         const img = link ? link.querySelector('img') : null;
         if (!img) return;
         e.preventDefault();
