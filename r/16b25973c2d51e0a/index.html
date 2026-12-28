@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>OEDRO 深渊灯 3D 建模包</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --bg: #f5f4f0;
+      --surface: #fcfbf8;
+      --surface-soft: #efede7;
+      --stage: #111316;
+      --ink: #191c1f;
+      --ink-muted: #4d545e;
+      --border: #e2dfd7;
+      --border-strong: #c8c3b8;
+      --oedro: #c44a16;
+      --oedro-hover: #a63d10;
+      --oedro-soft: rgba(196, 74, 22, 0.08);
+      --focus: #1d4ed8;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 40px 28px 88px;
+    }
+
+    .page-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px 24px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .page-title {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 650;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .page-date {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .section {
+      padding-top: 48px;
+    }
+
+    .section + .section {
+      margin-top: 56px;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-head {
+      margin-bottom: 22px;
+      padding-left: 14px;
+      border-left: 3px solid var(--oedro);
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 650;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .section-spec {
+      margin: 8px 0 0;
+      font-size: 15px;
+      color: var(--ink-muted);
+    }
+
+    /* Full-width 16:9 hero video stage */
+    .film-stage {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--stage);
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .film-video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: var(--stage);
+    }
+
+    video:fullscreen,
+    video:-webkit-full-screen {
+      object-fit: contain !important;
+      width: 100% !important;
+      height: 100% !important;
+      aspect-ratio: auto !important;
+      background: #000 !important;
+    }
+
+    /* Wide high-res 16:9 gallery */
+    .stills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .still-card {
+      margin: 0;
+    }
+
+    .still-link {
+      display: block;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--stage);
+      text-decoration: none;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+
+    .still-link:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+
+    .still-link:focus-visible,
+    .copy-btn:focus-visible,
+    .jump-link:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .still-link img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      background: var(--stage);
+    }
+
+    .still-caption {
+      margin-top: 8px;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .still-num {
+      color: var(--ink);
+      font-weight: 600;
+      margin-right: 8px;
+    }
+
+    /* Discord polls section */
+    .polls-list {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
+    }
+
+    .poll-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .poll-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 16px;
+      margin-bottom: 18px;
+    }
+
+    .poll-heading-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px 14px;
+      min-width: 0;
+    }
+
+    .poll-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 650;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .poll-day {
+      font-size: 14px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .copy-btn {
+      flex: 0 0 auto;
+      min-height: 40px;
+      padding: 0 16px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--ink);
+      font: 500 14px/1 inherit;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--surface-soft);
+      border-color: var(--ink-muted);
+    }
+
+    .copy-btn[data-state="copied"] {
+      background: var(--oedro);
+      border-color: var(--oedro);
+      color: #ffffff;
+    }
+
+    .poll-media {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .poll-media--2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .poll-media--3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .poll-media--4 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .poll-media--video {
+      grid-template-columns: minmax(0, 520px);
+    }
+
+    .poll-thumb {
+      margin: 0;
+    }
+
+    .poll-thumb-link {
+      display: block;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--stage);
+      text-decoration: none;
+    }
+
+    .poll-thumb-link img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      background: var(--stage);
+    }
+
+    .poll-thumb-label {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .poll-video-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      margin-top: 8px;
+    }
+
+    .jump-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 0 12px;
+      border: 1px solid var(--oedro);
+      border-radius: 8px;
+      color: var(--oedro);
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .jump-link:hover {
+      background: var(--oedro);
+      color: #ffffff;
+    }
+
+    .poll-copy-box {
+      padding: 18px 20px;
+      border-radius: 8px;
+      background: var(--surface-soft);
+      border-left: 3px solid var(--oedro);
+    }
+
+    .poll-caption-en {
+      margin: 0 0 8px;
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+    }
+
+    .poll-question-en {
+      margin: 0 0 12px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+      color: var(--ink);
+    }
+
+    .poll-options {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      gap: 6px;
+      font-size: 15px;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+
+    .poll-gist {
+      margin: 14px 0 0;
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+    }
+
+    .poll-gist strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .still-link,
+      .copy-btn,
+      .jump-link {
+        transition: none;
+      }
+      .still-link:hover {
+        transform: none;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        padding: 64px 16px 56px;
+      }
+
+      .page-header {
+        padding-bottom: 16px;
+      }
+
+      .page-title {
+        font-size: 23px;
+      }
+
+      .section {
+        padding-top: 36px;
+      }
+
+      .section + .section {
+        margin-top: 40px;
+      }
+
+      .section-title {
+        font-size: 19px;
+      }
+
+      .stills-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+      }
+
+      .poll-card {
+        padding: 18px 16px;
+      }
+
+      .poll-media--2,
+      .poll-media--3,
+      .poll-media--4,
+      .poll-media--video {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .poll-copy-box {
+        padding: 14px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <h1 class="page-title">OEDRO 深渊灯 3D 建模包</h1>
+      <p class="page-date">2026-12-28</p>
+    </header>
+
+    <section class="section" aria-labelledby="ignition-video">
+      <div class="section-head">
+        <h2 class="section-title" id="ignition-video">3D 视差亮灯视频</h2>
+        <p class="section-spec">8 秒 1920×1080 24fps，已做响度匹配，展示多环视差与点亮过程。</p>
+      </div>
+
+      <div class="film-stage">
+        <video
+          class="film-video"
+          controls
+          playsinline
+          preload="metadata"
+          poster="img/abyss-video-poster.jpg"
+          width="1920"
+          height="1080"
+          aria-label="OEDRO 深渊灯 8 秒 3D 视差亮灯演示视频"
+        >
+          <source src="video/abyss-parallax-demo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="renders-gallery">
+      <div class="section-head">
+        <h2 class="section-title" id="renders-gallery">多车型 1080p 渲染图（12 张）</h2>
+      </div>
+
+      <div class="stills-grid" data-lightbox-group="abyss-renders">
+        <figure class="still-card">
+          <a class="still-link" href="img/01_pickup_front_macro_amber_on.jpg">
+            <img src="img/01_pickup_front_macro_amber_on.jpg" width="1920" height="1080" alt="图 01 皮卡前杠特写，琥珀光深渊灯点亮状态" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-num">图 01</span>皮卡前杠特写（琥珀光点亮）</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/02_pickup_front_daytime_off.jpg">
+            <img src="img/02_pickup_front_daytime_off.jpg" width="1920" height="1080" alt="图 02 皮卡前杠日间状态，熏黑灯罩熄灭外观" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-num">图 02</span>皮卡前杠日间（熏黑熄灭）</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/03_pickup_front_macro_white6000k_on.jpg">
+            <img src="img/03_pickup_front_macro_white6000k_on.jpg" width="1920" height="1080" alt="图 03 皮卡前杠特写，6000K 纯白光点亮状态" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-num">图 03</span>皮卡前杠特写（6000K 白光）</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/04_pickup_34_dusk_full_build.jpg">
+            <img src="img/04_pickup_34_dusk_full_build.jpg" width="1920" height="1080" alt="图 04 全尺寸皮卡黄昏四分之三视角，前杠双灯点亮" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-num">图 04</span>全尺寸皮卡整车（前杠双灯）</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/05_suv_front_bumper_trail_dusk.jpg">
+            <img src="img/05_suv_front_bumper_trail_dusk.jpg" width="1920" height="1080" alt="图 05 越野 SUV 林道黄昏整车效果，前杠嵌装深渊灯" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-num">图 05</span>越野 SUV 整车（林道黄昏）</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/06_suv_running_board_step_abyss.jpg">
+            <img src="img/06_suv_running_board_step_abyss.jpg" width="1920" height="1080" alt="图 06 SUV 脚踏板嵌入式深渊迎宾灯，琥珀光照亮湿地面" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-num">图 06</span>SUV 脚踏迎宾灯（琥珀光）</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/07_suv_running_board_violet_show.jpg">
+            <img src="img/07_suv_running_board_violet_show.jpg" width="1920" height="1080" alt="图 07 SUV 脚踏板嵌入式深渊迎宾灯，展示紫光版本" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-num">图 07</span>SUV 脚踏迎宾灯（展示紫光）</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/08_pickup_grille_pair_night.jpg">
+            <img src="img/08_pickup_grille_pair_night.jpg" width="1920" height="1080" alt="图 08 皮卡中网双灯嵌入式安装，夜间车库效果" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-num">图 08</span>皮卡中网双灯（夜间车库）</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/09_pickup_rear_bumper_red_fmvss108.jpg">
+            <img src="img/09_pickup_rear_bumper_red_fmvss108.jpg" width="1920" height="1080" alt="图 09 皮卡后杠双侧红光深渊灯，与尾灯呼应" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-num">图 09</span>皮卡后杠红光（尾灯联动）</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/10_pickup_chase_rack_side_dusk.jpg">
+            <img src="img/10_pickup_chase_rack_side_dusk.jpg" width="1920" height="1080" alt="图 10 皮卡货箱龙门架侧板嵌装琥珀光深渊灯，日落逆光" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-num">图 10</span>皮卡货箱龙门架侧装（日落）</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/11_sedan_lower_fog_night_rain.jpg">
+            <img src="img/11_sedan_lower_fog_night_rain.jpg" width="1920" height="1080" alt="图 11 运动轿车前雾灯位安装深渊灯，城市雨夜湿路面反光" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-num">图 11</span>运动轿车前雾灯位（雨夜）</figcaption>
+        </figure>
+
+        <figure class="still-card">
+          <a class="still-link" href="img/12_crossover_urban_garage_34.jpg">
+            <img src="img/12_crossover_urban_garage_34.jpg" width="1920" height="1080" alt="图 12 城市跨界 SUV 地下车库四分之三视角，前杠装深渊灯" decoding="async" loading="lazy" data-lightbox>
+          </a>
+          <figcaption class="still-caption"><span class="still-num">图 12</span>城市跨界 SUV（地下车库）</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="discord-polls">
+      <div class="section-head">
+        <h2 class="section-title" id="discord-polls">Discord 投票文案（6 期）</h2>
+      </div>
+
+      <div class="polls-list">
+        <article class="poll-card" aria-labelledby="poll-1">
+          <div class="poll-top">
+            <div class="poll-heading-group">
+              <h3 class="poll-title" id="poll-1">第 1 期：熏黑灯罩熄灯质感</h3>
+              <span class="poll-day">Day 0（首日发布）</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="copy-poll-1">复制英文</button>
+          </div>
+
+          <div class="poll-media poll-media--2" data-lightbox-group="poll-1">
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/01_pickup_front_macro_amber_on.jpg">
+                <img src="img/01_pickup_front_macro_amber_on.jpg" width="1920" height="1080" alt="第 1 期配图：图 01 琥珀光点亮" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 01 琥珀光点亮</figcaption>
+            </figure>
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/02_pickup_front_daytime_off.jpg">
+                <img src="img/02_pickup_front_daytime_off.jpg" width="1920" height="1080" alt="第 1 期配图：图 02 日间熏黑熄灭" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 02 日间熏黑熄灭</figcaption>
+            </figure>
+          </div>
+
+          <div class="poll-copy-box" id="copy-poll-1">
+            <p class="poll-caption-en">Here's the Abyss concept lit at dusk and switched off in daylight.</p>
+            <p class="poll-question-en">Does the smoked lens pass your lights-off test?</p>
+            <ol class="poll-options">
+              <li>Yep, I'd run it</li>
+              <li>I'm on the fence</li>
+              <li>I'd pass</li>
+            </ol>
+          </div>
+          <p class="poll-gist"><strong>中文大意：</strong>对比黄昏亮灯与白天熄灯效果，测用户是否接受熏黑灯罩关灯后的外观。</p>
+        </article>
+
+        <article class="poll-card" aria-labelledby="poll-2">
+          <div class="poll-top">
+            <div class="poll-heading-group">
+              <h3 class="poll-title" id="poll-2">第 2 期：琥珀光 vs 6000K 白光</h3>
+              <span class="poll-day">Day 2</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="copy-poll-2">复制英文</button>
+          </div>
+
+          <div class="poll-media poll-media--2" data-lightbox-group="poll-2">
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/01_pickup_front_macro_amber_on.jpg">
+                <img src="img/01_pickup_front_macro_amber_on.jpg" width="1920" height="1080" alt="第 2 期配图：图 01 琥珀光" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 01 琥珀光</figcaption>
+            </figure>
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/03_pickup_front_macro_white6000k_on.jpg">
+                <img src="img/03_pickup_front_macro_white6000k_on.jpg" width="1920" height="1080" alt="第 2 期配图：图 03 6000K 白光" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 03 6000K 白光</figcaption>
+            </figure>
+          </div>
+
+          <div class="poll-copy-box" id="copy-poll-2">
+            <p class="poll-caption-en">All we changed on this Abyss mockup was the light color.</p>
+            <p class="poll-question-en">Which color would you run on your rig?</p>
+            <ol class="poll-options">
+              <li>Amber</li>
+              <li>6000K white</li>
+            </ol>
+          </div>
+          <p class="poll-gist"><strong>中文大意：</strong>同角度仅切换光色，测车主更偏爱琥珀光还是 6000K 纯白光。</p>
+        </article>
+
+        <article class="poll-card" aria-labelledby="poll-3">
+          <div class="poll-top">
+            <div class="poll-heading-group">
+              <h3 class="poll-title" id="poll-3">第 3 期：深渊隧道深度偏好</h3>
+              <span class="poll-day">Day 5</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="copy-poll-3">复制英文</button>
+          </div>
+
+          <div class="poll-media poll-media--video">
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/abyss-video-poster.jpg">
+                <img src="img/abyss-video-poster.jpg" width="1920" height="1080" alt="第 3 期配图：8 秒 3D 视差亮灯视频封面帧" decoding="async" loading="lazy">
+              </a>
+              <div class="poll-video-row">
+                <figcaption class="poll-thumb-label">配套素材：8 秒 3D 视差亮灯视频</figcaption>
+                <a class="jump-link" href="#ignition-video">跳回页首播放视频</a>
+              </div>
+            </figure>
+          </div>
+
+          <div class="poll-copy-box" id="copy-poll-3">
+            <p class="poll-caption-en">Watch the back ring as the camera moves in this 3D render of the Abyss light.</p>
+            <p class="poll-question-en">How much of that tunnel effect would you want on your bumper?</p>
+            <ol class="poll-options">
+              <li>I'd run it as shown</li>
+              <li>I'd tone it down</li>
+              <li>I'd skip it</li>
+            </ol>
+          </div>
+          <p class="poll-gist"><strong>中文大意：</strong>配 8 秒 3D 视差演示视频，看用户想要原版深渊层深效果还是调弱一些。</p>
+        </article>
+
+        <article class="poll-card" aria-labelledby="poll-4">
+          <div class="poll-top">
+            <div class="poll-heading-group">
+              <h3 class="poll-title" id="poll-4">第 4 期：最搭车型投票</h3>
+              <span class="poll-day">Day 7</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="copy-poll-4">复制英文</button>
+          </div>
+
+          <div class="poll-media poll-media--4" data-lightbox-group="poll-4">
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/04_pickup_34_dusk_full_build.jpg">
+                <img src="img/04_pickup_34_dusk_full_build.jpg" width="1920" height="1080" alt="第 4 期配图：图 04 全尺寸皮卡" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 04 全尺寸皮卡</figcaption>
+            </figure>
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/05_suv_front_bumper_trail_dusk.jpg">
+                <img src="img/05_suv_front_bumper_trail_dusk.jpg" width="1920" height="1080" alt="第 4 期配图：图 05 越野 SUV" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 05 越野 SUV</figcaption>
+            </figure>
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/11_sedan_lower_fog_night_rain.jpg">
+                <img src="img/11_sedan_lower_fog_night_rain.jpg" width="1920" height="1080" alt="第 4 期配图：图 11 运动轿车" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 11 运动轿车</figcaption>
+            </figure>
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/12_crossover_urban_garage_34.jpg">
+                <img src="img/12_crossover_urban_garage_34.jpg" width="1920" height="1080" alt="第 4 期配图：图 12 城市跨界 SUV" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 12 城市跨界 SUV</figcaption>
+            </figure>
+          </div>
+
+          <div class="poll-copy-box" id="copy-poll-4">
+            <p class="poll-question-en">Which ride wears the Abyss lights best?</p>
+            <ol class="poll-options">
+              <li>Full-size pickup</li>
+              <li>Trail SUV</li>
+              <li>Sport sedan</li>
+              <li>Urban crossover</li>
+            </ol>
+          </div>
+          <p class="poll-gist"><strong>中文大意：</strong>四车同台（全尺寸皮卡、越野 SUV、运动轿车、城市跨界车），投出最搭深渊灯的车型。</p>
+        </article>
+
+        <article class="poll-card" aria-labelledby="poll-5">
+          <div class="poll-top">
+            <div class="poll-heading-group">
+              <h3 class="poll-title" id="poll-5">第 5 期：前杠之外的安装位</h3>
+              <span class="poll-day">Day 10</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="copy-poll-5">复制英文</button>
+          </div>
+
+          <div class="poll-media poll-media--3" data-lightbox-group="poll-5">
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/08_pickup_grille_pair_night.jpg">
+                <img src="img/08_pickup_grille_pair_night.jpg" width="1920" height="1080" alt="第 5 期配图：图 08 皮卡中网双灯" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 08 前中网</figcaption>
+            </figure>
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/09_pickup_rear_bumper_red_fmvss108.jpg">
+                <img src="img/09_pickup_rear_bumper_red_fmvss108.jpg" width="1920" height="1080" alt="第 5 期配图：图 09 皮卡后杠红光" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 09 后杠红光</figcaption>
+            </figure>
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/10_pickup_chase_rack_side_dusk.jpg">
+                <img src="img/10_pickup_chase_rack_side_dusk.jpg" width="1920" height="1080" alt="第 5 期配图：图 10 皮卡货箱龙门架侧装" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 10 货箱龙门架</figcaption>
+            </figure>
+          </div>
+
+          <div class="poll-copy-box" id="copy-poll-5">
+            <p class="poll-question-en">Besides the front bumper, where would you mount a pair of Abyss lights on your truck?</p>
+            <ol class="poll-options">
+              <li>Front grille</li>
+              <li>Rear bumper with red lights</li>
+              <li>Bed chase rack</li>
+            </ol>
+          </div>
+          <p class="poll-gist"><strong>中文大意：</strong>除前杠外，测皮卡车主最想加装在前中网、红光后杠还是货箱龙门架。</p>
+        </article>
+
+        <article class="poll-card" aria-labelledby="poll-6">
+          <div class="poll-top">
+            <div class="poll-heading-group">
+              <h3 class="poll-title" id="poll-6">第 6 期：脚踏迎宾灯配色</h3>
+              <span class="poll-day">Day 12</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy-target="copy-poll-6">复制英文</button>
+          </div>
+
+          <div class="poll-media poll-media--2" data-lightbox-group="poll-6">
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/06_suv_running_board_step_abyss.jpg">
+                <img src="img/06_suv_running_board_step_abyss.jpg" width="1920" height="1080" alt="第 6 期配图：图 06 脚踏迎宾灯琥珀光" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 06 琥珀光</figcaption>
+            </figure>
+            <figure class="poll-thumb">
+              <a class="poll-thumb-link" href="img/07_suv_running_board_violet_show.jpg">
+                <img src="img/07_suv_running_board_violet_show.jpg" width="1920" height="1080" alt="第 6 期配图：图 07 脚踏迎宾灯展示紫光" decoding="async" loading="lazy">
+              </a>
+              <figcaption class="poll-thumb-label">图 07 展示紫光</figcaption>
+            </figure>
+          </div>
+
+          <div class="poll-copy-box" id="copy-poll-6">
+            <p class="poll-caption-en">It's dark, and the one puddle in the parking lot is right under your door.</p>
+            <p class="poll-question-en">Which Abyss lights would you pick for your running boards?</p>
+            <ol class="poll-options">
+              <li>Amber</li>
+              <li>Violet</li>
+              <li>I'd skip the step lights</li>
+            </ol>
+          </div>
+          <p class="poll-gist"><strong>中文大意：</strong>切入雨夜车门积水场景，测脚踏迎宾灯更选琥珀光、展示紫光还是不装。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Enter' && e.key !== ' ') return;
+        const link = e.target instanceof Element ? e.target.closest('a.still-link, a.poll-thumb-link') : null;
+        const img = link ? link.querySelector('img') : null;
+        if (!img) return;
+        e.preventDefault();
+        img.click();
+      });
+
+      const extractCopy = (box) => {
+        const lines = [];
+        const cap = box.querySelector('.poll-caption-en');
+        const q = box.querySelector('.poll-question-en');
+        if (cap) lines.push(cap.textContent.trim());
+        if (q) lines.push(q.textContent.trim());
+        const opts = [...box.querySelectorAll('.poll-options li')];
+        if (opts.length) {
+          lines.push('');
+          opts.forEach((li, i) => lines.push(`${i + 1}. ${li.textContent.trim()}`));
+        }
+        return lines.join('\n');
+      };
+
+      const copyText = async (text) => {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try {
+          ok = document.execCommand('copy');
+        } finally {
+          ta.remove();
+        }
+        return ok;
+      };
+
+      document.querySelectorAll('.copy-btn').forEach((btn) => {
+        let timer = 0;
+        btn.addEventListener('click', async () => {
+          const box = document.getElementById(btn.dataset.copyTarget);
+          if (!box) return;
+          const text = extractCopy(box);
+          clearTimeout(timer);
+          try {
+            const ok = await copyText(text);
+            if (!ok) throw new Error('copy rejected');
+            btn.dataset.state = 'copied';
+            btn.textContent = '已复制';
+          } catch (err) {
+            btn.dataset.state = 'error';
+            btn.textContent = '复制失败';
+          }
+          timer = setTimeout(() => {
+            delete btn.dataset.state;
+            btn.textContent = '复制英文';
+          }, 1800);
+        });
+      });
+    })();
+  </script>
+  <script src="../../page-toc.js?v=toc4" defer></script>
+  <script src="../../lightbox.js?v=lb2" defer></script>
+</body>
+</html>
