@@ -50,7 +50,7 @@
       gap: 10px 24px;
       padding-bottom: 18px;
       border-bottom: 2px solid var(--ink);
-      margin-bottom: 36px;
+      margin-bottom: 22px;
     }
 
     h1 {
@@ -65,6 +65,49 @@
       color: var(--muted);
       font-size: 14px;
       font-variant-numeric: tabular-nums;
+    }
+
+    /* Budget summary & pre-order caveats */
+    .budget-brief {
+      margin-bottom: 36px;
+    }
+
+    .budget-line {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .budget-line strong {
+      color: var(--accent);
+      font-weight: 650;
+    }
+
+    .caveats {
+      margin-top: 14px;
+      padding: 2px 0 2px 16px;
+      border-left: 2px solid var(--accent);
+    }
+
+    .caveats-title {
+      margin: 0 0 6px;
+      font-size: 14px;
+      font-weight: 650;
+      color: var(--ink);
+    }
+
+    .caveats ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .caveats li + li {
+      margin-top: 3px;
     }
 
     /* Final 10 showcase */
@@ -148,6 +191,42 @@
       color: var(--accent);
       font-weight: 650;
       margin-right: 6px;
+    }
+
+    .final-quote {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--rule);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .quote-main {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px 12px;
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--ink);
+    }
+
+    .quote-vendor {
+      font-weight: 650;
+      margin-right: 8px;
+    }
+
+    .quote-lead {
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .quote-note {
+      margin: 3px 0 0;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--muted);
     }
 
     /* Collapsed unselected archive */
@@ -324,8 +403,12 @@
       }
 
       header {
-        margin-bottom: 24px;
+        margin-bottom: 18px;
         padding-right: 76px;
+      }
+
+      .budget-brief {
+        margin-bottom: 24px;
       }
 
       .final-grid {
@@ -355,8 +438,21 @@
   <main>
     <header>
       <h1>OEDRO 大使礼包定案</h1>
-      <p class="summary">12-25 · 10 品最终定案</p>
+      <p class="summary">12-28 · 10 品实价</p>
     </header>
+
+    <section class="budget-brief" aria-label="预算与下单前注意">
+      <p class="budget-line">10 品全选 200 套国内含税运约 <strong>¥31,855</strong>（~$4,394 / 预算 $10,000）</p>
+      <div class="caveats">
+        <p class="caveats-title">下单前注意</p>
+        <ul>
+          <li>围巾三家实重均为 100–135g，非 300g 厚款。</li>
+          <li>车贴主供温州博之美年底快截单，赶不及可切广州雅淘（大货 3–4 天，总价多 ¥100）。</li>
+          <li>卫衣沃牛 360g 与擦车巾焕驰洁样品在途，到货摸过再拍板大货。</li>
+          <li>香薰按 15 天加浓白茶计价（¥2.75/片），比 7 天版多 ¥200 但留香翻倍。</li>
+        </ul>
+      </div>
+    </section>
 
     <section class="final-grid" aria-label="最终定案 10 品">
       <article class="final-card" id="cleanup">
@@ -366,6 +462,9 @@
         <div class="final-meta">
           <h2>01 · Cleanup 水洗帽</h2>
           <p class="final-spec"><strong>定案 A</strong>复古皮卡平绣 · 水平字标</p>
+        </div>
+        <div class="final-quote">
+          <p class="quote-main"><span><span class="quote-vendor">义乌羚尚</span>约 ¥15.23/顶（200 顶 ¥3,246）</span><span class="quote-lead">大货 5 天</span></p>
         </div>
       </article>
 
@@ -377,6 +476,9 @@
           <h2>02 · Trucker 卡车网帽</h2>
           <p class="final-spec"><strong>定案 C</strong>陶土砖红拼燕麦网</p>
         </div>
+        <div class="final-quote">
+          <p class="quote-main"><span><span class="quote-vendor">宿迁贝利亚</span>约 ¥13.20/顶（200 顶 ¥2,640）</span><span class="quote-lead">大货 5–6 天</span></p>
+        </div>
       </article>
 
       <article class="final-card" id="scarf">
@@ -386,6 +488,10 @@
         <div class="final-meta">
           <h2>03 · 纯羊毛围巾</h2>
           <p class="final-spec"><strong>定案 A</strong>深棕线条绣标配小皮卡</p>
+        </div>
+        <div class="final-quote">
+          <p class="quote-main"><span><span class="quote-vendor">桐庐宸安辰</span>约 ¥25.44/条（200 条 ¥5,288）</span><span class="quote-lead">收标后 7 天</span></p>
+          <p class="quote-note">130g 窄版（160×21cm），含来料代缝织唛；需专票可选义乌兴勇</p>
         </div>
       </article>
 
@@ -397,6 +503,9 @@
           <h2>04 · 500ml 保温杯</h2>
           <p class="final-spec"><strong>定案</strong>极简带龙原标</p>
         </div>
+        <div class="final-quote">
+          <p class="quote-main"><span><span class="quote-vendor">永康叙诚</span>约 ¥15.90/个（200 个 ¥3,380）</span><span class="quote-lead">大货 9–13 天</span></p>
+        </div>
       </article>
 
       <article class="final-card" id="tee">
@@ -406,6 +515,10 @@
         <div class="final-meta">
           <h2>05 · 230g 复古短袖</h2>
           <p class="final-spec"><strong>定案 A</strong>黑色 · 后背沙漠日落皮卡</p>
+        </div>
+        <div class="final-quote">
+          <p class="quote-main"><span><span class="quote-vendor">肃宁红松 / 广州赵雷</span>约 ¥28.50/件（200 件 ¥5,700）</span><span class="quote-lead">大货 2–3 天</span></p>
+          <p class="quote-note">红松 ¥27.80/件两日发；赵雷 ¥28.50/件含普票包邮</p>
         </div>
       </article>
 
@@ -417,6 +530,9 @@
           <h2>06 · MagSafe PopSocket</h2>
           <p class="final-spec"><strong>定案</strong>简约 Bruno 吉祥物款</p>
         </div>
+        <div class="final-quote">
+          <p class="quote-main"><span><span class="quote-vendor">东莞嘉佑信</span>约 ¥5.67/个（200 个 ¥1,183）</span><span class="quote-lead">大货 4–5 天</span></p>
+        </div>
       </article>
 
       <article class="final-card" id="sticker">
@@ -426,6 +542,10 @@
         <div class="final-meta">
           <h2>07 · 户外车贴（5 枚一套）</h2>
           <p class="final-spec"><strong>定案</strong>五枚辛辣态度车贴＋龙标盾徽</p>
+        </div>
+        <div class="final-quote">
+          <p class="quote-main"><span><span class="quote-vendor">温州博之美 / 广州雅淘</span>约 ¥5.00/套（200 套 ¥1,000）</span><span class="quote-lead">大货 9 天 / 3–4 天</span></p>
+          <p class="quote-note">博之美年底快截单；雅淘 ¥5.50/套交期更快</p>
         </div>
       </article>
 
@@ -437,6 +557,10 @@
           <h2>08 · 车载香薰片（白茶）</h2>
           <p class="final-spec"><strong>定案 B</strong>皮卡尾门异形轮廓</p>
         </div>
+        <div class="final-quote">
+          <p class="quote-main"><span><span class="quote-vendor">广州云轩</span>约 ¥2.75/片（200 片 ¥700）</span><span class="quote-lead">大货 6 天</span></p>
+          <p class="quote-note">15 天加浓白茶含刀模；7 天版 ¥1.75/片</p>
+        </div>
       </article>
 
       <article class="final-card" id="hoodie">
@@ -447,6 +571,10 @@
           <h2>09 · Hoodie 卫衣</h2>
           <p class="final-spec"><strong>定案 A</strong>深炭灰 · 陶土橘山脊皮卡</p>
         </div>
+        <div class="final-quote">
+          <p class="quote-main"><span><span class="quote-vendor">肃宁宇邦</span>约 ¥38.84/件（200 件 ¥7,918）</span><span class="quote-lead">大货 4 天</span></p>
+          <p class="quote-note">含改美码标与单袋；沃牛 360g 样品在途</p>
+        </div>
       </article>
 
       <article class="final-card" id="towel">
@@ -456,6 +584,10 @@
         <div class="final-meta">
           <h2>10 · 40×80 麂皮擦车巾</h2>
           <p class="final-spec"><strong>定案 A</strong>深炭灰陶土橘包边 · 带龙原标</p>
+        </div>
+        <div class="final-quote">
+          <p class="quote-main"><span><span class="quote-vendor">高阳梵欣</span>约 ¥3.90/条（200 条 ¥800）</span><span class="quote-lead">大货 5 天</span></p>
+          <p class="quote-note">30×60 500g 双灰全包兜底；40×80 焕驰洁核算中</p>
         </div>
       </article>
     </section>
