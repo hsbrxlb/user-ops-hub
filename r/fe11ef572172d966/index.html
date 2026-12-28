@@ -344,22 +344,31 @@
     .ig-dots {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 2px;
     }
 
     .ig-dot {
+      width: 20px;
+      height: 24px;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      display: grid;
+      place-items: center;
+    }
+
+    .ig-dot::before {
+      content: "";
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      border: 0;
-      padding: 0;
       background: #cfd5dc;
       transition: background-color 0.14s ease, transform 0.14s ease;
     }
 
-    .ig-dot[aria-current="true"] {
+    .ig-dot[aria-current="true"]::before {
       background: #0095f6;
-      transform: scale(1.18);
+      transform: scale(1.2);
     }
 
     .ig-caption {
@@ -1413,7 +1422,12 @@
 
       const goIg = (idx) => {
         const clamped = Math.max(0, Math.min(total - 1, idx));
-        track.scrollTo({ left: clamped * track.clientWidth, behavior: 'smooth' });
+        const jumpDist = Math.abs(clamped - currentIndex());
+        track.scrollTo({
+          left: clamped * track.clientWidth,
+          behavior: jumpDist > 1 ? 'auto' : 'smooth'
+        });
+        syncIg();
       };
 
       prevBtn.addEventListener('click', () => goIg(currentIndex() - 1));
