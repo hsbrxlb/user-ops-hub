@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <title>OEDRO Survey Emails | Klaviyo Preview</title>
+  <link rel="icon" href="../../assets/brand/oedro-logo-official.png" type="image/png">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f5f0;
+      --surface: #ffffff;
+      --surface-soft: #efede6;
+      --canvas: #d7d9d8;
+      --ink: #1b1c19;
+      --ink-muted: #565851;
+      --line: #dfdbd1;
+      --line-strong: #c8c3b7;
+      --brand: #0e4d8a;
+      --brand-hover: #0a3c6d;
+      --ok: #146c43;
+      --ok-bg: #e8f5ee;
+      --radius-card: 16px;
+      --radius-btn: 999px;
+      --shadow: 0 1px 2px rgba(20, 22, 18, 0.04), 0 8px 24px rgba(20, 22, 18, 0.04);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    button { font: inherit; color: inherit; cursor: pointer; }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    :focus-visible {
+      outline: 2.5px solid var(--brand);
+      outline-offset: 2px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(246, 245, 240, 0.96);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-bar {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      height: 24px;
+      width: auto;
+      display: block;
+      flex: none;
+    }
+
+    .title-block {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .title-block h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 680;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .date-tag {
+      font-size: 14px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .viewport-switch {
+      display: inline-flex;
+      padding: 4px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      gap: 4px;
+    }
+
+    .vp-btn {
+      border: 0;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 14px;
+      font-weight: 600;
+      min-height: 36px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      transition: background-color 0.14s ease, color 0.14s ease;
+    }
+
+    .vp-btn:hover { color: var(--ink); }
+
+    .vp-btn[aria-pressed="true"] {
+      background: var(--brand);
+      color: #ffffff;
+    }
+
+    main {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 24px 64px;
+    }
+
+    .email-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+
+    .email-panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      min-width: 0;
+    }
+
+    .panel-head {
+      padding: 20px 22px 16px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .panel-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .panel-top h2 {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 680;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .panel-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 8px 16px;
+      border-radius: var(--radius-btn);
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      white-space: nowrap;
+      transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .btn-primary {
+      background: var(--brand);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--brand-hover);
+      text-decoration: none;
+    }
+
+    .btn-primary.is-copied {
+      background: var(--ok);
+    }
+
+    .btn-ghost {
+      background: var(--surface);
+      border-color: var(--line-strong);
+      color: var(--ink);
+    }
+
+    .btn-ghost:hover {
+      background: var(--surface-soft);
+      text-decoration: none;
+    }
+
+    .meta-list {
+      margin: 0;
+      display: grid;
+      gap: 8px;
+    }
+
+    .meta-row {
+      display: grid;
+      grid-template-columns: 76px minmax(0, 1fr) auto;
+      gap: 10px;
+      align-items: center;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--line);
+    }
+
+    .meta-row dt {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .meta-row dd {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+
+    .mini-copy {
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink-muted);
+      border-radius: 999px;
+      min-height: 32px;
+      padding: 4px 12px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .mini-copy:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+
+    .mini-copy.is-copied {
+      background: var(--ok-bg);
+      border-color: #9fd0b4;
+      color: var(--ok);
+    }
+
+    .stage {
+      background: var(--canvas);
+      padding: 18px 14px 24px;
+      display: flex;
+      justify-content: center;
+      overflow-x: hidden;
+    }
+
+    .frame-shell {
+      width: 600px;
+      max-width: 100%;
+      transition: width 0.2s ease;
+    }
+
+    body[data-vp="mobile"] .frame-shell {
+      width: 375px;
+      max-width: 100%;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.16);
+      border: 1px solid rgba(0, 0, 0, 0.12);
+      background: #f7f6f1;
+    }
+
+    .email-frame {
+      display: block;
+      width: 100%;
+      height: 1180px;
+      border: 0;
+      background: #f7f6f1;
+    }
+
+    @media (max-width: 1260px) {
+      .email-grid {
+        grid-template-columns: 1fr;
+        max-width: 720px;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .topbar-inner {
+        padding: 12px 14px;
+      }
+      main {
+        padding: 14px 12px 48px;
+      }
+      .panel-head {
+        padding: 16px 14px 14px;
+      }
+      .meta-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+      .mini-copy {
+        justify-self: start;
+        margin-top: 4px;
+      }
+      .stage {
+        padding: 10px 0 16px;
+      }
+      .frame-shell,
+      body[data-vp="mobile"] .frame-shell {
+        width: 100%;
+        border-radius: 0;
+        border: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body data-vp="desktop">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-bar">
+        <img class="brand-logo" src="https://cdn.klaviyomail.com/company/SPKUc9/images/e8cbf2c8-727a-481e-9816-0128d50b3f48.png" alt="OEDRO" data-no-zoom>
+        <div class="title-block">
+          <h1>OEDRO Survey Emails</h1>
+          <span class="date-tag">2026-12-28</span>
+        </div>
+      </div>
+      <div class="viewport-switch" role="group" aria-label="Preview width">
+        <button type="button" class="vp-btn" data-vp-set="desktop" aria-pressed="true">Desktop 600px</button>
+        <button type="button" class="vp-btn" data-vp-set="mobile" aria-pressed="false">Mobile 375px</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="email-grid">
+      <section class="email-panel" id="edm-1" aria-labelledby="h-edm1">
+        <div class="panel-head">
+          <div class="panel-top">
+            <h2 id="h-edm1">EDM 1 · Shopping Survey</h2>
+            <div class="panel-actions">
+              <button type="button" class="btn btn-primary" data-copy-html="edm1">Copy Klaviyo HTML</button>
+              <a class="btn btn-ghost" href="./edm1.html" target="_blank" rel="noopener">Open full email</a>
+            </div>
+          </div>
+          <dl class="meta-list">
+            <div class="meta-row">
+              <dt>Subject</dt>
+              <dd>Quick 1-minute favor about your last OEDRO order</dd>
+              <button type="button" class="mini-copy" data-copy-field="edm1:subject">Copy</button>
+            </div>
+            <div class="meta-row">
+              <dt>Preview</dt>
+              <dd>What felt smooth on oedro.com and what slowed you down?</dd>
+              <button type="button" class="mini-copy" data-copy-field="edm1:preview">Copy</button>
+            </div>
+            <div class="meta-row">
+              <dt>Link</dt>
+              <dd><a href="https://oedro-order-survey.onrender.com/shopping?src=edm" target="_blank" rel="noopener">oedro-order-survey.onrender.com/shopping?src=edm</a></dd>
+              <span></span>
+            </div>
+          </dl>
+        </div>
+        <div class="stage">
+          <div class="frame-shell">
+            <iframe class="email-frame" id="frame-edm1" src="./edm1.html" title="EDM 1 Shopping Survey Email Preview" scrolling="no"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="email-panel" id="edm-2" aria-labelledby="h-edm2">
+        <div class="panel-head">
+          <div class="panel-top">
+            <h2 id="h-edm2">EDM 2 · Truck Cap Study ($15)</h2>
+            <div class="panel-actions">
+              <button type="button" class="btn btn-primary" data-copy-html="edm2">Copy Klaviyo HTML</button>
+              <a class="btn btn-ghost" href="./edm2.html" target="_blank" rel="noopener">Open full email</a>
+            </div>
+          </div>
+          <dl class="meta-list">
+            <div class="meta-row">
+              <dt>Subject</dt>
+              <dd>Help shape our next truck cap, get a $15 Amazon gift card</dd>
+              <button type="button" class="mini-copy" data-copy-field="edm2:subject">Copy</button>
+            </div>
+            <div class="meta-row">
+              <dt>Preview</dt>
+              <dd>Tell us how you actually use your truck bed and pick your favorite cap style.</dd>
+              <button type="button" class="mini-copy" data-copy-field="edm2:preview">Copy</button>
+            </div>
+            <div class="meta-row">
+              <dt>Link</dt>
+              <dd><a href="https://oedro-order-survey.onrender.com/truck-cap?src=edm" target="_blank" rel="noopener">oedro-order-survey.onrender.com/truck-cap?src=edm</a></dd>
+              <span></span>
+            </div>
+          </dl>
+        </div>
+        <div class="stage">
+          <div class="frame-shell">
+            <iframe class="email-frame" id="frame-edm2" src="./edm2.html" title="EDM 2 Truck Cap Study Email Preview" scrolling="no"></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script id="email-payload" type="application/json">{"edm1": {"subject": "Quick 1-minute favor about your last OEDRO order", "preview": "What felt smooth on oedro.com and what slowed you down?", "html": "<!DOCTYPE html>\n<html lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\">\n<head>\n<meta charset=\"utf-8\"/>\n<meta content=\"width=device-width, initial-scale=1\" name=\"viewport\"/>\n<meta name=\"x-apple-disable-message-reformatting\"/>\n<meta content=\"light only\" name=\"color-scheme\"/>\n<meta content=\"light only\" name=\"supported-color-schemes\"/>\n<title>Quick 1-minute favor about your last OEDRO order<\/title>\n<!--[if mso]>\n<noscript>\n<xml>\n<o:OfficeDocumentSettings>\n<o:PixelsPerInch>96<\/o:PixelsPerInch>\n<\/o:OfficeDocumentSettings>\n<\/xml>\n<\/noscript>\n<![endif]-->\n<style>\nhtml, body { margin:0; padding:0; }\ntable { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; }\nimg { border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; }\na { text-decoration:underline; }\na:focus-visible { outline:2px solid #0e4d8a; outline-offset:3px; }\n@media only screen and (max-width:520px) {\n  .email-shell { padding:0 !important; }\n  .email-container { width:100% !important; }\n  .email-pad { padding-left:22px !important; padding-right:22px !important; }\n  .email-headline { font-size:29px !important; line-height:1.15 !important; letter-spacing:-0.5px !important; }\n  .brand-logo { width:112px !important; height:auto !important; }\n  .fallback-url { font-size:12px !important; }\n}\n<\/style>\n<\/head>\n<body style=\"margin:0;padding:0;background-color:#d7d9d8;color:#242a2c;font-family:Arial,Helvetica,sans-serif;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;\">\n<div style=\"display:none;font-size:1px;color:#d7d9d8;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;\">What felt smooth on oedro.com and what slowed you down?&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;<\/div>\n<table bgcolor=\"#d7d9d8\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;background-color:#d7d9d8;\" width=\"100%\">\n<tr>\n<td align=\"center\" class=\"email-shell\" style=\"padding:20px 12px;\">\n<!--[if mso]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"600\" align=\"center\"><tr><td><![endif]-->\n<table align=\"center\" bgcolor=\"#f7f6f1\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"email-container\" role=\"presentation\" style=\"width:100%;max-width:600px;background-color:#f7f6f1;\" width=\"600\">\n  <tr>\n    <td class=\"email-pad\" style=\"padding:22px 36px 20px;background-color:#f7f6f1;\">\n      <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n        <tr>\n          <td align=\"left\" valign=\"middle\">\n            <a href=\"https://www.oedro.com\" style=\"text-decoration:none;\" target=\"_blank\">\n              <img alt=\"OEDRO\" class=\"brand-logo\" src=\"https://cdn.klaviyomail.com/company/SPKUc9/images/e8cbf2c8-727a-481e-9816-0128d50b3f48.png\" style=\"display:block;width:128px;max-width:100%;height:auto;border:0;\" width=\"128\"/>\n            <\/a>\n          <\/td>\n          <td align=\"right\" valign=\"middle\">\n            <a href=\"https://www.oedro.com\" style=\"color:#525b5d;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;font-weight:700;text-decoration:none;\" target=\"_blank\">oedro.com<\/a>\n          <\/td>\n        <\/tr>\n      <\/table>\n    <\/td>\n  <\/tr>\n  <tr>\n    <td bgcolor=\"#f2f0e9\" class=\"email-pad\" style=\"padding:28px 36px 22px;background-color:#f2f0e9;\">\n      <h1 class=\"email-headline\" style=\"margin:0;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:35px;line-height:1.12;letter-spacing:-0.8px;color:#242a2c;\">Quick 1-minute favor about your last OEDRO order<\/h1>\n    <\/td>\n  <\/tr>\n  <tr>\n    <td bgcolor=\"#f2f0e9\" class=\"email-pad\" style=\"padding:0 36px 26px;background-color:#f2f0e9;font-size:0;line-height:0;\">\n      <a href=\"https://oedro-order-survey.onrender.com/shopping?src=edm\" style=\"display:block;text-decoration:none;\" target=\"_blank\">\n        <img alt=\"A pickup truck and an SUV parked in a sunny driveway beside an open garage with a newly delivered OEDRO package.\" class=\"email-image\" height=\"297\" src=\"https://oedro-order-survey.onrender.com/surveys/shopping/assets/shop-hero-wide.jpg\" style=\"display:block;width:100%;max-width:528px;height:auto;border:0;border-radius:8px;\" width=\"528\"/>\n      <\/a>\n    <\/td>\n  <\/tr>\n  <tr>\n    <td class=\"email-pad\" style=\"padding:28px 36px 22px;color:#242a2c;background-color:#f7f6f1;\">\n      <p style=\"margin:0 0 16px;font-size:16px;line-height:1.65;color:#242a2c;\">Hey there,<\/p>\n      <p style=\"margin:0 0 16px;font-size:16px;line-height:1.65;color:#242a2c;\">Thanks for picking up your gear from oedro.com recently. Hope it's already pulling its weight in your truck or SUV!<\/p>\n      <p style=\"margin:0 0 16px;font-size:16px;line-height:1.65;color:#242a2c;\">We're tidying up the site so finding the right fit takes less guesswork and fewer late-night tabs. Before we touch anything, we'd rather hear straight from folks who actually shopped with us.<\/p>\n      <p style=\"margin:0;font-size:16px;line-height:1.65;color:#242a2c;\">Mind taking about 1 minute to tell us what felt easy on oedro.com and what slowed you down?<\/p>\n    <\/td>\n  <\/tr>\n  <tr>\n    <td class=\"email-pad\" style=\"padding:4px 36px 32px;background-color:#f7f6f1;\">\n      <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n        <tr>\n          <td align=\"center\" bgcolor=\"#0e4d8a\" style=\"background-color:#0e4d8a;border-radius:999px;mso-padding-alt:15px 22px;\">\n            <a href=\"https://oedro-order-survey.onrender.com/shopping?src=edm\" style=\"display:block;padding:15px 22px;border:1px solid #0e4d8a;border-radius:999px;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.35;font-weight:700;text-decoration:none;mso-padding-alt:0;\" target=\"_blank\">Share your quick take<\/a>\n          <\/td>\n        <\/tr>\n      <\/table>\n      <p style=\"margin:14px 0 24px;font-size:13.5px;line-height:1.55;color:#525b5d;\">Or paste this link into your browser:<br/><a class=\"fallback-url\" href=\"https://oedro-order-survey.onrender.com/shopping?src=edm\" style=\"color:#0e4d8a;text-decoration:underline;overflow-wrap:anywhere;\" target=\"_blank\">https://oedro-order-survey.onrender.com/shopping?src=edm<\/a><\/p>\n      <p style=\"margin:0 0 16px;font-size:16px;line-height:1.65;color:#242a2c;\">Every reply goes straight to the people who build the site, and we're putting it right into the next round of fixes.<\/p>\n      <p style=\"margin:0;font-size:16px;line-height:1.65;color:#242a2c;\">See you on the road,<br/>The OEDRO Team<\/p>\n    <\/td>\n  <\/tr>\n  <tr>\n    <td bgcolor=\"#efede5\" class=\"email-pad\" style=\"padding:22px 36px 26px;border-top:1px solid #d4d2c8;background-color:#efede5;\">\n      <p style=\"margin:0 0 10px;font-size:12px;line-height:1.7;color:#525b5d;\">You're getting this because you bought from or subscribed to OEDRO. Not for you? Unsubscribe below, no hard feelings.<\/p>\n      <p style=\"margin:0 0 10px;font-size:12px;line-height:1.7;color:#525b5d;\">{{ organization.name }}<br/>{{ organization.full_address }}<\/p>\n      <p style=\"margin:0;font-size:12px;line-height:1.7;color:#525b5d;\">{% unsubscribe %}<\/p>\n    <\/td>\n  <\/tr>\n<\/table>\n<!--[if mso]><\/td><\/tr><\/table><![endif]-->\n<\/td>\n<\/tr>\n<\/table>\n<\/body>\n<\/html>\n"}, "edm2": {"subject": "Help shape our next truck cap, get a $15 Amazon gift card", "preview": "Tell us how you actually use your truck bed and pick your favorite cap style.", "html": "<!DOCTYPE html>\n<html lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\">\n<head>\n<meta charset=\"utf-8\"/>\n<meta content=\"width=device-width, initial-scale=1\" name=\"viewport\"/>\n<meta name=\"x-apple-disable-message-reformatting\"/>\n<meta content=\"light only\" name=\"color-scheme\"/>\n<meta content=\"light only\" name=\"supported-color-schemes\"/>\n<title>Help shape our next truck cap, get a $15 Amazon gift card<\/title>\n<!--[if mso]>\n<noscript>\n<xml>\n<o:OfficeDocumentSettings>\n<o:PixelsPerInch>96<\/o:PixelsPerInch>\n<\/o:OfficeDocumentSettings>\n<\/xml>\n<\/noscript>\n<![endif]-->\n<style>\nhtml, body { margin:0; padding:0; }\ntable { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; }\nimg { border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; }\na { text-decoration:underline; }\na:focus-visible { outline:2px solid #0e4d8a; outline-offset:3px; }\n@media only screen and (max-width:520px) {\n  .email-shell { padding:0 !important; }\n  .email-container { width:100% !important; }\n  .email-pad { padding-left:22px !important; padding-right:22px !important; }\n  .email-headline { font-size:29px !important; line-height:1.15 !important; letter-spacing:-0.5px !important; }\n  .brand-logo { width:112px !important; height:auto !important; }\n  .cap-label { font-size:12.5px !important; padding:7px 9px !important; }\n  .fallback-url { font-size:12px !important; }\n}\n<\/style>\n<\/head>\n<body style=\"margin:0;padding:0;background-color:#d7d9d8;color:#242a2c;font-family:Arial,Helvetica,sans-serif;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;\">\n<div style=\"display:none;font-size:1px;color:#d7d9d8;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;\">Tell us how you actually use your truck bed and pick your favorite cap style.&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;<\/div>\n<table bgcolor=\"#d7d9d8\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;background-color:#d7d9d8;\" width=\"100%\">\n<tr>\n<td align=\"center\" class=\"email-shell\" style=\"padding:20px 12px;\">\n<!--[if mso]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"600\" align=\"center\"><tr><td><![endif]-->\n<table align=\"center\" bgcolor=\"#f7f6f1\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"email-container\" role=\"presentation\" style=\"width:100%;max-width:600px;background-color:#f7f6f1;\" width=\"600\">\n  <tr>\n    <td class=\"email-pad\" style=\"padding:22px 36px 20px;background-color:#f7f6f1;\">\n      <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n        <tr>\n          <td align=\"left\" valign=\"middle\">\n            <a href=\"https://www.oedro.com\" style=\"text-decoration:none;\" target=\"_blank\">\n              <img alt=\"OEDRO\" class=\"brand-logo\" src=\"https://cdn.klaviyomail.com/company/SPKUc9/images/e8cbf2c8-727a-481e-9816-0128d50b3f48.png\" style=\"display:block;width:128px;max-width:100%;height:auto;border:0;\" width=\"128\"/>\n            <\/a>\n          <\/td>\n          <td align=\"right\" valign=\"middle\">\n            <a href=\"https://www.oedro.com\" style=\"color:#525b5d;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;font-weight:700;text-decoration:none;\" target=\"_blank\">oedro.com<\/a>\n          <\/td>\n        <\/tr>\n      <\/table>\n    <\/td>\n  <\/tr>\n  <tr>\n    <td bgcolor=\"#f2f0e9\" class=\"email-pad\" style=\"padding:28px 36px 20px;background-color:#f2f0e9;\">\n      <h1 class=\"email-headline\" style=\"margin:0;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:35px;line-height:1.12;letter-spacing:-0.8px;color:#242a2c;\">Help shape our next truck cap, get a $15 Amazon gift card<\/h1>\n    <\/td>\n  <\/tr>\n  <tr>\n    <td bgcolor=\"#f2f0e9\" class=\"email-pad\" style=\"padding:0 36px 26px;background-color:#f2f0e9;\">\n      <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n        <tr>\n          <td valign=\"top\" width=\"48.5%\">\n            <table bgcolor=\"#ffffff\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;background-color:#ffffff;border:1px solid #dfdCD3;border-radius:8px;overflow:hidden;\" width=\"100%\">\n              <tr>\n                <td style=\"padding:0;font-size:0;line-height:0;\">\n                  <a href=\"https://oedro-order-survey.onrender.com/truck-cap?src=edm\" style=\"display:block;text-decoration:none;\" target=\"_blank\">\n                    <img alt=\"Silver pickup truck with metal side-door truck cap open on the side.\" height=\"145\" src=\"https://oedro-order-survey.onrender.com/surveys/truck-cap/assets/concept-side.jpg\" style=\"display:block;width:100%;height:auto;border:0;border-radius:7px 7px 0 0;\" width=\"256\"/>\n                  <\/a>\n                <\/td>\n              <\/tr>\n              <tr>\n                <td class=\"cap-label\" style=\"padding:9px 11px;border-top:1px solid #eceae2;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.3;font-weight:700;color:#242a2c;\">Metal side-door cap<\/td>\n              <\/tr>\n            <\/table>\n          <\/td>\n          <td style=\"font-size:1px;line-height:1px;\" width=\"3%\">&nbsp;<\/td>\n          <td valign=\"top\" width=\"48.5%\">\n            <table bgcolor=\"#ffffff\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;background-color:#ffffff;border:1px solid #dfdcd3;border-radius:8px;overflow:hidden;\" width=\"100%\">\n              <tr>\n                <td style=\"padding:0;font-size:0;line-height:0;\">\n                  <a href=\"https://oedro-order-survey.onrender.com/truck-cap?src=edm\" style=\"display:block;text-decoration:none;\" target=\"_blank\">\n                    <img alt=\"Silver pickup truck with fixed-window hard truck cap level with the cab.\" height=\"145\" src=\"https://oedro-order-survey.onrender.com/surveys/truck-cap/assets/win-fixed.jpg\" style=\"display:block;width:100%;height:auto;border:0;border-radius:7px 7px 0 0;\" width=\"256\"/>\n                  <\/a>\n                <\/td>\n              <\/tr>\n              <tr>\n                <td class=\"cap-label\" style=\"padding:9px 11px;border-top:1px solid #eceae2;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.3;font-weight:700;color:#242a2c;\">Fixed-window hard cap<\/td>\n              <\/tr>\n            <\/table>\n          <\/td>\n        <\/tr>\n        <tr>\n          <td colspan=\"3\" height=\"12\" style=\"height:12px;font-size:1px;line-height:1px;\">&nbsp;<\/td>\n        <\/tr>\n        <tr>\n          <td valign=\"top\" width=\"48.5%\">\n            <table bgcolor=\"#ffffff\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;background-color:#ffffff;border:1px solid #dfdcd3;border-radius:8px;overflow:hidden;\" width=\"100%\">\n              <tr>\n                <td style=\"padding:0;font-size:0;line-height:0;\">\n                  <a href=\"https://oedro-order-survey.onrender.com/truck-cap?src=edm\" style=\"display:block;text-decoration:none;\" target=\"_blank\">\n                    <img alt=\"Silver pickup truck with a folding black soft canvas topper.\" height=\"145\" src=\"https://oedro-order-survey.onrender.com/surveys/truck-cap/assets/concept-soft.jpg\" style=\"display:block;width:100%;height:auto;border:0;border-radius:7px 7px 0 0;\" width=\"256\"/>\n                  <\/a>\n                <\/td>\n              <\/tr>\n              <tr>\n                <td class=\"cap-label\" style=\"padding:9px 11px;border-top:1px solid #eceae2;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.3;font-weight:700;color:#242a2c;\">Folding soft topper<\/td>\n              <\/tr>\n            <\/table>\n          <\/td>\n          <td style=\"font-size:1px;line-height:1px;\" width=\"3%\">&nbsp;<\/td>\n          <td valign=\"top\" width=\"48.5%\">\n            <table bgcolor=\"#ffffff\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;background-color:#ffffff;border:1px solid #dfdcd3;border-radius:8px;overflow:hidden;\" width=\"100%\">\n              <tr>\n                <td style=\"padding:0;font-size:0;line-height:0;\">\n                  <a href=\"https://oedro-order-survey.onrender.com/truck-cap?src=edm\" style=\"display:block;text-decoration:none;\" target=\"_blank\">\n                    <img alt=\"Silver pickup truck with a half-height raised hard lid tilted open.\" height=\"145\" src=\"https://oedro-order-survey.onrender.com/surveys/truck-cap/assets/concept-raised.jpg\" style=\"display:block;width:100%;height:auto;border:0;border-radius:7px 7px 0 0;\" width=\"256\"/>\n                  <\/a>\n                <\/td>\n              <\/tr>\n              <tr>\n                <td class=\"cap-label\" style=\"padding:9px 11px;border-top:1px solid #eceae2;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.3;font-weight:700;color:#242a2c;\">Raised hard lid<\/td>\n              <\/tr>\n            <\/table>\n          <\/td>\n        <\/tr>\n      <\/table>\n    <\/td>\n  <\/tr>\n  <tr>\n    <td class=\"email-pad\" style=\"padding:28px 36px 22px;color:#242a2c;background-color:#f7f6f1;\">\n      <p style=\"margin:0 0 16px;font-size:16px;line-height:1.65;color:#242a2c;\">Hey there,<\/p>\n      <p style=\"margin:0 0 16px;font-size:16px;line-height:1.65;color:#242a2c;\">We're designing a new truck cap and want pickup owners calling the shots before a single mold gets cut! The first 50 verified US pickup owners who finish this quick study receive a $15 Amazon eGift Card by email after review.<\/p>\n      <p style=\"margin:0;font-size:16px;line-height:1.65;color:#242a2c;\">Inside, you'll tell us how your truck bed earns its keep and vote on 4 cap styles side by side, from windowed hard tops to solid metal side doors and soft folding toppers. Real beds haul wet lumber and muddy gear, so we want honest takes instead of guesses on a whiteboard.<\/p>\n    <\/td>\n  <\/tr>\n  <tr>\n    <td class=\"email-pad\" style=\"padding:4px 36px 32px;background-color:#f7f6f1;\">\n      <table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" width=\"100%\">\n        <tr>\n          <td align=\"center\" bgcolor=\"#0e4d8a\" style=\"background-color:#0e4d8a;border-radius:999px;mso-padding-alt:15px 22px;\">\n            <a href=\"https://oedro-order-survey.onrender.com/truck-cap?src=edm\" style=\"display:block;padding:15px 22px;border:1px solid #0e4d8a;border-radius:999px;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.35;font-weight:700;text-decoration:none;mso-padding-alt:0;\" target=\"_blank\">Take the truck bed study<\/a>\n          <\/td>\n        <\/tr>\n      <\/table>\n      <p style=\"margin:14px 0 22px;font-size:13.5px;line-height:1.55;color:#525b5d;\">Or paste this link into your browser:<br/><a class=\"fallback-url\" href=\"https://oedro-order-survey.onrender.com/truck-cap?src=edm\" style=\"color:#0e4d8a;text-decoration:underline;overflow-wrap:anywhere;\" target=\"_blank\">https://oedro-order-survey.onrender.com/truck-cap?src=edm<\/a><\/p>\n      <table bgcolor=\"#f2f0e9\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;background-color:#f2f0e9;border:1px solid #dcd8cc;border-radius:8px;\" width=\"100%\">\n        <tr>\n          <td style=\"padding:14px 16px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.6;color:#242a2c;\">\n            <strong>50 spots open.<\/strong> Drop your email on the final screen and your $15 Amazon eGift Card lands in your inbox within 5 business days after review. Spots close once 50 are claimed.\n          <\/td>\n        <\/tr>\n      <\/table>\n      <p style=\"margin:22px 0 0;font-size:16px;line-height:1.65;color:#242a2c;\">Thanks for helping us build gear worth bolting onto your rig,<br/>The OEDRO Team<\/p>\n    <\/td>\n  <\/tr>\n  <tr>\n    <td bgcolor=\"#efede5\" class=\"email-pad\" style=\"padding:22px 36px 26px;border-top:1px solid #d4d2c8;background-color:#efede5;\">\n      <p style=\"margin:0 0 10px;font-size:12px;line-height:1.7;color:#525b5d;\">You're getting this because you bought from or subscribed to OEDRO. Not for you? Unsubscribe below, no hard feelings.<\/p>\n      <p style=\"margin:0 0 10px;font-size:12px;line-height:1.7;color:#525b5d;\">{{ organization.name }}<br/>{{ organization.full_address }}<\/p>\n      <p style=\"margin:0;font-size:12px;line-height:1.7;color:#525b5d;\">{% unsubscribe %}<\/p>\n    <\/td>\n  <\/tr>\n<\/table>\n<!--[if mso]><\/td><\/tr><\/table><![endif]-->\n<\/td>\n<\/tr>\n<\/table>\n<\/body>\n<\/html>\n"}}</script>
+  <script>
+  (() => {
+    'use strict';
+    const data = JSON.parse(document.getElementById('email-payload').textContent);
+    const frames = [document.getElementById('frame-edm1'), document.getElementById('frame-edm2')];
+
+    function sizeFrame(frame) {
+      if (!frame) return;
+      try {
+        const doc = frame.contentDocument || frame.contentWindow?.document;
+        if (!doc || !doc.body) return;
+        frame.style.height = '100px';
+        const h = Math.max(doc.body.scrollHeight, doc.documentElement.scrollHeight);
+        if (h > 200) frame.style.height = (h + 8) + 'px';
+      } catch {}
+    }
+
+    function sizeAll() {
+      frames.forEach(sizeFrame);
+    }
+
+    frames.forEach((f) => {
+      if (!f) return;
+      f.addEventListener('load', () => {
+        sizeFrame(f);
+        setTimeout(() => sizeFrame(f), 300);
+        setTimeout(() => sizeFrame(f), 1000);
+      });
+    });
+
+    window.addEventListener('resize', () => setTimeout(sizeAll, 120));
+
+    document.querySelectorAll('[data-vp-set]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.dataset.vpSet;
+        document.body.dataset.vp = mode;
+        document.querySelectorAll('[data-vp-set]').forEach((b) => {
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
+        setTimeout(sizeAll, 220);
+      });
+    });
+
+    async function copyText(text, btn, idleLabel, okLabel) {
+      let ok = false;
+      try {
+        await navigator.clipboard.writeText(text);
+        ok = true;
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { ok = document.execCommand('copy'); } catch { ok = false; }
+        ta.remove();
+      }
+      btn.textContent = ok ? okLabel : 'Copy failed';
+      if (ok) btn.classList.add('is-copied');
+      setTimeout(() => {
+        btn.textContent = idleLabel;
+        btn.classList.remove('is-copied');
+      }, 2000);
+    }
+
+    document.querySelectorAll('[data-copy-html]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.copyHtml;
+        if (data[key]?.html) copyText(data[key].html, btn, 'Copy Klaviyo HTML', 'HTML Copied');
+      });
+    });
+
+    document.querySelectorAll('[data-copy-field]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const [key, field] = btn.dataset.copyField.split(':');
+        if (data[key]?.[field]) copyText(data[key][field], btn, 'Copy', 'Copied');
+      });
+    });
+  })();
+  </script>
+  <script src="../../page-toc.js" defer></script>
+  <script src="../../lightbox.js" defer></script>
+</body>
+</html>
