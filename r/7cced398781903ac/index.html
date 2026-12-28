@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
-  <title>OEDRO 工作灯 9:16 商业成片样片对照</title>
+  <title>OEDRO 工作灯 9:16 商业成片 v2 对照</title>
   <link rel="icon" href="../../assets/brand/oedro-logo-official.png" type="image/png">
   <style>
     :root {
@@ -14,10 +14,9 @@
       --surface-2: #1a212c;
       --border: rgba(255, 255, 255, 0.10);
       --text: #eef2f6;
-      --muted: #a2b0c2;
+      --muted: #9aa8ba;
       --accent: #f59e0b;
-      --accent-soft: rgba(245, 158, 11, 0.14);
-      --radius: 18px;
+      --radius: 16px;
     }
 
     * {
@@ -29,14 +28,14 @@
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Segoe UI", sans-serif;
       font-size: 16px;
-      line-height: 1.55;
+      line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
 
     body {
       margin: 0;
       min-height: 100vh;
-      background: radial-gradient(circle at 18% 0%, rgba(245, 158, 11, 0.08), transparent 42%), var(--bg);
+      background: var(--bg);
     }
 
     .wrap {
@@ -50,14 +49,14 @@
       flex-wrap: wrap;
       align-items: flex-end;
       justify-content: space-between;
-      gap: 12px 24px;
+      gap: 10px 24px;
       margin-bottom: 24px;
       padding-bottom: 18px;
       border-bottom: 1px solid var(--border);
     }
 
     .eyebrow {
-      display: inline-block;
+      display: block;
       font-size: 14px;
       font-weight: 600;
       letter-spacing: 0.06em;
@@ -73,20 +72,10 @@
       letter-spacing: -0.01em;
     }
 
-    .subtitle {
-      margin: 6px 0 0;
-      color: var(--muted);
-      font-size: 16px;
-      max-width: 680px;
-    }
-
-    .date-tag {
+    .header-meta {
       font-size: 14px;
       color: var(--muted);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 6px 14px;
+      font-variant-numeric: tabular-nums;
       white-space: nowrap;
     }
 
@@ -108,34 +97,27 @@
     }
 
     .card--primary {
-      border-color: rgba(245, 158, 11, 0.38);
+      border-color: rgba(245, 158, 11, 0.42);
       box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
     }
 
     .card-head {
       display: flex;
-      align-items: center;
+      align-items: baseline;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
-    .badge {
-      display: inline-flex;
-      align-items: center;
+    .card-kicker {
       font-size: 14px;
       font-weight: 600;
-      padding: 4px 12px;
-      border-radius: 999px;
-      background: var(--surface-2);
-      color: var(--text);
-      border: 1px solid var(--border);
+      letter-spacing: 0.04em;
+      color: var(--muted);
     }
 
-    .badge--accent {
-      background: var(--accent-soft);
+    .card-kicker--accent {
       color: #fbbf24;
-      border-color: rgba(245, 158, 11, 0.35);
     }
 
     .duration {
@@ -151,16 +133,10 @@
       font-weight: 700;
     }
 
-    .card-desc {
-      margin: 0;
-      font-size: 16px;
-      color: var(--muted);
-    }
-
     .stage {
       width: 100%;
       background: #05070a;
-      border-radius: 14px;
+      border-radius: 12px;
       overflow: hidden;
       border: 1px solid rgba(255, 255, 255, 0.08);
       display: flex;
@@ -226,21 +202,14 @@
       border-color: #fbbf24;
     }
 
-    .specs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding-top: 4px;
-    }
-
-    .chip {
+    .spec-line {
+      margin: 0;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
       font-size: 14px;
       color: var(--muted);
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 4px 10px;
       font-variant-numeric: tabular-nums;
+      line-height: 1.5;
     }
 
     footer {
@@ -300,20 +269,18 @@
     <header>
       <div>
         <span class="eyebrow">OEDRO · OEORL-2001 5透镜工作灯</span>
-        <h1>9:16 商业成片样片 vs 原实拍对比版</h1>
-        <p class="subtitle">左为基于现有 3D 与实拍素材精剪配音的 25 秒商业样片，右为此前完整实拍竖屏对比版。</p>
+        <h1>9:16 商业成片 v2 vs 原实拍对比版</h1>
       </div>
-      <span class="date-tag">2026-12-28 · 清理日 2027-01-11</span>
+      <span class="header-meta">2026-12-28 · 清理日 2027-01-11</span>
     </header>
 
     <section class="grid" aria-label="成片与原片对照">
       <article class="card card--primary">
         <div class="card-head">
-          <span class="badge badge--accent">商业成片样片</span>
+          <span class="card-kicker card-kicker--accent">商业成片 v2 · 纯声景</span>
           <span class="duration">25.0s · 9:16</span>
         </div>
-        <h2>实拍 + 3D 混剪商业版</h2>
-        <p class="card-desc">暗路起雾痛点开场，切入 3D 5透镜点亮与切线展示，接实拍雨夜切线收尾；含美式男声旁白、动感配乐、环境音效与防静音字幕。</p>
+        <h2>实拍 + 3D 商业广告版（零旁白）</h2>
         <div class="stage">
           <video id="vid-commercial" controls playsinline preload="metadata" poster="poster-commercial.jpg">
             <source src="oedro-worklight-commercial-9x16.mp4" type="video/mp4">
@@ -323,21 +290,15 @@
           <button type="button" class="btn btn--primary" data-sound="vid-commercial">有声播放</button>
           <button type="button" class="btn" data-full="vid-commercial">全屏看原画</button>
         </div>
-        <div class="specs">
-          <span class="chip">1080×1920 · 30fps</span>
-          <span class="chip">-14.0 LUFS / -1.7 dBTP</span>
-          <span class="chip">Andrew 美式男声</span>
-          <span class="chip">12.9 MB</span>
-        </div>
+        <p class="spec-line">1080×1920 · 30fps · -14.0 LUFS / -2.6 dBTP · 12.7 MB</p>
       </article>
 
       <article class="card">
         <div class="card-head">
-          <span class="badge">原片参考</span>
+          <span class="card-kicker">原片参考</span>
           <span class="duration">48.8s · 9:16</span>
         </div>
         <h2>原实拍雨夜对比竖屏版</h2>
-        <p class="card-desc">此前生成的完整 49 秒雨夜对比竖屏原片（已压缩至 9.5 MB 网页秒开），同屏对照画面节奏、切线效果与信息密度。</p>
         <div class="stage">
           <video id="vid-original" controls playsinline preload="metadata" poster="poster-original.jpg">
             <source src="oedro-worklight-real-original-9x16-web.mp4" type="video/mp4">
@@ -347,11 +308,7 @@
           <button type="button" class="btn" data-sound="vid-original">有声播放</button>
           <button type="button" class="btn" data-full="vid-original">全屏看原画</button>
         </div>
-        <div class="specs">
-          <span class="chip">720×1280 · 24fps</span>
-          <span class="chip">完整实拍对比</span>
-          <span class="chip">9.5 MB</span>
-        </div>
+        <p class="spec-line">720×1280 · 24fps · 完整实拍对比 · 9.5 MB</p>
       </article>
     </section>
 
@@ -359,9 +316,9 @@
       <details>
         <summary>参数与清理口径（2026-12-28）</summary>
         <ul class="meta-list">
-          <li>商业样片：25.00 秒，1080×1920，30fps，H.264 +faststart，综合响度 -14.0 LUFS，真实峰值 -1.7 dBTP，零静音断层。</li>
-          <li>配音：Edge Neural en-US-AndrewMultilingualNeural（OEDRO 统一读作 oh-EE-dro），英文台词通过品牌口吻机检。</li>
-          <li>声音结构：人声旁白 + 108 BPM 原声吉他与低音律动（5.58 秒 5透镜点亮节拍起势，旁白自动避让）+ 雨夜环境音与开关/冲击音效。</li>
+          <li>商业成片 v2：25.00 秒，1080×1920，30fps，H.264 +faststart，综合响度 -14.0 LUFS，真实峰值 -2.6 dBTP，零静音断层。</li>
+          <li>声音结构：去除 AI 旁白，改为纯电影声景（雨夜风声基底 + 5.25 秒机械开关脆响 + 5.38 秒 5透镜点亮次低音脉冲 + 111.6 BPM 现代律动 + 片尾和弦渐收）。</li>
+          <li>字效结构：仅 0.3–2.75 秒上三分之一暗区淡入无底框浅白片头字（Fog kills ordinary beams.）与 20.15–25.0 秒极简片尾（纯白 OEDRO 矢量标志 + 5-Lens Projector Worklight）；3.0–19.5 秒核心画面零字幕、零漂浮标签遮挡。</li>
           <li>页面属性：无索引审稿页，预计 2027-01-11 复查下线。</li>
         </ul>
       </details>
