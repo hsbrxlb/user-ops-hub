@@ -1,0 +1,1695 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>2026 Q4 用户运营四项业务报告</title>
+  <link rel="icon" href="data:,">
+  <style>
+:root {
+  --bg: #f6f4ef;
+  --surface: #fdfcf9;
+  --band: #eeebe4;
+  --ink: #181a1d;
+  --ink-2: #4a5058;
+  --rule: #dedad0;
+  --rule-strong: #c7c1b4;
+  --oedro: #c24914;
+  --oedro-soft: rgba(194, 73, 20, 0.08);
+  --amber: #b45309;
+  --coze: #1c6b6a;
+  --coze-soft: rgba(28, 107, 106, 0.08);
+  --slate: #434b54;
+  --focus: #1d4ed8;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.68;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--oedro);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.txt-oedro { color: var(--oedro); }
+.txt-coze { color: var(--coze); }
+.txt-amber { color: var(--amber); }
+
+/* Sticky 4-report switcher bar */
+.top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.top-nav-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand-mark {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.tab-list {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tab-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-2);
+  white-space: nowrap;
+  border: 1px solid transparent;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.tab-link:hover {
+  text-decoration: none;
+  background: var(--band);
+  color: var(--ink);
+}
+
+.tab-link.is-active {
+  background: var(--ink);
+  color: var(--surface);
+  border-color: var(--ink);
+}
+
+/* Main container */
+.page {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 36px 24px 88px;
+}
+
+.doc-header {
+  padding-bottom: 24px;
+  border-bottom: 2px solid var(--ink);
+  margin-bottom: 40px;
+}
+
+.doc-title {
+  margin: 0 0 10px;
+  font-size: clamp(26px, 3.6vw, 34px);
+  line-height: 1.24;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+}
+
+.doc-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+/* Report sections */
+.report-sec {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 32px 32px 28px;
+  margin-bottom: 36px;
+  scroll-margin-top: 76px;
+}
+
+.sec-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.sec-title {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.sec-scope {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+/* Bold 1-sentence conclusion headline */
+.conclusion {
+  margin: 0 0 24px;
+  padding: 16px 20px;
+  background: var(--oedro-soft);
+  border-left: 4px solid var(--oedro);
+  border-radius: 0 6px 6px 0;
+  font-size: 18px;
+  line-height: 1.55;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.report-sec.theme-coze .conclusion {
+  background: var(--coze-soft);
+  border-left-color: var(--coze);
+}
+
+.report-sec.theme-ink .conclusion {
+  background: var(--band);
+  border-left-color: var(--ink);
+}
+
+/* Responsive data visualization blocks */
+.viz-block {
+  margin: 0 0 24px;
+  padding: 20px 22px;
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+
+.viz-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 18px;
+}
+
+.viz-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.viz-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.leg-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  flex: none;
+}
+
+.sw-oedro { background: var(--oedro); }
+.sw-amber { background: #d97736; }
+.sw-coze { background: var(--coze); }
+.sw-slate { background: var(--slate); }
+
+/* Split bar rows (Report 1 & 3) */
+.bar-group,
+.cost-group {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.bar-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin-bottom: 6px;
+}
+
+.bar-label {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.bar-sample {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.split-track {
+  display: flex;
+  width: 100%;
+  height: 30px;
+  border-radius: 5px;
+  overflow: hidden;
+  gap: 2px;
+  background: var(--bg);
+}
+
+.split-tall {
+  height: 36px;
+}
+
+.seg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fdfcf9;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.seg-oedro { background: var(--oedro); }
+.seg-amber { background: #d97736; }
+.seg-coze { background: var(--coze); }
+.seg-slate { background: var(--slate); }
+
+.bar-detail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-top: 7px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.viz-callout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  margin-top: 18px;
+  padding: 12px 14px;
+  background: var(--band);
+  border: 1px dashed var(--rule-strong);
+  border-radius: 6px;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+/* Cost comparison bars (Report 2) */
+.cost-val {
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.cost-track {
+  width: 100%;
+  height: 16px;
+  background: var(--band);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.cost-fill {
+  height: 100%;
+  border-radius: 4px;
+}
+
+.fill-coze { background: var(--coze); }
+.fill-coze-2 { background: #2c8482; }
+.fill-amber { background: #d97736; }
+.fill-oedro { background: var(--oedro); }
+
+.cost-sub {
+  margin-top: 5px;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.reach-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+}
+
+.reach-label {
+  font-size: 14px;
+  color: var(--ink-2);
+  margin-bottom: 4px;
+}
+
+.reach-val {
+  font-size: 15px;
+  color: var(--ink);
+}
+
+/* UGC budget + 4-step funnel (Report 3) */
+.budget-wrap {
+  margin-bottom: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.budget-detail {
+  margin-top: 10px;
+}
+
+.funnel-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.funnel-step {
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  border-radius: 6px;
+  padding: 14px 14px 12px;
+}
+
+.step-idx {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.step-main {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
+.step-desc {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.step-desc code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 14px;
+}
+
+/* Report 1 Abyss render gallery (2x2, shared lightbox.js) */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0 0 24px;
+}
+
+.fig-card {
+  margin: 0;
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.fig-link {
+  display: block;
+  background: #141619;
+}
+
+.fig-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.fig-cap {
+  padding: 10px 14px;
+  font-size: 14px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Report 4 scale strip & 8-workflow hairline matrix */
+.scale-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.scale-num {
+  font-size: 26px;
+  line-height: 1.2;
+  font-weight: 750;
+  color: var(--ink);
+}
+
+.scale-lbl {
+  font-size: 14px;
+  color: var(--ink-2);
+  margin-top: 4px;
+}
+
+.wf-matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+}
+
+.wf-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.wf-num {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--oedro);
+  min-width: 24px;
+  padding-top: 2px;
+}
+
+.wf-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 3px;
+}
+
+.wf-metric {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+/* Executive takeaway bullets */
+.takeaways {
+  margin: 0 0 22px;
+  padding: 0 0 0 20px;
+}
+
+.takeaways li {
+  margin-bottom: 10px;
+  color: var(--ink);
+}
+
+.takeaways li:last-child {
+  margin-bottom: 0;
+}
+
+/* Collapsed full report details */
+.full-details {
+  border-top: 1px solid var(--rule);
+  padding-top: 14px;
+}
+
+.full-details > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+  background: var(--bg);
+  border: 1px solid var(--rule-strong);
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+}
+
+.full-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.full-details > summary::before {
+  content: "+";
+  display: inline-block;
+  width: 16px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--oedro);
+}
+
+.full-details[open] > summary::before {
+  content: "−";
+}
+
+.detail-body {
+  padding-top: 18px;
+}
+
+.detail-body h4 {
+  margin: 22px 0 10px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.detail-body h4:first-child {
+  margin-top: 4px;
+}
+
+.detail-body p {
+  margin: 0 0 12px;
+}
+
+.detail-body ul,
+.detail-body ol {
+  margin: 0 0 14px;
+  padding-left: 22px;
+}
+
+.detail-body li {
+  margin-bottom: 6px;
+}
+
+.detail-body code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 14px;
+  background: var(--band);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+/* Tables inside full details */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 12px 0 18px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+th, td {
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--rule);
+}
+
+th {
+  background: var(--band);
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+td.num, th.num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Mobile 390px parity & crisp touch ergonomics */
+@media (max-width: 760px) {
+  .top-nav-inner {
+    padding: 10px 14px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .brand-mark {
+    font-size: 14px;
+  }
+
+  .tab-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .tab-link {
+    min-height: 44px;
+    padding: 6px 8px;
+    font-size: 14px;
+    background: var(--bg);
+    border-color: var(--rule);
+  }
+
+  .page {
+    padding: 22px 14px 64px;
+  }
+
+  .doc-header {
+    margin-bottom: 24px;
+  }
+
+  .report-sec {
+    padding: 20px 16px 20px;
+    margin-bottom: 24px;
+    scroll-margin-top: 148px;
+  }
+
+  .sec-title {
+    font-size: 20px;
+  }
+
+  .conclusion {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  .viz-block {
+    padding: 16px 14px;
+  }
+
+  .gallery-grid,
+  .reach-strip,
+  .wf-matrix {
+    grid-template-columns: 1fr;
+  }
+
+  .funnel-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .scale-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 12px;
+  }
+
+  .scale-num {
+    font-size: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .tab-link {
+    transition: none;
+  }
+}
+</style>
+</head>
+<body>
+  <nav class="top-nav" aria-label="报告切换导航">
+    <div class="top-nav-inner">
+      <div class="brand-mark">2026 Q4 用户运营报告</div>
+      <ul class="tab-list">
+        <li><a class="tab-link is-active" href="#abyss" aria-current="true">1. 深渊车灯调研</a></li>
+        <li><a class="tab-link" href="#x-trial">2. X 平台 Q4 复盘</a></li>
+        <li><a class="tab-link" href="#ugc">3. UGC 长期方案</a></li>
+        <li><a class="tab-link" href="#ai-ops">4. AI 工作流成果</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page" data-no-toc>
+    <header class="doc-header">
+      <h1 class="doc-title">2026 Q4 用户运营四项业务报告</h1>
+      <div class="doc-meta">
+        <span>统计截止：2026-12-25</span>
+        <span>覆盖品牌：OEDRO 与 Cozeware</span>
+        <span>使用范围：内部业务决策与社群沟通</span>
+      </div>
+    </header>
+
+    <!-- REPORT 1 -->
+    <section class="report-sec" id="abyss" aria-labelledby="h-abyss">
+      <div class="sec-top">
+        <h2 class="sec-title" id="h-abyss">1. OEDRO 深渊车灯造型 Discord 投票调研</h2>
+        <span class="sec-scope">渠道：OEDRO #garage-talk（2026-12-17 至 12-22）</span>
+      </div>
+
+      <p class="conclusion">暂缓大额开模量产前杠深渊灯：外部有效样本仅 8 人，正面对比中传统白光圆雾灯以 2:1 占优，原看似热门的“车顶灯”实为 2 票内部号，建议拆分变量后以实物亮灯视频扩大至 30 人以上复测。</p>
+
+      
+<div class="viz-block" aria-label="深渊车灯投票外部有效票与内部票拆分图">
+  <div class="viz-head">
+    <h3 class="viz-title">三张关键投票卡终票拆分（外部有效票与内部排除票）</h3>
+    <div class="viz-legend">
+      <span class="leg-item"><i class="swatch sw-oedro"></i>琥珀深渊 / 接受前杠</span>
+      <span class="leg-item"><i class="swatch sw-amber"></i>其他备选位置</span>
+      <span class="leg-item"><i class="swatch sw-slate"></i>传统白光 / 拒绝安装</span>
+    </div>
+  </div>
+
+  <div class="bar-group">
+    <div class="bar-row">
+      <div class="bar-meta">
+        <span class="bar-label">卡 1：两款灯整体偏好</span>
+        <span class="bar-sample">外部 3 票（剔除内部 2 票）</span>
+      </div>
+      <div class="split-track" role="img" aria-label="A 琥珀深渊 33% 1票，B 传统白光圆雾灯 67% 2票">
+        <div class="seg seg-oedro" style="width: 33.3%;">33%</div>
+        <div class="seg seg-slate" style="width: 66.7%;">67%</div>
+      </div>
+      <div class="bar-detail">
+        <span><strong class="txt-oedro">A 琥珀深渊</strong> 1 票（33%）</span>
+        <span><strong>B 传统白光圆雾灯</strong> 2 票（67%）</span>
+      </div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-meta">
+        <span class="bar-label">卡 2：A 款前杠安装接受度</span>
+        <span class="bar-sample">外部 3 票（剔除内部 2 票）</span>
+      </div>
+      <div class="split-track" role="img" aria-label="愿意无顾虑 33% 1票，哪儿都不想装 67% 2票">
+        <div class="seg seg-oedro" style="width: 33.3%;">33%</div>
+        <div class="seg seg-slate" style="width: 66.7%;">67%</div>
+      </div>
+      <div class="bar-detail">
+        <span><strong class="txt-oedro">愿意无顾虑</strong> 1 票（33%）</span>
+        <span><strong>哪儿都不想装</strong> 2 票（67%）</span>
+      </div>
+    </div>
+
+    <div class="bar-row">
+      <div class="bar-meta">
+        <span class="bar-label">卡 3：除前杠外首选位置</span>
+        <span class="bar-sample">外部 5 票（原车顶灯 2 票全为内部号）</span>
+      </div>
+      <div class="split-track" role="img" aria-label="格栅 20% 1票，货箱盖 20% 1票，其他位置都不想装 60% 3票">
+        <div class="seg seg-oedro" style="width: 20%;">20%</div>
+        <div class="seg seg-amber" style="width: 20%;">20%</div>
+        <div class="seg seg-slate" style="width: 60%;">60%</div>
+      </div>
+      <div class="bar-detail">
+        <span><strong class="txt-oedro">进气格栅</strong> 1 票（20%）</span>
+        <span><strong class="txt-amber">货箱盖</strong> 1 票（20%）</span>
+        <span><strong>其他位置都不想装</strong> 3 票（60%）</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="viz-callout">
+    <span><strong>内部票纠偏：</strong>车顶灯外部 0 票（原 2 票全部为团队内部号）</span>
+    <span><strong>3 天参与衰减：</strong>第 1 天 5 人 → 第 2 天 4 人 → 第 3 天 1 人</span>
+  </div>
+</div>
+
+
+      <div class="gallery-grid" data-lightbox-group="abyss" aria-label="深渊车灯建模对照图集">
+        <figure class="fig-card">
+          <a class="fig-link" href="img/01_pickup_front_macro_amber_on.jpg" aria-label="放大查看：琥珀深渊灯点亮特写">
+            <img src="img/01_pickup_front_macro_amber_on.jpg" width="1920" height="1080" alt="前杠琥珀深渊灯点亮特写（方案 A）" loading="eager">
+          </a>
+          <figcaption class="fig-cap">琥珀深渊灯点亮特写（方案 A）</figcaption>
+        </figure>
+        <figure class="fig-card">
+          <a class="fig-link" href="img/02_pickup_front_daytime_off.jpg" aria-label="放大查看：白天熄灯态">
+            <img src="img/02_pickup_front_daytime_off.jpg" width="1920" height="1080" alt="白天熄灯状态（回应市场发黑顾虑）" loading="eager">
+          </a>
+          <figcaption class="fig-cap">白天熄灯态（回应发黑顾虑）</figcaption>
+        </figure>
+        <figure class="fig-card">
+          <a class="fig-link" href="img/03_pickup_front_macro_white6000k_on.jpg" aria-label="放大查看：6000K 白光对照">
+            <img src="img/03_pickup_front_macro_white6000k_on.jpg" width="1920" height="1080" alt="6000K 白光版本前杠深渊灯对照" loading="lazy">
+          </a>
+          <figcaption class="fig-cap">6000K 白光对照（拆分颜色变量）</figcaption>
+        </figure>
+        <figure class="fig-card">
+          <a class="fig-link" href="img/09_pickup_rear_bumper_red_fmvss108.jpg" aria-label="放大查看：尾部红光合规示意">
+            <img src="img/09_pickup_rear_bumper_red_fmvss108.jpg" width="1920" height="1080" alt="尾部红光合规示意（遵循 FMVSS 108）" loading="lazy">
+          </a>
+          <figcaption class="fig-cap">尾部红光合规示意（FMVSS 108）</figcaption>
+        </figure>
+      </div>
+
+      <ul class="takeaways">
+        <li><strong>剔除内部票扭转替代位置结论</strong>：卡 3 车顶灯原 2 票全部来自团队内部账号；剔除后 <strong>60%（3/5）</strong>外部成员明确拒绝在其他位置安装，格栅与货箱盖各得 1 票。</li>
+        <li><strong>正面对比传统实用款更稳</strong>：卡 1 外部投票中传统白光圆雾灯以 <strong>67%（2 票）</strong>领先琥珀深渊灯 <strong>33%（1 票）</strong>；卡 2 有 <strong>67%（2/3）</strong>外部投票表示哪儿都不想装。</li>
+        <li><strong>单组克制点缀胜过整车堆砌</strong>：同一外部车主在卡 4 整车多处亮琥珀灯时投“全都不要”，在卡 5 单看前杠一对灯时转为“愿意无顾虑”。</li>
+        <li><strong>法规与复测门槛</strong>：美国 FMVSS 108 规定尾灯与刹车灯必须为红色，前置彩灯受各州限制；后续须用实拍亮灯视频并拆分颜色与灯型变量，将外部样本拉升至 <strong>30 人以上</strong>。</li>
+      </ul>
+
+      <details class="full-details">
+        <summary>展开完整正文与 6 卡终票明细</summary>
+        
+<div class="detail-body">
+  <h4>一、调研设计与口径</h4>
+  <p>调研在 OEDRO Discord 内部社区 <code>#garage-talk</code> 进行，2026-12-17 01:08 至 2026-12-22 01:03（北京时间）连续 3 天发布 6 张投票卡，每卡开放 3 天。</p>
+  <ul>
+    <li><strong>第 1 天（12-17）</strong>：双图对比（A 为层叠琥珀深渊灯特写，B 为皮卡常见圆形白光雾灯概念图）+ 3 张单选卡（款式偏好、前杠接受度、除前杠外首选位置）+ 1 条开放式跟帖提问。</li>
+    <li><strong>第 2 天（12-18）</strong>：整车多处亮琥珀灯效果图 + 1 张单选卡（保留一组灯时留哪一组）。</li>
+    <li><strong>第 3 天（12-19）</strong>：琥珀灯特写 + 1 张前杠接受度复测单选卡 + 1 张犹豫原因多选卡。</li>
+  </ul>
+  <p>各卡独立计票，跨卡票数与多选票数不相加当总人数。A、B 两图同时改变了颜色（琥珀与白光）及灯型（层叠深渊与经典圆雾灯），结果反映整套外观偏好。全 6 卡去重共 <strong>10</strong> 名投票账号，剔除已确认的 <strong>2</strong> 个团队内部账号后，外部真实成员为 <strong>8</strong> 人；开放式跟帖外部回复 <strong>0</strong> 条（仅团队内部账号于 12-17 互动引导 1 条）。</p>
+
+  <h4>二、6 张投票卡终票明细（原始票数与外部有效票拆分）</h4>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>投票卡与问题</th>
+          <th>选项</th>
+          <th class="num">原始总票</th>
+          <th class="num">外部有效票</th>
+          <th class="num">外部占比</th>
+          <th>拆分说明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="3"><strong>卡 1（第 1 天）</strong><br>两款灯整体接受度</td>
+          <td>A 款琥珀深渊灯</td>
+          <td class="num">1</td>
+          <td class="num"><strong>1</strong></td>
+          <td class="num">33%</td>
+          <td>外部成员 1 票</td>
+        </tr>
+        <tr>
+          <td>B 款传统白光圆雾灯</td>
+          <td class="num">4</td>
+          <td class="num"><strong>2</strong></td>
+          <td class="num"><strong>67%</strong></td>
+          <td>剔除 2 票团队内部账号</td>
+        </tr>
+        <tr>
+          <td>两款都愿意 / 都不愿意 / 难判断</td>
+          <td class="num">0</td>
+          <td class="num">0</td>
+          <td class="num">0%</td>
+          <td>小计：原始 5 / 外部 3</td>
+        </tr>
+        <tr>
+          <td rowspan="4"><strong>卡 2（第 1 天）</strong><br>A 款前杠接受度与顾虑</td>
+          <td>愿意，无顾虑</td>
+          <td class="num">1</td>
+          <td class="num"><strong>1</strong></td>
+          <td class="num">33%</td>
+          <td>外部成员 1 票</td>
+        </tr>
+        <tr>
+          <td>愿意，但担心磕坏</td>
+          <td class="num">1</td>
+          <td class="num">0</td>
+          <td class="num">0%</td>
+          <td>团队内部账号 1 票</td>
+        </tr>
+        <tr>
+          <td>不愿意，太容易被撞</td>
+          <td class="num">1</td>
+          <td class="num">0</td>
+          <td class="num">0%</td>
+          <td>团队内部账号 1 票</td>
+        </tr>
+        <tr>
+          <td>哪儿都不想装这款灯</td>
+          <td class="num">2</td>
+          <td class="num"><strong>2</strong></td>
+          <td class="num"><strong>67%</strong></td>
+          <td>小计：原始 5 / 外部 3（另两项均为 0）</td>
+        </tr>
+        <tr>
+          <td rowspan="4"><strong>卡 3（第 1 天）</strong><br>除前杠外首选位置</td>
+          <td>进气格栅 (Grille)</td>
+          <td class="num">1</td>
+          <td class="num"><strong>1</strong></td>
+          <td class="num">20%</td>
+          <td>外部成员 1 票</td>
+        </tr>
+        <tr>
+          <td>车顶灯 (Roof lights)</td>
+          <td class="num">2</td>
+          <td class="num"><strong>0</strong></td>
+          <td class="num"><strong>0%</strong></td>
+          <td><strong>原 2 票全部为团队内部账号</strong></td>
+        </tr>
+        <tr>
+          <td>货箱盖/高盖 (Bed cover or cap)</td>
+          <td class="num">1</td>
+          <td class="num"><strong>1</strong></td>
+          <td class="num">20%</td>
+          <td>外部成员 1 票</td>
+        </tr>
+        <tr>
+          <td>其他位置都不想装</td>
+          <td class="num">3</td>
+          <td class="num"><strong>3</strong></td>
+          <td class="num"><strong>60%</strong></td>
+          <td>小计：原始 7 / 外部 5（前大灯/尾灯/后杠/其他均为 0）</td>
+        </tr>
+        <tr>
+          <td rowspan="3"><strong>卡 4（第 2 天）</strong><br>整车多处装灯取舍</td>
+          <td>前保险杠 (the bumper)</td>
+          <td class="num">2</td>
+          <td class="num"><strong>2</strong></td>
+          <td class="num"><strong>50%</strong></td>
+          <td>本卡无内部账号参与</td>
+        </tr>
+        <tr>
+          <td>车顶灯条 (the roof bar)</td>
+          <td class="num">1</td>
+          <td class="num"><strong>1</strong></td>
+          <td class="num">25%</td>
+          <td>外部成员 1 票</td>
+        </tr>
+        <tr>
+          <td>全都不要 (take it all off)</td>
+          <td class="num">1</td>
+          <td class="num"><strong>1</strong></td>
+          <td class="num">25%</td>
+          <td>小计：4 票（格栅与底盘氛围灯各 0）</td>
+        </tr>
+        <tr>
+          <td><strong>卡 5（第 3 天）</strong><br>前杠接受度复测</td>
+          <td>愿意，无顾虑（其余 5 项为 0）</td>
+          <td class="num">1</td>
+          <td class="num"><strong>1</strong></td>
+          <td class="num">100%</td>
+          <td>同一外部车主在卡 4 投“全都不要”，单看前杠一对灯时转为愿意</td>
+        </tr>
+        <tr>
+          <td><strong>卡 6（第 3 天）</strong><br>购买与安装犹豫点（多选）</td>
+          <td>其他原因，下面说（其余项为 0）</td>
+          <td class="num">1</td>
+          <td class="num"><strong>1</strong></td>
+          <td class="num">100%</td>
+          <td>未发文字回复，外部开放跟帖总计 0 条</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4>三、美国道路法规合规提示（FMVSS 108）</h4>
+  <ul>
+    <li><strong>尾灯与刹车灯</strong>：美国联邦机动车安全标准 FMVSS 108（49 CFR 571.108 表 I-a）规定尾灯及刹车灯必须为红色；若衍生成紫色或其他非红尾灯，将不具备道路合法性。</li>
+    <li><strong>车头与车身彩灯</strong>：前杠、格栅、车顶等彩灯同时受各州交通法规限制（部分州对琥珀色、闪烁或非原厂颜色前置灯具上路有限制），量产立项前需逐州核查法规或标注 <code>Off-road use only</code> 适用条件。</li>
+  </ul>
+
+  <h4>四、产品决策建议</h4>
+  <ol>
+    <li><strong>暂缓投入大额前杠深渊灯开模</strong>：当前外部样本 8 人，正面对比中传统白光圆雾灯占优、60% 外部成员拒绝在替代位置使用该风格，现有证据不足以支撑大规模开模。</li>
+    <li><strong>拆分变量并用实拍亮灯视频复测</strong>：将颜色（琥珀与白光）和灯型（深渊与普通）分开测试；用真实样品的白天熄灯态与夜间点亮视频替代纯渲染图，回应市场“白天中间发黑、质感偏花哨”的顾虑；配合小额激励或定向邀约老车主，将有效外部样本扩至 <strong>30 人以上</strong>后立项。</li>
+    <li><strong>大众走量优先保稳实用光型</strong>：常规走量线优先开发经典白光或白/琥珀双色切换前杠雾灯与货箱照明；深渊灯更适合作为小批量限量或车展话题款评估。</li>
+  </ol>
+</div>
+
+      </details>
+    </section>
+
+    <!-- REPORT 2 -->
+    <section class="report-sec theme-coze" id="x-trial" aria-labelledby="h-x-trial">
+      <div class="sec-top">
+        <h2 class="sec-title" id="h-x-trial">2. 双品牌 X（Twitter）平台 Q4 试运营复盘</h2>
+        <span class="sec-scope">账号：@oedroautoparts 与 @cozewareac（2026-10-20 至 12-25）</span>
+      </div>
+
+      <p class="conclusion">2027 Q1 暂停自建小额 X 付费广告，预算集中至 Instagram / Meta 与 Discord；X 保留零成本内容同步与轻量化热帖互动。</p>
+
+      
+<div class="viz-block" aria-label="X 平台与 Instagram Meta 单关注及参赛成本对比图">
+  <div class="viz-head">
+    <h3 class="viz-title">第 2 轮同周期跨平台单位获客成本对比（美元，越低越优）</h3>
+    <div class="viz-legend">
+      <span class="leg-item"><i class="swatch sw-coze"></i>Instagram / Meta</span>
+      <span class="leg-item"><i class="swatch sw-oedro"></i>X 互动广告</span>
+    </div>
+  </div>
+
+  <div class="cost-group">
+    <div class="cost-row">
+      <div class="bar-meta">
+        <span class="bar-label">OEDRO Meta 主页访问单</span>
+        <span class="cost-val txt-coze">$1.10 / 关注</span>
+      </div>
+      <div class="cost-track">
+        <div class="cost-fill fill-coze" style="width: 2.2%; min-width: 10px;"></div>
+      </div>
+      <div class="cost-sub">实耗 $48.44 → 95 主页访问、44 归因关注、38 评论</div>
+    </div>
+
+    <div class="cost-row">
+      <div class="bar-meta">
+        <span class="bar-label">Cozeware IG 第 2 轮两帖</span>
+        <span class="cost-val txt-coze">$1.43 / 关注</span>
+      </div>
+      <div class="cost-track">
+        <div class="cost-fill fill-coze-2" style="width: 2.9%; min-width: 14px;"></div>
+      </div>
+      <div class="cost-sub">实耗 $89.96 → 63 归因关注（含奖品折算约 $3.70 / 关注）</div>
+    </div>
+
+    <div class="cost-row">
+      <div class="bar-meta">
+        <span class="bar-label">OEDRO X 互动广告（净增粉折算）</span>
+        <span class="cost-val txt-amber">$16.67 / 净增粉</span>
+      </div>
+      <div class="cost-track">
+        <div class="cost-fill fill-amber" style="width: 33.3%;"></div>
+      </div>
+      <div class="cost-sub">实耗 $50.00 → 同期全号净增 3 粉（8,476 → 8,479）</div>
+    </div>
+
+    <div class="cost-row">
+      <div class="bar-meta">
+        <span class="bar-label">OEDRO X 互动广告（合格参赛折算）</span>
+        <span class="cost-val txt-oedro">$50.00 / 合格参赛</span>
+      </div>
+      <div class="cost-track">
+        <div class="cost-fill fill-oedro" style="width: 100%;"></div>
+      </div>
+      <div class="cost-sub">41,739 展示、2,753 表面互动 → 仅 2 条公开回复 / 1 人核实关注参赛（约为 Meta 单粉成本 45 倍）</div>
+    </div>
+  </div>
+
+  <div class="reach-strip">
+    <div class="reach-cell">
+      <div class="reach-label">OEDRO 自然帖篇均浏览</div>
+      <div class="reach-val">Instagram 约 <strong>1,100</strong>，X 为 <strong>30.5</strong>（X 占 IG 的 <strong>2.8%</strong>）</div>
+    </div>
+    <div class="reach-cell">
+      <div class="reach-label">Cozeware X 冷启动实况</div>
+      <div class="reach-val">粉丝 <strong>0 → 61</strong>（热帖互动与抽奖带动），广告户受限实耗 <strong>$0.00</strong></div>
+    </div>
+  </div>
+</div>
+
+
+      <ul class="takeaways">
+        <li><strong>付费效率差距超过 10 倍</strong>：OEDRO $50 X 互动广告获 41,739 展示与 2,753 次浅层互动，仅转化为 <strong>1 名</strong>合格参赛（$50.00/人）与全号净增 <strong>+3</strong> 粉（约 $16.67/粉）；同期 Meta 主页访问单为 <strong>$1.10/关注</strong>，Cozeware IG 为 <strong>$1.43/关注</strong>。</li>
+        <li><strong>自然曝光量级偏低</strong>：OEDRO X 采样 50 帖篇均曝光 <strong>30.5</strong>（中位数 27），为同期 Instagram（约 1,100）的 <strong>2.8%</strong>，期间净粉 -34（8,513 → 8,479）；Cozeware X 篇均曝光 <strong>8.2</strong>。</li>
+        <li><strong>冷启动依靠热帖互动与抽奖起量</strong>：Cozeware X 广告户因平台风控全程停投（实耗 $0.00），依靠 12-18 集中 8 条热帖回复叠加抽奖传播，粉丝从 0 涨至 <strong>61</strong>（12-18 至 12-24 净增 +33）。</li>
+        <li><strong>Q1 止损与重启门槛</strong>：日常零预算复用 IG / Threads 素材同步发帖；后续须由公司代理开通合规企业户再重测，单次上限 $50，24 小时净增低于 10 粉或单粉超 $3.00 即刻止损。</li>
+      </ul>
+
+      <details class="full-details">
+        <summary>展开完整正文与跨平台数据明细</summary>
+        
+<div class="detail-body">
+  <h4>一、双品牌 X 平台核心数据总览（2026-10-20 至 2026-12-25）</h4>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>指标维度</th>
+          <th>OEDRO（@oedroautoparts）</th>
+          <th>Cozeware（@cozewareac）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>粉丝变化（10-20 → 12-25）</td>
+          <td class="num">8,513 → 8,479（净 <strong>-34</strong>）</td>
+          <td class="num">0 → <strong>61</strong>（12-24 巡查实读，<strong>+61</strong>）</td>
+        </tr>
+        <tr>
+          <td>累计发帖数（12-05 → 12-25）</td>
+          <td class="num">898 → 911+</td>
+          <td class="num">112 → 122+</td>
+        </tr>
+        <tr>
+          <td>采样自然帖数</td>
+          <td>50 帖（12-07 至 12-25，主帖 44 / 回复 6 / 带图 36）</td>
+          <td>66 帖（11-05 至 12-24 含回填，主帖 63 / 回复 3 / 带图 60）</td>
+        </tr>
+        <tr>
+          <td>自然帖篇均曝光（中位数）</td>
+          <td class="num"><strong>30.5</strong>（中位数 27，最高 66）</td>
+          <td class="num"><strong>8.2</strong>（中位数 6，最高 53）</td>
+        </tr>
+        <tr>
+          <td>抽奖第 1 轮有效参赛人数</td>
+          <td class="num">3 人（占该轮总量 5.4%）</td>
+          <td class="num">0 人（0%）</td>
+        </tr>
+        <tr>
+          <td>抽奖第 2 轮有效参赛人数</td>
+          <td class="num">5 人（占该轮总量 5.7%）</td>
+          <td class="num">2 人（占该轮总量 1.9%）</td>
+        </tr>
+        <tr>
+          <td>第 2 轮 X 广告实耗</td>
+          <td class="num"><strong>$50.00</strong></td>
+          <td class="num"><strong>$0.00</strong>（账户受限停投）</td>
+        </tr>
+        <tr>
+          <td>第 2 轮 X 广告已核合格参赛</td>
+          <td class="num">1 人（折算 <strong>$50.00</strong> / 人）</td>
+          <td class="num">0 人</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4>二、自然内容表现与热帖互动试验</h4>
+  <ul>
+    <li><strong>流量基数落差</strong>：OEDRO 11-09 至 12-07 期间 60 帖篇均曝光 27 次、互动 17 次（至少 13 次集中于抽奖帖）；12-07 至 12-25 采样 50 帖总曝光 1,523 次、点赞 4、评论 9、转发 0。对照同期 Instagram（51 帖篇均浏览约 1,100），X 自然曝光为 IG 的 <strong>2.8%</strong>。Cozeware 38 条可读曝光帖合计 312 次（篇均 8.2），40 条可读互动帖合计点赞 0、评论 6（分布于 3 帖）、转发 0。</li>
+    <li><strong>高曝光自然帖特征</strong>：表现靠前的内容集中于季节性痛点（OEDRO 冬季积雪脚垫图文 66 曝光、旧脚垫吐槽 64 曝光；Cozeware FreshFlow 净气对比 22 曝光）与明确活动钩子（OEDRO 冬季故事征集 63 曝光、Carhartt 毛线帽抽奖首发 52 / 开奖 51 曝光；Cozeware Stanley 杯抽奖提醒 53 曝光）。</li>
+    <li><strong>热帖互动巡查（12-18 至 12-25）</strong>：Cozeware X 于 12-18 完成 8 条场景化热帖回复并扫描提及 6 条，粉丝从 28（12-18）增至 61（12-24，净增 +33，与第 2 轮开奖叠加）；OEDRO X 于 12-18 人工完成 9 条热帖评论（4 条带活动链接），12-18 至 12-25 自动巡查累计扫描提及 228 条、跳过负面/无关 15 条。同期 Threads 巡查参考：OEDRO 发 9 条回复，粉丝 511 → 515（+4）；Cozeware 发 9 条回复，粉丝 55 → 65（+10）。</li>
+  </ul>
+
+  <h4>三、付费广告实测与跨平台 ROI 对照</h4>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>渠道与活动（第 2 轮同周期）</th>
+          <th class="num">实耗广告费</th>
+          <th>核心产出</th>
+          <th class="num">单位成本</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>OEDRO X 互动广告（12-12 至 12-16）</td>
+          <td class="num">$50.00</td>
+          <td>41,739 展示、2,753 表面互动（$0.018/互动）；2 条公开回复（1 人核实关注、1 人无关注记录）；全号净增 3 粉（8,476 → 8,479）</td>
+          <td class="num"><strong>$50.00</strong>/参赛<br>约 <strong>$16.67</strong>/净增粉</td>
+        </tr>
+        <tr>
+          <td>Cozeware X 广告户（两条系列）</td>
+          <td class="num">$0.00</td>
+          <td>账户付款资格风控红字拦截，全程处于 Halted 状态</td>
+          <td class="num">—</td>
+        </tr>
+        <tr>
+          <td>OEDRO Meta（主页访问单，12-16）</td>
+          <td class="num">$48.44</td>
+          <td>95 主页访问、44 归因关注、38 评论</td>
+          <td class="num"><strong>$1.10</strong>/关注</td>
+        </tr>
+        <tr>
+          <td>Cozeware IG（第 2 轮两帖综合）</td>
+          <td class="num">$89.96</td>
+          <td>63 归因新关注（首发 59 + 提醒 4，不含奖品）</td>
+          <td class="num"><strong>$1.43</strong>/关注（含奖品约 $3.70）</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4>四、平台结构性摩擦与 2027 Q1 执行建议</h4>
+  <ul>
+    <li><strong>四项实测摩擦</strong>：广告后台已取消 <code>Followers</code> 涨粉目标，使用 <code>Engagements</code> 易消耗在浅层点击；广告正文含 <code>#</code> 标签即拦截且质量政策拒审无明细；Cozeware X 12-22 咨询 <code>@AdsSupport</code> 获自动回复确认私信无法解封，官方网页工单表单已取消；X 私信强校验 4 位口令且无免费公开数据接口，运维损耗高。</li>
+    <li><strong>2027 Q1 行动方案</strong>：① 暂停自建小额 X 付费广告（预算 $0），预算集中至 Instagram / Meta 与 Discord；② 复用 IG / Threads 现成素材保持零成本每周同步发帖；③ 账号登录稳定前提下按需保持轻量热帖互动，不强绑涨粉指标；④ 后续重启付费的前置门槛：由公司广告代理开通官方合规企业户，单次测试上限 $50，24 小时净增关注低于 10 个或单粉高于 $3.00 即刻止损；⑤ 每月初、月末固定采集双账号粉丝、发帖数及独立追踪转化。</li>
+  </ul>
+</div>
+
+      </details>
+    </section>
+
+    <!-- REPORT 3 -->
+    <section class="report-sec" id="ugc" aria-labelledby="h-ugc">
+      <div class="sec-top">
+        <h2 class="sec-title" id="h-ugc">3. 双品牌 UGC 长期运营方案</h2>
+        <span class="sec-scope">负责人：Oliver ｜ 首轮截稿：2026-12-31</span>
+      </div>
+
+      <p class="conclusion">以“月评大奖 + 购买后第 3 天自动邮件召回 + 双渠道统一入口”取代零转化的旧母券，月度奖品上限控制在 $550（不含运费），日常运行自动化闭环且零增加区域 KAM 日常排班。</p>
+
+      
+<div class="viz-block" aria-label="UGC 月度预算构成与购买后自动召回漏斗">
+  <div class="viz-head">
+    <h3 class="viz-title">月度 $550 奖品预算分配（不含运费）与自动化召回漏斗</h3>
+    <div class="viz-legend">
+      <span class="leg-item"><i class="swatch sw-oedro"></i>OEDRO $450（82%）</span>
+      <span class="leg-item"><i class="swatch sw-coze"></i>Cozeware $100（18%）</span>
+    </div>
+  </div>
+
+  <div class="budget-wrap">
+    <div class="split-track split-tall" role="img" aria-label="OEDRO 450美元占82%，Cozeware 100美元占18%">
+      <div class="seg seg-oedro" style="width: 81.8%;">OEDRO $450（82%）</div>
+      <div class="seg seg-coze" style="width: 18.2%;">$100</div>
+    </div>
+    <div class="bar-detail budget-detail">
+      <span><strong class="txt-oedro">OEDRO Garage Stories：</strong>3 名 × ≤$150 官网任选包邮（$450）</span>
+      <span><strong class="txt-coze">Cozeware Home Stories：</strong>1 名 × $100 Amazon 电子礼卡</span>
+      <span><strong>付费加热：</strong>$0（已撤回 $50 红人加热）</span>
+    </div>
+  </div>
+
+  <div class="funnel-grid" aria-label="四步自动化召回闭环">
+    <div class="funnel-step">
+      <div class="step-idx txt-oedro">01 已购用户池</div>
+      <div class="step-main">约 <strong>10,450</strong> 次</div>
+      <div class="step-desc">近 30 天独立站 <code>pay_success</code> 触发</div>
+    </div>
+    <div class="funnel-step">
+      <div class="step-idx txt-coze">02 延迟 3 天发信</div>
+      <div class="step-main">Klaviyo <strong>RcpTvh</strong></div>
+      <div class="step-desc">12-23 已上线，30 天上限 1 次</div>
+    </div>
+    <div class="funnel-step">
+      <div class="step-idx">03 双路径投稿</div>
+      <div class="step-main">Discord 与社媒</div>
+      <div class="step-desc">专用投稿频道或带话题公开帖</div>
+    </div>
+    <div class="funnel-step">
+      <div class="step-idx">04 自动统计评奖</div>
+      <div class="step-main"><strong>12-31</strong> 首轮截稿</div>
+      <div class="step-desc">每日 08:40 抓取去重，私密工单发奖</div>
+    </div>
+  </div>
+</div>
+
+
+      <ul class="takeaways">
+        <li><strong>清晰可控的月度预算</strong>：OEDRO <code>Garage Stories</code> 每月 3 名 × ≤$150 官网任选包邮（$450）加金色荣誉身份组 <code>Garage Star</code>；Cozeware <code>Home Stories</code> 每月 1 名 × $100 Amazon 电子礼卡；已撤回无转化证据的 $50 红人付费加热与零使用的旧母券。</li>
+        <li><strong>核心转化引擎已上线</strong>：针对 12-09 至 12-22 公告自然触达偏低（附件候选 0）的断层，Klaviyo 购买后自动召回流 <code>RcpTvh</code> 已于 <strong>2026-12-23 上线（Live）</strong>，面向近 30 天约 10,450 次已购用户延迟 3 天发信，首周实数 <code>[待 12-30 刷新实数]</code>。</li>
+        <li><strong>防争议与授权边界明确</strong>：10 秒以上清晰实拍视频优先于照片，拒绝网图与 AI 图；已取得车主 Gerson（<code>@onelife4wd</code>）社媒与官网 Blog 双端书面授权并验收 40 秒成片。</li>
+        <li><strong>自动化分工与首轮节点</strong>：每日 08:40 自动抓取双服投稿位去重，12-26 起置顶样板视频降门槛；<strong>2026-12-31</strong> 首轮截稿，2027-01 初评奖发奖并评估季度高客单大奖。</li>
+      </ul>
+
+      <details class="full-details">
+        <summary>展开完整方案、预算表与协作分工</summary>
+        
+<div class="detail-body">
+  <h4>一、双品牌月度激励机制与防争议评选标准</h4>
+  <ul>
+    <li><strong>OEDRO（Garage Stories）</strong>：每月评选 <strong>3 名</strong>获奖者，每人可在 oedro.com 任选一件 <strong>$150 以内</strong>商品并包邮到家，同步授予 Discord 专属荣誉身份组 <code>Garage Star</code>（金色 <code>#F5B301</code>，独立分组展示，无管理权限，2026-12-08 已上线）。</li>
+    <li><strong>Cozeware（Home Stories）</strong>：每月评选 <strong>1 名</strong>获奖者，发放 <strong>$100 Amazon 电子礼品卡</strong>，获本人同意后由官号转发并艾特作者。</li>
+    <li><strong>已淘汰旧机制</strong>：下架原“20 张满 $21 减 $20”旧母券（停用前领取 0、使用 0，已改 Inactive）；暂不做晒单返优惠码（避免与现有券码体系冲突）；12-15 取消红人单条 $50 付费加热（缺乏带动普通买家投稿的转化证据）。</li>
+    <li><strong>防争议硬标准</strong>：排序优先级为 10 秒以上清晰实拍视频 &gt; 多角度照片 &gt; 单张照片；须展示真实日常用车或居家场景并说明使用体验；同分按先发优先；本人常用车/居住空间（含租赁车、租房、家人车及工作车）均合格，拒绝网图、AI 生成图、盗用及非当月内容；每人每月限中奖 1 次，合格投稿不足名额时按实际人数发放。</li>
+  </ul>
+
+  <h4>二、统一参与入口、Klaviyo 自动召回与分级授权</h4>
+  <ul>
+    <li><strong>双渠道投稿</strong>：社媒在 IG / FB / X / Threads 发公开帖带品牌话题（<code>#OEDROBuilt</code> 或 <code>#CozewareHome</code>）、艾特官号并注明 <code>Garage Stories entry</code> / <code>Home Stories entry</code>；Discord 分别投至 OEDRO <code>#garage-stories</code> 与 Cozeware <code>#show-off</code>。</li>
+    <li><strong>购买后自动召回流（Klaviyo <code>RcpTvh</code>）</strong>：已于 <strong>2026-12-23 正式上线（Live）</strong>。由独立站 <code>pay_success</code>（近 30 天约 10,450 次）触发，延迟 <strong>3 天</strong>发送（匹配抽查 40 单的 3 天妥投中位数，文案不默认已签收）；同一买家 <strong>30 天内最多触发 1 次</strong>，开启 <code>Smart Sending</code> 16 小时防打扰；主按钮直达邮件专用 Discord 邀请链接。首周数据 <code>[待 12-30 刷新实数]</code>，满 1,000 封发送量后做独立复盘。</li>
+    <li><strong>授权与隐私</strong>：官号转发前须获作者明确同意；用于官网静态 Blog、广告或产品页时另留书面同意记录（2026-12-19 已取得车主 Gerson <code>@onelife4wd</code> 社媒与官网 Blog 书面同意，40 秒自然叙事成片已验收采用）。获奖名单在 Discord 公布，收件地址在私密工单收集。</li>
+  </ul>
+
+  <h4>三、月度预算上限与协作分工表</h4>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>预算项</th>
+          <th class="num">OEDRO</th>
+          <th class="num">Cozeware</th>
+          <th class="num">月度合计上限</th>
+          <th>执行口径</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>奖品成本</td>
+          <td class="num">3 名 × ≤$150 = <strong>$450</strong></td>
+          <td class="num">1 名 × $100 = <strong>$100</strong></td>
+          <td class="num"><strong>$550</strong></td>
+          <td>合格不足按实际发，无额外现金</td>
+        </tr>
+        <tr>
+          <td>物流运费</td>
+          <td class="num">官网实付估算</td>
+          <td class="num">$0（电子礼卡）</td>
+          <td class="num">按实发生</td>
+          <td>产生于 OEDRO 实物发货</td>
+        </tr>
+        <tr>
+          <td>付费加热</td>
+          <td class="num">$0</td>
+          <td class="num">$0</td>
+          <td class="num"><strong>$0</strong></td>
+          <td>12-15 已撤回 $50 红人加热</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>执行环节</th>
+          <th>负责方</th>
+          <th>落地方式（零增加区域 KAM Elang / Jeje 日常工作量）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>每日投稿抓取与去重</td>
+          <td>自动化抓取脚本</td>
+          <td>每天 08:40 自动读取双服 Discord 投稿位并更新台账</td>
+        </tr>
+        <tr>
+          <td>购买后自动邀约</td>
+          <td>Klaviyo 自动流（RcpTvh）</td>
+          <td>按 Smart Sending 与 30 天重进周期全自动运行</td>
+        </tr>
+        <tr>
+          <td>素材、规则维护与终评发奖</td>
+          <td>用户运营（Oliver）</td>
+          <td>规则与公告确认后发布，月末人工终评并协调下单与发卡</td>
+        </tr>
+        <tr>
+          <td>官网横幅与促销邮件入口</td>
+          <td>秦磊（EDM）与独立站开发</td>
+          <td>按现有排期挂载月评入口，无需额外定制开发</td>
+        </tr>
+        <tr>
+          <td>月度预算与试用配额拍板</td>
+          <td>Mina</td>
+          <td>审批月度 $550 奖品上限及后续可选车主试用配额</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4>四、首轮实跑基线（截至 2026-12-25）与 Q1 迭代路线</h4>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>跟踪指标</th>
+          <th>基线（11-08 至 12-07）</th>
+          <th>实跑进展（截至 12-25 08:40）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>双品牌活动公告上线</td>
+          <td>0 条</td>
+          <td><strong>8 条社媒 + 双服 Discord 公告</strong>（12-09 发齐）</td>
+        </tr>
+        <tr>
+          <td>OEDRO #garage-stories 投稿串</td>
+          <td>6 条自发晒单（外部）</td>
+          <td>15 条消息（含置顶/引导），附件候选 0</td>
+        </tr>
+        <tr>
+          <td>Cozeware #show-off 频道</td>
+          <td>0 条</td>
+          <td>6 条消息（含置顶/引导），附件候选 0</td>
+        </tr>
+        <tr>
+          <td>Klaviyo 购买后自动流（RcpTvh）</td>
+          <td>草稿未上线</td>
+          <td><strong>12-23 已上线 Live</strong>；首周数据 <code>[待 12-30 刷新实数]</code></td>
+        </tr>
+        <tr>
+          <td>高质量车主故事双端授权</td>
+          <td>0 份</td>
+          <td><strong>1 份</strong>（Gerson @onelife4wd，社媒 + 官网 Blog）</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p><strong>Q1 迭代重点</strong>：12-26 起在投稿串置顶 Gerson 40 秒故事片与拍摄示范，降低投稿门槛；12-31 首轮截稿、2027-01 初评奖发奖并刷新 1 月规则；结合 Klaviyo 首月转化率，评估是否增设覆盖车厢盖等高客单明星产品的季度大奖或 5 对工作灯车主试用招募。</p>
+</div>
+
+      </details>
+    </section>
+
+    <!-- REPORT 4 -->
+    <section class="report-sec theme-ink" id="ai-ops" aria-labelledby="h-ai-ops">
+      <div class="sec-top">
+        <h2 class="sec-title" id="h-ai-ops">4. AI 工具与流程 Q4 落地成果</h2>
+        <span class="sec-scope">统计截止：2026-12-25 ｜ 双品牌用户运营生产体系</span>
+      </div>
+
+      <p class="conclusion">Q4 已将 AI 从零散问答升级为全天候运行的 8 套核心生产流程，沉淀 54 个启用中自动化定时任务、46 个专业技能、50 张业务事项卡与 14 个 Hub 工具页。</p>
+
+      
+<div class="viz-block" aria-label="AI 工具与流程 Q4 规模总览与 8 套核心生产流程">
+  <div class="scale-bar">
+    <div class="scale-item">
+      <div class="scale-num">8</div>
+      <div class="scale-lbl">套核心生产流程</div>
+    </div>
+    <div class="scale-item">
+      <div class="scale-num">54 / 71</div>
+      <div class="scale-lbl">个启用中定时任务</div>
+    </div>
+    <div class="scale-item">
+      <div class="scale-num">46</div>
+      <div class="scale-lbl">个标准化专业技能</div>
+    </div>
+    <div class="scale-item">
+      <div class="scale-num">50 + 14</div>
+      <div class="scale-lbl">业务事项卡与 Hub 页</div>
+    </div>
+  </div>
+
+  <div class="wf-matrix">
+    <div class="wf-item">
+      <div class="wf-num">01</div>
+      <div class="wf-body">
+        <div class="wf-name">品牌口吻门禁</div>
+        <div class="wf-metric">双品牌对外英文帖文、私信、公告、邮件与机器人回复全量校验</div>
+      </div>
+    </div>
+    <div class="wf-item">
+      <div class="wf-num">02</div>
+      <div class="wf-body">
+        <div class="wf-name">多平台社媒巡评与提及响应</div>
+        <div class="wf-metric">12-18 至 12-25 连续运行，累计 <strong>128</strong> 条每日巡检记录</div>
+      </div>
+    </div>
+    <div class="wf-item">
+      <div class="wf-num">03</div>
+      <div class="wf-body">
+        <div class="wf-name">Discord 机器人值守与社区运营</div>
+        <div class="wf-metric">覆盖 OEDRO <strong>3,577</strong> 人与 Cozeware <strong>705</strong> 账号；回复 <strong>197</strong> 次、工单 <strong>75</strong> 次、迎新 <strong>121</strong> 人</div>
+      </div>
+    </div>
+    <div class="wf-item">
+      <div class="wf-num">04</div>
+      <div class="wf-body">
+        <div class="wf-name">AI 对话式用户调研问卷</div>
+        <div class="wf-metric">双品牌下单问卷完成 <strong>4</strong> 版迭代上线，自动剔除敷衍输入，累计 <strong>18</strong> 天自动监控</div>
+      </div>
+    </div>
+    <div class="wf-item">
+      <div class="wf-num">05</div>
+      <div class="wf-body">
+        <div class="wf-name">自动抓帖跟踪与 Hub 运营知识站</div>
+        <div class="wf-metric">累计抓取 <strong>415</strong> 帖（<strong>18</strong> 轮运行）；沟通台账触达约 <strong>97,067</strong> 人次；上线 <strong>14</strong> 个工具页</div>
+      </div>
+    </div>
+    <div class="wf-item">
+      <div class="wf-num">06</div>
+      <div class="wf-body">
+        <div class="wf-name">视频叙事与批量视觉生产</div>
+        <div class="wf-metric">交付车主 Gerson <strong>40 秒</strong>自然叙事成片（<strong>46.97 MB</strong>，已采纳）与 12 月双品牌全套活动配图</div>
+      </div>
+    </div>
+    <div class="wf-item">
+      <div class="wf-num">07</div>
+      <div class="wf-body">
+        <div class="wf-name">真浏览器视觉质检门禁</div>
+        <div class="wf-metric">2026-12-24 启用无头 Chrome 双端（桌面与手机）截图实检，拦截溢出与排版破损</div>
+      </div>
+    </div>
+    <div class="wf-item">
+      <div class="wf-num">08</div>
+      <div class="wf-body">
+        <div class="wf-name">多代理分级调度底座</div>
+        <div class="wf-metric"><strong>54</strong> 个定时任务全天候运行，按任务难度分级路由，跨时段连续推进无断档</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      <ul class="takeaways">
+        <li><strong>直接产出业务决策依据</strong>：多平台社媒自动巡评（128 条记录）与自动抓帖（415 帖、18 轮运行）摆脱纯人工自填，支撑 X 平台停投复盘、沟通台账（约 97,067 人次触达）及区域月度复盘。</li>
+        <li><strong>全天候承接社区与调研</strong>：Discord 自动化值守覆盖 OEDRO 3,577 人与 Cozeware 705 账号（响应 197 次回复、75 次工单、121 人迎新）；AI 对话式下单问卷完成 4 版迭代并持续自动监控 18 天。</li>
+        <li><strong>内容生产与交付门禁闭环</strong>：上线品牌口吻门禁消除 AI 味，交付 Gerson 40 秒故事成片（46.97 MB），并于 12-24 启用无头 Chrome 双端视觉质检，确保网页与物料交付质量。</li>
+      </ul>
+
+      <details class="full-details">
+        <summary>展开 8 套流程逐项业务痛点与实测明细</summary>
+        
+<div class="detail-body">
+  <h4>一、8 套核心生产流程 Q4 实测证据明细（截至 2026-12-25）</h4>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">序号</th>
+          <th>流程名称</th>
+          <th>解决的业务痛点</th>
+          <th>Q4 实测与持续使用证据</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="num">1</td>
+          <td><strong>品牌口吻门禁</strong></td>
+          <td>消除双品牌英文文案 AI 味，防止 OEDRO（懂车朋友）与 Cozeware（细心家人/室友）语气混淆及夸大宣传</td>
+          <td>双品牌全部对外帖文、私信、公告、邮件及机器人回复上线前执行门禁校验；中文成稿同步执行去防御性与去模板化审校</td>
+        </tr>
+        <tr>
+          <td class="num">2</td>
+          <td><strong>多平台社媒巡评与提及响应</strong></td>
+          <td>人工难以跨 IG / X / Threads / FB / YouTube 及时发现真实用户夸奖、提问与安全评论</td>
+          <td>12-18 至 12-25 连续自动运行，累计产出 <strong>128</strong> 条每日巡检记录，直接支撑《X 平台 Q4 试运营复盘报告》停投决策</td>
+        </tr>
+        <tr>
+          <td class="num">3</td>
+          <td><strong>Discord 机器人值守与社区运营</strong></td>
+          <td>24/7 承接官网引流新成员领码、迎新、工单答疑与日常话题激活</td>
+          <td>支撑 OEDRO 10-01 以来仍在群非机器人成员 <strong>3,577</strong> 人（Cozeware <strong>705</strong> 账号）；截至 12-14 响应 OEDRO 回复 <strong>197</strong> 次、工单 <strong>75</strong> 次；12-07 至 12-25 迎新 <strong>121</strong> 人（OEDRO 119 / Cozeware 2）；完成深渊车灯 6 卡投票拉取与内外账号去重</td>
+        </tr>
+        <tr>
+          <td class="num">4</td>
+          <td><strong>AI 对话式用户调研问卷</strong></td>
+          <td>传统静态问卷敷衍率高，无法针对下单真实痛点动态追问</td>
+          <td>OEDRO 与 Cozeware 下单问卷完成 <strong>4</strong> 版迭代并双站上线（另含皮卡后高盖需求问卷）；自动识别并剔除敷衍输入，累计 <strong>18</strong> 天连续自动监控记录</td>
+        </tr>
+        <tr>
+          <td class="num">5</td>
+          <td><strong>自动抓帖跟踪与 Hub 运营知识站</strong></td>
+          <td>跨平台发帖数据依赖人工回填易遗漏，内部知识与素材分散</td>
+          <td>自动抓帖累计 <strong>415</strong> 帖（<strong>18</strong> 轮自动运行，12-01 至 12-25 覆盖 <strong>313</strong> 帖，最新更新 12-25 13:35）；沟通台账触达约 <strong>97,067</strong> 人次；Hub 上线 <strong>14</strong> 个工具与资料页，支撑月度复盘与证据归档</td>
+        </tr>
+        <tr>
+          <td class="num">6</td>
+          <td><strong>视频叙事与批量视觉生产</strong></td>
+          <td>实拍素材有限、外包剪辑周期长、AI 生图易失真</td>
+          <td>打通文生图/图生图与音画验片流程，交付车主 Gerson 半年自然叙事版 <strong>40 秒</strong>成片（<strong>46.97 MB</strong>，已采纳），并完成 12 月双品牌抽奖及月评全套配图与结构质检</td>
+        </tr>
+        <tr>
+          <td class="num">7</td>
+          <td><strong>真浏览器视觉质检门禁</strong></td>
+          <td>避免网页或问卷站发布前漏检移动端溢出、遮挡或死链</td>
+          <td>2026-12-24 启用无头真 Chrome 自动巡检机制，每次 Hub 页面或问卷改动均实拍桌面与手机双端截图并人工目检</td>
+        </tr>
+        <tr>
+          <td class="num">8</td>
+          <td><strong>多代理分级调度底座</strong></td>
+          <td>高频巡检占用重模型资源、长对话易丢上下文、跨日事项断档</td>
+          <td>启用 <strong>54</strong> 个自动化定时任务（总计 <strong>71</strong> 个），沉淀 <strong>50</strong> 张业务事项卡与 <strong>46</strong> 个标准化专业技能，按任务难度分级调度，支持全天候运行与无断档交接</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+      </details>
+    </section>
+  </main>
+
+  <script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.tab-link'));
+  var sections = links
+    .map(function (a) {
+      var id = a.getAttribute('href').replace(/^#/, '');
+      return document.getElementById(id);
+    })
+    .filter(Boolean);
+
+  function setActive(id) {
+    links.forEach(function (a) {
+      var match = a.getAttribute('href') === '#' + id;
+      a.classList.toggle('is-active', match);
+      if (match) {
+        a.setAttribute('aria-current', 'true');
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+
+  if ('IntersectionObserver' in window && sections.length) {
+    var io = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            setActive(entry.target.id);
+          }
+        });
+      },
+      { rootMargin: '-22% 0px -65% 0px', threshold: 0 }
+    );
+    sections.forEach(function (sec) {
+      io.observe(sec);
+    });
+  }
+
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      var id = a.getAttribute('href').replace(/^#/, '');
+      setActive(id);
+    });
+  });
+
+  if (location.hash) {
+    setActive(location.hash.replace(/^#/, ''));
+  }
+
+  /* Keyboard Enter/Space on gallery links triggers shared lightbox.js */
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    var link = e.target instanceof Element ? e.target.closest('a.fig-link') : null;
+    var img = link ? link.querySelector('img') : null;
+    if (!img) return;
+    e.preventDefault();
+    img.click();
+  });
+})();
+</script>
+  <script src="../../page-toc.js?v=toc4" defer></script>
+  <script src="../../lightbox.js?v=lb2" defer></script>
+</body>
+</html>
