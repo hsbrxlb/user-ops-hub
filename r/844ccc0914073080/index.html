@@ -12,10 +12,12 @@
       color-scheme: light;
       --paper: #f6f5f0;
       --ink: #1c1a17;
-      --muted: #625b52;
+      --sub-ink: #5b5349;
       --rule: #d9d3c7;
       --surface: #ecebe8;
       --accent: #8a3f1b;
+      --fit-yes: #1f5a36;
+      --fit-partial: #9a4414;
     }
 
     * { box-sizing: border-box; }
@@ -29,7 +31,7 @@
       margin: 0;
       background: var(--paper);
       color: var(--ink);
-      font: 15px/1.55 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      font: 16px/1.55 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
     }
 
     body.lb-open {
@@ -62,19 +64,18 @@
 
     .summary {
       margin: 0;
-      color: var(--muted);
+      color: var(--sub-ink);
       font-size: 14px;
       font-variant-numeric: tabular-nums;
     }
 
-    /* Budget summary & pre-order caveats */
     .budget-brief {
       margin-bottom: 36px;
     }
 
     .budget-line {
       margin: 0;
-      font-size: 16px;
+      font-size: 17px;
       line-height: 1.55;
       color: var(--ink);
       font-variant-numeric: tabular-nums;
@@ -102,19 +103,18 @@
       margin: 0;
       padding-left: 18px;
       font-size: 14px;
-      line-height: 1.6;
-      color: var(--muted);
+      line-height: 1.65;
+      color: var(--sub-ink);
     }
 
     .caveats li + li {
-      margin-top: 3px;
+      margin-top: 4px;
     }
 
-    /* Final 10 showcase */
     .final-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 40px 28px;
+      gap: 44px 30px;
     }
 
     .final-card {
@@ -156,10 +156,6 @@
       background: #ffffff;
     }
 
-    .img-trigger.square img {
-      aspect-ratio: 1 / 1;
-    }
-
     .img-trigger:hover img {
       transform: scale(1.016);
     }
@@ -176,7 +172,7 @@
 
     .final-meta h2 {
       margin: 0;
-      font-size: clamp(17px, 1.6vw, 19px);
+      font-size: clamp(18px, 1.6vw, 20px);
       font-weight: 650;
       letter-spacing: -0.01em;
     }
@@ -184,7 +180,7 @@
     .final-spec {
       margin: 0;
       font-size: 14px;
-      color: var(--muted);
+      color: var(--sub-ink);
     }
 
     .final-spec strong {
@@ -193,125 +189,53 @@
       margin-right: 6px;
     }
 
-    .final-quote {
-      margin-top: 8px;
-      padding-top: 8px;
+    .quote-list {
+      margin: 12px 0 0;
+      padding: 0;
       border-top: 1px solid var(--rule);
       font-variant-numeric: tabular-nums;
     }
 
-    .quote-main {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 4px 12px;
-      margin: 0;
-      font-size: 14px;
-      line-height: 1.5;
-      color: var(--ink);
-    }
-
-    .quote-vendor {
-      font-weight: 650;
-      margin-right: 8px;
-    }
-
-    .quote-lead {
-      color: var(--muted);
-      white-space: nowrap;
-    }
-
-    .quote-note {
-      margin: 3px 0 0;
-      font-size: 14px;
-      line-height: 1.5;
-      color: var(--muted);
-    }
-
-    /* Collapsed unselected archive */
-    .archive {
-      margin-top: 72px;
-      padding-top: 24px;
-      border-top: 1px solid var(--rule);
-    }
-
-    .archive summary {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      cursor: pointer;
-      list-style: none;
-      font-size: 15px;
-      font-weight: 600;
-      color: var(--muted);
-      padding: 8px 0;
-      user-select: none;
-    }
-
-    .archive summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .archive summary::before {
-      content: "+";
-      display: inline-grid;
-      place-items: center;
-      width: 22px;
-      height: 22px;
-      border: 1px solid var(--rule);
-      font-size: 15px;
-      line-height: 1;
-      color: var(--ink);
-    }
-
-    .archive[open] summary::before {
-      content: "−";
-    }
-
-    .archive summary:hover,
-    .archive summary:focus-visible {
-      color: var(--ink);
-    }
-
-    .archive-body {
-      margin-top: 28px;
-      display: flex;
-      flex-direction: column;
-      gap: 36px;
-    }
-
-    .archive-cat h3 {
-      margin: 0 0 14px;
-      font-size: 15px;
-      font-weight: 650;
-      color: var(--muted);
-    }
-
-    .archive-grid {
+    .q-row {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px 18px;
-    }
-
-    .archive-card {
-      margin: 0;
-    }
-
-    .archive-card figcaption {
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
-      margin-top: 8px;
+      grid-template-columns: 142px minmax(0, 1fr);
+      gap: 0 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(217, 211, 199, 0.72);
       font-size: 14px;
-      color: var(--muted);
+      line-height: 1.55;
     }
 
-    .code {
-      flex: 0 0 auto;
+    .q-row:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .q-row dt {
+      margin: 0;
+      color: var(--sub-ink);
+      font-weight: 600;
+    }
+
+    .q-row dd {
+      margin: 0;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+
+    .fit-yes {
+      color: var(--fit-yes);
+      font-weight: 650;
+    }
+
+    .fit-partial {
+      color: var(--fit-partial);
+      font-weight: 650;
+    }
+
+    .price-total {
       font-weight: 650;
       color: var(--ink);
-      font-variant-numeric: tabular-nums;
     }
 
     /* Lightbox (prefixed mlb-* to avoid class collision with shared lightbox.js) */
@@ -388,11 +312,7 @@
     @media (max-width: 900px) {
       .final-grid {
         grid-template-columns: 1fr;
-        gap: 32px;
-      }
-
-      .archive-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px;
       }
     }
 
@@ -411,11 +331,13 @@
       }
 
       .final-grid {
-        gap: 28px;
+        gap: 32px;
       }
 
-      .archive-grid {
+      .q-row {
         grid-template-columns: 1fr;
+        gap: 2px;
+        padding: 8px 0;
       }
 
       .mlightbox {
@@ -431,6 +353,11 @@
       .mlb-prev { left: 8px; }
       .mlb-next { right: 8px; }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .img-trigger img { transition: none; }
+    }
   </style>
 </head>
 <body>
@@ -445,7 +372,7 @@
       <div class="caveats">
         <p class="caveats-title">下单前注意</p>
         <ul>
-          <li>围巾三家实重均为 100–135g，非 300g 厚款。</li>
+          <li>围巾三家实重均为 100–135g，比原定 300g 轻。</li>
           <li>车贴主供温州博之美年底快截单，赶不及可切广州雅淘（大货 3–4 天，总价多 ¥100）。</li>
           <li>卫衣沃牛 360g 与擦车巾焕驰洁样品在途，到货摸过再拍板大货。</li>
           <li>香薰按 15 天加浓白茶计价（¥2.75/片），比 7 天版多 ¥200 但留香翻倍。</li>
@@ -462,9 +389,28 @@
           <h2>01 · Cleanup 水洗帽</h2>
           <p class="final-spec"><strong>定案 A</strong>复古皮卡平绣 · 水平字标</p>
         </div>
-        <div class="final-quote">
-          <p class="quote-main"><span><span class="quote-vendor">义乌羚尚</span>约 ¥15.23/顶（200 顶 ¥3,246）</span><span class="quote-lead">大货 5 天</span></p>
-        </div>
+        <dl class="quote-list">
+          <div class="q-row">
+            <dt>商家</dt>
+            <dd>义乌市羚尚服饰有限公司</dd>
+          </div>
+          <div class="q-row">
+            <dt>原价 → DIY 后价</dt>
+            <dd>空白现货 ¥5.99/顶 → 两处刺绣后 ¥14.60/顶（不含税运）；200 顶含独立袋、2% 普票、义乌运费及 ¥200 打样费共 <span class="price-total">¥3,246</span>（不含打样费折合 ¥15.23/顶）</dd>
+          </div>
+          <div class="q-row">
+            <dt>能否完全按咱设计做</dt>
+            <dd><span class="fit-yes">能完全按咱设计做</span>。已买样的咖啡做旧现货 200 顶充足，正面复古皮卡和背面水平字标都能直接绣在帽身、无底布。</dd>
+          </div>
+          <div class="q-row">
+            <dt>制作周期</dt>
+            <dd>打样 3 天，大货 5 天</dd>
+          </div>
+          <div class="q-row">
+            <dt>备注</dt>
+            <dd>打样费 ¥200 已含两处版费，做大货不退；加单顶独立透明袋多 ¥0.3/顶（已算进总价），开专票加 13% 税点。</dd>
+          </div>
+        </dl>
       </article>
 
       <article class="final-card" id="trucker">
@@ -475,9 +421,28 @@
           <h2>02 · Trucker 卡车网帽</h2>
           <p class="final-spec"><strong>定案 C</strong>陶土砖红拼燕麦网</p>
         </div>
-        <div class="final-quote">
-          <p class="quote-main"><span><span class="quote-vendor">宿迁贝利亚</span>约 ¥13.20/顶（200 顶 ¥2,640）</span><span class="quote-lead">大货 5–6 天</span></p>
-        </div>
+        <dl class="quote-list">
+          <div class="q-row">
+            <dt>商家</dt>
+            <dd>宿迁贝利亚制帽（备选：优跃纺织品）</dd>
+          </div>
+          <div class="q-row">
+            <dt>原价 → DIY 后价</dt>
+            <dd>素帽原价 ¥5.50/顶 → 两处刺绣后 ¥12.00/顶（不含税）；含专票 ¥13.20/顶、发义乌申请包邮，200 顶共 <span class="price-total">¥2,640</span></dd>
+          </div>
+          <div class="q-row">
+            <dt>能否完全按咱设计做</dt>
+            <dd><span class="fit-yes">能完全按咱设计做</span>。已配出接近陶土砖红的 95/113 号面料拼米白网，正面刺绣＋背面水平字标可选两处直绣或背面窄织唛。</dd>
+          </div>
+          <div class="q-row">
+            <dt>制作周期</dt>
+            <dd>打样 2 天，大货 5–6 天（背面改织唛则打样 6 天、大货 8 天）</dd>
+          </div>
+          <div class="q-row">
+            <dt>备注</dt>
+            <dd>打样费 ¥140 做 200 顶大货全退，背面改窄织唛另收 ¥160 版费不退；可开 13% 专票仅收 10% 税点，发深圳运费 ¥32。</dd>
+          </div>
+        </dl>
       </article>
 
       <article class="final-card" id="scarf">
@@ -488,10 +453,28 @@
           <h2>03 · 纯羊毛围巾</h2>
           <p class="final-spec"><strong>定案 A</strong>深棕线条绣标配小皮卡</p>
         </div>
-        <div class="final-quote">
-          <p class="quote-main"><span><span class="quote-vendor">桐庐宸安辰</span>约 ¥25.44/条（200 条 ¥5,288）</span><span class="quote-lead">收标后 7 天</span></p>
-          <p class="quote-note">130g 窄版（160×21cm），含来料代缝织唛；需专票可选义乌兴勇</p>
-        </div>
+        <dl class="quote-list">
+          <div class="q-row">
+            <dt>商家</dt>
+            <dd>桐庐县好诺服饰商行（旺旺：桐庐宸安辰；备选：义乌枳里 / 义乌兴勇）</dd>
+          </div>
+          <div class="q-row">
+            <dt>原价 → DIY 后价</dt>
+            <dd>素条原价 ¥24.79/条 → 来料代缝织唛仍 ¥24.79/条（不含税运）；200 条含 1% 普票、义乌运费 ¥80 及自制织唛约 ¥200 共 <span class="price-total">¥5,288</span>（单条含税运约 ¥25.44）</dd>
+          </div>
+          <div class="q-row">
+            <dt>能否完全按咱设计做</dt>
+            <dd><span class="fit-partial">部分满足</span>。三家实重都在 100–135g（比原定 300g 轻）；宸安辰 130g、幅宽 160×21cm 偏窄且做不了直绣，改为我方自做宽棉织唛寄去免费代缝。要直绣可选义乌兴勇（¥40/条＋¥500 版费，135g 窄版）或义乌枳里（¥38/条＋¥200 版费，33×188cm 宽版、实重 100 多克且图案需缩小）。</dd>
+          </div>
+          <div class="q-row">
+            <dt>制作周期</dt>
+            <dd>收标后约 7 天（兴勇打样 1 周＋大货 1 周；枳里打样 3–5 天＋大货 7–10 天）</dd>
+          </div>
+          <div class="q-row">
+            <dt>备注</dt>
+            <dd>宸安辰单价最低且带独立包装，但开不了专票（有 1% 电子普票）；需要专票改选义乌兴勇（专票加 10%）。</dd>
+          </div>
+        </dl>
       </article>
 
       <article class="final-card" id="tumbler">
@@ -502,9 +485,28 @@
           <h2>04 · 500ml 保温杯</h2>
           <p class="final-spec"><strong>定案</strong>极简带龙原标</p>
         </div>
-        <div class="final-quote">
-          <p class="quote-main"><span><span class="quote-vendor">永康叙诚</span>约 ¥15.90/个（200 个 ¥3,380）</span><span class="quote-lead">大货 9–13 天</span></p>
-        </div>
+        <dl class="quote-list">
+          <div class="q-row">
+            <dt>商家</dt>
+            <dd>永康市叙诚工贸有限公司</dd>
+          </div>
+          <div class="q-row">
+            <dt>原价 → DIY 后价</dt>
+            <dd>空白原价未单报 → UV 印标后 ¥15.10/个（不含税运）；200 个发义乌普票含税运 ¥15.90/个，加 ¥200 打样费共 <span class="price-total">¥3,380</span></dd>
+          </div>
+          <div class="q-row">
+            <dt>能否完全按咱设计做</dt>
+            <dd><span class="fit-yes">能完全按咱设计做</span>。白＋陶土橘极简带龙原标走正面 UV 打印，无额外版费，配原版中性彩盒不加钱。</dd>
+          </div>
+          <div class="q-row">
+            <dt>制作周期</dt>
+            <dd>打样 3–5 天，大货 9–13 天（厂家称通常会提前）</dd>
+          </div>
+          <div class="q-row">
+            <dt>备注</dt>
+            <dd>打样费 ¥200 满 2,000 个才退，200 个不退已算进总价；发深圳普票含税运 ¥16.10/个，开专票发义乌 ¥17.80/个。</dd>
+          </div>
+        </dl>
       </article>
 
       <article class="final-card" id="tee">
@@ -515,10 +517,28 @@
           <h2>05 · 230g 复古短袖</h2>
           <p class="final-spec"><strong>定案 A</strong>黑色 · 后背沙漠日落皮卡</p>
         </div>
-        <div class="final-quote">
-          <p class="quote-main"><span><span class="quote-vendor">肃宁红松 / 广州赵雷</span>约 ¥28.50/件（200 件 ¥5,700）</span><span class="quote-lead">大货 2–3 天</span></p>
-          <p class="quote-note">红松 ¥27.80/件两日发；赵雷 ¥28.50/件含普票包邮</p>
-        </div>
+        <dl class="quote-list">
+          <div class="q-row">
+            <dt>商家</dt>
+            <dd>广州赵雷制衣有限公司 / 肃宁县红松针织内衣厂（备选：广州鼎点制衣）</dd>
+          </div>
+          <div class="q-row">
+            <dt>原价 → DIY 后价</dt>
+            <dd>红松空白裸衣 ¥14.80/件 → 印前后图后 ¥27.80/件（不含运，义乌运费约 ¥72）；赵雷空白原价未单报 → DIY 后 ¥28.50/件含普票包邮，200 件共 <span class="price-total">¥5,700</span></dd>
+          </div>
+          <div class="q-row">
+            <dt>能否完全按咱设计做</dt>
+            <dd><span class="fit-yes">能完全按咱设计做</span>。左胸小标＋后背 28–30cm 沙漠日落多色皮卡走数码白墨烫印或热转印，手感柔软；多色背图不适合丝网印。</dd>
+          </div>
+          <div class="q-row">
+            <dt>制作周期</dt>
+            <dd>红松打样次日发、大货 2 天；赵雷打版约 3 天、大货约 3 天</dd>
+          </div>
+          <div class="q-row">
+            <dt>备注</dt>
+            <dd>赵雷版费 ¥150 下单退、含拉链袋，4XL/5XL 为 ¥31.50/¥33.50（红松 4XL/5XL 加 ¥2）；两家均开电子普票、开不了专票，要专票或欧美大版可换广州鼎点（专票加 13%）。</dd>
+          </div>
+        </dl>
       </article>
 
       <article class="final-card" id="popsocket">
@@ -529,9 +549,28 @@
           <h2>06 · MagSafe PopSocket</h2>
           <p class="final-spec"><strong>定案</strong>简约 Bruno 吉祥物款</p>
         </div>
-        <div class="final-quote">
-          <p class="quote-main"><span><span class="quote-vendor">东莞嘉佑信</span>约 ¥5.67/个（200 个 ¥1,183）</span><span class="quote-lead">大货 4–5 天</span></p>
-        </div>
+        <dl class="quote-list">
+          <div class="q-row">
+            <dt>商家</dt>
+            <dd>东莞市嘉佑信科技有限公司</dd>
+          </div>
+          <div class="q-row">
+            <dt>原价 → DIY 后价</dt>
+            <dd>空白原价未单报 → 顶盖彩印＋滴胶后 ¥5.50/个（包邮不含税）；200 个含 3% 普票及 ¥50 打样费共 <span class="price-total">¥1,183</span>（单价含税约 ¥5.67）</dd>
+          </div>
+          <div class="q-row">
+            <dt>能否完全按咱设计做</dt>
+            <dd><span class="fit-yes">能完全按咱设计做</span>。黑色平面底座配 4200 高斯强磁吸，Ø40mm 圆形顶盖做暖米白底色 Bruno 头像彩印加滴胶耐磨层。</dd>
+          </div>
+          <div class="q-row">
+            <dt>制作周期</dt>
+            <dd>打样 2–3 天，大货 4–5 天</dd>
+          </div>
+          <div class="q-row">
+            <dt>备注</dt>
+            <dd>独立袋装并附配引磁圈，无额外版费；打样费 ¥50 做大货不退，开专票加 13% 税点。</dd>
+          </div>
+        </dl>
       </article>
 
       <article class="final-card" id="sticker">
@@ -542,10 +581,28 @@
           <h2>07 · 户外车贴（5 枚一套）</h2>
           <p class="final-spec"><strong>定案</strong>五枚辛辣态度车贴＋龙标盾徽</p>
         </div>
-        <div class="final-quote">
-          <p class="quote-main"><span><span class="quote-vendor">温州博之美 / 广州雅淘</span>约 ¥5.00/套（200 套 ¥1,000）</span><span class="quote-lead">大货 9 天 / 3–4 天</span></p>
-          <p class="quote-note">博之美年底快截单；雅淘 ¥5.50/套交期更快</p>
-        </div>
+        <dl class="quote-list">
+          <div class="q-row">
+            <dt>商家</dt>
+            <dd>温州博之美汽车用品厂（备选：广州雅淘贸易有限公司）</dd>
+          </div>
+          <div class="q-row">
+            <dt>原价 → DIY 后价</dt>
+            <dd>全定制印刷无空白原价 → 博之美 5 枚成套 ¥5.00/套含普票包邮，200 套共 <span class="price-total">¥1,000</span>（雅淘 ¥5.50/套，200 套 ¥1,100）</dd>
+          </div>
+          <div class="q-row">
+            <dt>能否完全按咱设计做</dt>
+            <dd><span class="fit-yes">能完全按咱设计做</span>。5 款平面防水防晒异形模切、每套 5 枚独立装袋；博之美覆哑膜同价，户外一年揭下基本不留残胶且可过加州重金属检测；雅淘同样做哑面不留胶 PVC。</dd>
+          </div>
+          <div class="q-row">
+            <dt>制作周期</dt>
+            <dd>博之美打样 4 天、大货 9 天；雅淘打样 1–2 天、大货 3–4 天</dd>
+          </div>
+          <div class="q-row">
+            <dt>备注</dt>
+            <dd>博之美已提醒年底快截单，赶不及可直接切广州雅淘（总价多 ¥100 但快出一周）；两家打样费做大货均退，专票分别为 ¥5.50/套与加 10%。</dd>
+          </div>
+        </dl>
       </article>
 
       <article class="final-card" id="freshener">
@@ -556,10 +613,28 @@
           <h2>08 · 车载香薰片（白茶）</h2>
           <p class="final-spec"><strong>定案 B</strong>皮卡尾门异形轮廓</p>
         </div>
-        <div class="final-quote">
-          <p class="quote-main"><span><span class="quote-vendor">广州云轩</span>约 ¥2.75/片（200 片 ¥700）</span><span class="quote-lead">大货 6 天</span></p>
-          <p class="quote-note">15 天加浓白茶含刀模；7 天版 ¥1.75/片</p>
-        </div>
+        <dl class="quote-list">
+          <div class="q-row">
+            <dt>商家</dt>
+            <dd>广州云轩礼品厂</dd>
+          </div>
+          <div class="q-row">
+            <dt>原价 → DIY 后价</dt>
+            <dd>全定制无空白原价 → 7 天标准版 ¥1.75/片，升级 15 天加浓版 ¥2.75/片（含异形刀模、包邮与免费普票）；200 片含 ¥150 打样费共 <span class="price-total">¥700</span></dd>
+          </div>
+          <div class="q-row">
+            <dt>能否完全按咱设计做</dt>
+            <dd><span class="fit-partial">部分满足</span>。皮卡尾门异形轮廓、双面彩印、黑挂绳、纯透明真空袋和白茶香都能照做，但标准版拆封后留香偏短（约 7 天），建议加 ¥200 升级 15 天加浓版。</dd>
+          </div>
+          <div class="q-row">
+            <dt>制作周期</dt>
+            <dd>打样 3 天，大货 6 天</dd>
+          </div>
+          <div class="q-row">
+            <dt>备注</dt>
+            <dd>未拆封真空袋可保存 1 年，不怕海运途中挥发；打样费 ¥150 做大货不退，开专票加 8% 税点。</dd>
+          </div>
+        </dl>
       </article>
 
       <article class="final-card" id="hoodie">
@@ -570,10 +645,28 @@
           <h2>09 · Hoodie 卫衣</h2>
           <p class="final-spec"><strong>定案 A</strong>深炭灰 · 陶土橘山脊皮卡</p>
         </div>
-        <div class="final-quote">
-          <p class="quote-main"><span><span class="quote-vendor">肃宁宇邦</span>约 ¥38.84/件（200 件 ¥7,918）</span><span class="quote-lead">大货 4 天</span></p>
-          <p class="quote-note">含改美码标与单袋；沃牛 360g 样品在途</p>
-        </div>
+        <dl class="quote-list">
+          <div class="q-row">
+            <dt>商家</dt>
+            <dd>肃宁县宇邦服饰有限公司（备选：义乌美序服饰）</dd>
+          </div>
+          <div class="q-row">
+            <dt>原价 → DIY 后价</dt>
+            <dd>裸衣原价 ¥29.50/件 → DIY 后 ¥37.00/件（不含税运，含前后丝印、改美码标与独立袋）；200 件含 2% 普票、运费约 ¥220 及 ¥150 版费共 <span class="price-total">¥7,918</span>（单件含税运约 ¥38.84）</dd>
+          </div>
+          <div class="q-row">
+            <dt>能否完全按咱设计做</dt>
+            <dd><span class="fit-yes">能完全按咱设计做</span>。YB127 深炭灰 280g 纯棉毛圈不加厚绒，200 件现货充足，大码同价不加码差，并可把领标改小两码适配美码。</dd>
+          </div>
+          <div class="q-row">
+            <dt>制作周期</dt>
+            <dd>打样 2 天，大货 4 天</dd>
+          </div>
+          <div class="q-row">
+            <dt>备注</dt>
+            <dd>版费 ¥150 满 500 件才退，200 件不退已计入总价；肃宁沃牛 360g 水洗帽衫样品在途，到货摸过再定最终版型。</dd>
+          </div>
+        </dl>
       </article>
 
       <article class="final-card" id="towel">
@@ -584,203 +677,30 @@
           <h2>10 · 40×80 麂皮擦车巾</h2>
           <p class="final-spec"><strong>定案 A</strong>深炭灰陶土橘包边 · 带龙原标</p>
         </div>
-        <div class="final-quote">
-          <p class="quote-main"><span><span class="quote-vendor">高阳梵欣</span>约 ¥3.90/条（200 条 ¥800）</span><span class="quote-lead">大货 5 天</span></p>
-          <p class="quote-note">30×60 500g 双灰全包兜底；40×80 焕驰洁核算中</p>
-        </div>
+        <dl class="quote-list">
+          <div class="q-row">
+            <dt>商家</dt>
+            <dd>高阳县梵欣纺织品制造有限公司（兜底全包价；主询：高阳县焕驰洁纺织品有限公司）</dd>
+          </div>
+          <div class="q-row">
+            <dt>原价 → DIY 后价</dt>
+            <dd>空白原价未单报（焕驰洁 40×80 素巾价暂未报出） → 梵欣 30×60 烫印全包 ¥3.90/条（含普票、独立袋与运费），200 条含 ¥20 打样费共 <span class="price-total">¥800</span></dd>
+          </div>
+          <div class="q-row">
+            <dt>能否完全按咱设计做</dt>
+            <dd><span class="fit-partial">部分满足</span>。梵欣无 40×80 和双面纯麂皮现货，报价为 30×60cm 500g 一面麂皮一面珊瑚绒双灰款；焕驰洁确认有 40×80 双面纯麂皮但现货为灰色包边（无陶土橘包边），且 40×80 素巾单价暂未报出。</dd>
+          </div>
+          <div class="q-row">
+            <dt>制作周期</dt>
+            <dd>梵欣约 5 天发货；焕驰洁当天可寄样，大货正常 3 天（年底忙约 7 天）</dd>
+          </div>
+          <div class="q-row">
+            <dt>备注</dt>
+            <dd>焕驰洁 40×80 样品已在途，到货摸过手感并拿到 40×80 素巾单价后，再决定沿用梵欣还是切回焕驰洁；梵欣开专票 ¥4.00/条，焕驰洁开不了专票。</dd>
+          </div>
+        </dl>
       </article>
     </section>
-
-    <details class="archive" data-no-toc>
-      <summary>查看其余未选备选方案（21 张）</summary>
-      <div class="archive-body">
-        <div class="archive-cat">
-          <h3>01 · Cleanup 水洗帽</h3>
-          <div class="archive-grid">
-            <figure class="archive-card">
-              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/cleanup-b.jpg" data-lb-caption="未选 · 水洗帽 B · 双圆射灯越野线稿平绣" aria-label="放大查看 未选 · 水洗帽 B · 双圆射灯越野线稿平绣">
-                <img src="img/cleanup-b.jpg" width="1280" height="1024" loading="lazy" alt="Cleanup 水洗帽 B：深炭灰水洗帽正面双圆射灯线稿刺绣">
-              </button>
-              <figcaption><span class="code">B</span><span>双圆射灯越野线稿平绣</span></figcaption>
-            </figure>
-            <figure class="archive-card">
-              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/cleanup-c.jpg" data-lb-caption="未选 · 水洗帽 C · 罗盘山峰与车头正面徽章" aria-label="放大查看 未选 · 水洗帽 C · 罗盘山峰与车头正面徽章">
-                <img src="img/cleanup-c.jpg" width="1280" height="1024" loading="lazy" alt="Cleanup 水洗帽 C：深炭灰水洗帽正面罗盘山峰与车头徽章">
-              </button>
-              <figcaption><span class="code">C</span><span>罗盘山峰与车头正面徽章</span></figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="archive-cat">
-          <h3>02 · Trucker 卡车网帽</h3>
-          <div class="archive-grid">
-            <figure class="archive-card">
-              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/trucker-a.jpg" data-lb-caption="未选 · 卡车网帽 A · 炭黑拼灰网与车头大灯徽章" aria-label="放大查看 未选 · 卡车网帽 A · 炭黑拼灰网与车头大灯徽章">
-                <img src="img/trucker-a.jpg" width="1280" height="1024" loading="lazy" alt="Trucker Hat A：炭黑拼浅灰网帽正面车头大灯徽章">
-              </button>
-              <figcaption><span class="code">A</span><span>炭黑拼灰网 · 车头大灯徽章</span></figcaption>
-            </figure>
-            <figure class="archive-card">
-              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/trucker-b.jpg" data-lb-caption="未选 · 卡车网帽 B · 复古藏蓝拼燕麦网与日落皮卡" aria-label="放大查看 未选 · 卡车网帽 B · 复古藏蓝拼燕麦网与日落皮卡">
-                <img src="img/trucker-b.jpg" width="1280" height="1024" loading="lazy" alt="Trucker Hat B：复古藏蓝拼燕麦网帽正面日落皮卡">
-              </button>
-              <figcaption><span class="code">B</span><span>复古藏蓝拼燕麦网 · 日落皮卡</span></figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="archive-cat">
-          <h3>03 · 纯羊毛围巾</h3>
-          <div class="archive-grid">
-            <figure class="archive-card">
-              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/scarf-b.jpg" data-lb-caption="未选 · 羊毛围巾 B · 宽幅焦糖皮标压印山脉" aria-label="放大查看 未选 · 羊毛围巾 B · 宽幅焦糖皮标压印山脉">
-                <img src="img/scarf-b.jpg" width="1152" height="1152" loading="lazy" alt="燕麦米灰纯羊毛围巾 B：宽幅焦糖皮标压印山脉">
-              </button>
-              <figcaption><span class="code">B</span><span>宽幅焦糖皮标压印山脉</span></figcaption>
-            </figure>
-            <figure class="archive-card">
-              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/scarf-c.jpg" data-lb-caption="未选 · 羊毛围巾 C · 宽条纹双色织带字标" aria-label="放大查看 未选 · 羊毛围巾 C · 宽条纹双色织带字标">
-                <img src="img/scarf-c.jpg" width="1152" height="1152" loading="lazy" alt="燕麦米灰纯羊毛围巾 C：宽条纹双色织带字标">
-              </button>
-              <figcaption><span class="code">C</span><span>宽条纹双色织带字标</span></figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="archive-cat">
-          <h3>04 · 500ml 保温杯</h3>
-          <div class="archive-grid">
-            <figure class="archive-card">
-              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/tumbler-a.jpg" data-lb-caption="未选 · 保温杯 A · 激光露银山脉皮卡线稿" aria-label="放大查看 未选 · 保温杯 A · 激光露银山脉皮卡线稿">
-                <img src="img/tumbler-a.jpg" width="1152" height="1152" loading="lazy" alt="亚光黑 500ml 保温杯 A：激光露银山脉皮卡线稿">
-              </button>
-              <figcaption><span class="code">A</span><span>激光露银山脉皮卡线稿</span></figcaption>
-            </figure>
-            <figure class="archive-card">
-              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/tumbler-c.jpg" data-lb-caption="未选 · 保温杯 C · 单色竖排四枚户外图标" aria-label="放大查看 未选 · 保温杯 C · 单色竖排四枚户外图标">
-                <img src="img/tumbler-c.jpg" width="1152" height="1152" loading="lazy" alt="亚光黑 500ml 保温杯 C：单色竖排四枚户外图标">
-              </button>
-              <figcaption><span class="code">C</span><span>单色竖排四枚户外图标</span></figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="archive-cat">
-          <h3>05 · 230g 复古短袖</h3>
-          <div class="archive-grid">
-            <figure class="archive-card">
-              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/tee-b.jpg" data-lb-caption="未选 · 短袖 B · 深炭灰 · 后背皮卡三视图蓝图" aria-label="放大查看 未选 · 短袖 B · 深炭灰 · 后背皮卡三视图蓝图">
-                <img src="img/tee-b.jpg" width="1280" height="1024" loading="lazy" alt="复古短袖 B：深炭灰后背皮卡三视图蓝图">
-              </button>
-              <figcaption><span class="code">B</span><span>深炭灰 · 后背皮卡三视图蓝图</span></figcaption>
-            </figure>
-            <figure class="archive-card">
-              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/tee-c.jpg" data-lb-caption="未选 · 短袖 C · 浅麻灰 · 后背复古越野徽章" aria-label="放大查看 未选 · 短袖 C · 浅麻灰 · 后背复古越野徽章">
-                <img src="img/tee-c.jpg" width="1280" height="1024" loading="lazy" alt="复古短袖 C：浅麻灰后背复古越野徽章">
-              </button>
-              <figcaption><span class="code">C</span><span>浅麻灰 · 后背复古越野徽章</span></figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="archive-cat">
-          <h3>06 · MagSafe PopSocket</h3>
-          <div class="archive-grid">
-            <figure class="archive-card">
-              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/popsocket-a.jpg" data-lb-caption="未选 · PopSocket A · 黑底座 · 奶油米复古皮卡公路" aria-label="放大查看 未选 · PopSocket A · 黑底座 · 奶油米复古皮卡公路">
-                <img src="img/popsocket-a.jpg" width="1024" height="1024" loading="lazy" alt="MagSafe PopSocket A：奶油米复古皮卡公路线稿">
-              </button>
-              <figcaption><span class="code">A</span><span>黑底座 · 奶油米复古皮卡公路</span></figcaption>
-            </figure>
-            <figure class="archive-card">
-              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/popsocket-b.jpg" data-lb-caption="未选 · PopSocket B · 白底座 · 墨绿橘山路徽章" aria-label="放大查看 未选 · PopSocket B · 白底座 · 墨绿橘山路徽章">
-                <img src="img/popsocket-b.jpg" width="1024" height="1024" loading="lazy" alt="MagSafe PopSocket B：白底座墨绿陶土橘山路徽章">
-              </button>
-              <figcaption><span class="code">B</span><span>白底座 · 墨绿橘山路徽章</span></figcaption>
-            </figure>
-            <figure class="archive-card">
-              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/popsocket-c.jpg" data-lb-caption="未选 · PopSocket C · 黑底座 · 哑光等高线橘色胎纹" aria-label="放大查看 未选 · PopSocket C · 黑底座 · 哑光等高线橘色胎纹">
-                <img src="img/popsocket-c.jpg" width="1152" height="1152" loading="lazy" alt="MagSafe PopSocket C：哑光等高线橘色胎纹">
-              </button>
-              <figcaption><span class="code">C</span><span>黑底座 · 哑光等高线橘色胎纹</span></figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="archive-cat">
-          <h3>07 · 户外车贴</h3>
-          <div class="archive-grid">
-            <figure class="archive-card">
-              <button class="img-trigger square white" type="button" data-lb-group="archive" data-lb-src="img/sticker-b.jpg" data-lb-caption="未选 · 车贴 B · 四枚辛辣态度皮卡梗" aria-label="放大查看 未选 · 车贴 B · 四枚辛辣态度皮卡梗">
-                <img src="img/sticker-b.jpg" width="1152" height="1152" loading="lazy" alt="户外车贴 B：四枚辛辣态度皮卡文案贴纸套装">
-              </button>
-              <figcaption><span class="code">B</span><span>四枚辛辣态度皮卡梗</span></figcaption>
-            </figure>
-            <figure class="archive-card">
-              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/sticker-c.jpg" data-lb-caption="未选 · 车贴 C · 复古邮票与皮卡露营徽章" aria-label="放大查看 未选 · 车贴 C · 复古邮票与皮卡露营徽章">
-                <img src="img/sticker-c.jpg" width="1152" height="1152" loading="lazy" alt="户外车贴 C：复古邮票盾牌与皮卡露营徽章">
-              </button>
-              <figcaption><span class="code">C</span><span>复古邮票与皮卡露营徽章</span></figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="archive-cat">
-          <h3>08 · 车载香薰片（白茶）</h3>
-          <div class="archive-grid">
-            <figure class="archive-card">
-              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/freshener-a.jpg" data-lb-caption="未选 · 香薰片 A · 竖椭圆林间皮卡" aria-label="放大查看 未选 · 香薰片 A · 竖椭圆林间皮卡">
-                <img src="img/freshener-a.jpg" width="1152" height="1152" loading="lazy" alt="车载香薰片 A：竖椭圆林间皮卡">
-              </button>
-              <figcaption><span class="code">A</span><span>竖椭圆林间皮卡</span></figcaption>
-            </figure>
-            <figure class="archive-card">
-              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/freshener-c.jpg" data-lb-caption="未选 · 香薰片 C · 深墨绿双框拱门" aria-label="放大查看 未选 · 香薰片 C · 深墨绿双框拱门">
-                <img src="img/freshener-c.jpg" width="1024" height="1024" loading="lazy" alt="车载香薰片 C：深墨绿双框拱门">
-              </button>
-              <figcaption><span class="code">C</span><span>深墨绿双框拱门</span></figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="archive-cat">
-          <h3>09 · Hoodie 卫衣</h3>
-          <div class="archive-grid">
-            <figure class="archive-card">
-              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/hoodie-b.jpg" data-lb-caption="未选 · 卫衣 B · 燕麦灰 · 后背星空皮卡露营" aria-label="放大查看 未选 · 卫衣 B · 燕麦灰 · 后背星空皮卡露营">
-                <img src="img/hoodie-b.jpg" width="1280" height="1024" loading="lazy" alt="Hoodie B：燕麦灰落肩卫衣，后背星空皮卡露营">
-              </button>
-              <figcaption><span class="code">B</span><span>燕麦灰 · 后背星空皮卡露营</span></figcaption>
-            </figure>
-            <figure class="archive-card">
-              <button class="img-trigger" type="button" data-lb-group="archive" data-lb-src="img/hoodie-c.jpg" data-lb-caption="未选 · 卫衣 C · 橄榄绿 · 胸前皮卡胎纹徽章" aria-label="放大查看 未选 · 卫衣 C · 橄榄绿 · 胸前皮卡胎纹徽章">
-                <img src="img/hoodie-c.jpg" width="1280" height="1024" loading="lazy" alt="Hoodie C：橄榄绿落肩卫衣，胸前皮卡胎纹徽章">
-              </button>
-              <figcaption><span class="code">C</span><span>橄榄绿 · 胸前皮卡胎纹徽章</span></figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="archive-cat">
-          <h3>10 · 40×80 麂皮擦车巾</h3>
-          <div class="archive-grid">
-            <figure class="archive-card">
-              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/towel-b.jpg" data-lb-caption="未选 · 擦车巾 B · 蓝灰平顺麂皮角部直印" aria-label="放大查看 未选 · 擦车巾 B · 蓝灰平顺麂皮角部直印">
-                <img src="img/towel-b.jpg" width="1152" height="1152" loading="lazy" alt="擦车巾 B：蓝灰平顺麂皮角部直印">
-              </button>
-              <figcaption><span class="code">B</span><span>蓝灰平顺麂皮角部直印</span></figcaption>
-            </figure>
-            <figure class="archive-card">
-              <button class="img-trigger square" type="button" data-lb-group="archive" data-lb-src="img/towel-c.jpg" data-lb-caption="未选 · 擦车巾 C · 暖沙米同色压印" aria-label="放大查看 未选 · 擦车巾 C · 暖沙米同色压印">
-                <img src="img/towel-c.jpg" width="1024" height="1024" loading="lazy" alt="擦车巾 C：暖沙米同色压印">
-              </button>
-              <figcaption><span class="code">C</span><span>暖沙米同色压印</span></figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </details>
   </main>
 
   <div class="mlightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="大图预览" hidden>
