@@ -1,0 +1,1500 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <title>OEDRO $15 皮卡后箱盖调研 · 4 平台社媒预览</title>
+  <link rel="icon" href="../../assets/brand/oedro-logo-official.png" type="image/png">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f4ef;
+      --surface: #ffffff;
+      --surface-tint: #efede6;
+      --studio: #f6f5f3;
+      --ink: #191b1f;
+      --ink-2: #4b515b;
+      --line: #dedad0;
+      --line-strong: #c8c3b6;
+      --brand: #0e4d8a;
+      --brand-hover: #0a3c6d;
+      --link-social: #1d64b8;
+      --ok: #146c43;
+      --ok-bg: #e8f5ee;
+      --shadow-card: 0 1px 2px rgba(18, 22, 28, 0.06), 0 8px 24px rgba(18, 22, 28, 0.05);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Segoe UI", system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    button { font: inherit; color: inherit; cursor: pointer; }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    img { max-width: 100%; }
+
+    :focus-visible {
+      outline: 2.5px solid var(--brand);
+      outline-offset: 2px;
+    }
+
+    /* Top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(245, 244, 239, 0.96);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-bar {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      height: 22px;
+      width: auto;
+      display: block;
+      flex: none;
+    }
+
+    .brand-bar h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 680;
+      letter-spacing: -0.015em;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+
+    .top-date {
+      font-size: 14px;
+      color: var(--ink-2);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    /* Main container */
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 8px 24px 72px;
+    }
+
+    .platform-sec {
+      padding: 34px 0 40px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .platform-sec:last-child {
+      border-bottom: 0;
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .sec-title {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .sec-title h2 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .sec-handle {
+      font-size: 15px;
+      color: var(--ink-2);
+      font-weight: 500;
+    }
+
+    .sec-note {
+      font-size: 14px;
+      color: var(--ink-2);
+    }
+
+    /* Layouts */
+    .ig-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 420px) 252px minmax(280px, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .std-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 580px) minmax(280px, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+
+    /* Shared native avatar */
+    .avatar-ring {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 1px solid #d9dde3;
+      display: grid;
+      place-items: center;
+      flex: none;
+      overflow: hidden;
+      padding: 4px;
+    }
+
+    .avatar-ring img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .avatar-sm {
+      width: 30px;
+      height: 30px;
+      padding: 3px;
+    }
+
+    /* Shared native card base */
+    .native-card {
+      background: var(--surface);
+      border: 1px solid #dfe2e6;
+      border-radius: 14px;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Roboto, sans-serif;
+      color: #0f1419;
+      min-width: 0;
+    }
+
+    .social-link {
+      color: var(--link-social);
+      overflow-wrap: anywhere;
+    }
+
+    .social-link:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== 1. INSTAGRAM FEED ===== */
+    .ig-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 14px;
+      border-bottom: 1px solid #efefef;
+    }
+
+    .ig-user {
+      font-size: 14.5px;
+      font-weight: 650;
+      color: #14171a;
+      line-height: 1.25;
+    }
+
+    .dots-more {
+      margin-left: auto;
+      color: #536471;
+      font-size: 15px;
+      letter-spacing: 1.5px;
+      font-weight: 700;
+      user-select: none;
+    }
+
+    .ig-carousel {
+      position: relative;
+      background: var(--studio);
+    }
+
+    .ig-track {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-x: contain;
+    }
+
+    .ig-track::-webkit-scrollbar { display: none; }
+
+    .ig-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      scroll-snap-align: center;
+      background: var(--studio);
+      padding: 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ig-slide img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      cursor: zoom-in;
+    }
+
+    .ig-counter {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      padding: 3px 10px;
+      border-radius: 14px;
+      background: rgba(18, 20, 24, 0.72);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      pointer-events: none;
+    }
+
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(15, 20, 25, 0.1);
+      background: rgba(255, 255, 255, 0.94);
+      color: #14171a;
+      display: grid;
+      place-items: center;
+      padding: 0;
+      transition: background-color 0.14s ease, opacity 0.14s ease;
+    }
+
+    .carousel-btn:hover { background: #ffffff; }
+    .carousel-btn:disabled { opacity: 0; pointer-events: none; }
+    .carousel-btn.prev { left: 10px; }
+    .carousel-btn.next { right: 10px; }
+    .carousel-btn svg { width: 17px; height: 17px; stroke: currentColor; stroke-width: 2.3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+    .ig-bar {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      padding: 10px 14px 6px;
+    }
+
+    .ig-icons-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: #14171a;
+    }
+
+    .ig-icons-right {
+      display: flex;
+      justify-content: flex-end;
+      color: #14171a;
+    }
+
+    .ig-bar svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      display: block;
+    }
+
+    .ig-dots {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ig-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      border: 0;
+      padding: 0;
+      background: #cfd5dc;
+      transition: background-color 0.14s ease, transform 0.14s ease;
+    }
+
+    .ig-dot[aria-current="true"] {
+      background: #0095f6;
+      transform: scale(1.18);
+    }
+
+    .ig-caption {
+      padding: 4px 14px 16px;
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: #14171a;
+    }
+
+    .ig-caption p {
+      margin: 0 0 10px;
+    }
+
+    .ig-caption p:last-child {
+      margin-bottom: 0;
+    }
+
+    .ig-handle-inline {
+      font-weight: 650;
+      margin-right: 6px;
+    }
+
+    /* ===== 1B. INSTAGRAM STORY ===== */
+    .ig-story {
+      width: 256px;
+      background: #171b22;
+      color: #ffffff;
+      border-radius: 22px;
+      border: 1px solid #2b313d;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 456px;
+      padding: 12px 13px 14px;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Roboto, sans-serif;
+    }
+
+    .story-progress {
+      height: 2.5px;
+      background: rgba(255, 255, 255, 0.88);
+      border-radius: 2px;
+      margin-bottom: 10px;
+    }
+
+    .story-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .story-user {
+      font-size: 13.5px;
+      font-weight: 650;
+      color: #ffffff;
+    }
+
+    .story-time {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .story-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      margin: auto 0;
+    }
+
+    .story-copy {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.42;
+      font-weight: 600;
+      text-align: center;
+      color: #f7f8fa;
+      padding: 0 4px;
+    }
+
+    .story-photo-wrap {
+      width: 100%;
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--studio);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .story-photo-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      cursor: zoom-in;
+    }
+
+    .story-sticker {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: #ffffff;
+      color: #0b57b7;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 9px 14px;
+      border-radius: 10px;
+      text-decoration: none;
+      max-width: 100%;
+      transition: background-color 0.14s ease, transform 0.14s ease;
+    }
+
+    .story-sticker:hover {
+      background: #eef4fc;
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .story-sticker svg {
+      width: 16px;
+      height: 16px;
+      stroke: currentColor;
+      stroke-width: 2.2;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex: none;
+    }
+
+    .story-foot {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .story-reply-box {
+      flex: 1;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .story-foot svg {
+      width: 19px;
+      height: 19px;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      fill: none;
+      flex: none;
+    }
+
+    /* ===== 2. FACEBOOK ===== */
+    .fb-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 16px 8px;
+    }
+
+    .fb-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+
+    .fb-name {
+      font-size: 15px;
+      font-weight: 680;
+      color: #050505;
+    }
+
+    .fb-time {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 13px;
+      color: #65676b;
+    }
+
+    .fb-time svg {
+      width: 13px;
+      height: 13px;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      fill: none;
+    }
+
+    .fb-body {
+      padding: 4px 16px 14px;
+      font-size: 15px;
+      line-height: 1.5;
+      color: #050505;
+    }
+
+    .fb-body p {
+      margin: 0 0 11px;
+    }
+
+    .fb-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .fb-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 3px;
+      background: #e4e6eb;
+      border-top: 1px solid #e4e6eb;
+      border-bottom: 1px solid #e4e6eb;
+    }
+
+    .fb-grid img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      background: var(--studio);
+      cursor: zoom-in;
+    }
+
+    .fb-actions {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      padding: 6px 10px;
+      color: #65676b;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .fb-act {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 7px 6px;
+    }
+
+    .fb-act svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* ===== 3. X (MAIN + REPLY 1 THREAD) ===== */
+    .x-thread {
+      padding: 15px 16px 12px;
+    }
+
+    .x-post {
+      display: grid;
+      grid-template-columns: 40px minmax(0, 1fr);
+      gap: 12px;
+    }
+
+    .x-gutter {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .x-line {
+      width: 2px;
+      flex: 1;
+      min-height: 24px;
+      background: #cfd9de;
+      margin: 5px 0;
+    }
+
+    .x-content {
+      min-width: 0;
+      padding-bottom: 16px;
+    }
+
+    .x-post:last-child .x-content {
+      padding-bottom: 2px;
+    }
+
+    .x-head {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+      line-height: 1.3;
+    }
+
+    .x-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #0f1419;
+    }
+
+    .x-handle {
+      font-size: 14.5px;
+      color: #536471;
+    }
+
+    .x-text {
+      font-size: 15px;
+      line-height: 1.48;
+      color: #0f1419;
+      margin-bottom: 11px;
+    }
+
+    .x-text p {
+      margin: 0 0 10px;
+    }
+
+    .x-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .x-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #cfd9de;
+      background: #cfd9de;
+      margin-bottom: 10px;
+    }
+
+    .x-grid img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      background: var(--studio);
+      cursor: zoom-in;
+    }
+
+    .x-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 400px;
+      color: #536471;
+      padding-top: 2px;
+    }
+
+    .x-actions svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      stroke-width: 1.7;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      display: block;
+    }
+
+    .x-reply-tag {
+      font-size: 13.5px;
+      color: #536471;
+      margin-bottom: 5px;
+    }
+
+    /* ===== 4. THREADS ===== */
+    .th-post {
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr);
+      gap: 12px;
+      padding: 15px 16px 14px;
+    }
+
+    .th-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+
+    .th-name {
+      font-size: 15px;
+      font-weight: 680;
+      color: #0f1419;
+    }
+
+    .th-time {
+      font-size: 14px;
+      color: #777777;
+    }
+
+    .th-text {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #0f1419;
+      margin-bottom: 12px;
+    }
+
+    .th-text p {
+      margin: 0 0 10px;
+    }
+
+    .th-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .th-strip-wrap {
+      position: relative;
+      margin-bottom: 11px;
+    }
+
+    .th-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 2px;
+    }
+
+    .th-strip::-webkit-scrollbar { display: none; }
+
+    .th-photo {
+      flex: 0 0 78%;
+      scroll-snap-align: start;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #e2e4e8;
+      background: var(--studio);
+    }
+
+    .th-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      cursor: zoom-in;
+    }
+
+    .th-actions {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      color: #14171a;
+      padding-top: 2px;
+    }
+
+    .th-actions svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      display: block;
+    }
+
+    /* ===== SIDECAR: COPY + CHINESE TRANSLATION ===== */
+    .sidecar {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .copy-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 38px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .btn-copy:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+
+    .btn-copy.primary {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #ffffff;
+    }
+
+    .btn-copy.primary:hover {
+      background: var(--brand-hover);
+      border-color: var(--brand-hover);
+      color: #ffffff;
+    }
+
+    .btn-copy.is-copied {
+      background: var(--ok-bg);
+      border-color: #96cca9;
+      color: var(--ok);
+    }
+
+    .btn-copy.primary.is-copied {
+      background: var(--ok);
+      border-color: var(--ok);
+      color: #ffffff;
+    }
+
+    .zh-fold {
+      border-left: 2px solid var(--line-strong);
+      padding: 2px 0 2px 16px;
+    }
+
+    .zh-fold summary {
+      cursor: pointer;
+      list-style: none;
+      font-size: 14.5px;
+      font-weight: 650;
+      color: var(--ink-2);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 0;
+      user-select: none;
+    }
+
+    .zh-fold summary::-webkit-details-marker { display: none; }
+
+    .zh-fold summary::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-right: 1.8px solid currentColor;
+      border-bottom: 1.8px solid currentColor;
+      transform: rotate(-45deg);
+      transition: transform 0.14s ease;
+      flex: none;
+    }
+
+    .zh-fold[open] summary::before {
+      transform: rotate(45deg);
+    }
+
+    .zh-body {
+      padding-top: 8px;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: #2c3036;
+    }
+
+    .zh-body p {
+      margin: 0 0 10px;
+      overflow-wrap: anywhere;
+      text-wrap: pretty;
+    }
+
+    .zh-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .zh-sublabel {
+      font-size: 14px;
+      font-weight: 680;
+      color: var(--ink);
+      margin: 14px 0 6px;
+    }
+
+    .zh-sublabel:first-child {
+      margin-top: 0;
+    }
+
+    .bio-link-row {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 14px;
+      color: var(--ink-2);
+      overflow-wrap: anywhere;
+    }
+
+    /* Responsive */
+    @media (max-width: 1180px) {
+      .ig-layout {
+        grid-template-columns: minmax(0, 440px) 256px;
+      }
+      .ig-layout .sidecar {
+        grid-column: 1 / -1;
+        max-width: 720px;
+      }
+    }
+
+    @media (max-width: 1099px) {
+      .topbar-inner {
+        padding-right: 96px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .std-layout {
+        grid-template-columns: 1fr;
+        max-width: 600px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .ig-layout {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+      }
+      .ig-story {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .topbar-inner {
+        padding: 12px 92px 12px 14px;
+        gap: 6px;
+      }
+      .top-date { display: none; }
+      .brand-logo { height: 19px; }
+      .brand-bar h1 { font-size: 15.5px; }
+      main { padding: 4px 14px 56px; }
+      .platform-sec { padding: 24px 0 30px; }
+      .sec-title h2 { font-size: 20px; }
+      .x-thread { padding: 13px 12px 10px; }
+      .th-post { padding: 13px 12px 12px; }
+      .fb-head { padding: 12px 13px 8px; }
+      .fb-body { padding: 4px 13px 12px; }
+      .th-photo { flex: 0 0 86%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-bar">
+        <img class="brand-logo" src="../../assets/brand/oedro-logo-official.png" alt="OEDRO" data-no-lightbox>
+        <h1>OEDRO $15 皮卡后箱盖调研社媒预览</h1>
+      </div>
+      <span class="top-date">2026-12-28</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. INSTAGRAM -->
+    <section class="platform-sec" id="instagram" aria-labelledby="h-ig">
+      <div class="sec-head">
+        <div class="sec-title">
+          <h2 id="h-ig">Instagram</h2>
+          <span class="sec-handle">@oedroautoparts</span>
+        </div>
+        <span class="sec-note">Feed 4 图轮播 + Story 链接贴纸</span>
+      </div>
+
+      <div class="ig-layout">
+        <!-- IG Feed Card -->
+        <article class="native-card" aria-label="Instagram Feed preview">
+          <div class="ig-head">
+            <span class="avatar-ring"><img src="../../assets/brand/oedro-logo-official.png" alt="OEDRO" data-no-lightbox></span>
+            <span class="ig-user">oedroautoparts</span>
+            <span class="dots-more" aria-hidden="true">•••</span>
+          </div>
+
+          <div class="ig-carousel" data-carousel="ig" data-lightbox-group="ig-feed">
+            <div class="ig-track" role="region" aria-label="Instagram 4-photo carousel">
+              <div class="ig-slide"><img data-lightbox src="assets/cap-01-side.webp" width="1280" height="720" alt="1/4 Solid metal side-door tool cap (open gull-wing side hatch)"></div>
+              <div class="ig-slide"><img data-lightbox src="assets/cap-02-windows.webp" width="1280" height="720" alt="2/4 Classic cab-height windowed hard top"></div>
+              <div class="ig-slide"><img data-lightbox src="assets/cap-03-soft.webp" width="1280" height="720" alt="3/4 Soft folding canvas topper"></div>
+              <div class="ig-slide"><img data-lightbox src="assets/cap-04-raised.webp" width="1280" height="720" alt="4/4 Raised hinged hard lid"></div>
+            </div>
+            <span class="ig-counter" data-ig-counter aria-live="polite">1/4</span>
+            <button type="button" class="carousel-btn prev" data-ig-prev aria-label="上一张" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+            </button>
+            <button type="button" class="carousel-btn next" data-ig-next aria-label="下一张">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+            </button>
+          </div>
+
+          <div class="ig-bar">
+            <div class="ig-icons-left" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.3-9.3C1.4 7.8 3.6 4.5 7.2 4.5c2 0 3.7 1.1 4.8 2.7 1.1-1.6 2.8-2.7 4.8-2.7 3.6 0 5.8 3.3 4.5 6.7-1.8 4.5-9.3 9.3-9.3 9.3z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </div>
+            <div class="ig-dots" role="tablist" aria-label="切换轮播图">
+              <button type="button" class="ig-dot" data-ig-dot="0" aria-label="第 1 张" aria-current="true"></button>
+              <button type="button" class="ig-dot" data-ig-dot="1" aria-label="第 2 张"></button>
+              <button type="button" class="ig-dot" data-ig-dot="2" aria-label="第 3 张"></button>
+              <button type="button" class="ig-dot" data-ig-dot="3" aria-label="第 4 张"></button>
+            </div>
+            <div class="ig-icons-right" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            </div>
+          </div>
+
+          <div class="ig-caption">
+            <p><span class="ig-handle-inline">oedroautoparts</span>Pickup owners, help shape our next truck cap and grab a $15 Amazon gift card!</p>
+            <p>Hard windowed top, solid metal side doors, soft folding topper, or a raised hinged lid? Swipe to see the 4 setups we're weighing right now.</p>
+            <p>We'd rather hear from folks who actually climb into their truck bed every weekend than argue over sketches in a conference room. Tap the link in bio to weigh in!</p>
+          </div>
+        </article>
+
+        <!-- IG Story Mockup -->
+        <aside class="ig-story" aria-label="Instagram Story link sticker preview">
+          <div>
+            <div class="story-progress" aria-hidden="true"></div>
+            <div class="story-head">
+              <span class="avatar-ring avatar-sm"><img src="../../assets/brand/oedro-logo-official.png" alt="OEDRO" data-no-lightbox></span>
+              <span class="story-user">oedroautoparts</span>
+              <span class="story-time">Just now</span>
+            </div>
+          </div>
+
+          <div class="story-center">
+            <p class="story-copy">Pickup owners, help shape our next truck cap and grab a $15 Amazon gift card! Tap to vote on 4 bed styles.</p>
+            <div class="story-photo-wrap" data-lightbox-group="ig-story">
+              <img src="assets/cap-01-side.webp" width="1280" height="720" alt="Instagram Story visual: solid metal side-door tool cap">
+            </div>
+            <a class="story-sticker" href="https://oedro-order-survey.onrender.com/truck-cap?src=ig" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7"/></svg>
+              <span>Take the study ($15 card)</span>
+            </a>
+          </div>
+
+          <div class="story-foot" aria-hidden="true">
+            <span class="story-reply-box">Send message</span>
+            <svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.3-9.3C1.4 7.8 3.6 4.5 7.2 4.5c2 0 3.7 1.1 4.8 2.7 1.1-1.6 2.8-2.7 4.8-2.7 3.6 0 5.8 3.3 4.5 6.7-1.8 4.5-9.3 9.3-9.3 9.3z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </div>
+        </aside>
+
+        <!-- IG Copy + Chinese Translation -->
+        <div class="sidecar">
+          <div class="copy-group">
+            <button type="button" class="btn-copy primary" data-copy="ig_feed">复制 Feed 英文</button>
+            <button type="button" class="btn-copy" data-copy="ig_story">复制 Story 英文</button>
+            <button type="button" class="btn-copy" data-copy="ig_url">复制 Bio 链接</button>
+          </div>
+
+          <details class="zh-fold" open>
+            <summary>中文对照</summary>
+            <div class="zh-body">
+              <p class="zh-sublabel">Feed 正文</p>
+              <p>皮卡车主们，来帮我们定下新款后箱盖造型，顺便领 $15 亚马逊礼卡！</p>
+              <p>带窗硬顶、实心金属侧开门、软质折叠高盖，还是上掀硬盖？右滑看看我们现在正在权衡的 4 种方案。</p>
+              <p>与其在会议室里对着草图争来争去，我们更想听听每个周末真往车斗里爬的车主怎么说。点主页简介里的链接来投票吧！</p>
+
+              <p class="zh-sublabel">Story 贴纸</p>
+              <p>皮卡车主们，帮我们定下新款后箱盖造型，领 $15 亚马逊礼卡！点链接给 4 种车斗方案投票。</p>
+
+              <div class="bio-link-row">
+                Bio / Story 链接：<a href="https://oedro-order-survey.onrender.com/truck-cap?src=ig" target="_blank" rel="noopener">oedro-order-survey.onrender.com/truck-cap?src=ig</a>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FACEBOOK -->
+    <section class="platform-sec" id="facebook" aria-labelledby="h-fb">
+      <div class="sec-head">
+        <div class="sec-title">
+          <h2 id="h-fb">Facebook</h2>
+          <span class="sec-handle">OEDRO Office</span>
+        </div>
+        <span class="sec-note">4 图网格 + 正文直链</span>
+      </div>
+
+      <div class="std-layout">
+        <article class="native-card" aria-label="Facebook post preview">
+          <div class="fb-head">
+            <span class="avatar-ring"><img src="../../assets/brand/oedro-logo-official.png" alt="OEDRO Office" data-no-lightbox></span>
+            <div class="fb-meta">
+              <span class="fb-name">OEDRO Office</span>
+              <span class="fb-time">
+                <span>Just now</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+              </span>
+            </div>
+            <span class="dots-more" aria-hidden="true">•••</span>
+          </div>
+
+          <div class="fb-body">
+            <p>Pickup owners, grab a $15 Amazon gift card for telling us how you really use your truck bed!</p>
+            <p>We're building a new truck cap and want real owners picking the style before we tool anything up. Swipe through the 4 setups, tell us what your bed hauls every week, and vote on cab height and side doors.</p>
+            <p>Jump in here:<br><a class="social-link" href="https://oedro-order-survey.onrender.com/truck-cap?src=fb" target="_blank" rel="noopener">https://oedro-order-survey.onrender.com/truck-cap?src=fb</a></p>
+            <p>Full rules: <a class="social-link" href="https://oedro-order-survey.onrender.com/truck-cap/rules" target="_blank" rel="noopener">https://oedro-order-survey.onrender.com/truck-cap/rules</a></p>
+          </div>
+
+          <div class="fb-grid" data-lightbox-group="fb-grid">
+            <img data-lightbox src="assets/cap-01-side.webp" width="1280" height="720" alt="1/4 Solid metal side-door tool cap">
+            <img data-lightbox src="assets/cap-02-windows.webp" width="1280" height="720" alt="2/4 Classic cab-height windowed hard top">
+            <img data-lightbox src="assets/cap-03-soft.webp" width="1280" height="720" alt="3/4 Soft folding canvas topper">
+            <img data-lightbox src="assets/cap-04-raised.webp" width="1280" height="720" alt="4/4 Raised hinged hard lid">
+          </div>
+
+          <div class="fb-actions" aria-hidden="true">
+            <div class="fb-act">
+              <svg viewBox="0 0 24 24"><path d="M7 10v12M15 5.9 14 10h5.8a2 2 0 0 1 2 2.3l-1.3 7A2 2 0 0 1 18.5 21H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h2.8a2 2 0 0 0 1.8-1.1L12 2a3 3 0 0 1 3 3.9z"/></svg>
+              <span>Like</span>
+            </div>
+            <div class="fb-act">
+              <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              <span>Comment</span>
+            </div>
+            <div class="fb-act">
+              <svg viewBox="0 0 24 24"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13"/></svg>
+              <span>Share</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="sidecar">
+          <div class="copy-group">
+            <button type="button" class="btn-copy primary" data-copy="fb">复制 FB 英文</button>
+          </div>
+
+          <details class="zh-fold" open>
+            <summary>中文对照</summary>
+            <div class="zh-body">
+              <p>皮卡车主们，告诉我们你平时到底怎么用皮卡车斗，领 $15 亚马逊礼卡！</p>
+              <p>我们正在开发一款新的皮卡后箱盖，想在开模量产前让真车主先挑款式。左右滑看这 4 种方案，说说你的车斗每周都在拉什么，顺便给顶高和侧门方案投个票。</p>
+              <p>点这里参与：<br><a href="https://oedro-order-survey.onrender.com/truck-cap?src=fb" target="_blank" rel="noopener">https://oedro-order-survey.onrender.com/truck-cap?src=fb</a></p>
+              <p>完整规则：<a href="https://oedro-order-survey.onrender.com/truck-cap/rules" target="_blank" rel="noopener">https://oedro-order-survey.onrender.com/truck-cap/rules</a></p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. X -->
+    <section class="platform-sec" id="x" aria-labelledby="h-x">
+      <div class="sec-head">
+        <div class="sec-title">
+          <h2 id="h-x">X</h2>
+          <span class="sec-handle">@oedroautoparts</span>
+        </div>
+        <span class="sec-note">主帖 236 字符无链接 + 首条跟评放链接</span>
+      </div>
+
+      <div class="std-layout">
+        <article class="native-card x-thread" aria-label="X thread preview">
+          <!-- Main Post -->
+          <div class="x-post">
+            <div class="x-gutter">
+              <span class="avatar-ring"><img src="../../assets/brand/oedro-logo-official.png" alt="OEDRO" data-no-lightbox></span>
+              <span class="x-line" aria-hidden="true"></span>
+            </div>
+            <div class="x-content">
+              <div class="x-head">
+                <span class="x-name">OEDRO</span>
+                <span class="x-handle">@oedroautoparts · now</span>
+              </div>
+              <div class="x-text">
+                <p>Pickup owners, grab a $15 Amazon gift card for helping us design our next truck cap!</p>
+                <p>Windowed hard cap, metal side doors, soft topper, or raised lid? Tell us how your truck bed earns its keep and vote on the 4 setups. Link is right below.</p>
+              </div>
+              <div class="x-grid" data-lightbox-group="x-grid">
+                <img data-lightbox src="assets/cap-01-side.webp" width="1280" height="720" alt="1/4 Solid metal side-door tool cap">
+                <img data-lightbox src="assets/cap-02-windows.webp" width="1280" height="720" alt="2/4 Classic cab-height windowed hard top">
+                <img data-lightbox src="assets/cap-03-soft.webp" width="1280" height="720" alt="3/4 Soft folding canvas topper">
+                <img data-lightbox src="assets/cap-04-raised.webp" width="1280" height="720" alt="4/4 Raised hinged hard lid">
+              </div>
+              <div class="x-actions" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="m17 1 4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="m7 23-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.3-9.3C1.4 7.8 3.6 4.5 7.2 4.5c2 0 3.7 1.1 4.8 2.7 1.1-1.6 2.8-2.7 4.8-2.7 3.6 0 5.8 3.3 4.5 6.7-1.8 4.5-9.3 9.3-9.3 9.3z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Connected Reply 1 -->
+          <div class="x-post">
+            <div class="x-gutter">
+              <span class="avatar-ring"><img src="../../assets/brand/oedro-logo-official.png" alt="OEDRO" data-no-lightbox></span>
+            </div>
+            <div class="x-content">
+              <div class="x-head">
+                <span class="x-name">OEDRO</span>
+                <span class="x-handle">@oedroautoparts · Reply 1</span>
+              </div>
+              <div class="x-text">
+                <p>Jump into the truck bed study here:<br><a class="social-link" href="https://oedro-order-survey.onrender.com/truck-cap?src=x" target="_blank" rel="noopener">https://oedro-order-survey.onrender.com/truck-cap?src=x</a></p>
+                <p>Full rules: <a class="social-link" href="https://oedro-order-survey.onrender.com/truck-cap/rules" target="_blank" rel="noopener">https://oedro-order-survey.onrender.com/truck-cap/rules</a></p>
+              </div>
+              <div class="x-actions" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="m17 1 4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="m7 23-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.3-9.3C1.4 7.8 3.6 4.5 7.2 4.5c2 0 3.7 1.1 4.8 2.7 1.1-1.6 2.8-2.7 4.8-2.7 3.6 0 5.8 3.3 4.5 6.7-1.8 4.5-9.3 9.3-9.3 9.3z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13"/></svg>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="sidecar">
+          <div class="copy-group">
+            <button type="button" class="btn-copy primary" data-copy="x_main">复制主帖英文</button>
+            <button type="button" class="btn-copy" data-copy="x_reply">复制 Reply 1 英文</button>
+          </div>
+
+          <details class="zh-fold" open>
+            <summary>中文对照</summary>
+            <div class="zh-body">
+              <p class="zh-sublabel">主帖（236 字符，0 链接）</p>
+              <p>皮卡车主们，帮我们一起设计新款后箱盖，领 $15 亚马逊礼卡！</p>
+              <p>带窗硬顶、金属侧开门、软顶高盖，还是上掀盖？聊聊你的皮卡车斗平时怎么用，顺便给这 4 款方案投个票。链接就在下面第一条回复。</p>
+
+              <p class="zh-sublabel">首条跟评（Reply 1）</p>
+              <p>车斗调研链接在这儿：<br><a href="https://oedro-order-survey.onrender.com/truck-cap?src=x" target="_blank" rel="noopener">https://oedro-order-survey.onrender.com/truck-cap?src=x</a></p>
+              <p>完整规则：<a href="https://oedro-order-survey.onrender.com/truck-cap/rules" target="_blank" rel="noopener">https://oedro-order-survey.onrender.com/truck-cap/rules</a></p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. THREADS -->
+    <section class="platform-sec" id="threads" aria-labelledby="h-th">
+      <div class="sec-head">
+        <div class="sec-title">
+          <h2 id="h-th">Threads</h2>
+          <span class="sec-handle">@oedroautoparts</span>
+        </div>
+        <span class="sec-note">横向 4 图条 + 口语正文直链</span>
+      </div>
+
+      <div class="std-layout">
+        <article class="native-card th-post" aria-label="Threads post preview">
+          <div class="x-gutter">
+            <span class="avatar-ring"><img src="../../assets/brand/oedro-logo-official.png" alt="OEDRO" data-no-lightbox></span>
+            <span class="x-line" aria-hidden="true"></span>
+          </div>
+
+          <div style="min-width:0">
+            <div class="th-head">
+              <span class="th-name">oedroautoparts</span>
+              <span class="th-time">now</span>
+              <span class="dots-more" aria-hidden="true">•••</span>
+            </div>
+
+            <div class="th-text">
+              <p>honestly we'd rather send pickup owners a $15 Amazon gift card than sit around guessing what belongs on a truck bed.</p>
+              <p>Take a quick look at these 4 cap styles and tell us which setup you'd actually bolt on:<br><a class="social-link" href="https://oedro-order-survey.onrender.com/truck-cap?src=threads" target="_blank" rel="noopener">https://oedro-order-survey.onrender.com/truck-cap?src=threads</a></p>
+              <p>Full rules: <a class="social-link" href="https://oedro-order-survey.onrender.com/truck-cap/rules" target="_blank" rel="noopener">https://oedro-order-survey.onrender.com/truck-cap/rules</a></p>
+            </div>
+
+            <div class="th-strip-wrap" data-lightbox-group="threads-strip">
+              <div class="th-strip" data-th-strip role="region" aria-label="Threads 4-photo horizontal strip">
+                <div class="th-photo"><img data-lightbox src="assets/cap-01-side.webp" width="1280" height="720" alt="1/4 Solid metal side-door tool cap"></div>
+                <div class="th-photo"><img data-lightbox src="assets/cap-02-windows.webp" width="1280" height="720" alt="2/4 Classic cab-height windowed hard top"></div>
+                <div class="th-photo"><img data-lightbox src="assets/cap-03-soft.webp" width="1280" height="720" alt="3/4 Soft folding canvas topper"></div>
+                <div class="th-photo"><img data-lightbox src="assets/cap-04-raised.webp" width="1280" height="720" alt="4/4 Raised hinged hard lid"></div>
+              </div>
+              <button type="button" class="carousel-btn prev" data-th-prev aria-label="向左滑动照片" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+              </button>
+              <button type="button" class="carousel-btn next" data-th-next aria-label="向右滑动照片">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+              </button>
+            </div>
+
+            <div class="th-actions" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.8-9.3-9.3C1.4 7.8 3.6 4.5 7.2 4.5c2 0 3.7 1.1 4.8 2.7 1.1-1.6 2.8-2.7 4.8-2.7 3.6 0 5.8 3.3 4.5 6.7-1.8 4.5-9.3 9.3-9.3 9.3z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="m17 1 4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="m7 23-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </div>
+          </div>
+        </article>
+
+        <div class="sidecar">
+          <div class="copy-group">
+            <button type="button" class="btn-copy primary" data-copy="threads">复制 Threads 英文</button>
+          </div>
+
+          <details class="zh-fold" open>
+            <summary>中文对照</summary>
+            <div class="zh-body">
+              <p>说实话，与其坐在这儿瞎猜皮卡车斗上该装什么，我们宁愿直接给皮卡车主发 $15 亚马逊礼卡听真话。</p>
+              <p>来看看这 4 款后箱盖造型，说说你真会往车上装哪一款：<br><a href="https://oedro-order-survey.onrender.com/truck-cap?src=threads" target="_blank" rel="noopener">https://oedro-order-survey.onrender.com/truck-cap?src=threads</a></p>
+              <p>完整规则：<a href="https://oedro-order-survey.onrender.com/truck-cap/rules" target="_blank" rel="noopener">https://oedro-order-survey.onrender.com/truck-cap/rules</a></p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script id="copy-payload" type="application/json">{
+    "ig_feed": "Pickup owners, help shape our next truck cap and grab a $15 Amazon gift card!\n\nHard windowed top, solid metal side doors, soft folding topper, or a raised hinged lid? Swipe to see the 4 setups we're weighing right now.\n\nWe'd rather hear from folks who actually climb into their truck bed every weekend than argue over sketches in a conference room. Tap the link in bio to weigh in!",
+    "ig_story": "Pickup owners, help shape our next truck cap and grab a $15 Amazon gift card! Tap to vote on 4 bed styles.",
+    "ig_url": "https://oedro-order-survey.onrender.com/truck-cap?src=ig",
+    "fb": "Pickup owners, grab a $15 Amazon gift card for telling us how you really use your truck bed!\n\nWe're building a new truck cap and want real owners picking the style before we tool anything up. Swipe through the 4 setups, tell us what your bed hauls every week, and vote on cab height and side doors.\n\nJump in here:\nhttps://oedro-order-survey.onrender.com/truck-cap?src=fb\n\nFull rules: https://oedro-order-survey.onrender.com/truck-cap/rules",
+    "x_main": "Pickup owners, grab a $15 Amazon gift card for helping us design our next truck cap!\n\nWindowed hard cap, metal side doors, soft topper, or raised lid? Tell us how your truck bed earns its keep and vote on the 4 setups. Link is right below.",
+    "x_reply": "Jump into the truck bed study here:\nhttps://oedro-order-survey.onrender.com/truck-cap?src=x\n\nFull rules: https://oedro-order-survey.onrender.com/truck-cap/rules",
+    "threads": "honestly we'd rather send pickup owners a $15 Amazon gift card than sit around guessing what belongs on a truck bed.\n\nTake a quick look at these 4 cap styles and tell us which setup you'd actually bolt on:\nhttps://oedro-order-survey.onrender.com/truck-cap?src=threads\n\nFull rules: https://oedro-order-survey.onrender.com/truck-cap/rules"
+  }</script>
+
+  <script>
+  (() => {
+    'use strict';
+
+    /* Instagram 4-slide carousel */
+    const igBox = document.querySelector('[data-carousel="ig"]');
+    if (igBox) {
+      const track = igBox.querySelector('.ig-track');
+      const prevBtn = igBox.querySelector('[data-ig-prev]');
+      const nextBtn = igBox.querySelector('[data-ig-next]');
+      const counter = igBox.querySelector('[data-ig-counter]');
+      const card = igBox.closest('.native-card');
+      const dots = [...card.querySelectorAll('[data-ig-dot]')];
+      const total = dots.length;
+
+      const currentIndex = () => {
+        const w = track.clientWidth || 1;
+        return Math.max(0, Math.min(total - 1, Math.round(track.scrollLeft / w)));
+      };
+
+      const syncIg = () => {
+        const idx = currentIndex();
+        counter.textContent = (idx + 1) + '/' + total;
+        prevBtn.disabled = idx <= 0;
+        nextBtn.disabled = idx >= total - 1;
+        dots.forEach((dot, i) => {
+          if (i === idx) dot.setAttribute('aria-current', 'true');
+          else dot.removeAttribute('aria-current');
+        });
+      };
+
+      const goIg = (idx) => {
+        const clamped = Math.max(0, Math.min(total - 1, idx));
+        track.scrollTo({ left: clamped * track.clientWidth, behavior: 'smooth' });
+      };
+
+      prevBtn.addEventListener('click', () => goIg(currentIndex() - 1));
+      nextBtn.addEventListener('click', () => goIg(currentIndex() + 1));
+      dots.forEach((dot, i) => dot.addEventListener('click', () => goIg(i)));
+      let scrollTimer = 0;
+      track.addEventListener('scroll', () => {
+        clearTimeout(scrollTimer);
+        scrollTimer = setTimeout(syncIg, 40);
+      }, { passive: true });
+      window.addEventListener('resize', syncIg);
+      syncIg();
+    }
+
+    /* Threads horizontal strip arrows */
+    const thStrip = document.querySelector('[data-th-strip]');
+    if (thStrip) {
+      const wrap = thStrip.closest('.th-strip-wrap');
+      const prevBtn = wrap.querySelector('[data-th-prev]');
+      const nextBtn = wrap.querySelector('[data-th-next]');
+
+      const syncStrip = () => {
+        const maxScroll = thStrip.scrollWidth - thStrip.clientWidth;
+        prevBtn.disabled = thStrip.scrollLeft <= 6;
+        nextBtn.disabled = thStrip.scrollLeft >= maxScroll - 6;
+      };
+
+      const stepWidth = () => {
+        const first = thStrip.querySelector('.th-photo');
+        return first ? first.getBoundingClientRect().width + 10 : 280;
+      };
+
+      prevBtn.addEventListener('click', () => thStrip.scrollBy({ left: -stepWidth(), behavior: 'smooth' }));
+      nextBtn.addEventListener('click', () => thStrip.scrollBy({ left: stepWidth(), behavior: 'smooth' }));
+      thStrip.addEventListener('scroll', syncStrip, { passive: true });
+      window.addEventListener('resize', syncStrip);
+      syncStrip();
+    }
+
+    /* One-click copy */
+    const payload = JSON.parse(document.getElementById('copy-payload').textContent);
+
+    async function copyToClipboard(text, btn) {
+      const idle = btn.dataset.idleLabel || btn.textContent;
+      btn.dataset.idleLabel = idle;
+      let ok = false;
+      try {
+        await navigator.clipboard.writeText(text);
+        ok = true;
+      } catch (err) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          ok = document.execCommand('copy');
+        } catch (fallbackErr) {
+          ok = false;
+        }
+        ta.remove();
+      }
+      btn.textContent = ok ? '已复制' : '复制失败';
+      btn.classList.toggle('is-copied', ok);
+      clearTimeout(btn._copyTimer);
+      btn._copyTimer = setTimeout(() => {
+        btn.textContent = idle;
+        btn.classList.remove('is-copied');
+      }, 1800);
+    }
+
+    document.querySelectorAll('[data-copy]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.copy;
+        if (payload[key]) copyToClipboard(payload[key], btn);
+      });
+    });
+  })();
+  </script>
+  <script src="../../page-toc.js" defer></script>
+  <script src="../../lightbox.js" defer></script>
+</body>
+</html>
