@@ -513,20 +513,9 @@ button { cursor: pointer; }
   margin-top: 22px;
 }
 
-/* Balanced 2-3-2 editorial grid for Q1 (7 items, zero orphans) */
-.studio-grid.grid-7 {
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-}
-
-.studio-grid.grid-7 .studio-opt {
-  grid-column: span 2;
-}
-
-.studio-grid.grid-7 .studio-opt:nth-child(1),
-.studio-grid.grid-7 .studio-opt:nth-child(2),
-.studio-grid.grid-7 .studio-opt:nth-child(6),
-.studio-grid.grid-7 .studio-opt:nth-child(7) {
-  grid-column: span 3;
+/* 3x3 uniform grid on desktop for Q1 (9 items, zero orphans) */
+.studio-grid.grid-9 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .studio-grid.cols-2 {
@@ -961,17 +950,23 @@ button { cursor: pointer; }
 @media (max-width: 760px) {
   .step-nav .node-lbl { display: none; }
   .studio-grid,
-  .studio-grid.grid-7 {
+  .studio-grid.grid-9 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .studio-grid.grid-7 .studio-opt,
-  .studio-grid.grid-7 .studio-opt:nth-child(1),
-  .studio-grid.grid-7 .studio-opt:nth-child(2),
-  .studio-grid.grid-7 .studio-opt:nth-child(6) {
-    grid-column: span 1;
-  }
-  .studio-grid.grid-7 .studio-opt:nth-child(7) {
+  .studio-grid.grid-9 .studio-opt:nth-child(9) {
     grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: stretch;
+  }
+  .studio-grid.grid-9 .studio-opt:nth-child(9) .studio-thumb {
+    width: 240px;
+    flex: none;
+    border-bottom: 0;
+    border-right: 1px solid var(--line);
+  }
+  .studio-grid.grid-9 .studio-opt:nth-child(9) .studio-body {
+    align-items: center;
+    padding: 16px 18px;
   }
   .studio-grid.cols-1 .studio-opt { flex-direction: column; }
   .studio-grid.cols-1 .studio-thumb { width: 100%; border-right: 0; border-bottom: 1px solid var(--line); }
@@ -986,13 +981,25 @@ button { cursor: pointer; }
   .hero-card img { max-height: 230px; }
   .options,
   .studio-grid,
-  .studio-grid.grid-7,
+  .studio-grid.grid-9,
   .studio-grid.cols-2,
   .secondary-row,
   .recap-grid {
     grid-template-columns: 1fr;
   }
-  .studio-grid.grid-7 .studio-opt:nth-child(7) { grid-column: auto; }
+  .studio-grid.grid-9 .studio-opt:nth-child(9) {
+    grid-column: auto;
+    flex-direction: column;
+  }
+  .studio-grid.grid-9 .studio-opt:nth-child(9) .studio-thumb {
+    width: 100%;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .studio-grid.grid-9 .studio-opt:nth-child(9) .studio-body {
+    align-items: flex-start;
+    padding: 12px 14px 13px;
+  }
   .journey-stepper {
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 3px;
@@ -1059,8 +1066,10 @@ button { cursor: pointer; }
     srcSearch: 'assets/shop-src-search.jpg',
     srcVideo: 'assets/shop-src-video.jpg',
     srcSocial: 'assets/shop-src-social.jpg',
+    srcInfluencer: 'assets/shop-src-influencer.jpg',
     srcForum: 'assets/shop-src-forum.jpg',
     srcFriends: 'assets/shop-src-friends.jpg',
+    srcAmazon: 'assets/shop-src-amazon.jpg',
     srcSupport: 'assets/shop-src-support.jpg',
     srcReviews: 'assets/shop-src-reviews.jpg',
     infOwners: 'assets/shop-inf-owners.jpg',
@@ -1122,10 +1131,12 @@ button { cursor: pointer; }
         { id: 'search', label: 'Search results', sub: 'Comparing parts & pages', img: ART.srcSearch, alt: 'Brushed-metal magnifying glass over clean blank cream and navy catalog cards' },
         { id: 'video', label: 'Videos', sub: 'Walkthroughs & reviews', img: ART.srcVideo, alt: 'Matte-black camera lens beside a compact rugged action camera' },
         { id: 'social', label: 'Social media', sub: 'Posts & owner photos', img: ART.srcSocial, alt: 'Stack of instant photo prints showing vehicles on scenic roads beside a ceramic navy heart' },
+        { id: 'influencer', label: 'Influencer recommendations', sub: 'Creator picks & builds', img: ART.srcInfluencer, alt: 'Minimalist creator ring light holding a blank smartphone beside a compact wireless microphone and navy award medallion on a travertine plinth' },
         { id: 'forum', label: 'Online forums', sub: 'Community threads', img: ART.srcForum, alt: 'Three overlapping minimalist ceramic speech bubbles in navy, sandstone, and slate' },
         { id: 'friends', label: 'Friends or family', sub: 'First-hand word of mouth', img: ART.srcFriends, alt: 'Two friends chatting naturally beside a silver pickup and dark SUV in a sunlit driveway' },
-        { id: 'support', label: 'Customer service', sub: 'Direct questions & help', img: ART.srcSupport, alt: 'Minimalist matte-charcoal support headset resting on a warm stone stand' },
-        { id: 'reviews', label: 'Reviews on oedro.com', sub: 'Verified buyer ratings', img: ART.srcReviews, alt: 'Five sculpted brushed-gold stars in a horizontal row on a sandstone plinth' }
+        { id: 'amazon', label: 'Amazon ratings & reviews', sub: 'Star scores & buyer feedback', img: ART.srcAmazon, alt: 'Sealed blank kraft shipping box beside five warm amber rating stars and a navy checkmark seal on a warm cream surface' },
+        { id: 'reviews', label: 'Reviews on oedro.com', sub: 'Verified buyer ratings', img: ART.srcReviews, alt: 'Five sculpted brushed-gold stars in a horizontal row on a sandstone plinth' },
+        { id: 'support', label: 'Customer service', sub: 'Direct questions & help', img: ART.srcSupport, alt: 'Minimalist matte-charcoal support headset resting on a warm stone stand' }
       ],
       extraChoices: [
         { id: 'other', label: 'Something else', icon: 'other' },
@@ -1454,7 +1465,7 @@ button { cursor: pointer; }
       </div>
       <h2 tabindex="-1">${esc(q.title)}</h2>
       <p class="card-hint">${esc(q.hint)}</p>
-      <div class="studio-grid grid-7" role="group">
+      <div class="studio-grid grid-9" role="group">
         ${q.studioCards.map(c => renderStudioCard(c, sel.includes(c.id), true)).join('')}
       </div>
       <div class="secondary-row" role="group">
