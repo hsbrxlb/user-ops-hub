@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T17:08:49+08:00",
+  "generated_at": "2026-12-29T18:09:30+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-29",
   "yesterday": "2026-12-28",
@@ -212,7 +212,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 533
+      "count": 541
     },
     {
       "id": "daily-ops-ledger",
@@ -11432,15 +11432,15 @@
       "date": "2026-12-29",
       "is_today": true,
       "is_yesterday": false,
-      "total": 18,
+      "total": 26,
       "brands": {
         "OEDRO": {
-          "total": 13,
+          "total": 17,
           "target_total": 29,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 1,
+                "post": 2,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -11456,11 +11456,17 @@
               "max_targets": {
                 "post": 1
               },
-              "total": 1,
+              "total": 2,
               "target_total": 1,
-              "status": "ok",
+              "status": "over",
               "items": {
                 "post": [
+                  {
+                    "time": "17:19",
+                    "summary": "删除已过期第 1/2 轮抽奖宣传与提醒帖（共 6 条：R2 12-16/12-13/12-11 + R1 12-05/12-04/11-27；保留两轮开奖帖与今日 Truck Cap 调研帖）",
+                    "url": "https://www.instagram.com/p/DhAa-5kBjBA/",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "11:14",
                     "summary": "$15 皮卡后箱盖调研 4 图轮播（@oedroautoparts）",
@@ -11510,7 +11516,7 @@
             },
             "Facebook": {
               "counts": {
-                "post": 1,
+                "post": 2,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -11524,11 +11530,17 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 1,
+              "total": 2,
               "target_total": 1,
               "status": "ok",
               "items": {
                 "post": [
+                  {
+                    "time": "17:25",
+                    "summary": "删除已过期第 1/2 轮抽奖宣传与提醒帖（共 6 条：R2 12-16/12-13/12-11 + R1 12-05/12-04/11-27；保留开奖帖与今日 Truck Cap 调研帖）",
+                    "url": "https://www.facebook.com/61560226375409/posts/122233595060340879",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "11:16",
                     "summary": "$15 皮卡后箱盖调研 4 图网格 + 问卷与规则直链（OEDRO 主页）",
@@ -11544,7 +11556,7 @@
             },
             "X": {
               "counts": {
-                "post": 1,
+                "post": 2,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -11558,11 +11570,17 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 1,
+              "total": 2,
               "target_total": 10,
               "status": "low",
               "items": {
                 "post": [
+                  {
+                    "time": "17:22",
+                    "summary": "删除已过期第 1/2 轮抽奖宣传、广告帖与规则自回复（共 7 条；保留 R2 开奖帖、今日 Truck Cap 调研帖及 12-31 截止的 Garage Stories）",
+                    "url": "https://x.com/oedroautoparts/status/2132128408717185487",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "11:06",
                     "summary": "$15 皮卡后箱盖调研 4 图主帖 + Reply 1 问卷与规则串帖",
@@ -11578,7 +11596,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 1,
+                "post": 2,
                 "outbound": 2,
                 "reply": 0,
                 "community": 0,
@@ -11592,11 +11610,17 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 3,
+              "total": 4,
               "target_total": 10,
               "status": "low",
               "items": {
                 "post": [
+                  {
+                    "time": "17:33",
+                    "summary": "删除已过期第 1/2 轮抽奖宣传、提醒与 2/2 规则回复（共 6 条；保留 R2 开奖帖与今日 Truck Cap 调研帖）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/DhAa_5GCfTl",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "11:08",
                     "summary": "$15 皮卡后箱盖调研 横向 4 图条 + 问卷与规则直链",
@@ -11719,9 +11743,25 @@
           },
           "gaps": [
             {
+              "platform": "Instagram",
+              "status": "over",
+              "actual": 2,
+              "target": 1,
+              "missing": [],
+              "low": [],
+              "over": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 2,
+                  "max": 1
+                }
+              ]
+            },
+            {
               "platform": "X",
               "status": "low",
-              "actual": 1,
+              "actual": 2,
               "target": 10,
               "missing": [
                 {
@@ -11735,7 +11775,7 @@
                 {
                   "action": "post",
                   "label": "发帖",
-                  "actual": 1,
+                  "actual": 2,
                   "target": 5
                 }
               ],
@@ -11744,14 +11784,14 @@
             {
               "platform": "Threads",
               "status": "low",
-              "actual": 3,
+              "actual": 4,
               "target": 10,
               "missing": [],
               "low": [
                 {
                   "action": "post",
                   "label": "发帖",
-                  "actual": 1,
+                  "actual": 2,
                   "target": 5
                 },
                 {
@@ -11804,12 +11844,12 @@
           ]
         },
         "Cozeware": {
-          "total": 5,
+          "total": 9,
           "target_total": 29,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -11825,11 +11865,18 @@
               "max_targets": {
                 "post": 1
               },
-              "total": 0,
+              "total": 1,
               "target_total": 1,
-              "status": "miss",
+              "status": "ok",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "17:15",
+                    "summary": "删除已过期第 1/2 轮抽奖宣传与提醒帖（共 5 条；另 1 条 R2 首发帖 Dgz6uMmGiD3 因绑定 IG Boost 推广被 Instagram 服务端拦截「Couldn't delete post」未删；…",
+                    "url": "https://www.instagram.com/p/DhAcx2BpyHl/",
+                    "source": "outbound-log"
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -11892,7 +11939,7 @@
             },
             "X": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -11906,11 +11953,18 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 1,
               "target_total": 10,
-              "status": "miss",
+              "status": "low",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "17:47",
+                    "summary": "删除已过期第 1/2 轮抽奖宣传、广告帖、提醒与规则自回复（共 10 条；保留 R2 开奖帖与 12-31 截止的 Home Stories 帖）",
+                    "url": "https://x.com/cozewareac/status/2132152606940352892",
+                    "source": "outbound-log"
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -11919,7 +11973,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 0,
+                "post": 2,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -11933,11 +11987,24 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 2,
               "target_total": 10,
-              "status": "miss",
+              "status": "low",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "17:51",
+                    "summary": "止损删除违规提及 `35dB` 的 FreshFlow 帖（正文含 `At just 35dB, FreshFlow is designed to keep things fresh and peaceful.`）",
+                    "url": "https://www.threads.com/@cozeware`",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:25",
+                    "summary": "删除已过期第 1/2 轮抽奖宣传、提醒与 2/2 规则回复（共 8 条；保留 R2 开奖帖与 12-31 截止的 Home Stories 帖）",
+                    "url": "https://www.threads.com/@cozeware/post/Dg5T-T4ATti",
+                    "source": "outbound-log"
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -12034,22 +12101,6 @@
           },
           "gaps": [
             {
-              "platform": "Instagram",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
               "platform": "Facebook",
               "status": "miss",
               "actual": 0,
@@ -12067,16 +12118,10 @@
             },
             {
               "platform": "X",
-              "status": "miss",
-              "actual": 0,
+              "status": "low",
+              "actual": 1,
               "target": 10,
               "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 5
-                },
                 {
                   "action": "outbound",
                   "label": "出站互动",
@@ -12084,21 +12129,22 @@
                   "target": 5
                 }
               ],
-              "low": [],
+              "low": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 1,
+                  "target": 5
+                }
+              ],
               "over": []
             },
             {
               "platform": "Threads",
-              "status": "miss",
-              "actual": 0,
+              "status": "low",
+              "actual": 2,
               "target": 10,
               "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 5
-                },
                 {
                   "action": "outbound",
                   "label": "出站互动",
@@ -12106,7 +12152,14 @@
                   "target": 5
                 }
               ],
-              "low": [],
+              "low": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 2,
+                  "target": 5
+                }
+              ],
               "over": []
             },
             {
