@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T19:10:01+08:00",
+  "generated_at": "2026-12-29T20:40:22+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-29",
   "yesterday": "2026-12-28",
@@ -208,7 +208,7 @@
       "id": "discord-engagement",
       "label": "Discord 日常波次",
       "ok": true,
-      "count": 43
+      "count": 44
     },
     {
       "id": "discord-reply-drain",
@@ -220,7 +220,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 547
+      "count": 548
     },
     {
       "id": "daily-ops-ledger",
@@ -10223,10 +10223,10 @@
       "date": "2026-12-29",
       "is_today": true,
       "is_yesterday": false,
-      "total": 32,
+      "total": 33,
       "brands": {
         "OEDRO": {
-          "total": 23,
+          "total": 24,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -10496,7 +10496,7 @@
                 "outbound": 0,
                 "reply": 3,
                 "community": 4,
-                "share": 1
+                "share": 2
               },
               "targets": {
                 "post": 0,
@@ -10506,9 +10506,9 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 8,
+              "total": 9,
               "target_total": 3,
-              "status": "low",
+              "status": "ok",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -10559,6 +10559,12 @@
                   }
                 ],
                 "share": [
+                  {
+                    "time": "20:35",
+                    "summary": "发送日常互动帖（wave1·周二清晨金毛副驾随手拍）",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587449230040236157",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "01:30",
                     "summary": "发送日常互动帖（wave3·周二午休趣片：机修翻车合集 Short）",
@@ -10645,22 +10651,6 @@
                 }
               ],
               "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 8,
-              "target": 3,
-              "missing": [],
-              "low": [
-                {
-                  "action": "share",
-                  "label": "生活分享",
-                  "actual": 1,
-                  "target": 2
-                }
-              ],
               "over": []
             }
           ]
