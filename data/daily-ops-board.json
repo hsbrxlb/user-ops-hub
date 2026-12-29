@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T12:52:36+08:00",
+  "generated_at": "2026-12-29T15:13:10+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-29",
   "yesterday": "2026-12-28",
@@ -189,7 +189,7 @@
     },
     {
       "id": "daily-ops-ledger",
-      "label": "日常补录台账",
+      "label": "日常补录记录",
       "ok": true,
       "count": 6
     }
