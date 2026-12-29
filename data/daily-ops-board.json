@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:13:10+08:00",
+  "generated_at": "2026-12-29T16:42:18+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-29",
   "yesterday": "2026-12-28",
@@ -27,6 +27,7 @@
   ],
   "platforms": [
     "Instagram",
+    "IG Story",
     "Facebook",
     "X",
     "Threads",
@@ -64,6 +65,13 @@
     "OEDRO": {
       "Instagram": {
         "post": 1,
+        "outbound": 0,
+        "reply": 0,
+        "community": 0,
+        "share": 0
+      },
+      "IG Story": {
+        "post": 0,
         "outbound": 0,
         "reply": 0,
         "community": 0,
@@ -113,6 +121,13 @@
         "community": 0,
         "share": 0
       },
+      "IG Story": {
+        "post": 0,
+        "outbound": 0,
+        "reply": 0,
+        "community": 0,
+        "share": 0
+      },
       "Facebook": {
         "post": 1,
         "outbound": 0,
@@ -147,6 +162,18 @@
         "reply": 0,
         "community": 3,
         "share": 3
+      }
+    }
+  },
+  "max_targets": {
+    "OEDRO": {
+      "Instagram": {
+        "post": 1
+      }
+    },
+    "Cozeware": {
+      "Instagram": {
+        "post": 1
       }
     }
   },
@@ -220,9 +247,12 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 4,
               "target_total": 1,
-              "status": "ok",
+              "status": "over",
               "items": {
                 "post": [
                   {
@@ -256,6 +286,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 0,
@@ -271,6 +328,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -297,6 +355,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 4,
               "target_total": 10,
               "status": "low",
@@ -348,6 +407,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 4,
               "target_total": 10,
               "status": "low",
@@ -399,6 +459,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -425,6 +486,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 21,
               "target_total": 6,
               "status": "low",
@@ -566,6 +628,22 @@
           },
           "gaps": [
             {
+              "platform": "Instagram",
+              "status": "over",
+              "actual": 4,
+              "target": 1,
+              "missing": [],
+              "low": [],
+              "over": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 4,
+                  "max": 1
+                }
+              ]
+            },
+            {
               "platform": "Facebook",
               "status": "miss",
               "actual": 0,
@@ -578,7 +656,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -600,7 +679,8 @@
                   "actual": 4,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -622,7 +702,8 @@
                   "actual": 4,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -637,7 +718,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -658,7 +740,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         },
@@ -681,9 +764,12 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 2,
               "target_total": 1,
-              "status": "ok",
+              "status": "over",
               "items": {
                 "post": [
                   {
@@ -705,6 +791,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 0,
@@ -720,6 +833,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -746,6 +860,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 10,
               "status": "low",
@@ -791,6 +906,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 10,
               "status": "low",
@@ -836,6 +952,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -862,6 +979,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 6,
               "status": "miss",
@@ -876,6 +994,22 @@
           },
           "gaps": [
             {
+              "platform": "Instagram",
+              "status": "over",
+              "actual": 2,
+              "target": 1,
+              "missing": [],
+              "low": [],
+              "over": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 2,
+                  "max": 1
+                }
+              ]
+            },
+            {
               "platform": "Facebook",
               "status": "miss",
               "actual": 0,
@@ -888,7 +1022,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -910,7 +1045,8 @@
                   "actual": 3,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -932,7 +1068,8 @@
                   "actual": 3,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -947,7 +1084,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -968,7 +1106,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         }
@@ -999,6 +1138,9 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -1011,6 +1153,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -1032,6 +1201,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -1058,6 +1228,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 4,
               "target_total": 10,
               "status": "low",
@@ -1109,6 +1280,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 10,
               "status": "low",
@@ -1154,6 +1326,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -1180,6 +1353,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 26,
               "target_total": 6,
               "status": "low",
@@ -1365,7 +1539,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -1387,7 +1562,8 @@
                   "actual": 4,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -1409,7 +1585,8 @@
                   "actual": 3,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -1424,7 +1601,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -1446,7 +1624,8 @@
                   "actual": 2,
                   "target": 3
                 }
-              ]
+              ],
+              "over": []
             }
           ]
         },
@@ -1469,6 +1648,9 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -1481,6 +1663,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -1502,6 +1711,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -1535,6 +1745,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 10,
               "status": "low",
@@ -1568,6 +1779,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 10,
               "status": "low",
@@ -1601,6 +1813,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -1627,6 +1840,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 6,
               "status": "miss",
@@ -1660,7 +1874,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -1682,7 +1897,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -1697,7 +1913,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -1718,7 +1935,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         }
@@ -1749,9 +1967,12 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 13,
               "target_total": 1,
-              "status": "ok",
+              "status": "over",
               "items": {
                 "post": [
                   {
@@ -1841,6 +2062,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 2,
@@ -1856,6 +2104,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 2,
               "target_total": 1,
               "status": "ok",
@@ -1895,6 +2144,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 20,
               "target_total": 10,
               "status": "ok",
@@ -2044,6 +2294,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 11,
               "target_total": 10,
               "status": "ok",
@@ -2138,6 +2389,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 4,
               "target_total": 1,
               "status": "ok",
@@ -2189,6 +2441,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 31,
               "target_total": 6,
               "status": "low",
@@ -2392,6 +2645,22 @@
           },
           "gaps": [
             {
+              "platform": "Instagram",
+              "status": "over",
+              "actual": 13,
+              "target": 1,
+              "missing": [],
+              "low": [],
+              "over": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 3,
+                  "max": 1
+                }
+              ]
+            },
+            {
               "platform": "Discord",
               "status": "low",
               "actual": 31,
@@ -2404,7 +2673,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         },
@@ -2427,9 +2697,12 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 9,
               "target_total": 1,
-              "status": "ok",
+              "status": "over",
               "items": {
                 "post": [
                   {
@@ -2495,6 +2768,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 1,
@@ -2510,6 +2810,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -2543,6 +2844,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 23,
               "target_total": 10,
               "status": "low",
@@ -2709,6 +3011,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 15,
               "target_total": 10,
               "status": "ok",
@@ -2827,6 +3130,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -2853,6 +3157,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 2,
               "target_total": 6,
               "status": "low",
@@ -2881,6 +3186,22 @@
           },
           "gaps": [
             {
+              "platform": "Instagram",
+              "status": "over",
+              "actual": 9,
+              "target": 1,
+              "missing": [],
+              "low": [],
+              "over": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 2,
+                  "max": 1
+                }
+              ]
+            },
+            {
               "platform": "X",
               "status": "low",
               "actual": 23,
@@ -2893,7 +3214,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -2908,7 +3230,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -2929,7 +3252,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         }
@@ -2959,6 +3283,9 @@
                 "reply": 0,
                 "community": 0,
                 "share": 0
+              },
+              "max_targets": {
+                "post": 1
               },
               "total": 4,
               "target_total": 1,
@@ -2998,6 +3325,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 0,
@@ -3013,6 +3367,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -3039,6 +3394,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 5,
               "target_total": 10,
               "status": "low",
@@ -3096,6 +3452,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 4,
               "target_total": 10,
               "status": "low",
@@ -3148,6 +3505,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 21,
               "target_total": 1,
               "status": "ok",
@@ -3302,6 +3660,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 11,
               "target_total": 6,
               "status": "low",
@@ -3396,7 +3755,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -3411,7 +3771,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -3432,7 +3793,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -3453,7 +3815,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         },
@@ -3476,9 +3839,12 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 2,
               "target_total": 1,
-              "status": "ok",
+              "status": "over",
               "items": {
                 "post": [
                   {
@@ -3500,6 +3866,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 1,
@@ -3515,6 +3908,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -3548,6 +3942,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 10,
               "status": "miss",
@@ -3574,6 +3969,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 2,
               "target_total": 10,
               "status": "low",
@@ -3613,6 +4009,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -3639,6 +4036,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 6,
               "status": "low",
@@ -3672,6 +4070,22 @@
           },
           "gaps": [
             {
+              "platform": "Instagram",
+              "status": "over",
+              "actual": 2,
+              "target": 1,
+              "missing": [],
+              "low": [],
+              "over": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 2,
+                  "max": 1
+                }
+              ]
+            },
+            {
               "platform": "X",
               "status": "miss",
               "actual": 0,
@@ -3690,7 +4104,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -3712,7 +4127,8 @@
                   "actual": 2,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -3727,7 +4143,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -3748,7 +4165,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         }
@@ -3779,6 +4197,9 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -3791,6 +4212,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -3812,6 +4260,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -3838,6 +4287,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 6,
               "target_total": 10,
               "status": "low",
@@ -3901,6 +4351,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 10,
               "status": "miss",
@@ -3927,6 +4378,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -3953,6 +4405,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 6,
               "status": "miss",
@@ -3979,7 +4432,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -3994,7 +4448,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -4015,7 +4470,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -4030,7 +4486,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -4051,7 +4508,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         },
@@ -4074,6 +4532,9 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -4086,6 +4547,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -4107,6 +4595,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -4140,6 +4629,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 10,
               "status": "miss",
@@ -4166,6 +4656,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 10,
               "status": "low",
@@ -4211,6 +4702,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -4237,6 +4729,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 6,
               "status": "miss",
@@ -4269,7 +4762,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -4291,7 +4785,8 @@
                   "actual": 3,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -4306,7 +4801,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -4327,7 +4823,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         }
@@ -4358,6 +4855,9 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -4370,6 +4870,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -4391,6 +4918,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -4417,6 +4945,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 6,
               "target_total": 10,
               "status": "low",
@@ -4480,6 +5009,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 5,
               "target_total": 10,
               "status": "low",
@@ -4538,6 +5068,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -4564,6 +5095,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 6,
               "status": "low",
@@ -4610,7 +5142,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -4625,7 +5158,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -4646,7 +5180,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -4661,7 +5196,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -4683,7 +5219,8 @@
                   "actual": 1,
                   "target": 3
                 }
-              ]
+              ],
+              "over": []
             }
           ]
         },
@@ -4706,6 +5243,9 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -4718,6 +5258,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -4739,6 +5306,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -4772,6 +5340,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 10,
               "status": "miss",
@@ -4798,6 +5367,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 4,
               "target_total": 10,
               "status": "low",
@@ -4849,6 +5419,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -4875,6 +5446,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 6,
               "status": "miss",
@@ -4907,7 +5479,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -4929,7 +5502,8 @@
                   "actual": 4,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -4944,7 +5518,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -4965,7 +5540,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         }
@@ -4996,6 +5572,9 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 2,
               "target_total": 1,
               "status": "ok",
@@ -5021,6 +5600,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 0,
@@ -5036,6 +5642,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -5062,6 +5669,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 10,
               "status": "low",
@@ -5095,6 +5703,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 10,
               "status": "low",
@@ -5141,6 +5750,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -5167,6 +5777,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 30,
               "target_total": 6,
               "status": "low",
@@ -5375,7 +5986,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -5397,7 +6009,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -5418,7 +6031,8 @@
                   "actual": 2,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -5433,7 +6047,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -5455,7 +6070,8 @@
                   "actual": 1,
                   "target": 3
                 }
-              ]
+              ],
+              "over": []
             }
           ]
         },
@@ -5477,6 +6093,9 @@
                 "reply": 0,
                 "community": 0,
                 "share": 0
+              },
+              "max_targets": {
+                "post": 1
               },
               "total": 2,
               "target_total": 1,
@@ -5503,6 +6122,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 1,
@@ -5518,6 +6164,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -5551,6 +6198,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 10,
               "status": "low",
@@ -5597,6 +6245,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 4,
               "target_total": 10,
               "status": "low",
@@ -5649,6 +6298,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -5675,6 +6325,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 6,
               "status": "miss",
@@ -5708,7 +6359,8 @@
                   "actual": 2,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -5729,7 +6381,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -5744,7 +6397,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -5765,7 +6419,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         }
@@ -5796,9 +6451,12 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 3,
               "target_total": 1,
-              "status": "ok",
+              "status": "over",
               "items": {
                 "post": [
                   {
@@ -5827,6 +6485,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 0,
@@ -5842,6 +6527,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -5868,6 +6554,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 10,
               "status": "miss",
@@ -5894,6 +6581,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 10,
               "status": "low",
@@ -5927,6 +6615,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -5953,6 +6642,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 59,
               "target_total": 6,
               "status": "low",
@@ -6323,6 +7013,22 @@
           },
           "gaps": [
             {
+              "platform": "Instagram",
+              "status": "over",
+              "actual": 3,
+              "target": 1,
+              "missing": [],
+              "low": [],
+              "over": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 2,
+                  "max": 1
+                }
+              ]
+            },
+            {
               "platform": "Facebook",
               "status": "miss",
               "actual": 0,
@@ -6335,7 +7041,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -6356,7 +7063,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -6378,7 +7086,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -6393,7 +7102,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -6408,7 +7118,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         },
@@ -6431,6 +7142,9 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -6443,6 +7157,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -6464,6 +7205,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -6497,6 +7239,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 10,
               "status": "miss",
@@ -6523,6 +7266,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 6,
               "target_total": 10,
               "status": "low",
@@ -6587,6 +7331,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -6613,6 +7358,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 6,
               "status": "low",
@@ -6652,7 +7398,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -6673,7 +7420,8 @@
                   "actual": 4,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -6688,7 +7436,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -6709,7 +7458,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         }
@@ -6740,6 +7490,9 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 2,
               "target_total": 1,
               "status": "ok",
@@ -6765,6 +7518,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 2,
@@ -6780,6 +7560,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 2,
               "target_total": 1,
               "status": "ok",
@@ -6819,6 +7600,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 10,
               "status": "miss",
@@ -6845,6 +7627,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 5,
               "target_total": 10,
               "status": "low",
@@ -6903,6 +7686,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -6929,6 +7713,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 16,
               "target_total": 6,
               "status": "low",
@@ -7059,7 +7844,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -7080,7 +7866,8 @@
                   "actual": 4,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -7095,7 +7882,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -7110,7 +7898,8 @@
                   "target": 3
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         },
@@ -7133,9 +7922,12 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 5,
               "target_total": 1,
-              "status": "ok",
+              "status": "over",
               "items": {
                 "post": [
                   {
@@ -7176,6 +7968,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 1,
@@ -7191,6 +8010,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -7224,6 +8044,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 5,
               "target_total": 10,
               "status": "low",
@@ -7282,6 +8103,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 10,
               "status": "low",
@@ -7328,6 +8150,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -7354,6 +8177,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 6,
               "status": "low",
@@ -7375,6 +8199,22 @@
           },
           "gaps": [
             {
+              "platform": "Instagram",
+              "status": "over",
+              "actual": 5,
+              "target": 1,
+              "missing": [],
+              "low": [],
+              "over": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 2,
+                  "max": 1
+                }
+              ]
+            },
+            {
               "platform": "X",
               "status": "low",
               "actual": 5,
@@ -7393,7 +8233,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -7414,7 +8255,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -7429,7 +8271,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -7451,7 +8294,8 @@
                   "actual": 1,
                   "target": 3
                 }
-              ]
+              ],
+              "over": []
             }
           ]
         }
@@ -7482,9 +8326,12 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 2,
               "target_total": 1,
-              "status": "ok",
+              "status": "over",
               "items": {
                 "post": [
                   {
@@ -7506,6 +8353,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 2,
@@ -7521,6 +8395,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 2,
               "target_total": 1,
               "status": "ok",
@@ -7560,6 +8435,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 10,
               "status": "low",
@@ -7593,6 +8469,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 5,
               "target_total": 10,
               "status": "low",
@@ -7651,6 +8528,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -7677,6 +8555,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 2,
               "target_total": 6,
               "status": "low",
@@ -7705,6 +8584,22 @@
           },
           "gaps": [
             {
+              "platform": "Instagram",
+              "status": "over",
+              "actual": 2,
+              "target": 1,
+              "missing": [],
+              "low": [],
+              "over": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 2,
+                  "max": 1
+                }
+              ]
+            },
+            {
               "platform": "X",
               "status": "low",
               "actual": 1,
@@ -7724,7 +8619,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -7745,7 +8641,8 @@
                   "actual": 3,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -7760,7 +8657,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -7781,7 +8679,8 @@
                   "actual": 1,
                   "target": 3
                 }
-              ]
+              ],
+              "over": []
             }
           ]
         },
@@ -7804,9 +8703,12 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 3,
               "target_total": 1,
-              "status": "ok",
+              "status": "over",
               "items": {
                 "post": [
                   {
@@ -7834,6 +8736,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 2,
@@ -7849,6 +8778,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 2,
               "target_total": 1,
               "status": "ok",
@@ -7888,6 +8818,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 5,
               "target_total": 10,
               "status": "low",
@@ -7945,6 +8876,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 5,
               "target_total": 10,
               "status": "low",
@@ -8003,6 +8935,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -8029,6 +8962,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 6,
               "status": "low",
@@ -8050,6 +8984,22 @@
           },
           "gaps": [
             {
+              "platform": "Instagram",
+              "status": "over",
+              "actual": 3,
+              "target": 1,
+              "missing": [],
+              "low": [],
+              "over": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 3,
+                  "max": 1
+                }
+              ]
+            },
+            {
               "platform": "X",
               "status": "low",
               "actual": 5,
@@ -8062,7 +9012,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -8083,7 +9034,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -8098,7 +9050,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -8120,7 +9073,8 @@
                   "actual": 1,
                   "target": 3
                 }
-              ]
+              ],
+              "over": []
             }
           ]
         }
@@ -8151,6 +9105,9 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -8163,6 +9120,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -8184,6 +9168,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -8210,6 +9195,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 10,
               "status": "low",
@@ -8243,6 +9229,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 5,
               "target_total": 10,
               "status": "low",
@@ -8301,6 +9288,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -8327,6 +9315,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 6,
               "target_total": 6,
               "status": "ok",
@@ -8391,7 +9380,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -8413,7 +9403,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -8434,7 +9425,8 @@
                   "actual": 4,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -8449,7 +9441,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         },
@@ -8472,9 +9465,39 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 0,
               "target_total": 1,
               "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -8498,6 +9521,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -8524,6 +9548,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 4,
               "target_total": 10,
               "status": "low",
@@ -8576,6 +9601,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 6,
               "target_total": 10,
               "status": "low",
@@ -8640,6 +9666,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -8666,6 +9693,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 6,
               "status": "low",
@@ -8712,7 +9740,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Facebook",
@@ -8727,7 +9756,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -8748,7 +9778,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -8769,7 +9800,8 @@
                   "actual": 2,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -8784,7 +9816,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -8805,7 +9838,8 @@
                   "actual": 1,
                   "target": 3
                 }
-              ]
+              ],
+              "over": []
             }
           ]
         }
@@ -8836,6 +9870,9 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -8848,6 +9885,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -8869,6 +9933,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -8895,6 +9960,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 10,
               "status": "miss",
@@ -8921,6 +9987,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 10,
               "status": "low",
@@ -8967,6 +10034,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -8993,6 +10061,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 6,
               "target_total": 6,
               "status": "ok",
@@ -9057,7 +10126,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -9078,7 +10148,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -9099,7 +10170,8 @@
                   "actual": 2,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -9114,7 +10186,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         },
@@ -9137,6 +10210,9 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -9149,6 +10225,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -9170,6 +10273,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -9196,6 +10300,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 10,
               "status": "miss",
@@ -9222,6 +10327,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 4,
               "target_total": 10,
               "status": "low",
@@ -9274,6 +10380,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 1,
               "status": "low",
@@ -9307,6 +10414,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 6,
               "target_total": 6,
               "status": "ok",
@@ -9371,7 +10479,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -9392,7 +10501,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -9413,7 +10523,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -9428,7 +10539,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         }
@@ -9458,6 +10570,9 @@
                 "reply": 0,
                 "community": 0,
                 "share": 0
+              },
+              "max_targets": {
+                "post": 1
               },
               "total": 3,
               "target_total": 1,
@@ -9489,6 +10604,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 1,
@@ -9504,6 +10646,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -9537,6 +10680,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 6,
               "target_total": 10,
               "status": "low",
@@ -9601,6 +10745,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 5,
               "target_total": 10,
               "status": "low",
@@ -9659,6 +10804,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 7,
               "target_total": 1,
               "status": "ok",
@@ -9728,6 +10874,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 14,
               "target_total": 6,
               "status": "ok",
@@ -9842,7 +10989,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -9857,7 +11005,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -9878,7 +11027,8 @@
                   "actual": 3,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             }
           ]
         },
@@ -9900,6 +11050,9 @@
                 "reply": 0,
                 "community": 0,
                 "share": 0
+              },
+              "max_targets": {
+                "post": 1
               },
               "total": 5,
               "target_total": 1,
@@ -9944,6 +11097,33 @@
                 "share": []
               }
             },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "Facebook": {
               "counts": {
                 "post": 1,
@@ -9959,6 +11139,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -9992,6 +11173,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 4,
               "target_total": 10,
               "status": "low",
@@ -10044,6 +11226,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 6,
               "target_total": 10,
               "status": "low",
@@ -10108,6 +11291,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -10134,6 +11318,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 6,
               "target_total": 6,
               "status": "ok",
@@ -10204,7 +11389,8 @@
                   "actual": 3,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -10219,7 +11405,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -10234,7 +11421,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             }
           ]
         }
@@ -10252,7 +11440,7 @@
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 2,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10265,21 +11453,52 @@
                 "community": 0,
                 "share": 0
               },
-              "total": 2,
+              "max_targets": {
+                "post": 1
+              },
+              "total": 1,
               "target_total": 1,
               "status": "ok",
+              "items": {
+                "post": [
+                  {
+                    "time": "11:14",
+                    "summary": "$15 皮卡后箱盖调研 4 图轮播（@oedroautoparts）",
+                    "url": "https://www.instagram.com/oedroautoparts/p/DhhFiKnmjVc/",
+                    "source": "social-launch"
+                  }
+                ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 1,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 1,
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
                     "time": "11:24",
                     "summary": "$15 皮卡后箱盖调研 9:16 快拍 + 原生可点击链接贴纸（Take the study）",
                     "url": "https://www.instagram.com/stories/oedroautoparts/",
-                    "source": "social-launch"
-                  },
-                  {
-                    "time": "11:14",
-                    "summary": "$15 皮卡后箱盖调研 4 图轮播（@oedroautoparts）",
-                    "url": "https://www.instagram.com/oedroautoparts/p/DhhFiKnmjVc/",
                     "source": "social-launch"
                   }
                 ],
@@ -10304,6 +11523,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 1,
               "status": "ok",
@@ -10337,6 +11557,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 1,
               "target_total": 10,
               "status": "low",
@@ -10370,6 +11591,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 10,
               "status": "low",
@@ -10416,6 +11638,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -10442,6 +11665,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 6,
               "target_total": 6,
               "status": "low",
@@ -10514,7 +11738,8 @@
                   "actual": 1,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -10535,7 +11760,8 @@
                   "actual": 2,
                   "target": 5
                 }
-              ]
+              ],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -10550,7 +11776,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -10571,7 +11798,8 @@
                   "actual": 1,
                   "target": 3
                 }
-              ]
+              ],
+              "over": []
             }
           ]
         },
@@ -10594,9 +11822,39 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {
+                "post": 1
+              },
               "total": 0,
               "target_total": 1,
               "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -10620,6 +11878,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -10646,6 +11905,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 10,
               "status": "miss",
@@ -10672,6 +11932,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 10,
               "status": "miss",
@@ -10698,6 +11959,7 @@
                 "community": 0,
                 "share": 0
               },
+              "max_targets": {},
               "total": 0,
               "target_total": 1,
               "status": "miss",
@@ -10724,6 +11986,7 @@
                 "community": 3,
                 "share": 3
               },
+              "max_targets": {},
               "total": 3,
               "target_total": 6,
               "status": "low",
@@ -10770,7 +12033,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Facebook",
@@ -10785,7 +12049,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "X",
@@ -10806,7 +12071,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Threads",
@@ -10827,7 +12093,8 @@
                   "target": 5
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "YouTube",
@@ -10842,7 +12109,8 @@
                   "target": 1
                 }
               ],
-              "low": []
+              "low": [],
+              "over": []
             },
             {
               "platform": "Discord",
@@ -10863,7 +12131,8 @@
                   "actual": 1,
                   "target": 3
                 }
-              ]
+              ],
+              "over": []
             }
           ]
         }

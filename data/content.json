@@ -7,467 +7,501 @@
     {
       "id": "home",
       "label": "首页",
-      "file": "index.html"
+      "file": "index.html",
+      "group": "日常驾驶舱"
     },
     {
       "id": "daily-ops-board",
       "label": "每日动作看板",
       "file": "daily-ops-board.html",
-      "group": "社媒内容"
+      "group": "日常驾驶舱"
     },
     {
       "id": "daily-ops",
-      "label": "用户运营每日工作",
+      "label": "团队运营与新人上手",
       "file": "daily-ops.html",
-      "group": "社媒内容"
-    },
-    {
-      "id": "content-guides",
-      "label": "内容指南",
-      "file": "content-guides.html",
-      "group": "社媒内容"
-    },
-    {
-      "id": "content-guides-oedro",
-      "label": "OEDRO 内容指南",
-      "file": "content-guides-oedro.html",
-      "group": "社媒内容",
-      "parent": "content-guides"
-    },
-    {
-      "id": "content-guides-cozeware",
-      "label": "Cozeware 内容指南",
-      "file": "content-guides-cozeware.html",
-      "group": "社媒内容",
-      "parent": "content-guides"
-    },
-    {
-      "id": "content-review",
-      "label": "过审标准",
-      "file": "content-review.html",
-      "group": "社媒内容"
-    },
-    {
-      "id": "studio",
-      "label": "内容生产流程",
-      "file": "content-studio.html",
-      "group": "社媒内容"
-    },
-    {
-      "id": "comics-gallery",
-      "label": "多种绘画风格",
-      "file": "comics-gallery.html",
-      "group": "社媒内容"
-    },
-    {
-      "id": "tracker-oedro",
-      "label": "OEDRO 发帖 Tracker",
-      "file": "tracker-oedro.html",
-      "group": "社媒内容"
-    },
-    {
-      "id": "tracker-cozeware",
-      "label": "Cozeware 发帖 Tracker",
-      "file": "tracker-cozeware.html",
-      "group": "社媒内容"
-    },
-    {
-      "id": "content-pool",
-      "label": "社媒内容池",
-      "file": "content-pool.html",
-      "group": "社媒内容"
-    },
-    {
-      "id": "ad-tests",
-      "label": "广告测试",
-      "file": "ad-tests.html",
-      "group": "社媒内容"
-    },
-    {
-      "id": "video-storyboards",
-      "label": "视频分镜",
-      "file": "video-freshflow-sleep.html",
-      "group": "社媒内容"
-    },
-    {
-      "id": "video-freshflow-sleep",
-      "label": "FreshFlow 睡眠与脑雾",
-      "file": "video-freshflow-sleep.html",
-      "group": "社媒内容",
-      "parent": "video-storyboards"
-    },
-    {
-      "id": "video-oedro-projector-worklight-v2",
-      "label": "OEDRO 透镜工作灯",
-      "file": "video-oedro-projector-worklight-v2.html",
-      "group": "社媒内容",
-      "parent": "video-storyboards"
-    },
-    {
-      "id": "skills",
-      "label": "可复用Skills",
-      "file": "skills.html",
-      "group": "社媒内容"
-    },
-    {
-      "id": "social-brand",
-      "label": "OEDRO 社媒形象焕新",
-      "file": "social-brand.html",
-      "group": "社媒内容"
-    },
-    {
-      "id": "brand-voice-system",
-      "label": "OEDRO 品牌口吻",
-      "file": "topic.html?slug=brand-voice-system",
-      "group": "品牌与产品"
-    },
-    {
-      "id": "brand-voice-cozeware",
-      "label": "Cozeware 品牌口吻",
-      "file": "topic.html?slug=brand-voice-cozeware",
-      "group": "品牌与产品"
-    },
-    {
-      "id": "mascot",
-      "label": "OEDRO 吉祥物",
-      "file": "mascot.html",
-      "group": "品牌与产品"
-    },
-    {
-      "id": "mascot-friends",
-      "label": "Bruno 和朋友们",
-      "file": "mascot-friends.html",
-      "group": "品牌与产品",
-      "parent": "mascot"
-    },
-    {
-      "id": "mascot-cozeware",
-      "label": "Cozeware 吉祥物",
-      "file": "mascot-cozeware.html",
-      "group": "品牌与产品"
-    },
-    {
-      "id": "merch-plan",
-      "label": "OEDRO 周边",
-      "file": "merch-plan.html",
-      "group": "品牌与产品"
-    },
-    {
-      "id": "merch-revised",
-      "label": "OEDRO 周边方案",
-      "file": "merch-revised-1127.html",
-      "group": "品牌与产品",
-      "parent": "merch-plan"
-    },
-    {
-      "id": "merch-cozeware",
-      "label": "Cozeware 周边",
-      "file": "merch-cozeware.html",
-      "group": "品牌与产品"
-    },
-    {
-      "id": "products",
-      "label": "OEDRO 产品知识库",
-      "file": "products.html",
-      "group": "品牌与产品"
-    },
-    {
-      "id": "products-cozeware",
-      "label": "Cozeware 产品知识库",
-      "file": "products-cozeware.html",
-      "group": "品牌与产品"
-    },
-    {
-      "id": "freshflow",
-      "label": "Cozeware FreshFlow 新风机",
-      "file": "freshflow.html",
-      "group": "品牌与产品",
-      "parent": "products-cozeware"
+      "group": "日常驾驶舱"
     },
     {
       "id": "discord-activity",
       "label": "Discord 活跃度",
       "file": "discord-activity.html",
-      "group": "社区与邮件"
+      "group": "日常驾驶舱"
+    },
+    {
+      "id": "tracker-oedro",
+      "label": "OEDRO 发帖 Tracker",
+      "file": "tracker-oedro.html",
+      "group": "社媒执行与运营"
+    },
+    {
+      "id": "tracker-cozeware",
+      "label": "Cozeware 发帖 Tracker",
+      "file": "tracker-cozeware.html",
+      "group": "社媒执行与运营"
+    },
+    {
+      "id": "content-pool",
+      "label": "社媒内容池",
+      "file": "content-pool.html",
+      "group": "社媒执行与运营"
+    },
+    {
+      "id": "ad-tests",
+      "label": "广告测试",
+      "file": "ad-tests.html",
+      "group": "社媒执行与运营"
     },
     {
       "id": "discord-community",
-      "label": "OEDRO Discord 频道",
+      "label": "Discord 频道",
       "file": "topic.html?slug=discord-community",
-      "group": "社区与邮件"
-    },
-    {
-      "id": "discord-invite-plan",
-      "label": "OEDRO Discord 邀请活动",
-      "file": "discord-invite-plan.html",
-      "group": "社区与邮件",
-      "parent": "discord-community"
+      "group": "社媒执行与运营"
     },
     {
       "id": "discord-community-cozeware",
       "label": "Cozeware Discord 频道",
       "file": "topic.html?slug=discord-community-cozeware",
-      "group": "社区与邮件"
+      "group": "社媒执行与运营",
+      "parent": "discord-community"
+    },
+    {
+      "id": "discord-invite-plan",
+      "label": "OEDRO Discord 邀请活动",
+      "file": "discord-invite-plan.html",
+      "group": "社媒执行与运营",
+      "parent": "discord-community"
     },
     {
       "id": "newsletter",
-      "label": "OEDRO 邮件期刊",
+      "label": "邮件期刊与模板",
       "file": "newsletter.html",
-      "group": "社区与邮件"
+      "group": "社媒执行与运营"
     },
     {
       "id": "newsletter-cozeware",
       "label": "Cozeware 邮件期刊",
       "file": "newsletter-cozeware.html",
-      "group": "社区与邮件"
+      "group": "社媒执行与运营",
+      "parent": "newsletter"
     },
     {
       "id": "email-templates",
       "label": "OEDRO 邮件模板",
       "file": "email-templates.html",
-      "group": "社区与邮件"
+      "group": "社媒执行与运营",
+      "parent": "newsletter"
     },
     {
       "id": "email-templates-cozeware",
       "label": "Cozeware 邮件模板",
       "file": "email-templates-cozeware.html",
-      "group": "社区与邮件"
+      "group": "社媒执行与运营",
+      "parent": "newsletter"
     },
     {
       "id": "ugc-engine",
-      "label": "用户晒单与积分",
+      "label": "晒单、积分与复购",
       "file": "ugc-engine.html",
-      "group": "会员与复购"
+      "group": "社媒执行与运营"
     },
     {
       "id": "loyalty",
       "label": "OEDRO 积分商城",
       "file": "loyalty.html",
-      "group": "会员与复购"
+      "group": "社媒执行与运营",
+      "parent": "ugc-engine"
     },
     {
       "id": "loyalty-cozeware",
       "label": "Cozeware 积分商城",
       "file": "loyalty-cozeware.html",
-      "group": "会员与复购"
+      "group": "社媒执行与运营",
+      "parent": "ugc-engine"
     },
     {
       "id": "repurchase",
       "label": "复购办法",
       "file": "repurchase.html",
-      "group": "会员与复购"
-    },
-    {
-      "id": "promotions",
-      "label": "活动与折扣",
-      "file": "promotions.html",
-      "group": "活动"
+      "group": "社媒执行与运营",
+      "parent": "ugc-engine"
     },
     {
       "id": "ugc-plan",
       "label": "晒单月评方案",
       "file": "ugc-plan.html",
-      "group": "活动"
+      "group": "社媒执行与运营",
+      "parent": "ugc-engine"
     },
     {
       "id": "ugc-weekly",
       "label": "晒单周报",
       "file": "ugc-weekly.html",
-      "group": "活动"
-    },
-    {
-      "id": "giveaway-r1",
-      "label": "抽奖第 1 轮复盘",
-      "file": "giveaway-r1.html",
-      "group": "活动"
-    },
-    {
-      "id": "giveaway-r2-prizes",
-      "label": "第 2 轮抽奖奖品",
-      "file": "giveaway-r2-prizes.html",
-      "group": "活动"
+      "group": "社媒执行与运营",
+      "parent": "ugc-engine"
     },
     {
       "id": "ugc-activity",
       "label": "OEDRO 车主故事征集",
       "file": "ugc-activity.html",
-      "group": "活动"
+      "group": "社媒执行与运营",
+      "parent": "ugc-engine"
+    },
+    {
+      "id": "promotions",
+      "label": "活动与折扣",
+      "file": "promotions.html",
+      "group": "社媒执行与运营"
+    },
+    {
+      "id": "giveaway-r1",
+      "label": "抽奖第 1 轮复盘",
+      "file": "giveaway-r1.html",
+      "group": "社媒执行与运营",
+      "parent": "promotions"
+    },
+    {
+      "id": "giveaway-r2-prizes",
+      "label": "第 2 轮抽奖奖品",
+      "file": "giveaway-r2-prizes.html",
+      "group": "社媒执行与运营",
+      "parent": "promotions"
     },
     {
       "id": "campaigns-oedro",
       "label": "OEDRO 年末抽奖",
       "file": "campaigns-oedro.html",
-      "group": "活动"
+      "group": "社媒执行与运营"
     },
     {
       "id": "campaigns-oedro-r1",
       "label": "第 1 轮 · 11/23–11/29",
       "file": "campaign-oedro-r1.html",
-      "group": "活动",
+      "group": "社媒执行与运营",
       "parent": "campaigns-oedro"
     },
     {
       "id": "campaigns-oedro-r2",
       "label": "第 2 轮 · 11/30–12/06",
       "file": "campaign-oedro-r2.html",
-      "group": "活动",
+      "group": "社媒执行与运营",
       "parent": "campaigns-oedro"
     },
     {
       "id": "campaigns-oedro-r3",
       "label": "第 3 轮 · 12/07–12/13",
       "file": "campaign-oedro-r3.html",
-      "group": "活动",
+      "group": "社媒执行与运营",
       "parent": "campaigns-oedro"
     },
     {
       "id": "campaigns-oedro-r4",
       "label": "第 4 轮 · 12/14–12/20",
       "file": "campaign-oedro-r4.html",
-      "group": "活动",
+      "group": "社媒执行与运营",
       "parent": "campaigns-oedro"
     },
     {
       "id": "campaigns-cozeware",
       "label": "Cozeware 年末抽奖",
       "file": "campaigns-cozeware.html",
-      "group": "活动"
+      "group": "社媒执行与运营"
     },
     {
       "id": "campaigns-cozeware-r1",
       "label": "第 1 轮 · 11/23–11/29",
       "file": "campaign-cozeware-r1.html",
-      "group": "活动",
+      "group": "社媒执行与运营",
       "parent": "campaigns-cozeware"
     },
     {
       "id": "campaigns-cozeware-r2",
       "label": "第 2 轮 · 11/30–12/06",
       "file": "campaign-cozeware-r2.html",
-      "group": "活动",
+      "group": "社媒执行与运营",
       "parent": "campaigns-cozeware"
     },
     {
       "id": "campaigns-cozeware-r3",
       "label": "第 3 轮 · 12/07–12/13",
       "file": "campaign-cozeware-r3.html",
-      "group": "活动",
+      "group": "社媒执行与运营",
       "parent": "campaigns-cozeware"
     },
     {
       "id": "campaigns-cozeware-r4",
       "label": "第 4 轮 · 12/14–12/20",
       "file": "campaign-cozeware-r4.html",
-      "group": "活动",
+      "group": "社媒执行与运营",
       "parent": "campaigns-cozeware"
     },
     {
+      "id": "brand-voice-system",
+      "label": "OEDRO 品牌口吻",
+      "file": "topic.html?slug=brand-voice-system",
+      "group": "品牌口吻与创作规范"
+    },
+    {
+      "id": "brand-voice-cozeware",
+      "label": "Cozeware 品牌口吻",
+      "file": "topic.html?slug=brand-voice-cozeware",
+      "group": "品牌口吻与创作规范"
+    },
+    {
+      "id": "content-guides",
+      "label": "内容与视觉规范",
+      "file": "content-guides.html",
+      "group": "品牌口吻与创作规范"
+    },
+    {
+      "id": "content-guides-oedro",
+      "label": "OEDRO 内容指南",
+      "file": "content-guides-oedro.html",
+      "group": "品牌口吻与创作规范",
+      "parent": "content-guides"
+    },
+    {
+      "id": "content-guides-cozeware",
+      "label": "Cozeware 内容指南",
+      "file": "content-guides-cozeware.html",
+      "group": "品牌口吻与创作规范",
+      "parent": "content-guides"
+    },
+    {
+      "id": "social-brand",
+      "label": "OEDRO 社媒形象焕新",
+      "file": "social-brand.html",
+      "group": "品牌口吻与创作规范",
+      "parent": "content-guides"
+    },
+    {
+      "id": "content-review",
+      "label": "过审标准与画风",
+      "file": "content-review.html",
+      "group": "品牌口吻与创作规范"
+    },
+    {
+      "id": "studio",
+      "label": "内容生产流程",
+      "file": "content-studio.html",
+      "group": "品牌口吻与创作规范",
+      "parent": "content-review"
+    },
+    {
+      "id": "comics-gallery",
+      "label": "多种绘画风格",
+      "file": "comics-gallery.html",
+      "group": "品牌口吻与创作规范",
+      "parent": "content-review"
+    },
+    {
+      "id": "products",
+      "label": "产品知识库",
+      "file": "products.html",
+      "group": "品牌口吻与创作规范"
+    },
+    {
+      "id": "products-cozeware",
+      "label": "Cozeware 产品知识库",
+      "file": "products-cozeware.html",
+      "group": "品牌口吻与创作规范",
+      "parent": "products"
+    },
+    {
+      "id": "freshflow",
+      "label": "Cozeware FreshFlow 新风机",
+      "file": "freshflow.html",
+      "group": "品牌口吻与创作规范",
+      "parent": "products"
+    },
+    {
+      "id": "mascot",
+      "label": "OEDRO 吉祥物",
+      "file": "mascot.html",
+      "group": "品牌口吻与创作规范"
+    },
+    {
+      "id": "mascot-friends",
+      "label": "Bruno 和朋友们",
+      "file": "mascot-friends.html",
+      "group": "品牌口吻与创作规范",
+      "parent": "mascot"
+    },
+    {
+      "id": "mascot-cozeware",
+      "label": "Cozeware 吉祥物",
+      "file": "mascot-cozeware.html",
+      "group": "品牌口吻与创作规范",
+      "parent": "mascot"
+    },
+    {
+      "id": "merch-plan",
+      "label": "OEDRO 周边",
+      "file": "merch-plan.html",
+      "group": "品牌口吻与创作规范"
+    },
+    {
+      "id": "merch-revised",
+      "label": "OEDRO 周边方案",
+      "file": "merch-revised-1127.html",
+      "group": "品牌口吻与创作规范",
+      "parent": "merch-plan"
+    },
+    {
+      "id": "merch-cozeware",
+      "label": "Cozeware 周边",
+      "file": "merch-cozeware.html",
+      "group": "品牌口吻与创作规范",
+      "parent": "merch-plan"
+    },
+    {
+      "id": "video-storyboards",
+      "label": "视频分镜与样片",
+      "file": "video-freshflow-sleep.html",
+      "group": "资产、调研与工具"
+    },
+    {
+      "id": "video-freshflow-sleep",
+      "label": "FreshFlow 睡眠与脑雾",
+      "file": "video-freshflow-sleep.html",
+      "group": "资产、调研与工具",
+      "parent": "video-storyboards"
+    },
+    {
+      "id": "video-oedro-projector-worklight-v2",
+      "label": "OEDRO 透镜工作灯",
+      "file": "video-oedro-projector-worklight-v2.html",
+      "group": "资产、调研与工具",
+      "parent": "video-storyboards"
+    },
+    {
+      "id": "skills",
+      "label": "可复用技能库",
+      "file": "skills.html",
+      "group": "资产、调研与工具"
+    },
+    {
       "id": "survey-index",
-      "label": "调研总览",
+      "label": "用户调研问卷",
       "file": "survey-index.html",
-      "group": "调研"
+      "group": "资产、调研与工具"
     },
     {
       "id": "survey-tonneau",
       "label": "皮卡后高盖需求问卷",
       "file": "survey-tonneau.html",
-      "group": "调研"
+      "group": "资产、调研与工具",
+      "parent": "survey-index"
     },
     {
       "id": "survey-order",
       "label": "下单全流程体验问卷",
       "file": "survey-order.html",
-      "group": "调研"
+      "group": "资产、调研与工具",
+      "parent": "survey-index"
     },
     {
       "id": "survey-lamp",
       "label": "OEDRO Discord 小范围投票",
       "file": "survey-lamp.html",
-      "group": "调研"
-    },
-    {
-      "id": "customer-analytics",
-      "label": "OEDRO 下单与复购分析",
-      "file": "customer-analytics.html",
-      "group": "用户与市场研究"
-    },
-    {
-      "id": "first-outreach",
-      "label": "OEDRO 首批客户画像与触达话术",
-      "file": "first-outreach.html",
-      "group": "用户与市场研究"
-    },
-    {
-      "id": "competitor-experience",
-      "label": "竞品官网购物体验对比",
-      "file": "competitor-experience.html",
-      "group": "用户与市场研究"
+      "group": "资产、调研与工具",
+      "parent": "survey-index"
     },
     {
       "id": "research",
       "label": "OEDRO 工作灯问卷",
       "file": "research.html",
-      "group": "用户与市场研究"
+      "group": "资产、调研与工具",
+      "parent": "survey-index"
+    },
+    {
+      "id": "customer-analytics",
+      "label": "用户与市场研究",
+      "file": "customer-analytics.html",
+      "group": "资产、调研与工具"
+    },
+    {
+      "id": "first-outreach",
+      "label": "OEDRO 首批客户画像与触达话术",
+      "file": "first-outreach.html",
+      "group": "资产、调研与工具",
+      "parent": "customer-analytics"
+    },
+    {
+      "id": "competitor-experience",
+      "label": "竞品官网购物体验对比",
+      "file": "competitor-experience.html",
+      "group": "资产、调研与工具",
+      "parent": "customer-analytics"
     },
     {
       "id": "user-segments-oedro",
       "label": "OEDRO 用户分层",
       "file": "user-segments-oedro.html",
-      "group": "用户与市场研究"
+      "group": "资产、调研与工具",
+      "parent": "customer-analytics"
     },
     {
       "id": "ai-dev",
-      "label": "成果一览",
+      "label": "AI 开发成果",
       "file": "ai-dev.html",
-      "group": "AI 开发成果"
-    },
-    {
-      "id": "ai-dev-survey",
-      "label": "Cozeware FreshFlow AI 访谈",
-      "file": "ai-dev-survey.html",
-      "group": "AI 开发成果"
-    },
-    {
-      "id": "ai-dev-bruno",
-      "label": "OEDRO Discord 机器人",
-      "file": "ai-dev-bruno.html",
-      "group": "AI 开发成果"
-    },
-    {
-      "id": "ai-dev-site",
-      "label": "OEDRO 内容站样站",
-      "file": "ai-dev-site.html",
-      "group": "AI 开发成果"
-    },
-    {
-      "id": "ai-dev-guides",
-      "label": "OEDRO 官网 Blog / Guides",
-      "file": "ai-dev-guides.html",
-      "group": "AI 开发成果"
-    },
-    {
-      "id": "ai-dev-flipbooks",
-      "label": "互动翻页书",
-      "file": "ai-dev-flipbooks.html",
-      "group": "AI 开发成果"
-    },
-    {
-      "id": "ai-dev-light",
-      "label": "OEDRO 工作灯 AI 问卷",
-      "file": "ai-dev-light.html",
-      "group": "AI 开发成果"
+      "group": "资产、调研与工具"
     },
     {
       "id": "ai-dev-voice",
       "label": "全网讨论",
       "file": "ai-dev-voice.html",
-      "group": "AI 开发成果"
+      "group": "资产、调研与工具",
+      "parent": "ai-dev"
+    },
+    {
+      "id": "ai-dev-survey",
+      "label": "Cozeware FreshFlow AI 访谈",
+      "file": "ai-dev-survey.html",
+      "group": "资产、调研与工具",
+      "parent": "ai-dev"
+    },
+    {
+      "id": "ai-dev-bruno",
+      "label": "OEDRO Discord 机器人",
+      "file": "ai-dev-bruno.html",
+      "group": "资产、调研与工具",
+      "parent": "ai-dev"
+    },
+    {
+      "id": "ai-dev-site",
+      "label": "OEDRO 内容站样站",
+      "file": "ai-dev-site.html",
+      "group": "资产、调研与工具",
+      "parent": "ai-dev"
+    },
+    {
+      "id": "ai-dev-guides",
+      "label": "OEDRO 官网 Blog / Guides",
+      "file": "ai-dev-guides.html",
+      "group": "资产、调研与工具",
+      "parent": "ai-dev"
+    },
+    {
+      "id": "ai-dev-flipbooks",
+      "label": "互动翻页书",
+      "file": "ai-dev-flipbooks.html",
+      "group": "资产、调研与工具",
+      "parent": "ai-dev"
+    },
+    {
+      "id": "ai-dev-light",
+      "label": "OEDRO 工作灯 AI 问卷",
+      "file": "ai-dev-light.html",
+      "group": "资产、调研与工具",
+      "parent": "ai-dev"
     },
     {
       "id": "ai-dev-hub",
       "label": "本 Hub 的搭建",
       "file": "ai-dev-hub.html",
-      "group": "AI 开发成果"
+      "group": "资产、调研与工具",
+      "parent": "ai-dev"
     }
   ],
   "flipbooks": {

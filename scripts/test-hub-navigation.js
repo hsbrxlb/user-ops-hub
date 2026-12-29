@@ -17,18 +17,33 @@ const homeMain = home.match(/<main[^>]*>([\s\S]*?)<\/main>/)[1];
 for (const item of nav.filter(item => item.id !== 'home' && !item.reserved && !item.parent)) {
   assert.ok(homeMain.includes('href="' + item.file + '"'), 'homepage links to ' + item.id);
 }
-assert.equal((homeMain.match(/class="section home-directory"/g) || []).length, 9);
+assert.equal((homeMain.match(/class="section home-directory"/g) || []).length, 4);
 assert.ok(read('context.html').includes("location.replace('index.html')"));
 assert.ok(read('video-oedro-projector-worklight.html').includes("location.replace('video-oedro-projector-worklight-v2.html')"));
 assert.ok(home.includes('base.css') && home.includes('theme.css'), 'keep existing visual system');
 assert.ok(home.includes('class="menu-button"') && home.includes('class="skip-link"'));
 
 
-for (const [id, label] of Object.entries({"mascot": "OEDRO 吉祥物", "merch-plan": "OEDRO 周边", "ugc-activity": "OEDRO 车主故事征集", "campaigns-oedro": "OEDRO 年末抽奖", "campaigns-cozeware": "Cozeware 年末抽奖", "user-segments-oedro": "OEDRO 用户分层", "video-oedro-projector-worklight-v2": "OEDRO 透镜工作灯"})) assert.equal(nav.find(item => item.id === id)?.label, label);
-assert.deepEqual(nav.filter(item => !item.parent).map(item => item.id), ["home", "daily-ops-board", "daily-ops", "content-guides", "content-review", "studio", "comics-gallery", "tracker-oedro", "tracker-cozeware", "content-pool", "ad-tests", "video-storyboards", "skills", "social-brand", "brand-voice-system", "brand-voice-cozeware", "mascot", "mascot-cozeware", "merch-plan", "merch-cozeware", "products", "products-cozeware", "discord-activity", "discord-community", "discord-community-cozeware", "newsletter", "newsletter-cozeware", "email-templates", "email-templates-cozeware", "ugc-engine", "loyalty", "loyalty-cozeware", "repurchase", "promotions", "ugc-plan", "ugc-weekly", "giveaway-r1", "giveaway-r2-prizes", "ugc-activity", "campaigns-oedro", "campaigns-cozeware", "survey-index", "survey-tonneau", "survey-order", "survey-lamp", "customer-analytics", "first-outreach", "competitor-experience", "research", "user-segments-oedro", "ai-dev", "ai-dev-survey", "ai-dev-bruno", "ai-dev-site", "ai-dev-guides", "ai-dev-flipbooks", "ai-dev-light", "ai-dev-voice", "ai-dev-hub"]);
+for (const [id, label] of Object.entries({"daily-ops": "团队运营与新人上手", "mascot": "OEDRO 吉祥物", "merch-plan": "OEDRO 周边", "ugc-activity": "OEDRO 车主故事征集", "campaigns-oedro": "OEDRO 年末抽奖", "campaigns-cozeware": "Cozeware 年末抽奖", "user-segments-oedro": "OEDRO 用户分层", "video-oedro-projector-worklight-v2": "OEDRO 透镜工作灯"})) assert.equal(nav.find(item => item.id === id)?.label, label);
+assert.deepEqual(nav.filter(item => !item.parent).map(item => item.id), ["home", "daily-ops-board", "daily-ops", "discord-activity", "tracker-oedro", "tracker-cozeware", "content-pool", "ad-tests", "discord-community", "newsletter", "ugc-engine", "promotions", "campaigns-oedro", "campaigns-cozeware", "brand-voice-system", "brand-voice-cozeware", "content-guides", "content-review", "products", "mascot", "merch-plan", "video-storyboards", "skills", "survey-index", "customer-analytics", "ai-dev"]);
 // Sub-pages sit directly after their parent and only one level deep.
-const branches = { "content-guides": ["content-guides-oedro", "content-guides-cozeware"], "video-storyboards": ["video-freshflow-sleep", "video-oedro-projector-worklight-v2"], mascot: ["mascot-friends"], "products-cozeware": ["freshflow"], "discord-community": ["discord-invite-plan"],
-  "campaigns-oedro": [1, 2, 3, 4].map(n => `campaigns-oedro-r${n}`), "campaigns-cozeware": [1, 2, 3, 4].map(n => `campaigns-cozeware-r${n}`) };
+const branches = {
+  "discord-community": ["discord-community-cozeware", "discord-invite-plan"],
+  "newsletter": ["newsletter-cozeware", "email-templates", "email-templates-cozeware"],
+  "ugc-engine": ["loyalty", "loyalty-cozeware", "repurchase", "ugc-plan", "ugc-weekly", "ugc-activity"],
+  "promotions": ["giveaway-r1", "giveaway-r2-prizes"],
+  "campaigns-oedro": [1, 2, 3, 4].map(n => `campaigns-oedro-r${n}`),
+  "campaigns-cozeware": [1, 2, 3, 4].map(n => `campaigns-cozeware-r${n}`),
+  "content-guides": ["content-guides-oedro", "content-guides-cozeware", "social-brand"],
+  "content-review": ["studio", "comics-gallery"],
+  "products": ["products-cozeware", "freshflow"],
+  "mascot": ["mascot-friends", "mascot-cozeware"],
+  "merch-plan": ["merch-revised", "merch-cozeware"],
+  "video-storyboards": ["video-freshflow-sleep", "video-oedro-projector-worklight-v2"],
+  "survey-index": ["survey-tonneau", "survey-order", "survey-lamp", "research"],
+  "customer-analytics": ["first-outreach", "competitor-experience", "user-segments-oedro"],
+  "ai-dev": ["ai-dev-voice", "ai-dev-survey", "ai-dev-bruno", "ai-dev-site", "ai-dev-guides", "ai-dev-flipbooks", "ai-dev-light", "ai-dev-hub"]
+};
 for (const [parent, children] of Object.entries(branches)) {
   assert.deepEqual(nav.filter(item => item.parent === parent).map(item => item.id), children, parent + ' children');
   const at = nav.findIndex(item => item.id === parent);
@@ -39,17 +54,17 @@ assert.ok(nav.every(item => !item.parent || !nav.find(p => p.id === item.parent)
 assert.equal(require('child_process').spawnSync(process.execPath, [path.join(root, 'scripts/build-nav.js'), '--check']).status, 0, 'run node scripts/build-nav.js');
 assert.match(read('campaign-oedro-r2.html'), /<details class="nav-children" open>[^]*data-page="campaigns-oedro-r2" class="active nav-child" aria-current="page"/);
 assert.match(read('mascot-friends.html'), /data-page="mascot" class="nav-ancestor"[^]*data-page="mascot-friends" class="active nav-child" aria-current="page"/);
-assert.deepEqual([...new Set(nav.map(item => item.group).filter(Boolean))], ["社媒内容", "品牌与产品", "社区与邮件", "会员与复购", "活动", "调研", "用户与市场研究", "AI 开发成果"]);
+assert.deepEqual([...new Set(nav.map(item => item.group).filter(Boolean))], ["日常驾驶舱", "社媒执行与运营", "品牌口吻与创作规范", "资产、调研与工具"]);
 const staticPages = read('app.js').match(/const staticContentPage = \[([^\]]+)\]/)[1];
 for (const id of ['first-outreach', 'discord-invite-plan', 'ugc-activity', 'comics-gallery', 'skills', 'video-freshflow-sleep', 'video-oedro-projector-worklight-v2']) {
   const html = read(`${id}.html`);
   assert.ok(html.includes(`data-page="${id}"`));
   assert.ok(staticPages.includes(`'${id}'`), 'static pages retain their content during navigation loading');
 }
-for (const id of ['comics-gallery', 'skills']) {
-  assert.equal(nav.find(item => item.id === id)?.group, '社媒内容');
-  assert.match(read(`${id}.html`), new RegExp(`data-page="${id}" class="active" aria-current="page"`));
-}
+assert.equal(nav.find(item => item.id === 'comics-gallery')?.group, '品牌口吻与创作规范');
+assert.match(read('comics-gallery.html'), /data-page="comics-gallery" class="active nav-child" aria-current="page"/);
+assert.equal(nav.find(item => item.id === 'skills')?.group, '资产、调研与工具');
+assert.match(read('skills.html'), /data-page="skills" class="active" aria-current="page"/);
 assert.ok(nav.some(item => item.id === 'products' && item.file === 'products.html'));
 assert.ok(!nav.some(item => ['research-library', 'sites-systems', 'playbook'].includes(item.id)));
 

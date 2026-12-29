@@ -41,7 +41,8 @@
     return shortDate(d);
   };
 
-  const cellState = (count, target) => {
+  const cellState = (count, target, maxCap = 0) => {
+    if (maxCap > 0 && count > maxCap) return 'st-over';
     if (target > 0) {
       if (count >= target) return 'st-ok';
       if (count > 0) return 'st-low';
@@ -50,7 +51,8 @@
     return count > 0 ? 'st-extra' : 'st-idle';
   };
 
-  const cellText = (count, target) => {
+  const cellText = (count, target, maxCap = 0) => {
+    if (maxCap > 0 && count > maxCap) return `${count}/${maxCap} 超限`;
     if (target > 0) {
       if (count === 0) return '0 缺';
       return `${count}/${target}`;
@@ -58,7 +60,14 @@
     return count > 0 ? String(count) : '—';
   };
 
+  const platDisplayName = (plat, compact = false) => {
+    if (plat === 'Instagram') return compact ? 'IG 主页' : 'Instagram 主页';
+    if (plat === 'IG Story') return compact ? 'IG 快拍' : 'IG Story 快拍';
+    return plat;
+  };
+
   const statusText = (st) => {
+    if (st === 'over') return '超限';
     if (st === 'ok') return '达标';
     if (st === 'low') return '偏少';
     if (st === 'miss') return '漏做';
@@ -75,12 +84,12 @@
     const recent = getRecentDates(data, 8);
     els.dates.innerHTML = recent.map((d) => {
       const day = data.days[d];
-      const hasMiss = data.brands.some((b) =>
-        day.brands[b].gaps.some((g) => g.status === 'miss')
+      const hasAlert = data.brands.some((b) =>
+        day.brands[b].gaps.some((g) => g.status === 'miss' || g.status === 'over')
       );
       const pressed = d === state.selectedDate;
       return `<button type="button" class="dob-date-btn" data-date="${esc(d)}" aria-pressed="${pressed}">
-        ${hasMiss ? '<span class="dob-gap-dot" aria-hidden="true"></span>' : ''}
+        ${hasAlert ? '<span class="dob-gap-dot" aria-hidden="true"></span>' : ''}
         <span>${esc(dateCaption(data, d))}</span>
         <span class="dob-day-count">${day.total}条</span>
       </button>`;
@@ -103,22 +112,25 @@
       let okCnt = 0;
       let lowCnt = 0;
       let missCnt = 0;
+      let overCnt = 0;
       data.platforms.forEach((p) => {
         const st = bdata.platforms[p].status;
         if (st === 'ok') okCnt += 1;
         else if (st === 'low') lowCnt += 1;
         else if (st === 'miss') missCnt += 1;
+        else if (st === 'over') overCnt += 1;
       });
 
       const chips = bdata.gaps.length
         ? bdata.gaps.map((g) => {
             const parts = [];
-            g.missing.forEach((m) => parts.push(`${m.label} 0/${m.target}`));
-            g.low.forEach((l) => parts.push(`${l.label} ${l.actual}/${l.target}`));
-            const cls = g.status === 'miss' ? 'is-miss' : 'is-low';
-            const tag = g.status === 'miss' ? '漏做' : '偏少';
+            (g.over || []).forEach((o) => parts.push(`${o.label} ${o.actual}/${o.max} 超限`));
+            (g.missing || []).forEach((m) => parts.push(`${m.label} 0/${m.target}`));
+            (g.low || []).forEach((l) => parts.push(`${l.label} ${l.actual}/${l.target}`));
+            const cls = g.status === 'over' ? 'is-over' : g.status === 'miss' ? 'is-miss' : 'is-low';
+            const tag = statusText(g.status);
             return `<button type="button" class="dob-gap-chip ${cls}" data-jump-brand="${esc(brand)}" data-jump-plat="${esc(g.platform)}">
-              <span>${esc(g.platform)}</span>
+              <span>${esc(platDisplayName(g.platform, true))}</span>
               <span>${esc(parts.join(' · ') || tag)}</span>
             </button>`;
           }).join('')
@@ -133,6 +145,7 @@
             <span class="dob-stat-ok">${okCnt}达标</span>
             <span class="dob-stat-low">${lowCnt}偏少</span>
             <span class="dob-stat-miss">${missCnt}漏做</span>
+            ${overCnt > 0 ? `<span class="dob-stat-over">${overCnt}超限</span>` : ''}
           </div>
         </div>
         <div class="dob-gap-chips">${chips}</div>
@@ -153,17 +166,19 @@
 
     const rows = data.platforms.map((plat) => {
       const p = bdata.platforms[plat];
+      const pmax = p.max_targets || {};
       const cells = data.actions.map((a) => {
         const cnt = p.counts[a.id];
         const tgt = p.targets[a.id];
-        const st = cellState(cnt, tgt);
+        const cap = pmax[a.id] || 0;
+        const st = cellState(cnt, tgt, cap);
         const clickable = cnt > 0;
         const selected = state.filterBrand === brand && state.filterPlatform === plat && state.filterAction === a.id;
         return `<td>
           <button type="button" class="dob-cell-btn ${st}${clickable ? ' is-clickable' : ''}"
             data-brand="${esc(brand)}" data-plat="${esc(plat)}" data-action="${esc(a.id)}"
             aria-pressed="${selected}" ${clickable ? '' : 'disabled'}>
-            ${esc(cellText(cnt, tgt))}
+            ${esc(cellText(cnt, tgt, cap))}
           </button>
         </td>`;
       }).join('');
@@ -171,12 +186,12 @@
       const rowStatus = `st-${p.status}`;
       const rowLabel = p.target_total > 0
         ? `${p.total}/${p.target_total} ${statusText(p.status)}`
-        : `${p.total} 条`;
+        : p.total > 0 ? `${p.total} 条（另算）` : '0 条';
 
       return `<tr data-row="${esc(brand)}-${esc(plat)}">
         <td>
           <button type="button" class="dob-plat-btn" data-brand="${esc(brand)}" data-plat="${esc(plat)}" data-action="ALL">
-            ${esc(plat)}
+            ${esc(platDisplayName(plat))}
           </button>
         </td>
         ${cells}
@@ -186,27 +201,29 @@
 
     const mobileCards = data.platforms.map((plat) => {
       const p = bdata.platforms[plat];
+      const pmax = p.max_targets || {};
       const rowStatus = `st-${p.status}`;
       const rowLabel = p.target_total > 0
         ? `${p.total}/${p.target_total} ${statusText(p.status)}`
-        : `${p.total} 条`;
+        : p.total > 0 ? `${p.total} 条（另算）` : '0 条';
       const mCells = data.actions.map((a) => {
         const cnt = p.counts[a.id];
         const tgt = p.targets[a.id];
-        const st = cellState(cnt, tgt);
+        const cap = pmax[a.id] || 0;
+        const st = cellState(cnt, tgt, cap);
         const clickable = cnt > 0;
         return `<button type="button" class="dob-m-cell ${st}"
           data-brand="${esc(brand)}" data-plat="${esc(plat)}" data-action="${esc(a.id)}"
           ${clickable ? '' : 'disabled'}>
           <span>${esc(a.short)}</span>
-          <strong>${esc(cellText(cnt, tgt))}</strong>
+          <strong>${esc(cellText(cnt, tgt, cap))}</strong>
         </button>`;
       }).join('');
 
       return `<article class="dob-m-card" data-row="${esc(brand)}-${esc(plat)}">
         <div class="dob-m-head">
           <button type="button" class="dob-plat-btn" data-brand="${esc(brand)}" data-plat="${esc(plat)}" data-action="ALL">
-            ${esc(plat)}
+            ${esc(platDisplayName(plat))}
           </button>
           <span class="dob-row-sum ${rowStatus}">${esc(rowLabel)}</span>
         </div>
@@ -278,7 +295,7 @@
         <time class="dob-item-time">${esc(it.time || '--:--')}</time>
         <div class="dob-item-tags">
           <span class="dob-tag-brand ${bCls}">${esc(it.brand)}</span>
-          <span class="dob-tag-plat">${esc(it.platform)}</span>
+          <span class="dob-tag-plat">${esc(platDisplayName(it.platform, true))}</span>
           <span class="dob-tag-act">${esc(it.actionLabel)}</span>
         </div>
         <div class="dob-item-summary">${esc(it.summary)}</div>
@@ -297,15 +314,16 @@
         const tds = dates.map((d) => {
           const p = data.days[d].brands[brand].platforms[plat];
           const sel = d === state.selectedDate ? ' is-selected' : '';
+          const hmSt = p.status === 'idle' && p.total > 0 ? 'extra' : p.status;
           return `<td>
-            <button type="button" class="dob-hm-cell st-${esc(p.status)}${sel}"
+            <button type="button" class="dob-hm-cell st-${esc(hmSt)}${sel}"
               data-hm-date="${esc(d)}" data-hm-brand="${esc(brand)}" data-hm-plat="${esc(plat)}"
-              title="${esc(`${d} ${brand} ${plat}：${p.total}/${p.target_total}（${statusText(p.status)}）`)}">
+              title="${esc(`${d} ${brand} ${platDisplayName(plat)}：${p.total}/${p.target_total}（${statusText(p.status)}）`)}">
               ${p.total}
             </button>
           </td>`;
         }).join('');
-        return `<tr><td>${esc(plat)}</td>${tds}</tr>`;
+        return `<tr><td>${esc(platDisplayName(plat, true))}</td>${tds}</tr>`;
       }).join('');
       return `<div class="dob-hm-card">
         <h3>${esc(brand)} 近 7 个完整日</h3>
@@ -409,7 +427,7 @@
       state.selectedDate = data.default_date || data.yesterday || data.dates[data.dates.length - 1];
       const gen = String(data.generated_at || '').replace('T', ' ').slice(0, 16);
       const okSources = (data.sources || []).filter((s) => s.ok).length;
-      els.clock.textContent = `数据更新于 ${gen}（北京时间） · 已汇总 ${okSources} 路实录台账`;
+      els.clock.textContent = `数据更新于 ${gen}（北京时间） · 已汇总 ${okSources} 路实录记录 · IG 主页与快拍分开统计`;
       els.app.hidden = false;
       bindEvents();
       renderAll();

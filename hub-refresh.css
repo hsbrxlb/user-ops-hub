@@ -56,32 +56,32 @@ a, button { transition: color var(--motion-standard) var(--ease-out), background
 .brand-copy strong { display: block; color: var(--text); font-size: 15px; font-weight: 650; letter-spacing: .01em; line-height: 1.3; overflow-wrap: anywhere; }
 .brand-copy span { display: block; margin-top: 2px; color: var(--text-muted); font-family: var(--font-display); font-size: 15px; letter-spacing: .01em; overflow-wrap: anywhere; }
 
-.nav-list { align-content: start; gap: 2px; padding: 6px 14px 40px; }
+.nav-list { align-content: start; gap: 3px; padding: 8px 14px 44px; }
 .nav-list > .nav-group,
 .nav-list .nav-group {
-  margin: 20px 10px 6px; padding: 20px 0 0; border: 0; border-top: 1px solid rgba(28, 31, 39, .08);
-  color: #8a8580; font-size: 12px; font-weight: 700; letter-spacing: .08em; line-height: 1.5; cursor: default;
+  margin: 18px 8px 6px; padding: 16px 6px 0; border: 0; border-top: 1px solid rgba(28, 31, 39, .1);
+  color: #635f59; font-size: 13px; font-weight: 700; letter-spacing: .05em; line-height: 1.45; cursor: default;
 }
-.nav-list > .nav-group:first-child { margin-top: 8px; padding-top: 0; border-top: 0; }
+.nav-list > .nav-group:first-child { margin-top: 4px; padding-top: 0; border-top: 0; }
 .nav-group-title, .nav-section-title { margin: 12px 10px 6px; color: var(--text-muted); font-size: 14px; font-weight: 600; }
 .nav-list a,
 .nav-list .nav-branch > a,
 .nav-children > a.nav-child {
   position: relative; min-height: 40px; display: flex; align-items: center;
   padding: 8px 12px; border-radius: var(--radius-control);
-  color: #222; font-size: 15px; font-weight: 400; line-height: 1.45;
+  color: #262932; font-size: 14.5px; font-weight: 500; line-height: 1.42;
 }
-.nav-list > a, .nav-list .nav-branch > a { padding-left: 18px; }
-.nav-children > a.nav-child { color: #5a5a5a; font-size: 14px; }
+.nav-list > a, .nav-list .nav-branch > a { padding-left: 14px; }
+.nav-children > a.nav-child { color: #545761; font-size: 14px; font-weight: 450; }
 .nav-list a:hover { color: var(--text); background: var(--nav-hover); }
 .sidebar .nav-list a.active,
 .sidebar .nav-list a.active:hover,
 .sidebar .nav-list .nav-branch a.active,
-.sidebar .nav-list .nav-branch a.active:hover { color: var(--nav-active-text); background: var(--nav-active); font-weight: 600; }
+.sidebar .nav-list .nav-branch a.active:hover { color: var(--nav-active-text); background: var(--nav-active); font-weight: 650; }
 .nav-list a.active::before,
-.nav-list .nav-branch a.active::before { content: ''; position: absolute; inset: 11px auto 11px 0; width: 3px; border-radius: 0 3px 3px 0; background: var(--accent); }
+.nav-list .nav-branch a.active::before { content: ''; position: absolute; inset: 9px auto 9px 0; width: 3px; border-radius: 0 3px 3px 0; background: var(--accent); }
 .nav-list a span { min-width: 0; overflow-wrap: anywhere; }
-.nav-list a.nav-ancestor { color: #222; font-weight: 400; }
+.nav-list a.nav-ancestor { color: var(--text); font-weight: 600; }
 .nav-list .nav-branch { position: relative; display: grid; min-width: 0; }
 .nav-list .nav-branch > a { padding-right: 44px; }
 .nav-children { display: grid; gap: 2px; min-width: 0; }
