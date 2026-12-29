@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T18:44:22+08:00",
+  "generated_at": "2026-12-29T19:10:01+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-29",
   "yesterday": "2026-12-28",
@@ -220,7 +220,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 543
+      "count": 547
     },
     {
       "id": "daily-ops-ledger",
@@ -10223,10 +10223,10 @@
       "date": "2026-12-29",
       "is_today": true,
       "is_yesterday": false,
-      "total": 28,
+      "total": 32,
       "brands": {
         "OEDRO": {
-          "total": 19,
+          "total": 23,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -10273,7 +10273,7 @@
             },
             "IG Story": {
               "counts": {
-                "post": 1,
+                "post": 2,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10287,11 +10287,17 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 1,
+              "total": 2,
               "target_total": 0,
               "status": "idle",
               "items": {
                 "post": [
+                  {
+                    "time": "18:34",
+                    "summary": "发布 OEDRO 皮卡后箱盖 $15 调研 9:16 四款实拍拼图快拍（IG 快拍含可点击链接贴图 `Take 3-Min Survey ($15)` 指向 `?src=ig_story`，FB 快拍含上滑链接 `?s…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "11:24",
                     "summary": "$15 皮卡后箱盖调研 9:16 快拍 + 原生可点击链接贴纸（Take the study）",
@@ -10347,7 +10353,7 @@
             },
             "X": {
               "counts": {
-                "post": 2,
+                "post": 3,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10361,11 +10367,17 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 2,
+              "total": 3,
               "target_total": 10,
               "status": "low",
               "items": {
                 "post": [
+                  {
+                    "time": "18:31",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?…",
+                    "url": "https://x.com/oedroautoparts/status/2137858848639844770",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "17:22",
                     "summary": "删除已过期第 1/2 轮抽奖宣传、广告帖与规则自回复（共 7 条；保留 R2 开奖帖、今日 Truck Cap 调研帖及 12-31 截止的 Garage Stories）",
@@ -10387,7 +10399,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 2,
+                "post": 3,
                 "outbound": 2,
                 "reply": 0,
                 "community": 0,
@@ -10401,11 +10413,17 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 4,
+              "total": 5,
               "target_total": 10,
               "status": "low",
               "items": {
                 "post": [
+                  {
+                    "time": "18:48",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_repl…",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dhh5YPNHana",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "17:33",
                     "summary": "删除已过期第 1/2 轮抽奖宣传、提醒与 2/2 规则回复（共 6 条；保留 R2 开奖帖与今日 Truck Cap 调研帖）",
@@ -10440,7 +10458,7 @@
             },
             "YouTube": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10454,11 +10472,18 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 1,
               "target_total": 1,
-              "status": "miss",
+              "status": "low",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "18:36",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=y…",
+                    "url": "https://www.youtube.com/watch?v=pyK7Ap2GnBc&lc=UgxoLlvAUpKFjtTZ5iR4AaABAg",
+                    "source": "outbound-log"
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -10564,7 +10589,7 @@
             {
               "platform": "X",
               "status": "low",
-              "actual": 2,
+              "actual": 3,
               "target": 10,
               "missing": [
                 {
@@ -10578,7 +10603,7 @@
                 {
                   "action": "post",
                   "label": "发帖",
-                  "actual": 2,
+                  "actual": 3,
                   "target": 5
                 }
               ],
@@ -10587,14 +10612,14 @@
             {
               "platform": "Threads",
               "status": "low",
-              "actual": 4,
+              "actual": 5,
               "target": 10,
               "missing": [],
               "low": [
                 {
                   "action": "post",
                   "label": "发帖",
-                  "actual": 2,
+                  "actual": 3,
                   "target": 5
                 },
                 {
@@ -10608,8 +10633,8 @@
             },
             {
               "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
+              "status": "low",
+              "actual": 1,
               "target": 1,
               "missing": [
                 {
