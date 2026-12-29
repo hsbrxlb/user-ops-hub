@@ -5,22 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
-  <title>OEDRO &amp; Cozeware 品牌与社群概念片分镜</title>
+  <title>《泥水归装备，每一程归你》OEDRO 汽配品牌微电影分镜</title>
   <link rel="icon" href="../../assets/brand/oedro-logo-official.png" type="image/png">
   <style>
     :root {
-      --bg: #f5f3ee;
+      --bg: #f4f1ea;
       --surface: #fcfbf8;
-      --surface-soft: #ece8df;
-      --ink: #1a2024;
-      --ink-secondary: #434d54;
-      --border: #dcd7cc;
-      --border-strong: #c0b9aa;
-      --oedro: #8f461d;
-      --oedro-tint: #f6ede6;
-      --cozeware: #156258;
-      --cozeware-tint: #e8f1ef;
-      --radius: 12px;
+      --surface-alt: #ede8de;
+      --ink: #191d22;
+      --ink-secondary: #434b54;
+      --border: #dad4c8;
+      --border-strong: #beb6a6;
+      --accent: #9a471b;
+      --accent-dark: #783512;
+      --accent-soft: #f5ebe4;
+      --gear-work: #38495c;
+      --gear-family: #2d6255;
+      --gear-trail: #4d5e37;
+      --gear-brand: #9a471b;
+      --cinema-bg: #14171c;
+      --cinema-ink: #f3efe8;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-sm: 6px;
     }
 
     *, *::before, *::after {
@@ -42,828 +49,1256 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    .page {
-      max-width: 1040px;
+    main {
+      max-width: 1060px;
       margin: 0 auto;
-      padding: 40px 24px 88px;
+      padding: 36px 24px 88px;
     }
 
-    .page-header {
+    .top-bar {
       display: flex;
       flex-wrap: wrap;
-      align-items: flex-end;
+      align-items: center;
       justify-content: space-between;
-      gap: 14px 24px;
-      padding-bottom: 24px;
+      gap: 12px 24px;
+      padding-bottom: 20px;
       border-bottom: 1px solid var(--border);
     }
 
-    .page-title {
-      margin: 0;
-      font-size: clamp(24px, 3vw, 32px);
-      font-weight: 700;
-      line-height: 1.25;
-      letter-spacing: -0.02em;
-      color: var(--ink);
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
     }
 
-    .page-date {
-      margin: 0;
+    .brand-logo {
+      height: 28px;
+      width: auto;
+      display: block;
+    }
+
+    .brand-sep {
+      width: 1px;
+      height: 20px;
+      background: var(--border-strong);
+    }
+
+    .doc-tag {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .doc-date {
       font-size: 14px;
       color: var(--ink-secondary);
       font-variant-numeric: tabular-nums;
       white-space: nowrap;
     }
 
-    .jump-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 22px;
+    .hero {
+      padding: 28px 0 36px;
+      border-bottom: 1px solid var(--border);
     }
 
-    .jump-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      min-height: 44px;
-      padding: 8px 16px;
-      border-radius: 8px;
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
-      color: var(--ink);
-      text-decoration: none;
-      font-size: 15px;
-      font-weight: 600;
-      white-space: nowrap;
-      transition: background-color 0.16s ease, border-color 0.16s ease;
-    }
-
-    .jump-link:hover {
-      background: var(--surface-soft);
-      border-color: var(--ink);
-    }
-
-    .jump-link:focus-visible,
-    .copy-btn:focus-visible,
-    .script-box summary:focus-visible {
-      outline: 2px solid var(--ink);
-      outline-offset: 2px;
-    }
-
-    .brand-bar-mark {
-      display: inline-block;
-      width: 10px;
-      height: 10px;
-      border-radius: 2px;
-      flex-shrink: 0;
-    }
-
-    .brand-bar-mark.is-oedro {
-      background: var(--oedro);
-    }
-
-    .brand-bar-mark.is-cozeware {
-      background: var(--cozeware);
-    }
-
-    .film-section {
-      padding-top: 48px;
-    }
-
-    .film-section + .film-section {
-      margin-top: 56px;
-      border-top: 1px solid var(--border);
-    }
-
-    .film-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 8px 20px;
-      padding-left: 16px;
-      border-left: 4px solid var(--ink);
-      margin-bottom: 24px;
-    }
-
-    .film-section.is-oedro .film-head {
-      border-left-color: var(--oedro);
-    }
-
-    .film-section.is-cozeware .film-head {
-      border-left-color: var(--cozeware);
-    }
-
-    .film-head h2 {
-      margin: 0;
-      font-size: clamp(21px, 2.4vw, 26px);
+    h1 {
+      margin: 0 0 20px;
+      font-size: clamp(26px, 3.4vw, 38px);
       font-weight: 700;
-      line-height: 1.3;
-      letter-spacing: -0.015em;
-    }
-
-    .film-cn-title {
-      margin: 0;
-      font-size: 15px;
-      font-weight: 600;
-      color: var(--ink-secondary);
-    }
-
-    .spec-strip {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 1px;
-      background: var(--border);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      margin: 0 0 32px;
-    }
-
-    .spec-cell {
-      background: var(--surface);
-      padding: 14px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .spec-cell dt {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--ink-secondary);
-      margin: 0;
-    }
-
-    .spec-cell dd {
-      margin: 0;
-      font-size: 15px;
-      line-height: 1.5;
+      line-height: 1.24;
+      letter-spacing: -0.02em;
       color: var(--ink);
     }
 
-    .beats-list {
-      display: flex;
-      flex-direction: column;
-      gap: 28px;
-    }
-
-    .beat-row {
-      display: grid;
-      grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
-      gap: 24px;
-      align-items: start;
-      padding: 20px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-    }
-
-    .beat-frame {
+    .hero-frame {
       margin: 0;
-      width: 100%;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: var(--cinema-bg);
+      border: 1px solid var(--border-strong);
     }
 
-    .beat-frame img {
+    .hero-frame img {
       display: block;
       width: 100%;
       height: auto;
       aspect-ratio: 16 / 9;
       object-fit: cover;
-      border-radius: 8px;
+    }
+
+    .meta-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 20px 0 0;
+      padding: 0;
+    }
+
+    .meta-item {
+      background: var(--surface);
       border: 1px solid var(--border);
-      background: #e5e0d5;
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
     }
 
-    .beat-body {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      min-width: 0;
+    .meta-item dt {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 0 0 4px;
     }
 
-    .beat-head {
+    .meta-item dd {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+
+    section {
+      padding: 40px 0 0;
+    }
+
+    h2 {
+      margin: 0 0 20px;
+      font-size: clamp(21px, 2.4vw, 26px);
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--ink);
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
-      gap: 8px 12px;
+      justify-content: space-between;
+      gap: 8px 16px;
     }
 
-    .beat-tc {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 14px;
+    .act-time {
+      font-size: 15px;
       font-weight: 600;
-      padding: 2px 9px;
-      border-radius: 6px;
+      color: var(--accent);
       font-variant-numeric: tabular-nums;
       white-space: nowrap;
     }
 
-    .is-oedro .beat-tc {
-      background: var(--oedro-tint);
-      color: var(--oedro);
+    .bench-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      font-size: 15px;
+      margin-bottom: 18px;
     }
 
-    .is-cozeware .beat-tc {
-      background: var(--cozeware-tint);
-      color: var(--cozeware);
+    .bench-table th,
+    .bench-table td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      line-height: 1.6;
     }
 
-    .beat-title {
-      margin: 0;
-      font-size: 18px;
+    .bench-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .bench-table th {
+      background: var(--surface-alt);
+      font-size: 14px;
       font-weight: 700;
-      line-height: 1.35;
       color: var(--ink);
     }
 
-    .beat-visual {
-      margin: 0;
+    .bench-brand {
+      font-weight: 700;
+      color: var(--ink);
+      width: 210px;
+    }
+
+    .bench-work {
+      display: block;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      margin-top: 2px;
+    }
+
+    .angle-box {
+      padding: 16px 20px;
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
       font-size: 15px;
       line-height: 1.65;
       color: var(--ink);
     }
 
-    .vo-block {
+    .angle-box strong {
+      color: var(--accent-dark);
+    }
+
+    .gear-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .gear-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 18px 18px 16px;
+    }
+
+    .gear-card.work { border-top-color: var(--gear-work); }
+    .gear-card.family { border-top-color: var(--gear-family); }
+    .gear-card.trail { border-top-color: var(--gear-trail); }
+
+    .gear-card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .gear-items {
+      margin: 0 0 10px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .gear-card p {
       margin: 0;
-      padding: 12px 14px;
-      border-radius: 8px;
-      background: var(--bg);
-      border-left: 3px solid var(--border-strong);
+      font-size: 15px;
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    .pacing-bar {
+      display: grid;
+      grid-template-columns: 25fr 35fr 27fr 13fr;
+      gap: 8px;
+      margin: 0;
+    }
+
+    .pacing-seg {
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      justify-content: space-between;
+      gap: 4px;
+      min-height: 76px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      transition: border-color 0.16s ease, background-color 0.16s ease;
     }
 
-    .is-oedro .vo-block {
-      border-left-color: var(--oedro);
+    .pacing-seg:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
     }
 
-    .is-cozeware .vo-block {
-      border-left-color: var(--cozeware);
+    .pacing-seg:focus-visible,
+    .copy-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .pacing-tc {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .pacing-name {
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    .shot-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .shot-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .shot-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      padding: 14px 20px;
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .shot-head-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px 14px;
+    }
+
+    .shot-tc {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent-dark);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .shot-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .gear-tag {
+      font-size: 14px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: var(--radius-sm);
+      color: #fff;
+      white-space: nowrap;
+    }
+
+    .gear-tag.work { background: var(--gear-work); }
+    .gear-tag.family { background: var(--gear-family); }
+    .gear-tag.trail { background: var(--gear-trail); }
+    .gear-tag.brand { background: var(--gear-brand); }
+
+    .shot-media {
+      margin: 0;
+      background: var(--cinema-bg);
+    }
+
+    .shot-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    .shot-body {
+      padding: 18px 20px 20px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .shot-specs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 24px;
+      margin: 0;
+    }
+
+    .shot-specs div {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .shot-specs dt {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+
+    .shot-specs dd {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    .vo-quote {
+      margin: 4px 0 0;
+      padding: 12px 16px;
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
     }
 
     .vo-en {
-      margin: 0;
-      font-size: 15px;
+      margin: 0 0 4px;
+      font-size: 16px;
       font-weight: 600;
-      line-height: 1.5;
       color: var(--ink);
     }
 
     .vo-zh {
       margin: 0;
-      font-size: 14px;
-      line-height: 1.55;
-      color: var(--ink-secondary);
-    }
-
-    .beat-audio {
-      margin: 0;
-      font-size: 14px;
-      line-height: 1.55;
-      color: var(--ink-secondary);
-    }
-
-    .beat-audio strong {
-      color: var(--ink);
-      font-weight: 600;
-    }
-
-    .endcard-strip {
-      margin-top: 24px;
-      padding: 18px 20px;
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      background: var(--surface);
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px 24px;
-    }
-
-    .endcard-item {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .endcard-label {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--ink-secondary);
-    }
-
-    .endcard-val {
-      margin: 0;
       font-size: 15px;
-      color: var(--ink);
-    }
-
-    .script-box {
-      margin-top: 20px;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      background: var(--surface);
-      overflow: hidden;
-    }
-
-    .script-box summary {
-      list-style: none;
-      cursor: pointer;
-      padding: 14px 20px;
-      font-size: 15px;
-      font-weight: 600;
-      color: var(--ink);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      min-height: 48px;
-    }
-
-    .script-box summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .script-box summary::after {
-      content: "+";
-      font-size: 18px;
       color: var(--ink-secondary);
-      margin-left: 12px;
     }
 
-    .script-box[open] summary::after {
-      content: "−";
-    }
-
-    .script-inner {
-      padding: 0 20px 20px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .script-text {
-      margin: 16px 0 0;
-      padding: 14px 16px;
-      border-radius: 8px;
-      background: var(--bg);
-      font-size: 15px;
-      line-height: 1.7;
-      color: var(--ink);
-      white-space: pre-line;
-    }
-
-    .script-actions {
+    .endcard-preview {
+      margin-top: 4px;
+      padding: 20px 24px;
+      background: var(--cinema-bg);
+      color: var(--cinema-ink);
+      border-radius: var(--radius-md);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .endcard-brand {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    .endcard-copy p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .endcard-copy .endcard-zh {
+      font-size: 14px;
+      color: #c9c3b8;
+      margin-top: 4px;
+    }
+
+    .script-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .script-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
       gap: 12px;
+      padding: 14px 20px;
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .script-toolbar strong {
+      font-size: 16px;
+      color: var(--ink);
     }
 
     .copy-btn {
-      appearance: none;
-      border: 1px solid var(--ink);
-      background: var(--ink);
-      color: var(--surface);
-      font: inherit;
-      font-size: 14px;
-      font-weight: 600;
-      padding: 8px 16px;
-      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 8px 18px;
       border-radius: 8px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #fff;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
-      transition: opacity 0.16s ease;
+      transition: background-color 0.16s ease, border-color 0.16s ease;
     }
 
     .copy-btn:hover {
-      opacity: 0.88;
+      background: var(--accent-dark);
+      border-color: var(--accent-dark);
     }
 
-    .audio-plan {
+    .script-list {
+      list-style: none;
       margin: 0;
-      padding-left: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
+      padding: 0;
+    }
+
+    .script-list li {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 8px 18px;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      align-items: baseline;
+    }
+
+    .script-list li:last-child {
+      border-bottom: 0;
+    }
+
+    .script-tc {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 14px;
+      font-weight: 700;
+      color: var(--accent-dark);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .script-lines .en {
+      margin: 0 0 4px;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .script-lines .zh {
+      margin: 0;
+      font-size: 15px;
       color: var(--ink-secondary);
     }
 
-    .compare-grid {
+    .spec-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 20px;
     }
 
-    .compare-card {
+    .spec-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
     }
 
-    .compare-card h3 {
-      margin: 0;
+    .spec-card h3 {
+      margin: 0 0 14px;
       font-size: 18px;
       font-weight: 700;
+      color: var(--ink);
       padding-bottom: 10px;
-      border-bottom: 2px solid var(--border);
+      border-bottom: 1px solid var(--border);
     }
 
-    .compare-card.is-oedro h3 {
-      border-bottom-color: var(--oedro);
-      color: var(--oedro);
-    }
-
-    .compare-card.is-cozeware h3 {
-      border-bottom-color: var(--cozeware);
-      color: var(--cozeware);
-    }
-
-    .compare-dl {
+    .spec-dl {
       margin: 0;
       display: grid;
-      grid-template-columns: 96px minmax(0, 1fr);
-      gap: 10px 14px;
-      font-size: 15px;
+      gap: 12px;
     }
 
-    .compare-dl dt {
+    .spec-dl div {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      gap: 10px;
+      align-items: baseline;
+    }
+
+    .spec-dl dt {
       font-size: 14px;
-      font-weight: 600;
+      font-weight: 700;
       color: var(--ink-secondary);
-    }
-
-    .compare-dl dd {
       margin: 0;
-      color: var(--ink);
     }
 
-    @media (max-width: 1220px) {
-      .page {
-        padding-top: 68px;
-      }
+    .spec-dl dd {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink);
+      line-height: 1.55;
     }
 
     @media (max-width: 900px) {
-      .spec-strip {
+      .meta-strip {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
-
-      .beat-row {
+      .gear-grid {
         grid-template-columns: 1fr;
-        gap: 18px;
-        padding: 16px;
       }
-
-      .endcard-strip,
-      .compare-grid {
+      .pacing-bar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .spec-grid {
         grid-template-columns: 1fr;
       }
     }
 
-    @media (max-width: 600px) {
-      .page {
-        padding: 68px 16px 64px;
+    @media (max-width: 680px) {
+      main {
+        padding: 64px 16px 72px;
       }
-
-      .spec-strip {
+      .top-bar {
+        gap: 8px 16px;
+      }
+      .meta-strip {
         grid-template-columns: 1fr;
       }
-
-      .jump-link {
+      .bench-table,
+      .bench-table thead,
+      .bench-table tbody,
+      .bench-table tr,
+      .bench-table td {
+        display: block;
         width: 100%;
-        justify-content: flex-start;
       }
-
-      .compare-dl {
-        grid-template-columns: 84px minmax(0, 1fr);
+      .bench-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
+      .bench-table tr {
+        border-bottom: 1px solid var(--border-strong);
+        padding: 12px 14px;
+      }
+      .bench-table tr:last-child {
+        border-bottom: 0;
+      }
+      .bench-table td {
+        padding: 4px 0;
+        border: 0;
+        width: auto;
+      }
+      .bench-brand {
+        width: auto;
+        font-size: 16px;
+      }
+      .shot-head {
+        padding: 12px 16px;
+      }
+      .shot-body {
+        padding: 16px;
+      }
+      .shot-specs {
+        grid-template-columns: 1fr;
+      }
+      .script-list li {
+        grid-template-columns: 1fr;
+        gap: 4px;
+        padding: 14px 16px;
+      }
+      .spec-dl div {
+        grid-template-columns: 1fr;
+        gap: 2px;
       }
     }
   </style>
 </head>
 <body>
-  <main class="page">
-    <header class="page-header">
-      <h1 class="page-title">OEDRO &amp; Cozeware 品牌与社群概念片分镜</h1>
-      <p class="page-date">2026-12-29</p>
+  <main>
+    <div class="top-bar">
+      <div class="brand-lockup">
+        <img class="brand-logo" src="../../assets/brand/oedro-logo-official.png" alt="OEDRO" data-no-lightbox>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="doc-tag">汽配品牌微电影分镜方案</span>
+      </div>
+      <span class="doc-date">2026-12-29</span>
+    </div>
+
+    <header class="hero">
+      <h1>《泥水归装备，每一程归你》OEDRO 60 秒品牌微电影分镜</h1>
+      <figure class="hero-frame" data-lightbox-group="oedro-hero">
+        <img src="media/oedro-s10-lakeside-campfire.webp" width="1280" height="720" loading="eager" alt="镜头 10 预告：暮色松林湖畔营地，尾门放平当咖啡吧台，后备箱坐着孩子与金毛，三位日常车主围炉碰杯">
+      </figure>
+      <dl class="meta-strip">
+        <div class="meta-item">
+          <dt>品牌核心命题</dt>
+          <dd>配件默默扛下狼狈，好心情留给路上</dd>
+        </div>
+        <div class="meta-item">
+          <dt>主片与竖版规格</dt>
+          <dd>60 秒 16:9 横屏主片 / 30 秒 9:16 剪辑</dd>
+        </div>
+        <div class="meta-item">
+          <dt>自然露出核心配件</dt>
+          <dd>脚垫、后备箱垫、货箱盖、侧踏、顶架、车灯、储物箱</dd>
+        </div>
+        <div class="meta-item">
+          <dt>当前阶段</dt>
+          <dd>分镜先审，零视频额度消耗</dd>
+        </div>
+      </dl>
     </header>
 
-    <nav class="jump-bar" aria-label="概念片快速跳转">
-      <a class="jump-link" href="#oedro-film">
-        <span class="brand-bar-mark is-oedro" aria-hidden="true"></span>
-        <span>OEDRO：走你真正在走的路（30s）</span>
-      </a>
-      <a class="jump-link" href="#cozeware-film">
-        <span class="brand-bar-mark is-cozeware" aria-hidden="true"></span>
-        <span>Cozeware：舒心呼吸，安稳好眠（30s）</span>
-      </a>
-      <a class="jump-link" href="#production-specs">
-        <span>双片交付规格对照</span>
-      </a>
-    </nav>
+    <section aria-labelledby="benchmarks">
+      <h2 id="benchmarks">优秀汽配品牌宣传片参考与 OEDRO 破局方向</h2>
 
-    <section class="film-section is-oedro" id="oedro-film">
-      <div class="film-head">
-        <h2>OEDRO：Built for the Roads You Actually Drive</h2>
+      <table class="bench-table">
+        <thead>
+          <tr>
+            <th>参考汽配品牌与代表片</th>
+            <th>它们凭什么打动车主</th>
+            <th>OEDRO 差异化创新做法</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="bench-brand">
+              WeatherTech
+              <span class="bench-work">《Lucky Dog》/《Born to Protect》</span>
+            </td>
+            <td>把脚垫的“防护”升维成守护家人与宠物，甚至在超级碗大片里零参数叫卖，靠真实情感赢得长期信任。</td>
+            <td>延续“守护你在乎的生活”温度，跳过高成本悲情公益叙事，落回每天都会发生的泥靴、狗爪和泼洒咖啡，更轻快接地气。</td>
+          </tr>
+          <tr>
+            <td class="bench-brand">
+              DECKED
+              <span class="bench-work">货箱抽屉实干冷幽默短片</span>
+            </td>
+            <td>拒绝西装广告腔，靠美式冷幽默与干脆利落的机械动作特写（抽屉一拉到底的顺滑触感）精准戳中实用派车主。</td>
+            <td>吸收冷幽默（咖啡歪倒被导流槽兜住后淡定擦拭）与触觉爽感（水管一冲即净、脚垫咔哒复位），同时把家用车与周末露营自然纳进来，跳出单一硬汉工地圈层。</td>
+          </tr>
+          <tr>
+            <td class="bench-brand">
+              Thule / Yakima
+              <span class="bench-work">《Bring Your Life》/《Take More Friends》</span>
+            </td>
+            <td>车顶架与载物配件跳过冰冷的钢材厚度，直接拍“把热爱的一切装上车带出门”，让装备隐身成生活自由的支点。</td>
+            <td>在“装得下带出门”之后多拍半步：装得出门，也扛得住暴雨泥泞，回家 10 秒冲净归位，明天清晨照常接着跑。</td>
+          </tr>
+          <tr>
+            <td class="bench-brand">
+              Baja Designs / Rough Country / Husky Liners
+              <span class="bench-work">硬核耐造与夜间实测短片</span>
+            </td>
+            <td>用夜穿沙漠、深泥冲刺和耐造测试给车主吃下定心丸，直观证明极端路况下配件顶得住。</td>
+            <td>把遥远的赛事虐测翻译成普通车主每周都会碰到的真实摩擦：工地泥水、球场骤雨、雨雾林道与路肩拖车，观众一眼代入自己。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="angle-box">
+        <strong>OEDRO 原创切口：</strong>我们是汽配品牌，主角始终是<strong>替车主默默扛下泥水、刮擦和突发状况的实用配件</strong>，以及卸下顾虑后轻松自在的人情味。片中自然穿插皮卡、家用跨界车与越野车三种真实日常用车，避免局限于皮卡单一受众，也彻底避开整车厂式的“车型阅兵”套路。
       </div>
-
-      <dl class="spec-strip">
-        <div class="spec-cell">
-          <dt>片长</dt>
-          <dd>30 秒（4 拍情绪推进）</dd>
-        </div>
-        <div class="spec-cell">
-          <dt>画幅</dt>
-          <dd>16:9 横屏母版 + 9:16 竖屏剪辑</dd>
-        </div>
-        <div class="spec-cell">
-          <dt>视觉调性</dt>
-          <dd>35mm 纪实电影质感、清晨与暮色自然光</dd>
-        </div>
-        <div class="spec-cell">
-          <dt>配乐与旁白</dt>
-          <dd>原声木吉他 + 温和底鼓、低沉松弛美式男声</dd>
-        </div>
-      </dl>
-
-      <div class="beats-list" data-lightbox-group="oedro">
-        <article class="beat-row">
-          <figure class="beat-frame">
-            <img src="media/oedro-01-dawn-tailgate.webp" width="1440" height="810" alt="OEDRO 分镜 1（0:00-0:07）：清晨松林砾石路边，皮卡尾门上放着保温杯和冒热气的咖啡杯，车主扶着尾门远望晨雾。" loading="eager">
-          </figure>
-          <div class="beat-body">
-            <div class="beat-head">
-              <span class="beat-tc">0:00-0:07</span>
-              <h3 class="beat-title">清晨尾门热咖啡</h3>
-            </div>
-            <p class="beat-visual">晨雾刚散的林边砾石路，皮卡放下尾门，保温壶与深绿珐琅杯升起细微热气。车主身穿旧帆布夹克和法兰绒衬衫，松弛地靠在尾门边望向山谷，定下真实日常里程的基调。</p>
-            <blockquote class="vo-block">
-              <p class="vo-en">"Most truck ads talk about mountains you'll never climb. Real miles start at 6 a.m. with hot coffee on the tailgate."</p>
-              <p class="vo-zh">「很多皮卡广告总讲你永远不会去爬的雪山。真正的里程，从清晨六点尾门上那杯热咖啡开始。」</p>
-            </blockquote>
-            <p class="beat-audio"><strong>声画配乐：</strong>清晨山谷微风、倒热咖啡声，单把原声木吉他轻扫进入。</p>
-          </div>
-        </article>
-
-        <article class="beat-row">
-          <figure class="beat-frame">
-            <img src="media/oedro-02-mud-brotherhood.webp" width="1440" height="810" alt="OEDRO 分镜 2（0:07-0:15）：阴天林间湿滑泥路上，前车车主从车窗笑着竖起大拇指，后车车主单膝蹲地挂好黄色拖车带。" loading="lazy">
-          </figure>
-          <div class="beat-body">
-            <div class="beat-head">
-              <span class="beat-tc">0:07-0:15</span>
-              <h3 class="beat-title">泥路搭把手</h3>
-            </div>
-            <p class="beat-visual">阴天松林泥路，两台皮卡一前一后停在湿滑路肩。穿旧工装夹克的车主单膝蹲下扣紧黄色拖车带，前车车友探出车窗笑着点头致意，传递车主圈里默契互助的分量。</p>
-            <blockquote class="vo-block">
-              <p class="vo-en">"They're the buddy who shows up with a tow strap before you finish texting. No speech, just a nod."</p>
-              <p class="vo-zh">「是你消息还没打完，朋友就拎着拖车带赶到了。不用废话，点个头就行。」</p>
-            </blockquote>
-            <p class="beat-audio"><strong>声画配乐：</strong>金属挂钩咔哒落锁、轮胎压过湿碎石，低沉温和的底鼓轻起。</p>
-          </div>
-        </article>
-
-        <article class="beat-row">
-          <figure class="beat-frame">
-            <img src="media/oedro-03-camp-load.webp" width="1440" height="810" alt="OEDRO 分镜 3（0:15-0:23）：周五傍晚金光下，郊区木屋车道上夫妻和两个孩子正往墨绿色皮卡后斗装露营睡袋、折叠椅和冰桶，棕色拉布拉多坐在一旁观看。" loading="lazy">
-          </figure>
-          <div class="beat-body">
-            <div class="beat-head">
-              <span class="beat-tc">0:15-0:23</span>
-              <h3 class="beat-title">全家周末装车</h3>
-            </div>
-            <p class="beat-visual">周五午后斜阳穿过树梢洒在车道上，一家四口忙着把折叠露营椅、帐篷包、冰桶和卷好的睡袋放进墨绿色皮卡后斗，两个孩子笑着往上递装备，棕色拉布拉多在草坪边仰头守候。</p>
-            <blockquote class="vo-block">
-              <p class="vo-en">"They're camping gear stacked for a weekend the kids will talk about all year."</p>
-              <p class="vo-zh">「是装满后斗的露营装备，载着孩子们能念叨一整年的周末。」</p>
-            </blockquote>
-            <p class="beat-audio"><strong>声画配乐：</strong>露营装备落入车斗闷响、孩子清脆笑声，木吉他与贝斯推高温暖情绪。</p>
-          </div>
-        </article>
-
-        <article class="beat-row">
-          <figure class="beat-frame">
-            <img src="media/oedro-04-garage-community.webp" width="1440" height="810" alt="OEDRO 分镜 4（0:23-0:30）：蓝调暮色下敞开的自家车库里亮着暖黄顶灯，三位不同年龄的车主围在敞开引擎盖和木工作台旁端着咖啡交流大笑。" loading="lazy">
-          </figure>
-          <div class="beat-body">
-            <div class="beat-head">
-              <span class="beat-tc">0:23-0:30</span>
-              <h3 class="beat-title">车库里的同路人</h3>
-            </div>
-            <p class="beat-visual">蓝调暮色下，两车位家用车库敞开大门。暖黄顶灯照亮工作台、套筒工具盒与几个热咖啡杯，三位不同年龄的车主围在敞开的引擎盖边畅聊大笑，院外还停着另外两台车友皮卡。</p>
-            <blockquote class="vo-block">
-              <p class="vo-en">"Half the joy is the drive. The other half is the folks who get it. Welcome to the OEDRO garage."</p>
-              <p class="vo-zh">「一半的乐趣在路上，另一半，是那群懂车也懂你的人。欢迎来到 OEDRO 车库。」</p>
-            </blockquote>
-            <p class="beat-audio"><strong>声画配乐：</strong>车库轻松笑声与工具轻碰，木吉他和弦渐收，留一拍引擎低鸣收尾。</p>
-          </div>
-        </article>
-      </div>
-
-      <div class="endcard-strip">
-        <div class="endcard-item">
-          <span class="endcard-label">收尾落版（0:28-0:30）</span>
-          <p class="endcard-val">暖暗底浮现 OEDRO 标志与短句：Built for the roads you actually drive.</p>
-        </div>
-        <div class="endcard-item">
-          <span class="endcard-label">社群承接</span>
-          <p class="endcard-val">引导进入 OEDRO Discord 车友社群，延展日常用车故事与车库交流。</p>
-        </div>
-      </div>
-
-      <details class="script-box">
-        <summary>完整 30 秒英文旁白与声音节奏表</summary>
-        <div class="script-inner">
-          <p class="script-text" id="oedro-vo-full">Most truck ads talk about mountains you'll never climb. Real miles start at 6 a.m. with hot coffee on the tailgate.
-
-They're the buddy who shows up with a tow strap before you finish texting. No speech, just a nod.
-
-They're camping gear stacked for a weekend the kids will talk about all year.
-
-Half the joy is the drive. The other half is the folks who get it. Welcome to the OEDRO garage.</p>
-          <div class="script-actions">
-            <button class="copy-btn" type="button" data-copy-target="oedro-vo-full" aria-label="复制 OEDRO 完整英文旁白">复制英文旁白</button>
-          </div>
-          <ul class="audio-plan">
-            <li>人声节奏：74 词，按每秒约 2.7 词自然口语念白，每拍之间留 0.8 秒环境音呼吸空隙，总长严控 30 秒。</li>
-            <li>竖屏 9:16 剪辑策略：4 个关键帧均留足主体中轴余量，尾门、拖车带、一家人装车与车库围谈可直接中心裁切适配 Reels / Shorts。</li>
-          </ul>
-        </div>
-      </details>
     </section>
 
-    <section class="film-section is-cozeware" id="cozeware-film">
-      <div class="film-head">
-        <h2>Cozeware：Breathe Easy, Sleep Deep</h2>
-      </div>
+    <section aria-labelledby="pacing">
+      <h2 id="pacing">四幕节奏与配件出场分布</h2>
 
-      <dl class="spec-strip">
-        <div class="spec-cell">
-          <dt>片长</dt>
-          <dd>30 秒（从傍晚到清晨完整循环）</dd>
-        </div>
-        <div class="spec-cell">
-          <dt>画幅</dt>
-          <dd>9:16 竖屏母版 + 16:9 横屏剪辑</dd>
-        </div>
-        <div class="spec-cell">
-          <dt>视觉调性</dt>
-          <dd>温暖生活电影质感（A24 / Apple Home 调性）</dd>
-        </div>
-        <div class="spec-cell">
-          <dt>配乐与旁白</dt>
-          <dd>毡音钢琴 + 轻柔大提琴、温和松弛美式女声</dd>
-        </div>
-      </dl>
-
-      <div class="beats-list" data-lightbox-group="cozeware">
-        <article class="beat-row">
-          <figure class="beat-frame">
-            <img src="media/cozeware-01-evening-exhale.webp" width="1440" height="810" alt="Cozeware 分镜 1（0:00-0:07）：傍晚柔和暖灯客厅内，刚回家的女主人将羊毛外套搭在原木椅背上，站在窗边闭眼舒缓吐气，窗外是蓝调树影。" loading="lazy">
-          </figure>
-          <div class="beat-body">
-            <div class="beat-head">
-              <span class="beat-tc">0:00-0:07</span>
-              <h3 class="beat-title">归家后的第一口松弛</h3>
-            </div>
-            <p class="beat-visual">蓝调暮色映在美式木窗外，屋里亮起一盏米白布罩落地灯。刚回到家的女主人把羊毛外套搭上原木扶手椅，站在轻拂微风的亚麻纱帘边轻闭双眼，紧绷一天的肩膀慢慢沉下来。</p>
-            <blockquote class="vo-block">
-              <p class="vo-en">"You spend all day rushing through someone else's noise. Home should be the moment your shoulders finally drop."</p>
-              <p class="vo-zh">「白天的节奏总被外界推着走。回到家那一刻，肩膀终于可以彻底放下来。」</p>
-            </blockquote>
-            <p class="beat-audio"><strong>声画配乐：</strong>家门轻合、毛呢布料摩擦与轻轻呼气，毡音钢琴单音缓缓落入。</p>
-          </div>
+      <div class="gear-grid">
+        <article class="gear-card work">
+          <h3>装车与工地防护</h3>
+          <p class="gear-items">三折货箱盖、防滑侧踏板、深槽脚垫、座椅下储物箱</p>
+          <p>清晨扣紧货箱防木料受潮，泥靴踩过侧踏稳落脚垫，雨夜随手抽出储物箱里的拖车绳帮路人脱困。</p>
         </article>
-
-        <article class="beat-row">
-          <figure class="beat-frame">
-            <img src="media/cozeware-02-quiet-rug.webp" width="1440" height="810" alt="Cozeware 分镜 2（0:07-0:15）：暖光客厅的厚实米白羊毛地毯上，一只金毛犬蜷成一团安稳打盹，胡桃木茶几上放着冒热气的粗陶茶杯和精装书。" loading="lazy">
-          </figure>
-          <div class="beat-body">
-            <div class="beat-head">
-              <span class="beat-tc">0:07-0:15</span>
-              <h3 class="beat-title">屋里的安心角落</h3>
-            </div>
-            <p class="beat-visual">低机位掠过温暖的橡木地板，一只金毛犬把下巴轻枕在前爪上，舒舒服服蜷在厚实米白羊毛毯中央安睡。一旁胡桃木茶几放着冒着微烟的粗陶热茶与合上的布面精装书。</p>
-            <blockquote class="vo-block">
-              <p class="vo-en">"Fresh air drifting through a quiet room. A dog who found the best spot on the rug and isn't moving."</p>
-              <p class="vo-zh">「清新的风缓缓穿过安静的房间。小狗在地毯上找到最舒服的角落，安心蜷着不动。」</p>
-            </blockquote>
-            <p class="beat-audio"><strong>声画配乐：</strong>柔和毡音钢琴叠入温暖大提琴长音，穿插小狗满足轻叹的细微环境声。</p>
-          </div>
+        <article class="gear-card family">
+          <h3>车内防污与快速归位</h3>
+          <p class="gear-items">高边后备箱垫、前后排全天候 TPE 脚垫</p>
+          <p>装得下球包与金毛犬，接得住雨天泥草球鞋和急刹洒出的咖啡，放晴后水管一冲、晚灯下咔哒复位。</p>
         </article>
-
-        <article class="beat-row">
-          <figure class="beat-frame">
-            <img src="media/cozeware-03-deep-sleep.webp" width="1440" height="810" alt="Cozeware 分镜 3（0:15-0:23）：深夜温暖宁静的卧室里，一对年轻夫妻在米白亚麻被窝中安稳熟睡，床边原木婴儿床里的小宝宝也在柔和夜灯下香甜入眠。" loading="lazy">
-          </figure>
-          <div class="beat-body">
-            <div class="beat-head">
-              <span class="beat-tc">0:15-0:23</span>
-              <h3 class="beat-title">整夜安稳深睡</h3>
-            </div>
-            <p class="beat-visual">深夜卧室安静素雅，暖黄陶瓷床头灯晕开一角柔光。年轻伴侣在透气米白水洗亚麻被窝里沉沉入眠，床边原木婴儿床里的宝宝也裹着棉质睡袋安稳酣睡，窗外是深邃宁静的夜色。</p>
-            <blockquote class="vo-block">
-              <p class="vo-en">"The whole house settled in, sleeping deep through the night while the room stays light and calm."</p>
-              <p class="vo-zh">「整栋屋子静静沉入梦乡，屋里轻盈安宁，一家人安稳睡到天亮。」</p>
-            </blockquote>
-            <p class="beat-audio"><strong>声画配乐：</strong>配乐放缓贴合平稳呼吸律动，全段克制留白，零突兀电子音效。</p>
-          </div>
-        </article>
-
-        <article class="beat-row">
-          <figure class="beat-frame">
-            <img src="media/cozeware-04-golden-morning.webp" width="1440" height="810" alt="Cozeware 分镜 4（0:23-0:30）：清晨金色阳光洒满美式白色橱柜与原木岛台厨房，一对年轻伴侣手捧冒热气的陶瓷咖啡杯相视微笑。" loading="lazy">
-          </figure>
-          <div class="beat-body">
-            <div class="beat-head">
-              <span class="beat-tc">0:23-0:30</span>
-              <h3 class="beat-title">晨光里清醒醒来</h3>
-            </div>
-            <p class="beat-visual">清晨暖金色阳光斜穿高大木格窗照进厨房，伴侣二人穿舒适棉质居家服并肩靠在橡木岛台前，捧着温热陶瓷咖啡杯相视微笑，桌上的新鲜水果与绿植让整间屋子透出清晨的轻快感。</p>
-            <blockquote class="vo-block">
-              <p class="vo-en">"And waking up clear-headed, ready for the day ahead. Cozeware. Made for how home should feel."</p>
-              <p class="vo-zh">「清晨醒来头脑清爽，自在迎接新的一天。Cozeware，让家回到它本该有的样子。」</p>
-            </blockquote>
-            <p class="beat-audio"><strong>声画配乐：</strong>窗外轻快晨鸟与陶瓷杯轻碰木台声，钢琴和弦明朗舒展后干净收尾。</p>
-          </div>
+        <article class="gear-card trail">
+          <h3>外挂拓展与雨夜视野</h3>
+          <p class="gear-items">低矮钢制车顶架、越野侧踏、钢制前杠、辅助雾灯</p>
+          <p>踩实侧踏绑紧顶架露营装备，阴雨傍晚点亮暖白与琥珀灯组劈开林间雨雾，稳稳抵达营地。</p>
         </article>
       </div>
 
-      <div class="endcard-strip">
-        <div class="endcard-item">
-          <span class="endcard-label">收尾落版（0:28-0:30）</span>
-          <p class="endcard-val">温润米白底浮现 Cozeware 标志与短句：Breathe easy, sleep deep.</p>
-        </div>
-        <div class="endcard-item">
-          <span class="endcard-label">社群承接</span>
-          <p class="endcard-val">引导进入 Cozeware Discord 居家社群，分享房间布置与日常居家舒适心得。</p>
-        </div>
-      </div>
-
-      <details class="script-box">
-        <summary>完整 30 秒英文旁白与声音节奏表</summary>
-        <div class="script-inner">
-          <p class="script-text" id="cozeware-vo-full">You spend all day rushing through someone else's noise. Home should be the moment your shoulders finally drop.
-
-Fresh air drifting through a quiet room. A dog who found the best spot on the rug and isn't moving.
-
-The whole house settled in, sleeping deep through the night while the room stays light and calm.
-
-And waking up clear-headed, ready for the day ahead. Cozeware. Made for how home should feel.</p>
-          <div class="script-actions">
-            <button class="copy-btn" type="button" data-copy-target="cozeware-vo-full" aria-label="复制 Cozeware 完整英文旁白">复制英文旁白</button>
-          </div>
-          <ul class="audio-plan">
-            <li>人声节奏：71 词，舒缓温暖语速（约每秒 2.4 词），留足推门、呼气与晨光停顿，全片 30 秒平滑收束。</li>
-            <li>竖屏 9:16 构图安全区：4 个关键帧的人物、金毛犬、卧室床与婴儿床、清晨岛台均居中排布，竖屏母版与横屏剪辑皆完整构图。</li>
-          </ul>
-        </div>
-      </details>
+      <nav class="pacing-bar" aria-label="四幕时间轴">
+        <a class="pacing-seg" href="#act-1">
+          <span class="pacing-tc">00:00–00:15</span>
+          <span class="pacing-name">第一幕：清晨装满出发</span>
+        </a>
+        <a class="pacing-seg" href="#act-2">
+          <span class="pacing-tc">00:15–00:36</span>
+          <span class="pacing-name">第二幕：装备替你扛下风雨</span>
+        </a>
+        <a class="pacing-seg" href="#act-3">
+          <span class="pacing-tc">00:36–00:52</span>
+          <span class="pacing-name">第三幕：搭把手与营地相聚</span>
+        </a>
+        <a class="pacing-seg" href="#act-4">
+          <span class="pacing-tc">00:52–01:00</span>
+          <span class="pacing-name">第四幕：干净复位与落版</span>
+        </a>
+      </nav>
     </section>
 
-    <section class="film-section" id="production-specs">
-      <div class="film-head">
-        <h2>双片交付规格对照</h2>
+    <div data-lightbox-group="oedro-film">
+      <section aria-labelledby="act-1">
+        <h2 id="act-1">第一幕：清晨装满出发 <span class="act-time">00:00–00:15（3 镜）</span></h2>
+        <div class="shot-stack">
+          <article class="shot-card">
+            <div class="shot-head">
+              <div class="shot-head-left">
+                <span class="shot-tc">00:00–00:05</span>
+                <h3 class="shot-title">镜头 1：6:15 暖光车库，货箱盖利落封箱</h3>
+              </div>
+              <span class="gear-tag work">货箱盖 / 侧踏板</span>
+            </div>
+            <figure class="shot-media">
+              <img src="media/oedro-s01-dawn-pickup-garage.webp" width="1280" height="720" loading="eager" alt="镜头 1（00:00-00:05）：清晨 6:15 车库暖光映着室外薄雾，车主在尾门旁扣紧哑光黑三折货箱盖护住木料与工具箱，尾门边放着冒热气的保温杯">
+            </figure>
+            <div class="shot-body">
+              <dl class="shot-specs">
+                <div>
+                  <dt>配件动作与运镜</dt>
+                  <dd>机位架在半开车库内缓缓前推。木料和工具箱稳稳收进车斗，车主一手扣紧哑光黑三折货箱盖，热咖啡的轻雾在尾门边升起。</dd>
+                </div>
+                <div>
+                  <dt>拟音与匹配切</dt>
+                  <dd>车库门余震、不锈钢杯轻放尾门、货箱盖卡扣清脆“咔哒”一声，声画同步直接切入镜头 2。</dd>
+                </div>
+              </dl>
+              <div class="vo-quote">
+                <p class="vo-en">6:15 a.m. Lumber in the bed. Soccer gear in the trunk. Camp straps pulled tight.</p>
+                <p class="vo-zh">清晨 6:15。木料进货箱，球包放后备箱，车顶绑带拉紧。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <div class="shot-head">
+              <div class="shot-head-left">
+                <span class="shot-tc">00:05–00:10</span>
+                <h3 class="shot-title">镜头 2：尾门抬起，足球、狗爪全进后备箱垫</h3>
+              </div>
+              <span class="gear-tag family">高边后备箱垫</span>
+            </div>
+            <figure class="shot-media">
+              <img src="media/oedro-s02-family-suv-morning.webp" width="1280" height="720" loading="lazy" alt="镜头 2（00:05-00:10）：银灰家用车尾门敞开，家长把足球和装备袋放进高边全天候后备箱垫，金毛犬欢快跳上车，两名孩子从侧门上后排">
+            </figure>
+            <div class="shot-body">
+              <dl class="shot-specs">
+                <div>
+                  <dt>配件动作与运镜</dt>
+                  <dd>动作向量衔接镜头 1 闭合，家用车尾门轻抬，平整贴合的黑色高边后备箱垫自然入镜，家长随手放下足球与装备袋，金毛犬欢快跃上后备箱。</dd>
+                </div>
+                <div>
+                  <dt>拟音与音乐</dt>
+                  <dd>尾门液压声、狗爪踏上防滑纹路、孩子上车关门声；低音量原声钢琴单音轻轻起拍。</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <div class="shot-head">
+              <div class="shot-head-left">
+                <span class="shot-tc">00:10–00:15</span>
+                <h3 class="shot-title">镜头 3：踩实侧踏，晨雾里拉紧车顶行李架绑带</h3>
+              </div>
+              <span class="gear-tag trail">车顶架 / 侧踏 / 前杠</span>
+            </div>
+            <figure class="shot-media">
+              <img src="media/oedro-s03-trail-suv-mist.webp" width="1280" height="720" loading="lazy" alt="镜头 3（00:10-00:15）：松林薄雾碎石车道上，车主稳稳踩在黑色侧踏板上，伸手拉紧低矮钢制车顶架上的露营装备绑带">
+            </figure>
+            <div class="shot-body">
+              <dl class="shot-specs">
+                <div>
+                  <dt>配件动作与运镜</dt>
+                  <dd>稳定中远景横移；车主双脚踩实防滑侧踏板，轻松够到低矮钢制车顶行李架拉紧露营包绑带，前杠与车顶装备融为完整出发姿态。</dd>
+                </div>
+                <div>
+                  <dt>拟音与转场</dt>
+                  <dd>尼龙绑带拉紧脆响叠加松林晨风，顺势带入第二幕的雨声节奏。</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="act-2">
+        <h2 id="act-2">第二幕：装备替你扛下风雨 <span class="act-time">00:15–00:36（4 镜）</span></h2>
+        <div class="shot-stack">
+          <article class="shot-card">
+            <div class="shot-head">
+              <div class="shot-head-left">
+                <span class="shot-tc">00:15–00:20</span>
+                <h3 class="shot-title">镜头 4：工地泥靴踏过防滑侧踏，稳落深槽脚垫</h3>
+              </div>
+              <span class="gear-tag work">侧踏板 / 深槽 TPE 脚垫</span>
+            </div>
+            <figure class="shot-media">
+              <img src="media/oedro-s04-pickup-mud-boots.webp" width="1280" height="720" loading="lazy" alt="镜头 4（00:15-00:20）：雨天木材工地低角度特写，沾满湿泥的皮靴踩过黑色管状侧踏板，直接踏入驾驶位深槽黑色 TPE 脚垫，周边原车地毯干爽如初">
+            </figure>
+            <div class="shot-body">
+              <dl class="shot-specs">
+                <div>
+                  <dt>配件动作与运镜</dt>
+                  <dd>低机位贴门框特写；满是泥浆的皮靴踩实湿滑管状侧踏板，跨步直接落进深槽高边脚垫，泥水被导流槽牢牢锁住，旁边原车地毯一尘不染。</dd>
+                </div>
+                <div>
+                  <dt>拟音与节奏</dt>
+                  <dd>硬靴底敲击金属踏板闷响、湿泥落进 TPE 槽道的触觉摩擦声；大提琴低音节拍开始推进。</dd>
+                </div>
+              </dl>
+              <div class="vo-quote">
+                <p class="vo-en">Mud doesn't check your calendar. Neither do wet cleats, rainstorms, or a tipped coffee mug.</p>
+                <p class="vo-zh">泥点不管你的日程，湿球鞋、骤雨和歪倒的咖啡杯也一样。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <div class="shot-head">
+              <div class="shot-head-left">
+                <span class="shot-tc">00:20–00:25</span>
+                <h3 class="shot-title">镜头 5：球场骤雨，泥草球鞋踩进后排全天候脚垫</h3>
+              </div>
+              <span class="gear-tag family">后排全天候脚垫</span>
+            </div>
+            <figure class="shot-media">
+              <img src="media/oedro-s05-soccer-rain-kids.webp" width="1280" height="720" loading="lazy" alt="镜头 5（00:20-00:25）：雨中足球场旁，两名穿雨衣的孩子笑着爬进后排，沾泥草的球鞋直接踩在黑色高边全天候脚垫上，前排家长笑着递干毛巾">
+            </figure>
+            <div class="shot-body">
+              <dl class="shot-specs">
+                <div>
+                  <dt>配件动作与运镜</dt>
+                  <dd>手持贴门跟拍；孩子们淋着雨笑着钻进后排，泥草球鞋直接踩在全覆盖高边后排脚垫上，家长零焦虑地回头递毛巾，情绪松弛自然。</dd>
+                </div>
+                <div>
+                  <dt>拟音与情绪</dt>
+                  <dd>雨点敲打车顶与孩子清脆笑声叠加，一句话都不用念，车主瞬间懂“不用心疼地毯”的爽感。</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <div class="shot-head">
+              <div class="shot-head-left">
+                <span class="shot-tc">00:25–00:30</span>
+                <h3 class="shot-title">镜头 6：阴雨泥道，钢制前杠与琥珀雾灯劈开暗色</h3>
+              </div>
+              <span class="gear-tag trail">钢制前杠 / 辅助雾灯</span>
+            </div>
+            <figure class="shot-media">
+              <img src="media/oedro-s06-forest-mud-lights.webp" width="1280" height="720" loading="lazy" alt="镜头 6（00:25-00:30）：阴雨松林泥泞土路上，厚重黑色钢制前杠配琥珀雾灯与暖白大灯切开雨雾，车轮卷起大片泥水浪花">
+            </figure>
+            <div class="shot-body">
+              <dl class="shot-specs">
+                <div>
+                  <dt>配件动作与运镜</dt>
+                  <dd>低机位倒拉跟拍（48fps 微升格定格飞溅水珠）；暖白主灯配前杠琥珀辅助雾灯穿透林间雨雾，泥浆拍打在厚实钢制前杠上毫无畏惧。</dd>
+                </div>
+                <div>
+                  <dt>拟音与节奏</dt>
+                  <dd>厚重水花破开声、轮胎咬泥低鸣与弦乐推至中段张力顶点。</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <div class="shot-head">
+              <div class="shot-head-left">
+                <span class="shot-tc">00:30–00:36</span>
+                <h3 class="shot-title">镜头 7：急刹歪倒的咖啡杯，深槽高围边稳稳兜住</h3>
+              </div>
+              <span class="gear-tag family">前排深槽 TPE 脚垫</span>
+            </div>
+            <figure class="shot-media">
+              <img src="media/oedro-s07-coffee-spill-liner.webp" width="1280" height="720" loading="lazy" alt="镜头 7（00:30-00:36）：副驾脚部俯拍特写，不锈钢保温杯倒在黑色深槽 TPE 脚垫内，洒出的黑咖啡被导流槽和高围边牢牢兜住，一只手从容拿纸巾擦拭">
+            </figure>
+            <div class="shot-body">
+              <dl class="shot-specs">
+                <div>
+                  <dt>配件动作与运镜</dt>
+                  <dd>从室外大片溅水骤切车内安静俯拍；洒出的黑咖啡老老实实停在深槽与高围边里，零渗漏到周围绒毯，一只手淡定拿纸巾一擦。</dd>
+                </div>
+                <div>
+                  <dt>拟音与幽默感</dt>
+                  <dd>不锈钢杯轻滚、雨刷规律刮水声；用一记地道美式小冷幽默自然消解紧绷感。</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="act-3">
+        <h2 id="act-3">第三幕：搭把手与营地相聚 <span class="act-time">00:36–00:52（3 镜）</span></h2>
+        <div class="shot-stack">
+          <article class="shot-card">
+            <div class="shot-head">
+              <div class="shot-head-left">
+                <span class="shot-tc">00:36–00:42</span>
+                <h3 class="shot-title">镜头 8：雨暮路肩，从座椅下储物箱抽出拖车绳</h3>
+              </div>
+              <span class="gear-tag work">座椅下储物箱 / 随车应急</span>
+            </div>
+            <figure class="shot-media">
+              <img src="media/oedro-s08-roadside-help-rain.webp" width="1280" height="720" loading="lazy" alt="镜头 8（00:36-00:42）：雨幕蓝调公路路肩，银色轿车打双闪陷在泥边，车主从车内整齐收纳位拉出黄色拖车绳，微笑看向撑伞的路人">
+            </figure>
+            <div class="shot-body">
+              <dl class="shot-specs">
+                <div>
+                  <dt>配件动作与运镜</dt>
+                  <dd>全片情感转折点，定镜微推；音乐瞬间抽空，只留雨声与湿沥青上的双闪倒影。车主拉开后门从收纳位干脆抽出黄色拖车绳，一个踏实的眼神胜过口号。</dd>
+                </div>
+                <div>
+                  <dt>拟音与音乐</dt>
+                  <dd>双闪继电器滴答、雨声里的安静停顿；暖色大提琴长音从画面后半拍缓缓托起。</dd>
+                </div>
+              </dl>
+              <div class="vo-quote">
+                <p class="vo-en">Good gear takes the hit quietly, so you can show up when someone needs a hand.</p>
+                <p class="vo-zh">好装备默默扛下磨损，关键时刻你才腾得出手帮人一把。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <div class="shot-head">
+              <div class="shot-head-left">
+                <span class="shot-tc">00:42–00:46</span>
+                <h3 class="shot-title">镜头 9：雨后放晴，花园水管一冲即净的解压时刻</h3>
+              </div>
+              <span class="gear-tag family">易冲洗 TPE 脚垫</span>
+            </div>
+            <figure class="shot-media">
+              <img src="media/oedro-s09-hose-rinse-reset.webp" width="1280" height="720" loading="lazy" alt="镜头 9（00:42-00:46）：雨后金色斜阳洒在车道上，家长一手扶着黑色高边 TPE 脚垫，一手拿绿色花园水管冲去泥水与草屑，水花晶亮">
+            </figure>
+            <div class="shot-body">
+              <dl class="shot-specs">
+                <div>
+                  <dt>配件动作与运镜</dt>
+                  <dd>逆光金色夕阳中近景；清澈水柱顺着深槽一扫而过，一整天的泥巴与草屑瞬间滑落，下半截脚垫恢复干净哑黑，极强视觉与触觉解压感。</dd>
+                </div>
+                <div>
+                  <dt>拟音与情绪</dt>
+                  <dd>清脆水流冲刷声与水珠落水泥地声，原声木吉他清亮切入，情绪彻底转暖上扬。</dd>
+                </div>
+              </dl>
+              <div class="vo-quote">
+                <p class="vo-en">Hose it off. Drop the tailgate. Meet the crew by the fire.</p>
+                <p class="vo-zh">水管一冲即净，放平尾门，去篝火旁和朋友碰杯。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <div class="shot-head">
+              <div class="shot-head-left">
+                <span class="shot-tc">00:46–00:52</span>
+                <h3 class="shot-title">镜头 10：湖畔营地，尾门热杯与后备箱暖窝的社群夜晚</h3>
+              </div>
+              <span class="gear-tag brand">全场景社群汇合</span>
+            </div>
+            <figure class="shot-media">
+              <img src="media/oedro-s10-lakeside-campfire.webp" width="1280" height="720" loading="lazy" alt="镜头 10（00:46-00:52）：暮色松林湖畔营地，放平的尾门摆着营地灯和热杯，敞开的后备箱坐着两个孩子与金毛犬，车顶架与营火相映，三位车主围坐大笑碰杯">
+            </figure>
+            <div class="shot-body">
+              <dl class="shot-specs">
+                <div>
+                  <dt>配件动作与运镜</dt>
+                  <dd>缓慢横移全景；装满泥泞的一天落幕，货箱尾门变成热茶吧台，铺了垫子的后备箱成了孩子和金毛的暖窝，三位日常车主围炉大笑碰杯。</dd>
+                </div>
+                <div>
+                  <dt>拟音与音乐</dt>
+                  <dd>篝火噼啪声、搪瓷杯轻碰声与真实笑声融进温暖木吉他与弦乐高潮。</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="act-4">
+        <h2 id="act-4">第四幕：干净复位与品牌落版 <span class="act-time">00:52–01:00（2 镜）</span></h2>
+        <div class="shot-stack">
+          <article class="shot-card">
+            <div class="shot-head">
+              <div class="shot-head-left">
+                <span class="shot-tc">00:52–00:56</span>
+                <h3 class="shot-title">镜头 11：晚灯微亮，洁净脚垫“咔哒”扣回原位</h3>
+              </div>
+              <span class="gear-tag family">原车卡扣精准贴合</span>
+            </div>
+            <figure class="shot-media">
+              <img src="media/oedro-s11-liner-snap-in.webp" width="1280" height="720" loading="lazy" alt="镜头 11（00:52-00:56）：暮色车库暖灯下近景特写，双手将刚冲净的哑光黑深槽 TPE 脚垫平整放回干爽的驾驶位脚部空间，精准按下原车卡扣">
+            </figure>
+            <div class="shot-body">
+              <dl class="shot-specs">
+                <div>
+                  <dt>配件动作与运镜</dt>
+                  <dd>回到温暖静谧的车库近景，首尾呼应镜头 1。双手把冲净晾干的哑光黑深槽脚垫放回干爽原车地毯，拇指一按精准扣合卡扣，一切归零准备迎接明早 6:15。</dd>
+                </div>
+                <div>
+                  <dt>拟音与情绪</dt>
+                  <dd>配乐收归单一温暖大提琴余音，放大卡扣精准落位的那一声干脆“咔哒”。</dd>
+                </div>
+              </dl>
+              <div class="vo-quote">
+                <p class="vo-en">Snap it back in. Ready for tomorrow. OEDRO.</p>
+                <p class="vo-zh">咔哒复位，明天照常出发。OEDRO。</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <div class="shot-head">
+              <div class="shot-head-left">
+                <span class="shot-tc">00:56–01:00</span>
+                <h3 class="shot-title">镜头 12：暮色山路空镜与品牌落版</h3>
+              </div>
+              <span class="gear-tag brand">品牌落版</span>
+            </div>
+            <figure class="shot-media">
+              <img src="media/oedro-s12-dusk-highway-end.webp" width="1280" height="720" loading="lazy" alt="镜头 12（00:56-01:00）：暮色蓝调湿润盘山公路远景，上方三分之二为干净沉静的蓝灰晚空留白，下方弯道两束暖光车灯缓缓前行">
+            </figure>
+            <div class="shot-body">
+              <dl class="shot-specs">
+                <div>
+                  <dt>画面与排字区</dt>
+                  <dd>上方三分之二干净哑光蓝灰晚空专供后期矢量叠字，零杂乱干扰；下方弯道两束暖黄车灯延展向远方，留足呼吸感。</dd>
+                </div>
+                <div>
+                  <dt>收尾音效</dt>
+                  <dd>乐声淡出归静，最后补一声极轻利落的车门轻合声落幕。</dd>
+                </div>
+              </dl>
+              <div class="endcard-preview" aria-label="片尾落版文案示意">
+                <span class="endcard-brand">OEDRO</span>
+                <div class="endcard-copy">
+                  <p>Built for the mess. Ready for the miles.</p>
+                  <p class="endcard-zh">扛得住狼狈，接得住下一程。</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <section aria-labelledby="script-audio">
+      <h2 id="script-audio">完整中英旁白与声音设计</h2>
+
+      <div class="script-panel">
+        <div class="script-toolbar">
+          <strong>60 秒主片英文旁白（全片共 5 句，克制留白）</strong>
+          <button class="copy-btn" type="button" id="copy-vo-btn">复制英文旁白</button>
+        </div>
+        <ol class="script-list" id="vo-script-list">
+          <li>
+            <span class="script-tc">00:02–00:06</span>
+            <div class="script-lines">
+              <p class="en">6:15 a.m. Lumber in the bed. Soccer gear in the trunk. Camp straps pulled tight.</p>
+              <p class="zh">清晨 6:15。木料进货箱，球包放后备箱，车顶绑带拉紧。</p>
+            </div>
+          </li>
+          <li>
+            <span class="script-tc">00:18–00:25</span>
+            <div class="script-lines">
+              <p class="en">Mud doesn't check your calendar. Neither do wet cleats, rainstorms, or a tipped coffee mug.</p>
+              <p class="zh">泥点不管你的日程，湿球鞋、骤雨和歪倒的咖啡杯也一样。</p>
+            </div>
+          </li>
+          <li>
+            <span class="script-tc">00:38–00:42</span>
+            <div class="script-lines">
+              <p class="en">Good gear takes the hit quietly, so you can show up when someone needs a hand.</p>
+              <p class="zh">好装备默默扛下磨损，关键时刻你才腾得出手帮人一把。</p>
+            </div>
+          </li>
+          <li>
+            <span class="script-tc">00:43–00:48</span>
+            <div class="script-lines">
+              <p class="en">Hose it off. Drop the tailgate. Meet the crew by the fire.</p>
+              <p class="zh">水管一冲即净，放平尾门，去篝火旁和朋友碰杯。</p>
+            </div>
+          </li>
+          <li>
+            <span class="script-tc">00:54–01:00</span>
+            <div class="script-lines">
+              <p class="en">Snap it back in. Ready for tomorrow. OEDRO. Built for the mess. Ready for the miles.</p>
+              <p class="zh">咔哒复位，明天照常出发。OEDRO。扛得住狼狈，接得住下一程。</p>
+            </div>
+          </li>
+        </ol>
       </div>
 
-      <div class="compare-grid">
-        <article class="compare-card is-oedro">
-          <h3>OEDRO《走你真正在走的路》</h3>
-          <dl class="compare-dl">
-            <dt>核心情绪</dt>
-            <dd>真实日常里程、车友互助默契、家庭出发与车库归属感</dd>
-            <dt>首选母版</dt>
-            <dd>16:9 横屏（YouTube、官网品牌区、Discord 社群置顶）</dd>
-            <dt>同步剪辑</dt>
-            <dd>9:16 竖屏（Instagram Reels、TikTok、YouTube Shorts）</dd>
-            <dt>镜头节奏</dt>
-            <dd>35mm 手持纪实呼吸感，4 拍无缝衔接，每拍 7 至 8 秒</dd>
-            <dt>制作边界</dt>
-            <dd>纯品牌与社群情绪表达，全程无产品参数弹窗与促销口播</dd>
+      <table class="bench-table">
+        <thead>
+          <tr>
+            <th>时间段落</th>
+            <th>实景拟音（Foley）与配乐（BGM）演进</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="bench-brand">00:00–00:15</td>
+            <td>纯环境拟音主导：车库卷帘余震、货箱盖卡扣、狗爪踏进后备箱垫、尼龙绑带拉紧。00:07 处极轻木钢琴单音起拍。</td>
+          </tr>
+          <tr>
+            <td class="bench-brand">00:15–00:36</td>
+            <td>泥靴踏步、雨落车顶、泥水飞溅声与低频大提琴形成节奏推进；00:30 切进车内后环境声骤收，放大咖啡杯轻滚与雨刷声。</td>
+          </tr>
+          <tr>
+            <td class="bench-brand">00:36–00:46</td>
+            <td>00:36 抽空鼓点，留出雨声与双闪滴答放大助人温度；00:42 水柱冲净脚垫时木吉他清亮进入。</td>
+          </tr>
+          <tr>
+            <td class="bench-brand">00:46–01:00</td>
+            <td>篝火噼啪与搪瓷杯轻碰推向暖色高潮；00:54 放大脚垫卡扣“咔哒”落位，00:58 乐声归静、车门轻合收尾。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="production-spec">
+      <h2 id="production-spec">双画幅交付规格（16:9 主片 + 9:16 社媒剪辑）</h2>
+      <div class="spec-grid">
+        <article class="spec-card">
+          <h3>60 秒 16:9 横屏电影主片</h3>
+          <dl class="spec-dl">
+            <div>
+              <dt>投放位置</dt>
+              <dd>YouTube 频道置顶、OEDRO 官网品牌页、Discord 公告置顶、红人合作视觉参考</dd>
+            </div>
+            <div>
+              <dt>画幅与帧率</dt>
+              <dd>16:9（3840×2160 / 1920×1080），24fps，自然 35mm 纪实调色，零高饱和精修</dd>
+            </div>
+            <div>
+              <dt>镜头排布</dt>
+              <dd>完整保留全部 12 镜与 4 幕起承转合，旁白共 5 句，其余交给配件实景动作与拟音</dd>
+            </div>
+            <div>
+              <dt>落版与去向</dt>
+              <dd>镜头 12 上方三分之二叠干净矢量 OEDRO 标志与收尾句，片尾卡片引流社区</dd>
+            </div>
           </dl>
         </article>
 
-        <article class="compare-card is-cozeware">
-          <h3>Cozeware《舒心呼吸，安稳好眠》</h3>
-          <dl class="compare-dl">
-            <dt>核心情绪</dt>
-            <dd>归家后的彻底松弛、安静通透的居住空间、整夜安稳睡眠与晨间清醒</dd>
-            <dt>首选母版</dt>
-            <dd>9:16 竖屏（Instagram Reels、TikTok、YouTube Shorts）</dd>
-            <dt>同步剪辑</dt>
-            <dd>16:9 横屏（YouTube、官网首页、Discord 社群置顶）</dd>
-            <dt>镜头节奏</dt>
-            <dd>缓慢平稳推镜，从蓝调黄昏过渡至深蓝夜色再到金色清晨</dd>
-            <dt>制作边界</dt>
-            <dd>纯居家氛围与情绪共鸣，全程聚焦居家生活瞬间，不含参数口播与促销弹窗</dd>
+        <article class="spec-card">
+          <h3>30 秒 9:16 竖屏社媒精剪版</h3>
+          <dl class="spec-dl">
+            <div>
+              <dt>投放位置</dt>
+              <dd>Instagram Reels、TikTok、YouTube Shorts、Facebook Reels</dd>
+            </div>
+            <div>
+              <dt>画幅与安全区</dt>
+              <dd>9:16（1080×1920），配件动作居中重构图，字幕落于中下 65%–76% 安全区，避开底部操作栏</dd>
+            </div>
+            <div>
+              <dt>快节奏 7 镜</dt>
+              <dd>0–3s 镜头 4 泥靴踩踏（强触觉钩子）→ 3–8s 镜头 5 球场泥鞋 + 镜头 7 咖啡落槽 → 8–13s 镜头 6 雾灯劈雨 → 13–18s 镜头 8 雨夜抽拖车绳 → 18–24s 镜头 9 水管冲净 + 镜头 10 篝火尾门 → 24–30s 镜头 11 咔哒复位 + 镜头 12 品牌落版</dd>
+            </div>
+            <div>
+              <dt>精简旁白</dt>
+              <dd>保留第 2 句（泥点与咖啡）、第 4 句（冲净放尾门）与第 5 句（咔哒复位 + OEDRO），30 秒一气呵成</dd>
+            </div>
           </dl>
         </article>
       </div>
@@ -871,30 +1306,30 @@ And waking up clear-headed, ready for the day ahead. Cozeware. Made for how home
   </main>
 
   <script>
-    (function () {
-      document.querySelectorAll('[data-copy-target]').forEach((btn) => {
-        btn.addEventListener('click', async () => {
-          const target = document.getElementById(btn.dataset.copyTarget);
-          if (!target) return;
-          const original = btn.dataset.originalLabel || btn.textContent;
-          btn.dataset.originalLabel = original;
-          try {
-            await navigator.clipboard.writeText(target.textContent.trim());
-            btn.textContent = '已复制';
-            window.setTimeout(() => {
-              btn.textContent = original;
-            }, 1800);
-          } catch (err) {
-            btn.textContent = '请手动全选复制';
-            window.setTimeout(() => {
-              btn.textContent = original;
-            }, 2200);
-          }
-        });
+    (() => {
+      const btn = document.getElementById('copy-vo-btn');
+      if (!btn) return;
+      const lines = [...document.querySelectorAll('#vo-script-list .en')].map((el) => el.textContent.trim()).join('\n\n');
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(lines);
+        } catch (err) {
+          const area = document.createElement('textarea');
+          area.value = lines;
+          area.style.position = 'fixed';
+          area.style.opacity = '0';
+          document.body.appendChild(area);
+          area.select();
+          document.execCommand('copy');
+          area.remove();
+        }
+        const prev = btn.textContent;
+        btn.textContent = '已复制';
+        setTimeout(() => { btn.textContent = prev; }, 1800);
       });
     })();
   </script>
-  <script src="../../page-toc.js" defer></script>
   <script src="../../lightbox.js" defer></script>
+  <script src="../../page-toc.js" defer></script>
 </body>
 </html>
