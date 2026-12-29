@@ -1,12 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T22:10:43+08:00",
+  "generated_at": "2026-12-30T00:11:06+08:00",
   "timezone": "Asia/Shanghai",
-  "today": "2026-12-29",
-  "yesterday": "2026-12-28",
-  "default_date": "2026-12-28",
+  "today": "2026-12-30",
+  "yesterday": "2026-12-29",
+  "default_date": "2026-12-29",
   "dates": [
-    "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
@@ -19,7 +18,8 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "brands": [
     "OEDRO",
@@ -190,7 +190,7 @@
       "id": "post-tracker",
       "label": "发帖 Tracker",
       "ok": true,
-      "count": 138
+      "count": 120
     },
     {
       "id": "social-patrol",
@@ -220,7 +220,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 554
+      "count": 531
     },
     {
       "id": "daily-ops-ledger",
@@ -230,778 +230,6 @@
     }
   ],
   "days": {
-    "2026-12-16": {
-      "date": "2026-12-16",
-      "is_today": false,
-      "is_yesterday": false,
-      "total": 41,
-      "brands": {
-        "OEDRO": {
-          "total": 33,
-          "target_total": 26,
-          "platforms": {
-            "Instagram": {
-              "counts": {
-                "post": 4,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 1,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {
-                "post": 1
-              },
-              "total": 4,
-              "target_total": 1,
-              "status": "over",
-              "items": {
-                "post": [
-                  {
-                    "time": "18:46",
-                    "summary": "Our Carhartt giveaway wraps up soon! We’ve got 3 beanies for 3 winners. 🏔️ Follow us and leave any comment on…",
-                    "url": "https://www.instagram.com/p/DhAa-5kBjBA/",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "14:49",
-                    "summary": "Different setups, different preferences. Where would you mount your off-road lights? A. Front Bumper B. A-Pil…",
-                    "url": "https://www.instagram.com/p/Dg__5inmE9t/",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "11:50",
-                    "summary": "Same trail, different view. Winter night adventures hit differently when you can see more of what's ahead. Le…",
-                    "url": "https://www.instagram.com/p/Dg_rVhTBChM/",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "08:59",
-                    "summary": "Small lights, big adventures. A little extra visibility goes a long way on winter trails. ❄️ Need help with y…",
-                    "url": "https://www.instagram.com/p/Dg_Xzt1BxvB/",
-                    "source": "post-tracker"
-                  }
-                ],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "IG Story": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 0,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "Facebook": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 1,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 0,
-              "target_total": 1,
-              "status": "miss",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "X": {
-              "counts": {
-                "post": 4,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 5,
-                "outbound": 5,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 4,
-              "target_total": 10,
-              "status": "low",
-              "items": {
-                "post": [
-                  {
-                    "time": "23:44",
-                    "summary": "上传并确认入库雪场原图 oedro-ski-1216.jpg",
-                    "url": "",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "16:13",
-                    "summary": "Small lights, big adventures. A little extra visibility goes a long way on winter trails. ❄️ Need help with y…",
-                    "url": "https://x.com/oedroautoparts/status/2133113153227735055",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "16:13",
-                    "summary": "Same trail, different view. Winter night adventures hit differently when you can see more of what's ahead. Le…",
-                    "url": "https://x.com/oedroautoparts/status/2133113210970775606",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "16:13",
-                    "summary": "Different setups, different preferences. Where would you mount your off-road lights? A. Front Bumper B. A-Pil…",
-                    "url": "https://x.com/oedroautoparts/status/2133113289345523986",
-                    "source": "post-tracker"
-                  }
-                ],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "Threads": {
-              "counts": {
-                "post": 4,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 5,
-                "outbound": 5,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 4,
-              "target_total": 10,
-              "status": "low",
-              "items": {
-                "post": [
-                  {
-                    "time": "18:46",
-                    "summary": "Our Carhartt giveaway wraps up soon! We’ve got 3 beanies for 3 winners. 🏔️ Follow us and leave any comment on…",
-                    "url": "https://www.threads.com/@oedroautoparts/post/DhAa_5GCfTl",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "14:50",
-                    "summary": "Different setups, different preferences. Where would you mount your off-road lights? A. Front Bumper B. A-Pil…",
-                    "url": "https://www.threads.com/@oedroautoparts/post/Dg__642mCiS",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "11:50",
-                    "summary": "Same trail, different view. Winter night adventures hit differently when you can see more of what's ahead. Le…",
-                    "url": "https://www.threads.com/@oedroautoparts/post/Dg_rWpdibkN",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "08:59",
-                    "summary": "Small lights, big adventures. A little extra visibility goes a long way on winter trails. ❄️ Need help with y…",
-                    "url": "https://www.threads.com/@oedroautoparts/post/Dg_X0oxia0S",
-                    "source": "post-tracker"
-                  }
-                ],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "YouTube": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 1,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 0,
-              "target_total": 1,
-              "status": "miss",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "Discord": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 21,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 1,
-                "share": 2
-              },
-              "max_targets": {},
-              "total": 21,
-              "target_total": 3,
-              "status": "low",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [
-                  {
-                    "time": "20:52",
-                    "summary": "回复成员去 #ticket 点 Get my code，并点验频道链接",
-                    "url": "https://discord.com/channels/1518518326551121980/1582617558656491521/1582742258564993076",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "20:51",
-                    "summary": "回复空工单，询问成员需要什么帮助",
-                    "url": "https://discord.com/channels/1518518326551121980/1582619774280667207/1582741926451355784",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "20:51",
-                    "summary": "回复空工单，询问成员需要什么帮助",
-                    "url": "https://discord.com/channels/1518518326551121980/1582665360656834670/1582741959196549204",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "13:00",
-                    "summary": "Head to #ticket and tap Get my code.",
-                    "url": "https://discord.com/channels/1518518326551121980/1582547022425362603/1582623361375141888",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "13:00",
-                    "summary": "You’ll find the Get my code button in the ticket channel #ticket.",
-                    "url": "https://discord.com/channels/1518518326551121980/1582555123031212105/1582623374499119104",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "13:00",
-                    "summary": "For a discount code, head to #ticket and tap Get my code.",
-                    "url": "https://discord.com/channels/1518518326551121980/1582561007363162122/1582623395655188480",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "13:00",
-                    "summary": "Go to #ticket and tap Get my code to grab yours.",
-                    "url": "https://discord.com/channels/1518518326551121980/1582571316974854275/1582623408024190976",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:59",
-                    "summary": "Tap Get my code in the ticket channel #ticket.",
-                    "url": "https://discord.com/channels/1518518326551121980/1582613654501859338/1582623306152935424",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:51",
-                    "summary": "Go to #ticket and tap Get my code to grab yours.",
-                    "url": "https://discord.com/channels/1518518326551121980/1582516231427067904/1582621054071734272",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:51",
-                    "summary": "Tap Get my code in the ticket channel #ticket.",
-                    "url": "https://discord.com/channels/1518518326551121980/1582526549716902089/1582621063873822720",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:51",
-                    "summary": "Head to #ticket and tap Coupon help to open a ticket.",
-                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1582621245935976448",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:50",
-                    "summary": "Before you check out, head to #ticket and tap Get my code.",
-                    "url": "https://discord.com/channels/1518518326551121980/1582577529749897349/1582620840527134720",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:50",
-                    "summary": "You’ll find the Get my code button in the ticket channel #ticket.",
-                    "url": "https://discord.com/channels/1518518326551121980/1582480717915361442/1582621024283787264",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:50",
-                    "summary": "For a discount code, head to #ticket and tap Get my code.",
-                    "url": "https://discord.com/channels/1518518326551121980/1582485776149512253/1582621038062075904",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:49",
-                    "summary": "Head to #ticket and tap Get my code.",
-                    "url": "https://discord.com/channels/1518518326551121980/1582468350670278800/1582620784432513024",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:48",
-                    "summary": "What’s the exact message you get when you try to apply the code at checkout?",
-                    "url": "https://discord.com/channels/1518518326551121980/1582301928421990562/1582620393347219456",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:48",
-                    "summary": "Are you here for a code, a giveaway prize, or help with an order?",
-                    "url": "https://discord.com/channels/1518518326551121980/1582428391527948439/1582620449274068992",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:48",
-                    "summary": "What do you need a hand with?",
-                    "url": "https://discord.com/channels/1518518326551121980/1582540522369851624/1582620462012170240",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:48",
-                    "summary": "Are you looking for a code, claiming a giveaway prize, or checking on an order?",
-                    "url": "https://discord.com/channels/1518518326551121980/1582587641071804596/1582620477862445056",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:48",
-                    "summary": "What happens when you try to check out?",
-                    "url": "https://discord.com/channels/1518518326551121980/1582605403286413342/1582620487572258816",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "00:43",
-                    "summary": "在已满 20 分钟的空工单内询问成员需要什么帮助",
-                    "url": "https://discord.com/channels/1518518326551121980/1582389688843370576/1582438030923534369",
-                    "source": "outbound-log"
-                  }
-                ],
-                "community": [],
-                "share": []
-              }
-            }
-          },
-          "gaps": [
-            {
-              "platform": "Instagram",
-              "status": "over",
-              "actual": 4,
-              "target": 1,
-              "missing": [],
-              "low": [],
-              "over": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 4,
-                  "max": 1
-                }
-              ]
-            },
-            {
-              "platform": "Facebook",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "X",
-              "status": "low",
-              "actual": 4,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 4,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 4,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 4,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 21,
-              "target": 3,
-              "missing": [
-                {
-                  "action": "community",
-                  "label": "原生投票",
-                  "actual": 0,
-                  "target": 1
-                },
-                {
-                  "action": "share",
-                  "label": "生活分享",
-                  "actual": 0,
-                  "target": 2
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
-        },
-        "Cozeware": {
-          "total": 8,
-          "target_total": 0,
-          "platforms": {
-            "Instagram": {
-              "counts": {
-                "post": 2,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 2,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [
-                  {
-                    "time": "19:02",
-                    "summary": "Our UGG giveaway wraps up soon! We’re giving 3 of you a cozy throw, perfect for your next blanket fort. 🏠 Fol…",
-                    "url": "https://www.instagram.com/p/DhAcx2BpyHl/",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "16:47",
-                    "summary": "Every space has its own personality. It deserves its own comfort, too. From your favorite hangout to your per…",
-                    "url": "https://www.instagram.com/p/DhANXXEJyeP/",
-                    "source": "post-tracker"
-                  }
-                ],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "IG Story": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 0,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "Facebook": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 0,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "X": {
-              "counts": {
-                "post": 3,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 3,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [
-                  {
-                    "time": "23:51",
-                    "summary": "发送一条已批准的广告账户限制追问",
-                    "url": "https://x.com/i/chat/1673849423359623170-2109583118646771712。11:51",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "21:04",
-                    "summary": "Every room has its own story. The quiet evenings, slow mornings, family time, and all the little moments in b…",
-                    "url": "https://x.com/cozewareac/status/2133186443220812065",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "16:48",
-                    "summary": "Your space. Your style. Your comfort. Share your favorite setup with the COZEWARE community. Join us",
-                    "url": "https://x.com/cozewareac/status/2133122152576753871",
-                    "source": "post-tracker"
-                  }
-                ],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "Threads": {
-              "counts": {
-                "post": 3,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 3,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [
-                  {
-                    "time": "21:04",
-                    "summary": "Every room has its own story. The quiet evenings, slow mornings, family time, and all the little moments in b…",
-                    "url": "https://www.threads.com/@cozeware/post/DhAqxixGUm0",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "19:02",
-                    "summary": "Our UGG giveaway wraps up soon! We’re giving 3 of you a cozy throw, perfect for your next blanket fort. 🏠 Fol…",
-                    "url": "https://www.threads.com/@cozeware/post/DhAcyvbAf8c",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "16:48",
-                    "summary": "Everyone has that one spot they could spend hours in. A garage, a workshop, or a cozy little corner. What's y…",
-                    "url": "https://www.threads.com/@cozeware/post/DhANbwjknVl",
-                    "source": "post-tracker"
-                  }
-                ],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "YouTube": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 0,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "Discord": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 0,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            }
-          },
-          "gaps": []
-        }
-      }
-    },
     "2026-12-17": {
       "date": "2026-12-17",
       "is_today": false,
@@ -9360,7 +8588,7 @@
     "2026-12-28": {
       "date": "2026-12-28",
       "is_today": false,
-      "is_yesterday": true,
+      "is_yesterday": false,
       "total": 58,
       "brands": {
         "OEDRO": {
@@ -10184,8 +9412,8 @@
     },
     "2026-12-29": {
       "date": "2026-12-29",
-      "is_today": true,
-      "is_yesterday": false,
+      "is_today": false,
+      "is_yesterday": true,
       "total": 48,
       "brands": {
         "OEDRO": {
@@ -10880,6 +10108,523 @@
                     "source": "outbound-log"
                   }
                 ]
+              }
+            }
+          },
+          "gaps": []
+        }
+      }
+    },
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "is_today": true,
+      "is_yesterday": false,
+      "total": 0,
+      "brands": {
+        "OEDRO": {
+          "total": 0,
+          "target_total": 26,
+          "platforms": {
+            "Instagram": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 1,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {
+                "post": 1
+              },
+              "total": 0,
+              "target_total": 1,
+              "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "Facebook": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 1,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 1,
+              "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "X": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 5,
+                "outbound": 5,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 10,
+              "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "Threads": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 5,
+                "outbound": 5,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 10,
+              "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "YouTube": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 1,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 1,
+              "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "Discord": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 1,
+                "share": 2
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 3,
+              "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            }
+          },
+          "gaps": [
+            {
+              "platform": "Instagram",
+              "status": "miss",
+              "actual": 0,
+              "target": 1,
+              "missing": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 0,
+                  "target": 1
+                }
+              ],
+              "low": [],
+              "over": []
+            },
+            {
+              "platform": "Facebook",
+              "status": "miss",
+              "actual": 0,
+              "target": 1,
+              "missing": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 0,
+                  "target": 1
+                }
+              ],
+              "low": [],
+              "over": []
+            },
+            {
+              "platform": "X",
+              "status": "miss",
+              "actual": 0,
+              "target": 10,
+              "missing": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 0,
+                  "target": 5
+                },
+                {
+                  "action": "outbound",
+                  "label": "出站互动",
+                  "actual": 0,
+                  "target": 5
+                }
+              ],
+              "low": [],
+              "over": []
+            },
+            {
+              "platform": "Threads",
+              "status": "miss",
+              "actual": 0,
+              "target": 10,
+              "missing": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 0,
+                  "target": 5
+                },
+                {
+                  "action": "outbound",
+                  "label": "出站互动",
+                  "actual": 0,
+                  "target": 5
+                }
+              ],
+              "low": [],
+              "over": []
+            },
+            {
+              "platform": "YouTube",
+              "status": "miss",
+              "actual": 0,
+              "target": 1,
+              "missing": [
+                {
+                  "action": "outbound",
+                  "label": "出站互动",
+                  "actual": 0,
+                  "target": 1
+                }
+              ],
+              "low": [],
+              "over": []
+            },
+            {
+              "platform": "Discord",
+              "status": "miss",
+              "actual": 0,
+              "target": 3,
+              "missing": [
+                {
+                  "action": "community",
+                  "label": "原生投票",
+                  "actual": 0,
+                  "target": 1
+                },
+                {
+                  "action": "share",
+                  "label": "生活分享",
+                  "actual": 0,
+                  "target": 2
+                }
+              ],
+              "low": [],
+              "over": []
+            }
+          ]
+        },
+        "Cozeware": {
+          "total": 0,
+          "target_total": 0,
+          "platforms": {
+            "Instagram": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "Facebook": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "X": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "Threads": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "YouTube": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "Discord": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
               }
             }
           },
