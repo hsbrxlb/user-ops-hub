@@ -295,6 +295,10 @@
 }
 
 /* Desktop Matrix Table */
+.dob-matrix-wrap {
+  min-height: 440px;
+}
+
 .dob-table {
   width: 100%;
   border-collapse: separate;
@@ -554,6 +558,7 @@
   background: var(--surface);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-card);
+  min-height: 280px;
   max-height: 460px;
   overflow-y: auto;
 }
@@ -674,6 +679,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
+  min-height: 360px;
 }
 
 .dob-hm-card {
