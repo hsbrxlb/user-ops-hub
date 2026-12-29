@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T18:09:30+08:00",
+  "generated_at": "2026-12-29T18:39:46+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-29",
   "yesterday": "2026-12-28",
@@ -25,6 +25,18 @@
     "OEDRO",
     "Cozeware"
   ],
+  "brand_meta": {
+    "OEDRO": {
+      "status": "active",
+      "badge": "",
+      "discord_rule": "Discord 口径：每日 1 条原生投票 + 2 条图文/视频生活分享 = 3 条（另加 #oedro-study 周度研究卡）"
+    },
+    "Cozeware": {
+      "status": "handoff",
+      "badge": "月底交出 · 不计日常缺口",
+      "discord_rule": "月底交出，自动化波次已暂停，保留实录、不计日常缺口"
+    }
+  },
   "platforms": [
     "Instagram",
     "IG Story",
@@ -52,13 +64,13 @@
     },
     {
       "id": "community",
-      "label": "社群暖场/带话题",
-      "short": "暖场话题"
+      "label": "社群暖场/原生投票",
+      "short": "原生投票"
     },
     {
       "id": "share",
-      "label": "轻生活与干货分享",
-      "short": "轻生活分享"
+      "label": "图文/视频生活分享",
+      "short": "生活分享"
     }
   ],
   "targets": {
@@ -109,13 +121,13 @@
         "post": 0,
         "outbound": 0,
         "reply": 0,
-        "community": 3,
-        "share": 3
+        "community": 1,
+        "share": 2
       }
     },
     "Cozeware": {
       "Instagram": {
-        "post": 1,
+        "post": 0,
         "outbound": 0,
         "reply": 0,
         "community": 0,
@@ -129,29 +141,29 @@
         "share": 0
       },
       "Facebook": {
-        "post": 1,
+        "post": 0,
         "outbound": 0,
         "reply": 0,
         "community": 0,
         "share": 0
       },
       "X": {
-        "post": 5,
-        "outbound": 5,
+        "post": 0,
+        "outbound": 0,
         "reply": 0,
         "community": 0,
         "share": 0
       },
       "Threads": {
-        "post": 5,
-        "outbound": 5,
+        "post": 0,
+        "outbound": 0,
         "reply": 0,
         "community": 0,
         "share": 0
       },
       "YouTube": {
         "post": 0,
-        "outbound": 1,
+        "outbound": 0,
         "reply": 0,
         "community": 0,
         "share": 0
@@ -160,8 +172,8 @@
         "post": 0,
         "outbound": 0,
         "reply": 0,
-        "community": 3,
-        "share": 3
+        "community": 0,
+        "share": 0
       }
     }
   },
@@ -171,11 +183,7 @@
         "post": 1
       }
     },
-    "Cozeware": {
-      "Instagram": {
-        "post": 1
-      }
-    }
+    "Cozeware": {}
   },
   "sources": [
     {
@@ -212,7 +220,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 541
+      "count": 543
     },
     {
       "id": "daily-ops-ledger",
@@ -230,7 +238,7 @@
       "brands": {
         "OEDRO": {
           "total": 33,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -483,12 +491,12 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 21,
-              "target_total": 6,
+              "target_total": 3,
               "status": "low",
               "items": {
                 "post": [],
@@ -725,19 +733,19 @@
               "platform": "Discord",
               "status": "low",
               "actual": 21,
-              "target": 6,
+              "target": 3,
               "missing": [
                 {
                   "action": "community",
-                  "label": "暖场话题",
+                  "label": "原生投票",
                   "actual": 0,
-                  "target": 3
+                  "target": 1
                 },
                 {
                   "action": "share",
-                  "label": "轻生活分享",
+                  "label": "生活分享",
                   "actual": 0,
-                  "target": 3
+                  "target": 2
                 }
               ],
               "low": [],
@@ -747,7 +755,7 @@
         },
         "Cozeware": {
           "total": 8,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -758,18 +766,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 2,
-              "target_total": 1,
-              "status": "over",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -827,7 +833,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -835,8 +841,8 @@
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -854,16 +860,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 3,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -900,16 +906,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 3,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -947,15 +953,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -976,13 +982,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 6,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -992,124 +998,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Instagram",
-              "status": "over",
-              "actual": 2,
-              "target": 1,
-              "missing": [],
-              "low": [],
-              "over": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 2,
-                  "max": 1
-                }
-              ]
-            },
-            {
-              "platform": "Facebook",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "X",
-              "status": "low",
-              "actual": 3,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 3,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 3,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 3,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "miss",
-              "actual": 0,
-              "target": 6,
-              "missing": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 0,
-                  "target": 3
-                },
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 0,
-                  "target": 3
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -1121,7 +1010,7 @@
       "brands": {
         "OEDRO": {
           "total": 34,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -1350,12 +1239,12 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 26,
-              "target_total": 6,
+              "target_total": 3,
               "status": "low",
               "items": {
                 "post": [
@@ -1608,30 +1497,23 @@
               "platform": "Discord",
               "status": "low",
               "actual": 26,
-              "target": 6,
+              "target": 3,
               "missing": [
                 {
                   "action": "share",
-                  "label": "轻生活分享",
+                  "label": "生活分享",
                   "actual": 0,
-                  "target": 3
+                  "target": 2
                 }
               ],
-              "low": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 2,
-                  "target": 3
-                }
-              ],
+              "low": [],
               "over": []
             }
           ]
         },
         "Cozeware": {
           "total": 4,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -1642,18 +1524,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -1705,7 +1585,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -1713,8 +1593,8 @@
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -1739,16 +1619,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -1773,16 +1653,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -1808,15 +1688,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -1837,13 +1717,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 6,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -1853,92 +1733,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "X",
-              "status": "low",
-              "actual": 1,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 1,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 1,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 1,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "miss",
-              "actual": 0,
-              "target": 6,
-              "missing": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 0,
-                  "target": 3
-                },
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 0,
-                  "target": 3
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -1950,7 +1745,7 @@
       "brands": {
         "OEDRO": {
           "total": 81,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -2438,12 +2233,12 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 31,
-              "target_total": 6,
+              "target_total": 3,
               "status": "low",
               "items": {
                 "post": [
@@ -2664,13 +2459,13 @@
               "platform": "Discord",
               "status": "low",
               "actual": 31,
-              "target": 6,
+              "target": 3,
               "missing": [
                 {
                   "action": "share",
-                  "label": "轻生活分享",
+                  "label": "生活分享",
                   "actual": 0,
-                  "target": 3
+                  "target": 2
                 }
               ],
               "low": [],
@@ -2680,7 +2475,7 @@
         },
         "Cozeware": {
           "total": 50,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -2691,18 +2486,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 9,
-              "target_total": 1,
-              "status": "over",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -2804,7 +2597,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -2812,8 +2605,8 @@
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -2838,16 +2631,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 23,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -3005,16 +2798,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 15,
-              "target_total": 10,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -3125,15 +2918,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -3154,13 +2947,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 2,
-              "target_total": 6,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -3184,78 +2977,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Instagram",
-              "status": "over",
-              "actual": 9,
-              "target": 1,
-              "missing": [],
-              "low": [],
-              "over": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 2,
-                  "max": 1
-                }
-              ]
-            },
-            {
-              "platform": "X",
-              "status": "low",
-              "actual": 23,
-              "target": 10,
-              "missing": [],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 1,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 2,
-              "target": 6,
-              "missing": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 0,
-                  "target": 3
-                },
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 0,
-                  "target": 3
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -3267,7 +2989,7 @@
       "brands": {
         "OEDRO": {
           "total": 45,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -3657,12 +3379,12 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 11,
-              "target_total": 6,
+              "target_total": 3,
               "status": "low",
               "items": {
                 "post": [
@@ -3800,19 +3522,19 @@
               "platform": "Discord",
               "status": "low",
               "actual": 11,
-              "target": 6,
+              "target": 3,
               "missing": [
                 {
                   "action": "community",
-                  "label": "暖场话题",
+                  "label": "原生投票",
                   "actual": 0,
-                  "target": 3
+                  "target": 1
                 },
                 {
                   "action": "share",
-                  "label": "轻生活分享",
+                  "label": "生活分享",
                   "actual": 0,
-                  "target": 3
+                  "target": 2
                 }
               ],
               "low": [],
@@ -3822,7 +3544,7 @@
         },
         "Cozeware": {
           "total": 8,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -3833,18 +3555,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 2,
-              "target_total": 1,
-              "status": "over",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -3902,7 +3622,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -3910,8 +3630,8 @@
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -3936,16 +3656,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 10,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -3963,16 +3683,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 2,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -4004,15 +3724,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -4033,13 +3753,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 3,
-              "target_total": 6,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -4068,107 +3788,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Instagram",
-              "status": "over",
-              "actual": 2,
-              "target": 1,
-              "missing": [],
-              "low": [],
-              "over": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 2,
-                  "max": 1
-                }
-              ]
-            },
-            {
-              "platform": "X",
-              "status": "miss",
-              "actual": 0,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 2,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 2,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 3,
-              "target": 6,
-              "missing": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 0,
-                  "target": 3
-                },
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 0,
-                  "target": 3
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -4180,7 +3800,7 @@
       "brands": {
         "OEDRO": {
           "total": 7,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -4402,12 +4022,12 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 6,
+              "target_total": 3,
               "status": "miss",
               "items": {
                 "post": [],
@@ -4493,19 +4113,19 @@
               "platform": "Discord",
               "status": "miss",
               "actual": 0,
-              "target": 6,
+              "target": 3,
               "missing": [
                 {
                   "action": "community",
-                  "label": "暖场话题",
+                  "label": "原生投票",
                   "actual": 0,
-                  "target": 3
+                  "target": 1
                 },
                 {
                   "action": "share",
-                  "label": "轻生活分享",
+                  "label": "生活分享",
                   "actual": 0,
-                  "target": 3
+                  "target": 2
                 }
               ],
               "low": [],
@@ -4515,7 +4135,7 @@
         },
         "Cozeware": {
           "total": 5,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -4526,18 +4146,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -4589,7 +4207,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -4597,8 +4215,8 @@
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -4623,16 +4241,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 10,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -4650,16 +4268,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 3,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -4697,15 +4315,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -4726,13 +4344,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 6,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -4742,91 +4360,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "X",
-              "status": "miss",
-              "actual": 0,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 3,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 3,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "miss",
-              "actual": 0,
-              "target": 6,
-              "missing": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 0,
-                  "target": 3
-                },
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 0,
-                  "target": 3
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -4838,7 +4372,7 @@
       "brands": {
         "OEDRO": {
           "total": 15,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -5092,12 +4626,12 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 3,
-              "target_total": 6,
+              "target_total": 3,
               "status": "low",
               "items": {
                 "post": [],
@@ -5203,30 +4737,23 @@
               "platform": "Discord",
               "status": "low",
               "actual": 3,
-              "target": 6,
+              "target": 3,
               "missing": [
                 {
                   "action": "share",
-                  "label": "轻生活分享",
+                  "label": "生活分享",
                   "actual": 0,
-                  "target": 3
+                  "target": 2
                 }
               ],
-              "low": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 1,
-                  "target": 3
-                }
-              ],
+              "low": [],
               "over": []
             }
           ]
         },
         "Cozeware": {
           "total": 6,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -5237,18 +4764,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -5300,7 +4825,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -5308,8 +4833,8 @@
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -5334,16 +4859,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 10,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -5361,16 +4886,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 4,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -5414,15 +4939,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -5443,13 +4968,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 6,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -5459,91 +4984,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "X",
-              "status": "miss",
-              "actual": 0,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 4,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 4,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "miss",
-              "actual": 0,
-              "target": 6,
-              "missing": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 0,
-                  "target": 3
-                },
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 0,
-                  "target": 3
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -5555,7 +4996,7 @@
       "brands": {
         "OEDRO": {
           "total": 36,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -5774,12 +5215,12 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 30,
-              "target_total": 6,
+              "target_total": 3,
               "status": "low",
               "items": {
                 "post": [],
@@ -6054,30 +5495,23 @@
               "platform": "Discord",
               "status": "low",
               "actual": 30,
-              "target": 6,
+              "target": 3,
               "missing": [
                 {
                   "action": "share",
-                  "label": "轻生活分享",
+                  "label": "生活分享",
                   "actual": 0,
-                  "target": 3
+                  "target": 2
                 }
               ],
-              "low": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 1,
-                  "target": 3
-                }
-              ],
+              "low": [],
               "over": []
             }
           ]
         },
         "Cozeware": {
           "total": 10,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -6088,18 +5522,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 2,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -6158,7 +5590,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -6166,8 +5598,8 @@
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -6192,16 +5624,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 3,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -6239,16 +5671,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 4,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -6293,15 +5725,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -6322,13 +5754,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 6,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -6338,91 +5770,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "X",
-              "status": "low",
-              "actual": 3,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 2,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 4,
-              "target": 10,
-              "missing": [],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 3,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 1,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "miss",
-              "actual": 0,
-              "target": 6,
-              "missing": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 0,
-                  "target": 3
-                },
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 0,
-                  "target": 3
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -6434,7 +5782,7 @@
       "brands": {
         "OEDRO": {
           "total": 63,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -6632,20 +5980,20 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 53,
-                "community": 6,
-                "share": 0
+                "community": 4,
+                "share": 2
               },
               "targets": {
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 59,
-              "target_total": 6,
-              "status": "low",
+              "target_total": 3,
+              "status": "ok",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -6971,12 +6319,6 @@
                 ],
                 "community": [
                   {
-                    "time": "19:45",
-                    "summary": "按批准原文编辑 Tom Petty 歌单原帖",
-                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1585230264815063070",
-                    "source": "outbound-log"
-                  },
-                  {
                     "time": "19:15",
                     "summary": "发布 Javi Vibes 的 Ram 2500 视频",
                     "url": "https://discord.com/channels/1518518326551121980/1552631507993231521/1585254438581313638",
@@ -6995,19 +6337,26 @@
                     "source": "outbound-log"
                   },
                   {
-                    "time": "17:38",
-                    "summary": "删除指定纯文字歌单帖",
-                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1585226042640171060",
-                    "source": "outbound-log"
-                  },
-                  {
                     "time": "17:26",
                     "summary": "移除旧 Team 身份组",
                     "url": "https://discord.com/channels/1518518326551121980/member-safety",
                     "source": "outbound-log"
                   }
                 ],
-                "share": []
+                "share": [
+                  {
+                    "time": "19:45",
+                    "summary": "按批准原文编辑 Tom Petty 歌单原帖",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1585230264815063070",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:38",
+                    "summary": "删除指定纯文字歌单帖",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1585226042640171060",
+                    "source": "outbound-log"
+                  }
+                ]
               }
             }
           },
@@ -7104,28 +6453,12 @@
               ],
               "low": [],
               "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 59,
-              "target": 6,
-              "missing": [
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 0,
-                  "target": 3
-                }
-              ],
-              "low": [],
-              "over": []
             }
           ]
         },
         "Cozeware": {
           "total": 9,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -7136,18 +6469,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -7199,7 +6530,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -7207,8 +6538,8 @@
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -7233,16 +6564,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 10,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -7260,16 +6591,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 6,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -7326,15 +6657,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -7355,13 +6686,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 6,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -7378,90 +6709,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "X",
-              "status": "miss",
-              "actual": 0,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 6,
-              "target": 10,
-              "missing": [],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 2,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 4,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 1,
-              "target": 6,
-              "missing": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 0,
-                  "target": 3
-                },
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 0,
-                  "target": 3
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -7473,7 +6721,7 @@
       "brands": {
         "OEDRO": {
           "total": 25,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -7710,12 +6958,12 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 16,
-              "target_total": 6,
+              "target_total": 3,
               "status": "low",
               "items": {
                 "post": [],
@@ -7889,13 +7137,13 @@
               "platform": "Discord",
               "status": "low",
               "actual": 16,
-              "target": 6,
+              "target": 3,
               "missing": [
                 {
                   "action": "share",
-                  "label": "轻生活分享",
+                  "label": "生活分享",
                   "actual": 0,
-                  "target": 3
+                  "target": 2
                 }
               ],
               "low": [],
@@ -7905,7 +7153,7 @@
         },
         "Cozeware": {
           "total": 15,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -7916,18 +7164,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 5,
-              "target_total": 1,
-              "status": "over",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -8004,7 +7250,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -8012,8 +7258,8 @@
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -8038,16 +7284,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 5,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -8097,16 +7343,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 3,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -8145,15 +7391,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -8174,13 +7420,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 6,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -8197,107 +7443,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Instagram",
-              "status": "over",
-              "actual": 5,
-              "target": 1,
-              "missing": [],
-              "low": [],
-              "over": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 2,
-                  "max": 1
-                }
-              ]
-            },
-            {
-              "platform": "X",
-              "status": "low",
-              "actual": 5,
-              "target": 10,
-              "missing": [],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 4,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 1,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 3,
-              "target": 10,
-              "missing": [],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 2,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 1,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 1,
-              "target": 6,
-              "missing": [
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 0,
-                  "target": 3
-                }
-              ],
-              "low": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 1,
-                  "target": 3
-                }
-              ],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -8309,7 +7455,7 @@
       "brands": {
         "OEDRO": {
           "total": 12,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -8552,12 +7698,12 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 2,
-              "target_total": 6,
+              "target_total": 3,
               "status": "low",
               "items": {
                 "post": [],
@@ -8664,20 +7810,14 @@
               "platform": "Discord",
               "status": "low",
               "actual": 2,
-              "target": 6,
+              "target": 3,
               "missing": [],
               "low": [
                 {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 1,
-                  "target": 3
-                },
-                {
                   "action": "share",
-                  "label": "轻生活分享",
+                  "label": "生活分享",
                   "actual": 1,
-                  "target": 3
+                  "target": 2
                 }
               ],
               "over": []
@@ -8686,7 +7826,7 @@
         },
         "Cozeware": {
           "total": 16,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -8697,18 +7837,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 3,
-              "target_total": 1,
-              "status": "over",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -8772,7 +7910,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -8780,8 +7918,8 @@
               },
               "max_targets": {},
               "total": 2,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -8812,16 +7950,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 5,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -8870,16 +8008,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 5,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -8930,15 +8068,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -8959,13 +8097,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 6,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -8982,101 +8120,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Instagram",
-              "status": "over",
-              "actual": 3,
-              "target": 1,
-              "missing": [],
-              "low": [],
-              "over": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 3,
-                  "max": 1
-                }
-              ]
-            },
-            {
-              "platform": "X",
-              "status": "low",
-              "actual": 5,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 5,
-              "target": 10,
-              "missing": [],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 4,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 1,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 1,
-              "target": 6,
-              "missing": [
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 0,
-                  "target": 3
-                }
-              ],
-              "low": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 1,
-                  "target": 3
-                }
-              ],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -9088,7 +8132,7 @@
       "brands": {
         "OEDRO": {
           "total": 13,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -9312,12 +8356,12 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 6,
-              "target_total": 6,
+              "target_total": 3,
               "status": "ok",
               "items": {
                 "post": [],
@@ -9448,7 +8492,7 @@
         },
         "Cozeware": {
           "total": 13,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -9459,18 +8503,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -9515,7 +8557,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -9523,8 +8565,8 @@
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -9542,16 +8584,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 4,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -9595,16 +8637,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 6,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -9661,15 +8703,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -9690,13 +8732,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 3,
-              "target_total": 6,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -9726,122 +8768,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Instagram",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Facebook",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "X",
-              "status": "low",
-              "actual": 4,
-              "target": 10,
-              "missing": [],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 3,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 1,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 6,
-              "target": 10,
-              "missing": [],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 4,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 2,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 3,
-              "target": 6,
-              "missing": [],
-              "low": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 2,
-                  "target": 3
-                },
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 1,
-                  "target": 3
-                }
-              ],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -9853,7 +8780,7 @@
       "brands": {
         "OEDRO": {
           "total": 10,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -10058,12 +8985,12 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 6,
-              "target_total": 6,
+              "target_total": 3,
               "status": "ok",
               "items": {
                 "post": [],
@@ -10193,7 +9120,7 @@
         },
         "Cozeware": {
           "total": 12,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -10204,18 +9131,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -10267,7 +9192,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10275,8 +9200,8 @@
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -10294,16 +9219,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 10,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -10321,16 +9246,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 4,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -10375,15 +9300,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -10411,13 +9336,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 6,
-              "target_total": 6,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -10465,84 +9390,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Facebook",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "X",
-              "status": "miss",
-              "actual": 0,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 4,
-              "target": 10,
-              "missing": [],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 3,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 1,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "low",
-              "actual": 1,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -10554,7 +9402,7 @@
       "brands": {
         "OEDRO": {
           "total": 36,
-          "target_total": 29,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -10871,12 +9719,12 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
               "total": 14,
-              "target_total": 6,
+              "target_total": 3,
               "status": "ok",
               "items": {
                 "post": [
@@ -11034,7 +9882,7 @@
         },
         "Cozeware": {
           "total": 22,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -11045,18 +9893,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 5,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -11133,7 +9979,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -11141,8 +9987,8 @@
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -11167,16 +10013,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 4,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -11220,16 +10066,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 6,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -11286,15 +10132,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -11315,13 +10161,13 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 6,
-              "target_total": 6,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -11369,62 +10215,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "X",
-              "status": "low",
-              "actual": 4,
-              "target": 10,
-              "missing": [],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 1,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 3,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 6,
-              "target": 10,
-              "missing": [],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 1,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     },
@@ -11432,11 +10223,11 @@
       "date": "2026-12-29",
       "is_today": true,
       "is_yesterday": false,
-      "total": 26,
+      "total": 28,
       "brands": {
         "OEDRO": {
-          "total": 17,
-          "target_total": 29,
+          "total": 19,
+          "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -11679,19 +10470,19 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 3,
-                "community": 2,
+                "community": 4,
                 "share": 1
               },
               "targets": {
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 1,
+                "share": 2
               },
               "max_targets": {},
-              "total": 6,
-              "target_total": 6,
+              "total": 8,
+              "target_total": 3,
               "status": "low",
               "items": {
                 "post": [],
@@ -11717,6 +10508,18 @@
                   }
                 ],
                 "community": [
+                  {
+                    "time": "18:12",
+                    "summary": "正式发出 OEDRO 皮卡后盖 $15 调研 EDM（`OEDRO Dec 2026 Truck Cap $15 Survey`，已换入润色后暖场版 HTML 并目检 2×2 四款后盖图与全文无误，发件人 `OEDRO…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:09",
+                    "summary": "正式发出 OEDRO 购物体验调研 EDM（`OEDRO Dec 2026 Shopping Experience Survey`，已换入润色后暖场版 HTML 并目检预览无误，发件人 `OEDRO <>`，标题 `Q…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "06:30",
                     "summary": "发送日常互动帖（wave5·周二晚高峰：John Denver Country Roads + 二选一）",
@@ -11822,21 +10625,15 @@
             {
               "platform": "Discord",
               "status": "low",
-              "actual": 6,
-              "target": 6,
+              "actual": 8,
+              "target": 3,
               "missing": [],
               "low": [
                 {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 2,
-                  "target": 3
-                },
-                {
                   "action": "share",
-                  "label": "轻生活分享",
+                  "label": "生活分享",
                   "actual": 1,
-                  "target": 3
+                  "target": 2
                 }
               ],
               "over": []
@@ -11845,7 +10642,7 @@
         },
         "Cozeware": {
           "total": 9,
-          "target_total": 29,
+          "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
@@ -11856,18 +10653,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
-              "max_targets": {
-                "post": 1
-              },
+              "max_targets": {},
               "total": 1,
-              "target_total": 1,
-              "status": "ok",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -11919,7 +10714,7 @@
                 "share": 0
               },
               "targets": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -11927,8 +10722,8 @@
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -11946,16 +10741,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 1,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -11980,16 +10775,16 @@
                 "share": 0
               },
               "targets": {
-                "post": 5,
-                "outbound": 5,
+                "post": 0,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 2,
-              "target_total": 10,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [
                   {
@@ -12021,15 +10816,15 @@
               },
               "targets": {
                 "post": 0,
-                "outbound": 1,
+                "outbound": 0,
                 "reply": 0,
                 "community": 0,
                 "share": 0
               },
               "max_targets": {},
               "total": 0,
-              "target_total": 1,
-              "status": "miss",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -12043,20 +10838,20 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 2,
-                "community": 2,
-                "share": 1
+                "community": 1,
+                "share": 2
               },
               "targets": {
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 3,
-                "share": 3
+                "community": 0,
+                "share": 0
               },
               "max_targets": {},
               "total": 5,
-              "target_total": 6,
-              "status": "low",
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -12076,12 +10871,6 @@
                 ],
                 "community": [
                   {
-                    "time": "06:30",
-                    "summary": "发送日常互动帖（wave5·周二晚间：Cozy Coffeehouse 歌单 + 二选一）",
-                    "url": "https://discord.com/channels/1485563726449868852/1485811028158709831/1587236592597082142",
-                    "source": "outbound-log"
-                  },
-                  {
                     "time": "04:30",
                     "summary": "发送日常互动帖（wave4·周二痛点钩子：净化器亮绿灯屋里依然闷）",
                     "url": "https://discord.com/channels/1485563726449868852/1485811028158709831/1587206442107015300",
@@ -12089,6 +10878,12 @@
                   }
                 ],
                 "share": [
+                  {
+                    "time": "06:30",
+                    "summary": "发送日常互动帖（wave5·周二晚间：Cozy Coffeehouse 歌单 + 二选一）",
+                    "url": "https://discord.com/channels/1485563726449868852/1485811028158709831/1587236592597082142",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "01:30",
                     "summary": "发送日常互动帖（wave3·周二午休萌宠趣片：猫咪偷狗毯子 Short）",
@@ -12099,108 +10894,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Facebook",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "X",
-              "status": "low",
-              "actual": 1,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 1,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 2,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 2,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 5,
-              "target": 6,
-              "missing": [],
-              "low": [
-                {
-                  "action": "community",
-                  "label": "暖场话题",
-                  "actual": 2,
-                  "target": 3
-                },
-                {
-                  "action": "share",
-                  "label": "轻生活分享",
-                  "actual": 1,
-                  "target": 3
-                }
-              ],
-              "over": []
-            }
-          ]
+          "gaps": []
         }
       }
     }
