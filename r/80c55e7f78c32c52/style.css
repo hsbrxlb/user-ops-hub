@@ -313,6 +313,17 @@ input:focus-visible,
   font-variant-numeric: tabular-nums;
 }
 
+.hero-align-note {
+  margin: 0;
+  padding: 10px 14px;
+  border-left: 3px solid var(--brand-blue);
+  background-color: var(--brand-blue-tint);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-primary);
+}
+
 .wallet-showcase {
   background-color: var(--bg-navy);
   color: var(--ink-on-dark);
@@ -945,7 +956,7 @@ input:focus-visible,
 
 .cap-fill {
   height: 100%;
-  width: 70%;
+  width: 80%;
   background-color: #3ba55d;
 }
 
@@ -1075,6 +1086,16 @@ input:focus-visible,
   font-size: 18px;
   font-weight: 800;
   color: var(--ink-primary);
+}
+
+.checkout-rule-note {
+  margin: 0;
+  padding: 10px 12px;
+  background-color: var(--bg-page);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
 }
 
 .gear-switch {

@@ -145,17 +145,20 @@
     const weeklyEl = document.getElementById('admin-weekly-val');
     const featuredEl = document.getElementById('admin-featured-val');
     const capEl = document.getElementById('admin-cap-val');
+    const stackEl = document.getElementById('admin-stack-val');
 
     const gearPresets = {
       conservative: {
-        weekly: '10 Credits / 周',
-        featured: '30 Credits / 月',
-        cap: '100 Credits（$10）'
+        weekly: '20–30 Credits / 次',
+        featured: '50 Credits / 次',
+        cap: '100 Credits（$10）',
+        stack: '可叠单张码 · 限 300 分'
       },
       campaign: {
-        weekly: '15 Credits / 周',
-        featured: '50 Credits / 月',
-        cap: '150 Credits（$15）'
+        weekly: '20 Credits / 次',
+        featured: '50 Credits / 次',
+        cap: '100 Credits（$10）',
+        stack: '暂不叠加 · 限 100 分'
       }
     };
 
@@ -173,6 +176,7 @@
           weeklyEl.textContent = cfg.weekly;
           featuredEl.textContent = cfg.featured;
           capEl.textContent = cfg.cap;
+          if (stackEl) stackEl.textContent = cfg.stack;
         });
       });
     }
