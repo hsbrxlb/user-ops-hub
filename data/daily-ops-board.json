@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:40:22+08:00",
+  "generated_at": "2026-12-29T21:20:20+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-29",
   "yesterday": "2026-12-28",
@@ -220,13 +220,13 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 548
+      "count": 552
     },
     {
       "id": "daily-ops-ledger",
       "label": "日常补录记录",
       "ok": true,
-      "count": 6
+      "count": 7
     }
   ],
   "days": {
@@ -1741,10 +1741,10 @@
       "date": "2026-12-18",
       "is_today": false,
       "is_yesterday": false,
-      "total": 131,
+      "total": 127,
       "brands": {
         "OEDRO": {
-          "total": 81,
+          "total": 80,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -1926,7 +1926,7 @@
             },
             "X": {
               "counts": {
-                "post": 6,
+                "post": 5,
                 "outbound": 13,
                 "reply": 1,
                 "community": 0,
@@ -1940,7 +1940,7 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 20,
+              "total": 19,
               "target_total": 10,
               "status": "ok",
               "items": {
@@ -1973,12 +1973,6 @@
                     "time": "17:09",
                     "summary": "第 2 轮开奖帖（X 主帖，纯文字）：giveaway winners are in! our 3 Carhartt beanies go to @cneat5, plus mountaindewwooke and a…",
                     "url": "https://x.com/oedroautoparts/status/2133852103256985655",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:10",
-                    "summary": "删除 OEDRO X 评论 4 条：「cold glass plus hot water never ends well, a scraper and 5 patient minutes always does. oh…",
-                    "url": "",
                     "source": "outbound-log"
                   }
                 ],
@@ -2474,7 +2468,7 @@
           ]
         },
         "Cozeware": {
-          "total": 50,
+          "total": 47,
           "target_total": 0,
           "platforms": {
             "Instagram": {
@@ -2624,7 +2618,7 @@
             },
             "X": {
               "counts": {
-                "post": 1,
+                "post": 0,
                 "outbound": 22,
                 "reply": 0,
                 "community": 0,
@@ -2638,18 +2632,11 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 23,
+              "total": 22,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [
-                  {
-                    "time": "12:07",
-                    "summary": "删除 Cozeware X 评论 5 条：「a laser thermometer in a 1961 house is basically a treasure map to every sneaky cold sp…",
-                    "url": "",
-                    "source": "outbound-log"
-                  }
-                ],
+                "post": [],
                 "outbound": [
                   {
                     "time": "18:30",
@@ -2791,7 +2778,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 5,
+                "post": 3,
                 "outbound": 10,
                 "reply": 0,
                 "community": 0,
@@ -2805,7 +2792,7 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 15,
+              "total": 13,
               "target_total": 0,
               "status": "idle",
               "items": {
@@ -2823,21 +2810,9 @@
                     "source": "post-tracker"
                   },
                   {
-                    "time": "12:33",
-                    "summary": "删除 Cozeware Threads 评论：「78 to 80 degrees in Florida is quite the commitment to making indoors hotter than out…",
-                    "url": "",
-                    "source": "outbound-log"
-                  },
-                  {
                     "time": "12:20",
                     "summary": "补记（脚本报超时，其实发出）Cozeware Threads 评论：yes, and the thrifted pieces make it feel like it's been a christmas house…",
                     "url": "https://www.threads.com/@cozeware/post/DhE32uEEZRe",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:19",
-                    "summary": "删除 Cozeware Threads 评论 2 条：「blankets versus 72° is the thermostat war in its purest form, with a fuzzy throw…",
-                    "url": "",
                     "source": "outbound-log"
                   }
                 ],
@@ -2846,12 +2821,6 @@
                     "time": "12:22",
                     "summary": "热帖评论（chat）：worth leaving a on top of the indoor unit, just in case.",
                     "url": "https://www.threads.com/@cozeware/post/DhE4piGkaeC",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:05",
-                    "summary": "删除评论：turning the heater on and skipping the three sweaters sounds like a fair upgrade. comfort in your own ho…",
-                    "url": "https://www.threads.com/@cozeware/post/DhD7-W2oEkF",
                     "source": "outbound-log"
                   },
                   {
@@ -2894,6 +2863,12 @@
                     "time": "03:41",
                     "summary": "热帖评论（chat）：blankets versus 72° is the thermostat war in its purest form, with a fuzzy throw on one side.",
                     "url": "https://www.threads.com/@cozeware/post/DhD89puIAu-",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "03:34",
+                    "summary": "热帖评论（chat）：turning the heater on and skipping the three sweaters sounds like a fair upgrade. comfort in your…",
+                    "url": "https://www.threads.com/@cozeware/post/DhD7-W2oEkF",
                     "source": "outbound-log"
                   },
                   {
@@ -6351,8 +6326,8 @@
                     "source": "outbound-log"
                   },
                   {
-                    "time": "17:38",
-                    "summary": "删除指定纯文字歌单帖",
+                    "time": "17:22",
+                    "summary": "发布开车歌单暖场帖",
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1585226042640171060",
                     "source": "outbound-log"
                   }
@@ -7451,7 +7426,7 @@
       "date": "2026-12-25",
       "is_today": false,
       "is_yesterday": false,
-      "total": 28,
+      "total": 26,
       "brands": {
         "OEDRO": {
           "total": 12,
@@ -7825,7 +7800,7 @@
           ]
         },
         "Cozeware": {
-          "total": 16,
+          "total": 14,
           "target_total": 0,
           "platforms": {
             "Instagram": {
@@ -7943,7 +7918,7 @@
             },
             "X": {
               "counts": {
-                "post": 5,
+                "post": 4,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -7957,7 +7932,7 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 5,
+              "total": 4,
               "target_total": 0,
               "status": "idle",
               "items": {
@@ -7966,12 +7941,6 @@
                     "time": "22:57",
                     "summary": "补发圣诞上午 FreshFlow 冬季闷热新风替换帖（配图 `cozeware-winter-signals-1224.jpg` 1152x1440，无 dB 数字、无医疗承诺、无标签、已过 `voice_gate.p…",
                     "url": "https://x.com/cozewareac/status/2136476409078096056",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "22:49",
-                    "summary": "删除违反禁写分贝数红线帖（`At just 35dB, FreshFlow is designed to keep things fresh and peaceful.`）",
-                    "url": "https://x.com/cozewareac/status/2136371366869799315",
                     "source": "outbound-log"
                   },
                   {
@@ -8001,7 +7970,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 4,
+                "post": 3,
                 "outbound": 1,
                 "reply": 0,
                 "community": 0,
@@ -8015,7 +7984,7 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 5,
+              "total": 4,
               "target_total": 0,
               "status": "idle",
               "items": {
@@ -8024,12 +7993,6 @@
                     "time": "22:58",
                     "summary": "补发圣诞上午 Mini Split 制热除霜科普替换帖（配图 `cozeware-minisplit-defrost-1224.jpg` 1152x1440，无 dB 数字、无医疗承诺、无标签、已过 `voice_ga…",
                     "url": "https://www.threads.com/@cozeware/post/DhYC90OICUX",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "22:47",
-                    "summary": "删除串号错发帖（`normalize sending pictures of your garage setup instead of selfies.`）",
-                    "url": "https://www.threads.com/@cozeware/post/DhXg4TWgKtn",
                     "source": "outbound-log"
                   },
                   {
@@ -10223,15 +10186,15 @@
       "date": "2026-12-29",
       "is_today": true,
       "is_yesterday": false,
-      "total": 33,
+      "total": 46,
       "brands": {
         "OEDRO": {
-          "total": 24,
+          "total": 41,
           "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 2,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10247,17 +10210,11 @@
               "max_targets": {
                 "post": 1
               },
-              "total": 2,
+              "total": 1,
               "target_total": 1,
-              "status": "over",
+              "status": "ok",
               "items": {
                 "post": [
-                  {
-                    "time": "17:19",
-                    "summary": "删除已过期第 1/2 轮抽奖宣传与提醒帖（共 6 条：R2 12-16/12-13/12-11 + R1 12-05/12-04/11-27；保留两轮开奖帖与今日 Truck Cap 调研帖）",
-                    "url": "https://www.instagram.com/p/DhAa-5kBjBA/",
-                    "source": "outbound-log"
-                  },
                   {
                     "time": "11:14",
                     "summary": "$15 皮卡后箱盖调研 4 图轮播（@oedroautoparts）",
@@ -10313,7 +10270,7 @@
             },
             "Facebook": {
               "counts": {
-                "post": 2,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10327,17 +10284,11 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 2,
+              "total": 1,
               "target_total": 1,
               "status": "ok",
               "items": {
                 "post": [
-                  {
-                    "time": "17:25",
-                    "summary": "删除已过期第 1/2 轮抽奖宣传与提醒帖（共 6 条：R2 12-16/12-13/12-11 + R1 12-05/12-04/11-27；保留开奖帖与今日 Truck Cap 调研帖）",
-                    "url": "https://www.facebook.com/61560226375409/posts/122233595060340879",
-                    "source": "outbound-log"
-                  },
                   {
                     "time": "11:16",
                     "summary": "$15 皮卡后箱盖调研 4 图网格 + 问卷与规则直链（OEDRO 主页）",
@@ -10353,8 +10304,8 @@
             },
             "X": {
               "counts": {
-                "post": 3,
-                "outbound": 0,
+                "post": 5,
+                "outbound": 6,
                 "reply": 0,
                 "community": 0,
                 "share": 0
@@ -10367,21 +10318,33 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 3,
+              "total": 11,
               "target_total": 10,
-              "status": "low",
+              "status": "ok",
               "items": {
                 "post": [
                   {
-                    "time": "18:31",
-                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?…",
-                    "url": "https://x.com/oedroautoparts/status/2137858848639844770",
+                    "time": "21:18",
+                    "summary": "发布 OEDRO X 日常图文帖（雨雾山路 SUV 观景出游备物技巧：后备厢常备毛巾与干袜子保持座舱干爽 + 2027 首条风景自驾路线交流）",
+                    "url": "https://x.com/oedroautoparts/status/2137901148745154612",
                     "source": "outbound-log"
                   },
                   {
-                    "time": "17:22",
-                    "summary": "删除已过期第 1/2 轮抽奖宣传、广告帖与规则自回复（共 7 条；保留 R2 开奖帖、今日 Truck Cap 调研帖及 12-31 截止的 Garage Stories）",
-                    "url": "https://x.com/oedroautoparts/status/2132128408717185487",
+                    "time": "21:17",
+                    "summary": "发布 OEDRO X 日常图文帖（家用 SUV 冬季停户外启动前轻拍引擎盖提醒：防邻家猫咪钻温暖机舱）",
+                    "url": "https://x.com/oedroautoparts/status/2137900818108223897",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "21:15",
+                    "summary": "发布 OEDRO X 日常图文帖（冬季夕阳低角度眩光应对：出发前 30 秒干超纤布擦拭前挡内侧 + 年末乡道自驾交流）",
+                    "url": "https://x.com/oedroautoparts/status/2137900283808432493",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "21:13",
+                    "summary": "发布 OEDRO X 日常图文帖（清晨除霜实用技巧：放倒遮阳板聚暖风 + 咖啡暖手，无 hashtag、无虚构优惠）",
+                    "url": "https://x.com/oedroautoparts/status/2137899866613576096",
                     "source": "outbound-log"
                   },
                   {
@@ -10391,7 +10354,44 @@
                     "source": "social-launch"
                   }
                 ],
-                "outbound": [],
+                "outbound": [
+                  {
+                    "time": "18:31",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，（1/6）",
+                    "url": "https://x.com/oedroautoparts/status/2137858848639844770",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:31",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，（2/6）",
+                    "url": "https://x.com/oedroautoparts/status/2137858911411765519",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:31",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，（3/6）",
+                    "url": "https://x.com/oedroautoparts/status/2137858974338937305",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:31",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，（4/6）",
+                    "url": "https://x.com/oedroautoparts/status/2137859038641811458",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:31",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，（5/6）",
+                    "url": "https://x.com/oedroautoparts/status/2137859099983528246",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:31",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，（6/6）",
+                    "url": "https://x.com/oedroautoparts/status/2137859162713526734",
+                    "source": "outbound-log"
+                  }
+                ],
                 "reply": [],
                 "community": [],
                 "share": []
@@ -10399,8 +10399,8 @@
             },
             "Threads": {
               "counts": {
-                "post": 3,
-                "outbound": 2,
+                "post": 5,
+                "outbound": 8,
                 "reply": 0,
                 "community": 0,
                 "share": 0
@@ -10413,22 +10413,34 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 5,
+              "total": 13,
               "target_total": 10,
-              "status": "low",
+              "status": "ok",
               "items": {
                 "post": [
                   {
-                    "time": "18:48",
-                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_repl…",
-                    "url": "https://www.threads.com/@oedroautoparts/post/Dhh5YPNHana",
+                    "time": "21:18",
+                    "summary": "发布 OEDRO Threads 日常图文帖（家用 SUV 寒冬启动前 2 秒轻拍引擎盖安全习惯 + 邻家猫咪车友互动）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/DhiKrTNHWj2",
                     "source": "outbound-log"
                   },
                   {
-                    "time": "17:33",
-                    "summary": "删除已过期第 1/2 轮抽奖宣传、提醒与 2/2 规则回复（共 6 条；保留 R2 开奖帖与今日 Truck Cap 调研帖）",
-                    "url": "https://www.threads.com/@oedroautoparts/post/DhAa_5GCfTl",
+                    "time": "21:16",
+                    "summary": "发布 OEDRO Threads 日常图文帖（冬季低日照防眩光贴士：门板储物格常备干超纤布擦前挡内侧 + 年末安静路段分享）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/DhiKha8nY4v",
                     "source": "outbound-log"
+                  },
+                  {
+                    "time": "21:13",
+                    "summary": "发布 OEDRO Threads 日常图文帖（冬晨除霜小技巧：放倒遮阳板聚暖风 + 车友冬季通勤交流，无 hashtag）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/DhiKMa1nRMQ",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "20:03",
+                    "summary": "OEDRO Threads 日常图文帖（2027 road trip，HubStudio 29 实查回读）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/DhiCJ8dCZni",
+                    "source": "staff-watch"
                   },
                   {
                     "time": "11:08",
@@ -10438,6 +10450,42 @@
                   }
                 ],
                 "outbound": [
+                  {
+                    "time": "18:48",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_（1/6）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dhh5YPNHana",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:48",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_（2/6）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dhh5aiAHYsj",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:48",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_（3/6）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dhh5c3OnQSg",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:48",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_（4/6）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dhh5fKunaPz",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:48",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_（5/6）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dhh5he4nZ91",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:48",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_（6/6）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dhh5jzcnQJU",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "06:45",
                     "summary": "热帖评论（chat）：before you head west for winter camping, try grabbing your warm layers with gloves on. that's a qu…",
@@ -10458,8 +10506,8 @@
             },
             "YouTube": {
               "counts": {
-                "post": 1,
-                "outbound": 0,
+                "post": 0,
+                "outbound": 6,
                 "reply": 0,
                 "community": 0,
                 "share": 0
@@ -10472,19 +10520,49 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 1,
+              "total": 6,
               "target_total": 1,
-              "status": "low",
+              "status": "ok",
               "items": {
-                "post": [
+                "post": [],
+                "outbound": [
                   {
                     "time": "18:36",
-                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=y…",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?s（1/6）",
                     "url": "https://www.youtube.com/watch?v=pyK7Ap2GnBc&lc=UgxoLlvAUpKFjtTZ5iR4AaABAg",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:36",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?s（2/6）",
+                    "url": "https://www.youtube.com/watch?v=ihkZR39iUPE&lc=UgwB9qi3lzJLjSjesyV4AaABAg",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:36",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?s（3/6）",
+                    "url": "https://www.youtube.com/watch?v=mKEuymrjqQ8&lc=Ugw4SCBDlskkWzHikAp4AaABAg",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:36",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?s（4/6）",
+                    "url": "https://www.youtube.com/watch?v=h2JHV5_wfX8&lc=Ugw1FOszojv_XbfQN5d4AaABAg",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:36",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?s（5/6）",
+                    "url": "https://www.youtube.com/watch?v=fSulqqq63iA&lc=UgyXRJZ3Fs08ohyJZlx4AaABAg",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "18:36",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?s（6/6）",
+                    "url": "https://www.youtube.com/watch?v=joT6-5_rpdw&lc=Ugy1hzTOH2JEOfxkEKt4AaABAg",
                     "source": "outbound-log"
                   }
                 ],
-                "outbound": [],
                 "reply": [],
                 "community": [],
                 "share": []
@@ -10495,7 +10573,7 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 3,
-                "community": 4,
+                "community": 2,
                 "share": 2
               },
               "targets": {
@@ -10506,7 +10584,7 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 9,
+              "total": 7,
               "target_total": 3,
               "status": "ok",
               "items": {
@@ -10533,18 +10611,6 @@
                   }
                 ],
                 "community": [
-                  {
-                    "time": "18:12",
-                    "summary": "正式发出 OEDRO 皮卡后盖 $15 调研 EDM（`OEDRO Dec 2026 Truck Cap $15 Survey`，已换入润色后暖场版 HTML 并目检 2×2 四款后盖图与全文无误，发件人 `OEDRO…",
-                    "url": "",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "18:09",
-                    "summary": "正式发出 OEDRO 购物体验调研 EDM（`OEDRO Dec 2026 Shopping Experience Survey`，已换入润色后暖场版 HTML 并目检预览无误，发件人 `OEDRO <>`，标题 `Q…",
-                    "url": "",
-                    "source": "outbound-log"
-                  },
                   {
                     "time": "06:30",
                     "summary": "发送日常互动帖（wave5·周二晚高峰：John Denver Country Roads + 二选一）",
@@ -10575,93 +10641,15 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Instagram",
-              "status": "over",
-              "actual": 2,
-              "target": 1,
-              "missing": [],
-              "low": [],
-              "over": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 2,
-                  "max": 1
-                }
-              ]
-            },
-            {
-              "platform": "X",
-              "status": "low",
-              "actual": 3,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 3,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "low",
-              "actual": 5,
-              "target": 10,
-              "missing": [],
-              "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 3,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 2,
-                  "target": 5
-                }
-              ],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "low",
-              "actual": 1,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
+          "gaps": []
         },
         "Cozeware": {
-          "total": 9,
+          "total": 5,
           "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10675,18 +10663,11 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 1,
+              "total": 0,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [
-                  {
-                    "time": "17:15",
-                    "summary": "删除已过期第 1/2 轮抽奖宣传与提醒帖（共 5 条；另 1 条 R2 首发帖 Dgz6uMmGiD3 因绑定 IG Boost 推广被 Instagram 服务端拦截「Couldn't delete post」未删；…",
-                    "url": "https://www.instagram.com/p/DhAcx2BpyHl/",
-                    "source": "outbound-log"
-                  }
-                ],
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -10749,7 +10730,7 @@
             },
             "X": {
               "counts": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10763,18 +10744,11 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 1,
+              "total": 0,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [
-                  {
-                    "time": "17:47",
-                    "summary": "删除已过期第 1/2 轮抽奖宣传、广告帖、提醒与规则自回复（共 10 条；保留 R2 开奖帖与 12-31 截止的 Home Stories 帖）",
-                    "url": "https://x.com/cozewareac/status/2132152606940352892",
-                    "source": "outbound-log"
-                  }
-                ],
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -10783,7 +10757,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 2,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10797,24 +10771,11 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 2,
+              "total": 0,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [
-                  {
-                    "time": "17:51",
-                    "summary": "止损删除违规提及 `35dB` 的 FreshFlow 帖（正文含 `At just 35dB, FreshFlow is designed to keep things fresh and peaceful.`）",
-                    "url": "https://www.threads.com/@cozeware`",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "17:25",
-                    "summary": "删除已过期第 1/2 轮抽奖宣传、提醒与 2/2 规则回复（共 8 条；保留 R2 开奖帖与 12-31 截止的 Home Stories 帖）",
-                    "url": "https://www.threads.com/@cozeware/post/Dg5T-T4ATti",
-                    "source": "outbound-log"
-                  }
-                ],
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
