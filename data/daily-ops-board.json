@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T16:42:18+08:00",
+  "generated_at": "2026-12-29T17:08:49+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-29",
   "yesterday": "2026-12-28",
@@ -212,7 +212,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 531
+      "count": 533
     },
     {
       "id": "daily-ops-ledger",
@@ -11432,7 +11432,7 @@
       "date": "2026-12-29",
       "is_today": true,
       "is_yesterday": false,
-      "total": 16,
+      "total": 18,
       "brands": {
         "OEDRO": {
           "total": 13,
@@ -11804,7 +11804,7 @@
           ]
         },
         "Cozeware": {
-          "total": 3,
+          "total": 5,
           "target_total": 29,
           "platforms": {
             "Instagram": {
@@ -11975,7 +11975,7 @@
               "counts": {
                 "post": 0,
                 "outbound": 0,
-                "reply": 0,
+                "reply": 2,
                 "community": 2,
                 "share": 1
               },
@@ -11987,13 +11987,26 @@
                 "share": 3
               },
               "max_targets": {},
-              "total": 3,
+              "total": 5,
               "target_total": 6,
               "status": "low",
               "items": {
                 "post": [],
                 "outbound": [],
-                "reply": [],
+                "reply": [
+                  {
+                    "time": "16:49",
+                    "summary": "发送 R2 UGG 盖毯已下单暖心更新（Sarah / its_sarah_707 / imfromdayay，Amazon #112-2826519-2938664，预计 Jan 5 to Jan 11）：Quick…",
+                    "url": "https://discord.com/channels/1485563726449868852/1583487934110109826/1587392143373242521",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "16:47",
+                    "summary": "发送 R2 UGG 盖毯已下单暖心更新（Joanna / joannaonthelake，Amazon #112-7798388-5863427，预计 Jan 4 to Jan 8）：Quick update, Joa…",
+                    "url": "https://discord.com/channels/1485563726449868852/1583516973902594139/1587391580593979404",
+                    "source": "outbound-log"
+                  }
+                ],
                 "community": [
                   {
                     "time": "06:30",
@@ -12115,7 +12128,7 @@
             {
               "platform": "Discord",
               "status": "low",
-              "actual": 3,
+              "actual": 5,
               "target": 6,
               "missing": [],
               "low": [
