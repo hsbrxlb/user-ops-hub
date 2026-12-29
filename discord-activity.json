@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T10:40:13+08:00",
+  "generated_at": "2026-12-29T16:31:29+08:00",
   "timezone": "Asia/Shanghai",
   "days": [
     "2026-12-15",
@@ -281,7 +281,7 @@
           "team_reply_to_member": 0,
           "member_questions": 0,
           "member_questions_with_team_reply": 0,
-          "team_messages": 3,
+          "team_messages": 4,
           "pending_messages": 0,
           "bot_messages": 0
         }
@@ -561,7 +561,7 @@
               "team_reply_to_member": 0,
               "member_questions": 0,
               "member_questions_with_team_reply": 0,
-              "team_messages": 3,
+              "team_messages": 4,
               "pending_messages": 0,
               "bot_messages": 0
             }
@@ -612,7 +612,7 @@
             "team_reply_to_member": 15,
             "member_questions": 10,
             "member_questions_with_team_reply": 9,
-            "team_messages": 64,
+            "team_messages": 65,
             "pending_messages": 6,
             "bot_messages": 17,
             "in_progress": true
@@ -1676,7 +1676,7 @@
           "member_reply_to_team": 6,
           "team_reply_to_member": 5,
           "member_questions": 1,
-          "member_questions_with_team_reply": 0,
+          "member_questions_with_team_reply": 1,
           "team_messages": 13,
           "pending_messages": 0,
           "bot_messages": 2
@@ -1690,10 +1690,10 @@
           "returning_member_authors": 0,
           "member_reply_to_member": 0,
           "member_reply_to_team": 0,
-          "team_reply_to_member": 1,
+          "team_reply_to_member": 3,
           "member_questions": 0,
           "member_questions_with_team_reply": 0,
-          "team_messages": 4,
+          "team_messages": 6,
           "pending_messages": 0,
           "bot_messages": 0
         }
@@ -1710,7 +1710,7 @@
           "member_reply_to_team": 9,
           "team_reply_to_member": 9,
           "member_questions": 4,
-          "member_questions_with_team_reply": 2,
+          "member_questions_with_team_reply": 3,
           "team_messages": 36,
           "pending_messages": 0,
           "bot_messages": 4
@@ -1956,7 +1956,7 @@
               "member_reply_to_team": 6,
               "team_reply_to_member": 5,
               "member_questions": 1,
-              "member_questions_with_team_reply": 0,
+              "member_questions_with_team_reply": 1,
               "team_messages": 13,
               "pending_messages": 0,
               "bot_messages": 2
@@ -1970,10 +1970,10 @@
               "returning_member_authors": 0,
               "member_reply_to_member": 0,
               "member_reply_to_team": 0,
-              "team_reply_to_member": 1,
+              "team_reply_to_member": 3,
               "member_questions": 0,
               "member_questions_with_team_reply": 0,
-              "team_messages": 4,
+              "team_messages": 6,
               "pending_messages": 0,
               "bot_messages": 0
             }
@@ -1990,7 +1990,7 @@
               "member_reply_to_team": 9,
               "team_reply_to_member": 9,
               "member_questions": 4,
-              "member_questions_with_team_reply": 2,
+              "member_questions_with_team_reply": 3,
               "team_messages": 36,
               "pending_messages": 0,
               "bot_messages": 4
@@ -2021,10 +2021,10 @@
             "returning_member_authors": 1,
             "member_reply_to_member": 3,
             "member_reply_to_team": 12,
-            "team_reply_to_member": 19,
+            "team_reply_to_member": 21,
             "member_questions": 10,
-            "member_questions_with_team_reply": 8,
-            "team_messages": 59,
+            "member_questions_with_team_reply": 9,
+            "team_messages": 61,
             "pending_messages": 2,
             "bot_messages": 6,
             "in_progress": true
@@ -2041,7 +2041,7 @@
               "member_reply_to_team": 6,
               "team_reply_to_member": 5,
               "member_questions": 1,
-              "member_questions_with_team_reply": 0,
+              "member_questions_with_team_reply": 1,
               "team_messages": 22,
               "pending_messages": 0,
               "bot_messages": 2
@@ -2057,7 +2057,7 @@
               "member_reply_to_team": 21,
               "team_reply_to_member": 28,
               "member_questions": 13,
-              "member_questions_with_team_reply": 10,
+              "member_questions_with_team_reply": 11,
               "team_messages": 83,
               "pending_messages": 2,
               "bot_messages": 11
@@ -3070,7 +3070,7 @@
           "member_reply_to_team": 6,
           "team_reply_to_member": 5,
           "member_questions": 1,
-          "member_questions_with_team_reply": 0,
+          "member_questions_with_team_reply": 1,
           "team_messages": 22,
           "pending_messages": 0,
           "bot_messages": 2
@@ -3086,7 +3086,7 @@
           "member_reply_to_team": 21,
           "team_reply_to_member": 38,
           "member_questions": 16,
-          "member_questions_with_team_reply": 13,
+          "member_questions_with_team_reply": 14,
           "team_messages": 97,
           "pending_messages": 2,
           "bot_messages": 13
