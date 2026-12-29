@@ -10,6 +10,12 @@
       "file": "index.html"
     },
     {
+      "id": "daily-ops-board",
+      "label": "每日动作看板",
+      "file": "daily-ops-board.html",
+      "group": "社媒内容"
+    },
+    {
       "id": "daily-ops",
       "label": "用户运营每日工作",
       "file": "daily-ops.html",

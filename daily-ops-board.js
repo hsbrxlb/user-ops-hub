@@ -1,0 +1,424 @@
+/* 每日社媒社群动作看板交互脚本（零 AI、纯静态 JSON 渲染） */
+(() => {
+  const DATA_URL = 'data/daily-ops-board.json';
+  const els = {
+    clock: document.getElementById('dob-clock'),
+    dates: document.getElementById('dob-dates'),
+    error: document.getElementById('dob-error'),
+    app: document.getElementById('dob-app'),
+    dateLabel: document.getElementById('dob-active-date-label'),
+    alerts: document.getElementById('dob-alerts'),
+    oeTotal: document.getElementById('dob-oedro-total'),
+    czTotal: document.getElementById('dob-cozeware-total'),
+    oeMatrix: document.getElementById('dob-matrix-oedro'),
+    czMatrix: document.getElementById('dob-matrix-cozeware'),
+    detailSection: document.getElementById('dob-detail-section'),
+    detailFilters: document.getElementById('dob-detail-filters'),
+    detailList: document.getElementById('dob-detail-list'),
+    heatmap: document.getElementById('dob-heatmap'),
+  };
+
+  const state = {
+    data: null,
+    selectedDate: '',
+    filterBrand: 'ALL',
+    filterPlatform: 'ALL',
+    filterAction: 'ALL',
+  };
+
+  const esc = (v) => String(v ?? '')
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#039;');
+
+  const shortDate = (d) => d.slice(5).replace('-', '/');
+
+  const dateCaption = (data, d) => {
+    if (d === data.yesterday) return `${shortDate(d)} 昨日`;
+    if (d === data.today) return `${shortDate(d)} 今日`;
+    return shortDate(d);
+  };
+
+  const cellState = (count, target) => {
+    if (target > 0) {
+      if (count >= target) return 'st-ok';
+      if (count > 0) return 'st-low';
+      return 'st-miss';
+    }
+    return count > 0 ? 'st-extra' : 'st-idle';
+  };
+
+  const cellText = (count, target) => {
+    if (target > 0) {
+      if (count === 0) return '0 缺';
+      return `${count}/${target}`;
+    }
+    return count > 0 ? String(count) : '—';
+  };
+
+  const statusText = (st) => {
+    if (st === 'ok') return '达标';
+    if (st === 'low') return '偏少';
+    if (st === 'miss') return '漏做';
+    return '按需';
+  };
+
+  function getRecentDates(data, count = 8) {
+    const all = data.dates || [];
+    return all.slice(-count).reverse();
+  }
+
+  function renderDateBar() {
+    const data = state.data;
+    const recent = getRecentDates(data, 8);
+    els.dates.innerHTML = recent.map((d) => {
+      const day = data.days[d];
+      const hasMiss = data.brands.some((b) =>
+        day.brands[b].gaps.some((g) => g.status === 'miss')
+      );
+      const pressed = d === state.selectedDate;
+      return `<button type="button" class="dob-date-btn" data-date="${esc(d)}" aria-pressed="${pressed}">
+        ${hasMiss ? '<span class="dob-gap-dot" aria-hidden="true"></span>' : ''}
+        <span>${esc(dateCaption(data, d))}</span>
+        <span class="dob-day-count">${day.total}条</span>
+      </button>`;
+    }).join('');
+  }
+
+  function renderAlerts() {
+    const data = state.data;
+    const day = data.days[state.selectedDate];
+    const suffix = state.selectedDate === data.yesterday
+      ? '（昨日完整日）'
+      : state.selectedDate === data.today
+        ? '（今日进行中）'
+        : '';
+    els.dateLabel.textContent = `${state.selectedDate} ${suffix}`.trim();
+
+    els.alerts.innerHTML = data.brands.map((brand) => {
+      const bdata = day.brands[brand];
+      const isOe = brand === 'OEDRO';
+      let okCnt = 0;
+      let lowCnt = 0;
+      let missCnt = 0;
+      data.platforms.forEach((p) => {
+        const st = bdata.platforms[p].status;
+        if (st === 'ok') okCnt += 1;
+        else if (st === 'low') lowCnt += 1;
+        else if (st === 'miss') missCnt += 1;
+      });
+
+      const chips = bdata.gaps.length
+        ? bdata.gaps.map((g) => {
+            const parts = [];
+            g.missing.forEach((m) => parts.push(`${m.label} 0/${m.target}`));
+            g.low.forEach((l) => parts.push(`${l.label} ${l.actual}/${l.target}`));
+            const cls = g.status === 'miss' ? 'is-miss' : 'is-low';
+            const tag = g.status === 'miss' ? '漏做' : '偏少';
+            return `<button type="button" class="dob-gap-chip ${cls}" data-jump-brand="${esc(brand)}" data-jump-plat="${esc(g.platform)}">
+              <span>${esc(g.platform)}</span>
+              <span>${esc(parts.join(' · ') || tag)}</span>
+            </button>`;
+          }).join('')
+        : '<span class="dob-gap-chip is-ok">全部平台达成目标</span>';
+
+      return `<article class="dob-alert-panel ${isOe ? 'is-oe' : 'is-cz'}">
+        <div class="dob-alert-top">
+          <span class="dob-alert-brand">${esc(brand)}</span>
+          <div class="dob-alert-score">
+            <span class="dob-kpi-num">${bdata.total}</span>
+            <span>条实录</span>
+            <span class="dob-stat-ok">${okCnt}达标</span>
+            <span class="dob-stat-low">${lowCnt}偏少</span>
+            <span class="dob-stat-miss">${missCnt}漏做</span>
+          </div>
+        </div>
+        <div class="dob-gap-chips">${chips}</div>
+      </article>`;
+    }).join('');
+  }
+
+  function renderBrandMatrix(brand, container, totalEl) {
+    const data = state.data;
+    const bdata = data.days[state.selectedDate].brands[brand];
+    totalEl.textContent = `实录 ${bdata.total} 条 / 日目标 ${bdata.target_total} 条`;
+
+    const headers = `<tr>
+      <th>平台</th>
+      ${data.actions.map((a) => `<th>${esc(a.label)}</th>`).join('')}
+      <th>合计 / 目标</th>
+    </tr>`;
+
+    const rows = data.platforms.map((plat) => {
+      const p = bdata.platforms[plat];
+      const cells = data.actions.map((a) => {
+        const cnt = p.counts[a.id];
+        const tgt = p.targets[a.id];
+        const st = cellState(cnt, tgt);
+        const clickable = cnt > 0;
+        const selected = state.filterBrand === brand && state.filterPlatform === plat && state.filterAction === a.id;
+        return `<td>
+          <button type="button" class="dob-cell-btn ${st}${clickable ? ' is-clickable' : ''}"
+            data-brand="${esc(brand)}" data-plat="${esc(plat)}" data-action="${esc(a.id)}"
+            aria-pressed="${selected}" ${clickable ? '' : 'disabled'}>
+            ${esc(cellText(cnt, tgt))}
+          </button>
+        </td>`;
+      }).join('');
+
+      const rowStatus = `st-${p.status}`;
+      const rowLabel = p.target_total > 0
+        ? `${p.total}/${p.target_total} ${statusText(p.status)}`
+        : `${p.total} 条`;
+
+      return `<tr data-row="${esc(brand)}-${esc(plat)}">
+        <td>
+          <button type="button" class="dob-plat-btn" data-brand="${esc(brand)}" data-plat="${esc(plat)}" data-action="ALL">
+            ${esc(plat)}
+          </button>
+        </td>
+        ${cells}
+        <td><span class="dob-row-sum ${rowStatus}">${esc(rowLabel)}</span></td>
+      </tr>`;
+    }).join('');
+
+    const mobileCards = data.platforms.map((plat) => {
+      const p = bdata.platforms[plat];
+      const rowStatus = `st-${p.status}`;
+      const rowLabel = p.target_total > 0
+        ? `${p.total}/${p.target_total} ${statusText(p.status)}`
+        : `${p.total} 条`;
+      const mCells = data.actions.map((a) => {
+        const cnt = p.counts[a.id];
+        const tgt = p.targets[a.id];
+        const st = cellState(cnt, tgt);
+        const clickable = cnt > 0;
+        return `<button type="button" class="dob-m-cell ${st}"
+          data-brand="${esc(brand)}" data-plat="${esc(plat)}" data-action="${esc(a.id)}"
+          ${clickable ? '' : 'disabled'}>
+          <span>${esc(a.short)}</span>
+          <strong>${esc(cellText(cnt, tgt))}</strong>
+        </button>`;
+      }).join('');
+
+      return `<article class="dob-m-card" data-row="${esc(brand)}-${esc(plat)}">
+        <div class="dob-m-head">
+          <button type="button" class="dob-plat-btn" data-brand="${esc(brand)}" data-plat="${esc(plat)}" data-action="ALL">
+            ${esc(plat)}
+          </button>
+          <span class="dob-row-sum ${rowStatus}">${esc(rowLabel)}</span>
+        </div>
+        <div class="dob-m-grid">${mCells}</div>
+      </article>`;
+    }).join('');
+
+    container.innerHTML = `<table class="dob-table"><thead>${headers}</thead><tbody>${rows}</tbody></table>
+      <div class="dob-mobile-list">${mobileCards}</div>`;
+  }
+
+  function renderDetails() {
+    const data = state.data;
+    const day = data.days[state.selectedDate];
+    const actionMap = Object.fromEntries(data.actions.map((a) => [a.id, a.short]));
+
+    const allItems = [];
+    data.brands.forEach((brand) => {
+      data.platforms.forEach((plat) => {
+        const itemsObj = day.brands[brand].platforms[plat].items;
+        data.actions.forEach((a) => {
+          (itemsObj[a.id] || []).forEach((it) => {
+            allItems.push({ ...it, brand, platform: plat, action: a.id, actionLabel: actionMap[a.id] });
+          });
+        });
+      });
+    });
+    allItems.sort((a, b) => (b.time || '').localeCompare(a.time || ''));
+
+    const filtered = allItems.filter((it) => {
+      if (state.filterBrand !== 'ALL' && it.brand !== state.filterBrand) return false;
+      if (state.filterPlatform !== 'ALL' && it.platform !== state.filterPlatform) return false;
+      if (state.filterAction !== 'ALL' && it.action !== state.filterAction) return false;
+      return true;
+    });
+
+    const isAll = state.filterBrand === 'ALL' && state.filterPlatform === 'ALL' && state.filterAction === 'ALL';
+    const isOe = state.filterBrand === 'OEDRO' && state.filterPlatform === 'ALL' && state.filterAction === 'ALL';
+    const isCz = state.filterBrand === 'Cozeware' && state.filterPlatform === 'ALL' && state.filterAction === 'ALL';
+
+    let activeChip = '';
+    if (state.filterPlatform !== 'ALL' || state.filterAction !== 'ALL') {
+      const parts = [
+        state.filterBrand !== 'ALL' ? state.filterBrand : '',
+        state.filterPlatform !== 'ALL' ? state.filterPlatform : '',
+        state.filterAction !== 'ALL' ? actionMap[state.filterAction] : '',
+      ].filter(Boolean).join(' · ');
+      activeChip = `<button type="button" class="dob-filter-btn" data-reset="1" aria-pressed="true">${esc(parts)}（${filtered.length}）× 重置</button>`;
+    }
+
+    els.detailFilters.innerHTML = `
+      <button type="button" class="dob-filter-btn" data-fbrand="ALL" aria-pressed="${isAll}">全部（${allItems.length}）</button>
+      <button type="button" class="dob-filter-btn" data-fbrand="OEDRO" aria-pressed="${isOe}">OEDRO（${allItems.filter((x) => x.brand === 'OEDRO').length}）</button>
+      <button type="button" class="dob-filter-btn" data-fbrand="Cozeware" aria-pressed="${isCz}">Cozeware（${allItems.filter((x) => x.brand === 'Cozeware').length}）</button>
+      ${activeChip}
+    `;
+
+    if (!filtered.length) {
+      els.detailList.innerHTML = '<div class="dob-empty">该筛选条件下暂无实录动作。</div>';
+      return;
+    }
+
+    els.detailList.innerHTML = filtered.map((it) => {
+      const bCls = it.brand === 'OEDRO' ? 'is-oe' : 'is-cz';
+      const linkHtml = it.url
+        ? `<a class="dob-item-link" href="${esc(it.url)}" target="_blank" rel="noopener">打开原帖 ↗</a>`
+        : '<span class="dob-tag-act">无公开链接</span>';
+      return `<div class="dob-item">
+        <time class="dob-item-time">${esc(it.time || '--:--')}</time>
+        <div class="dob-item-tags">
+          <span class="dob-tag-brand ${bCls}">${esc(it.brand)}</span>
+          <span class="dob-tag-plat">${esc(it.platform)}</span>
+          <span class="dob-tag-act">${esc(it.actionLabel)}</span>
+        </div>
+        <div class="dob-item-summary">${esc(it.summary)}</div>
+        ${linkHtml}
+      </div>`;
+    }).join('');
+  }
+
+  function renderHeatmap() {
+    const data = state.data;
+    // Last 7 complete days ending yesterday (plus today if fewer)
+    const dates = data.dates.filter((d) => d <= data.yesterday).slice(-7);
+    els.heatmap.innerHTML = data.brands.map((brand) => {
+      const ths = dates.map((d) => `<th>${esc(shortDate(d))}</th>`).join('');
+      const trs = data.platforms.map((plat) => {
+        const tds = dates.map((d) => {
+          const p = data.days[d].brands[brand].platforms[plat];
+          const sel = d === state.selectedDate ? ' is-selected' : '';
+          return `<td>
+            <button type="button" class="dob-hm-cell st-${esc(p.status)}${sel}"
+              data-hm-date="${esc(d)}" data-hm-brand="${esc(brand)}" data-hm-plat="${esc(plat)}"
+              title="${esc(`${d} ${brand} ${plat}：${p.total}/${p.target_total}（${statusText(p.status)}）`)}">
+              ${p.total}
+            </button>
+          </td>`;
+        }).join('');
+        return `<tr><td>${esc(plat)}</td>${tds}</tr>`;
+      }).join('');
+      return `<div class="dob-hm-card">
+        <h3>${esc(brand)} 近 7 个完整日</h3>
+        <table class="dob-hm-table">
+          <thead><tr><th>平台</th>${ths}</tr></thead>
+          <tbody>${trs}</tbody>
+        </table>
+      </div>`;
+    }).join('');
+  }
+
+  function renderAll() {
+    renderDateBar();
+    renderAlerts();
+    renderBrandMatrix('OEDRO', els.oeMatrix, els.oeTotal);
+    renderBrandMatrix('Cozeware', els.czMatrix, els.czTotal);
+    renderDetails();
+    renderHeatmap();
+  }
+
+  function bindEvents() {
+    els.dates.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-date]');
+      if (!btn) return;
+      state.selectedDate = btn.dataset.date;
+      state.filterBrand = 'ALL';
+      state.filterPlatform = 'ALL';
+      state.filterAction = 'ALL';
+      renderAll();
+    });
+
+    els.alerts.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-jump-brand]');
+      if (!btn) return;
+      const brand = btn.dataset.jumpBrand;
+      const plat = btn.dataset.jumpPlat;
+      state.filterBrand = brand;
+      state.filterPlatform = plat;
+      state.filterAction = 'ALL';
+      renderAll();
+      const target = document.getElementById(brand === 'OEDRO' ? 'sec-oedro' : 'sec-cozeware');
+      target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    const onMatrixClick = (e) => {
+      const btn = e.target.closest('button[data-brand]');
+      if (!btn || btn.disabled) return;
+      const { brand, plat, action } = btn.dataset;
+      if (
+        state.filterBrand === brand &&
+        state.filterPlatform === plat &&
+        state.filterAction === action
+      ) {
+        state.filterBrand = 'ALL';
+        state.filterPlatform = 'ALL';
+        state.filterAction = 'ALL';
+      } else {
+        state.filterBrand = brand;
+        state.filterPlatform = plat;
+        state.filterAction = action;
+      }
+      renderAll();
+      els.detailSection?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    };
+    els.oeMatrix.addEventListener('click', onMatrixClick);
+    els.czMatrix.addEventListener('click', onMatrixClick);
+
+    els.detailFilters.addEventListener('click', (e) => {
+      const btn = e.target.closest('button');
+      if (!btn) return;
+      if (btn.dataset.reset) {
+        state.filterBrand = 'ALL';
+        state.filterPlatform = 'ALL';
+        state.filterAction = 'ALL';
+      } else if (btn.dataset.fbrand) {
+        state.filterBrand = btn.dataset.fbrand;
+        state.filterPlatform = 'ALL';
+        state.filterAction = 'ALL';
+      }
+      renderAll();
+    });
+
+    els.heatmap.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-hm-date]');
+      if (!btn) return;
+      state.selectedDate = btn.dataset.hmDate;
+      state.filterBrand = btn.dataset.hmBrand;
+      state.filterPlatform = btn.dataset.hmPlat;
+      state.filterAction = 'ALL';
+      renderAll();
+      els.detailSection?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  }
+
+  async function init() {
+    try {
+      const res = await fetch(`${DATA_URL}?v=${Date.now()}`, { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      state.data = data;
+      state.selectedDate = data.default_date || data.yesterday || data.dates[data.dates.length - 1];
+      const gen = String(data.generated_at || '').replace('T', ' ').slice(0, 16);
+      const okSources = (data.sources || []).filter((s) => s.ok).length;
+      els.clock.textContent = `数据更新于 ${gen}（北京时间） · 已汇总 ${okSources} 路实录台账`;
+      els.app.hidden = false;
+      bindEvents();
+      renderAll();
+    } catch (err) {
+      els.clock.textContent = '数据读取失败';
+      els.error.textContent = `无法加载每日动作数据（${err.message}），请刷新重试。`;
+      els.error.hidden = false;
+    }
+  }
+
+  init();
+})();
