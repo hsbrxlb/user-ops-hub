@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta name="x-apple-disable-message-reformatting"/>
+<meta content="light dark" name="color-scheme"/>
+<meta content="light dark" name="supported-color-schemes"/>
+<title>Vote on our 2027 OEDRO merch and get your quote printed</title>
+<!--[if mso]>
+<noscript>
+<xml>
+<o:OfficeDocumentSettings>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml>
+</noscript>
+<![endif]-->
+<style>
+html, body { margin:0; padding:0; }
+table { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; }
+img { border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; }
+a { text-decoration:underline; }
+a:focus-visible { outline:2px solid #E85D04; outline-offset:3px; }
+@media only screen and (max-width:520px) {
+  .email-shell { padding:0 !important; }
+  .email-container { width:100% !important; }
+  .email-pad { padding-left:20px !important; padding-right:20px !important; }
+  .email-headline { font-size:28px !important; line-height:1.15 !important; }
+  .brand-logo { width:112px !important; height:auto !important; }
+  .stack-col { display:block !important; width:100% !important; padding-bottom:12px !important; }
+  .stack-spacer { display:none !important; }
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#121417;color:#f3f1ea;font-family:Arial,Helvetica,sans-serif;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;">
+<div style="display:none;font-size:1px;color:#121417;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">Pick 1 of 4 hats, 1 of 3 heavyweight tees, and drop your best garage one-liner.&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;&#847;&zwnj;&nbsp;&#8199;&shy;</div>
+
+<table bgcolor="#121417" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;background-color:#121417;" width="100%">
+<tr>
+<td align="center" class="email-shell" style="padding:20px 12px;">
+<!--[if mso]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="600" align="center"><tr><td><![endif]-->
+<table align="center" bgcolor="#1a1d21" border="0" cellpadding="0" cellspacing="0" class="email-container" role="presentation" style="width:100%;max-width:600px;background-color:#1a1d21;border:1px solid #2b3038;" width="600">
+
+  <!-- Official OEDRO Brand Header (light strip preserves dark-mark contrast) -->
+  <tr>
+    <td bgcolor="#f7f6f1" class="email-pad" style="padding:18px 34px;background-color:#f7f6f1;border-bottom:3px solid #E85D04;">
+      <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+        <tr>
+          <td align="left" valign="middle">
+            <a href="https://www.oedro.com" style="text-decoration:none;" target="_blank">
+              <img alt="OEDRO" class="brand-logo" src="https://cdn.klaviyomail.com/company/SPKUc9/images/e8cbf2c8-727a-481e-9816-0128d50b3f48.png" style="display:block;width:124px;max-width:100%;height:auto;border:0;" width="124"/>
+            </a>
+          </td>
+          <td align="right" valign="middle">
+            <a href="https://www.oedro.com" style="color:#374046;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;font-weight:700;text-decoration:none;" target="_blank">oedro.com</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- Hero Headline -->
+  <tr>
+    <td bgcolor="#1a1d21" class="email-pad" style="padding:32px 34px 18px;background-color:#1a1d21;">
+      <p style="margin:0 0 10px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.4;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#FF7A29;">2027 COMMUNITY MERCH VOTE</p>
+      <h1 class="email-headline" style="margin:0;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:33px;line-height:1.14;letter-spacing:-0.4px;color:#f5f3ec;">Vote on our 2027 OEDRO merch and get your quote printed</h1>
+    </td>
+  </tr>
+
+  <!-- Hero Visual: 4-Way Hat Comparison Sheet -->
+  <tr>
+    <td bgcolor="#1a1d21" class="email-pad" style="padding:6px 34px 18px;background-color:#1a1d21;">
+      <a href="https://discord.gg/HUKBUEdQ4H" style="display:block;text-decoration:none;" target="_blank">
+        <img alt="Four 2027 OEDRO hat candidates side by side: 01 Charcoal Mesh Trucker, 02 Matte Black Dad Cap, 03 Washed Olive Field Cap, and 04 Vintage Charcoal Snapback." src="https://hsbrxlb.github.io/user-ops-hub/r/3791e9d3057e216a/img/hats_4way_vote.jpg" style="display:block;width:100%;max-width:532px;height:auto;border:1px solid #2e343d;border-radius:8px;" width="532"/>
+      </a>
+    </td>
+  </tr>
+
+  <!-- Core Body Copy -->
+  <tr>
+    <td bgcolor="#1a1d21" class="email-pad" style="padding:6px 34px 18px;background-color:#1a1d21;color:#e5e3dc;">
+      <p style="margin:0 0 15px;font-size:16px;line-height:1.65;color:#f3f1ea;">Hey OEDRO crew,</p>
+      <p style="margin:0 0 15px;font-size:16px;line-height:1.65;color:#e0ded6;">Before we kick off production on our 2027 community merch run, we want real owners making the call! Take 30 seconds in our Discord to vote on 4 hat styles and 3 heavyweight tee back prints, and leave a quick 1-line reason for your pick to enter our 5-winner draw for a free winning hat or tee.</p>
+    </td>
+  </tr>
+
+  <!-- Secondary Visual: 3-Up Heavyweight Tees -->
+  <tr>
+    <td bgcolor="#1a1d21" class="email-pad" style="padding:0 34px 18px;background-color:#1a1d21;">
+      <a href="https://discord.gg/HUKBUEdQ4H" style="display:block;text-decoration:none;" target="_blank">
+        <img alt="Three 2027 OEDRO heavyweight tee back print candidates: A Topographic Trail Map, B Vintage Workshop Blueprint, and C Built For The Long Haul." src="https://hsbrxlb.github.io/user-ops-hub/r/3791e9d3057e216a/img/tees_3way_vote.jpg" style="display:block;width:100%;max-width:532px;height:auto;border:1px solid #2e343d;border-radius:8px;" width="532"/>
+      </a>
+    </td>
+  </tr>
+
+  <!-- Garage Quote Callout Card -->
+  <tr>
+    <td bgcolor="#1a1d21" class="email-pad" style="padding:0 34px 24px;background-color:#1a1d21;">
+      <table bgcolor="#23272d" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;background-color:#23272d;border:1px solid #343b45;border-radius:8px;" width="100%">
+        <tr>
+          <td style="padding:18px 20px 14px;">
+            <p style="margin:0 0 8px;font-size:15px;line-height:1.4;font-weight:700;color:#FF7A29;">Get your garage quote printed</p>
+            <p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#e0ded6;">Got a garage one-liner funnier than "I'll wash it when it rains" or "Truck bed full of maybe later"? Drop your original line in our Discord thread! We'll print 2 to 3 winning quotes on our 2027 bumper stickers and white tea air fresheners with your Discord handle on the back. Winning writers get an immediate $20 OEDRO store voucher right when winners are announced, plus the full 2027 merch kit shipped free when production lands.</p>
+            <a href="https://discord.gg/HUKBUEdQ4H" style="display:block;text-decoration:none;" target="_blank">
+              <img alt="Sample OEDRO matte vinyl stickers and hanging white tea car air freshener with community garage quotes." src="https://hsbrxlb.github.io/user-ops-hub/r/3791e9d3057e216a/img/quote_examples.jpg" style="display:block;width:100%;max-width:492px;height:auto;border-radius:6px;border:1px solid #353c46;" width="492"/>
+            </a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- Primary Burnt-Orange CTA -->
+  <tr>
+    <td bgcolor="#1a1d21" class="email-pad" style="padding:0 34px 28px;background-color:#1a1d21;">
+      <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+        <tr>
+          <td align="center" bgcolor="#E85D04" style="background-color:#E85D04;border-radius:999px;mso-padding-alt:15px 22px;">
+            <a href="https://discord.gg/HUKBUEdQ4H" style="display:block;padding:15px 22px;border:1px solid #E85D04;border-radius:999px;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.35;font-weight:700;text-decoration:none;mso-padding-alt:0;" target="_blank">Vote and submit your quote in Discord</a>
+          </td>
+        </tr>
+      </table>
+      <p style="margin:14px 0 18px;font-size:13.5px;line-height:1.55;color:#a8b0b8;">Or open the invite link directly:<br/><a href="https://discord.gg/HUKBUEdQ4H" style="color:#FF8C42;text-decoration:underline;overflow-wrap:anywhere;" target="_blank">https://discord.gg/HUKBUEdQ4H</a></p>
+      <p style="margin:0 0 16px;font-size:15.5px;line-height:1.65;color:#e0ded6;">Thanks for helping us build gear worth wearing and hauling,<br/>Oli and the OEDRO crew</p>
+      <p style="margin:0;font-size:13px;line-height:1.55;color:#9ea6ae;"><a href="https://www.oedro.com/pages/2027-merch-vote-rules" style="color:#c7ccd2;text-decoration:underline;" target="_blank">Full official rules</a></p>
+    </td>
+  </tr>
+
+  <!-- Klaviyo Footer -->
+  <tr>
+    <td bgcolor="#14171a" class="email-pad" style="padding:20px 34px 24px;border-top:1px solid #2b3038;background-color:#14171a;">
+      <p style="margin:0 0 10px;font-size:12px;line-height:1.7;color:#9aa2aa;">You're getting this because you bought from or subscribed to OEDRO. Not for you? Unsubscribe below, no hard feelings.</p>
+      <p style="margin:0 0 10px;font-size:12px;line-height:1.7;color:#9aa2aa;">{{ organization.name }}<br/>{{ organization.full_address }}</p>
+      <p style="margin:0;font-size:12px;line-height:1.7;color:#9aa2aa;">{% unsubscribe %}</p>
+    </td>
+  </tr>
+
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td>
+</tr>
+</table>
+</body>
+</html>
