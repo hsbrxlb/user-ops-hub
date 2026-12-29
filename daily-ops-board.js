@@ -108,6 +108,8 @@
 
     els.alerts.innerHTML = data.brands.map((brand) => {
       const bdata = day.brands[brand];
+      const bmeta = (data.brand_meta && data.brand_meta[brand]) || {};
+      const isHandoff = bmeta.status === 'handoff';
       const isOe = brand === 'OEDRO';
       let okCnt = 0;
       let lowCnt = 0;
@@ -121,32 +123,38 @@
         else if (st === 'over') overCnt += 1;
       });
 
-      const chips = bdata.gaps.length
-        ? bdata.gaps.map((g) => {
-            const parts = [];
-            (g.over || []).forEach((o) => parts.push(`${o.label} ${o.actual}/${o.max} 超限`));
-            (g.missing || []).forEach((m) => parts.push(`${m.label} 0/${m.target}`));
-            (g.low || []).forEach((l) => parts.push(`${l.label} ${l.actual}/${l.target}`));
-            const cls = g.status === 'over' ? 'is-over' : g.status === 'miss' ? 'is-miss' : 'is-low';
-            const tag = statusText(g.status);
-            return `<button type="button" class="dob-gap-chip ${cls}" data-jump-brand="${esc(brand)}" data-jump-plat="${esc(g.platform)}">
-              <span>${esc(platDisplayName(g.platform, true))}</span>
-              <span>${esc(parts.join(' · ') || tag)}</span>
-            </button>`;
-          }).join('')
-        : '<span class="dob-gap-chip is-ok">全部平台达成目标</span>';
+      const chips = isHandoff
+        ? `<span class="dob-gap-chip is-handoff">${esc(bmeta.badge || '月底交出 · 不计日常缺口')}</span>`
+        : bdata.gaps.length
+          ? bdata.gaps.map((g) => {
+              const parts = [];
+              (g.over || []).forEach((o) => parts.push(`${o.label} ${o.actual}/${o.max} 超限`));
+              (g.missing || []).forEach((m) => parts.push(`${m.label} 0/${m.target}`));
+              (g.low || []).forEach((l) => parts.push(`${l.label} ${l.actual}/${l.target}`));
+              const cls = g.status === 'over' ? 'is-over' : g.status === 'miss' ? 'is-miss' : 'is-low';
+              const tag = statusText(g.status);
+              return `<button type="button" class="dob-gap-chip ${cls}" data-jump-brand="${esc(brand)}" data-jump-plat="${esc(g.platform)}">
+                <span>${esc(platDisplayName(g.platform, true))}</span>
+                <span>${esc(parts.join(' · ') || tag)}</span>
+              </button>`;
+            }).join('')
+          : '<span class="dob-gap-chip is-ok">全部平台达成目标</span>';
+
+      const scoreHtml = isHandoff
+        ? `<span class="dob-kpi-num">${bdata.total}</span>
+           <span>条实录</span>
+           <span class="dob-stat-handoff">不计缺口</span>`
+        : `<span class="dob-kpi-num">${bdata.total}</span>
+           <span>条实录</span>
+           <span class="dob-stat-ok">${okCnt}达标</span>
+           <span class="dob-stat-low">${lowCnt}偏少</span>
+           <span class="dob-stat-miss">${missCnt}漏做</span>
+           ${overCnt > 0 ? `<span class="dob-stat-over">${overCnt}超限</span>` : ''}`;
 
       return `<article class="dob-alert-panel ${isOe ? 'is-oe' : 'is-cz'}">
         <div class="dob-alert-top">
           <span class="dob-alert-brand">${esc(brand)}</span>
-          <div class="dob-alert-score">
-            <span class="dob-kpi-num">${bdata.total}</span>
-            <span>条实录</span>
-            <span class="dob-stat-ok">${okCnt}达标</span>
-            <span class="dob-stat-low">${lowCnt}偏少</span>
-            <span class="dob-stat-miss">${missCnt}漏做</span>
-            ${overCnt > 0 ? `<span class="dob-stat-over">${overCnt}超限</span>` : ''}
-          </div>
+          <div class="dob-alert-score">${scoreHtml}</div>
         </div>
         <div class="dob-gap-chips">${chips}</div>
       </article>`;
@@ -156,7 +164,11 @@
   function renderBrandMatrix(brand, container, totalEl) {
     const data = state.data;
     const bdata = data.days[state.selectedDate].brands[brand];
-    totalEl.textContent = `实录 ${bdata.total} 条 / 日目标 ${bdata.target_total} 条`;
+    const bmeta = (data.brand_meta && data.brand_meta[brand]) || {};
+    const isHandoff = bmeta.status === 'handoff';
+    totalEl.textContent = isHandoff
+      ? `实录 ${bdata.total} 条 · ${bmeta.badge || '月底交出 · 不计日常缺口'}`
+      : `实录 ${bdata.total} 条 / 日目标 ${bdata.target_total} 条`;
 
     const headers = `<tr>
       <th>平台</th>
@@ -231,7 +243,11 @@
       </article>`;
     }).join('');
 
-    container.innerHTML = `<table class="dob-table"><thead>${headers}</thead><tbody>${rows}</tbody></table>
+    const ruleHtml = bmeta.discord_rule
+      ? `<p class="dob-rule-note">${esc(bmeta.discord_rule)}</p>`
+      : '';
+
+    container.innerHTML = `${ruleHtml}<table class="dob-table"><thead>${headers}</thead><tbody>${rows}</tbody></table>
       <div class="dob-mobile-list">${mobileCards}</div>`;
   }
 

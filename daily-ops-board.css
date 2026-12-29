@@ -243,6 +243,18 @@
   font-weight: 700;
 }
 
+.dob-stat-handoff {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.dob-rule-note {
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
 .dob-gap-chips {
   display: flex;
   flex-wrap: wrap;
@@ -289,7 +301,14 @@
   cursor: default;
 }
 
-.dob-gap-chip:not(.is-ok):hover {
+.dob-gap-chip.is-handoff {
+  background: var(--surface-sunken);
+  color: var(--text-secondary);
+  border-color: var(--border-strong);
+  cursor: default;
+}
+
+.dob-gap-chip:not(.is-ok):not(.is-handoff):hover {
   transform: translateY(-1px);
   box-shadow: var(--shadow-1);
 }
