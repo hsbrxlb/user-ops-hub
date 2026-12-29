@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315181c'/%3E%3Crect x='4' y='24' width='24' height='4' rx='2' fill='%23d94e04'/%3E%3Ctext x='16' y='19' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='14' fill='%23f4f2eb'%3EOE%3C/text%3E%3C/svg%3E">
-<title>OEDRO 2027 社群共创周边投票与车库金句赛 · 发布审稿包</title>
+<title>OEDRO 2027 棒球帽投票</title>
 <style>
 :root {
   --bg: #f4f3ee;
@@ -20,10 +20,13 @@
   --accent-hover: #b84000;
   --accent-soft: #fff2eb;
   --radius: 12px;
-  --sidebar-w: 224px;
+  --sidebar-w: 212px;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
 body {
   margin: 0;
   background: var(--bg);
@@ -39,41 +42,33 @@ a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-/* Top Workshop Header */
+/* Header */
 .hero {
   background: var(--dark);
   color: #f4f2eb;
   border-bottom: 3px solid var(--accent);
 }
 .hero-inner {
-  max-width: 1240px;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 28px 24px 26px;
-}
-.hero-kicker {
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #ff853d;
-  margin: 0 0 8px;
+  padding: 28px 24px 24px;
 }
 .hero h1 {
   margin: 0 0 10px;
   font-size: clamp(24px, 3vw, 34px);
-  line-height: 1.2;
+  line-height: 1.22;
   letter-spacing: -0.02em;
 }
 .hero-lead {
   margin: 0 0 18px;
-  color: #cfd4dc;
-  max-width: 780px;
+  color: #d1d6de;
+  max-width: 760px;
   font-size: 16px;
 }
 .hero-facts {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 24px;
+  gap: 10px 28px;
   padding-top: 14px;
   border-top: 1px solid var(--dark-border);
   font-size: 14px;
@@ -87,7 +82,7 @@ a:hover { text-decoration: underline; }
   position: sticky;
   top: 0;
   z-index: 40;
-  background: #ffffff;
+  background: var(--surface);
   border-bottom: 1px solid var(--border);
   padding: 10px 16px;
 }
@@ -127,7 +122,7 @@ a:hover { text-decoration: underline; }
 
 /* Main Shell + Sticky Sidebar */
 .shell {
-  max-width: 1240px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 28px 24px 64px;
   display: grid;
@@ -173,6 +168,7 @@ a:hover { text-decoration: underline; }
   scroll-margin-top: 24px;
   margin-bottom: 44px;
 }
+.section:last-child { margin-bottom: 0; }
 .section-head {
   display: flex;
   flex-wrap: wrap;
@@ -189,12 +185,8 @@ a:hover { text-decoration: underline; }
   line-height: 1.3;
   letter-spacing: -0.01em;
 }
-.section-meta {
-  font-size: 14px;
-  color: var(--ink-muted);
-}
 
-/* Dark Gallery Frame for Product Shots */
+/* Gallery */
 .sheet-card {
   background: var(--dark);
   border: 1px solid var(--dark-border);
@@ -209,6 +201,7 @@ a:hover { text-decoration: underline; }
   border: 0;
   background: transparent;
   text-align: left;
+  cursor: zoom-in;
 }
 .sheet-trigger img {
   width: 100%;
@@ -231,15 +224,9 @@ a:hover { text-decoration: underline; }
   font-size: 14px;
 }
 
-/* Grids */
 .grid-4 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-}
-.grid-3 {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
 }
 .item-card {
@@ -256,6 +243,7 @@ a:hover { text-decoration: underline; }
   border: 0;
   background: var(--dark);
   position: relative;
+  cursor: zoom-in;
 }
 .item-card .code-tag {
   position: absolute;
@@ -283,55 +271,7 @@ a:hover { text-decoration: underline; }
   color: #c2c8d1;
 }
 
-/* Quote & Prize Track Strip */
-.track-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  margin-top: 18px;
-}
-.track-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 18px 20px;
-}
-.track-card h3 {
-  margin: 0 0 8px;
-  font-size: 17px;
-  color: var(--ink);
-}
-.track-card p {
-  margin: 0;
-  font-size: 15px;
-  color: var(--ink-muted);
-}
-
-/* Channel Tabs */
-.tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 18px;
-}
-.tab-btn {
-  padding: 9px 16px;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--ink);
-  font-size: 14px;
-  font-weight: 600;
-}
-.tab-btn[aria-selected="true"] {
-  background: var(--dark);
-  border-color: var(--dark);
-  color: #ffffff;
-}
-.tab-panel { display: none; }
-.tab-panel.active { display: block; }
-
-/* Channel Preview Cards */
+/* Discord Preview Card */
 .channel-card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -343,13 +283,24 @@ a:hover { text-decoration: underline; }
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 10px 16px;
   padding: 14px 18px;
   background: #faf9f5;
   border-bottom: 1px solid var(--border);
 }
+.channel-title-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+}
 .channel-head strong { font-size: 16px; }
 .channel-head span { font-size: 14px; color: var(--ink-muted); }
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
 .copy-btn {
   padding: 8px 14px;
   border-radius: 8px;
@@ -358,27 +309,17 @@ a:hover { text-decoration: underline; }
   color: #ffffff;
   font-size: 14px;
   font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
 }
-.copy-btn:hover { background: var(--accent-hover); }
+.copy-btn:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
 .copy-btn.secondary {
   background: #ffffff;
   color: var(--ink);
   border-color: var(--border);
 }
-.copy-btn.secondary:hover { background: var(--bg); }
+.copy-btn.secondary:hover { background: var(--bg); border-color: #c7c4ba; }
 
-.copy-box {
-  padding: 18px;
-  white-space: pre-wrap;
-  font-family: inherit;
-  font-size: 15px;
-  line-height: 1.65;
-  color: var(--ink);
-  margin: 0;
-  border-bottom: 1px solid var(--border);
-}
-
-/* Discord Mockup */
 .dc-mock {
   background: #313338;
   color: #dbdee1;
@@ -388,11 +329,11 @@ a:hover { text-decoration: underline; }
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 .dc-avatar {
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
   border-radius: 50%;
   background: var(--accent);
   color: #ffffff;
@@ -401,150 +342,77 @@ a:hover { text-decoration: underline; }
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
+}
+.dc-author-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
 }
 .dc-name { font-weight: 700; color: #ffffff; font-size: 15px; }
-.dc-time { font-size: 14px; color: #949ba4; margin-left: 6px; }
+.dc-time { font-size: 14px; color: #949ba4; }
 .dc-text {
   white-space: pre-wrap;
   font-size: 15px;
-  line-height: 1.55;
-  margin: 0 0 16px;
-}
-.dc-polls {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 14px;
+  line-height: 1.6;
+  margin: 0 0 18px;
 }
 .dc-poll {
   background: #2b2d31;
   border: 1px solid #3f4147;
   border-radius: 10px;
-  padding: 14px;
+  padding: 16px;
+  max-width: 560px;
 }
-.dc-poll h4 {
-  margin: 0 0 10px;
-  font-size: 15px;
+.dc-poll-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin-bottom: 12px;
+}
+.dc-poll h3 {
+  margin: 0;
+  font-size: 16px;
   color: #ffffff;
+}
+.dc-poll-meta {
+  font-size: 14px;
+  color: #949ba4;
 }
 .dc-opt {
   background: #1e1f22;
   border: 1px solid #3f4147;
   border-radius: 8px;
-  padding: 9px 12px;
-  font-size: 14px;
+  padding: 10px 14px;
+  font-size: 15px;
   color: #e3e5e8;
   margin-bottom: 8px;
 }
 .dc-opt:last-child { margin-bottom: 0; }
-.dc-thread {
-  margin-top: 14px;
-  padding: 12px 14px;
-  background: #2b2d31;
-  border-left: 3px solid var(--accent);
-  border-radius: 0 8px 8px 0;
-  font-size: 14px;
-}
 
-/* IG Carousel Preview */
-.ig-wrap {
-  padding: 18px;
-  display: grid;
-  grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
-  gap: 20px;
-  align-items: start;
-}
-.ig-stage {
-  background: var(--dark);
-  border-radius: 10px;
-  overflow: hidden;
-  border: 1px solid var(--dark-border);
-}
-.ig-slide-box {
-  position: relative;
-  background: var(--dark);
-}
-.ig-slide-box img {
-  width: 100%;
-  height: auto;
-}
-.ig-controls {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 10px 14px;
-  background: var(--dark-card);
-  color: #ffffff;
-  font-size: 14px;
-}
-.ig-nav-btn {
-  padding: 6px 12px;
-  border-radius: 6px;
-  border: 1px solid #48505c;
-  background: #2b313a;
-  color: #ffffff;
-  font-size: 14px;
-  font-weight: 600;
-}
-.ig-nav-btn:hover { background: var(--accent); border-color: var(--accent); }
-.ig-subbox {
-  background: #faf9f5;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 12px 14px;
-  margin-top: 12px;
-  font-size: 14px;
-}
-
-/* EDM Preview Frame */
-.edm-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 12px 18px;
-  background: #faf9f5;
-  border-bottom: 1px solid var(--border);
-}
-.edm-mode-group { display: flex; gap: 8px; }
-.edm-frame-wrap {
-  background: #121417;
-  padding: 20px 12px;
-  display: flex;
-  justify-content: center;
-}
-.edm-frame {
-  width: 100%;
-  max-width: 640px;
-  height: 760px;
-  border: 1px solid #2e343d;
-  border-radius: 8px;
-  background: #121417;
-}
-.edm-frame.mobile-view { max-width: 390px; }
-
-/* Rules Box */
+/* Concise 4-Line Rules Box */
 .rules-box {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
 }
-.rules-body {
-  padding: 22px 24px;
+.rules-list {
+  list-style: none;
+  margin: 0;
+  padding: 8px 22px;
 }
-.rules-body h3 {
-  margin: 18px 0 6px;
-  font-size: 17px;
-  color: var(--ink);
-}
-.rules-body h3:first-child { margin-top: 0; }
-.rules-body p {
-  margin: 0 0 10px;
+.rules-list li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
   font-size: 15px;
-  color: #2f353d;
+  line-height: 1.6;
+  color: #262b32;
 }
+.rules-list li:last-child { border-bottom: 0; }
 
 /* Lightbox */
 .lb-backdrop {
@@ -577,6 +445,8 @@ a:hover { text-decoration: underline; }
   color: #ffffff;
   font-size: 15px;
   font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 .lb-close:hover, .lb-arrow:hover {
   background: var(--accent);
@@ -615,14 +485,12 @@ a:hover { text-decoration: underline; }
   }
   .toc-aside { display: none; }
   .section { scroll-margin-top: 72px; }
-  .grid-3 { grid-template-columns: 1fr; }
-  .ig-wrap { grid-template-columns: 1fr; }
-  .dc-polls { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
   .grid-4 { grid-template-columns: 1fr; }
-  .track-grid { grid-template-columns: 1fr; }
   .hero-inner { padding: 22px 16px 20px; }
+  .dc-mock { padding: 16px; }
+  .rules-list { padding: 6px 16px; }
   .lb-stage { flex-direction: column; }
   .lb-img { max-height: 66vh; }
 }
@@ -632,13 +500,12 @@ a:hover { text-decoration: underline; }
 
 <header class="hero">
   <div class="hero-inner">
-    <p class="hero-kicker">OEDRO 2027 Community Co-Creation</p>
-    <h1>2027 社群共创周边投票与车库金句赛 · 完整发布审稿包</h1>
-    <p class="hero-lead">承接 12/29–12/31 问卷冲刺后的开年第一波社群共创：4 款帽型投票、3 款重磅短袖后背印花投票、车主金句征集，5 天定稿后直接对接 200 套大货下单。</p>
+    <h1>OEDRO 2027 棒球帽投票</h1>
+    <p class="hero-lead">让 Discord 群友一起挑出 2027 年要做的 OEDRO 帽子款式，把群里气氛聊热。本周直接发进 Discord，选定款式后下单做 200 顶，从大货里留出最多 3 顶送给留言最用心的群友。</p>
     <div class="hero-facts">
-      <span><strong>拟发窗口</strong>：2027-01-02 至 01-07（5 天投票）</span>
-      <span><strong>投票标的</strong>：帽型 01–04 · 短袖 A–C · 车贴与香薰金句</span>
-      <span><strong>激励设置</strong>：金句 2–3 名（$20 立发券 + 定制整套）· 投票抽奖 5 名（帽或短袖）</span>
+      <span><strong>渠道</strong>：OEDRO Discord</span>
+      <span><strong>时间</strong>：2026-12-29 当周直发，投票开放 5 天</span>
+      <span><strong>奖品</strong>：从 200 顶大货留出最多 3 顶（$0 额外发券）</span>
     </div>
   </div>
 </header>
@@ -659,376 +526,137 @@ a:hover { text-decoration: underline; }
 
   <main class="main-col">
 
-    <!-- 1. Hat 4-Way Vote -->
-    <section class="section" id="hat-vote" data-toc="帽型 4 选 1">
+    <!-- 1. 4-Hat Visual Gallery -->
+    <section class="section" id="hat-vote" data-toc="4 款帽子图样">
       <div class="section-head">
-        <h2>帽型 4 选 1（Hat 01–04）</h2>
+        <h2>4 款帽子图样</h2>
       </div>
 
       <div class="sheet-card">
-        <button type="button" class="sheet-trigger" data-lb="0" aria-label="放大查看帽型 4 选 1 投票汇总图">
-          <img src="img/hats_4way_vote.jpg" width="1600" height="1884" alt="OEDRO 2027 帽型 4 选 1 对比图：01 炭灰网帽、02 哑黑老爹帽、03 水洗橄榄绿户外帽、04 做旧炭灰平檐帽">
+        <button type="button" class="sheet-trigger" data-lb="0" aria-label="放大查看 4 款帽子对比合图">
+          <img src="img/hats_4way_vote.jpg" width="1600" height="1884" alt="OEDRO 2027 棒球帽 4 选 1 对比图：01 炭灰网帽、02 哑黑老爹帽、03 水洗橄榄绿户外帽、04 复古水洗炭灰帽">
         </button>
         <div class="sheet-bar">
-          <span>2×2 投票汇总主图（<code>hats_4way_vote.png</code> · 直接用于 Discord 与社媒首图）</span>
-          <span class="zoom-hint">点击查看大图</span>
+          <span>2×2 合图（随 Discord 投票帖一起发出）</span>
+          <span class="zoom-hint">点击看大图</span>
         </div>
       </div>
 
       <div class="grid-4">
         <article class="item-card">
-          <button type="button" class="img-btn" data-lb="1">
+          <button type="button" class="img-btn" data-lb="1" aria-label="放大查看 01 Charcoal Mesh Trucker">
             <span class="code-tag">01</span>
             <img src="img/hat_01.jpg" width="1152" height="1152" alt="01 炭灰卡车网帽，正面黑橘山脉织章">
           </button>
           <div class="item-body">
             <h3>Charcoal Mesh Trucker</h3>
-            <p>炭灰水洗棉前片配透气网布，黑底焦糖橘山脊织章。</p>
+            <p>炭灰水洗棉前片配网布后片，黑底焦糖橘山脊织章。</p>
           </div>
         </article>
 
         <article class="item-card">
-          <button type="button" class="img-btn" data-lb="2">
+          <button type="button" class="img-btn" data-lb="2" aria-label="放大查看 02 Matte Black Dad Cap">
             <span class="code-tag">02</span>
             <img src="img/hat_02.jpg" width="1152" height="1152" alt="02 哑黑重磅纯棉软顶老爹帽，同色 3D 立体刺绣 OEDRO">
           </button>
           <div class="item-body">
             <h3>Matte Black Dad Cap</h3>
-            <p>哑黑重磅纯棉软顶帽，低饱和黑底同色 3D 立体字绣。</p>
+            <p>哑黑重磅纯棉软顶，同色 3D 立体 OEDRO 刺绣。</p>
           </div>
         </article>
 
         <article class="item-card">
-          <button type="button" class="img-btn" data-lb="3">
+          <button type="button" class="img-btn" data-lb="3" aria-label="放大查看 03 Washed Olive Field Cap">
             <span class="code-tag">03</span>
-            <img src="img/hat_03.jpg" width="1152" height="1152" alt="03 水洗橄榄绿户外帽，深棕仿皮压印 OEDRO 标">
+            <img src="img/hat_03.jpg" width="1152" height="1152" alt="03 水洗橄榄绿户外帽，深棕压印皮标 OEDRO">
           </button>
           <div class="item-body">
             <h3>Washed Olive Field Cap</h3>
-            <p>水洗橄榄绿帆布棉与做旧铜扣眼，深棕皮标压印字标。</p>
+            <p>水洗橄榄绿帆布配做旧铜扣眼，深棕压印皮标。</p>
           </div>
         </article>
 
         <article class="item-card">
-          <button type="button" class="img-btn" data-lb="4">
+          <button type="button" class="img-btn" data-lb="4" aria-label="放大查看 04 Vintage Charcoal Snapback">
             <span class="code-tag">04</span>
             <img src="img/hat_04.jpg" width="1152" height="1152" alt="04 复古水洗炭灰帽，橘白双色 OEDRO GARAGE 刺绣徽章">
           </button>
           <div class="item-body">
             <h3>Vintage Charcoal Snapback</h3>
-            <p>复古水洗炭灰廓形帽，焦糖橘配暖白 OEDRO GARAGE 绣章。</p>
+            <p>复古水洗炭灰帽身，橘白双色 OEDRO GARAGE 绣章。</p>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- 2. Tee 3-Way Vote -->
-    <section class="section" id="tee-vote" data-toc="短袖 3 选 1">
+    <!-- 2. Discord Post + Native 4-Option Poll -->
+    <section class="section" id="discord-post" data-toc="Discord 发帖与投票">
       <div class="section-head">
-        <h2>230g 重磅短袖后背印花 3 选 1（Tee A–C）</h2>
+        <h2>Discord 发帖与投票</h2>
       </div>
 
-      <div class="sheet-card">
-        <button type="button" class="sheet-trigger" data-lb="5" aria-label="放大查看 230g 重磅短袖 3 选 1 横向对比图">
-          <img src="img/tees_3way_vote.jpg" width="1600" height="830" alt="OEDRO 2027 重磅短袖后背印花 3 选 1 横向对比条：A 等高线皮卡、B 复古车间蓝图、C 极简胸标配长途标语">
-        </button>
-        <div class="sheet-bar">
-          <span>3 联横向对比图（<code>tees_3way_vote.png</code> · 适合社媒次图与邮件模块）</span>
-          <span class="zoom-hint">点击查看大图</span>
-        </div>
-      </div>
-
-      <div class="grid-3">
-        <article class="item-card">
-          <button type="button" class="img-btn" data-lb="6">
-            <span class="code-tag">A</span>
-            <img src="img/tee_A.jpg" width="1152" height="1440" alt="A 等高线地形图与越野皮卡剪影后背印花短袖">
-          </button>
-          <div class="item-body">
-            <h3>Topographic Trail Map</h3>
-            <p>山脊等高线叠加越野皮卡，暖白与焦糖橘双色印花。</p>
+      <div class="channel-card">
+        <div class="channel-head">
+          <div class="channel-title-group">
+            <strong>Discord 主帖与 4 选 1 原生投票</strong>
+            <span>发帖账号：oli.helps</span>
           </div>
-        </article>
-
-        <article class="item-card">
-          <button type="button" class="img-btn" data-lb="7">
-            <span class="code-tag">B</span>
-            <img src="img/tee_B.jpg" width="1152" height="1440" alt="B 复古车间蓝图皮卡与交叉扳手徽章后背印花短袖">
-          </button>
-          <div class="item-body">
-            <h3>Workshop Blueprint</h3>
-            <p>经典皮卡侧视线条配交叉扳手与 OEDRO GARAGE 徽章。</p>
-          </div>
-        </article>
-
-        <article class="item-card">
-          <button type="button" class="img-btn" data-lb="8">
-            <span class="code-tag">C</span>
-            <img src="img/tee_C.jpg" width="1152" height="1440" alt="C 左胸极简 OEDRO 小标配后背 BUILT FOR THE LONG HAUL 标语短袖">
-          </button>
-          <div class="item-body">
-            <h3>Built For The Long Haul</h3>
-            <p>前胸极简小字标配后背大号工业标语，日常百搭款。</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 3. Quote Mockups -->
-    <section class="section" id="quote-mockups" data-toc="金句车贴与香薰">
-      <div class="section-head">
-        <h2>车库金句征集样机（车贴 + 白茶香薰片）</h2>
-      </div>
-
-      <div class="sheet-card">
-        <button type="button" class="sheet-trigger" data-lb="9" aria-label="放大查看车库金句车贴与白茶香薰片样机图">
-          <img src="img/quote_examples.jpg" width="1536" height="864" alt="两枚哑光模切车贴与一枚皮卡尾门造型白茶香薰片实拍样机，印有示例金句 I'LL WASH IT WHEN IT RAINS 与 TRUCK BED FULL OF MAYBE LATER">
-        </button>
-        <div class="sheet-bar">
-          <span>示例金句样机（<code>quote_examples.png</code>）：哑光防水模切车贴 × 2 + 皮卡尾门白茶香薰片 × 1</span>
-          <span class="zoom-hint">点击查看大图</span>
-        </div>
-      </div>
-
-      <div class="track-grid">
-        <div class="track-card">
-          <h3>金句入选奖（2–3 名）</h3>
-          <p>帖子高赞前 10 进候选池，由团队综合趣味与印刷可读性选定 2–3 条防刷票。开奖即发 $20 官网立减券不等候，大货落地后免费寄出整套 2027 共创礼包（含印有本人金句与 Discord ID 的车贴和香薰片）。</p>
-        </div>
-        <div class="track-card">
-          <h3>投票互动奖（5 名）</h3>
-          <p>在 Discord 投完票并在跟帖留一句真实理由即可进抽签池，随机抽 5 名送出票选冠军帽或重磅短袖 1 件（自选尺码，大货完成后包邮寄达）。</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. All-Channel Previews -->
-    <section class="section" id="channel-previews" data-toc="全渠道文案与邮件">
-      <div class="section-head">
-        <h2>全渠道定稿文案与邮件模块预览</h2>
-      </div>
-
-      <div class="tabs" role="tablist" aria-label="渠道切换">
-        <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="discord">Discord 首发 + 投票</button>
-        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="instagram">Instagram 轮播</button>
-        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="facebook">Facebook</button>
-        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="x">X 主帖 + Reply 1</button>
-        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="threads">Threads</button>
-        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="edm">1 月邮件 EDM</button>
-      </div>
-
-      <!-- Discord Panel -->
-      <div class="tab-panel active" data-panel="discord">
-        <div class="channel-card">
-          <div class="channel-head">
-            <div>
-              <strong>Discord 主公告 + 双原生投票 + 金句讨论串</strong>
-              <span> · 发帖人：oli.helps</span>
-            </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <button type="button" class="copy-btn" data-copy-target="copy-dc-main">复制主公告</button>
-              <button type="button" class="copy-btn secondary" data-copy-target="copy-dc-thread">复制讨论串开场</button>
-            </div>
-          </div>
-
-          <div class="dc-mock">
-            <div class="dc-author">
-              <div class="dc-avatar">OH</div>
-              <div>
-                <span class="dc-name">oli.helps</span>
-                <span class="dc-time">Scheduled · Jan 2</span>
-              </div>
-            </div>
-            <div class="dc-text" id="copy-dc-main">Hey crew, huge thanks for hanging out with us and helping build this garage all year!
-
-Before we lock in our 2027 OEDRO community merch run, we want you calling the shots on what actually gets made. We narrowed it down to 4 hat styles and 3 heavyweight tee designs, and we also saved space on the bumper stickers and air fresheners for real one-liners straight from your garage.
-
-Here is how to jump in over the next 5 days. Vote in the 2 polls right below for your favorite hat (01 to 04) and tee (A to C), then reply in the thread with a quick line on why you picked it to get into the 5-winner merch draw.
-
-Got a funny truck or garage line that belongs on a tailgate or toolbox? Drop your original one-liner in the thread too! Think along the lines of "I'll wash it when it rains" or "Truck bed full of maybe later." We'll put 2 to 3 winning lines right onto the 2027 stickers and air fresheners with your Discord handle printed on the back, send a $20 OEDRO store voucher right when winners are announced, and ship your full merch kit free once production lands.
-
-Full details and official rules live at https://www.oedro.com/pages/2027-merch-vote-rules
-
-Really appreciate everyone helping shape this drop. Which hat and tee combo is getting your vote?</div>
-
-            <div class="dc-polls">
-              <div class="dc-poll">
-                <h4>Poll 1 · Which 2027 OEDRO hat are you actually wearing?</h4>
-                <div class="dc-opt">01 Charcoal Mesh Trucker (Mountain Patch)</div>
-                <div class="dc-opt">02 Matte Black Dad Cap (Tonal 3D Logo)</div>
-                <div class="dc-opt">03 Washed Olive Field Cap (Leather Patch)</div>
-                <div class="dc-opt">04 Vintage Charcoal Snapback (OEDRO Garage)</div>
-              </div>
-              <div class="dc-poll">
-                <h4>Poll 2 · Which 2027 heavyweight tee back print gets your vote?</h4>
-                <div class="dc-opt">A Topographic Trail Map + Pickup</div>
-                <div class="dc-opt">B Vintage Workshop Blueprint Emblem</div>
-                <div class="dc-opt">C Minimal Chest + Built For The Long Haul</div>
-              </div>
-            </div>
-
-            <div class="dc-thread">
-              <strong style="color:#ffffff;display:block;margin-bottom:4px;">Pinned Thread Starter</strong>
-              <span id="copy-dc-thread">Drop 2 things right here in this thread! Tell us in 1 quick line why you voted for your hat or tee, and drop your best original truck or garage one-liner if you want it printed on the 2027 stickers and air fresheners. Upvote the lines that genuinely make you laugh, and tell us which hat you'd grab first?</span>
-            </div>
+          <div class="btn-group">
+            <button type="button" class="copy-btn" data-copy-target="copy-dc-main">复制主帖文案</button>
+            <button type="button" class="copy-btn secondary" data-copy-target="copy-dc-poll">复制投票选项</button>
           </div>
         </div>
-      </div>
 
-      <!-- Instagram Panel -->
-      <div class="tab-panel" data-panel="instagram">
-        <div class="channel-card">
-          <div class="channel-head">
-            <div>
-              <strong>Instagram 5 图轮播（@oedroautoparts）</strong>
-              <span> · 正文引导 Link in bio，规则与 Discord 链接放首评置顶</span>
-            </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <button type="button" class="copy-btn" data-copy-target="copy-ig-caption">复制配文</button>
-              <button type="button" class="copy-btn secondary" data-copy-target="copy-ig-pin">复制置顶评论</button>
+        <div class="dc-mock">
+          <div class="dc-author">
+            <div class="dc-avatar">OH</div>
+            <div class="dc-author-meta">
+              <span class="dc-name">oli.helps</span>
+              <span class="dc-time">2026-12-29 当周直发</span>
             </div>
           </div>
-          <div class="ig-wrap">
-            <div class="ig-stage">
-              <div class="ig-slide-box">
-                <img id="igSlideImg" src="img/hats_4way_vote.jpg" width="1600" height="1884" alt="Instagram 轮播预览图">
-              </div>
-              <div class="ig-controls">
-                <button type="button" class="ig-nav-btn" id="igPrev">上一张</button>
-                <span id="igCounter">1 / 5 · 帽型 4 选 1</span>
-                <button type="button" class="ig-nav-btn" id="igNext">下一张</button>
-              </div>
+
+          <div class="dc-text" id="copy-dc-main">Hey everyone, really appreciate you hanging out in here with us!
+
+We're getting ready to order a small run of OEDRO hats for 2027, and we'd way rather make one you'd actually grab off the dash than guess on our own. We narrowed it down to 4 styles in the picture above, from a charcoal trucker to a matte black dad cap, washed olive, and a vintage garage patch.
+
+Vote for your pick in the poll below, and drop a quick reply telling us why you went with that one or what you'd tweak on it. We're setting aside up to 3 hats from this first batch for our favorite replies once the hats arrive!
+
+So which one is riding shotgun with you, 01, 02, 03, or 04?</div>
+
+          <div class="dc-poll">
+            <div class="dc-poll-head">
+              <h3>Which 2027 OEDRO hat would you actually wear?</h3>
+              <span class="dc-poll-meta">5 days, single choice</span>
             </div>
-            <div>
-              <pre class="copy-box" style="border:1px solid var(--border);border-radius:8px;" id="copy-ig-caption">Help us pick our 2027 OEDRO merch! We're putting the final call in your hands before we send anything to production.
-
-Swipe through and drop 1, 2, 3, or 4 in the comments for the hat you'd actually wear, plus A, B, or C for the heavyweight tee back print. If you've got a funny garage one-liner that belongs on a bumper sticker or air freshener, throw that in the comments too.
-
-We're counting the deciding votes, picking 2 to 3 winning garage quotes to print with your handle on the back, and drawing 5 lucky voters for free merch over in our Discord. Follow us and head through the link in bio to cast your official vote!</pre>
-              <div class="ig-subbox">
-                <strong style="display:block;margin-bottom:4px;">Pinned Comment（置顶评论）</strong>
-                <span id="copy-ig-pin">Official vote, quote contest thread, and full rules live in our Discord: https://discord.gg/95JDW89pyG</span>
-              </div>
+            <div id="copy-dc-poll">
+              <div class="dc-opt">01 Charcoal Mesh Trucker (Mountain Patch)</div>
+              <div class="dc-opt">02 Matte Black Dad Cap (Tonal 3D Logo)</div>
+              <div class="dc-opt">03 Washed Olive Field Cap (Leather Patch)</div>
+              <div class="dc-opt">04 Vintage Charcoal Snapback (OEDRO Garage)</div>
             </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Facebook Panel -->
-      <div class="tab-panel" data-panel="facebook">
-        <div class="channel-card">
-          <div class="channel-head">
-            <div>
-              <strong>Facebook 官号（OEDRO Office）</strong>
-              <span> · 配图：帽型 4 选 1 + 短袖 3 联 + 金句样机</span>
-            </div>
-            <button type="button" class="copy-btn" data-copy-target="copy-fb">复制全文</button>
-          </div>
-          <pre class="copy-box" id="copy-fb">We're letting truck and SUV owners design our 2027 OEDRO merch drop! Before we place the bulk order, tell us which gear actually earns a spot in your cab.
-
-Comment 1, 2, 3, or 4 for your hat pick and A, B, or C for the heavyweight tee back print. Got a real-world garage quote funnier than "I'll wash it when it rains"? Drop it below, because 2 to 3 winning lines are getting printed onto our 2027 stickers and white tea air fresheners with the winner's handle on the back!
-
-Jump into our Discord at https://discord.gg/95JDW89pyG to lock in your official vote, enter the 5-winner voter merch draw, and submit your quote for a full 2027 kit plus a $20 store voucher.
-
-Full rules live at https://www.oedro.com/pages/2027-merch-vote-rules</pre>
-        </div>
-      </div>
-
-      <!-- X Panel -->
-      <div class="tab-panel" data-panel="x">
-        <div class="channel-card">
-          <div class="channel-head">
-            <div>
-              <strong>X（@oedroautoparts）主帖 + Reply 1</strong>
-              <span> · 主帖 232 字符无外链，Discord 与规则链接放 Reply 1</span>
-            </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <button type="button" class="copy-btn" data-copy-target="copy-x-main">复制主帖</button>
-              <button type="button" class="copy-btn secondary" data-copy-target="copy-x-reply">复制 Reply 1</button>
-            </div>
-          </div>
-          <pre class="copy-box" id="copy-x-main">You pick our 2027 OEDRO merch! Reply 1, 2, 3, or 4 for the hat you'd actually wear, and A, B, or C for the tee back print.
-
-Bonus: drop your best garage one-liner and we might print it on our 2027 bumper stickers and air fresheners.</pre>
-          <div style="padding:16px 18px;background:#faf9f5;">
-            <strong style="display:block;margin-bottom:6px;font-size:14px;">Reply 1（首条自评放链接）</strong>
-            <pre style="margin:0;white-space:pre-wrap;font-family:inherit;font-size:15px;" id="copy-x-reply">Cast your deciding vote, enter the 5-winner merch draw, and submit your quote in our Discord at https://discord.gg/95JDW89pyG
-
-Full rules live at https://www.oedro.com/pages/2027-merch-vote-rules</pre>
-          </div>
-        </div>
-      </div>
-
-      <!-- Threads Panel -->
-      <div class="tab-panel" data-panel="threads">
-        <div class="channel-card">
-          <div class="channel-head">
-            <div>
-              <strong>Threads（@oedroautoparts）</strong>
-              <span> · 配图：帽型 4 选 1 + 短袖 3 联 + 金句样机横向组图</span>
-            </div>
-            <button type="button" class="copy-btn" data-copy-target="copy-threads">复制全文</button>
-          </div>
-          <pre class="copy-box" id="copy-threads">Honest question before we print our 2027 merch: which hat (1 to 4) and heavyweight tee back print (A to C) would actually make it off your passenger seat and into your regular rotation?
-
-We're also putting 2 to 3 real owner one-liners onto our 2027 bumper stickers and air fresheners. Drop your pick below, then head into our Discord at https://discord.gg/95JDW89pyG to lock in your official vote and enter the merch giveaway.</pre>
-        </div>
-      </div>
-
-      <!-- EDM Panel -->
-      <div class="tab-panel" data-panel="edm">
-        <div class="channel-card">
-          <div class="edm-toolbar">
-            <div>
-              <strong>1 月 Newsletter 邮件模块（Klaviyo Custom HTML）</strong>
-              <span style="display:block;font-size:14px;color:var(--ink-muted);">Subject: Vote on our 2027 OEDRO merch and get your quote printed</span>
-            </div>
-            <div class="edm-mode-group">
-              <button type="button" class="copy-btn secondary" id="edmDesktopBtn">桌面 600px</button>
-              <button type="button" class="copy-btn secondary" id="edmMobileBtn">手机 390px</button>
-              <button type="button" class="copy-btn" id="copyEdmHtmlBtn">复制 Klaviyo HTML</button>
-            </div>
-          </div>
-          <div class="edm-frame-wrap">
-            <iframe class="edm-frame" id="edmIframe" title="OEDRO 1月社群周边投票邮件预览"></iframe>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. Official Rules -->
-    <section class="section" id="official-rules" data-toc="独立官方规则">
+    <!-- 3. Concise 4-Line Official Rules -->
+    <section class="section" id="official-rules" data-toc="简版规则">
       <div class="section-head">
-        <h2>独立官方规则（Official Rules）</h2>
+        <h2>简版规则</h2>
       </div>
 
       <div class="rules-box">
         <div class="channel-head">
-          <strong>OEDRO 2027 Community Co-Creation Merch Vote &amp; Garage Quote Contest</strong>
-          <button type="button" class="copy-btn" data-copy-target="copy-rules">复制规则全文</button>
+          <strong>OEDRO 2027 Hat Vote Official Rules</strong>
+          <button type="button" class="copy-btn" data-copy-target="copy-rules">复制 4 条规则</button>
         </div>
-        <div class="rules-body" id="copy-rules">
-          <h3>How to participate</h3>
-          <p>Join the OEDRO Discord server during the 5-day voting window (scheduled for Jan 2 to Jan 7, 2027, with exact opening and closing posts pinned in the server).</p>
-          <p>1. Merch Vote and Voter Lucky Draw. Vote in the Hat poll (options 01 to 04) and the Heavyweight Tee poll (options A to C), then reply in the campaign thread with 1 short line explaining your pick.</p>
-          <p>2. Garage Quote Contest. Reply in the campaign thread with 1 original, family-friendly truck, SUV, or garage one-liner (keep it short enough to read cleanly on a bumper sticker or hanging air freshener).</p>
-
-          <h3>How winners are chosen</h3>
-          <p>Garage Quote Winners (2 to 3 winners). Once voting closes, the top 10 most-upvoted original quotes in the Discord thread move to the shortlist. The OEDRO team then picks 2 to 3 quotes from that shortlist based on humor, originality, and print readability. Shortlist plus team selection keeps the contest fair and stops vote brigading.</p>
-          <p>Voter Lucky Draw (5 winners). 5 winners are drawn at random from verified members who voted in the polls and left a 1-line reason in the thread.</p>
-
-          <h3>Prizes and delivery timeline</h3>
-          <p>Each Garage Quote Winner receives an immediate $20 OEDRO store voucher delivered via Discord ticket right after winners are announced, plus 1 full 2027 Community Merch Kit (the community-voted winning hat, winning heavyweight tee in your size, matte vinyl bumper sticker, and white tea hanging air freshener printed with your winning quote and Discord handle on the back).</p>
-          <p>Each Voter Lucky Draw Winner receives 1 community-voted winning hat or winning heavyweight tee in your size.</p>
-          <p>All physical merch ships free to addresses in the contiguous United States once the custom 200-kit bulk run completes (estimated 50 days for factory production and freight).</p>
-
-          <h3>Eligibility and fair play</h3>
-          <p>Open to legal residents of the United States ages 18 and up. No purchase is required to vote, submit a quote, or win.</p>
-          <p>1 entry per person for the Voter Lucky Draw and up to 2 original quote submissions per person for the Garage Quote Contest. Limit 1 physical merch prize per person and per household.</p>
-          <p>Submitted quotes must be your own original words and free of profanity, hate speech, personal information, or third-party brand trademarks. By submitting a quote, you grant OEDRO permission to print the winning line and your chosen Discord handle on the 2027 community merch run and feature it in OEDRO community channels.</p>
-          <p>Winners are announced in OEDRO Discord and contacted inside the server. Winners have 7 days from the announcement to confirm their size and US shipping address through our Discord support ticket. Unclaimed prizes after 7 days may be awarded to an alternate shortlist or draw entrant.</p>
-          <p>Void where prohibited. This community event is run solely by OEDRO and is not sponsored, endorsed, or administered by Discord, Instagram, Facebook, X, or Threads.</p>
-        </div>
+        <ul class="rules-list" id="copy-rules">
+          <li>Vote for hat 01 to 04 in the OEDRO Discord poll during the 5-day voting window and reply with your thoughts on the designs.</li>
+          <li>The OEDRO team picks up to 3 members with the most helpful or fun replies to receive 1 winning hat each from our 200-hat production batch.</li>
+          <li>Winning hats ship free to contiguous US addresses once the batch arrives, and winners confirm shipping details in Discord within 7 days of announcement.</li>
+          <li>Open to US residents ages 18 and up with 1 hat per person, no purchase necessary, and run solely by OEDRO with no Discord sponsorship.</li>
+        </ul>
       </div>
     </section>
 
@@ -1038,7 +666,7 @@ We're also putting 2 to 3 real owner one-liners onto our 2027 bumper stickers an
 <!-- Native Lightbox -->
 <div class="lb-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="原图预览">
   <div class="lb-bar">
-    <span id="lbCounter">1 / 10</span>
+    <span id="lbCounter">1 / 5</span>
     <button type="button" class="lb-close" id="lbClose">关闭 (ESC)</button>
   </div>
   <div class="lb-stage">
@@ -1051,7 +679,10 @@ We're also putting 2 to 3 real owner one-liners onto our 2027 bumper stickers an
 
 <script>
 (function () {
-  // 1. Auto-build Desktop & Mobile TOC from sections
+  window.__pageToc = true;
+  window.__hubLightbox = true;
+
+  // Auto-build Desktop & Mobile TOC from sections
   const sections = Array.from(document.querySelectorAll('section[data-toc]'));
   const desktopList = document.getElementById('desktopTocList');
   const mobileList = document.getElementById('mobileTocList');
@@ -1100,55 +731,7 @@ We're also putting 2 to 3 real owner one-liners onto our 2027 bumper stickers an
     sections.forEach(s => io.observe(s));
   }
 
-  // 2. Channel Tabs
-  const tabBtns = Array.from(document.querySelectorAll('.tab-btn'));
-  const tabPanels = Array.from(document.querySelectorAll('.tab-panel'));
-  tabBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const key = btn.dataset.tab;
-      tabBtns.forEach(b => b.setAttribute('aria-selected', String(b === btn)));
-      tabPanels.forEach(p => p.classList.toggle('active', p.dataset.panel === key));
-    });
-  });
-
-  // 3. IG Carousel Switcher
-  const igSlides = [
-    { src: 'img/hats_4way_vote.jpg', label: '1 / 5 · 帽型 4 选 1 汇总' },
-    { src: 'img/hat_01.jpg', label: '2 / 5 · 01 炭灰网帽特写' },
-    { src: 'img/tees_3way_vote.jpg', label: '3 / 5 · 重磅短袖 3 选 1' },
-    { src: 'img/quote_examples.jpg', label: '4 / 5 · 车库金句车贴与香薰' },
-    { src: 'img/hat_04.jpg', label: '5 / 5 · 04 复古炭灰帽特写' }
-  ];
-  let igIdx = 0;
-  const igImg = document.getElementById('igSlideImg');
-  const igCounter = document.getElementById('igCounter');
-  const renderIg = () => {
-    igImg.src = igSlides[igIdx].src;
-    igCounter.textContent = igSlides[igIdx].label;
-  };
-  document.getElementById('igPrev').addEventListener('click', () => {
-    igIdx = (igIdx - 1 + igSlides.length) % igSlides.length;
-    renderIg();
-  });
-  document.getElementById('igNext').addEventListener('click', () => {
-    igIdx = (igIdx + 1) % igSlides.length;
-    renderIg();
-  });
-
-  // 4. EDM Width Switcher + Preview Loader + HTML Copy
-  const edmFrame = document.getElementById('edmIframe');
-  let edmRawHtml = '';
-  fetch('edm-klaviyo.txt')
-    .then(r => r.ok ? r.text() : '')
-    .then(html => {
-      if (!html) return;
-      edmRawHtml = html;
-      edmFrame.srcdoc = html.replaceAll('https://hsbrxlb.github.io/user-ops-hub/r/3791e9d3057e216a/img/', 'img/');
-    })
-    .catch(() => {});
-  document.getElementById('edmDesktopBtn').addEventListener('click', () => edmFrame.classList.remove('mobile-view'));
-  document.getElementById('edmMobileBtn').addEventListener('click', () => edmFrame.classList.add('mobile-view'));
-
+  // Copy Buttons
   const flashButton = (btn, okText) => {
     const orig = btn.dataset.orig || btn.textContent;
     btn.dataset.orig = orig;
@@ -1172,28 +755,13 @@ We're also putting 2 to 3 real owner one-liners onto our 2027 bumper stickers an
     });
   });
 
-  document.getElementById('copyEdmHtmlBtn').addEventListener('click', async (e) => {
-    const btn = e.currentTarget;
-    try {
-      const html = edmRawHtml || await (await fetch('edm-klaviyo.txt')).text();
-      await writeClipboard(html, btn);
-    } catch (err) {
-      flashButton(btn, '读取失败，请直接取本地文件');
-    }
-  });
-
-  // 5. Native Lightbox (Zero Scroll Drift + Keyboard + Focus Restore)
+  // Native Lightbox (Zero Scroll Drift + Keyboard + Focus Restore)
   const gallery = [
-    { src: 'img/hats_4way_vote.jpg', cap: '帽型 4 选 1 投票对比主图（01–04）' },
-    { src: 'img/hat_01.jpg', cap: '01 · Charcoal Mesh Trucker（炭灰网帽 · 黑橘山脊织章）' },
-    { src: 'img/hat_02.jpg', cap: '02 · Matte Black Dad Cap（哑黑老爹帽 · 同色 3D 刺绣）' },
-    { src: 'img/hat_03.jpg', cap: '03 · Washed Olive Field Cap（水洗橄榄绿户外帽 · 深棕压印皮标）' },
-    { src: 'img/hat_04.jpg', cap: '04 · Vintage Charcoal Snapback（做旧炭灰帽 · 复古 OEDRO GARAGE 绣章）' },
-    { src: 'img/tees_3way_vote.jpg', cap: '230g 重磅短袖后背印花 3 选 1 横向对比条（A–C）' },
-    { src: 'img/tee_A.jpg', cap: 'A · Topographic Trail Map（等高线山脉 + 越野皮卡）' },
-    { src: 'img/tee_B.jpg', cap: 'B · Workshop Blueprint（复古车间蓝图 + 经典皮卡与扳手）' },
-    { src: 'img/tee_C.jpg', cap: 'C · Built For The Long Haul（左胸极简标 + 后背工业标语）' },
-    { src: 'img/quote_examples.jpg', cap: '车库金句示例样机（哑光模切车贴 × 2 + 皮卡尾门白茶香薰片 × 1）' }
+    { src: 'img/hats_4way_vote.jpg', cap: '4 款帽子 2×2 对比合图（01–04）' },
+    { src: 'img/hat_01.jpg', cap: '01 Charcoal Mesh Trucker（炭灰网帽，黑橘山脊织章）' },
+    { src: 'img/hat_02.jpg', cap: '02 Matte Black Dad Cap（哑黑老爹帽，同色 3D 刺绣）' },
+    { src: 'img/hat_03.jpg', cap: '03 Washed Olive Field Cap（水洗橄榄绿户外帽，深棕压印皮标）' },
+    { src: 'img/hat_04.jpg', cap: '04 Vintage Charcoal Snapback（复古水洗炭灰帽，OEDRO GARAGE 绣章）' }
   ];
 
   const lb = document.getElementById('lightbox');
@@ -1243,7 +811,6 @@ We're also putting 2 to 3 real owner one-liners onto our 2027 bumper stickers an
     else if (e.key === 'ArrowLeft') showLb(lbIdx - 1);
     else if (e.key === 'ArrowRight') showLb(lbIdx + 1);
   });
-  window.__pageToc = true;
 })();
 </script>
 <script src="../../page-toc.js" defer></script>
