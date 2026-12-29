@@ -553,8 +553,8 @@ mark.kw-hit.kw-active {
 }
 
 @media (max-width: 1099px) {
-  .masthead-title-row {
-    padding-right: 108px;
+  .masthead-inner {
+    padding-top: 64px;
   }
 }
 
@@ -604,18 +604,23 @@ mark.kw-hit.kw-active {
 
 @media (max-width: 600px) {
   .masthead-inner {
-    padding: 18px 16px 16px;
+    padding: 64px 16px 16px;
   }
 
   .handbook-main {
-    padding: 24px 16px 48px;
+    padding: 20px 16px 40px;
+  }
+
+  .chapter {
+    padding-top: 24px;
+    margin-top: 24px;
   }
 
   .fact-row,
   .module-block .fact-row,
   .contact-card .fact-row {
     grid-template-columns: 1fr;
-    gap: 3px;
+    gap: 2px;
   }
 
   .brand-sheet,
@@ -623,7 +628,7 @@ mark.kw-hit.kw-active {
   .rescue-panel,
   .module-block,
   .contact-card {
-    padding: 16px;
+    padding: 15px 16px;
   }
 }
 
