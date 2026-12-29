@@ -17,7 +17,7 @@
         <span class="brand-divider" aria-hidden="true"></span>
         <span class="brand-edition">独立站全量体检与 2027 Q1 增长方案</span>
       </div>
-      <span class="masthead-date">2026-12-28</span>
+      <span class="masthead-date">2026-12-29</span>
     </div>
   </header>
 
@@ -25,24 +25,24 @@
     <section class="hero-header" aria-label="核心诊断结论">
       <h1>OEDRO 官网转化破局与重大线上事故诊断</h1>
       <p class="hero-thesis">
-        全站 1,064 款在售商品中，<strong>1,062 款（99.8%）长期挂折</strong>，中位折扣已达 <strong>50%</strong>，继续发满减券会直接吞噬毛利。当前订单流失集中在两处高杠杆切口：全站 <strong>100% 质保弹窗外跳外部家居网站 Hernest</strong> 与 <strong>19 天 295 个 SKU 掉链串页</strong> 构成的结账前信任断层，以及 <strong>511,392 名存量客户中 56.0% 未下单、复购率停留在 12.02%</strong> 的沉睡金矿。
+        全站 1,064 款在售商品中，<strong>1,062 款（99.8%）长期挂折</strong>，中位折扣已达 <strong>50%</strong>，继续发满减券会直接吞噬毛利。当前订单流失与信任阻力集中在两处高杠杆切口：<strong>19 天 295 个 SKU 掉链串页、97 款错误 Canonical、全站 1,064 款源码接口残留家居品牌 Hernest 链接</strong>及多处同页政策打架构成的站内信任断层，以及 <strong>511,392 名存量客户中 56.0% 未下单、复购率停留在 12.02%</strong> 的沉睡金矿。
       </p>
 
       <div class="kpi-strip">
         <article class="kpi-tile is-critical">
-          <div class="kpi-label">质保弹窗外跳 Hernest</div>
+          <div class="kpi-label">源码/接口残留 Hernest</div>
           <div class="kpi-value">1,064 / 1,064</div>
-          <p class="kpi-context">100.0% 商品结账前跳向外部家居品牌</p>
+          <p class="kpi-context">质保接口、Yotpo 归因与图标 alt 暴露给爬虫及接口（前端未触发点击跳转）</p>
         </article>
         <article class="kpi-tile is-critical">
           <div class="kpi-label">19 天掉链与串页</div>
           <div class="kpi-value">295 SKU</div>
-          <p class="kpi-context">286 款跳分类页，9 款直变他品，另 48 条站点地图失效</p>
+          <p class="kpi-context">286 款跳分类页，9 款直变他品，另 48 条站点地图失效、97 款错误 Canonical</p>
         </article>
         <article class="kpi-tile is-accent">
-          <div class="kpi-label">失效安装说明书 PDF</div>
+          <div class="kpi-label">说明书路径拼接异常</div>
           <div class="kpi-value">86 款</div>
-          <p class="kpi-context">牵连 4,897 条历史评价（全站 6.9%），另有 108 款缺失</p>
+          <p class="kpi-context">SKUundefined 命名 Bug（当前可打开下载，防迁移错链），另有 108 款缺失</p>
         </article>
         <article class="kpi-tile is-growth">
           <div class="kpi-label">51.1 万客户池复购率</div>
@@ -68,7 +68,7 @@
         <div class="hbar-list">
           <div class="hbar-item">
             <div class="hbar-top">
-              <span class="hbar-name">质保弹窗外跳外部家居品牌 Hernest</span>
+              <span class="hbar-name">商品页源码与接口残留外部家居品牌 Hernest（3 处）</span>
               <span class="hbar-val is-critical">1,064 / 1,064（100.0%）</span>
             </div>
             <div class="hbar-track"><span class="hbar-fill fill-critical" style="width: 100%"></span></div>
@@ -103,7 +103,7 @@
           </div>
           <div class="hbar-item">
             <div class="hbar-top">
-              <span class="hbar-name">安装说明书失效或缺失（86 失效 + 108 缺失）</span>
+              <span class="hbar-name">安装说明书路径异常或缺失（86 路径拼接 Bug + 108 缺失）</span>
               <span class="hbar-val is-accent">194 款（18.2%）</span>
             </div>
             <div class="hbar-track">
@@ -113,7 +113,7 @@
           </div>
         </div>
         <div class="chart-legend">
-          <span class="legend-item"><span class="legend-swatch swatch-critical"></span>P0 阻断转化事故（须 1–2 周清零）</span>
+          <span class="legend-item"><span class="legend-swatch swatch-critical"></span>P0 线上事故与信任硬伤（须 1–2 周清零）</span>
           <span class="legend-item"><span class="legend-swatch swatch-accent"></span>高风险信任冲突与文档缺口</span>
           <span class="legend-item"><span class="legend-swatch swatch-slate"></span>页面转化素材补齐项</span>
         </div>
@@ -121,21 +121,21 @@
 
       <div class="split-grid">
         <article class="dossier-panel is-alert">
-          <h3>P0 信任事故实证：全站外跳与旗舰带病上架</h3>
+          <h3>P0 线上事故实证：全站源码残留外牌与旗舰带病上架</h3>
           <div class="url-leak-box">
-            oedro.com 全站 1,064 款商品 → 点击 Warranty 弹窗 → 外跳 https://www.hernest.com/article/Warranty.html?aid=59
+            全站 1,064 款商品页 SSR 源码与接口残留 3 处 hernest.com：① 质保接口 popupUrl: "https://www.hernest.com/article/Warranty.html?aid=59"（isShowPopup: 1）｜② Yotpo 评价配置 dataUrl/dataImageUrl 指向 hernest.com｜③ 数量按钮图标 alt="@hernest.com"（当前桌面前端未触发点击跳转）
           </div>
           <ul class="dossier-list">
-            <li><strong>100% 质保外链错指家具品牌：</strong>每一款在售商品的质保说明弹窗均跳转至家居网站 Hernest，欧美买家在结账前核对保障条款时直接产生“山寨或被劫持”的疑虑。</li>
-            <li><strong>OEDRO PRO 全部 6 款旗舰全项异常：</strong>定价 $599.99（划线 $1,199.99–$1,299.99），全部处于 20–24 周预售、0 评价、说明书失效、质保口径打架（规格表 3 年、政策页 1 年）且弹窗跳 Hernest，贸然投流必然高跳失。</li>
-            <li><strong>86 款失效说明书牵连 4,897 条历史评价：</strong>失效 PDF 全部集中在 OEDRO（80 款）与 OEDRO PRO（6 款），其中脚踏板 60 款、货箱盖 15 款、脚垫 9 款，覆盖全站 6.9% 评价资产。</li>
+            <li><strong>全站 1,064 款商品页源码与接口残留家居品牌 Hernest 链接：</strong>含质保 popupUrl、Yotpo 评价归因域名及图标 alt 属性，虽当前前端未触发点击跳转，但直接暴露给搜索引擎爬虫与 Yotpo 评价接口，建议开发全局清理。</li>
+            <li><strong>OEDRO PRO 全部 6 款旗舰实测带病上架：</strong>定价 $599.99（划线 $1,199.99–$1,299.99），商品页直接显示 Pre-Order. Estimated Time of Delivery: 20-24 Weeks（20–24 周预售）、0 评价，且同页质保口径打架（规格表与卖点写 3-Year / 3 Years，页底信任条与接口默认字段写 1-Year），叠加说明书路径拼接异常，贸然投流必然高跳失。</li>
+            <li><strong>86 款说明书路径拼接异常（SKUundefined 命名 Bug）：</strong>CDN 文件路径出现 SKUundefined_Installation_Guide_1.pdf（覆盖 OEDRO 80 款 + OEDRO PRO 6 款，含脚踏板 60 款、货箱盖 15 款、脚垫 9 款，牵连 4,897 条历史评价 / 全站 6.9%），目前链接仍可打开下载，但需修复后台上传模板以防后续迁移错链。</li>
           </ul>
         </article>
 
         <article class="dossier-panel">
           <h3>19 天链接串页实证与内容缺口</h3>
           <ul class="dossier-list">
-            <li><strong>295 个唯一 SKU 链接变动（2026-12-08 至 12-27）：</strong>286 个商品链接跳回分类页，9 个老链接直接指向完全不同的商品，包括 Tacoma 货箱盖 <span class="sku-inline">OEEPTC-6006</span>、<span class="sku-inline">OEEPTC-5010</span>、<span class="sku-inline">OEEPTC-3040</span> 与 F-150 工具箱 <span class="sku-inline">OEIPSB-0009</span>，甚至出现 2012–2015 Tacoma 大灯挂着 1994–1999 Chevy 链接，另有 48 条站点地图失效。YouTube 评论区“链接失效”与 Slickdeals“尾翼点开变收纳盒”均源于此。</li>
+            <li><strong>295 个唯一 SKU 链接变动与 97 款错误 Canonical（2026-12-08 至 12-27）：</strong>286 个商品链接跳回分类页，9 个老链接直接指向完全不同的商品，包括 Tacoma 货箱盖 <span class="sku-inline">OEEPTC-6006</span>、<span class="sku-inline">OEEPTC-5010</span>、<span class="sku-inline">OEEPTC-3040</span> 与 F-150 工具箱 <span class="sku-inline">OEIPSB-0009</span>，甚至出现 2012–2015 Tacoma 大灯挂着 1994–1999 Chevy 链接，另有 48 条站点地图失效与 97 款错误 Canonical。YouTube 评论区“链接失效”与 Slickdeals“尾翼点开变收纳盒”均源于此。</li>
             <li><strong>材质与空页硬伤：</strong>20 款 FRP 硬三折货箱盖标题写 FRP、规格表写 PVC；未命名分类 <span class="sku-inline">1173</span> 下 2 款越野灯 <span class="sku-inline">OEORL-2001/2002</span> 零正文且无适配段；踏板 <span class="sku-inline">OEATRB-6038</span> 零主图；全站 28 款缺失独立适配段。</li>
             <li><strong>视频资产孤岛：</strong>762 条商品演示视频全部托管在 <span class="sku-inline">img.yitashop.com</span>，仅有 15 条同步挂在 YouTube，错失站外搜索收录与社媒复用红利。</li>
           </ul>
@@ -159,9 +159,9 @@
           <tbody>
             <tr>
               <td data-label="政策项"><strong>质保年限</strong></td>
-              <td data-label="口径 A" class="conflict-a">政策页与弹窗写 1 Year Limited</td>
-              <td data-label="口径 B" class="conflict-b">239 款脚垫写 2 Years，6 款 PRO 写 3 Years</td>
-              <td data-label="商业后果">245 款商品（23.0%）保障承诺前后打架，引发售后争议</td>
+              <td data-label="口径 A" class="conflict-a">页底信任条、政策页与接口默认字段写 1-Year</td>
+              <td data-label="口径 B" class="conflict-b">同页上方/规格表与卖点：239 款脚垫写 2-Year，6 款 PRO 写 3-Year / 3 Years</td>
+              <td data-label="商业后果">245 款商品（23.0%）同页保障承诺前后打架，引发售后争议</td>
             </tr>
             <tr>
               <td data-label="政策项"><strong>退货与补货费</strong></td>
@@ -501,7 +501,7 @@
           <div class="strategy-body">
             <p>借鉴 LASFIT（会话内持久锁定车型并在易错选项旁放 2–4 张实车局部对比图）、Rough Country（加购时弹轻量适配校验，并将预售预计发货日同步到商品页、购物车与弃购邮件）与 WeatherTech（易错品类 3–4 道图文题回显配置并给明确免费退换标识），彻底消除下单前的最后犹豫。</p>
             <ul class="strategy-points">
-              <li>W1–W2 站内止血：清零 Hernest 外跳、统一 1/2/3 年质保与退换仓库口径、修复 20 款 FRP 材质冲突与 3 款缺图/空文商品、补齐 86 份失效 PDF 并冻结老 SKU 串页机制。</li>
+              <li>W1–W2 站内止血：全局清理全站 1,064 款商品页源码与接口残留的 Hernest 链接、统一同页 1/2/3 年质保与退换仓库口径、修复 20 款 FRP 材质冲突与 3 款缺图/空文商品、修复 86 款说明书 SKUundefined 上传模板与 97 款错误 Canonical，并冻结老 SKU 串页机制。</li>
               <li>结构化适配卡前置：优先覆盖 11 大主力皮卡平台及 2026–2027 新年款（当前仅 80 款标至 2027），将“不含 Trail 版 / 不含 RamBox / 需带 Deck Rail”等排雷条件放在加购按钮上方。</li>
               <li>箱内短视频二维码：包装与 PDF 首页印制分车型安装短视频码，直接对冲 29 条“说明书不清 / 安装难”差评。</li>
             </ul>
@@ -575,7 +575,7 @@
             <ul class="strategy-points">
               <li>Top 5 平台推“新车首日防护套装”：覆盖 Silverado/Sierra、F-150、Ram 1500、Tacoma、Tundra，采用诚实基准价叠加透明组合立减（比单买省 $50–$90 或赠储物件），在 Top 20 核心爆款停用 80%–89% off 虚高划线价。</li>
               <li>明晰三层品牌边界：YITAMOTOR（641 款）承接高性价比国民替换件大盘，OEDRO（417 款）主攻主力皮卡升级与整车套装，OEDRO PRO（6 款，$599.99）定位重度越野旗舰，前台清晰交代关系。</li>
-              <li>严守 OEDRO PRO 投流门禁：交期缩回合理区间、补齐说明书与质保修复、沉淀首批实装车评前，暂停为其分配付费拉新预算。</li>
+              <li>严守 OEDRO PRO 投流门禁：20–24 周预售交期缩回合理区间、修复说明书路径模板与同页质保冲突、沉淀首批实装车评前，暂停为其分配付费拉新预算。</li>
             </ul>
           </div>
         </article>
@@ -663,7 +663,7 @@
 
           <circle cx="176" cy="70" r="11" fill="#a61c1c"/>
           <text x="196" y="67" font-size="14" font-weight="800" fill="#a61c1c">P0 信任止血包（1–2 周）</text>
-          <text x="196" y="86" font-size="13" fill="#484e57">清 Hernest + 86 PDF + 锁 301 + 统政策</text>
+          <text x="196" y="86" font-size="13" fill="#484e57">清 Hernest 残留 + 修 PDF 模板 + 锁 301</text>
 
           <circle cx="298" cy="126" r="10" fill="#c24914"/>
           <text x="316" y="123" font-size="14" font-weight="700" fill="#17191c">P0/P1 存量激活试点（2–4 周）</text>
@@ -732,7 +732,7 @@
         <div class="gantt-deliverables">
           <div class="phase-box p-w1">
             <div class="phase-box-title">W1–W2 止血期</div>
-            <p>清零全站 Hernest 外跳、补齐 86 份失效 PDF、锁死 301 防串页、统一政策与质保口径、落地 OEDRO PRO 投流门禁。</p>
+            <p>全局清理全站源码与接口 Hernest 残留、修复 86 款说明书 SKUundefined 上传模板与 97 款错误 Canonical、锁死 301 防串页、统一同页政策与质保口径、落地 OEDRO PRO 投流门禁。</p>
           </div>
           <div class="phase-box p-w3">
             <div class="phase-box-title">W3–W4 试点期</div>
@@ -753,7 +753,7 @@
         <article class="gate-cell">
           <div class="gate-window">W2 硬性验收</div>
           <div class="gate-title">信任事故清零</div>
-          <p>Hernest 外跳 1,064→0；失效 PDF 86→0；质保与 FRP 冲突清零；19 天 SKU 串页降为 0；PRO 投流门禁生效。</p>
+          <p>源码/接口 Hernest 残留 1,064→0；SKUundefined 模板异常 86→0；错误 Canonical 97→0；同页质保与 FRP 冲突清零；SKU 串页降为 0；PRO 投流门禁生效。</p>
         </article>
         <article class="gate-cell">
           <div class="gate-window">W4–W12 追踪</div>
@@ -783,7 +783,7 @@
             <span class="decision-owner">W1–W2｜独立站 IT、法务、客服</span>
           </div>
           <h3>批准 P0 网站止血工单立即排期</h3>
-          <p>全站移除 hernest.com 质保外跳链接，补齐 86 款失效说明书与 3 款缺图/空文商品，冻结“老 SKU 链接跳向别品”后台机制，并由法务与客服核定唯一一版仓库数、配送时效、客服工时与退换条款。</p>
+          <p>全局清理全站 1,064 款商品页源码与接口中的 hernest.com 残留（质保 popupUrl、Yotpo 归因域名、图标 alt），修复 86 款说明书 SKUundefined 后台上传模板、97 款错误 Canonical 与 3 款缺图/空文商品，冻结“老 SKU 链接跳向别品”后台机制，并由法务与客服核定唯一一版质保、仓库数、配送时效、客服工时与退换条款。</p>
         </article>
 
         <article class="decision-item">
@@ -816,7 +816,7 @@
     </section>
 
     <footer class="report-footer">
-      <p>数据底座：2026-12-27 官网全量 1,064 款商品快照（OEDRO 417、YITAMOTOR 641、OEDRO PRO 6）｜2026-12-08 至 12-27 连续 19 天链接变动追踪（移出 295 唯一 SKU）｜2026-09-17 全量客户库 511,392 人快照｜截至 2026-12-21 站外差评 117 条与未答问题 135 条（已严格剔除非 OEDRO 品牌）｜2026-10-27 至 11-02 五家欧美汽配竞品实测。</p>
+      <p>数据底座：2026-12-27 官网全量 1,064 款商品快照（OEDRO 417、YITAMOTOR 641、OEDRO PRO 6）｜2026-12-29 线上 Chrome 实测与主脚本/PDF 响应复核（核准 Hernest 源码/接口三处残留、SKUundefined 模板命名异常及 OEDRO PRO/脚垫同页质保冲突）｜2026-12-08 至 12-27 连续 19 天链接变动追踪（移出 295 唯一 SKU、97 款错误 Canonical）｜2026-09-17 全量客户库 511,392 人快照｜截至 2026-12-21 站外差评 117 条与未答问题 135 条（已严格剔除非 OEDRO 品牌）｜2026-10-27 至 11-02 五家欧美汽配竞品实测。</p>
       <p>站内 GA4 转化率、真实平均客单价、分品类毛利率与按 SKU 退货率将于分析后台导出后同步校准基线。</p>
     </footer>
   </main>
