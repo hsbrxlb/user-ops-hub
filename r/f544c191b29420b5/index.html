@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>用户运营部门新人上手指南</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-title-row">
+        <h1>用户运营部门新人上手指南</h1>
+        <div class="brand-marks" aria-label="部门负责品牌">
+          <img src="../../assets/brand/oedro-logo-official.png" width="320" height="96" alt="OEDRO" class="logo-oedro">
+          <span class="brand-sep" aria-hidden="true"></span>
+          <img src="../../assets/brand/cozeware-logo-official.webp" width="640" height="92" alt="Cozeware" class="logo-cozeware">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="handbook-main">
+    <div class="find-bar" role="search" aria-label="全文关键词速搜">
+      <div class="find-input-wrap">
+        <label for="guide-find-input" class="sr-only">关键词定位</label>
+        <input
+          id="guide-find-input"
+          type="search"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="输入关键词快速定位，例如 HubStudio、验证码、分贝、客服、公盘"
+        >
+        <div class="find-controls" aria-live="polite">
+          <span id="guide-find-count" class="find-count"></span>
+          <button type="button" id="guide-find-prev" class="find-nav-btn" aria-label="上一个匹配" hidden>上一个</button>
+          <button type="button" id="guide-find-next" class="find-nav-btn" aria-label="下一个匹配" hidden>下一个</button>
+          <button type="button" id="guide-find-clear" class="find-clear-btn" hidden>清除</button>
+        </div>
+      </div>
+      <div class="find-shortcuts" aria-label="常用检索词">
+        <button type="button" class="find-shortcut" data-term="HubStudio">HubStudio</button>
+        <button type="button" class="find-shortcut" data-term="验证码">验证码</button>
+        <button type="button" class="find-shortcut" data-term="分贝">分贝</button>
+        <button type="button" class="find-shortcut" data-term="客服">客服</button>
+        <button type="button" class="find-shortcut" data-term="公盘">公盘</button>
+        <button type="button" class="find-shortcut" data-term="sg_os">sg_os</button>
+        <button type="button" class="find-shortcut" data-term="Discord">Discord</button>
+        <button type="button" class="find-shortcut" data-term="云效">云效</button>
+      </div>
+    </div>
+
+    <div id="handbook-content">
+    <section id="brands" class="chapter">
+      <h2>部门与双品牌全景</h2>
+      <p class="chapter-lead">用户运营部负责公司海外双品牌的社媒内容、Discord 社群运营、真实用户素材（UGC）征集与复用、品牌活动抽奖，以及配合独立站和邮件团队沉淀长期复购用户。</p>
+
+      <div class="brand-grid">
+        <article class="brand-sheet brand-oedro">
+          <div class="brand-sheet-head">
+            <img src="../../assets/brand/oedro-logo-official.png" width="320" height="96" alt="OEDRO 标志" class="sheet-logo-oedro">
+            <span class="brand-category">美系汽车配件</span>
+          </div>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>核心品类</dt>
+              <dd>全天候脚垫、车侧踏板、皮卡后箱盖、越野与工作灯、座椅下收纳等专车配件。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>目标受众</dt>
+              <dd>美国皮卡、Jeep、Bronco、SUV 及家用车与电动车车主（如 F-150、Silverado、Tacoma、RAV4、4Runner、Model Y），用车覆盖通勤、家庭出行、工地作业与周末露营。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>品牌口吻</dt>
+              <dd>懂车、实在、带一点车库冷幽默的老友，远离西装客服腔与夸张喊麦。适配年份、驾驶室（Crew Cab / SuperCab）与货斗长度须打开官网在售页实查，拿不准时直接询问，严禁写 <code>should fit</code>。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>核心阵地</dt>
+              <dd>独立站 <code>oedro.com</code>；Instagram / Threads / X 官号 <code>@oedroautoparts</code>；Facebook 主页 <code>OEDRO</code> 与 <code>OEDRO Garage</code> 车友群；YouTube <code>@OEDRO</code>；OEDRO Discord 服务器（社媒与对外专用邀请链 <code>https://discord.gg/95JDW89pyG</code>，严禁与官网或邮件专用链混用）。</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="brand-sheet brand-cozeware">
+          <div class="brand-sheet-head">
+            <img src="../../assets/brand/cozeware-logo-official.webp" width="640" height="92" alt="Cozeware 标志" class="sheet-logo-cozeware">
+            <span class="brand-category">美系家居舒适</span>
+          </div>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>核心品类</dt>
+              <dd>FreshFlow 窗户新风机（Core / Pro）、窗式空调及迷你分体空调（Mini Split）。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>目标受众</dt>
+              <dd>关注卧室闷热、客厅空气流通与室内冷暖体验的美国房主与租客，日常读者偏家庭生活视角，不爱听暖通专业说教。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>品牌口吻</dt>
+              <dd>温和、细心、有生活感。遇到用户询问机器正常现象（如制热预热或室外化霜）时立即给出安抚并附一步具体操作。FreshFlow 定位为关窗引入过滤室外新风的通风设备，与室内空气净化器分工不同；「新风加净化二合一」表述仅适用于 FreshFlow Pro。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>核心阵地</dt>
+              <dd>独立站；Instagram / Threads；Facebook 主页；X 官号 <code>@cozewareac</code>；Cozeware Discord 服务器。</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+
+      <div class="redline-box" role="note" aria-label="品牌对外文案硬红线">
+        <h3>双品牌对外文案硬红线</h3>
+        <div class="redline-grid">
+          <div class="redline-item redline-critical">
+            <p class="redline-title">Cozeware 严禁出现分贝或 dB 数字</p>
+            <p>Cozeware 任何公开帖子、配图文字、视频字幕、评论回复、邮件与产品介绍中，一律禁止出现分贝数值或 <code>dB</code> 字样；同时禁止承诺医疗效果、治愈过敏或夸大健康收益。</p>
+          </div>
+          <div class="redline-item">
+            <p class="redline-title">英文表达与格式底线</p>
+            <p>统一美式英语、英制单位（<code>inches / feet / lbs / mph / °F</code>）与阿拉伯数字。禁用破折号、分号、企业套话（<code>premium / ultimate / elevate / seamless</code>）、假本地俚语（<code>bro / fam / beast</code>）与「美国制造」等无依据宣称；全平台默认不加 Hashtag，不常规挂品牌标签或 <code>#Giveaway</code>；规则与资格限制统一放独立规则页，正文不堆免责小字；涉及投诉、故障或安全提醒时零玩笑。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" class="chapter">
+      <h2>常用账号、工具与权限清单</h2>
+
+      <div class="table-wrap">
+        <table class="ops-table">
+          <thead>
+            <tr>
+              <th scope="col">系统与工具</th>
+              <th scope="col">日常用途与关键入口</th>
+              <th scope="col">权限边界与验收要点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="系统与工具"><strong>钉钉与基础办公</strong></td>
+              <td data-label="日常用途与关键入口">组织沟通、阿里云企业邮箱、融合 Portal、汇联易报销、钉钉日志周报，以及进入 <code>discord客服群</code>、品牌营销部群和独立站对接群。</td>
+              <td data-label="权限边界与验收要点">收发企业邮件正常、Portal 可登录，并核实已进入全部业务协作群；忘打卡统一走钉钉 OA「补卡」流程。</td>
+            </tr>
+            <tr>
+              <td data-label="系统与工具"><strong>OEDRO 运营后台（<code>sg_os</code>）</strong></td>
+              <td data-label="日常用途与关键入口">入口 <code>oedro.com/sg_os</code>，常用模块包括订单查询（<code>orderManage</code>）、EDM 优惠码核销查询（<code>edmCouponManage</code>）、母券只读（<code>couponManage</code>）与站内政策文章（<code>article</code>）。</td>
+              <td data-label="权限边界与验收要点">申请个人独立账号；用于只读查询与小批量筛选，严禁点击「全部导出」。大批量记录或完整邮箱明细交技术同事导库，导出数据留在公司受控环境，绝不上传公开网页或外部公共工具。</td>
+            </tr>
+            <tr>
+              <td data-label="系统与工具"><strong>HubStudio 官号环境</strong></td>
+              <td data-label="日常用途与关键入口">两品牌全社媒官号、广告户及 Klaviyo 的隔离运行环境；全社媒统一在 HubStudio 体系维护，不另接外部排期工具。</td>
+              <td data-label="权限边界与验收要点">按岗位分工开通对应品牌环境编号，严防双品牌串号；广告预算调整须获明确批准，不擅自开启或调高投放预算。</td>
+            </tr>
+            <tr>
+              <td data-label="系统与工具"><strong>Discord 桌面端</strong></td>
+              <td data-label="日常用途与关键入口">安装桌面端 App 并开启两步验证（2FA），处理 OEDRO 与 Cozeware 服务器日常巡查、工单面板、频道投票与 <code>/tier</code> 买家分层命令。</td>
+              <td data-label="权限边界与验收要点">入服后立即将个人工作号 ID 登记进内部账号排除名单，避免计入外部活跃用户统计；删频道、封禁成员与全员通知（<code>@everyone</code>）须经主管确认。</td>
+            </tr>
+            <tr>
+              <td data-label="系统与工具"><strong>公盘 NAS 素材库</strong></td>
+              <td data-label="日常用途与关键入口">
+                <strong>广州主力盘</strong>（外网 <code>https://112.94.14.25:5001</code> / 内网 <code>192.168.160.160:5001</code>）：<code>/独立站/OE站/OE&amp;YT素材/</code>、<code>/独立站/Cozeware站/拍摄素材/</code>、<code>/视觉部/0_三地隔天同步文件/</code>。<br>
+                <strong>上海视觉盘</strong>（外网 <code>https://sh-nas.yintaerp.com:5001</code> / 内网 <code>192.168.17.140:5001</code>）：<code>/视觉中心/0_三地隔天同步文件</code>、<code>/视觉中心/视觉部素材_Visual Content</code>、<code>/视觉中心/品牌 &amp; 文案 Brand &amp; Copy</code>。
+              </td>
+              <td data-label="权限边界与验收要点">在钉钉 OA 申请时必须写全精确子目录路径。QNAP 子目录权限（ACL）独立生效，看到顶层文件夹名称并不等于拥有下级目录权限；开权后须实际点进最底层目录看到文件并试下一个原片才算验真。公盘坚持只读下载，严禁误删或覆盖原片。</td>
+            </tr>
+            <tr>
+              <td data-label="系统与工具"><strong>Klaviyo 与内容制作套件</strong></td>
+              <td data-label="日常用途与关键入口">Klaviyo 查看购后触达流、上传图片与建草稿区块；Canva 维护品牌多图模板；剪映专业版 / CapCut 处理 9:16 实拍剪辑、字幕对时与封面导出。</td>
+              <td data-label="权限边界与验收要点">Klaviyo 群发、定时发送及线上自动化流程触发器改动均须经审核放行；公开图片体积保持轻量清晰，避免无压缩原图直接上传。</td>
+            </tr>
+            <tr>
+              <td data-label="系统与工具"><strong>阿里云效需求系统</strong></td>
+              <td data-label="日常用途与关键入口">独立站页面改版、专题与 FAQ 模块、优惠入口、埋点或后台功能优化，统一在云效「独立站-建站系统」对应品牌分组提单。</td>
+              <td data-label="权限边界与验收要点">提交前核查已有需求避免重复建单，正文附清业务目标、字段与页面效果图，上线前在测试环境核对后再验收结单。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="hubstudio" class="chapter">
+      <h2>HubStudio 环境映射与验证码自救</h2>
+
+      <div class="table-wrap">
+        <table class="ops-table env-table">
+          <thead>
+            <tr>
+              <th scope="col">品牌</th>
+              <th scope="col">环境编号 / 运行端</th>
+              <th scope="col">对应平台与账号用途</th>
+              <th scope="col">操作注意事项</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="品牌"><strong class="brand-name-oedro">OEDRO</strong></td>
+              <td data-label="环境编号 / 运行端"><code>HubStudio 29 号</code>（OE-社媒）</td>
+              <td data-label="对应平台与账号用途">Instagram / Threads / X（<code>@oedroautoparts</code>）、YouTube Studio（<code>@OEDRO</code>）、X Ads</td>
+              <td data-label="操作注意事项">遇 Cloudflare 持续转圈多为浏览器内核过旧，联系管理员升级 29 号内核。</td>
+            </tr>
+            <tr>
+              <td data-label="品牌"><strong class="brand-name-oedro">OEDRO</strong></td>
+              <td data-label="环境编号 / 运行端"><code>HubStudio 201 号</code></td>
+              <td data-label="对应平台与账号用途">Facebook 主页（<code>OEDRO</code>）、<code>OEDRO Garage</code> 车友群、Meta Business Suite、Meta Ads</td>
+              <td data-label="操作注意事项">在 Meta 发帖前逐项取消勾选同步 Instagram、同步小组与分享到快拍。</td>
+            </tr>
+            <tr>
+              <td data-label="品牌"><strong class="brand-name-oedro">OEDRO</strong></td>
+              <td data-label="环境编号 / 运行端"><code>HubStudio 71 号</code>（OE站-邮箱）</td>
+              <td data-label="对应平台与账号用途">OEDRO Klaviyo</td>
+              <td data-label="操作注意事项">查数、传图与做草稿；群发与改动线上 Flow 须走审批。</td>
+            </tr>
+            <tr>
+              <td data-label="品牌"><strong class="brand-name-cozeware">Cozeware</strong></td>
+              <td data-label="环境编号 / 运行端"><code>HubStudio 180 号</code></td>
+              <td data-label="对应平台与账号用途">Instagram / Threads</td>
+              <td data-label="操作注意事项">Threads 通过同环境 Instagram 账号登录；IG 发帖前关闭同步 Threads。</td>
+            </tr>
+            <tr>
+              <td data-label="品牌"><strong class="brand-name-cozeware">Cozeware</strong></td>
+              <td data-label="环境编号 / 运行端"><code>HubStudio 188 号</code></td>
+              <td data-label="对应平台与账号用途">Facebook 主页、Meta Business Suite</td>
+              <td data-label="操作注意事项">发帖框默认可能勾选关联小组，发前取消多余勾选，保持发到指定主页。</td>
+            </tr>
+            <tr>
+              <td data-label="品牌"><strong class="brand-name-cozeware">Cozeware</strong></td>
+              <td data-label="环境编号 / 运行端"><code>HubStudio 185 号</code></td>
+              <td data-label="对应平台与账号用途">Cozeware 官方 Gmail（接收 Cozeware X 安全验证码）</td>
+              <td data-label="操作注意事项">登录 Cozeware X 索要邮箱安全码时，直接查此环境收件箱。</td>
+            </tr>
+            <tr>
+              <td data-label="品牌"><strong class="brand-name-cozeware">Cozeware</strong></td>
+              <td data-label="环境编号 / 运行端"><code>HubStudio 197 号</code></td>
+              <td data-label="对应平台与账号用途">Cozeware Klaviyo</td>
+              <td data-label="操作注意事项">掉线重登若触发人机验证，保留页面交权限持有人当场完成。</td>
+            </tr>
+            <tr>
+              <td data-label="品牌"><strong class="brand-name-cozeware">Cozeware</strong></td>
+              <td data-label="环境编号 / 运行端"><strong>普通 Chrome（唯一例外）</strong></td>
+              <td data-label="对应平台与账号用途">Cozeware X（<code>@cozewareac</code>）</td>
+              <td data-label="操作注意事项">不在 HubStudio 内查找或打开 Cozeware X，固定在独立配置的普通 Chrome 环境操作。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="rescue-grid">
+        <div class="rescue-panel">
+          <h3>验证码两大自救通道</h3>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>通道一 · 邮箱与平台验证码</dt>
+              <dd>前往钉钉对应业务群 <code>@赢他机器人</code>，发送对应平台口令（例如 <code>Klaviyo-oedro</code>）即可获取最新验证码填入。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>通道二 · 动态 6 位验证码（TOTP）</dt>
+              <dd>点击 HubStudio 浏览器窗口右上角的 <strong>Authenticator</strong> 插件图标，直接读取对应官号的 6 位动态验证码填入。</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="rescue-panel rescue-warn">
+          <h3>登录态核验与停手红线</h3>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>判断登录必先刷新</dt>
+              <dd>绝不凭缓存旧页面判断在线状态。打开环境后手动刷新，看到真实头像、官号名与发帖入口才算已登录。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>遇到以下情况立即停手</dt>
+              <dd>出现人机验证（Cloudflare Turnstile、滑块 CAPTCHA）或上述两通道均未收录的私人短信验证时，禁止反复重试，保留当前验证页并上报环境编号、账号与卡点截图。</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflows" class="chapter">
+      <h2>日常核心工作模块</h2>
+
+      <div class="module-stack">
+        <article class="module-block">
+          <div class="module-head">
+            <span class="module-num">01</span>
+            <h3>社媒日常发帖与巡评红线</h3>
+          </div>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>选材与画面标准</dt>
+              <dd>优先使用真实车主、红人或车间实拍；干货、痛点与安装对比优先排布 3 至 5 张连续组图，首图突出产品本体。视频单独准备清晰对题的封面，避免从模糊帧硬截；图片内不写易变的日期、价格与规则细则。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>跨平台防呆与外链</dt>
+              <dd>Meta Business Suite 发 Facebook 前关闭同步 Instagram、小组与快拍；Instagram 网页版发帖前关闭同步 Threads。外链按平台惯例放置：Instagram 正文写 <code>link in bio</code> 并在置顶评论或快拍挂链接；X 主帖不放外链，挂在第一条自回复；Facebook 与 Threads 直接放正文。自家主页写 <code>follow us</code>，不写自己的 <code>@</code>。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>发后回读与止损</dt>
+              <dd>发布后立刻在已登录环境刷新主页，核对全文、轮播张数、封面与链接位置并回填排期表。官号一旦出现串号发错品牌、Cozeware 误写分贝、严重穿帮错图或垃圾诈骗帖，立即删除止损并留痕汇报。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>安全事故最高级熔断</dt>
+              <dd>在评论、私信或社群看到冒烟、焦糊味、火花、起火、发烫短路或人身受伤报告时，严禁在公开区给排查建议、开玩笑或承诺赔付；第一时间截屏并复制原帖链接发到钉钉 <code>discord客服群</code> 升级处理并同步主管。</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="module-block">
+          <div class="module-head">
+            <span class="module-num">02</span>
+            <h3>Discord 社群运营与答疑礼仪</h3>
+          </div>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>发言前读上下文</dt>
+              <dd>向任何频道发消息、投票或活动前，浏览该频道最新 5 至 8 条真实消息。遇到未回复的车主求助或晒车，主动带 <code>@</code> 精准接话；楼上刚出现售后抱怨或故障反馈时，优先安抚分流，不紧接着发抽奖或玩梗。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>频道呼吸感与温度</dt>
+              <dd>同一屏内不连续叠加两条要求成员「点链接、填表或投票」的号召，中间穿插实用干货或车友话题保持自然流动。向成员征求反馈或填问卷时开头真诚致谢，姿态谦和；正式活动分段配实拍大图，资格细则放独立规则页。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>售后分流与买家分层</dt>
+              <dd>订单延迟、破损、漏件、退换货及领码异常，温和安抚并引导至 <code>#ticket</code> 频道开单（旧频道名 <code>#service-ticket</code> 已停用），绝不承诺退款结果或具体送达日期。日常配合优惠码核销记录更新买家身份分层，并持续运作晒车接龙与老车主互助激励。</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="module-block">
+          <div class="module-head">
+            <span class="module-num">03</span>
+            <h3>活动与抽奖闭环</h3>
+          </div>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>选品与低门槛规则</dt>
+              <dd>奖品实用百搭、贴合品牌生活场景，不选未上市产品或竞品。社媒参与步骤保持简单（关注官号加任意评论），不要求「tag 好友」，也不把进群设为报名硬门槛；领奖统一在官方 Discord 工单核验，社媒私信不收集收件地址。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>上线前锁定与加热</dt>
+              <dd>文案、配图、独立规则页与外链在上线前整体定稿锁定；线上规则页生效并回读后，再发各平台主帖与邮件。付费加热须在原帖定稿复核无误后，严格按审批通过的版位、目标与预算执行。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>开奖、采购与复盘</dt>
+              <dd>截止后录屏开奖并由另一人复算，留存中奖与候补名单；收件地址仅留存在工单内，不写入普通文档。采购奖品时警惕品牌官网连单砍单风险，收齐订单凭证与发票走汇联易报销，拿到物流单号后在原工单通知中奖人，结案后输出单屏数据复盘。</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="module-block">
+          <div class="module-head">
+            <span class="module-num">04</span>
+            <h3>KOL / 红人素材复用授权</h3>
+          </div>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>优先查库复用</dt>
+              <dd>选题找片时核对公盘 NAS 与红人素材索引，核实原片分辨率、车型或产品型号以及已有授权范围，避免重复采购或错用无授权素材。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>书面授权入台账</dt>
+              <dd>社媒二次剪辑转发或上线官网 Blog、专题页前，取得创作者清晰的书面授权（写明使用渠道与署名方式），将授权截图、原片位置与适用产品统一登记入台账。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>合作效果追踪</dt>
+              <dd>与红人合作推广活动或新品时，为每位创作者分配专属口令或专属追踪链接，便于准确核对引流与转化效果。</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="module-block">
+          <div class="module-head">
+            <span class="module-num">05</span>
+            <h3>周边定制与跨部门协作流程</h3>
+          </div>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>打样前置核查</dt>
+              <dd>选品优先均码、高频露出与耐用款。出效果图或下单打样前，锁定实物原图与供应商现货色卡，并核验工艺边界：刺绣线宽不小于 <code>1.0 mm</code>、网帽网面不直绣小字、锥形杯避开 360° 环绕丝印，且按品牌最新规范核准 Logo 版本。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>全成本核算与询价</dt>
+              <dd>大货定案前算齐单品素价、定制工艺费、版费及退费条件、税点、国内运费与跨境包装物流费。在 1688 旺旺可推进询价、核现货、查物流与催电子普票；下单、付款、改数量或答应补税点须提前走审批确认。</dd>
+            </div>
+            <div class="fact-row">
+              <dt>收票归档与报销</dt>
+              <dd>确认货物无纠纷签收后核对电子普通发票抬头、税号与实付金额，将订单号、订单截图与发票 PDF 一一对应归档，齐套后走汇联易合单报销。</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacts" class="chapter">
+      <h2>关键对接人与协作入口</h2>
+
+      <div class="contact-grid">
+        <article class="contact-card">
+          <h3>售后与安全紧急升级</h3>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>协作入口</dt>
+              <dd>钉钉 <code>discord客服群</code>、Discord <code>#ticket</code> 频道</dd>
+            </div>
+            <div class="fact-row">
+              <dt>对接岗位</dt>
+              <dd>Discord 主力客服与客服升级负责人</dd>
+            </div>
+            <div class="fact-row">
+              <dt>协作范围</dt>
+              <dd>订单延误、破损退换、领码异常转单；遇冒烟、起火、短路或人身受伤类安全事件立刻截屏带链接群内升级并同步主管。</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="contact-card">
+          <h3>独立站、EDM 与研发数据</h3>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>协作入口</dt>
+              <dd>阿里云效「独立站-建站系统」、独立站与开发对接群</dd>
+            </div>
+            <div class="fact-row">
+              <dt>对接岗位</dt>
+              <dd>独立站运营负责人、EDM 运营、前端研发与数据技术同事</dd>
+            </div>
+            <div class="fact-row">
+              <dt>协作范围</dt>
+              <dd>官网专题页与 FAQ 模块开发、Klaviyo 邮件排期与触发流协同、<code>sg_os</code> 权限申请及大批量完整订单数据导出。</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="contact-card">
+          <h3>红人素材与视觉拍摄</h3>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>协作入口</dt>
+              <dd>品牌营销部对接群、广州与上海公盘 NAS</dd>
+            </div>
+            <div class="fact-row">
+              <dt>对接岗位</dt>
+              <dd>红人合作组（BD）、视觉中心拍摄与剪辑对接人、视觉盘 ACL 管理员</dd>
+            </div>
+            <div class="fact-row">
+              <dt>协作范围</dt>
+              <dd>红人实拍原片获取与双端复用授权、实车与产品补拍需求、上海视觉盘深层目录权限核查。</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="contact-card">
+          <h3>IT、账号环境与行政流程</h3>
+          <dl class="fact-list">
+            <div class="fact-row">
+              <dt>协作入口</dt>
+              <dd>钉钉 OA 审批（系统账号权限申请 / 账号管理流程 / 非经营采购 / 补卡）、汇联易</dd>
+            </div>
+            <div class="fact-row">
+              <dt>对接岗位</dt>
+              <dd>HubStudio 管理员、广州与上海 NAS 运维、公司 IT 支持及 HRBP</dd>
+            </div>
+            <div class="fact-row">
+              <dt>协作范围</dt>
+              <dd>HubStudio 子账号授权与浏览器内核升级、两地公盘精确子目录开权、Portal 与邮箱故障排查、软件采购与费用报销。</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <script src="search.js" defer></script>
+  <script src="../../page-toc.js?v=toc4" defer></script>
+  <script src="../../lightbox.js?v=lb2" defer></script>
+</body>
+</html>
