@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
-  <title>OEDRO 工作灯 9:16 商业成片 v2 对照</title>
+  <title>OEDRO 工作灯 9:16 商业成片 v3 真人旁白 vs v2 纯声景</title>
   <link rel="icon" href="../../assets/brand/oedro-logo-official.png" type="image/png">
   <style>
     :root {
@@ -86,6 +86,16 @@
       align-items: start;
     }
 
+    .ref-section {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .ref-card-wrap {
+      max-width: 548px;
+    }
+
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -97,7 +107,7 @@
     }
 
     .card--primary {
-      border-color: rgba(245, 158, 11, 0.42);
+      border-color: rgba(245, 158, 11, 0.45);
       box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
     }
 
@@ -248,6 +258,34 @@
       margin-top: 6px;
     }
 
+    .script-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .script-table th,
+    .script-table td {
+      text-align: left;
+      padding: 8px 10px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .script-table th {
+      color: var(--text);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .script-table td:first-child,
+    .script-table td:last-child {
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
     @media (max-width: 820px) {
       .wrap {
         padding: 20px 14px 36px;
@@ -258,8 +296,16 @@
         gap: 20px;
       }
 
+      .ref-card-wrap {
+        max-width: none;
+      }
+
       .stage video {
         max-height: 74vh;
+      }
+
+      .script-table td:last-child {
+        white-space: normal;
       }
     }
   </style>
@@ -269,58 +315,117 @@
     <header>
       <div>
         <span class="eyebrow">OEDRO · OEORL-2001 5透镜工作灯</span>
-        <h1>9:16 商业成片 v2 vs 原实拍对比版</h1>
+        <h1>9:16 商业成片 v3 真人旁白 vs v2 纯声景</h1>
       </div>
-      <span class="header-meta">2026-12-28 · 清理日 2027-01-11</span>
+      <span class="header-meta">2026-12-29 · 清理日 2027-01-12</span>
     </header>
 
-    <section class="grid" aria-label="成片与原片对照">
-      <article class="card card--primary">
+    <section class="grid" aria-label="v3 真人旁白版与 v2 纯声景版对照">
+      <article class="card card--primary" id="v3-vo">
         <div class="card-head">
-          <span class="card-kicker card-kicker--accent">商业成片 v2 · 纯声景</span>
+          <span class="card-kicker card-kicker--accent">商业成片 v3 · 真人感英文旁白</span>
+          <span class="duration">25.0s · 9:16</span>
+        </div>
+        <h2>真人美式低沉旁白 + 长气口版</h2>
+        <div class="stage">
+          <video id="vid-v3" controls playsinline preload="metadata" poster="poster-commercial.jpg">
+            <source src="oedro-worklight-commercial-v3-vo-9x16.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="controls">
+          <button type="button" class="btn btn--primary" data-sound="vid-v3">有声播放</button>
+          <button type="button" class="btn" data-sync-from="vid-v3" data-sync-to="vid-v2">同秒切 v2</button>
+          <button type="button" class="btn" data-full="vid-v3">全屏看原画</button>
+        </div>
+        <p class="spec-line">1080×1920 · 30fps · Gemini 3.8 Flash TTS (Koda) · -14.0 LUFS / -1.8 dBTP · 12.7 MB</p>
+      </article>
+
+      <article class="card" id="v2-sfx">
+        <div class="card-head">
+          <span class="card-kicker">商业成片 v2 · 纯声景</span>
           <span class="duration">25.0s · 9:16</span>
         </div>
         <h2>实拍 + 3D 商业广告版（零旁白）</h2>
         <div class="stage">
-          <video id="vid-commercial" controls playsinline preload="metadata" poster="poster-commercial.jpg">
+          <video id="vid-v2" controls playsinline preload="metadata" poster="poster-commercial.jpg">
             <source src="oedro-worklight-commercial-9x16.mp4" type="video/mp4">
           </video>
         </div>
         <div class="controls">
-          <button type="button" class="btn btn--primary" data-sound="vid-commercial">有声播放</button>
-          <button type="button" class="btn" data-full="vid-commercial">全屏看原画</button>
+          <button type="button" class="btn" data-sound="vid-v2">有声播放</button>
+          <button type="button" class="btn" data-sync-from="vid-v2" data-sync-to="vid-v3">同秒切 v3</button>
+          <button type="button" class="btn" data-full="vid-v2">全屏看原画</button>
         </div>
-        <p class="spec-line">1080×1920 · 30fps · -14.0 LUFS / -2.6 dBTP · 12.7 MB</p>
+        <p class="spec-line">1080×1920 · 30fps · 纯电影声景 · -14.0 LUFS / -2.6 dBTP · 12.7 MB</p>
       </article>
+    </section>
 
-      <article class="card">
-        <div class="card-head">
-          <span class="card-kicker">原片参考</span>
-          <span class="duration">48.8s · 9:16</span>
-        </div>
-        <h2>原实拍雨夜对比竖屏版</h2>
-        <div class="stage">
-          <video id="vid-original" controls playsinline preload="metadata" poster="poster-original.jpg">
-            <source src="oedro-worklight-real-original-9x16-web.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="controls">
-          <button type="button" class="btn" data-sound="vid-original">有声播放</button>
-          <button type="button" class="btn" data-full="vid-original">全屏看原画</button>
-        </div>
-        <p class="spec-line">720×1280 · 24fps · 完整实拍对比 · 9.5 MB</p>
-      </article>
+    <section class="ref-section" aria-label="原实拍参考">
+      <div class="ref-card-wrap">
+        <article class="card" id="raw-ref">
+          <div class="card-head">
+            <span class="card-kicker">原片参考</span>
+            <span class="duration">48.8s · 9:16</span>
+          </div>
+          <h2>原实拍雨夜对比竖屏版</h2>
+          <div class="stage">
+            <video id="vid-original" controls playsinline preload="metadata" poster="poster-original.jpg">
+              <source src="oedro-worklight-real-original-9x16-web.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="controls">
+            <button type="button" class="btn" data-sound="vid-original">有声播放</button>
+            <button type="button" class="btn" data-full="vid-original">全屏看原画</button>
+          </div>
+          <p class="spec-line">720×1280 · 24fps · 完整实拍对比 · 9.5 MB</p>
+        </article>
+      </div>
     </section>
 
     <footer>
       <details>
-        <summary>参数与清理口径（2026-12-28）</summary>
+        <summary>v3 旁白台词、气口节奏与参数口径（2026-12-29）</summary>
         <ul class="meta-list">
-          <li>商业成片 v2：25.00 秒，1080×1920，30fps，H.264 +faststart，综合响度 -14.0 LUFS，真实峰值 -2.6 dBTP，零静音断层。</li>
-          <li>声音结构：去除 AI 旁白，改为纯电影声景（雨夜风声基底 + 5.25 秒机械开关脆响 + 5.38 秒 5透镜点亮次低音脉冲 + 111.6 BPM 现代律动 + 片尾和弦渐收）。</li>
-          <li>字效结构：仅 0.3–2.75 秒上三分之一暗区淡入无底框浅白片头字（Fog kills ordinary beams.）与 20.15–25.0 秒极简片尾（纯白 OEDRO 矢量标志 + 5-Lens Projector Worklight）；3.0–19.5 秒核心画面零字幕、零漂浮标签遮挡。</li>
-          <li>页面属性：无索引审稿页，预计 2027-01-11 复查下线。</li>
+          <li>商业成片 v3：沿用 v2 纯净无字幕盒画面，采用 Gemini 3.8 Flash TTS（Koda 原速零变速）录制 5 句克制美式车主口吻旁白，品牌名实听核验为连读 oh-EE-dro；句间预留 1.74–3.04 秒自然气口，完整让位给 5.25 秒机械开关脆响、5.38 秒 5透镜点亮脉冲与 14.6 秒大雨切线镜头；侧链压低 4–5 dB，综合响度 -14.0 LUFS，真实峰值 -1.8 dBTP。</li>
+          <li>商业成片 v2：25.00 秒纯电影声景版，-14.0 LUFS / -2.6 dBTP，零旁白。</li>
+          <li>页面属性：无索引审稿页，预计 2027-01-12 复查下线。</li>
         </ul>
+        <table class="script-table">
+          <thead>
+            <tr>
+              <th>入出时间</th>
+              <th>英文台词</th>
+              <th>句后气口</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>0.54–3.62s</td>
+              <td>Heavy fog turns regular pods into glare.</td>
+              <td>2.60s（雨声 + 开关 + 点亮）</td>
+            </tr>
+            <tr>
+              <td>6.22–10.30s</td>
+              <td>OEDRO packs 5 projector lenses behind 1 sharp cutoff.</td>
+              <td>2.52s（双光束扫过泥路）</td>
+            </tr>
+            <tr>
+              <td>12.82–13.64s</td>
+              <td>Bright ruts below.</td>
+              <td>1.74s（切大雨侧面切线）</td>
+            </tr>
+            <tr>
+              <td>15.38–18.32s</td>
+              <td>Dark above the line, so oncoming eyes stay happy.</td>
+              <td>3.04s（F-150 涉水 + 片尾标）</td>
+            </tr>
+            <tr>
+              <td>21.36–23.18s</td>
+              <td>See the trail. Skip the glare.</td>
+              <td>1.82s（雨声和弦渐收）</td>
+            </tr>
+          </tbody>
+        </table>
       </details>
     </footer>
   </main>
@@ -362,6 +467,30 @@
         vid.addEventListener('play', syncLabel);
         vid.addEventListener('pause', syncLabel);
         vid.addEventListener('volumechange', syncLabel);
+      });
+
+      document.querySelectorAll('[data-sync-from]').forEach((btn) => {
+        const fromVid = document.getElementById(btn.dataset.syncFrom);
+        const toVid = document.getElementById(btn.dataset.syncTo);
+        if (!fromVid || !toVid) return;
+        btn.addEventListener('click', () => {
+          const targetTime = fromVid.currentTime || 0;
+          fromVid.pause();
+          pauseOthers(toVid);
+          const startTarget = () => {
+            if (isFinite(toVid.duration) && toVid.duration > 0) {
+              toVid.currentTime = Math.min(targetTime, Math.max(0, toVid.duration - 0.1));
+            }
+            toVid.muted = false;
+            toVid.play().catch(() => {});
+          };
+          if (toVid.readyState >= 1) {
+            startTarget();
+          } else {
+            toVid.addEventListener('loadedmetadata', startTarget, { once: true });
+            toVid.load();
+          }
+        });
       });
 
       document.querySelectorAll('[data-full]').forEach((btn) => {
