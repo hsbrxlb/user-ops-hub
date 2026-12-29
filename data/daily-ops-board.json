@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T00:11:06+08:00",
+  "generated_at": "2026-12-30T00:53:28+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-30",
   "yesterday": "2026-12-29",
@@ -41,6 +41,7 @@
     "Instagram",
     "IG Story",
     "Facebook",
+    "FB Story",
     "X",
     "Threads",
     "YouTube",
@@ -91,6 +92,13 @@
       },
       "Facebook": {
         "post": 1,
+        "outbound": 0,
+        "reply": 0,
+        "community": 0,
+        "share": 0
+      },
+      "FB Story": {
+        "post": 0,
         "outbound": 0,
         "reply": 0,
         "community": 0,
@@ -147,6 +155,13 @@
         "community": 0,
         "share": 0
       },
+      "FB Story": {
+        "post": 0,
+        "outbound": 0,
+        "reply": 0,
+        "community": 0,
+        "share": 0
+      },
       "X": {
         "post": 0,
         "outbound": 0,
@@ -190,7 +205,7 @@
       "id": "post-tracker",
       "label": "发帖 Tracker",
       "ok": true,
-      "count": 120
+      "count": 116
     },
     {
       "id": "social-patrol",
@@ -220,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 531
+      "count": 532
     },
     {
       "id": "daily-ops-ledger",
@@ -322,6 +337,33 @@
               "total": 0,
               "target_total": 1,
               "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -459,8 +501,8 @@
               "counts": {
                 "post": 3,
                 "outbound": 0,
-                "reply": 21,
-                "community": 2,
+                "reply": 17,
+                "community": 6,
                 "share": 0
               },
               "targets": {
@@ -499,26 +541,8 @@
                 "reply": [
                   {
                     "time": "22:46",
-                    "summary": "FrogLips 22:29 开的空标题串，指向 #ticket 的 Get my code",
-                    "url": "https://discord.com/channels/1518518326551121980/1583129135159578754/1583133173598916791",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "22:46",
                     "summary": "空单，问他要邮件优惠码还是结账卡住",
                     "url": "https://discord.com/channels/1518518326551121980/1583122093112033412/1583133301152157727",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "22:44",
-                    "summary": "Budah Man 21:02 开的空标题串，指向 #ticket 的 Get my code",
-                    "url": "https://discord.com/channels/1518518326551121980/1583107064585134191/1583132856350146693",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "22:01",
-                    "summary": "该串只有标题，指向 #ticket 的 Get my code",
-                    "url": "https://discord.com/channels/1518518326551121980/1582468258311835760/1583121916364071096",
                     "source": "outbound-log"
                   },
                   {
@@ -576,12 +600,6 @@
                     "source": "outbound-log"
                   },
                   {
-                    "time": "06:54",
-                    "summary": "在空的公开话题询问成员需要什么帮助，并指向正式 #ticket 频道",
-                    "url": "https://discord.com/channels/1518518326551121980/1582437695840452689/1582893593339887617",
-                    "source": "outbound-log"
-                  },
-                  {
                     "time": "06:52",
                     "summary": "引用回复 2022 Elantra 脚垫适配提问，请成员发来正在看的商品链接",
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1582893236542767295",
@@ -625,6 +643,30 @@
                   }
                 ],
                 "community": [
+                  {
+                    "time": "22:46",
+                    "summary": "FrogLips 22:29 开的空标题串，指向 #ticket 的 Get my code",
+                    "url": "https://discord.com/channels/1518518326551121980/1583129135159578754/1583133173598916791",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "22:44",
+                    "summary": "Budah Man 21:02 开的空标题串，指向 #ticket 的 Get my code",
+                    "url": "https://discord.com/channels/1518518326551121980/1583107064585134191/1583132856350146693",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "22:01",
+                    "summary": "该串只有标题，指向 #ticket 的 Get my code",
+                    "url": "https://discord.com/channels/1518518326551121980/1582468258311835760/1583121916364071096",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "06:54",
+                    "summary": "在空的公开话题询问成员需要什么帮助，并指向正式 #ticket 频道",
+                    "url": "https://discord.com/channels/1518518326551121980/1582437695840452689/1582893593339887617",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "01:12",
                     "summary": "按原文发布一条选答跟帖",
@@ -832,6 +874,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -1152,6 +1221,33 @@
                 "share": []
               }
             },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "X": {
               "counts": {
                 "post": 5,
@@ -1447,8 +1543,8 @@
               "counts": {
                 "post": 2,
                 "outbound": 0,
-                "reply": 23,
-                "community": 6,
+                "reply": 20,
+                "community": 9,
                 "share": 0
               },
               "targets": {
@@ -1546,12 +1642,6 @@
                     "source": "outbound-log"
                   },
                   {
-                    "time": "11:46",
-                    "summary": "指到 #ticket 的 Get my code 按钮",
-                    "url": "https://discord.com/channels/1518518326551121980/1583317978030673923/1583329577202090116",
-                    "source": "outbound-log"
-                  },
-                  {
                     "time": "11:44",
                     "summary": "问了代码没生效时页面提示和购物车小计，没提任何抵扣",
                     "url": "https://discord.com/channels/1518518326551121980/1583284582458073089/1583329160527347754",
@@ -1567,18 +1657,6 @@
                     "time": "09:45",
                     "summary": "空单开了约 5 小时只有机器人消息，追问要邮件优惠码还是卡在结账",
                     "url": "https://discord.com/channels/1518518326551121980/1583221932847796386/1583299137699446845",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "08:45",
-                    "summary": "指路 #ticket 的 Get my code",
-                    "url": "https://discord.com/channels/1518518326551121980/1583280990212849795/1583283991090303176",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "08:43",
-                    "summary": "指路 #ticket 的 Get my code",
-                    "url": "https://discord.com/channels/1518518326551121980/1583254466616889496/1583283546674561025",
                     "source": "outbound-log"
                   },
                   {
@@ -1638,15 +1716,33 @@
                     "source": "outbound-log"
                   },
                   {
+                    "time": "11:46",
+                    "summary": "指到 #ticket 的 Get my code 按钮",
+                    "url": "https://discord.com/channels/1518518326551121980/1583317978030673923/1583329577202090116",
+                    "source": "outbound-log"
+                  },
+                  {
                     "time": "11:45",
                     "summary": "回了欢迎并问来意",
                     "url": "https://discord.com/channels/1518518326551121980/1583322520961163387/1583329372507738155",
                     "source": "outbound-log"
                   },
                   {
+                    "time": "08:45",
+                    "summary": "指路 #ticket 的 Get my code",
+                    "url": "https://discord.com/channels/1518518326551121980/1583280990212849795/1583283991090303176",
+                    "source": "outbound-log"
+                  },
+                  {
                     "time": "08:44",
                     "summary": "说明码只显示在本人屏幕上，再指路 Get my code",
                     "url": "https://discord.com/channels/1518518326551121980/1583270922721300540/1583283769534586901",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "08:43",
+                    "summary": "指路 #ticket 的 Get my code",
+                    "url": "https://discord.com/channels/1518518326551121980/1583254466616889496/1583283546674561025",
                     "source": "outbound-log"
                   },
                   {
@@ -1838,6 +1934,33 @@
                     "source": "outbound-log"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -2188,10 +2311,10 @@
       "date": "2026-12-19",
       "is_today": false,
       "is_yesterday": false,
-      "total": 53,
+      "total": 75,
       "brands": {
         "OEDRO": {
-          "total": 45,
+          "total": 60,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -2304,9 +2427,36 @@
                 "share": []
               }
             },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "X": {
               "counts": {
-                "post": 5,
+                "post": 12,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -2320,7 +2470,7 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 5,
+              "total": 12,
               "target_total": 10,
               "status": "low",
               "items": {
@@ -2334,7 +2484,7 @@
                   {
                     "time": "19:04",
                     "summary": "平台自带定时 G2 一字不改（X，@onelife4wd 已核是他本人：主页链到他的 YouTube），美西 12-20 05:00（美东 08:00，北京 12-20 21:00）发出，还没发出；第一条自回复放他的…",
-                    "url": "https://hsbrxlb.github.io/user-ops-hub/r/c8be89b2e79a1004/",
+                    "url": "",
                     "source": "outbound-log"
                   },
                   {
@@ -2352,7 +2502,49 @@
                   {
                     "time": "17:28",
                     "summary": "平台自带定时：OX2 「6:42 a.m. and the truck is wearing last night's frost like a…」，美西 12-19 06:00（美东 09:00，北京 12-19 2…",
-                    "url": "https://hsbrxlb.github.io/user-ops-hub/r/d7a41c93e5b82f60/",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OX1 「dogs plan the weekend, floor mats handle the paw prints. the…」，美西 12-19 08:30（美东 11:30，北京 12-20 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OX4 「center console inventory check: a tire gauge, 3 ketchup pack…」，美西 12-19 11:00（美东 14:00，北京 12-20 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OX5 「got a winter truck story or a fitment question? bring it to …」，美西 12-19 14:30（美东 17:30，北京 12-20 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OX8 「slush on the driveway, slush on the boots, and before breakf…」，美西 12-20 06:30（美东 09:30，北京 12-20 2…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OX7 「your rig goes everywhere, so the inside gets the dust, the s…」，美西 12-20 09:00（美东 12:00，北京 12-21 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OX9 「toolbox, bed box or glovebox: where does the good flashlight…」，美西 12-20 11:30（美东 14:30，北京 12-21 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OX10 「found the 10 mm socket. started the project. now the 12 mm h…」，美西 12-20 15:00（美东 18:00，北京 12-21…",
+                    "url": "",
                     "source": "outbound-log"
                   }
                 ],
@@ -2364,7 +2556,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 3,
+                "post": 11,
                 "outbound": 1,
                 "reply": 0,
                 "community": 0,
@@ -2378,7 +2570,7 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 4,
+              "total": 12,
               "target_total": 10,
               "status": "low",
               "items": {
@@ -2386,7 +2578,7 @@
                   {
                     "time": "19:04",
                     "summary": "平台自带定时 G3 一字不改（Threads，@onelife4wd 已核存在），美西 12-20 04:00（美东 07:00，北京 12-20 20:00）发出，还没发出",
-                    "url": "https://hsbrxlb.github.io/user-ops-hub/r/c8be89b2e79a1004/",
+                    "url": "",
                     "source": "outbound-log"
                   },
                   {
@@ -2398,7 +2590,55 @@
                   {
                     "time": "17:28",
                     "summary": "平台自带定时：OT3 「slow saturday project: figure out why the truck smells like …」，美西 12-19 05:30（美东 08:30，北京 12-19 2…",
-                    "url": "https://hsbrxlb.github.io/user-ops-hub/r/d7a41c93e5b82f60/",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OT1 「66 seconds is all @neverbored_s10_addict needed to show OEDR…」，美西 12-19 07:30（美东 10:30，北京 12-19 2…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OT4 「winter confession time: what's the one thing you keep in the…」，美西 12-19 09:30（美东 12:30，北京 12-20 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OT2 「weekend plan: find some dust, find some trail, deal with the…」，美西 12-19 12:30（美东 15:30，北京 12-20 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OT5 「holiday weekend install coming up? ask your fitment question…」，美西 12-19 16:00（美东 19:00，北京 12-20 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OT8 「tailgate sunday: coffee in the thermos lid, and someone aski…」，美西 12-20 06:00（美东 09:00，北京 12-20 2…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OT7 「one muddy trail walk can mean a month of paw prints, unless …」，美西 12-20 08:00（美东 11:00，北京 12-21 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OT9 「last-minute gift wrapping happens in the truck more than any…」，美西 12-20 10:30（美东 13:30，北京 12-21 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：OT10 「monday's truck is never the same truck as friday's. what's t…」，美西 12-20 13:30（美东 16:30，北京 12-21…",
+                    "url": "",
                     "source": "outbound-log"
                   }
                 ],
@@ -2574,8 +2814,8 @@
               "counts": {
                 "post": 1,
                 "outbound": 0,
-                "reply": 10,
-                "community": 0,
+                "reply": 9,
+                "community": 1,
                 "share": 0
               },
               "targets": {
@@ -2632,12 +2872,6 @@
                   },
                   {
                     "time": "06:45",
-                    "summary": "只发了 👀，指他到 ticket 频道点 Get my code",
-                    "url": "https://discord.com/channels/1518518326551121980/1583608314271506442",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "06:45",
                     "summary": "空单追问：要邮件码还是结账有问题",
                     "url": "https://discord.com/channels/1518518326551121980/1583556157279047790",
                     "source": "outbound-log"
@@ -2661,7 +2895,14 @@
                     "source": "outbound-log"
                   }
                 ],
-                "community": [],
+                "community": [
+                  {
+                    "time": "06:45",
+                    "summary": "只发了 👀，指他到 ticket 频道点 Get my code",
+                    "url": "https://discord.com/channels/1518518326551121980/1583608314271506442",
+                    "source": "outbound-log"
+                  }
+                ],
                 "share": []
               }
             }
@@ -2686,7 +2927,7 @@
             {
               "platform": "X",
               "status": "low",
-              "actual": 5,
+              "actual": 12,
               "target": 10,
               "missing": [
                 {
@@ -2702,16 +2943,10 @@
             {
               "platform": "Threads",
               "status": "low",
-              "actual": 4,
+              "actual": 12,
               "target": 10,
               "missing": [],
               "low": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 3,
-                  "target": 5
-                },
                 {
                   "action": "outbound",
                   "label": "出站互动",
@@ -2728,12 +2963,6 @@
               "target": 3,
               "missing": [
                 {
-                  "action": "community",
-                  "label": "原生投票",
-                  "actual": 0,
-                  "target": 1
-                },
-                {
                   "action": "share",
                   "label": "生活分享",
                   "actual": 0,
@@ -2746,12 +2975,12 @@
           ]
         },
         "Cozeware": {
-          "total": 8,
+          "total": 15,
           "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 2,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -2765,7 +2994,7 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 2,
+              "total": 1,
               "target_total": 0,
               "status": "idle",
               "items": {
@@ -2775,12 +3004,6 @@
                     "summary": "Fresh air is on the menu, every single day. Enjoy filtered outdoor air, reduced CO₂ buildup, and quiet everyd…",
                     "url": "https://www.instagram.com/p/DhIRbEREbjl/",
                     "source": "post-tracker"
-                  },
-                  {
-                    "time": "17:28",
-                    "summary": "平台自带定时：CT2 「a room that's been shut since the first frost is stuffy. cra…」，美西 12-19 05:45（美东 08:45，北京 12-19 2…",
-                    "url": "https://hsbrxlb.github.io/user-ops-hub/r/d7a41c93e5b82f60/",
-                    "source": "outbound-log"
                   }
                 ],
                 "outbound": [],
@@ -2850,6 +3073,33 @@
                 "share": []
               }
             },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "X": {
               "counts": {
                 "post": 0,
@@ -2879,7 +3129,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 2,
+                "post": 10,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -2893,7 +3143,7 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 2,
+              "total": 10,
               "target_total": 0,
               "status": "idle",
               "items": {
@@ -2907,6 +3157,54 @@
                   {
                     "time": "19:04",
                     "summary": "平台自带定时 CT6（原稿后附 westernmihandyman 的 IG 原帖链接；@ 保留但 Threads 上没有这个用户名，会显示成普通文字），美西 12-20 13:45（美东 16:45，北京 12-21…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：CT2 「a room that's been shut since the first frost is stuffy. cra…」，美西 12-19 05:45（美东 08:45，北京 12-19 2…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：CT3 「winter in one picture: the sweater pile on the armchair has …」，美西 12-19 08:15（美东 11:15，北京 12-20 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：CT4 「slippers or thick socks? anyone who answers 'both' is correc…」，美西 12-19 10:45（美东 13:45，北京 12-20 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：CT5 「window AC, mini split or FreshFlow question? our Discord has…」，美西 12-19 14:15（美东 17:15，北京 12-20 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：CT7 「the best part of a winter evening: a warm room waiting at th…」，美西 12-20 07:00（美东 10:00，北京 12-20 2…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：CT8 「kitchen window cracked for the casserole smell, living room …」，美西 12-20 09:00（美东 12:00，北京 12-21 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：CT9 「work-from-home choice: the spot by the glass or the spot by …」，美西 12-20 12:00（美东 15:00，北京 12-21 0…",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "17:28",
+                    "summary": "平台自带定时：CT10 「tip for the week: the window latch is the best draft detecto…」，美西 12-20 15:30（美东 18:30，北京 12-21…",
                     "url": "",
                     "source": "outbound-log"
                   }
@@ -2999,10 +3297,10 @@
       "date": "2026-12-20",
       "is_today": false,
       "is_yesterday": false,
-      "total": 12,
+      "total": 10,
       "brands": {
         "OEDRO": {
-          "total": 7,
+          "total": 5,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -3095,9 +3393,36 @@
                 "share": []
               }
             },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "X": {
               "counts": {
-                "post": 6,
+                "post": 4,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -3111,7 +3436,7 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 6,
+              "total": 4,
               "target_total": 10,
               "status": "low",
               "items": {
@@ -3120,12 +3445,6 @@
                     "time": "06:30",
                     "summary": "got a winter truck story or a fitment question? bring it to garage-talk in our Discord. link's in the first r…",
                     "url": "https://x.com/oedroautoparts/status/2134415985591349699",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "06:30",
-                    "summary": "OEDRO X 原创帖",
-                    "url": "https://x.com/oedroautoparts/status/2134415985805234365",
                     "source": "post-tracker"
                   },
                   {
@@ -3138,12 +3457,6 @@
                     "time": "01:45",
                     "summary": "the mats barely made it into the Rubicon before the mud found them. one quick hose-down later, socalmangotang…",
                     "url": "https://x.com/oedroautoparts/status/2134344259025424540",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "01:45",
-                    "summary": "OEDRO X 原创帖",
-                    "url": "https://x.com/oedroautoparts/status/2134344259218420002",
                     "source": "post-tracker"
                   },
                   {
@@ -3261,7 +3574,7 @@
             {
               "platform": "X",
               "status": "low",
-              "actual": 6,
+              "actual": 4,
               "target": 10,
               "missing": [
                 {
@@ -3271,7 +3584,14 @@
                   "target": 5
                 }
               ],
-              "low": [],
+              "low": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 4,
+                  "target": 5
+                }
+              ],
               "over": []
             },
             {
@@ -3435,6 +3755,33 @@
                 "share": []
               }
             },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "X": {
               "counts": {
                 "post": 0,
@@ -3571,10 +3918,10 @@
       "date": "2026-12-21",
       "is_today": false,
       "is_yesterday": false,
-      "total": 21,
+      "total": 20,
       "brands": {
         "OEDRO": {
-          "total": 15,
+          "total": 14,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -3667,9 +4014,36 @@
                 "share": []
               }
             },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "X": {
               "counts": {
-                "post": 6,
+                "post": 5,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -3683,7 +4057,7 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 6,
+              "total": 5,
               "target_total": 10,
               "status": "low",
               "items": {
@@ -3704,12 +4078,6 @@
                     "time": "05:15",
                     "summary": "'my old floor mats have seen better days.' the most relatable sentence of the week, courtesy of fiska.wrx. 😂",
                     "url": "https://x.com/oedroautoparts/status/2134759495700263344",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "05:15",
-                    "summary": "OEDRO X 原创帖",
-                    "url": "https://x.com/oedroautoparts/status/2134759495884800243",
                     "source": "post-tracker"
                   },
                   {
@@ -3885,7 +4253,7 @@
             {
               "platform": "X",
               "status": "low",
-              "actual": 6,
+              "actual": 5,
               "target": 10,
               "missing": [
                 {
@@ -4047,6 +4415,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -4290,6 +4685,33 @@
               "total": 0,
               "target_total": 1,
               "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -4818,6 +5240,33 @@
                 "share": []
               }
             },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "X": {
               "counts": {
                 "post": 2,
@@ -5082,6 +5531,33 @@
               "total": 0,
               "target_total": 1,
               "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -5758,6 +6234,33 @@
                 "share": []
               }
             },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "X": {
               "counts": {
                 "post": 0,
@@ -6030,6 +6533,33 @@
                     "source": "outbound-log"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -6478,6 +7008,33 @@
                 "share": []
               }
             },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "X": {
               "counts": {
                 "post": 4,
@@ -6731,7 +7288,7 @@
             },
             "Facebook": {
               "counts": {
-                "post": 2,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -6745,7 +7302,7 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 2,
+              "total": 1,
               "target_total": 1,
               "status": "ok",
               "items": {
@@ -6755,11 +7312,39 @@
                     "summary": "补发圣诞日社群互动帖（配图 `oedro-slush-p2-1224-1224.jpg` + 社媒专用 Discord 链接，348/348 字符精确匹配，已过 `voice_gate.py`）",
                     "url": "https://www.facebook.com/groups/1159123083559012/posts/1160505526754101/",
                     "source": "outbound-log"
-                  },
+                  }
+                ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 1,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 1,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [
                   {
                     "time": "19:13",
                     "summary": "同步补发圣诞日实用干货帖（OEDRO 2-stair drop steps，配图 `oedro-drop-steps-1224-1224.jpg`，仅勾 `OEDRO` 主页与 `oedroautoparts`，未勾…",
-                    "url": "https://business.facebook.com/latest/posts/published_posts?asset_id=270866812786036&business_id=200301629633681",
+                    "url": "",
                     "source": "outbound-log"
                   }
                 ],
@@ -7128,7 +7713,7 @@
                   {
                     "time": "19:18",
                     "summary": "同步补发圣诞日 FreshFlow 实用干货帖（配图 `cozeware-freshflow-1224-1224.jpg`，仅勾 `Cozeware` 主页与 `cozeware`，已取消 3 个小组与快拍，已过 `v…",
-                    "url": "https://business.facebook.com/latest/posts/published_posts?asset_id=859351733932879&business_id=1756490571681241",
+                    "url": "",
                     "source": "outbound-log"
                   },
                   {
@@ -7138,6 +7723,33 @@
                     "source": "post-tracker"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -7407,6 +8019,33 @@
               "total": 0,
               "target_total": 1,
               "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -7766,6 +8405,33 @@
                 "share": []
               }
             },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "X": {
               "counts": {
                 "post": 3,
@@ -8055,6 +8721,33 @@
               "total": 0,
               "target_total": 1,
               "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -8401,6 +9094,33 @@
                 "share": []
               }
             },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
             "X": {
               "counts": {
                 "post": 0,
@@ -8698,6 +9418,33 @@
                     "source": "outbound-log"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -9185,10 +9932,37 @@
                   {
                     "time": "15:01",
                     "summary": "补发已批准内容 CZ-1125-AC09（Fan Mode Isn't Heat Mode，配图 `cozeware-fan-vs-heat-v2.jpg`，去 hashtag、无 dB 数字、已取消全部 3 个小组和…",
-                    "url": "https://business.facebook.com/latest/posts/published_posts?asset_id=859351733932879&business_id=1756490571681241",
+                    "url": "",
                     "source": "outbound-log"
                   }
                 ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -9414,10 +10188,10 @@
       "date": "2026-12-29",
       "is_today": false,
       "is_yesterday": true,
-      "total": 48,
+      "total": 49,
       "brands": {
         "OEDRO": {
-          "total": 43,
+          "total": 44,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -9522,6 +10296,40 @@
                     "summary": "$15 皮卡后箱盖调研 4 图网格 + 问卷与规则直链（OEDRO 主页）",
                     "url": "https://www.facebook.com/61560226375409/posts/122234941154340879/",
                     "source": "social-launch"
+                  }
+                ],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 1,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 1,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [
+                  {
+                    "time": "18:34",
+                    "summary": "发布 OEDRO 皮卡后箱盖 $15 调研 9:16 四款实拍拼图快拍（IG 快拍含可点击链接贴图 `Take 3-Min Survey ($15)` 指向 `?src=ig_story`，FB 快拍含上滑链接 `?s…",
+                    "url": "",
+                    "source": "outbound-log"
                   }
                 ],
                 "outbound": [],
@@ -9798,10 +10606,10 @@
             },
             "Discord": {
               "counts": {
-                "post": 2,
+                "post": 1,
                 "outbound": 0,
                 "reply": 3,
-                "community": 2,
+                "community": 3,
                 "share": 2
               },
               "targets": {
@@ -9821,12 +10629,6 @@
                     "time": "22:09",
                     "summary": "发送轻量化引流提示指向 #oedro-study 4帽投票主帖（发前核最新 5 条无成员未回消息）",
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587472695044473014",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "22:05",
-                    "summary": "发布 OEDRO 2027 4款棒球帽共创投票主帖（含 2×2 对比图 + Merch Co-Creation 标签）及原生可点击投票卡片（单选、1周、4选项 A/B/C/D）",
-                    "url": "https://discord.com/channels/1518518326551121980/1587471731290022109",
                     "source": "outbound-log"
                   }
                 ],
@@ -9852,6 +10654,12 @@
                   }
                 ],
                 "community": [
+                  {
+                    "time": "22:05",
+                    "summary": "发布 OEDRO 2027 4款棒球帽共创投票主帖（含 2×2 对比图 + Merch Co-Creation 标签）及原生可点击投票卡片（单选、1周、4选项 A/B/C/D）",
+                    "url": "https://discord.com/channels/1518518326551121980/1587471731290022109",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "06:30",
                     "summary": "发送日常互动帖（wave5·周二晚高峰：John Denver Country Roads + 二选一）",
@@ -9943,6 +10751,33 @@
               }
             },
             "Facebook": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
               "counts": {
                 "post": 0,
                 "outbound": 0,
@@ -10200,6 +11035,33 @@
               "total": 0,
               "target_total": 1,
               "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -10493,6 +11355,33 @@
               }
             },
             "Facebook": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
               "counts": {
                 "post": 0,
                 "outbound": 0,
