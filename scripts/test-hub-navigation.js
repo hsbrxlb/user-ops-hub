@@ -25,7 +25,7 @@ assert.ok(home.includes('class="menu-button"') && home.includes('class="skip-lin
 
 
 for (const [id, label] of Object.entries({"daily-ops": "团队运营与新人上手", "mascot": "OEDRO 吉祥物", "merch-plan": "OEDRO 周边", "ugc-activity": "OEDRO 车主故事征集", "campaigns-oedro": "OEDRO 年末抽奖", "campaigns-cozeware": "Cozeware 年末抽奖", "user-segments-oedro": "OEDRO 用户分层", "video-oedro-projector-worklight-v2": "OEDRO 透镜工作灯"})) assert.equal(nav.find(item => item.id === id)?.label, label);
-assert.deepEqual(nav.filter(item => !item.parent).map(item => item.id), ["home", "daily-ops-board", "daily-ops", "discord-activity", "tracker-oedro", "tracker-cozeware", "content-pool", "ad-tests", "discord-community", "newsletter", "ugc-engine", "promotions", "campaigns-oedro", "campaigns-cozeware", "brand-voice-system", "brand-voice-cozeware", "content-guides", "content-review", "products", "mascot", "merch-plan", "video-storyboards", "skills", "survey-index", "customer-analytics", "ai-dev"]);
+assert.deepEqual(nav.filter(item => !item.parent).map(item => item.id), ["home", "daily-ops-board", "daily-ops", "discord-activity", "loyalty-credits-hub", "tracker-oedro", "tracker-cozeware", "content-pool", "ad-tests", "discord-community", "newsletter", "ugc-engine", "promotions", "campaigns-oedro", "campaigns-cozeware", "brand-voice-system", "brand-voice-cozeware", "content-guides", "content-review", "products", "mascot", "merch-plan", "video-storyboards", "skills", "survey-index", "customer-analytics", "ai-dev"]);
 // Sub-pages sit directly after their parent and only one level deep.
 const branches = {
   "discord-community": ["discord-community-cozeware", "discord-invite-plan"],
@@ -56,7 +56,7 @@ assert.match(read('campaign-oedro-r2.html'), /<details class="nav-children" open
 assert.match(read('mascot-friends.html'), /data-page="mascot" class="nav-ancestor"[^]*data-page="mascot-friends" class="active nav-child" aria-current="page"/);
 assert.deepEqual([...new Set(nav.map(item => item.group).filter(Boolean))], ["日常驾驶舱", "社媒执行与运营", "品牌口吻与创作规范", "资产、调研与工具"]);
 const staticPages = read('app.js').match(/const staticContentPage = \[([^\]]+)\]/)[1];
-for (const id of ['first-outreach', 'discord-invite-plan', 'ugc-activity', 'comics-gallery', 'skills', 'video-freshflow-sleep', 'video-oedro-projector-worklight-v2']) {
+for (const id of ['first-outreach', 'discord-invite-plan', 'ugc-activity', 'comics-gallery', 'skills', 'video-freshflow-sleep', 'video-oedro-projector-worklight-v2', 'loyalty-credits-hub']) {
   const html = read(`${id}.html`);
   assert.ok(html.includes(`data-page="${id}"`));
   assert.ok(staticPages.includes(`'${id}'`), 'static pages retain their content during navigation loading');

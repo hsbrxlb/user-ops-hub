@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta content="noindex, nofollow, noarchive" name="robots"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="OEDRO 跨平台社群积分打通与三档官网权益体系：核心机制、站内对齐发分标准、交互原型、预算测算与 LVBO-15121 落地路线图。" name="description"/>
+<link href="data:," rel="icon"/>
+<style>@view-transition {navigation:auto}</style>
+<title>积分打通与权益体系｜海外用户运营 Hub</title>
+<link href="base.css?v=hub27" rel="stylesheet"/>
+<link href="theme.css?v=hub27" rel="stylesheet"/>
+<link href="hub-refresh.css?v=hub31" rel="stylesheet"/>
+<link href="image-viewer.css?v=hub27" rel="stylesheet"/>
+<link href="loyalty-credits-hub.css?v=lch4" rel="stylesheet"/>
+</head>
+<body data-page="loyalty-credits-hub">
+<a class="skip-link" href="#content">跳到正文</a>
+<div class="app-shell">
+<aside aria-label="工作台导航" class="sidebar">
+<a aria-label="海外用户运营工作台首页" class="sidebar-head" href="index.html">
+<span aria-hidden="true" class="brand-mark"></span>
+<span class="brand-copy"><strong id="site-title">海外用户运营</strong><span id="site-subtitle">Hub</span></span>
+</a>
+<nav aria-label="主页面" class="nav-list" id="nav-list">
+<div class="nav-group">日常驾驶舱</div>
+<a href="index.html" data-page="home"><span>首页</span></a>
+<a href="daily-ops-board.html" data-page="daily-ops-board"><span>每日动作看板</span></a>
+<a href="daily-ops.html" data-page="daily-ops"><span>团队运营与新人上手</span></a>
+<a href="discord-activity.html" data-page="discord-activity"><span>Discord 活跃度</span></a>
+<div class="nav-group">社媒执行与运营</div>
+<a href="loyalty-credits-hub.html" data-page="loyalty-credits-hub" class="active" aria-current="page"><span>积分打通与权益体系</span></a>
+<a href="tracker-oedro.html" data-page="tracker-oedro"><span>OEDRO 发帖 Tracker</span></a>
+<a href="tracker-cozeware.html" data-page="tracker-cozeware"><span>Cozeware 发帖 Tracker</span></a>
+<a href="content-pool.html" data-page="content-pool"><span>社媒内容池</span></a>
+<a href="ad-tests.html" data-page="ad-tests"><span>广告测试</span></a>
+<div class="nav-branch" data-branch="discord-community"><a href="topic.html?slug=discord-community" data-page="discord-community"><span>Discord 频道</span></a><details class="nav-children"><summary aria-label="Discord 频道的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="topic.html?slug=discord-community-cozeware" data-page="discord-community-cozeware" class="nav-child"><span>Cozeware Discord 频道</span></a><a href="discord-invite-plan.html" data-page="discord-invite-plan" class="nav-child"><span>OEDRO Discord 邀请活动</span></a></details></div>
+<div class="nav-branch" data-branch="newsletter"><a href="newsletter.html" data-page="newsletter"><span>邮件期刊与模板</span></a><details class="nav-children"><summary aria-label="邮件期刊与模板的子页（3）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="newsletter-cozeware.html" data-page="newsletter-cozeware" class="nav-child"><span>Cozeware 邮件期刊</span></a><a href="email-templates.html" data-page="email-templates" class="nav-child"><span>OEDRO 邮件模板</span></a><a href="email-templates-cozeware.html" data-page="email-templates-cozeware" class="nav-child"><span>Cozeware 邮件模板</span></a></details></div>
+<div class="nav-branch" data-branch="ugc-engine"><a href="ugc-engine.html" data-page="ugc-engine"><span>晒单、积分与复购</span></a><details class="nav-children"><summary aria-label="晒单、积分与复购的子页（6）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="loyalty.html" data-page="loyalty" class="nav-child"><span>OEDRO 积分商城</span></a><a href="loyalty-cozeware.html" data-page="loyalty-cozeware" class="nav-child"><span>Cozeware 积分商城</span></a><a href="repurchase.html" data-page="repurchase" class="nav-child"><span>复购办法</span></a><a href="ugc-plan.html" data-page="ugc-plan" class="nav-child"><span>晒单月评方案</span></a><a href="ugc-weekly.html" data-page="ugc-weekly" class="nav-child"><span>晒单周报</span></a><a href="ugc-activity.html" data-page="ugc-activity" class="nav-child"><span>OEDRO 车主故事征集</span></a></details></div>
+<div class="nav-branch" data-branch="promotions"><a href="promotions.html" data-page="promotions"><span>活动与折扣</span></a><details class="nav-children"><summary aria-label="活动与折扣的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="giveaway-r1.html" data-page="giveaway-r1" class="nav-child"><span>抽奖第 1 轮复盘</span></a><a href="giveaway-r2-prizes.html" data-page="giveaway-r2-prizes" class="nav-child"><span>第 2 轮抽奖奖品</span></a></details></div>
+<div class="nav-branch" data-branch="campaigns-oedro"><a href="campaigns-oedro.html" data-page="campaigns-oedro"><span>OEDRO 年末抽奖</span></a><details class="nav-children"><summary aria-label="OEDRO 年末抽奖的子页（4）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="campaign-oedro-r1.html" data-page="campaigns-oedro-r1" class="nav-child"><span>第 1 轮 · 11/23–11/29</span></a><a href="campaign-oedro-r2.html" data-page="campaigns-oedro-r2" class="nav-child"><span>第 2 轮 · 11/30–12/06</span></a><a href="campaign-oedro-r3.html" data-page="campaigns-oedro-r3" class="nav-child"><span>第 3 轮 · 12/07–12/13</span></a><a href="campaign-oedro-r4.html" data-page="campaigns-oedro-r4" class="nav-child"><span>第 4 轮 · 12/14–12/20</span></a></details></div>
+<div class="nav-branch" data-branch="campaigns-cozeware"><a href="campaigns-cozeware.html" data-page="campaigns-cozeware"><span>Cozeware 年末抽奖</span></a><details class="nav-children"><summary aria-label="Cozeware 年末抽奖的子页（4）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="campaign-cozeware-r1.html" data-page="campaigns-cozeware-r1" class="nav-child"><span>第 1 轮 · 11/23–11/29</span></a><a href="campaign-cozeware-r2.html" data-page="campaigns-cozeware-r2" class="nav-child"><span>第 2 轮 · 11/30–12/06</span></a><a href="campaign-cozeware-r3.html" data-page="campaigns-cozeware-r3" class="nav-child"><span>第 3 轮 · 12/07–12/13</span></a><a href="campaign-cozeware-r4.html" data-page="campaigns-cozeware-r4" class="nav-child"><span>第 4 轮 · 12/14–12/20</span></a></details></div>
+<div class="nav-group">品牌口吻与创作规范</div>
+<a href="topic.html?slug=brand-voice-system" data-page="brand-voice-system"><span>OEDRO 品牌口吻</span></a>
+<a href="topic.html?slug=brand-voice-cozeware" data-page="brand-voice-cozeware"><span>Cozeware 品牌口吻</span></a>
+<div class="nav-branch" data-branch="content-guides"><a href="content-guides.html" data-page="content-guides"><span>内容与视觉规范</span></a><details class="nav-children"><summary aria-label="内容与视觉规范的子页（3）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="content-guides-oedro.html" data-page="content-guides-oedro" class="nav-child"><span>OEDRO 内容指南</span></a><a href="content-guides-cozeware.html" data-page="content-guides-cozeware" class="nav-child"><span>Cozeware 内容指南</span></a><a href="social-brand.html" data-page="social-brand" class="nav-child"><span>OEDRO 社媒形象焕新</span></a></details></div>
+<div class="nav-branch" data-branch="content-review"><a href="content-review.html" data-page="content-review"><span>过审标准与画风</span></a><details class="nav-children"><summary aria-label="过审标准与画风的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="content-studio.html" data-page="studio" class="nav-child"><span>内容生产流程</span></a><a href="comics-gallery.html" data-page="comics-gallery" class="nav-child"><span>多种绘画风格</span></a></details></div>
+<div class="nav-branch" data-branch="products"><a href="products.html" data-page="products"><span>产品知识库</span></a><details class="nav-children"><summary aria-label="产品知识库的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="products-cozeware.html" data-page="products-cozeware" class="nav-child"><span>Cozeware 产品知识库</span></a><a href="freshflow.html" data-page="freshflow" class="nav-child"><span>Cozeware FreshFlow 新风机</span></a></details></div>
+<div class="nav-branch" data-branch="mascot"><a href="mascot.html" data-page="mascot"><span>OEDRO 吉祥物</span></a><details class="nav-children"><summary aria-label="OEDRO 吉祥物的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="mascot-friends.html" data-page="mascot-friends" class="nav-child"><span>Bruno 和朋友们</span></a><a href="mascot-cozeware.html" data-page="mascot-cozeware" class="nav-child"><span>Cozeware 吉祥物</span></a></details></div>
+<div class="nav-branch" data-branch="merch-plan"><a href="merch-plan.html" data-page="merch-plan"><span>OEDRO 周边</span></a><details class="nav-children"><summary aria-label="OEDRO 周边的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="merch-revised-1127.html" data-page="merch-revised" class="nav-child"><span>OEDRO 周边方案</span></a><a href="merch-cozeware.html" data-page="merch-cozeware" class="nav-child"><span>Cozeware 周边</span></a></details></div>
+<div class="nav-group">资产、调研与工具</div>
+<div class="nav-branch" data-branch="video-storyboards"><a href="video-freshflow-sleep.html" data-page="video-storyboards"><span>视频分镜与样片</span></a><details class="nav-children"><summary aria-label="视频分镜与样片的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="video-freshflow-sleep.html" data-page="video-freshflow-sleep" class="nav-child"><span>FreshFlow 睡眠与脑雾</span></a><a href="video-oedro-projector-worklight-v2.html" data-page="video-oedro-projector-worklight-v2" class="nav-child"><span>OEDRO 透镜工作灯</span></a></details></div>
+<a href="skills.html" data-page="skills"><span>可复用技能库</span></a>
+<div class="nav-branch" data-branch="survey-index"><a href="survey-index.html" data-page="survey-index"><span>用户调研问卷</span></a><details class="nav-children"><summary aria-label="用户调研问卷的子页（4）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="survey-tonneau.html" data-page="survey-tonneau" class="nav-child"><span>皮卡后高盖需求问卷</span></a><a href="survey-order.html" data-page="survey-order" class="nav-child"><span>下单全流程体验问卷</span></a><a href="survey-lamp.html" data-page="survey-lamp" class="nav-child"><span>OEDRO Discord 小范围投票</span></a><a href="research.html" data-page="research" class="nav-child"><span>OEDRO 工作灯问卷</span></a></details></div>
+<div class="nav-branch" data-branch="customer-analytics"><a href="customer-analytics.html" data-page="customer-analytics"><span>用户与市场研究</span></a><details class="nav-children"><summary aria-label="用户与市场研究的子页（3）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="first-outreach.html" data-page="first-outreach" class="nav-child"><span>OEDRO 首批客户画像与触达话术</span></a><a href="competitor-experience.html" data-page="competitor-experience" class="nav-child"><span>竞品官网购物体验对比</span></a><a href="user-segments-oedro.html" data-page="user-segments-oedro" class="nav-child"><span>OEDRO 用户分层</span></a></details></div>
+<div class="nav-branch" data-branch="ai-dev"><a href="ai-dev.html" data-page="ai-dev"><span>AI 开发成果</span></a><details class="nav-children"><summary aria-label="AI 开发成果的子页（8）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="ai-dev-voice.html" data-page="ai-dev-voice" class="nav-child"><span>全网讨论</span></a><a href="ai-dev-survey.html" data-page="ai-dev-survey" class="nav-child"><span>Cozeware FreshFlow AI 访谈</span></a><a href="ai-dev-bruno.html" data-page="ai-dev-bruno" class="nav-child"><span>OEDRO Discord 机器人</span></a><a href="ai-dev-site.html" data-page="ai-dev-site" class="nav-child"><span>OEDRO 内容站样站</span></a><a href="ai-dev-guides.html" data-page="ai-dev-guides" class="nav-child"><span>OEDRO 官网 Blog / Guides</span></a><a href="ai-dev-flipbooks.html" data-page="ai-dev-flipbooks" class="nav-child"><span>互动翻页书</span></a><a href="ai-dev-light.html" data-page="ai-dev-light" class="nav-child"><span>OEDRO 工作灯 AI 问卷</span></a><a href="ai-dev-hub.html" data-page="ai-dev-hub" class="nav-child"><span>本 Hub 的搭建</span></a></details></div>
+</nav>
+</aside>
+<div class="mobile-overlay" hidden=""></div>
+<div class="workspace">
+<header class="topbar">
+<button aria-expanded="false" aria-label="打开导航" class="menu-button" type="button">☰</button>
+<div class="breadcrumb">海外用户运营 / <strong id="breadcrumb-page">积分打通与权益体系</strong></div>
+</header>
+<main class="main-content lch-main" id="content">
+<!-- 1. Hero & Core Mechanism Overview -->
+<section class="lch-section" id="overview">
+<div class="lch-hero">
+<div class="lch-hero-copy">
+<div class="lch-brand-bar">
+<div class="lch-brand-left">
+<img src="assets/brand/oedro-logo-official.png" width="320" height="96" alt="OEDRO 官方标识" class="lch-brand-logo" data-no-zoom>
+<span class="lch-brand-sub">OEDRO 积分与权益中枢</span>
+</div>
+<span class="lch-ticket-code">云效 LVBO-15121</span>
+</div>
+<h1>OEDRO 积分打通与权益体系</h1>
+<p class="lch-lead">把 Discord 起步、预留 Reddit / Facebook 群 / 自有 App 的跨平台社群互动，统一汇入 oedro.com 现有 Reward Credits 唯一总钱包，并搭配「直充积分 / 无门槛抵用券 / 单品五折券与限定周边」三档官网权益，把每一分社群预算沉淀为官网真实复购。</p>
+<dl class="lch-rule-strip">
+<div class="lch-rule-item">
+<dt>统一兑换汇率</dt>
+<dd>10 Credits = $1</dd>
+</div>
+<div class="lch-rule-item">
+<dt>起兑与单笔上限</dt>
+<dd>满 100 起兑 · 限 300</dd>
+</div>
+<div class="lch-rule-item">
+<dt>单人社群月封顶</dt>
+<dd>100 Credits（$10）</dd>
+</div>
+</dl>
+<p class="lch-align-callout">现行官网通用规则：365 天有效，默认可与单张站内折扣码叠加（多张折扣码互斥），后台预留大促期叠加开关与单笔上限调节，无需改动前端代码即可按活动节奏收紧或放开。</p>
+</div>
+
+<div class="lch-wallet" aria-label="oedro.com 唯一总钱包示意">
+<div class="lch-wallet-top">
+<span class="lch-wallet-title">oedro.com 总钱包</span>
+<span class="lch-wallet-rate">10 Credits = $1.00</span>
+</div>
+<div class="lch-wallet-balance">
+<div class="lch-wallet-num">340 Credits</div>
+<p class="lch-wallet-eq">结账按比例直接抵现 $34.00</p>
+</div>
+<div class="lch-wallet-rows">
+<div class="lch-wallet-row">
+<strong>官网购物与评价累计</strong>
+<span>+260 Credits</span>
+</div>
+<div class="lch-wallet-row">
+<strong>Discord 晒车与精华入账</strong>
+<span>+80 Credits</span>
+</div>
+<div class="lch-wallet-row">
+<strong>Reddit / Facebook / 自有 App</strong>
+<span>同一认亲表即接即用</span>
+</div>
+</div>
+<div class="lch-wallet-foot">
+<span>365 天有效</span>
+<span>满 100 起兑 · 单笔限 300</span>
+</div>
+</div>
+</div>
+
+<div class="lch-section-head">
+<h2>核心机制总览与三步运转架构</h2>
+</div>
+
+<div class="lch-value-grid">
+<article class="lch-value-card">
+<svg class="lch-value-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+<rect x="4" y="8" width="28" height="20" rx="4" stroke="currentColor" stroke-width="2.2"/>
+<path d="M4 14h28" stroke="currentColor" stroke-width="2.2"/>
+<circle cx="25" cy="21" r="2.5" fill="currentColor"/>
+</svg>
+<h3>复用现有货币，零重复造轮子</h3>
+<p>直接沿用官网已有 Reward Credits 与结账链路，车主无需记忆两套余额，研发团队免去独立积分商城的建设与长期维护。</p>
+</article>
+<article class="lch-value-card">
+<svg class="lch-value-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+<path d="M6 25l8-8 5 5 11-11" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 11h7v7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<h3>预算留存官网，直连真实复购</h3>
+<p>社群获分回到 oedro.com 下单按 10 Credits = $1 抵现。未下单积分零现金支出，每一笔优惠成本都对应真实货款回流。</p>
+</article>
+<article class="lch-value-card">
+<svg class="lch-value-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+<circle cx="18" cy="18" r="5" stroke="currentColor" stroke-width="2.2"/>
+<circle cx="7" cy="9" r="3" stroke="currentColor" stroke-width="2"/>
+<circle cx="29" cy="9" r="3" stroke="currentColor" stroke-width="2"/>
+<circle cx="18" cy="30" r="3" stroke="currentColor" stroke-width="2"/>
+<path d="M10 11l4 4M26 11l-4 4M18 23v4" stroke="currentColor" stroke-width="2"/>
+</svg>
+<h3>一次建底，多端渠道长期复用</h3>
+<p>通过跨平台认亲表把外部账号映射到官网账户。一期跑通 Discord，后续新增 Reddit、Facebook 群或自有 App 均沿用同一接口。</p>
+</article>
+</div>
+
+<div class="lch-step-controls" role="group" aria-label="聚焦查看三步运转环节">
+<button type="button" class="lch-step-btn is-active" data-lch-step="all" aria-pressed="true">查看完整三步</button>
+<button type="button" class="lch-step-btn" data-lch-step="1" aria-pressed="false">1 跨平台认亲绑定</button>
+<button type="button" class="lch-step-btn" data-lch-step="2" aria-pressed="false">2 官网唯一总账本</button>
+<button type="button" class="lch-step-btn" data-lch-step="3" aria-pressed="false">3 同步查分与复购</button>
+</div>
+
+<div class="lch-diagram-frame" id="lch-flow-frame" data-focus="all">
+<svg class="lch-svg-desktop" viewBox="0 0 980 320" role="img" aria-label="三步运转架构图：第一步跨平台认亲绑定、第二步官网唯一总账本防刷发分、第三步双向实时同步与复购抵现">
+<defs>
+<marker id="lch-arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 1L9 5L0 9z" fill="#0E4B8E"/>
+</marker>
+<marker id="lch-arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 1L9 5L0 9z" fill="#1E6B43"/>
+</marker>
+</defs>
+
+<g class="lch-svg-stage" data-stage="1">
+<rect x="12" y="18" width="276" height="284" rx="14" fill="#F5F8FC" stroke="#BFD3EC" stroke-width="2"/>
+<circle cx="44" cy="52" r="16" fill="#0E4B8E"/>
+<text x="44" y="58" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">1</text>
+<text x="72" y="58" fill="#141C24" font-size="18" font-weight="800">跨平台认亲绑定</text>
+<rect x="30" y="84" width="240" height="54" rx="8" fill="#5865F2"/>
+<text x="48" y="108" fill="#FFFFFF" font-size="15" font-weight="700">Discord 社群账号</text>
+<text x="48" y="127" fill="#E3E7FF" font-size="13">一期首发接入渠道</text>
+<rect x="30" y="150" width="240" height="50" rx="8" fill="#FFFFFF" stroke="#B6C3D1" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="48" y="172" fill="#43505F" font-size="14" font-weight="700">Reddit / Facebook / 自有 App</text>
+<text x="48" y="190" fill="#5B6B7C" font-size="13">预留扩展位，沿用同一张表</text>
+<rect x="30" y="216" width="240" height="68" rx="8" fill="#E8F0FA" stroke="#0E4B8E" stroke-width="1.5"/>
+<text x="150" y="244" text-anchor="middle" fill="#0A386B" font-size="15" font-weight="800">跨平台认亲映射表</text>
+<text x="150" y="266" text-anchor="middle" fill="#324961" font-size="13">多端外部 ID 一键归属官网账户</text>
+</g>
+
+<line x1="292" y1="160" x2="342" y2="160" stroke="#0E4B8E" stroke-width="2.5" marker-end="url(#lch-arrow-blue)"/>
+
+<g class="lch-svg-stage" data-stage="2">
+<rect x="352" y="18" width="286" height="284" rx="14" fill="#121B26" stroke="#2C3B4F" stroke-width="2"/>
+<circle cx="384" cy="52" r="16" fill="#C24B14"/>
+<text x="384" y="58" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">2</text>
+<text x="412" y="58" fill="#FFFFFF" font-size="18" font-weight="800">官网唯一总账本</text>
+<rect x="372" y="84" width="246" height="54" rx="8" fill="#1B2736" stroke="#364B63" stroke-width="1.5"/>
+<text x="388" y="107" fill="#FFFFFF" font-size="15" font-weight="700">运营点标审核 / 后台批量发分</text>
+<text x="388" y="126" fill="#C5D1DF" font-size="13">常规晒图 20–30 分，精华 50 分</text>
+<rect x="372" y="150" width="246" height="62" rx="8" fill="#1B2736" stroke="#C24B14" stroke-width="1.5"/>
+<text x="388" y="174" fill="#FFB88C" font-size="15" font-weight="700">防刷与风控双重闸门</text>
+<text x="388" y="196" fill="#E6EEF7" font-size="13">唯一防重编号 + 每月 100 分封顶</text>
+<rect x="372" y="224" width="246" height="60" rx="8" fill="#1E6B43"/>
+<text x="495" y="250" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">Reward Credits 总钱包</text>
+<text x="495" y="270" text-anchor="middle" fill="#DCF6E7" font-size="13">365 天有效，支持违规一键冲回</text>
+</g>
+
+<line x1="642" y1="120" x2="692" y2="120" stroke="#1E6B43" stroke-width="2.5" marker-end="url(#lch-arrow-green)"/>
+<line x1="642" y1="220" x2="692" y2="220" stroke="#0E4B8E" stroke-width="2.5" marker-end="url(#lch-arrow-blue)"/>
+
+<g class="lch-svg-stage" data-stage="3">
+<rect x="702" y="18" width="266" height="284" rx="14" fill="#F4FAF6" stroke="#A9D6BD" stroke-width="2"/>
+<circle cx="734" cy="52" r="16" fill="#1E6B43"/>
+<text x="734" y="58" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">3</text>
+<text x="762" y="58" fill="#141C24" font-size="18" font-weight="800">实时同步与复购</text>
+<rect x="720" y="84" width="230" height="58" rx="8" fill="#FFFFFF" stroke="#A9D6BD" stroke-width="1.5"/>
+<text x="736" y="109" fill="#141C24" font-size="15" font-weight="700">Discord /points 实时查分</text>
+<text x="736" y="129" fill="#43505F" font-size="13">直读官网余额与当月上限进度</text>
+<rect x="720" y="156" width="230" height="60" rx="8" fill="#FFFFFF" stroke="#0E4B8E" stroke-width="1.8"/>
+<text x="736" y="181" fill="#0A386B" font-size="15" font-weight="800">官网结账直接抵现</text>
+<text x="736" y="201" fill="#43505F" font-size="13">满 100 起兑 · 单笔上限 300 分</text>
+<rect x="720" y="230" width="230" height="54" rx="8" fill="#E8F0FA" stroke="#BFD3EC" stroke-width="1.5"/>
+<text x="736" y="253" fill="#141C24" font-size="15" font-weight="700">财务按渠道导出对账</text>
+<text x="736" y="272" fill="#43505F" font-size="13">来源标签与实际核销逐笔可核</text>
+</g>
+</svg>
+
+<svg class="lch-svg-mobile" viewBox="0 0 360 660" role="img" aria-label="手机端三步运转架构图">
+<defs>
+<marker id="lch-arrow-v-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 1L9 5L0 9z" fill="#0E4B8E"/>
+</marker>
+<marker id="lch-arrow-v-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+<path d="M0 1L9 5L0 9z" fill="#1E6B43"/>
+</marker>
+</defs>
+
+<g class="lch-svg-stage" data-stage="1">
+<rect x="10" y="10" width="340" height="184" rx="12" fill="#F5F8FC" stroke="#BFD3EC" stroke-width="2"/>
+<circle cx="38" cy="40" r="14" fill="#0E4B8E"/>
+<text x="38" y="45" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="800">1</text>
+<text x="62" y="46" fill="#141C24" font-size="17" font-weight="800">跨平台认亲绑定</text>
+<rect x="24" y="66" width="312" height="46" rx="8" fill="#5865F2"/>
+<text x="40" y="94" fill="#FFFFFF" font-size="15" font-weight="700">Discord 起步 · 预留 Reddit / FB / App</text>
+<rect x="24" y="124" width="312" height="54" rx="8" fill="#E8F0FA" stroke="#0E4B8E" stroke-width="1.5"/>
+<text x="40" y="148" fill="#0A386B" font-size="15" font-weight="800">写入跨平台认亲映射表</text>
+<text x="40" y="168" fill="#324961" font-size="14">所有社群积分归入同一官网钱包</text>
+</g>
+
+<line x1="180" y1="196" x2="180" y2="228" stroke="#0E4B8E" stroke-width="2.5" marker-end="url(#lch-arrow-v-blue)"/>
+
+<g class="lch-svg-stage" data-stage="2">
+<rect x="10" y="236" width="340" height="190" rx="12" fill="#121B26" stroke="#2C3B4F" stroke-width="2"/>
+<circle cx="38" cy="266" r="14" fill="#C24B14"/>
+<text x="38" y="271" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="800">2</text>
+<text x="62" y="272" fill="#FFFFFF" font-size="17" font-weight="800">官网唯一总账本（发分 + 防刷）</text>
+<rect x="24" y="292" width="312" height="56" rx="8" fill="#1B2736" stroke="#C24B14" stroke-width="1.5"/>
+<text x="40" y="316" fill="#FFB88C" font-size="15" font-weight="700">点标审核 / 后台批量发分</text>
+<text x="40" y="336" fill="#E6EEF7" font-size="14">唯一防重编号 + 每月 100 分封顶</text>
+<rect x="24" y="360" width="312" height="50" rx="8" fill="#1E6B43"/>
+<text x="40" y="390" fill="#FFFFFF" font-size="15" font-weight="800">统一记账入库，支持违规一键冲回</text>
+</g>
+
+<line x1="180" y1="428" x2="180" y2="460" stroke="#1E6B43" stroke-width="2.5" marker-end="url(#lch-arrow-v-green)"/>
+
+<g class="lch-svg-stage" data-stage="3">
+<rect x="10" y="468" width="340" height="182" rx="12" fill="#F4FAF6" stroke="#A9D6BD" stroke-width="2"/>
+<circle cx="38" cy="498" r="14" fill="#1E6B43"/>
+<text x="38" y="503" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="800">3</text>
+<text x="62" y="504" fill="#141C24" font-size="17" font-weight="800">实时同步与官网复购</text>
+<rect x="24" y="524" width="312" height="50" rx="8" fill="#FFFFFF" stroke="#A9D6BD" stroke-width="1.5"/>
+<text x="40" y="554" fill="#141C24" font-size="15" font-weight="700">Discord /points 实时查询最新余额</text>
+<rect x="24" y="584" width="312" height="52" rx="8" fill="#FFFFFF" stroke="#0E4B8E" stroke-width="1.8"/>
+<text x="40" y="608" fill="#0A386B" font-size="15" font-weight="800">结账满 100 起兑 · 单笔限 300</text>
+<text x="40" y="626" fill="#43505F" font-size="14">默认可叠单张码，财务按渠道对账</text>
+</g>
+</svg>
+</div>
+
+<div class="lch-step-cards">
+<article class="lch-step-card" data-lch-step-card="1">
+<div class="lch-step-head">
+<span class="lch-step-num">1</span>
+<h3>一次认亲</h3>
+</div>
+<p>车主在官网个人中心完成一次授权，系统将 Discord 账号与官网邮箱写入跨平台认亲表，后续所有群内互动积分自动汇入本人官网钱包。</p>
+<div class="lch-step-fact">扩展能力：预留 Reddit、Facebook 群与自有 App 接入字段。</div>
+</article>
+<article class="lch-step-card" data-lch-step-card="2">
+<div class="lch-step-head">
+<span class="lch-step-num">2</span>
+<h3>官网做唯一总账本</h3>
+</div>
+<p>运营在群里为优质实拍点标，或在后台上传名单批量入账。每笔发放附带唯一防重编号，自动校验单人月上限并支持异常冲回。</p>
+<div class="lch-step-fact">发分标准：常规 20–30 分/次，月度精华 50 分/次，月封顶 100 分。</div>
+</article>
+<article class="lch-step-card" data-lch-step-card="3">
+<div class="lch-step-head">
+<span class="lch-step-num">3</span>
+<h3>双向同步与复购核销</h3>
+</div>
+<p>成员在 Discord 输入 <code>/points</code> 实时读取官网余额与本月获分进度；回到官网结账直接抵现，财务可按渠道一键导出明细对账。</p>
+<div class="lch-step-fact">叠加风控：默认可叠单张折扣码，大促期后台可一键切开关。</div>
+</article>
+</div>
+</section>
+
+<!-- 2. Scoring Tiers & On-Site Alignment -->
+<section class="lch-section" id="scoring-alignment">
+<div class="lch-section-head">
+<h2>已定案发分档位与站内对齐对照</h2>
+</div>
+
+<div class="lch-align-grid">
+<article class="lch-align-panel is-onsite">
+<div class="lch-align-head">
+<h3>oedro.com 站内现行标准</h3>
+<span class="lch-align-note">已上线基础刻度</span>
+</div>
+<div class="lch-scale-list">
+<div class="lch-scale-row">
+<div class="lch-scale-top">
+<strong>纯文字商品评价</strong>
+<span class="lch-scale-val">15 Credits（$1.50）</span>
+</div>
+<div class="lch-scale-track"><div class="lch-scale-fill is-onsite" style="width: 15%;"></div></div>
+<p class="lch-scale-desc">订单完成后提交文字使用评价的基础激励。</p>
+</div>
+
+<div class="lch-scale-row">
+<div class="lch-scale-top">
+<strong>带图 / 视频评价</strong>
+<span class="lch-scale-val">30 Credits（$3.00）</span>
+</div>
+<div class="lch-scale-track"><div class="lch-scale-fill is-onsite" style="width: 30%;"></div></div>
+<p class="lch-scale-desc">实拍装车图或短片评价，社群常规晒图直接锚定此档。</p>
+</div>
+
+<div class="lch-scale-row">
+<div class="lch-scale-top">
+<strong>完善车型档案</strong>
+<span class="lch-scale-val">30 Credits（$3.00）</span>
+</div>
+<div class="lch-scale-track"><div class="lch-scale-fill is-onsite" style="width: 30%;"></div></div>
+<p class="lch-scale-desc">填写年份、品牌与车型，沉淀精准适配档案。</p>
+</div>
+
+<div class="lch-scale-row">
+<div class="lch-scale-top">
+<strong>官方邮件订阅</strong>
+<span class="lch-scale-val">40 Credits（$4.00）</span>
+</div>
+<div class="lch-scale-track"><div class="lch-scale-fill is-onsite" style="width: 40%;"></div></div>
+<p class="lch-scale-desc">订阅 The Glovebox 车主期刊与新品通知的一次性奖励。</p>
+</div>
+</div>
+</article>
+
+<article class="lch-align-panel is-community">
+<div class="lch-align-head">
+<h3>跨平台社群已定案标准</h3>
+<span class="lch-align-note">与站内同刻度对齐</span>
+</div>
+<div class="lch-scale-list">
+<div class="lch-scale-row">
+<div class="lch-scale-top">
+<strong>社群常规优质晒图 / 互动</strong>
+<span class="lch-scale-val">20–30 Credits（$2–$3）</span>
+</div>
+<div class="lch-scale-track"><div class="lch-scale-fill" style="width: 30%;"></div></div>
+<p class="lch-scale-desc">真实装车图、实用问答互助或专题讨论，与站内带图评价 30 分严格齐平。</p>
+</div>
+
+<div class="lch-scale-row">
+<div class="lch-scale-top">
+<strong>月度精华 / 深度实拍投稿</strong>
+<span class="lch-scale-val">50 Credits（$5.00）</span>
+</div>
+<div class="lch-scale-track"><div class="lch-scale-fill is-highlight" style="width: 50%;"></div></div>
+<p class="lch-scale-desc">高清晰多图改装分享、安装教程或高赞精选内容，高于常规评价给予优质溢价。</p>
+</div>
+
+<div class="lch-scale-row">
+<div class="lch-scale-top">
+<strong>单人社群每月获分封顶</strong>
+<span class="lch-scale-val">100 Credits（$10.00）</span>
+</div>
+<div class="lch-scale-track"><div class="lch-scale-fill is-cap" style="width: 100%;"></div></div>
+<p class="lch-scale-desc">自然月自动封顶，防止灌水刷分；活跃车主 1 个月攒满 100 分即可达起兑门槛。</p>
+</div>
+</div>
+</article>
+</div>
+
+<div class="lch-rule-summary-bar" aria-label="核心核销规则速览">
+<div class="lch-rule-summary-cell">
+<strong>满 100 分起兑</strong>
+<span>社群活跃 1 个月或叠加站内评价即可触发首笔抵现</span>
+</div>
+<div class="lch-rule-summary-cell">
+<strong>单笔上限 300 分</strong>
+<span>最高单单抵现 $30，保护官网订单毛利安全线</span>
+</div>
+<div class="lch-rule-summary-cell">
+<strong>365 天有效期</strong>
+<span>足够覆盖皮卡配件多轮加装周期，促进年内二次复购</span>
+</div>
+<div class="lch-rule-summary-cell">
+<strong>可叠单张折扣码</strong>
+<span>多张折扣码互斥，大促期由后台开关灵活管控</span>
+</div>
+</div>
+</section>
+
+<!-- 3. 3-Tier Official Benefits Panorama -->
+<section class="lch-section" id="reward-tiers">
+<div class="lch-section-head">
+<h2>三档官网权益替代礼卡与实物全景图</h2>
+</div>
+
+<div class="lch-tier-grid">
+<!-- Tier 1 -->
+<article class="lch-tier-card tier-1">
+<div class="lch-tier-visual">
+<div class="lch-tier-meta">
+<span class="lch-tier-label">第一档 · 日常轻量</span>
+<span class="lch-tier-value">$2 – $5 等值</span>
+</div>
+<div class="lch-mini-slip">
+<div class="lch-mini-slip-top">Reward Credits · 即时到账</div>
+<div class="lch-mini-slip-big">+30 / +50 Credits</div>
+<span class="lch-mini-slip-code">ORD-CRD-AUTO</span>
+</div>
+</div>
+<div class="lch-tier-body">
+<h3>直接充入官网 Reward Credits</h3>
+<dl class="lch-tier-dl">
+<div>
+<dt>适用场景</dt>
+<dd>Discord 日常晒车实拍、安装问题互助答疑、社群快速投票、周度话题讨论与月度精华表彰。</dd>
+</div>
+<div>
+<dt>成本与履约优势</dt>
+<dd>零采购与跨境物流成本，无人工采买礼卡流程；未下单的积分零现金流出，财务按防重单号自动归集。</dd>
+</div>
+<div>
+<dt>复购带动效果</dt>
+<dd>100% 沉淀在 oedro.com 账户，车主为了凑满 100 Credits 起兑门槛会持续保持群内活跃并回官网核销。</dd>
+</div>
+</dl>
+</div>
+</article>
+
+<!-- Tier 2 -->
+<article class="lch-tier-card tier-2">
+<div class="lch-tier-visual">
+<div class="lch-tier-meta">
+<span class="lch-tier-label">第二档 · 中档活动</span>
+<span class="lch-tier-value">$15 / $25 无门槛</span>
+</div>
+<div class="lch-mini-slip">
+<div class="lch-mini-slip-top">oedro.com 抵用券 · 替代礼卡</div>
+<div class="lch-mini-slip-big">$15 / $25 OFF</div>
+<span class="lch-mini-slip-code">OEDRO-VIP25</span>
+</div>
+</div>
+<div class="lch-tier-body">
+<h3>发放官网无门槛抵用券</h3>
+<dl class="lch-tier-dl">
+<div>
+<dt>适用场景</dt>
+<dd>深度用户调研访谈、新品外观与功能共创、长测体验反馈、中型专题征集与核心社群招募激励。</dd>
+</div>
+<div>
+<dt>成本与履约优势</dt>
+<dd>直接替代高流失的亚马逊礼卡，免去外采礼卡手续费与核销追踪难题；在 $260 客单下实际毛利成本远低于现金礼卡。</dd>
+</div>
+<div>
+<dt>复购带动效果</dt>
+<dd>定向把高意向受访车主引回官网挑选心仪配件，把调研投入直接转化为首单或二次加购成交。</dd>
+</div>
+</dl>
+</div>
+</article>
+
+<!-- Tier 3 -->
+<article class="lch-tier-card tier-3">
+<div class="lch-tier-visual">
+<div class="lch-tier-meta">
+<span class="lch-tier-label">第三档 · 大型回馈</span>
+<span class="lch-tier-value">单品 5 折 / 限定周边</span>
+</div>
+<div class="lch-tier-merch-row">
+<img src="assets/merch-collection/cup/coffee-then-crawl.webp" width="1536" height="1024" alt="OEDRO 品牌限定车载保温杯周边" loading="lazy" decoding="async">
+<div class="lch-tier-merch-copy">
+<strong>50% OFF 单品</strong>
+<span>或品牌限定周边礼盒</span>
+</div>
+</div>
+</div>
+<div class="lch-tier-body">
+<h3>发放单品五折券或限定周边</h3>
+<dl class="lch-tier-dl">
+<div>
+<dt>适用场景</dt>
+<dd>大型季度主题征集大奖、年度核心车主大使回馈、高质量全车改装长视频投稿与重要节点里程碑活动。</dd>
+</div>
+<div>
+<dt>成本与履约优势</dt>
+<dd>高价值感知大幅提升品牌荣誉感，单品五折券以高客单配件实收覆盖成本，限定周边按季统一打样发运便于控费。</dd>
+</div>
+<div>
+<dt>复购带动效果</dt>
+<dd>强力拉升官网客单价与核心老客忠诚度；限定杯帽与车贴随车主日常出行形成长期自然传播。</dd>
+</div>
+</dl>
+</div>
+</article>
+</div>
+
+<div class="lch-compare-wrap">
+<table class="lch-compare-table">
+<thead>
+<tr>
+<th scope="col">评估维度</th>
+<th scope="col">传统亚马逊礼卡 / 零散实物奖品</th>
+<th scope="col">三档官网权益体系（积分 + 抵用券 + 五折/周边）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">预算流向</th>
+<td class="lch-compare-legacy" data-col="传统礼卡/实物">资金流向外部平台，用户领完即走，难以回流官网</td>
+<td class="lch-compare-good" data-col="三档官网权益">100% 锁定在 oedro.com 站内消费，每笔预算回流真实订单</td>
+</tr>
+<tr>
+<th scope="row">采购与履约</th>
+<td class="lch-compare-legacy" data-col="传统礼卡/实物">人工逐笔采购礼卡或单独寄件，跨境物流与人工耗时高</td>
+<td class="lch-compare-good" data-col="三档官网权益">一二档全线上自动发分/发码，三档按节点集中发放</td>
+</tr>
+<tr>
+<th scope="row">现金流损耗</th>
+<td class="lch-compare-legacy" data-col="传统礼卡/实物">发出即产生 100% 刚性现金支出，不区分是否复购</td>
+<td class="lch-compare-good" data-col="三档官网权益">未核销零现金支出，核销按商品毛利折算实际成本更低</td>
+</tr>
+<tr>
+<th scope="row">财务对账</th>
+<td class="lch-compare-legacy" data-col="传统礼卡/实物">分散在个人表格与零散回执中，复购归因困难</td>
+<td class="lch-compare-good" data-col="三档官网权益">统一走官网订单与防重编号体系，按渠道一键导出对账明细</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- 4. Interactive Prototypes & Ops Admin Control -->
+<section class="lch-section" id="interactive-demos">
+<div class="lch-section-head">
+<h2>落地界面交互原型与运营后台管控</h2>
+</div>
+
+<div class="lch-preview-stack">
+<!-- Prototype A -->
+<article class="lch-preview-card">
+<div class="lch-preview-head">
+<h3>界面 A：官网个人中心「一键绑定社群账号」</h3>
+</div>
+<div class="lch-preview-body">
+<div class="lch-site-mock">
+<div class="lch-site-bar">
+<span class="lch-site-brand">OEDRO.COM 个人中心</span>
+<span class="lch-site-user">示例账户：owner.demo@oedro.com</span>
+</div>
+<div class="lch-account-grid">
+<div class="lch-account-nav" aria-label="个人中心侧栏示意">
+<div class="lch-account-item">我的订单</div>
+<div class="lch-account-item">Reward Credits 明细</div>
+<div class="lch-account-item is-current">社群账号绑定</div>
+</div>
+<div class="lch-account-main">
+<div class="lch-wallet-strip">
+<div>
+<span>当前可用 Reward Credits</span>
+<strong>340 Credits（结账可抵 $34.00）</strong>
+</div>
+<span>本月社群已领 80 / 100 Credits</span>
+</div>
+
+<div class="lch-bind-list">
+<div class="lch-bind-row is-linked">
+<div class="lch-bind-meta">
+<span class="lch-plat-mark lch-plat-dc" aria-hidden="true">DC</span>
+<div>
+<strong>Discord 官方车主群</strong>
+<span>已绑定 @trail_f150，晒车发分与 /points 余额实时同步</span>
+</div>
+</div>
+<span class="lch-state-ok">已绑定</span>
+</div>
+
+<div class="lch-bind-row">
+<div class="lch-bind-meta">
+<span class="lch-plat-mark lch-plat-rd" aria-hidden="true">RD</span>
+<div>
+<strong>Reddit 车主社区</strong>
+<span>预留扩展位，沿用同一跨平台认亲表与发分接口</span>
+</div>
+</div>
+<span class="lch-state-wait">二期扩展</span>
+</div>
+
+<div class="lch-bind-row">
+<div class="lch-bind-meta">
+<span class="lch-plat-mark lch-plat-fb" aria-hidden="true">FB</span>
+<div>
+<strong>Facebook 车主群 / 自有 App</strong>
+<span>预留扩展位，跨端身份自动汇总至同一钱包</span>
+</div>
+</div>
+<span class="lch-state-wait">二期扩展</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+
+<!-- Prototype B -->
+<article class="lch-preview-card">
+<div class="lch-preview-head">
+<h3>界面 B：Discord 日常晒车、星标审核发分与 /points 查余额</h3>
+</div>
+<div class="lch-preview-body">
+<div class="lch-discord-mock">
+<div class="lch-discord-head">
+<span># garage-talk</span>
+<span class="lch-discord-sub">车主实拍分享与官网积分实时查询</span>
+</div>
+<div class="lch-discord-feed">
+<div class="lch-discord-msg">
+<div class="lch-avatar lch-avatar-owner" aria-hidden="true">TF</div>
+<div>
+<div class="lch-discord-author">
+<strong>trail_f150</strong>
+<span class="lch-discord-time">10:18</span>
+</div>
+<p class="lch-discord-text">Weekend run up to the alpine lake — OEDRO running boards and tri-fold tonneau cover held up solid on the gravel climb.</p>
+<div class="lch-discord-photo">
+<img src="assets/loyalty-credits/rig-pickup-lake.webp" width="1600" height="900" alt="白色皮卡停在雪山湖畔，安装有 OEDRO 侧踏板与三折后箱盖" loading="lazy" decoding="async">
+<p class="lch-discord-photo-cap">车主实拍投稿示例（点击可全屏看原图）</p>
+</div>
+<div class="lch-discord-react-row">
+<span class="lch-discord-react">⭐ 1</span>
+<span class="lch-discord-react-note">运营点击星标审核通过，系统按防重单号自动入账</span>
+</div>
+</div>
+</div>
+
+<div class="lch-discord-msg">
+<div class="lch-avatar lch-avatar-bot" aria-hidden="true">OE</div>
+<div>
+<div class="lch-discord-author">
+<strong>OEDRO Rewards</strong>
+<span class="lch-bot-mark">BOT</span>
+<span class="lch-discord-time">10:19</span>
+</div>
+<div class="lch-embed">
+<p class="lch-embed-title">实拍入选月度精华，+50 Credits 已入账官网总钱包</p>
+<p class="lch-embed-body">积分已实时同步到您绑定的 oedro.com 账户，下单结账满 100 Credits 起按 10 Credits = $1 直接抵现。</p>
+<span class="lch-embed-code">防重编号：ORD-CRD-2026-8841</span>
+</div>
+</div>
+</div>
+
+<div class="lch-discord-msg">
+<div class="lch-avatar lch-avatar-bot" aria-hidden="true">OE</div>
+<div>
+<div class="lch-discord-author">
+<strong>OEDRO Rewards</strong>
+<span class="lch-bot-mark">BOT</span>
+<span class="lch-discord-time">响应 /points 指令</span>
+</div>
+<div class="lch-embed lch-embed-blue">
+<p class="lch-embed-title">trail_f150 官网钱包实时余额：340 Credits（可抵 $34.00）</p>
+<p class="lch-embed-body">本月社群获分进度：80 / 100 Credits（距本月上限还剩 20 Credits）</p>
+<div class="lch-cap-track" aria-hidden="true"><div class="lch-cap-fill"></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+
+<!-- Prototype C: Checkout + Admin Split -->
+<article class="lch-preview-card">
+<div class="lch-preview-head">
+<h3>界面 C：官网结账抵现模拟与运营后台风控视图</h3>
+</div>
+<div class="lch-preview-body">
+<div class="lch-dual-grid">
+<!-- Left: Interactive Checkout -->
+<div class="lch-sub-mock">
+<div class="lch-sub-head">
+<span>oedro.com 结账确认页</span>
+<span>满 100 起兑 · 单笔限 300</span>
+</div>
+<div class="lch-sub-body">
+<div class="lch-product-row">
+<div class="lch-product-thumb">
+<img src="assets/loyalty-credits/rig-f150-steps.webp" width="1440" height="810" alt="福特 F-150 实车安装的 OEDRO 下沉侧踏板" loading="lazy" decoding="async">
+</div>
+<div>
+<strong>OEDRO 铝合金下沉侧踏板（F-150 专用）</strong>
+<span>商品原价：$260.00</span>
+</div>
+</div>
+
+<div class="lch-credit-selector">
+<span class="lch-credit-selector-label">选择本单使用 Reward Credits（当前余额 340）</span>
+<div class="lch-credit-choices" role="group" aria-label="选择本单抵扣积分档位">
+<button type="button" class="lch-credit-opt" data-credit-use="0" aria-pressed="false">不使用</button>
+<button type="button" class="lch-credit-opt is-active" data-credit-use="100" aria-pressed="true">100 分（-$10）</button>
+<button type="button" class="lch-credit-opt" data-credit-use="200" aria-pressed="false">200 分（-$20）</button>
+<button type="button" class="lch-credit-opt" data-credit-use="300" aria-pressed="false">300 分上限（-$30）</button>
+</div>
+<label class="lch-promo-check" for="lch-promo-stack">
+<input type="checkbox" id="lch-promo-stack" checked>
+<span>叠加单张站内折扣码（示例 -$15.00，多码互斥）</span>
+</label>
+</div>
+
+<div class="lch-ledger">
+<div class="lch-ledger-line">
+<span>商品小计</span>
+<strong>$260.00</strong>
+</div>
+<div class="lch-ledger-line is-discount">
+<span>Reward Credits 抵扣</span>
+<strong id="lch-checkout-credit-val">-$10.00</strong>
+</div>
+<div class="lch-ledger-line is-discount" id="lch-checkout-promo-row">
+<span>单张站内折扣码</span>
+<strong>-$15.00</strong>
+</div>
+<div class="lch-ledger-line">
+<span>结账后钱包剩余</span>
+<strong id="lch-checkout-remain-val">240 Credits</strong>
+</div>
+<div class="lch-ledger-line lch-ledger-total">
+<span>实付金额</span>
+<strong id="lch-checkout-total-val">$235.00</strong>
+</div>
+</div>
+<p class="lch-rule-box">规则校验：满 100 Credits 起兑、单笔上限 300 Credits、365 天有效；默认支持与单张折扣码叠加。</p>
+</div>
+</div>
+
+<!-- Right: Interactive Ops Admin -->
+<div class="lch-sub-mock">
+<div class="lch-sub-head">
+<span>运营后台积分管控台</span>
+<span>实时配置无需发版</span>
+</div>
+<div class="lch-sub-body">
+<div class="lch-gear-bar" role="group" aria-label="切换运营后台管控档位">
+<button type="button" class="lch-gear-btn is-active" data-lch-gear="standard" aria-pressed="true">日常标准档</button>
+<button type="button" class="lch-gear-btn" data-lch-gear="peak" aria-pressed="false">大促管控档</button>
+</div>
+
+<div>
+<span class="lch-admin-status" id="lch-admin-mode-status">日常标准档运行中</span>
+</div>
+
+<table class="lch-admin-table">
+<tbody>
+<tr>
+<th scope="row">常规优质晒图 / 互动</th>
+<td id="lch-admin-weekly">20–30 Credits / 次</td>
+</tr>
+<tr>
+<th scope="row">月度精华 / 深度实拍</th>
+<td id="lch-admin-featured">50 Credits / 次</td>
+</tr>
+<tr>
+<th scope="row">单人社群月上限</th>
+<td id="lch-admin-cap">100 Credits（$10）</td>
+</tr>
+<tr>
+<th scope="row">折扣码叠加开关</th>
+<td id="lch-admin-stack">允许叠加单张折扣码</td>
+</tr>
+<tr>
+<th scope="row">结账单笔抵扣上限</th>
+<td id="lch-admin-ordercap">单笔最高 300 Credits（$30）</td>
+</tr>
+</tbody>
+</table>
+
+<div class="lch-guard-box">
+<div><strong>大促一键切换：</strong>黑五、网一等大促期间可在后台临时关闭折扣码叠加或下调单笔抵扣上限，大促结束一键恢复。</div>
+<div><strong>冲回与分渠道对账：</strong>支持按防重编号撤回异常发分，并按渠道导出月度发分与实际核销明细表供财务核对。</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+
+<!-- 5. Interactive Budget & ROI Calculator -->
+<section class="lch-section" id="budget-calculator">
+<div class="lch-section-head">
+<h2>月度预算与复购回报测算器</h2>
+</div>
+
+<div class="lch-calc-board">
+<div class="lch-calc-top">
+<span class="lch-calc-title">按已定案月封顶 100 Credits（$10）与客单价 $260 测算</span>
+<div class="lch-preset-group" role="group" aria-label="快速切换测算阶段">
+<button type="button" class="lch-preset-btn" data-lch-preset data-owners="50" data-rate="30" aria-pressed="false">起步期 50人 / 30%</button>
+<button type="button" class="lch-preset-btn is-active" data-lch-preset data-owners="100" data-rate="40" aria-pressed="true">首期目标 100人 / 40%</button>
+<button type="button" class="lch-preset-btn" data-lch-preset data-owners="250" data-rate="50" aria-pressed="false">放量期 250人 / 50%</button>
+</div>
+</div>
+
+<div class="lch-calc-body">
+<div class="lch-slider-grid">
+<div class="lch-slider-box">
+<div class="lch-slider-head">
+<label for="lch-calc-owners">月活跃晒图核心车主数</label>
+<span class="lch-slider-val" id="lch-calc-owners-val">100 人</span>
+</div>
+<input type="range" id="lch-calc-owners" class="lch-slider-input" min="30" max="300" step="10" value="100">
+<div class="lch-slider-scale">
+<span>30 人</span>
+<span>150 人</span>
+<span>300 人</span>
+</div>
+</div>
+
+<div class="lch-slider-box">
+<div class="lch-slider-head">
+<label for="lch-calc-rate">真实结账核销率</label>
+<span class="lch-slider-val" id="lch-calc-rate-val">40%</span>
+</div>
+<input type="range" id="lch-calc-rate" class="lch-slider-input" min="20" max="70" step="5" value="40">
+<div class="lch-slider-scale">
+<span>20%</span>
+<span>45%</span>
+<span>70%</span>
+</div>
+</div>
+</div>
+
+<dl class="lch-calc-params">
+<div>
+<dt>发分标准</dt>
+<dd>常规 20–30 / 精华 50</dd>
+</div>
+<div>
+<dt>单人月封顶</dt>
+<dd>100 Credits（$10）</dd>
+</div>
+<div>
+<dt>核心车主月均获分</dt>
+<dd>75–100 Credits</dd>
+</div>
+<div>
+<dt>官网估算客单价</dt>
+<dd>$260 / 笔</dd>
+</div>
+</dl>
+
+<div class="lch-kpi-grid">
+<div class="lch-kpi is-cost">
+<span class="lch-kpi-label">每月实际折扣成本</span>
+<strong class="lch-kpi-val" id="lch-kpi-cost-range">$300 – $400</strong>
+<p class="lch-kpi-sub" id="lch-kpi-cost-mid">中位估算 $350 / 月，未下单积分零现金支出</p>
+</div>
+<div class="lch-kpi">
+<span class="lch-kpi-label">核销带动复购订单</span>
+<strong class="lch-kpi-val" id="lch-kpi-orders">40 笔 / 月</strong>
+<p class="lch-kpi-sub">按核心活跃车主 × 真实核销率计算</p>
+</div>
+<div class="lch-kpi is-revenue">
+<span class="lch-kpi-label">对应官网复购销售额</span>
+<strong class="lch-kpi-val" id="lch-kpi-revenue">$10,400</strong>
+<p class="lch-kpi-sub">按官网客单价 $260 估算月度成交额</p>
+</div>
+</div>
+
+<div class="lch-ratio-box">
+<div class="lch-ratio-head">
+<span>月度折扣支出与复购销售额对比</span>
+<span id="lch-ratio-pct">让利占销售额 2.9% – 3.8%</span>
+</div>
+<div class="lch-ratio-rows">
+<div class="lch-ratio-row">
+<span>带动官网复购销售额</span>
+<div class="lch-ratio-track"><div class="lch-ratio-rev"></div></div>
+<span class="lch-ratio-num" id="lch-ratio-rev-val">$10,400</span>
+</div>
+<div class="lch-ratio-row">
+<span>每月实际折扣成本</span>
+<div class="lch-ratio-track"><div class="lch-ratio-cost" id="lch-ratio-cost-fill" style="width: 3.8%;"></div></div>
+<span class="lch-ratio-num" id="lch-ratio-cost-val">$300 – $400</span>
+</div>
+</div>
+<p class="lch-ratio-summary" id="lch-ratio-summary">每支出 $1 实际折扣，对应约 $26 – $35 官网复购成交额。</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 6. Roadmap & Yunxiao LVBO-15121 Tracking -->
+<section class="lch-section" id="roadmap-tracking">
+<div class="lch-section-head">
+<h2>落地路线图与云效需求跟踪</h2>
+</div>
+
+<article class="lch-ticket-card" aria-label="云效需求 LVBO-15121 跟踪卡">
+<div class="lch-ticket-top">
+<div class="lch-ticket-id-group">
+<span class="lch-ticket-id">LVBO-15121</span>
+<h3 class="lch-ticket-title">跨平台社群账号绑定与官网 Reward Credits 积分打通</h3>
+</div>
+<span class="lch-ticket-status">已建单 · 需求排期推进中</span>
+</div>
+<dl class="lch-ticket-meta">
+<div>
+<dt>一期首发渠道</dt>
+<dd>OEDRO Discord 车主群</dd>
+</div>
+<div>
+<dt>总账本归口</dt>
+<dd>oedro.com Reward Credits</dd>
+</div>
+<div>
+<dt>核心风控边界</dt>
+<dd>防重编号 + 月封顶 100 分 + 大促开关</dd>
+</div>
+<div>
+<dt>最近更新日期</dt>
+<dd>2026-12-29</dd>
+</div>
+</dl>
+</article>
+
+<div class="lch-phase-grid">
+<article class="lch-phase-card is-current">
+<div class="lch-phase-head">
+<h3>Phase 1 · MVP 最小闭环</h3>
+<span class="lch-phase-meta">优先上线</span>
+</div>
+<ul class="lch-phase-list">
+<li>官网个人中心新增 Discord 一键认亲绑定，写入跨平台认亲表。</li>
+<li>支持群内点标审核自动发分，以及后台上传名单批量入账。</li>
+<li>内置防重单号、单人月封顶 100 分、大促叠加与单笔上限开关及违规冲回。</li>
+<li>Discord <code>/points</code> 实时查余额，财务按渠道一键导出发分与核销明细。</li>
+</ul>
+</article>
+
+<article class="lch-phase-card">
+<div class="lch-phase-head">
+<h3>Phase 2 · 三档权益与多端扩展</h3>
+<span class="lch-phase-meta">渠道横向复用</span>
+</div>
+<ul class="lch-phase-list">
+<li>打通中档调研与共创场景的官网 $15 / $25 无门槛抵用券批量发码与核销归因。</li>
+<li>打通大型活动单品五折券定向发放，全面替代第三方亚马逊礼卡。</li>
+<li>将 Reddit、Facebook 车主群与自有 App 接入同一认亲表，共享总钱包。</li>
+</ul>
+</article>
+
+<article class="lch-phase-card">
+<div class="lch-phase-head">
+<h3>Phase 3 · 长期会员资产沉淀</h3>
+<span class="lch-phase-meta">权益纵深运营</span>
+</div>
+<ul class="lch-phase-list">
+<li>红人与车主深度装车视频投稿审核后自动按防重单号入账。</li>
+<li>老客新品投票与深度调研完成后自动发放积分或专属抵用券。</li>
+<li>基于同一 Reward Credits 账户拓展限定周边兑换、新品抢先购等长期权益。</li>
+</ul>
+</article>
+</div>
+
+<div class="lch-foundation-bar">
+<h3>底层共享能力（一次建成，全渠道长期复用）</h3>
+<div class="lch-foundation-grid">
+<div class="lch-foundation-node">
+<strong>统一官网积分钱包</strong>
+<span>沿用 oedro.com Reward Credits，10 Credits = $1 通用抵现</span>
+</div>
+<div class="lch-foundation-node">
+<strong>跨平台认亲映射表</strong>
+<span>标准化存储多端外部 ID 与官网账户的唯一映射关系</span>
+</div>
+<div class="lch-foundation-node">
+<strong>标准发分与风控接口</strong>
+<span>防重编号、月上限校验、大促开关与一键冲回全渠道共用</span>
+</div>
+<div class="lch-foundation-node">
+<strong>财务分渠道对账明细</strong>
+<span>每笔发分与核销自动带来源标签，支持月度一键导出核对</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+</div>
+<script src="app.js?v=hub41"></script>
+<script src="image-viewer.js?v=hub27"></script>
+<script src="loyalty-credits-hub.js?v=lch1"></script>
+<script src="page-toc.js?v=toc4" defer></script>
+<script src="lightbox.js?v=lb2" defer></script>
+</body>
+</html>

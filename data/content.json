@@ -29,6 +29,12 @@
       "group": "日常驾驶舱"
     },
     {
+      "id": "loyalty-credits-hub",
+      "label": "积分打通与权益体系",
+      "file": "loyalty-credits-hub.html",
+      "group": "社媒执行与运营"
+    },
+    {
       "id": "tracker-oedro",
       "label": "OEDRO 发帖 Tracker",
       "file": "tracker-oedro.html",
