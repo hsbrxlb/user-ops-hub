@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T21:20:20+08:00",
+  "generated_at": "2026-12-29T22:10:43+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-29",
   "yesterday": "2026-12-28",
@@ -220,7 +220,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 552
+      "count": 554
     },
     {
       "id": "daily-ops-ledger",
@@ -10186,10 +10186,10 @@
       "date": "2026-12-29",
       "is_today": true,
       "is_yesterday": false,
-      "total": 46,
+      "total": 48,
       "brands": {
         "OEDRO": {
-          "total": 41,
+          "total": 43,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -10570,7 +10570,7 @@
             },
             "Discord": {
               "counts": {
-                "post": 0,
+                "post": 2,
                 "outbound": 0,
                 "reply": 3,
                 "community": 2,
@@ -10584,11 +10584,24 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 7,
+              "total": 9,
               "target_total": 3,
               "status": "ok",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "22:09",
+                    "summary": "发送轻量化引流提示指向 #oedro-study 4帽投票主帖（发前核最新 5 条无成员未回消息）",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587472695044473014",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "22:05",
+                    "summary": "发布 OEDRO 2027 4款棒球帽共创投票主帖（含 2×2 对比图 + Merch Co-Creation 标签）及原生可点击投票卡片（单选、1周、4选项 A/B/C/D）",
+                    "url": "https://discord.com/channels/1518518326551121980/1587471731290022109",
+                    "source": "outbound-log"
+                  }
+                ],
                 "outbound": [],
                 "reply": [
                   {
