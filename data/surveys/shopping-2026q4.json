@@ -1,0 +1,2105 @@
+{
+  "updated": "2026-12-30",
+  "total": 132,
+  "frictionCount": 43,
+  "items": [
+    {
+      "id": "#001",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "视频评测人",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#002",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "forum"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "other",
+      "frictionLabel": "其他卡点",
+      "detail": "There were multiple products, and for some reason I had to search different terms to find the package that included all mats versus another version that did not have all the options displayed for my car make and model.",
+      "feedback": ""
+    },
+    {
+      "id": "#003",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "自己判断",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#004",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#005",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "视频评测",
+        "社媒晒图",
+        "亲友口碑",
+        "官方客服"
+      ],
+      "influence": "真实车主",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "details",
+      "frictionLabel": "找商品详情",
+      "detail": "缺少安装后尺寸参数",
+      "feedback": "Dimensions of installed product not the box it’s coming in."
+    },
+    {
+      "id": "#006",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "视频评测",
+        "社媒晒图",
+        "官方客服"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "驾驶室/配置选项不清",
+      "feedback": ""
+    },
+    {
+      "id": "#007",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "视频评测",
+        "搜索引擎",
+        "社媒晒图"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "details",
+      "frictionLabel": "找商品详情",
+      "detail": "缺少装车实拍图",
+      "feedback": "Maybe work on having photos of the product on a vehicle of each make."
+    },
+    {
+      "id": "#008",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "none"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#009",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "社媒晒图",
+        "达人推荐",
+        "forum"
+      ],
+      "influence": "视频评测人",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "other",
+      "frictionLabel": "其他卡点",
+      "detail": "I had not heard of the brand previously",
+      "feedback": "I honestly had very little problem with your site or Amazon - I ended up buying multiple items for my truck. I think if you just keep getting your name out there, you'll be fine."
+    },
+    {
+      "id": "#010",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "官网评价",
+        "视频评测",
+        "搜索引擎"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "checkout",
+      "frictionLabel": "结账步骤",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#011",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "官网评价"
+      ],
+      "influence": "自己判断",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Nothing. It was very easy"
+    },
+    {
+      "id": "#012",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "真实车主",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "驾驶室/配置选项不清",
+      "feedback": "Confirmation that it will fit my model, for example entering the VIN number for validation"
+    },
+    {
+      "id": "#013",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "This cover was a perfect fit for my 26 Tacoma. I love how easy it was to install and how durable it is."
+    },
+    {
+      "id": "#014",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "其他"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#015",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "视频评测",
+        "社媒晒图",
+        "Amazon 评论",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#016",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "其他",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#017",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#018",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "社媒晒图",
+        "Amazon 评论",
+        "官网评价",
+        "视频评测"
+      ],
+      "influence": "真实车主",
+      "driver": "预期做工材质",
+      "hitFriction": true,
+      "friction": "discount",
+      "frictionLabel": "使用折扣码",
+      "detail": "未详述",
+      "feedback": ""
+    },
+    {
+      "id": "#019",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "官网评价"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#020",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "视频评测",
+        "搜索引擎",
+        "官网评价"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#021",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "视频评测",
+        "官网评价",
+        "亲友口碑"
+      ],
+      "influence": "自己判断",
+      "driver": "预期做工材质",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "驾驶室/配置选项不清",
+      "feedback": ""
+    },
+    {
+      "id": "#022",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "Amazon 评论",
+        "官网评价"
+      ],
+      "influence": "自己判断",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "I can't think of anything that would have made [redacted-order] any easier. Your [redacted-order] system is simple , descriptions are spot on and delivery time is excellent."
+    },
+    {
+      "id": "#023",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#024",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Not that I can think of"
+    },
+    {
+      "id": "#025",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "亲友口碑"
+      ],
+      "influence": "熟人推荐",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "其他具体疑虑",
+      "feedback": "Find a way to mount sideboards without removing OEM rocker panel guards on Jeep Gladiator"
+    },
+    {
+      "id": "#026",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "视频评测",
+        "亲友口碑",
+        "Amazon 评论",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "预期做工材质",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#027",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#028",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "社媒晒图"
+      ],
+      "influence": "自己判断",
+      "driver": "预期做工材质",
+      "hitFriction": true,
+      "friction": "details",
+      "frictionLabel": "找商品详情",
+      "detail": "安装说明不够清楚",
+      "feedback": "This comment isn’t about running boards. You should consider making a tonneau cover that will work with the GMC multi-pro tailgate. I like your products, but lack of one that fits my truck forced me to go elsewhere for that."
+    },
+    {
+      "id": "#029",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#030",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "none"
+      ],
+      "influence": "其他",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#031",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "选车工具结果混淆",
+      "feedback": "Need your description to match what you sent. I chose the option that described my vehicle and you sent the wrong part and then would not take it back. Last time I order anything from you."
+    },
+    {
+      "id": "#032",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "视频评测",
+        "官网评价"
+      ],
+      "influence": "自己判断",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "The screws head kept round out and once I screwed them in was extremely hard if not impossible to remove. Need to update with better screw heads.?"
+    },
+    {
+      "id": "#033",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#034",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "其他具体疑虑",
+      "feedback": "More videos or pictures from customers"
+    },
+    {
+      "id": "#035",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "官网详情",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#036",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#037",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "视频评测",
+        "搜索引擎",
+        "社媒晒图",
+        "官网评价"
+      ],
+      "influence": "官网详情",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#038",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图",
+        "官网评价"
+      ],
+      "influence": "官网详情",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#039",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "forum",
+        "官网评价"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#040",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "视频评测",
+        "社媒晒图",
+        "forum",
+        "官网评价"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "I feel everything went well"
+    },
+    {
+      "id": "#041",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "社媒晒图"
+      ],
+      "influence": "真实车主",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#042",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图",
+        "官网评价"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#043",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "视频评测",
+        "官网评价"
+      ],
+      "influence": "官网详情",
+      "driver": "预期做工材质",
+      "hitFriction": true,
+      "friction": "details",
+      "frictionLabel": "找商品详情",
+      "detail": "箱内清单不明确",
+      "feedback": ""
+    },
+    {
+      "id": "#044",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "视频评测",
+        "社媒晒图",
+        "达人推荐",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "驾驶室/配置选项不清",
+      "feedback": "Bed length against the length of the cover."
+    },
+    {
+      "id": "#045",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "亲友口碑",
+        "搜索引擎"
+      ],
+      "influence": "熟人推荐",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Possibly a video linked to the paper instructions on attaching the equipment"
+    },
+    {
+      "id": "#046",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "自己判断",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "checkout",
+      "frictionLabel": "结账步骤",
+      "detail": "支付跳转卡顿",
+      "feedback": "It popped up forPaypal, started to process payment info, then backed out"
+    },
+    {
+      "id": "#047",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "官网详情",
+      "driver": "预期做工材质",
+      "hitFriction": true,
+      "friction": "discount",
+      "frictionLabel": "使用折扣码",
+      "detail": "折扣码失效",
+      "feedback": ""
+    },
+    {
+      "id": "#048",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "其他"
+      ],
+      "influence": "自己判断",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "checkout",
+      "frictionLabel": "结账步骤",
+      "detail": "其他具体疑虑",
+      "feedback": ""
+    },
+    {
+      "id": "#049",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "官网评价"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "未详述",
+      "feedback": ""
+    },
+    {
+      "id": "#050",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图",
+        "搜索引擎",
+        "视频评测",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "I really can't think of anything"
+    },
+    {
+      "id": "#051",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "达人推荐"
+      ],
+      "influence": "视频评测人",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#052",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "none"
+      ],
+      "influence": "真实车主",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "It was easy to order."
+    },
+    {
+      "id": "#053",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "none"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#054",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "自己判断",
+      "driver": "品牌口碑",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#055",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "官方客服",
+        "官网评价",
+        "forum",
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "页面适配说明不清",
+      "feedback": "Some products did not have measurements listed."
+    },
+    {
+      "id": "#056",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "Amazon 评论"
+      ],
+      "influence": "官网详情",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Nothing everything went well, easy to find which one would fit his vehicle. And I’m a female [redacted-order] for my husbands Christmas gift."
+    },
+    {
+      "id": "#057",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "视频评测",
+        "官网评价",
+        "官方客服"
+      ],
+      "influence": "自己判断",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "其他具体疑虑",
+      "feedback": "More specifications on steps distance to truck, distance to the ground and space from end of step to tires"
+    },
+    {
+      "id": "#058",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "其他"
+      ],
+      "influence": "其他",
+      "driver": "其他",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#059",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Fast shipping and quality product"
+    },
+    {
+      "id": "#060",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#061",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "官网评价",
+        "Amazon 评论"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#062",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "官网详情",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "details",
+      "frictionLabel": "找商品详情",
+      "detail": "",
+      "feedback": "Cover is not fully water tight at tailgate section. Small tab broke off at joint only after a few times opening."
+    },
+    {
+      "id": "#063",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "社媒晒图",
+        "Amazon 评论",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Point out the great quality All customers satisfaction And where it was made"
+    },
+    {
+      "id": "#064",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#065",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "亲友口碑",
+        "其他"
+      ],
+      "influence": "熟人推荐",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "arrival",
+      "frictionLabel": "查看预计到货日",
+      "detail": "按邮编查配送时效",
+      "feedback": "Still waiting for it, UPS last scan was Riverside, CA That was before Christmas."
+    },
+    {
+      "id": "#066",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "官网评价",
+        "其他"
+      ],
+      "influence": "熟人推荐",
+      "driver": "发货时效",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "页面适配说明不清",
+      "feedback": "It says it fit a 2019 Ram crew quad Rebel, it is short by 10 inches. Attenpted to contact customer service. Nobody answer the phone or email"
+    },
+    {
+      "id": "#067",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "亲友口碑",
+        "Amazon 评论"
+      ],
+      "influence": "真实车主",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "discount",
+      "frictionLabel": "使用折扣码",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#068",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "官网评价",
+        "搜索引擎"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "I cant think of one, everything seemed to run smoothly"
+    },
+    {
+      "id": "#069",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Mats fit just like stock mats, material very good and the price is great, really recommend"
+    },
+    {
+      "id": "#070",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "forum",
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#071",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "discount",
+      "frictionLabel": "使用折扣码",
+      "detail": "折扣码失效",
+      "feedback": "Joined the discord and never received my discount code for 80 bucks!!!"
+    },
+    {
+      "id": "#072",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "官方客服",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "A little fear I was measuring the truck bed properly"
+    },
+    {
+      "id": "#073",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "真实车主",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "驾驶室/配置选项不清",
+      "feedback": "You all sent me the wrong item and it was all on me to insure I got refunded. Your customer service was not great."
+    },
+    {
+      "id": "#074",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "视频评测",
+        "社媒晒图",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#075",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "My product arrived damaged. I called and emails but no reply."
+    },
+    {
+      "id": "#076",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "达人推荐"
+      ],
+      "influence": "真实车主",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#077",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Instruction called for supplied hex key to relocate factory installed cargo rails. The 4mm key is incorrect to remove cargo rail screws. The correct bit is a Torx T25. Otherwise no issues."
+    },
+    {
+      "id": "#078",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "真实车主",
+      "driver": "退换货政策",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "It all went very smooth. The fit was great. If arrived quickly. I am very happy with my order."
+    },
+    {
+      "id": "#079",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "官网评价",
+        "Amazon 评论"
+      ],
+      "influence": "官网详情",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "No change at all. Shipping through UPS was great because of online tracking."
+    },
+    {
+      "id": "#080",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "视频评测",
+        "社媒晒图",
+        "达人推荐",
+        "Amazon 评论",
+        "官网评价"
+      ],
+      "influence": "自己判断",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "I wished the quality of product matched expectation. The bed cover lacks quality and looks to be haphazardly put together. Oedro actually didn’t bother to put their name on any of the included materials or the boxing."
+    },
+    {
+      "id": "#081",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "其他"
+      ],
+      "influence": "其他",
+      "driver": "其他",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "These are extremely low quality. Thin metal. Tread plates extremely thin. Only tac welded in few spots, the tread plates don’t even lay flat. These will rust out and be trash within 5 years"
+    },
+    {
+      "id": "#082",
+      "date": "12-29",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Perhaps having more options for my type of vehicle, it seemed a bit restricted. However, my item looks good and has good quality."
+    },
+    {
+      "id": "#083",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "other",
+      "frictionLabel": "其他卡点",
+      "detail": "I had never [redacted-order] from this site before so I was hesitant.",
+      "feedback": "I don’t think there’s anything to improve. I just wasn’t aware of the brand."
+    },
+    {
+      "id": "#084",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "Amazon 评论",
+        "搜索引擎"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#085",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "社媒晒图",
+        "Amazon 评论"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "The center section of the tonneau cover has a bubble in it and is easily noticed. Other than that all was very easy."
+    },
+    {
+      "id": "#086",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "社媒晒图"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Better illustration on instructions. Also, I do not like the Chrome washers, used to mount running boards to the mounts. They should be Black painted or powered coated Black. They ruin the Black out look, makes them look cheap!!"
+    },
+    {
+      "id": "#087",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "官网详情",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "I consider their products to be of high quality—they are very good. I have purchased several of their products and have no complaints about them."
+    },
+    {
+      "id": "#088",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "There is very little room for improvement. Easy to research and order. Arrived quickly. Excellent price for quality. Nothing missing or damaged. Installed very easily. You could double down on how smoothly the whole process goes."
+    },
+    {
+      "id": "#089",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "自己判断",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "No changes necessary 👌"
+    },
+    {
+      "id": "#090",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "其他",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "This was my first time hearing about Oedro and [redacted-order] from this website. I honestly loved my first experience. The great pricing, fast shipping & my car mats fit perfect!"
+    },
+    {
+      "id": "#091",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "视频评测人",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#092",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "其他",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Don't send damaged goods, then instead of agreeing to exchange it, offer pennies on the dollar for what it would cost for me to fix it."
+    },
+    {
+      "id": "#093",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "视频评测",
+        "社媒晒图",
+        "Amazon 评论",
+        "官网评价"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#094",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "视频评测"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#095",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Fast shipping and product exceeded expectations."
+    },
+    {
+      "id": "#096",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "none"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "The running boards fitment was just right. They came on time but the paint is dull and not quite what I thought. If you want to improve don't sell them with chrome washers with black bolts. Soon as I can I will replace them with black ones."
+    },
+    {
+      "id": "#097",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "视频评测"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "No Put in our vehicle and done!"
+    },
+    {
+      "id": "#098",
+      "date": "12-30",
+      "channel": "购后常驻流",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "checkout",
+      "frictionLabel": "结账步骤",
+      "detail": "其他具体疑虑",
+      "feedback": "Easier access to the discount codes"
+    },
+    {
+      "id": "#099",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#100",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#101",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#102",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Show on vehicle"
+    },
+    {
+      "id": "#103",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#104",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "社媒晒图",
+        "Amazon 评论",
+        "官网评价"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#105",
+      "date": "12-30",
+      "channel": "Discord 社群",
+      "sources": [
+        "搜索引擎",
+        "视频评测",
+        "社媒晒图",
+        "forum"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "details",
+      "frictionLabel": "找商品详情",
+      "detail": "安装说明不够清楚",
+      "feedback": "Instructions can be bit clear.. like the tonneau cover, there were some pads provided and there was no mention on where to use it.. instructions can be better.."
+    },
+    {
+      "id": "#106",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "预期做工材质",
+      "hitFriction": true,
+      "friction": "checkout",
+      "frictionLabel": "结账步骤",
+      "detail": "登录/游客结账问题",
+      "feedback": ""
+    },
+    {
+      "id": "#107",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "arrival",
+      "frictionLabel": "查看预计到货日",
+      "detail": "预计送达日期不清",
+      "feedback": "Send me an email after my online purchase. I didnt receive any kind of confirmation that my order when through. Made me skeptical about your site. I had to email and still took a couple days for a response"
+    },
+    {
+      "id": "#108",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "none"
+      ],
+      "influence": "自己判断",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#109",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "forum"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "I don't see any improvements needed. You guys have a great site and when I needed assistance it was prompt and easy to get"
+    },
+    {
+      "id": "#110",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "社媒晒图",
+        "forum",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "其他",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Your website was one of the last ones that came up during a Google search. I found you through the Chevy Traill Boss forum. Your prices and shipping are great, but if people can’t find you, they can’t order."
+    },
+    {
+      "id": "#111",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "达人推荐"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "I [redacted-order] a package tray to go under the rear seat of my 2026 Silverado 2500HD. It was necessary to relocate the bracket that holds the jack in place. The product came with one relocating bracket. I wish it came with two relocating brackets"
+    },
+    {
+      "id": "#112",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "视频评测"
+      ],
+      "influence": "视频评测人",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "I can’t think of anything that I would improve. The selection process and payment are extremely easy. The shipping was extremely fast. The installation was incredibly easy."
+    },
+    {
+      "id": "#113",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "checkout",
+      "frictionLabel": "结账步骤",
+      "detail": "登录/游客结账问题",
+      "feedback": ""
+    },
+    {
+      "id": "#114",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#115",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "视频评测",
+        "亲友口碑",
+        "Amazon 评论"
+      ],
+      "influence": "真实车主",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#116",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "官网评价"
+      ],
+      "influence": "视频评测人",
+      "driver": "预期做工材质",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "选车工具结果混淆",
+      "feedback": ""
+    },
+    {
+      "id": "#117",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "other",
+      "frictionLabel": "其他卡点",
+      "detail": "",
+      "feedback": "Not to happy with the quality control passenger side running board front step portion not laying straight definitely something that should of been cought before being shipped out, front portion of the running board is tweaked downward unsat"
+    },
+    {
+      "id": "#118",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "其他"
+      ],
+      "influence": "其他",
+      "driver": "其他",
+      "hitFriction": true,
+      "friction": "other",
+      "frictionLabel": "其他卡点",
+      "detail": "Truck organizer",
+      "feedback": ""
+    },
+    {
+      "id": "#119",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图",
+        "搜索引擎",
+        "官网评价"
+      ],
+      "influence": "自己判断",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#120",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "视频评测"
+      ],
+      "influence": "真实车主",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#121",
+      "date": "12-30",
+      "channel": "购后常驻流",
+      "sources": [
+        "搜索引擎",
+        "亲友口碑",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#122",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "自己判断",
+      "driver": "价格性价比",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "No suggestions for the shopping experience. Instructions could use improvement - so obviously translated from a different language into English."
+    },
+    {
+      "id": "#123",
+      "date": "12-30",
+      "channel": "购后常驻流",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "官方客服",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "other",
+      "frictionLabel": "其他卡点",
+      "detail": "Applying the discount codes. My customer support person was patient and helped me through it. I think her name was Claire. She was great",
+      "feedback": "Make applying discount codes less stressful"
+    },
+    {
+      "id": "#124",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "视频评测",
+        "搜索引擎"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#125",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "官网详情",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "fit",
+      "frictionLabel": "确认车型适配",
+      "detail": "",
+      "feedback": "Including enough black washers in the kit."
+    },
+    {
+      "id": "#126",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎",
+        "视频评测",
+        "达人推荐",
+        "官网评价"
+      ],
+      "influence": "真实车主",
+      "driver": "价格性价比",
+      "hitFriction": true,
+      "friction": "details",
+      "frictionLabel": "找商品详情",
+      "detail": "缺少装车实拍图",
+      "feedback": "Website was a bit confusing at first. Took a bit to navigate to what I saw in YouTube. Make sure selected vehicle has the products that it can support. Used my iPhone to purchase so Im guessing it made it bit harder to navigate"
+    },
+    {
+      "id": "#127",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "真实车主",
+      "driver": "明确适配车型",
+      "hitFriction": true,
+      "friction": "details",
+      "frictionLabel": "找商品详情",
+      "detail": "缺少安装后尺寸参数",
+      "feedback": ""
+    },
+    {
+      "id": "#128",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "Amazon 评论",
+        "搜索引擎",
+        "视频评测"
+      ],
+      "influence": "官网详情",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#129",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "社媒晒图"
+      ],
+      "influence": "真实车主",
+      "driver": "预期做工材质",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": ""
+    },
+    {
+      "id": "#130",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "官网详情",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "I wouldn't change a thing. Everything went well."
+    },
+    {
+      "id": "#131",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "其他"
+      ],
+      "influence": "其他",
+      "driver": "其他",
+      "hitFriction": true,
+      "friction": "other",
+      "frictionLabel": "其他卡点",
+      "detail": "Running boards for 2026 Toyota trd premium",
+      "feedback": "They made my 2026 Toyota Trd 4 Runner look awesome love the steps I recommend them"
+    },
+    {
+      "id": "#132",
+      "date": "12-30",
+      "channel": "老客邮件",
+      "sources": [
+        "搜索引擎"
+      ],
+      "influence": "视频评测人",
+      "driver": "明确适配车型",
+      "hitFriction": false,
+      "friction": "none",
+      "frictionLabel": "全程顺畅无阻",
+      "detail": "",
+      "feedback": "Very good product. The cover came damaged but was replaced within 2 to 3 days. Very fast service."
+    }
+  ]
+}

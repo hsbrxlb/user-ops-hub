@@ -1,0 +1,304 @@
+(() => {
+  const root = document.getElementById('sv-explorer-root');
+  if (!root) return;
+
+  const mode = root.dataset.mode;
+  const srcUrl = root.dataset.src;
+  const PAGE_SIZE = 10;
+
+  let allItems = [];
+  let filtered = [];
+  let page = 1;
+  let scope = 'all';
+  let catA = 'all';
+  let catB = 'all';
+  let query = '';
+
+  const esc = (v) => String(v ?? '')
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#039;');
+
+  const controlsHtml = () => {
+    if (mode === 'tonneau') {
+      return `
+        <div class="sv-toolbar">
+          <div class="sv-pills" role="group" aria-label="样本范围筛选">
+            <button type="button" class="sv-pill" data-scope="all" aria-pressed="true">全部车主 (229)</button>
+            <button type="button" class="sv-pill" data-scope="verified" aria-pressed="false">高可信验证来源 (53)</button>
+            <button type="button" class="sv-pill" data-scope="quoted" aria-pressed="false">仅看含原话填答</button>
+          </div>
+          <div class="sv-controls">
+            <select id="sv-filter-a" class="sv-select" aria-label="按皮卡品牌筛选">
+              <option value="all">全部皮卡品牌</option>
+              <option value="Ford">Ford</option>
+              <option value="Toyota">Toyota</option>
+              <option value="Chevrolet">Chevrolet</option>
+              <option value="Ram/Dodge">Ram / Dodge</option>
+              <option value="GMC">GMC</option>
+              <option value="Nissan">Nissan</option>
+              <option value="Honda">Honda</option>
+              <option value="Jeep">Jeep</option>
+              <option value="Other">其他品牌</option>
+            </select>
+            <select id="sv-filter-b" class="sv-select" aria-label="按偏好款式筛选">
+              <option value="all">全部偏好款式</option>
+              <option value="windows">齐平固定玻璃硬顶盖</option>
+              <option value="side">全金属侧开门硬顶盖</option>
+              <option value="raised">半高上掀一体式硬盖</option>
+              <option value="soft">可折叠软顶篷盖</option>
+              <option value="keep">维持现有方案 / 不选</option>
+            </select>
+            <input id="sv-search" class="sv-search" type="search" placeholder="搜索车型、原话关键词（如 Tacoma、leak、window）" aria-label="搜索车型或原话关键词"/>
+            <button type="button" id="sv-reset" class="sv-btn-reset">重置筛选</button>
+          </div>
+        </div>`;
+    }
+    return `
+      <div class="sv-toolbar">
+        <div class="sv-pills" role="group" aria-label="样本范围筛选">
+          <button type="button" class="sv-pill" data-scope="all" aria-pressed="true">全部老客 (132)</button>
+          <button type="button" class="sv-pill" data-scope="friction" aria-pressed="false">仅看遇阻吐槽 (43)</button>
+          <button type="button" class="sv-pill" data-scope="feedback" aria-pressed="false">仅看文字建议 (66)</button>
+        </div>
+        <div class="sv-controls">
+          <select id="sv-filter-a" class="sv-select" aria-label="按卡点类型筛选">
+            <option value="all">全部卡点类型</option>
+            <option value="fit">确认车型适配 (16)</option>
+            <option value="details">找商品详情 (8)</option>
+            <option value="other">其他卡点 (7)</option>
+            <option value="checkout">结账步骤 (6)</option>
+            <option value="discount">使用折扣码 (4)</option>
+            <option value="arrival">预计到货日 (2)</option>
+            <option value="none">全程顺畅无阻 (89)</option>
+          </select>
+          <select id="sv-filter-b" class="sv-select" aria-label="按核心下单原因筛选">
+            <option value="all">全部核心动因</option>
+            <option value="明确适配车型">明确适配车型 (67)</option>
+            <option value="价格性价比">价格性价比 (35)</option>
+            <option value="预期做工材质">预期做工材质 (21)</option>
+            <option value="其他">其他动因 (9)</option>
+          </select>
+          <input id="sv-search" class="sv-search" type="search" placeholder="搜索原话反馈（如 instructions、Torx、Ram、PayPal）" aria-label="搜索买家原话"/>
+          <button type="button" id="sv-reset" class="sv-btn-reset">重置筛选</button>
+        </div>
+      </div>`;
+  };
+
+  root.innerHTML = `
+    <div class="sv-explorer">
+      ${controlsHtml()}
+      <div class="sv-status-bar">
+        <span id="sv-count" aria-live="polite">正在读取匿名填答数据…</span>
+        <span id="sv-page-info"></span>
+      </div>
+      <div id="sv-list" class="sv-resp-grid"></div>
+      <div id="sv-pager" class="sv-pager" hidden>
+        <div class="sv-pager-btns">
+          <button type="button" id="sv-prev" class="sv-page-btn">上一页</button>
+          <button type="button" id="sv-next" class="sv-page-btn">下一页</button>
+        </div>
+        <span id="sv-pager-label"></span>
+      </div>
+    </div>`;
+
+  const listEl = document.getElementById('sv-list');
+  const countEl = document.getElementById('sv-count');
+  const pageInfoEl = document.getElementById('sv-page-info');
+  const pagerEl = document.getElementById('sv-pager');
+  const pagerLabelEl = document.getElementById('sv-pager-label');
+  const prevBtn = document.getElementById('sv-prev');
+  const nextBtn = document.getElementById('sv-next');
+  const selA = document.getElementById('sv-filter-a');
+  const selB = document.getElementById('sv-filter-b');
+  const searchEl = document.getElementById('sv-search');
+  const resetBtn = document.getElementById('sv-reset');
+
+  const renderCardTonneau = (it) => {
+    const badge = it.verified
+      ? '<span class="sv-tag ok">验证渠道</span>'
+      : '<span class="sv-tag">直接链接</span>';
+    const wtpParts = [];
+    if (it.conceptPrice) wtpParts.push(`款型愿付 <strong>${esc(it.conceptPrice)}</strong>`);
+    if (it.budget) wtpParts.push(`总预算 <strong>${esc(it.budget)}</strong>`);
+    const prioHtml = (it.priorities && it.priorities.length)
+      ? `<div class="sv-resp-tags">${it.priorities.map((p) => `<span class="sv-mini-tag">${esc(p)}</span>`).join('')}</div>`
+      : '';
+    const quotesHtml = (it.quotes && it.quotes.length)
+      ? `<div class="sv-resp-quotes">${it.quotes.map((q) => `<div class="sv-resp-quote"><b>${esc(q.k)}</b>${esc(q.t)}</div>`).join('')}</div>`
+      : '';
+    return `
+      <article class="sv-resp-card">
+        <div class="sv-resp-head">
+          <span class="sv-resp-id">${esc(it.id)}</span>
+          <div class="sv-resp-meta">
+            ${badge}
+            <span class="sv-tag accent">${esc(it.channel)}</span>
+            <span class="sv-tag">${esc(it.date)}</span>
+          </div>
+        </div>
+        <div class="sv-resp-facts">
+          <span>车型：<strong>${esc(it.vehicle || it.make)}</strong></span>
+          <span>货箱：<strong>${esc(it.bed)}</strong></span>
+          <span>现装：<strong>${esc(it.setup)}</strong></span>
+          <span>偏好款式：<strong>${esc(it.conceptLabel)}</strong></span>
+          ${wtpParts.length ? `<span>${wtpParts.join(' / ')}</span>` : ''}
+        </div>
+        ${prioHtml}
+        ${quotesHtml}
+      </article>`;
+  };
+
+  const renderCardShopping = (it) => {
+    const statusTag = it.hitFriction
+      ? `<span class="sv-tag no">${esc(it.frictionLabel)}</span>`
+      : '<span class="sv-tag ok">全程顺畅无阻</span>';
+    const sourcesHtml = (it.sources && it.sources.length)
+      ? `<div class="sv-resp-tags">${it.sources.map((s) => `<span class="sv-mini-tag">${esc(s)}</span>`).join('')}</div>`
+      : '';
+    const quotes = [];
+    if (it.detail) quotes.push(`<div class="sv-resp-quote"><b>卡点明细</b>${esc(it.detail)}</div>`);
+    if (it.feedback) quotes.push(`<div class="sv-resp-quote"><b>买家原话建议</b>${esc(it.feedback)}</div>`);
+    return `
+      <article class="sv-resp-card">
+        <div class="sv-resp-head">
+          <span class="sv-resp-id">${esc(it.id)}</span>
+          <div class="sv-resp-meta">
+            ${statusTag}
+            <span class="sv-tag accent">${esc(it.channel)}</span>
+            <span class="sv-tag">${esc(it.date)}</span>
+          </div>
+        </div>
+        <div class="sv-resp-facts">
+          <span>核心动因：<strong>${esc(it.driver)}</strong></span>
+          <span>临门影响：<strong>${esc(it.influence)}</strong></span>
+        </div>
+        ${sourcesHtml}
+        ${quotes.length ? `<div class="sv-resp-quotes">${quotes.join('')}</div>` : ''}
+      </article>`;
+  };
+
+  const applyFilters = (resetPage = true) => {
+    const q = query.trim().toLowerCase();
+    filtered = allItems.filter((it) => {
+      if (mode === 'tonneau') {
+        if (scope === 'verified' && !it.verified) return false;
+        if (scope === 'quoted' && (!it.quotes || it.quotes.length === 0)) return false;
+        if (catA !== 'all' && it.make !== catA) return false;
+        if (catB !== 'all') {
+          if (catB === 'keep') {
+            if (it.concept !== 'keep' && it.concept !== 'none') return false;
+          } else if (it.concept !== catB) {
+            return false;
+          }
+        }
+        if (q) {
+          const hay = [
+            it.id, it.vehicle, it.make, it.bed, it.setup, it.conceptLabel,
+            it.channel, ...(it.priorities || []),
+            ...(it.quotes || []).map((x) => `${x.k} ${x.t}`),
+          ].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      }
+
+      if (scope === 'friction' && !it.hitFriction) return false;
+      if (scope === 'feedback' && !it.feedback) return false;
+      if (catA !== 'all' && it.friction !== catA) return false;
+      if (catB !== 'all') {
+        if (catB === '其他') {
+          if (['明确适配车型', '价格性价比', '预期做工材质'].includes(it.driver)) return false;
+        } else if (it.driver !== catB) {
+          return false;
+        }
+      }
+      if (q) {
+        const hay = [
+          it.id, it.channel, it.driver, it.influence, it.frictionLabel,
+          it.detail, it.feedback, ...(it.sources || []),
+        ].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    if (resetPage) page = 1;
+    const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    if (page > totalPages) page = totalPages;
+
+    const start = (page - 1) * PAGE_SIZE;
+    const slice = filtered.slice(start, start + PAGE_SIZE);
+
+    countEl.textContent = `当前显示 ${filtered.length} / ${allItems.length} 条已脱敏实答`;
+    pageInfoEl.textContent = filtered.length ? `第 ${page} / ${totalPages} 页` : '';
+
+    if (!slice.length) {
+      listEl.innerHTML = '<div class="sv-empty">没有符合当前条件的填答记录，可点「重置筛选」查看全量样本。</div>';
+      pagerEl.hidden = true;
+      return;
+    }
+
+    listEl.innerHTML = slice.map(mode === 'tonneau' ? renderCardTonneau : renderCardShopping).join('');
+    pagerEl.hidden = totalPages <= 1;
+    pagerLabelEl.textContent = `第 ${page} / ${totalPages} 页（每页 ${PAGE_SIZE} 条）`;
+    prevBtn.disabled = page <= 1;
+    nextBtn.disabled = page >= totalPages;
+  };
+
+  root.querySelectorAll('.sv-pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      scope = btn.dataset.scope;
+      root.querySelectorAll('.sv-pill').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      applyFilters(true);
+    });
+  });
+
+  selA.addEventListener('change', () => { catA = selA.value; applyFilters(true); });
+  selB.addEventListener('change', () => { catB = selB.value; applyFilters(true); });
+  searchEl.addEventListener('input', () => { query = searchEl.value; applyFilters(true); });
+
+  resetBtn.addEventListener('click', () => {
+    scope = 'all';
+    catA = 'all';
+    catB = 'all';
+    query = '';
+    selA.value = 'all';
+    selB.value = 'all';
+    searchEl.value = '';
+    root.querySelectorAll('.sv-pill').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.scope === 'all')));
+    applyFilters(true);
+  });
+
+  prevBtn.addEventListener('click', () => {
+    if (page > 1) {
+      page -= 1;
+      applyFilters(false);
+      root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+  nextBtn.addEventListener('click', () => {
+    const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    if (page < totalPages) {
+      page += 1;
+      applyFilters(false);
+      root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+
+  fetch(srcUrl)
+    .then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.json();
+    })
+    .then((payload) => {
+      allItems = Array.isArray(payload.items) ? payload.items : [];
+      applyFilters(true);
+    })
+    .catch(() => {
+      countEl.textContent = '匿名样本数据加载失败，请刷新重试。';
+      listEl.innerHTML = '<div class="sv-empty">未能读取匿名数据文件，请在本地服务或线上站点查看。</div>';
+    });
+})();
