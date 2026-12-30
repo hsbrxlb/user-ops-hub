@@ -815,3 +815,321 @@
     min-height: 32px;
   }
 }
+
+/* Full-Coverage Duty Checklist */
+.dob-duties-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.dob-duty-card {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-card);
+  padding: 14px 16px;
+}
+
+.dob-duty-card h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.dob-duty-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dob-duty-row {
+  width: 100%;
+  min-height: 44px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  cursor: pointer;
+  color: var(--text);
+}
+
+.dob-duty-row:hover {
+  border-color: var(--text);
+  background: var(--surface);
+}
+
+.dob-duty-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dob-duty-name {
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.dob-duty-rule {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+.dob-duty-pill {
+  flex: 0 0 auto;
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.dob-duty-pill.st-ok { background: var(--ok-bg); color: var(--ok-fg); border-color: var(--ok-bd); }
+.dob-duty-pill.st-low { background: var(--low-bg); color: var(--low-fg); border-color: var(--low-bd); }
+.dob-duty-pill.st-miss { background: var(--miss-bg); color: var(--miss-fg); border-color: var(--miss-bd); }
+.dob-duty-pill.st-over { background: var(--over-bg); color: var(--over-fg); border-color: var(--over-bd); }
+.dob-duty-pill.st-idle { background: var(--surface); color: var(--text-secondary); border-color: var(--border-strong); }
+
+.dob-handoff-bar {
+  margin-top: 12px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-left: 3px solid var(--cz);
+  border-radius: var(--radius-card);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.dob-handoff-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dob-handoff-title {
+  font-weight: 700;
+  color: var(--cz);
+}
+
+.dob-handoff-stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* Published Posts Visual Gallery (Posts & Reposts ONLY, orientation-grouped for zero distortion) */
+.dob-gallery-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.dob-gal-group-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.dob-gal-group-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  letter-spacing: .01em;
+}
+
+.dob-gal-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.dob-gal-grid.is-land {
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+}
+
+.dob-gal-grid.is-port {
+  grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+}
+
+.dob-shot-card {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.dob-shot-matte {
+  background: var(--paper);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  overflow: hidden;
+}
+
+.dob-gal-grid.is-land .dob-shot-matte {
+  height: 176px;
+}
+
+.dob-gal-grid.is-port .dob-shot-matte {
+  height: 248px;
+}
+
+.dob-shot-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 5px;
+  display: block;
+  cursor: zoom-in;
+}
+
+.dob-shot-body {
+  padding: 11px 13px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+}
+
+.dob-shot-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.dob-shot-badges {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.dob-shot-time {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.dob-shot-cap {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.dob-shot-foot {
+  margin-top: auto;
+  padding-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.dob-shot-zoom-hint {
+  color: var(--text-muted);
+}
+
+.dob-shot-ext {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.dob-shot-ext:hover {
+  text-decoration: underline;
+}
+
+/* Inline compact thumbnail inside Detail Receipt Rows (Posts/Reposts ONLY) */
+.dob-item.has-thumb {
+  grid-template-columns: 64px 175px 76px 1fr auto;
+}
+
+.dob-item-thumb-box {
+  width: 72px;
+  height: 54px;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  overflow: hidden;
+}
+
+.dob-item-thumb {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  cursor: zoom-in;
+}
+
+@media (max-width: 1020px) {
+  .dob-duties-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .dob-item.has-thumb {
+    grid-template-columns: 1fr;
+  }
+  .dob-item-thumb-box {
+    width: 108px;
+    height: 76px;
+  }
+}
+
+@media (max-width: 600px) {
+  .dob-gal-grid.is-land,
+  .dob-gal-grid.is-port {
+    grid-template-columns: 1fr;
+  }
+  .dob-gal-grid.is-land .dob-shot-matte {
+    height: 200px;
+  }
+  .dob-gal-grid.is-port .dob-shot-matte {
+    height: 280px;
+  }
+}

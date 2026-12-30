@@ -8,6 +8,11 @@
     app: document.getElementById('dob-app'),
     dateLabel: document.getElementById('dob-active-date-label'),
     alerts: document.getElementById('dob-alerts'),
+    dutiesSummary: document.getElementById('dob-duties-summary'),
+    duties: document.getElementById('dob-duties'),
+    handoffBar: document.getElementById('dob-handoff-bar'),
+    galleryFilters: document.getElementById('dob-gallery-filters'),
+    gallery: document.getElementById('dob-gallery'),
     oeTotal: document.getElementById('dob-oedro-total'),
     czTotal: document.getElementById('dob-cozeware-total'),
     oeMatrix: document.getElementById('dob-matrix-oedro'),
@@ -24,6 +29,7 @@
     filterBrand: 'ALL',
     filterPlatform: 'ALL',
     filterAction: 'ALL',
+    galleryBrand: 'ALL',
   };
 
   const esc = (v) => String(v ?? '')
@@ -63,6 +69,7 @@
   const platDisplayName = (plat, compact = false) => {
     if (plat === 'Instagram') return compact ? 'IG 主页' : 'Instagram 主页';
     if (plat === 'IG Story') return compact ? 'IG 快拍' : 'IG Story 快拍';
+    if (plat === 'FB Story') return compact ? 'FB 快拍' : 'FB Story 快拍';
     return plat;
   };
 
@@ -159,6 +166,153 @@
         <div class="dob-gap-chips">${chips}</div>
       </article>`;
     }).join('');
+  }
+
+  function renderDuties() {
+    const data = state.data;
+    const day = data.days[state.selectedDate];
+    const dc = day.duty_checklist;
+    if (!dc || !els.duties) return;
+
+    const groups = dc.oedro_groups || [];
+    const flat = groups.flatMap((g) => g.items || []);
+    const okN = flat.filter((i) => i.status === 'ok').length;
+    const warnN = flat.filter((i) => i.status === 'miss' || i.status === 'low' || i.status === 'over').length;
+    els.dutiesSummary.textContent = `OEDRO 共 ${flat.length} 项日常/周度职责 · ${okN} 项达标 · ${warnN} 项缺口或超限`;
+
+    els.duties.innerHTML = groups.map((grp) => {
+      const rows = (grp.items || []).map((it) => `
+        <button type="button" class="dob-duty-row"
+          data-duty-plat="${esc(it.platform)}" data-duty-act="${esc(it.action)}">
+          <span class="dob-duty-info">
+            <span class="dob-duty-name">${esc(it.label)}</span>
+            <span class="dob-duty-rule">${esc(it.rule)}</span>
+          </span>
+          <span class="dob-duty-pill st-${esc(it.status)}">${esc(it.value)}</span>
+        </button>`).join('');
+      return `<article class="dob-duty-card">
+        <h3>${esc(grp.title)}</h3>
+        <div class="dob-duty-list">${rows}</div>
+      </article>`;
+    }).join('');
+
+    const cz = dc.cozeware_handoff || {};
+    const pendingHtml = cz.fullweb_pending > 0
+      ? `<span class="dob-duty-pill st-low">全网待审 ${cz.fullweb_pending} 条</span>`
+      : '<span class="dob-duty-pill st-idle">全网待审 0</span>';
+    els.handoffBar.innerHTML = `
+      <div class="dob-handoff-left">
+        <span class="dob-handoff-title">Cozeware 交接期可见性</span>
+        <span class="dob-duty-pill st-idle">${esc(cz.badge || '月底交出 · 不计日常缺口')}</span>
+      </div>
+      <div class="dob-handoff-stats">
+        <span>当日发帖 ${cz.posts_count || 0} 条</span>
+        <span>Discord ${cz.discord_count || 0} 条</span>
+        <span>合计实录 ${cz.total_count || 0} 条</span>
+        ${pendingHtml}
+      </div>`;
+  }
+
+  function renderGallery() {
+    const data = state.data;
+    const day = data.days[state.selectedDate];
+    if (!els.gallery) return;
+    const actionMap = Object.fromEntries(data.actions.map((a) => [a.id, a.short]));
+    const allowed = new Set((data.shots_policy && data.shots_policy.eligible_actions) || ['post', 'community', 'share']);
+
+    const shots = [];
+    data.brands.forEach((brand) => {
+      data.platforms.forEach((plat) => {
+        const itemsObj = day.brands[brand].platforms[plat].items;
+        data.actions.forEach((a) => {
+          if (!allowed.has(a.id)) return;
+          (itemsObj[a.id] || []).forEach((it) => {
+            if (!it.screenshot) return;
+            const w = Number(it.screenshot_w || 0);
+            const h = Number(it.screenshot_h || 0);
+            const ratio = w > 0 && h > 0 ? w / h : 1.33;
+            shots.push({
+              ...it,
+              brand,
+              platform: plat,
+              action: a.id,
+              actionLabel: actionMap[a.id],
+              ratio,
+            });
+          });
+        });
+      });
+    });
+    shots.sort((a, b) => (b.time || '').localeCompare(a.time || ''));
+
+    const filtered = shots.filter((s) => state.galleryBrand === 'ALL' || s.brand === state.galleryBrand);
+    const oeCnt = shots.filter((s) => s.brand === 'OEDRO').length;
+    const czCnt = shots.filter((s) => s.brand === 'Cozeware').length;
+
+    els.galleryFilters.innerHTML = `
+      <button type="button" class="dob-filter-btn" data-gbrand="ALL" aria-pressed="${state.galleryBrand === 'ALL'}">全部预览（${shots.length}）</button>
+      <button type="button" class="dob-filter-btn" data-gbrand="OEDRO" aria-pressed="${state.galleryBrand === 'OEDRO'}">OEDRO（${oeCnt}）</button>
+      <button type="button" class="dob-filter-btn" data-gbrand="Cozeware" aria-pressed="${state.galleryBrand === 'Cozeware'}">Cozeware（${czCnt}）</button>
+    `;
+
+    if (!filtered.length) {
+      els.gallery.innerHTML = '<div class="dob-empty">当日暂无已归档的发帖或快拍预览图（单行评论、点赞与工单回复按规范省去截图）。</div>';
+      return;
+    }
+
+    // Separate landscape vs portrait/square visuals so aspect ratios stay balanced per row
+    const land = filtered.filter((s) => s.ratio >= 1.15);
+    const port = filtered.filter((s) => s.ratio < 1.15);
+
+    const cardHtml = (it) => {
+      const bCls = it.brand === 'OEDRO' ? 'is-oe' : 'is-cz';
+      const altText = `${it.brand} ${platDisplayName(it.platform, true)} ${it.time} · ${it.summary}`;
+      const dimAttrs = it.screenshot_w && it.screenshot_h
+        ? ` width="${it.screenshot_w}" height="${it.screenshot_h}"`
+        : '';
+      const extLink = it.url
+        ? `<a class="dob-shot-ext" href="${esc(it.url)}" target="_blank" rel="noopener">打开原帖 ↗</a>`
+        : '<span class="dob-shot-zoom-hint">快拍/站内预览</span>';
+      return `<article class="dob-shot-card">
+        <div class="dob-shot-matte">
+          <img class="dob-shot-img" src="${esc(it.screenshot)}" alt="${esc(altText)}" loading="lazy" decoding="async" data-lightbox="1"${dimAttrs}>
+        </div>
+        <div class="dob-shot-body">
+          <div class="dob-shot-meta">
+            <div class="dob-shot-badges">
+              <span class="dob-tag-brand ${bCls}">${esc(it.brand)}</span>
+              <span class="dob-tag-plat">${esc(platDisplayName(it.platform, true))}</span>
+              <span class="dob-tag-act">${esc(it.actionLabel)}</span>
+            </div>
+            <time class="dob-shot-time">${esc(it.time || '--:--')}</time>
+          </div>
+          <p class="dob-shot-cap">${esc(it.summary)}</p>
+          <div class="dob-shot-foot">
+            <span class="dob-shot-zoom-hint">点图放大 · 键盘左右切图</span>
+            ${extLink}
+          </div>
+        </div>
+      </article>`;
+    };
+
+    const blocks = [];
+    if (land.length) {
+      blocks.push(`<div class="dob-gal-group">
+        <div class="dob-gal-group-head">
+          <h3 class="dob-gal-group-title">横幅图文与主帖（${land.length} 张）</h3>
+        </div>
+        <div class="dob-gal-grid is-land">${land.map(cardHtml).join('')}</div>
+      </div>`);
+    }
+    if (port.length) {
+      blocks.push(`<div class="dob-gal-group">
+        <div class="dob-gal-group-head">
+          <h3 class="dob-gal-group-title">竖版帖、快拍与社群卡片（${port.length} 张）</h3>
+        </div>
+        <div class="dob-gal-grid is-port">${port.map(cardHtml).join('')}</div>
+      </div>`);
+    }
+    els.gallery.innerHTML = blocks.join('');
   }
 
   function renderBrandMatrix(brand, container, totalEl) {
@@ -307,13 +461,17 @@
       const linkHtml = it.url
         ? `<a class="dob-item-link" href="${esc(it.url)}" target="_blank" rel="noopener">打开原帖 ↗</a>`
         : '<span class="dob-tag-act">无公开链接</span>';
-      return `<div class="dob-item">
+      const thumbHtml = it.screenshot
+        ? `<div class="dob-item-thumb-box"><img class="dob-item-thumb" src="${esc(it.screenshot)}" alt="${esc(`${it.brand} ${platDisplayName(it.platform, true)} ${it.time} · ${it.summary}`)}" loading="lazy" decoding="async"></div>`
+        : '';
+      return `<div class="dob-item${thumbHtml ? ' has-thumb' : ''}">
         <time class="dob-item-time">${esc(it.time || '--:--')}</time>
         <div class="dob-item-tags">
           <span class="dob-tag-brand ${bCls}">${esc(it.brand)}</span>
           <span class="dob-tag-plat">${esc(platDisplayName(it.platform, true))}</span>
           <span class="dob-tag-act">${esc(it.actionLabel)}</span>
         </div>
+        ${thumbHtml}
         <div class="dob-item-summary">${esc(it.summary)}</div>
         ${linkHtml}
       </div>`;
@@ -354,6 +512,8 @@
   function renderAll() {
     renderDateBar();
     renderAlerts();
+    renderDuties();
+    renderGallery();
     renderBrandMatrix('OEDRO', els.oeMatrix, els.oeTotal);
     renderBrandMatrix('Cozeware', els.czMatrix, els.czTotal);
     renderDetails();
@@ -368,8 +528,30 @@
       state.filterBrand = 'ALL';
       state.filterPlatform = 'ALL';
       state.filterAction = 'ALL';
+      state.galleryBrand = 'ALL';
       renderAll();
     });
+
+    if (els.duties) {
+      els.duties.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-duty-plat]');
+        if (!btn) return;
+        state.filterBrand = 'OEDRO';
+        state.filterPlatform = btn.dataset.dutyPlat || 'ALL';
+        state.filterAction = btn.dataset.dutyAct || 'ALL';
+        renderAll();
+        els.detailSection?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    }
+
+    if (els.galleryFilters) {
+      els.galleryFilters.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-gbrand]');
+        if (!btn) return;
+        state.galleryBrand = btn.dataset.gbrand || 'ALL';
+        renderGallery();
+      });
+    }
 
     els.alerts.addEventListener('click', (e) => {
       const btn = e.target.closest('button[data-jump-brand]');

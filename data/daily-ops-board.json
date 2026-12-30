@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "generated_at": "2026-12-30T13:42:34+08:00",
+  "schema_version": 2,
+  "generated_at": "2026-12-30T14:47:58+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-30",
   "yesterday": "2026-12-29",
@@ -50,7 +50,7 @@
   "actions": [
     {
       "id": "post",
-      "label": "原创/活动发帖",
+      "label": "原创/转帖/Shorts",
       "short": "发帖"
     },
     {
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 534
+      "count": 536
     },
     {
       "id": "daily-ops-ledger",
@@ -244,6 +244,25 @@
       "count": 7
     }
   ],
+  "fullweb_status": {
+    "last_crawl_date": "2026-12-27",
+    "total_tracked": 1470,
+    "pending": {
+      "OEDRO": 0,
+      "Cozeware": 2
+    }
+  },
+  "shots_policy": {
+    "eligible_actions": [
+      "community",
+      "post",
+      "share"
+    ],
+    "max_width": 720,
+    "max_kb": 80,
+    "retention_days": 14,
+    "attached_count": 26
+  },
   "days": {
     "2026-12-17": {
       "date": "2026-12-17",
@@ -1031,6 +1050,162 @@
             }
           },
           "gaps": []
+        }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "4/5",
+                "status": "low",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "3/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 0/1",
+                "status": "miss",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "0/2",
+                "status": "miss",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "6/1",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 0 条",
+                "status": "low",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "已回 17 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "待审 0（近巡 12-27）",
+                "status": "idle",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 4,
+          "discord_count": 0,
+          "total_count": 4,
+          "fullweb_pending": 2
         }
       }
     },
@@ -2305,6 +2480,162 @@
           },
           "gaps": []
         }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "3/1 超限",
+                "status": "over",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "2/1",
+                "status": "ok",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "5/5",
+                "status": "ok",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "13/5",
+                "status": "ok",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "5/5",
+                "status": "ok",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "6/5",
+                "status": "ok",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 4/1",
+                "status": "ok",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "0/2",
+                "status": "miss",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "9/1",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 0 条",
+                "status": "low",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "已回 20 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "已响 14 条",
+                "status": "ok",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 7,
+          "discord_count": 2,
+          "total_count": 47,
+          "fullweb_pending": 2
+        }
       }
     },
     "2026-12-19": {
@@ -3291,6 +3622,162 @@
           },
           "gaps": []
         }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "12/5",
+                "status": "ok",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "11/5",
+                "status": "ok",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "1/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 1 条",
+                "value": "评 20/1",
+                "status": "ok",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "0/2",
+                "status": "miss",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 0 条",
+                "status": "low",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "已回 9 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "已响 19 条",
+                "status": "ok",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 12,
+          "discord_count": 3,
+          "total_count": 15,
+          "fullweb_pending": 2
+        }
       }
     },
     "2026-12-20": {
@@ -3911,6 +4398,162 @@
             }
           },
           "gaps": []
+        }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "4/5",
+                "status": "low",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 0/1",
+                "status": "miss",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "0/2",
+                "status": "miss",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 0 条",
+                "status": "low",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "值守中",
+                "status": "idle",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "待审 0（近巡 12-27）",
+                "status": "idle",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 5,
+          "discord_count": 0,
+          "total_count": 5,
+          "fullweb_pending": 2
         }
       }
     },
@@ -4583,6 +5226,162 @@
             }
           },
           "gaps": []
+        }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "5/5",
+                "status": "ok",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "4/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "1/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 0/1",
+                "status": "miss",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "0/2",
+                "status": "miss",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 0 条",
+                "status": "low",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "已回 2 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "待审 0（近巡 12-27）",
+                "status": "idle",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 6,
+          "discord_count": 0,
+          "total_count": 6,
+          "fullweb_pending": 2
         }
       }
     },
@@ -5290,7 +6089,7 @@
                 "post": [
                   {
                     "time": "15:47",
-                    "summary": "发布第 2 轮开奖主帖首条回复（原文：discord ）",
+                    "summary": "发布第 2 轮开奖主帖首条回复",
                     "url": "https://x.com/cozewareac/status/2135281002423718120",
                     "source": "outbound-log"
                   },
@@ -5423,6 +6222,162 @@
             }
           },
           "gaps": []
+        }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "1/5",
+                "status": "low",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "1/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "2/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 0/1",
+                "status": "miss",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "0/2",
+                "status": "miss",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 0 条",
+                "status": "low",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "已回 29 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "已响 4 条",
+                "status": "ok",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 7,
+          "discord_count": 0,
+          "total_count": 10,
+          "fullweb_pending": 2
         }
       }
     },
@@ -6417,6 +7372,162 @@
           },
           "gaps": []
         }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "2/1 超限",
+                "status": "over",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "1/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 0/1",
+                "status": "miss",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "2/2",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "4/1",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 0 条",
+                "status": "low",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "已回 53 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "已响 1 条",
+                "status": "ok",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 4,
+          "discord_count": 1,
+          "total_count": 9,
+          "fullweb_pending": 2
+        }
       }
     },
     "2026-12-24": {
@@ -6522,13 +7633,13 @@
                 "post": [
                   {
                     "time": "15:52",
-                    "summary": "重做并上线 2 张 OEDRO 专业汽配风高清封面（参考真实产品库脚垫/双阶踏板/三折货箱盖/OEORL-2001 工作灯实拍，实耗 `$0.074829 + $0.062214 = $0.137043`）：① OED…",
+                    "summary": "重做并上线 2 张 OEDRO 专业汽配风高清封面：① OEDRO Office 主页封面；② OEDRO Garage 群封面；主页改名 `OEDRO Office → OEDRO Official` 已走到「提交审…",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:08",
-                    "summary": "更换 OEDRO Office 公共主页封面图（`OEDRO / Built for every mile.`）+ 上传 OEDRO Garage 群封面（`OEDRO GARAGE / Trucks · SUVs ·…",
+                    "summary": "更换 OEDRO Office 公共主页封面图+ 上传 OEDRO Garage 群封面+ 发布并置顶到“精选”版块的欢迎帖；侧重读核查主页改名页（当前无 60 天锁定，但改名后 60 天内少可再改，未提交改名）",
                     "url": "",
                     "source": "outbound-log"
                   }
@@ -6716,49 +7827,49 @@
                   },
                   {
                     "time": "14:34",
-                    "summary": "发送 ticket-260 (hotrod_31201) 回复（已过 voice_gate --review-json --stamp）",
+                    "summary": "发送 ticket-260 (hotrod_31201) 回复",
                     "url": "https://discord.com/channels/1518518326551121980/1584973597242298459/1585546061815095308",
                     "source": "outbound-log"
                   },
                   {
                     "time": "14:34",
-                    "summary": "发送 Code (rich201572) 回复（已过 voice_gate --review-json --stamp）",
+                    "summary": "发送 Code (rich201572) 回复",
                     "url": "https://discord.com/channels/1518518326551121980/1585509286958596196/1585546111274192939",
                     "source": "outbound-log"
                   },
                   {
                     "time": "14:34",
-                    "summary": "发送 Hrmn (hrmn0693) 回复（已过 voice_gate --review-json --stamp）",
+                    "summary": "发送 Hrmn (hrmn0693) 回复",
                     "url": "https://discord.com/channels/1518518326551121980/1585273268095684689/1585546165154222080",
                     "source": "outbound-log"
                   },
                   {
                     "time": "14:34",
-                    "summary": "发送 Code? $80 off? (jessica_88603) 回复（已过 voice_gate --review-json --stamp）",
+                    "summary": "发送 Code? $80 off? (jessica_88603) 回复",
                     "url": "https://discord.com/channels/1518518326551121980/1585247889523867678/1585546212906508311",
                     "source": "outbound-log"
                   },
                   {
                     "time": "14:34",
-                    "summary": "发送 Help (robin072277) 回复（已过 voice_gate --review-json --stamp）",
+                    "summary": "发送 Help (robin072277) 回复",
                     "url": "https://discord.com/channels/1518518326551121980/1585205658850951198/1585546271907782788",
                     "source": "outbound-log"
                   },
                   {
                     "time": "14:33",
-                    "summary": "发送 ticket-292 (tay001613) 回复（已过 voice_gate --review-json --stamp）",
+                    "summary": "发送 ticket-292 (tay001613) 回复",
                     "url": "https://discord.com/channels/1518518326551121980/1585352715759001610/1585545913856696492",
                     "source": "outbound-log"
                   },
                   {
                     "time": "14:33",
-                    "summary": "发送 ticket-291 (jeremyh11) 回复（已过 voice_gate --review-json --stamp）",
+                    "summary": "发送 ticket-291 (jeremyh11) 回复",
                     "url": "https://discord.com/channels/1518518326551121980/1585338328129999053/1585545960732369003",
                     "source": "outbound-log"
                   },
                   {
                     "time": "14:33",
-                    "summary": "发送 ticket-288 (MsThickEms) 回复（已过 voice_gate --review-json --stamp）",
+                    "summary": "发送 ticket-288 (MsThickEms) 回复",
                     "url": "https://discord.com/channels/1518518326551121980/1585182440517799986/1585546009059008706",
                     "source": "outbound-log"
                   },
@@ -6784,7 +7895,7 @@
                   },
                   {
                     "time": "14:35",
-                    "summary": "发送 OEDRO #garage-talk 今日第 1 波听歌测活帖（posts.json slot 1，已过 voice_gate --review-json --stamp，距上条 2.73h）",
+                    "summary": "发送 OEDRO #garage-talk 今日第 1 波听歌测活帖",
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1585546340841037987",
                     "source": "outbound-log"
                   },
@@ -7205,6 +8316,162 @@
           },
           "gaps": []
         }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "2/1",
+                "status": "ok",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "1/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "4/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 0/1",
+                "status": "miss",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "0/2",
+                "status": "miss",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "4/1",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 0 条",
+                "status": "low",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "已回 12 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "待审 0（近巡 12-27）",
+                "status": "idle",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 9,
+          "discord_count": 1,
+          "total_count": 15,
+          "fullweb_pending": 2
+        }
       }
     },
     "2026-12-25": {
@@ -7242,7 +8509,7 @@
                 "post": [
                   {
                     "time": "19:13",
-                    "summary": "补发圣诞日实用干货帖（OEDRO 2-stair drop steps，配图 `oedro-drop-steps-1224-1224.jpg`，无重复图、无 AI 标签、无小组/快拍勾选，已过 `voice_gate.…",
+                    "summary": "补发圣诞日实用干货帖",
                     "url": "https://www.instagram.com/oedroautoparts/p/DhXpRFsiZDj/",
                     "source": "outbound-log"
                   },
@@ -7309,7 +8576,7 @@
                 "post": [
                   {
                     "time": "19:16",
-                    "summary": "补发圣诞日社群互动帖（配图 `oedro-slush-p2-1224-1224.jpg` + 社媒专用 Discord 链接，348/348 字符精确匹配，已过 `voice_gate.py`）",
+                    "summary": "补发圣诞日社群互动帖",
                     "url": "https://www.facebook.com/groups/1159123083559012/posts/1160505526754101/",
                     "source": "outbound-log"
                   }
@@ -7343,7 +8610,7 @@
                 "post": [
                   {
                     "time": "19:13",
-                    "summary": "同步补发圣诞日实用干货帖（OEDRO 2-stair drop steps，配图 `oedro-drop-steps-1224-1224.jpg`，仅勾 `OEDRO` 主页与 `oedroautoparts`，未勾…",
+                    "summary": "同步补发圣诞日实用干货帖",
                     "url": "",
                     "source": "outbound-log"
                   }
@@ -7411,7 +8678,7 @@
                 "post": [
                   {
                     "time": "19:13",
-                    "summary": "补发圣诞日防湿雪脚垫实用帖（配图 `oedro-slush-p2-1224-1224.jpg`，独立素材不撞图、278/278 字符精确匹配，已过 `voice_gate.py`）",
+                    "summary": "补发圣诞日防湿雪脚垫实用帖",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhXpQdFFCMV",
                     "source": "outbound-log"
                   },
@@ -7639,7 +8906,7 @@
                 "post": [
                   {
                     "time": "19:18",
-                    "summary": "补发圣诞日 FreshFlow 实用干货帖（配图 `cozeware-freshflow-1224-1224.jpg`，无 dB 数字、无重复图、无 AI 标签、已取消全部 3 个小组和快拍勾选，已过 `voice_g…",
+                    "summary": "补发圣诞日 FreshFlow 实用干货帖",
                     "url": "https://www.instagram.com/cozeware/p/DhXpyPJHd2P/",
                     "source": "outbound-log"
                   },
@@ -7712,7 +8979,7 @@
                 "post": [
                   {
                     "time": "19:18",
-                    "summary": "同步补发圣诞日 FreshFlow 实用干货帖（配图 `cozeware-freshflow-1224-1224.jpg`，仅勾 `Cozeware` 主页与 `cozeware`，已取消 3 个小组与快拍，已过 `v…",
+                    "summary": "同步补发圣诞日 FreshFlow 实用干货帖",
                     "url": "",
                     "source": "outbound-log"
                   },
@@ -7779,7 +9046,7 @@
                 "post": [
                   {
                     "time": "22:57",
-                    "summary": "补发圣诞上午 FreshFlow 冬季闷热新风替换帖（配图 `cozeware-winter-signals-1224.jpg` 1152x1440，无 dB 数字、无医疗承诺、无标签、已过 `voice_gate.p…",
+                    "summary": "补发圣诞上午 FreshFlow 冬季闷热新风替换帖",
                     "url": "https://x.com/cozewareac/status/2136476409078096056",
                     "source": "outbound-log"
                   },
@@ -7831,7 +9098,7 @@
                 "post": [
                   {
                     "time": "22:58",
-                    "summary": "补发圣诞上午 Mini Split 制热除霜科普替换帖（配图 `cozeware-minisplit-defrost-1224.jpg` 1152x1440，无 dB 数字、无医疗承诺、无标签、已过 `voice_ga…",
+                    "summary": "补发圣诞上午 Mini Split 制热除霜科普替换帖",
                     "url": "https://www.threads.com/@cozeware/post/DhYC90OICUX",
                     "source": "outbound-log"
                   },
@@ -7924,6 +9191,162 @@
             }
           },
           "gaps": []
+        }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "2/1 超限",
+                "status": "over",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "1 帧",
+                "status": "ok",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "1/5",
+                "status": "low",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "2/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "3/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 0/1",
+                "status": "miss",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片） · 自动波次未发",
+                "value": "1/2",
+                "status": "low",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 0 条",
+                "status": "low",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "值守中",
+                "status": "idle",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "待审 0（近巡 12-27）",
+                "status": "idle",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 12,
+          "discord_count": 1,
+          "total_count": 14,
+          "fullweb_pending": 2
         }
       }
     },
@@ -8627,6 +10050,162 @@
           },
           "gaps": []
         }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "1/5",
+                "status": "low",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "1/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "4/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 0/1",
+                "status": "miss",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "3/2",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "3/1",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 0 条",
+                "status": "low",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "值守中",
+                "status": "idle",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "待审 0（近巡 12-27）",
+                "status": "idle",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 7,
+          "discord_count": 3,
+          "total_count": 13,
+          "fullweb_pending": 2
+        }
       }
     },
     "2026-12-27": {
@@ -9224,7 +10803,7 @@
                 "post": [
                   {
                     "time": "03:18",
-                    "summary": "YouTube 安全隐患评论官方回复（@COZEWARE 回复 @OmShri369：说明 115V mini-split 不支持插普通墙插、须由持证电工直连配电箱硬接线，索取接线手册/图纸可发 ，已过 `voice_…",
+                    "summary": "YouTube 安全隐患评论官方回复",
                     "url": "https://www.youtube.com/watch?v=kvvQ2_8FFo4&lc=UgyhZIPdy1Q2me0P20d4AaABAg.A_NIeysrywYAetaO1vtftw",
                     "source": "outbound-log"
                   }
@@ -9302,6 +10881,162 @@
             }
           },
           "gaps": []
+        }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "1/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "2/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 0/1",
+                "status": "miss",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "3/2",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "3/1",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 0 条",
+                "status": "low",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "值守中",
+                "status": "idle",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "待审 0（近巡 12-27）",
+                "status": "idle",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 5,
+          "discord_count": 6,
+          "total_count": 12,
+          "fullweb_pending": 2
         }
       }
     },
@@ -9420,7 +11155,7 @@
                 "post": [
                   {
                     "time": "15:02",
-                    "summary": "补发已批准 OEDRO 2-stair drop steps 社群帖（配图 `oedro-drop-steps-1224-1224.jpg` + 社媒专用 Discord 链接，从未在 OEDRO Garage 发过，…",
+                    "summary": "补发已批准 OEDRO 2-stair drop steps 社群帖",
                     "url": "https://www.facebook.com/groups/1159123083559012/posts/1163360023135318/",
                     "source": "outbound-log"
                   }
@@ -9481,7 +11216,7 @@
                 "post": [
                   {
                     "time": "14:12",
-                    "summary": "补发 OEDRO 2-stair drop steps 实用日常帖（打破 Elang 休假 3 天断更；配图 `oedro-drop-steps-1224-1224.jpg`，无外链、无 hashtag、无 AI 标注…",
+                    "summary": "补发 OEDRO 2-stair drop steps 实用日常帖",
                     "url": "https://x.com/oedroautoparts/status/2137431586249593255",
                     "source": "outbound-log"
                   }
@@ -9552,7 +11287,7 @@
                   },
                   {
                     "time": "15:02",
-                    "summary": "补发已批准 OEDRO 2-stair drop steps 实用帖（配图 `oedro-drop-steps-1224-1224.jpg`，从未在 OEDRO Threads 发过，过 `voice_gate.py…",
+                    "summary": "补发已批准 OEDRO 2-stair drop steps 实用帖",
                     "url": "https://www.threads.com/@oedroautoparts/post/Dhe63JKgB9l",
                     "source": "outbound-log"
                   }
@@ -9675,7 +11410,7 @@
                 "post": [
                   {
                     "time": "22:44",
-                    "summary": "发送 $15 Truck Cap 调研邀请帖（含 4 张写实对比图：侧开门硬顶/带窗硬顶/软顶折叠/掀背硬盖，无免责细则、规则隔离至 /truck-cap/rules）",
+                    "summary": "发送 $15 Truck Cap 调研邀请帖",
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587119004730917016",
                     "source": "outbound-log"
                   }
@@ -9848,7 +11583,7 @@
                   },
                   {
                     "time": "15:01",
-                    "summary": "补发已批准内容 CZ-1125-AC09（Fan Mode Isn't Heat Mode，配图 `cozeware-fan-vs-heat-v2.jpg`，去 hashtag、无 dB 数字、已取消全部 3 个小组和…",
+                    "summary": "补发已批准内容 CZ-1125-AC09",
                     "url": "https://www.instagram.com/cozeware/p/Dhe6vVUk4di/",
                     "source": "outbound-log"
                   }
@@ -9934,7 +11669,7 @@
                 "post": [
                   {
                     "time": "15:01",
-                    "summary": "补发已批准内容 CZ-1125-AC09（Fan Mode Isn't Heat Mode，配图 `cozeware-fan-vs-heat-v2.jpg`，去 hashtag、无 dB 数字、已取消全部 3 个小组和…",
+                    "summary": "补发已批准内容 CZ-1125-AC09",
                     "url": "",
                     "source": "outbound-log"
                   }
@@ -9995,7 +11730,7 @@
                 "post": [
                   {
                     "time": "15:07",
-                    "summary": "补发已批准内容 CZ-1125-AC09（Fan Mode Isn't Heat Mode，配图 `cozeware-fan-vs-heat-v2.jpg`，去 hashtag、过 `voice_gate.py --r…",
+                    "summary": "补发已批准内容 CZ-1125-AC09",
                     "url": "https://x.com/cozewareac/status/2137445214671540730",
                     "source": "outbound-log"
                   }
@@ -10048,7 +11783,7 @@
                 "post": [
                   {
                     "time": "15:01",
-                    "summary": "补发已批准内容 CZ-1125-AC09（Fan Mode Isn't Heat Mode，配图 `cozeware-fan-vs-heat-v2.jpg`，去 hashtag、过 `voice_gate.py --r…",
+                    "summary": "补发已批准内容 CZ-1125-AC09",
                     "url": "https://www.threads.com/@cozeware/post/Dhe6wLlGdHB",
                     "source": "outbound-log"
                   }
@@ -10185,6 +11920,162 @@
           },
           "gaps": []
         }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "1/5",
+                "status": "low",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "5/5",
+                "status": "ok",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "2/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "3/5",
+                "status": "low",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 7/1",
+                "status": "ok",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "3/2",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "3/1",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 0 条",
+                "status": "low",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "已回 7 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "已响 10 条",
+                "status": "ok",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 6,
+          "discord_count": 6,
+          "total_count": 24,
+          "fullweb_pending": 2
+        }
       }
     },
     "2026-12-29": {
@@ -10224,13 +12115,19 @@
                     "time": "20:03",
                     "summary": "New year, new roads, and more memories together. ❄️ Where's your first road trip plan of 2027? Share your pla…",
                     "url": "https://www.instagram.com/p/DhiCI4zRBhq/",
-                    "source": "post-tracker"
+                    "source": "post-tracker",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-instagram-c5dcdaf939.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 900
                   },
                   {
                     "time": "11:14",
                     "summary": "$15 皮卡后箱盖调研 4 图轮播（@oedroautoparts）",
                     "url": "https://www.instagram.com/oedroautoparts/p/DhhFiKnmjVc/",
-                    "source": "social-launch"
+                    "source": "social-launch",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-instagram-3231791c0f.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 405
                   }
                 ],
                 "outbound": [],
@@ -10264,13 +12161,19 @@
                     "time": "18:34",
                     "summary": "发布 OEDRO 皮卡后箱盖 $15 调研 9:16 四款实拍拼图快拍（IG 快拍含可点击链接贴图 `Take 3-Min Survey ($15)` 指向 `?src=ig_story`，FB 快拍含上滑链接 `?s…",
                     "url": "",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-ig-story-afe92ec02b.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 1280
                   },
                   {
                     "time": "11:24",
                     "summary": "$15 皮卡后箱盖调研 9:16 快拍 + 原生可点击链接贴纸（Take the study）",
                     "url": "https://www.instagram.com/stories/oedroautoparts/",
-                    "source": "social-launch"
+                    "source": "social-launch",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-ig-story-e26bbeb426.webp",
+                    "screenshot_w": 354,
+                    "screenshot_h": 514
                   }
                 ],
                 "outbound": [],
@@ -10304,7 +12207,10 @@
                     "time": "11:16",
                     "summary": "$15 皮卡后箱盖调研 4 图网格 + 问卷与规则直链（OEDRO 主页）",
                     "url": "https://www.facebook.com/61560226375409/posts/122234941154340879/",
-                    "source": "social-launch"
+                    "source": "social-launch",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-facebook-a13a1d22e6.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 405
                   }
                 ],
                 "outbound": [],
@@ -10338,7 +12244,10 @@
                     "time": "18:34",
                     "summary": "发布 OEDRO 皮卡后箱盖 $15 调研 9:16 四款实拍拼图快拍（IG 快拍含可点击链接贴图 `Take 3-Min Survey ($15)` 指向 `?src=ig_story`，FB 快拍含上滑链接 `?s…",
                     "url": "",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-fb-story-cc3e9f9633.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 1280
                   }
                 ],
                 "outbound": [],
@@ -10372,67 +12281,82 @@
                     "time": "21:18",
                     "summary": "发布 OEDRO X 日常图文帖（雨雾山路 SUV 观景出游备物技巧：后备厢常备毛巾与干袜子保持座舱干爽 + 2027 首条风景自驾路线交流）",
                     "url": "https://x.com/oedroautoparts/status/2137901148745154612",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-x-cc3fe966a7.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 540
                   },
                   {
                     "time": "21:17",
                     "summary": "发布 OEDRO X 日常图文帖（家用 SUV 冬季停户外启动前轻拍引擎盖提醒：防邻家猫咪钻温暖机舱）",
                     "url": "https://x.com/oedroautoparts/status/2137900818108223897",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-x-5c228093cf.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 540
                   },
                   {
                     "time": "21:15",
                     "summary": "发布 OEDRO X 日常图文帖（冬季夕阳低角度眩光应对：出发前 30 秒干超纤布擦拭前挡内侧 + 年末乡道自驾交流）",
                     "url": "https://x.com/oedroautoparts/status/2137900283808432493",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-x-c0cd6e9ee9.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 540
                   },
                   {
                     "time": "21:13",
                     "summary": "发布 OEDRO X 日常图文帖（清晨除霜实用技巧：放倒遮阳板聚暖风 + 咖啡暖手，无 hashtag、无虚构优惠）",
                     "url": "https://x.com/oedroautoparts/status/2137899866613576096",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-x-2b19efb6a8.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 540
                   },
                   {
                     "time": "11:06",
                     "summary": "$15 皮卡后箱盖调研 4 图主帖 + Reply 1 问卷与规则串帖",
                     "url": "https://x.com/oedroautoparts/status/2137747038150529410",
-                    "source": "social-launch"
+                    "source": "social-launch",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-x-ec21c97846.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 405
                   }
                 ],
                 "outbound": [
                   {
                     "time": "18:31",
-                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，（1/6）",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（1/6）",
                     "url": "https://x.com/oedroautoparts/status/2137858848639844770",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:31",
-                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，（2/6）",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（2/6）",
                     "url": "https://x.com/oedroautoparts/status/2137858911411765519",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:31",
-                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，（3/6）",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（3/6）",
                     "url": "https://x.com/oedroautoparts/status/2137858974338937305",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:31",
-                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，（4/6）",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（4/6）",
                     "url": "https://x.com/oedroautoparts/status/2137859038641811458",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:31",
-                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，（5/6）",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（5/6）",
                     "url": "https://x.com/oedroautoparts/status/2137859099983528246",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:31",
-                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（均贴合原推皮卡/后盖内容，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，（6/6）",
+                    "summary": "发布 6 条差异化 OEDRO 皮卡后盖 $15 调研评论邀请（6/6）",
                     "url": "https://x.com/oedroautoparts/status/2137859162713526734",
                     "source": "outbound-log"
                   }
@@ -10467,67 +12391,82 @@
                     "time": "21:18",
                     "summary": "发布 OEDRO Threads 日常图文帖（家用 SUV 寒冬启动前 2 秒轻拍引擎盖安全习惯 + 邻家猫咪车友互动）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhiKrTNHWj2",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-threads-522ce0130c.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 540
                   },
                   {
                     "time": "21:16",
                     "summary": "发布 OEDRO Threads 日常图文帖（冬季低日照防眩光贴士：门板储物格常备干超纤布擦前挡内侧 + 年末安静路段分享）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhiKha8nY4v",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-threads-39ffb3c918.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 540
                   },
                   {
                     "time": "21:13",
                     "summary": "发布 OEDRO Threads 日常图文帖（冬晨除霜小技巧：放倒遮阳板聚暖风 + 车友冬季通勤交流，无 hashtag）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhiKMa1nRMQ",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-threads-fddd77726d.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 540
                   },
                   {
                     "time": "20:03",
                     "summary": "OEDRO Threads 日常图文帖（2027 road trip，HubStudio 29 实查回读）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhiCJ8dCZni",
-                    "source": "staff-watch"
+                    "source": "staff-watch",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-threads-e57b7335bf.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 900
                   },
                   {
                     "time": "11:08",
                     "summary": "$15 皮卡后箱盖调研 横向 4 图条 + 问卷与规则直链",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhhExc7HSrD",
-                    "source": "social-launch"
+                    "source": "social-launch",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-threads-47a75364b9.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 405
                   }
                 ],
                 "outbound": [
                   {
                     "time": "18:48",
-                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_（1/6）",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（1/6）",
                     "url": "https://www.threads.com/@oedroautoparts/post/Dhh5YPNHana",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:48",
-                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_（2/6）",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（2/6）",
                     "url": "https://www.threads.com/@oedroautoparts/post/Dhh5aiAHYsj",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:48",
-                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_（3/6）",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（3/6）",
                     "url": "https://www.threads.com/@oedroautoparts/post/Dhh5c3OnQSg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:48",
-                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_（4/6）",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（4/6）",
                     "url": "https://www.threads.com/@oedroautoparts/post/Dhh5fKunaPz",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:48",
-                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_（5/6）",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（5/6）",
                     "url": "https://www.threads.com/@oedroautoparts/post/Dhh5he4nZ91",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:48",
-                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?src=threads_（6/6）",
+                    "summary": "在 6 条美国皮卡/后盖/露营车主帖下发布差异化回复邀请（6/6）",
                     "url": "https://www.threads.com/@oedroautoparts/post/Dhh5jzcnQJU",
                     "source": "outbound-log"
                   },
@@ -10573,37 +12512,37 @@
                 "outbound": [
                   {
                     "time": "18:36",
-                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?s（1/6）",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（1/6）",
                     "url": "https://www.youtube.com/watch?v=pyK7Ap2GnBc&lc=UgxoLlvAUpKFjtTZ5iR4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:36",
-                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?s（2/6）",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（2/6）",
                     "url": "https://www.youtube.com/watch?v=ihkZR39iUPE&lc=UgwB9qi3lzJLjSjesyV4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:36",
-                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?s（3/6）",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（3/6）",
                     "url": "https://www.youtube.com/watch?v=mKEuymrjqQ8&lc=Ugw4SCBDlskkWzHikAp4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:36",
-                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?s（4/6）",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（4/6）",
                     "url": "https://www.youtube.com/watch?v=h2JHV5_wfX8&lc=Ugw1FOszojv_XbfQN5d4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:36",
-                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?s（5/6）",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（5/6）",
                     "url": "https://www.youtube.com/watch?v=fSulqqq63iA&lc=UgyXRJZ3Fs08ohyJZlx4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "18:36",
-                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（均紧扣原视频细节，全部通过 `voice_gate.py --brand OEDRO --channel social` -> `ok`，带 `?s（6/6）",
+                    "summary": "在 6 条美国独立皮卡后盖评测/车主视频下发布差异化评论邀请（6/6）",
                     "url": "https://www.youtube.com/watch?v=joT6-5_rpdw&lc=Ugy1hzTOH2JEOfxkEKt4AaABAg",
                     "source": "outbound-log"
                   }
@@ -10667,7 +12606,10 @@
                     "time": "22:05",
                     "summary": "发布 OEDRO 2027 4款棒球帽共创投票主帖（含 2×2 对比图 + Merch Co-Creation 标签）及原生可点击投票卡片（单选、1周、4选项 A/B/C/D）",
                     "url": "https://discord.com/channels/1518518326551121980/1587471731290022109",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-discord-465d19a854.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 724
                   },
                   {
                     "time": "06:30",
@@ -10679,7 +12621,10 @@
                     "time": "04:30",
                     "summary": "发送日常互动帖（wave4·周二痛点钩子：结冰窄踏板一脚打滑磕小腿）",
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587206200234090548",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-discord-10c2e6f3a0.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 900
                   }
                 ],
                 "share": [
@@ -10687,7 +12632,10 @@
                     "time": "20:35",
                     "summary": "发送日常互动帖（wave1·周二清晨金毛副驾随手拍）",
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587449230040236157",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-discord-c574d86dd9.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 540
                   },
                   {
                     "time": "01:30",
@@ -10747,7 +12695,10 @@
                     "time": "10:00",
                     "summary": "Your favorite space deserves its own comfort upgrade. Whether it's a workshop, garage, or your everyday hango…",
                     "url": "https://www.instagram.com/p/Dhg9Kq6BWfh/",
-                    "source": "post-tracker"
+                    "source": "post-tracker",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/cozeware-instagram-f995f2e159.webp",
+                    "screenshot_w": 506,
+                    "screenshot_h": 900
                   }
                 ],
                 "outbound": [],
@@ -10950,13 +12901,13 @@
                 "reply": [
                   {
                     "time": "16:49",
-                    "summary": "发送 R2 UGG 盖毯已下单暖心更新（Sarah / its_sarah_707 / imfromdayay，Amazon #112-2826519-2938664，预计 Jan 5 to Jan 11）：Quick…",
+                    "summary": "发送 R2 UGG 盖毯已下单暖心更新：Quick update, Sarah, your UGG throw blanket order is officially in and headed your way wi…",
                     "url": "https://discord.com/channels/1485563726449868852/1583487934110109826/1587392143373242521",
                     "source": "outbound-log"
                   },
                   {
                     "time": "16:47",
-                    "summary": "发送 R2 UGG 盖毯已下单暖心更新（Joanna / joannaonthelake，Amazon #112-7798388-5863427，预计 Jan 4 to Jan 8）：Quick update, Joa…",
+                    "summary": "发送 R2 UGG 盖毯已下单暖心更新：Quick update, Joanna, your UGG throw blanket order is officially in and headed your way w…",
                     "url": "https://discord.com/channels/1485563726449868852/1583516973902594139/1587391580593979404",
                     "source": "outbound-log"
                   }
@@ -10966,7 +12917,10 @@
                     "time": "04:30",
                     "summary": "发送日常互动帖（wave4·周二痛点钩子：净化器亮绿灯屋里依然闷）",
                     "url": "https://discord.com/channels/1485563726449868852/1485811028158709831/1587206442107015300",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/cozeware-discord-ffff160d0a.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 900
                   }
                 ],
                 "share": [
@@ -10988,13 +12942,169 @@
           },
           "gaps": []
         }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "2/1 超限",
+                "status": "over",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "2 帧",
+                "status": "ok",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "1 帧",
+                "status": "ok",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "5/5",
+                "status": "ok",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "6/5",
+                "status": "ok",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "5/5",
+                "status": "ok",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "8/5",
+                "status": "ok",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 6/1",
+                "status": "ok",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "2/2",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "3/1",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 2 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "已回 3 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "待审 0（近巡 12-27）",
+                "status": "idle",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 2,
+          "discord_count": 5,
+          "total_count": 7,
+          "fullweb_pending": 2
+        }
       }
     },
     "2026-12-30": {
       "date": "2026-12-30",
       "is_today": true,
       "is_yesterday": false,
-      "total": 6,
+      "total": 8,
       "brands": {
         "OEDRO": {
           "total": 3,
@@ -11081,7 +13191,10 @@
                     "time": "03:11",
                     "summary": "Pickup owners, grab a $15 Amazon gift card for telling us how you really use your truck bed! We're building a…",
                     "url": "https://www.facebook.com/270866812786036",
-                    "source": "post-tracker"
+                    "source": "post-tracker",
+                    "screenshot": "assets/daily-board-shots/2026-12-30/oedro-facebook-dd4cfb0d7f.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 405
                   }
                 ],
                 "outbound": [],
@@ -11202,8 +13315,8 @@
               "counts": {
                 "post": 1,
                 "outbound": 0,
-                "reply": 0,
-                "community": 1,
+                "reply": 1,
+                "community": 0,
                 "share": 0
               },
               "targets": {
@@ -11221,21 +13334,24 @@
                 "post": [
                   {
                     "time": "11:26",
-                    "summary": "在 `#announcements` 发布 4帽共创投票带图宣传帖（附 `oedro_4hat_vote_grid.png`，无 `@everyone`，已过 `voice_gate --stamp`）",
+                    "summary": "在 `#announcements` 发布 4帽共创投票带图宣传帖",
                     "url": "https://discord.com/channels/1518518326551121980/1518850161827123280/1587673286542622773",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-30/oedro-discord-655592d0e8.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 789
                   }
                 ],
                 "outbound": [],
-                "reply": [],
-                "community": [
+                "reply": [
                   {
                     "time": "11:26",
-                    "summary": "在 OEDRO 4帽投票原生卡片投出首票（选 C · Washed Olive Field Cap）并留 1 条暖场评论（已过 `voice_gate --stamp`）",
+                    "summary": "在 OEDRO 4帽投票原生卡片投出首票（选 C · Washed Olive Field Cap）并留 1 条暖场评论",
                     "url": "https://discord.com/channels/1518518326551121980/1587471731290022109/1587673027489964156",
                     "source": "outbound-log"
                   }
                 ],
+                "community": [],
                 "share": []
               }
             }
@@ -11324,6 +13440,12 @@
               "target": 3,
               "missing": [
                 {
+                  "action": "community",
+                  "label": "原生投票",
+                  "actual": 0,
+                  "target": 1
+                },
+                {
                   "action": "share",
                   "label": "生活分享",
                   "actual": 0,
@@ -11336,7 +13458,7 @@
           ]
         },
         "Cozeware": {
-          "total": 3,
+          "total": 5,
           "target_total": 0,
           "platforms": {
             "Instagram": {
@@ -11505,13 +13627,19 @@
                     "time": "11:00",
                     "summary": "Ever step outside and realize how stuffy your room actually was? Imagine bringing that fresh-air feeling indo…",
                     "url": "https://www.threads.com/@cozeware/post/DhjoxyAjlxt",
-                    "source": "post-tracker"
+                    "source": "post-tracker",
+                    "screenshot": "assets/daily-board-shots/2026-12-30/cozeware-threads-ef30e0256b.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 900
                   },
                   {
                     "time": "10:00",
                     "summary": "My winter personality is basically just turning on the heat and finding reasons not to leave the house. Anyon…",
                     "url": "https://www.threads.com/@cozeware/post/Dhjh77ik9v7",
-                    "source": "post-tracker"
+                    "source": "post-tracker",
+                    "screenshot": "assets/daily-board-shots/2026-12-30/cozeware-threads-a7b32a4a4c.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 900
                   }
                 ],
                 "outbound": [],
@@ -11549,9 +13677,9 @@
             },
             "Discord": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
-                "reply": 0,
+                "reply": 1,
                 "community": 0,
                 "share": 0
               },
@@ -11563,19 +13691,192 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 2,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "14:16",
+                    "summary": "在 `#announcements` 发布 Cozeware 新社群徽章与设备标签上线公告",
+                    "url": "https://discord.com/channels/1485563726449868852/1487011493726654534/1587715958712311881",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-30/cozeware-discord-4c7f966b78.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 147
+                  }
+                ],
                 "outbound": [],
-                "reply": [],
+                "reply": [
+                  {
+                    "time": "14:16",
+                    "summary": "在 `#general-chat` 温和接住成员 `elowencarter_`（``）早间问候并顺带抛出轻量设备标签破冰",
+                    "url": "https://discord.com/channels/1485563726449868852/1485811028158709831/1587716104363704331",
+                    "source": "outbound-log"
+                  }
+                ],
                 "community": [],
                 "share": []
               }
             }
           },
           "gaps": []
+        }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "1/1",
+                "status": "ok",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 0/1",
+                "status": "miss",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片） · 自动波次未发",
+                "value": "0/2",
+                "status": "miss",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡 · 自动波次未发",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 3 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "已回 1 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查 + 非负面点赞回复",
+                "value": "待审 0（近巡 12-27）",
+                "status": "idle",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 4,
+          "discord_count": 2,
+          "total_count": 5,
+          "fullweb_pending": 2
         }
       }
     }
