@@ -83,8 +83,10 @@ for (const file of codeFiles) {
     // Sidebar groups fold sub-pages in the navigation, not page content.
     const merchandiseReference = path.relative(root, file) === 'merch-plan.html'
       && /^<details class="goods-(?:directory|rfq|placement)">$/.test(match[0]);
+    const surveyAccordion = /^survey-(?:tonneau|order)\.html$/.test(path.relative(root, file))
+      && match[0] === '<details class="sv-accordion">';
     const sidebarTree = /^<details class="nav-children"/.test(match[0]);
-    if (!guidesFaq && !merchandiseReference && !sidebarTree && !revisedReference && !loyaltyReference && !competitorEvidence && !unverifiedVoiceArchive && !intentionalHistory && !demoFaq && !mobileArticleToc && !draftControls && !emailImportFiles && !emailPreviewSpec && !analyticsDefinition && !intentionalProductDetail && !/\bopen\b/i.test(match[0])) errors.push(path.relative(root, file) + ' 有正文details未默认展开：' + match[0]);
+    if (!guidesFaq && !merchandiseReference && !surveyAccordion && !sidebarTree && !revisedReference && !loyaltyReference && !competitorEvidence && !unverifiedVoiceArchive && !intentionalHistory && !demoFaq && !mobileArticleToc && !draftControls && !emailImportFiles && !emailPreviewSpec && !analyticsDefinition && !intentionalProductDetail && !/\bopen\b/i.test(match[0])) errors.push(path.relative(root, file) + ' 有正文details未默认展开：' + match[0]);
   }
   for (const match of source.matchAll(/<[^>]+aria-expanded="false"[^>]*>/gi)) {
     const sampleMenu = /^(?:fakesite|experiences\/oedro-guides(?:-before)?)\/[^/]+\.html$/.test(path.relative(root,file)) && /class="menu-(?:toggle|button)"/.test(match[0]);
