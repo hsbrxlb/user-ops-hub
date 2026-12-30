@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T11:42:12+08:00",
+  "generated_at": "2026-12-30T13:42:34+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-30",
   "yesterday": "2026-12-29",
@@ -205,7 +205,7 @@
       "id": "post-tracker",
       "label": "发帖 Tracker",
       "ok": true,
-      "count": 116
+      "count": 137
     },
     {
       "id": "social-patrol",
@@ -9309,15 +9309,15 @@
       "date": "2026-12-28",
       "is_today": false,
       "is_yesterday": false,
-      "total": 58,
+      "total": 61,
       "brands": {
         "OEDRO": {
-          "total": 36,
+          "total": 37,
           "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 3,
                 "reply": 0,
                 "community": 0,
@@ -9333,11 +9333,18 @@
               "max_targets": {
                 "post": 1
               },
-              "total": 3,
+              "total": 4,
               "target_total": 1,
-              "status": "low",
+              "status": "ok",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "15:13",
+                    "summary": "A new year means new places to explore and more adventures to share. 🏜️ What’s on your 2027 adventure list? L…",
+                    "url": "https://www.instagram.com/p/Dhe8K0JR92P/",
+                    "source": "post-tracker"
+                  }
+                ],
                 "outbound": [
                   {
                     "time": "15:11",
@@ -9763,22 +9770,6 @@
           },
           "gaps": [
             {
-              "platform": "Instagram",
-              "status": "low",
-              "actual": 3,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
               "platform": "X",
               "status": "low",
               "actual": 6,
@@ -9819,12 +9810,12 @@
           ]
         },
         "Cozeware": {
-          "total": 22,
+          "total": 24,
           "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 1,
+                "post": 3,
                 "outbound": 4,
                 "reply": 0,
                 "community": 0,
@@ -9838,11 +9829,23 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 5,
+              "total": 7,
               "target_total": 0,
               "status": "idle",
               "items": {
                 "post": [
+                  {
+                    "time": "21:53",
+                    "summary": "Winter can bring the cold. We'll bring the warmth. Turn your home into your favorite winter escape with COZEW…",
+                    "url": "https://www.instagram.com/p/Dhfp-VkJTYp/",
+                    "source": "post-tracker"
+                  },
+                  {
+                    "time": "21:46",
+                    "summary": "Too cold to open the window, too stuffy to keep it closed? COZEWARE FreshFlow brings filtered outdoor air ins…",
+                    "url": "https://www.instagram.com/p/DhfpH4LpbR3/",
+                    "source": "post-tracker"
+                  },
                   {
                     "time": "15:01",
                     "summary": "补发已批准内容 CZ-1125-AC09（Fan Mode Isn't Heat Mode，配图 `cozeware-fan-vs-heat-v2.jpg`，去 hashtag、无 dB 数字、已取消全部 3 个小组和…",
@@ -10188,15 +10191,15 @@
       "date": "2026-12-29",
       "is_today": false,
       "is_yesterday": true,
-      "total": 49,
+      "total": 52,
       "brands": {
         "OEDRO": {
-          "total": 44,
+          "total": 45,
           "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 1,
+                "post": 2,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10212,11 +10215,17 @@
               "max_targets": {
                 "post": 1
               },
-              "total": 1,
+              "total": 2,
               "target_total": 1,
-              "status": "ok",
+              "status": "over",
               "items": {
                 "post": [
+                  {
+                    "time": "20:03",
+                    "summary": "New year, new roads, and more memories together. ❄️ Where's your first road trip plan of 2027? Share your pla…",
+                    "url": "https://www.instagram.com/p/DhiCI4zRBhq/",
+                    "source": "post-tracker"
+                  },
                   {
                     "time": "11:14",
                     "summary": "$15 皮卡后箱盖调研 4 图轮播（@oedroautoparts）",
@@ -10690,15 +10699,32 @@
               }
             }
           },
-          "gaps": []
+          "gaps": [
+            {
+              "platform": "Instagram",
+              "status": "over",
+              "actual": 2,
+              "target": 1,
+              "missing": [],
+              "low": [],
+              "over": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 2,
+                  "max": 1
+                }
+              ]
+            }
+          ]
         },
         "Cozeware": {
-          "total": 5,
+          "total": 7,
           "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10712,11 +10738,18 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 1,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "10:00",
+                    "summary": "Your favorite space deserves its own comfort upgrade. Whether it's a workshop, garage, or your everyday hango…",
+                    "url": "https://www.instagram.com/p/Dhg9Kq6BWfh/",
+                    "source": "post-tracker"
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -10833,7 +10866,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10847,11 +10880,18 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 1,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "13:00",
+                    "summary": "currently accepting new internet friends for 2027. applications are suspiciously easy.",
+                    "url": "https://www.threads.com/@cozeware/post/DhhRxJGASVr",
+                    "source": "post-tracker"
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -10954,10 +10994,10 @@
       "date": "2026-12-30",
       "is_today": true,
       "is_yesterday": false,
-      "total": 2,
+      "total": 6,
       "brands": {
         "OEDRO": {
-          "total": 2,
+          "total": 3,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -11018,7 +11058,7 @@
             },
             "Facebook": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -11032,11 +11072,18 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 1,
               "target_total": 1,
-              "status": "miss",
+              "status": "ok",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "03:11",
+                    "summary": "Pickup owners, grab a $15 Amazon gift card for telling us how you really use your truck bed! We're building a…",
+                    "url": "https://www.facebook.com/270866812786036",
+                    "source": "post-tracker"
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -11211,22 +11258,6 @@
               "over": []
             },
             {
-              "platform": "Facebook",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
               "platform": "X",
               "status": "miss",
               "actual": 0,
@@ -11305,7 +11336,7 @@
           ]
         },
         "Cozeware": {
-          "total": 0,
+          "total": 3,
           "target_total": 0,
           "platforms": {
             "Instagram": {
@@ -11445,7 +11476,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 0,
+                "post": 3,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -11459,11 +11490,30 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 3,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "13:00",
+                    "summary": "forget spotify wrapped. i wanna see everyone's thermostat wrapped.",
+                    "url": "https://www.threads.com/@cozeware/post/Dhj2hyngNOD",
+                    "source": "post-tracker"
+                  },
+                  {
+                    "time": "11:00",
+                    "summary": "Ever step outside and realize how stuffy your room actually was? Imagine bringing that fresh-air feeling indo…",
+                    "url": "https://www.threads.com/@cozeware/post/DhjoxyAjlxt",
+                    "source": "post-tracker"
+                  },
+                  {
+                    "time": "10:00",
+                    "summary": "My winter personality is basically just turning on the heat and finding reasons not to leave the house. Anyon…",
+                    "url": "https://www.threads.com/@cozeware/post/Dhjh77ik9v7",
+                    "source": "post-tracker"
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
