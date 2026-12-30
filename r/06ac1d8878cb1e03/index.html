@@ -1,0 +1,1222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>决策罗盘 · 快速校准问卷（第一轮）</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --bg: #f6f5f1;
+      --surface: #ffffff;
+      --surface-subtle: #f1efe9;
+      --ink: #181a1f;
+      --ink-secondary: #4e5460;
+      --border: #e1ded4;
+      --border-strong: #c9c4b6;
+      --accent: #1e3a5f;
+      --accent-soft: #edf2f8;
+      --accent-ink: #ffffff;
+      --warn: #9a3412;
+      --warn-soft: #fff7ed;
+      --ok: #166534;
+      --ok-soft: #f0fdf4;
+      --radius-card: 12px;
+      --radius-control: 10px;
+      --shadow-card: 0 1px 2px rgba(24, 26, 31, 0.05);
+      --shadow-bar: 0 -4px 16px rgba(24, 26, 31, 0.08);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      padding-bottom: 96px;
+    }
+
+    .page-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 20px 20px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .header-lead {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--ink-secondary);
+    }
+
+    .reset-btn:focus-visible,
+    .option-btn:focus-visible,
+    .note-input:focus-visible,
+    .primary-btn:focus-visible,
+    .secondary-btn:focus-visible,
+    .modal-close:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .quiz-shell {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+
+    .quiz-column {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .quiz-section {
+      scroll-margin-top: 72px;
+    }
+
+    .section-heading {
+      margin: 0 0 14px;
+      font-size: 20px;
+      line-height: 1.35;
+      font-weight: 700;
+      color: var(--ink);
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .question-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-card);
+      transition: border-color 0.15s ease;
+    }
+
+    .q-card.is-answered {
+      border-color: #b7c6d9;
+    }
+
+    .q-head {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .q-num {
+      flex: 0 0 auto;
+      font-variant-numeric: tabular-nums;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-radius: 6px;
+      padding: 2px 8px;
+      line-height: 1.4;
+    }
+
+    .q-title {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.45;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .q-type {
+      font-weight: 500;
+      color: var(--ink-secondary);
+      font-size: 14px;
+      margin-left: 4px;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .option-btn {
+      appearance: none;
+      width: 100%;
+      text-align: left;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-control);
+      padding: 11px 14px;
+      min-height: 48px;
+      font-family: inherit;
+      font-size: 15px;
+      line-height: 1.45;
+      cursor: pointer;
+      transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    }
+
+    .option-btn:hover {
+      background: #faf9f6;
+      border-color: var(--border-strong);
+    }
+
+    .option-btn.is-selected {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .option-key {
+      flex: 0 0 auto;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    .option-btn.is-selected .option-key {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .option-text {
+      flex: 1 1 auto;
+    }
+
+    .limit-notice {
+      margin: 8px 0 0;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: var(--warn-soft);
+      color: var(--warn);
+      font-size: 14px;
+      font-weight: 500;
+      display: none;
+    }
+
+    .limit-notice.is-visible {
+      display: block;
+    }
+
+    .note-row {
+      margin-top: 10px;
+    }
+
+    .note-input {
+      width: 100%;
+      border: 1px solid var(--border);
+      background: #faf9f6;
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 8px 12px;
+      min-height: 40px;
+      font-family: inherit;
+      font-size: 16px;
+      line-height: 1.4;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .note-input::placeholder {
+      color: #6b7280;
+    }
+
+    .note-input:focus {
+      background: var(--surface);
+      border-color: var(--accent);
+    }
+
+    /* Sticky bottom action bar */
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 30;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      box-shadow: var(--shadow-bar);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .sticky-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .sticky-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .progress-text {
+      font-size: 15px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .progress-track {
+      width: 100px;
+      height: 8px;
+      background: var(--surface-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 0.2s ease;
+    }
+
+    .reset-btn {
+      appearance: none;
+      background: var(--surface);
+      color: var(--ink-secondary);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-control);
+      padding: 8px 12px;
+      min-height: 44px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .reset-btn:hover {
+      background: var(--surface-subtle);
+      color: var(--ink);
+      border-color: var(--ink-secondary);
+    }
+
+    .primary-btn {
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-radius: var(--radius-control);
+      padding: 10px 18px;
+      min-height: 44px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: opacity 0.15s ease, transform 0.1s ease;
+    }
+
+    .primary-btn:hover {
+      opacity: 0.92;
+    }
+
+    .primary-btn:active {
+      transform: translateY(1px);
+    }
+
+    /* One-Screen Summary Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(24, 26, 31, 0.72);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .modal-backdrop[hidden] {
+      display: none;
+    }
+
+    .summary-card {
+      width: 100%;
+      max-width: 780px;
+      max-height: calc(100dvh - 24px);
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.24);
+    }
+
+    .summary-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .summary-title-group {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+    }
+
+    .summary-title {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.3;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .summary-count {
+      font-size: 14px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+    }
+
+    .modal-close {
+      appearance: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--ink);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 auto;
+    }
+
+    .modal-close:hover {
+      background: #e7e4db;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 12px;
+    }
+
+    .summary-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 6px 9px;
+      border-radius: 8px;
+      background: #faf9f6;
+      border: 1px solid var(--border);
+      font-size: 14px;
+      line-height: 1.35;
+    }
+
+    .summary-row.is-empty {
+      background: var(--surface);
+      border-style: dashed;
+      color: var(--ink-secondary);
+    }
+
+    .summary-main {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .summary-qid {
+      flex: 0 0 auto;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    .summary-choice {
+      flex: 0 0 auto;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-radius: 5px;
+      padding: 0 6px;
+      font-size: 14px;
+    }
+
+    .summary-row.is-empty .summary-choice {
+      background: var(--surface-subtle);
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+
+    .summary-label {
+      flex: 1 1 auto;
+      min-width: 0;
+      color: var(--ink);
+      font-weight: 500;
+      overflow-wrap: anywhere;
+    }
+
+    .summary-note {
+      font-size: 14px;
+      color: var(--accent);
+      padding-left: 32px;
+      overflow-wrap: anywhere;
+    }
+
+    .summary-foot {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .summary-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .secondary-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: var(--radius-control);
+      padding: 9px 14px;
+      min-height: 42px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .secondary-btn:hover {
+      background: var(--surface-subtle);
+    }
+
+    .copy-feedback {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ok);
+      background: var(--ok-soft);
+      border-radius: 6px;
+      padding: 4px 10px;
+      display: none;
+    }
+
+    .copy-feedback.is-visible {
+      display: inline-block;
+    }
+
+    @media (max-width: 1099px) {
+      .header-inner {
+        padding: 62px 20px 18px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding-bottom: 84px;
+      }
+
+      .header-inner {
+        padding: 60px 14px 14px;
+      }
+
+      h1 {
+        font-size: 20px;
+      }
+
+      .header-lead {
+        font-size: 14px;
+      }
+
+      .quiz-shell {
+        padding: 16px 14px;
+      }
+
+      .q-card {
+        padding: 14px 14px;
+      }
+
+      .option-btn {
+        padding: 10px 12px;
+      }
+
+      .progress-track {
+        display: none;
+      }
+
+      .sticky-inner {
+        gap: 8px;
+      }
+
+      .reset-btn {
+        padding: 8px 10px;
+      }
+
+      .primary-btn {
+        padding: 10px 12px;
+        font-size: 14px;
+      }
+
+      .summary-card {
+        padding: 12px 12px;
+      }
+
+      .summary-head {
+        padding-bottom: 8px;
+        margin-bottom: 8px;
+      }
+
+      .summary-title {
+        font-size: 16px;
+      }
+
+      .summary-grid {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .summary-row {
+        padding: 5px 8px;
+      }
+
+      .summary-foot {
+        margin-top: 8px;
+        padding-top: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-inner">
+      <h1>决策罗盘 · 快速校准问卷（第一轮）</h1>
+      <p class="header-lead">仅本地点选，点完底部一键生成「一屏结果卡」直接截图发我就行，绝不上传任何数据。</p>
+    </div>
+  </header>
+
+  <div class="quiz-shell">
+    <main class="quiz-column" id="quiz-root"></main>
+  </div>
+
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <div class="sticky-left">
+        <span class="progress-text" id="progress-text">已选 0 / 12</span>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <button type="button" class="reset-btn" id="reset-all-btn">清空</button>
+      </div>
+      <button type="button" class="primary-btn" id="open-summary-btn">生成一屏结果卡（截图发 AI）</button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="result-modal" role="dialog" aria-modal="true" aria-labelledby="summary-modal-title" hidden>
+    <div class="summary-card" id="summary-card">
+      <div class="summary-head">
+        <div class="summary-title-group">
+          <h2 class="summary-title" id="summary-modal-title" data-no-toc>决策罗盘 · 校准结果（第一轮）</h2>
+          <span class="summary-count" id="summary-count">已选 0 / 12</span>
+        </div>
+        <button type="button" class="modal-close" id="close-summary-btn" aria-label="关闭结果卡">✕</button>
+      </div>
+      <div class="summary-grid" id="summary-grid"></div>
+      <div class="summary-foot">
+        <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite">已复制到剪贴板</span>
+        <div class="summary-actions">
+          <button type="button" class="secondary-btn" id="back-edit-btn">返回修改</button>
+          <button type="button" class="primary-btn" id="copy-text-btn">复制文本发聊天</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'decision_compass_r1_v1';
+
+      const SECTIONS = [
+        { id: 'sec-1', title: '一、花钱与时间边界（4 题）' },
+        { id: 'sec-2', title: '二、职场定位与对外尺度（4 题）' },
+        { id: 'sec-3', title: '三、AI 自主决策边界与生活优先级（4 题）' }
+      ];
+
+      const QUESTIONS = [
+        {
+          id: 'Q1',
+          section: 'sec-1',
+          type: 'single',
+          typeLabel: '单选',
+          title: '自己掏钱买工具或服务（个人项目或提效）的爽快门槛',
+          options: [
+            { key: 'A', label: '¥50 内别问直接买/用', short: '¥50内直买' },
+            { key: 'B', label: '¥200 内能省 1 小时以上就值', short: '¥200内省1h+' },
+            { key: 'C', label: '¥500 内关键提效都愿意', short: '¥500内关键提效' },
+            { key: 'D', label: '凡涉及自己掏钱无论多少都要我点头', short: '掏钱都要点头' }
+          ]
+        },
+        {
+          id: 'Q2',
+          section: 'sec-1',
+          type: 'single',
+          typeLabel: '单选',
+          title: '公司预算（已在已批额度内，如广告或小额采购）的调配权限',
+          options: [
+            { key: 'A', label: '已批大框内 AI 可自行微调停/切', short: '大框内可微调' },
+            { key: 'B', label: '省钱止损（如停无效广告）可直办，加钱必须问', short: '止损直办/加钱问' },
+            { key: 'C', label: '只要动预算哪怕已批也要先问一声', short: '动预算都要问' }
+          ]
+        },
+        {
+          id: 'Q3',
+          section: 'sec-1',
+          type: 'single',
+          typeLabel: '单选',
+          title: '时间 vs 省钱的整体倾斜',
+          options: [
+            { key: 'A', label: '极度时间优先，能花小钱买时间绝不自己折腾', short: '极度时间优先' },
+            { key: 'B', label: '平衡型，重复高频的才花钱买时间', short: '高频重复才买' },
+            { key: 'C', label: '偏精打细算，能免费/低成本绕过去优先不花钱', short: '优先不花钱' }
+          ]
+        },
+        {
+          id: 'Q4',
+          section: 'sec-1',
+          type: 'single',
+          typeLabel: '单选',
+          title: 'AI 额度（Antigravity / Codex）的常规心态',
+          options: [
+            { key: 'A', label: '宁可稳妥留 30%+ 余量防急事', short: '留30%+余量' },
+            { key: 'B', label: '用满 80%–90% 别浪费就行', short: '用满80–90%' },
+            { key: 'C', label: '重要活直接上顶配，日常一律轻模型', short: '重活顶配/日常轻' }
+          ]
+        },
+        {
+          id: 'Q5',
+          section: 'sec-2',
+          type: 'single',
+          typeLabel: '单选',
+          title: '当前对本职工作的整体定位与节奏',
+          options: [
+            { key: 'A', label: '稳拿高绩效+省心高效，把省下来的精力留给个人项目', short: '高绩效+省心留副业' },
+            { key: 'B', label: '全力冲刺晋升/加薪/话语权，愿意多扛硬仗', short: '全力冲晋升话语权' },
+            { key: 'C', label: '过渡心态，保底交差不出错即可，重心在寻找新机会或创业', short: '过渡保底/重心新机会' }
+          ]
+        },
+        {
+          id: 'Q6',
+          section: 'sec-2',
+          type: 'single',
+          typeLabel: '单选',
+          title: '面对直属领导时的沟通与担责策略',
+          options: [
+            { key: 'A', label: '先给结论和选项让她拍板，少自作主张', short: '先给结论选项拍板' },
+            { key: 'B', label: '小事自己拍板干完报喜，大事给带推荐的二选一', short: '小事直办/大事二选一' },
+            { key: 'C', label: '尽量拿结果说话，过程风险先自己兜底消化', short: '拿结果/过程自己兜' }
+          ]
+        },
+        {
+          id: 'Q7',
+          section: 'sec-2',
+          type: 'single',
+          typeLabel: '单选',
+          title: '对外增长手段遇到「灰区/激进玩法」（如小号互动、论坛铺量、擦边蹭热）的态度',
+          options: [
+            { key: 'A', label: '只要不封官号、不违法、能出结果就干', short: '不封不违法能出结果就干' },
+            { key: 'B', label: '保守优先，宁可慢点也要 100% 干净体面', short: '100%干净体面优先' },
+            { key: 'C', label: '分品牌看：核心主品牌稳，小测试/一次性指标可灵活', short: '主品牌稳/小测试灵活' }
+          ]
+        },
+        {
+          id: 'Q8',
+          section: 'sec-2',
+          type: 'single',
+          typeLabel: '单选',
+          title: '跨部门同事推诿/慢半拍（如开发/账号/采购拖延）时，希望 AI 替你拟稿的风格',
+          options: [
+            { key: 'A', label: '温和留余地，先礼后兵不撕破脸', short: '温和先礼后兵' },
+            { key: 'B', label: '温和但带明确死线和备份方案，不惯着', short: '温和+死线与备选' },
+            { key: 'C', label: '直接拉上相关领导或抄送大群倒逼推进', short: '拉领导或抄送大群' }
+          ]
+        },
+        {
+          id: 'Q9',
+          section: 'sec-3',
+          type: 'single',
+          typeLabel: '单选',
+          title: '主业急事 vs 个人项目撞车时怎么排',
+          options: [
+            { key: 'A', label: '工作日永远主业优先，个人项目夜间/空闲跑', short: '工作日主业绝对优先' },
+            { key: 'B', label: '看截止时间谁更急谁先上', short: '看截止时间谁急先上' },
+            { key: 'C', label: '主业保及格线，个人项目才是长期头等大事', short: '主业保及格/个人头等' }
+          ]
+        },
+        {
+          id: 'Q10',
+          section: 'sec-3',
+          type: 'single',
+          typeLabel: '单选',
+          title: 'AI 遇到「有 80% 把握猜中你想法」的非外发/非花钱决策时',
+          options: [
+            { key: 'A', label: '直接按最优方案干完再告诉我结果', short: '干完再报结果' },
+            { key: 'B', label: '先按你判断干着，同时发我一句「已按 A 执行，要改喊我」', short: '先干着+发句可喊停' },
+            { key: 'C', label: '还是先问我一句再动手', short: '先问一句再动手' }
+          ]
+        },
+        {
+          id: 'Q11',
+          section: 'sec-3',
+          type: 'single',
+          typeLabel: '单选',
+          title: '家人工作协助这类家事插队时的优先级',
+          options: [
+            { key: 'A', label: '高优插队，仅次于主业火烧眉毛的死线', short: '高优插队(次于主业死线)' },
+            { key: 'B', label: '和常规工作平级，正常排队处理', short: '与常规工作平级排队' },
+            { key: 'C', label: '她的专属机器人优先处理，不打断主线工作', short: '专属机器人先处理' }
+          ]
+        },
+        {
+          id: 'Q12',
+          section: 'sec-3',
+          type: 'multi',
+          maxSelect: 2,
+          typeLabel: '多选，最多选 2 项',
+          title: '最不能容忍 AI 犯哪类错',
+          options: [
+            { key: 'A', label: '没经过我乱花钱/乱外发惹麻烦', short: '乱花钱/外发' },
+            { key: 'B', label: '磨磨唧唧什么小事都问，推进太慢', short: '小事都问太慢' },
+            { key: 'C', label: '报喜不报忧/假验收/搞出 AI 味丢人', short: '报喜/假验收/AI味' },
+            { key: 'D', label: '搞乱我电脑桌面/窗口/文件', short: '搞乱桌面/文件' }
+          ]
+        }
+      ];
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return { answers: {}, notes: {} };
+          const parsed = JSON.parse(raw);
+          return {
+            answers: parsed && typeof parsed.answers === 'object' ? parsed.answers : {},
+            notes: parsed && typeof parsed.notes === 'object' ? parsed.notes : {}
+          };
+        } catch (err) {
+          return { answers: {}, notes: {} };
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {
+          // Ignore storage quota errors in restricted browsing modes
+        }
+      }
+
+      let state = loadState();
+      let savedScrollY = 0;
+
+      const quizRoot = document.getElementById('quiz-root');
+      const progressText = document.getElementById('progress-text');
+      const progressFill = document.getElementById('progress-fill');
+      const resetAllBtn = document.getElementById('reset-all-btn');
+      const openSummaryBtn = document.getElementById('open-summary-btn');
+      const resultModal = document.getElementById('result-modal');
+      const closeSummaryBtn = document.getElementById('close-summary-btn');
+      const backEditBtn = document.getElementById('back-edit-btn');
+      const copyTextBtn = document.getElementById('copy-text-btn');
+      const summaryGrid = document.getElementById('summary-grid');
+      const summaryCount = document.getElementById('summary-count');
+      const copyFeedback = document.getElementById('copy-feedback');
+
+      function getSelectedKeys(qId) {
+        const val = state.answers[qId];
+        if (Array.isArray(val)) return val;
+        if (typeof val === 'string' && val) return [val];
+        return [];
+      }
+
+      function renderQuiz() {
+        quizRoot.innerHTML = '';
+
+        SECTIONS.forEach((sec) => {
+          const sectionEl = document.createElement('section');
+          sectionEl.className = 'quiz-section';
+          sectionEl.id = sec.id;
+
+          const h2 = document.createElement('h2');
+          h2.className = 'section-heading';
+          h2.id = sec.id + '-title';
+          h2.textContent = sec.title;
+          sectionEl.appendChild(h2);
+
+          const listEl = document.createElement('div');
+          listEl.className = 'question-list';
+
+          QUESTIONS.filter((q) => q.section === sec.id).forEach((q) => {
+            const card = document.createElement('article');
+            card.className = 'q-card';
+            card.id = 'card-' + q.id;
+
+            const head = document.createElement('div');
+            head.className = 'q-head';
+
+            const num = document.createElement('span');
+            num.className = 'q-num';
+            num.textContent = q.id;
+
+            const title = document.createElement('h3');
+            title.className = 'q-title';
+            title.setAttribute('data-no-toc', '');
+            title.textContent = q.title;
+
+            const typeSpan = document.createElement('span');
+            typeSpan.className = 'q-type';
+            typeSpan.textContent = '（' + q.typeLabel + '）';
+            title.appendChild(typeSpan);
+
+            head.appendChild(num);
+            head.appendChild(title);
+            card.appendChild(head);
+
+            const optsWrap = document.createElement('div');
+            optsWrap.className = 'options-grid';
+            optsWrap.setAttribute('role', q.type === 'multi' ? 'group' : 'radiogroup');
+            optsWrap.setAttribute('aria-label', q.id + ' ' + q.title);
+
+            q.options.forEach((opt) => {
+              const btn = document.createElement('button');
+              btn.type = 'button';
+              btn.className = 'option-btn';
+              btn.dataset.qid = q.id;
+              btn.dataset.key = opt.key;
+              btn.setAttribute('role', q.type === 'multi' ? 'checkbox' : 'radio');
+              btn.setAttribute('aria-checked', 'false');
+
+              const keyBox = document.createElement('span');
+              keyBox.className = 'option-key';
+              keyBox.textContent = opt.key;
+
+              const txt = document.createElement('span');
+              txt.className = 'option-text';
+              txt.textContent = opt.label;
+
+              btn.appendChild(keyBox);
+              btn.appendChild(txt);
+              btn.addEventListener('click', () => handleOptionClick(q, opt.key));
+              optsWrap.appendChild(btn);
+            });
+
+            card.appendChild(optsWrap);
+
+            if (q.type === 'multi') {
+              const notice = document.createElement('p');
+              notice.className = 'limit-notice';
+              notice.id = 'limit-' + q.id;
+              notice.textContent = '最多选 2 项，点已选项可取消后再选。';
+              card.appendChild(notice);
+            }
+
+            const noteRow = document.createElement('div');
+            noteRow.className = 'note-row';
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.className = 'note-input';
+            input.placeholder = '其他/补充（可不填）';
+            input.setAttribute('aria-label', q.id + ' 其他或补充说明');
+            input.value = state.notes[q.id] || '';
+            input.addEventListener('input', (e) => {
+              const val = e.target.value;
+              if (val.trim()) {
+                state.notes[q.id] = val;
+              } else {
+                delete state.notes[q.id];
+              }
+              saveState();
+            });
+            noteRow.appendChild(input);
+            card.appendChild(noteRow);
+
+            listEl.appendChild(card);
+          });
+
+          sectionEl.appendChild(listEl);
+          quizRoot.appendChild(sectionEl);
+        });
+
+        syncUI();
+      }
+
+      function handleOptionClick(q, key) {
+        if (q.type === 'single') {
+          if (state.answers[q.id] === key) {
+            delete state.answers[q.id];
+          } else {
+            state.answers[q.id] = key;
+          }
+        } else {
+          const current = getSelectedKeys(q.id).slice();
+          const idx = current.indexOf(key);
+          const notice = document.getElementById('limit-' + q.id);
+          if (idx >= 0) {
+            current.splice(idx, 1);
+            if (notice) notice.classList.remove('is-visible');
+          } else if (current.length >= (q.maxSelect || 2)) {
+            if (notice) notice.classList.add('is-visible');
+            return;
+          } else {
+            current.push(key);
+            if (notice) notice.classList.remove('is-visible');
+          }
+          if (current.length > 0) {
+            state.answers[q.id] = current.sort();
+          } else {
+            delete state.answers[q.id];
+          }
+        }
+        saveState();
+        syncUI();
+      }
+
+      function syncUI() {
+        let totalAnswered = 0;
+
+        QUESTIONS.forEach((q) => {
+          const selected = getSelectedKeys(q.id);
+          const answered = selected.length > 0;
+          if (answered) totalAnswered += 1;
+
+          const card = document.getElementById('card-' + q.id);
+          if (card) {
+            card.classList.toggle('is-answered', answered);
+          }
+
+          const btns = card ? card.querySelectorAll('.option-btn') : [];
+          btns.forEach((btn) => {
+            const active = selected.includes(btn.dataset.key);
+            btn.classList.toggle('is-selected', active);
+            btn.setAttribute('aria-checked', active ? 'true' : 'false');
+          });
+        });
+
+        progressText.textContent = '已选 ' + totalAnswered + ' / ' + QUESTIONS.length;
+        progressFill.style.width = Math.round((totalAnswered / QUESTIONS.length) * 100) + '%';
+      }
+
+      function buildSummaryData() {
+        let answeredCount = 0;
+        const rows = QUESTIONS.map((q) => {
+          const keys = getSelectedKeys(q.id);
+          if (keys.length > 0) answeredCount += 1;
+          const shorts = keys.map((k) => {
+            const found = q.options.find((o) => o.key === k);
+            return found ? found.short : k;
+          });
+          const note = (state.notes[q.id] || '').trim();
+          return {
+            id: q.id,
+            keysText: keys.length > 0 ? keys.join('+') : '未选',
+            labelText: keys.length > 0 ? shorts.join('、') : '暂未作答',
+            note: note,
+            empty: keys.length === 0
+          };
+        });
+        return { answeredCount, rows };
+      }
+
+      function openSummary() {
+        savedScrollY = window.scrollY;
+        const { answeredCount, rows } = buildSummaryData();
+        summaryCount.textContent = '已选 ' + answeredCount + ' / ' + QUESTIONS.length;
+        copyFeedback.classList.remove('is-visible');
+        summaryGrid.innerHTML = '';
+
+        rows.forEach((row) => {
+          const item = document.createElement('div');
+          item.className = 'summary-row' + (row.empty ? ' is-empty' : '');
+
+          const main = document.createElement('div');
+          main.className = 'summary-main';
+
+          const qid = document.createElement('span');
+          qid.className = 'summary-qid';
+          qid.textContent = row.id;
+
+          const choice = document.createElement('span');
+          choice.className = 'summary-choice';
+          choice.textContent = row.keysText;
+
+          const label = document.createElement('span');
+          label.className = 'summary-label';
+          label.textContent = row.labelText;
+
+          main.appendChild(qid);
+          main.appendChild(choice);
+          main.appendChild(label);
+          item.appendChild(main);
+
+          if (row.note) {
+            const noteEl = document.createElement('div');
+            noteEl.className = 'summary-note';
+            noteEl.textContent = '补充：' + row.note;
+            item.appendChild(noteEl);
+          }
+
+          summaryGrid.appendChild(item);
+        });
+
+        resultModal.hidden = false;
+        closeSummaryBtn.focus();
+      }
+
+      function closeSummary() {
+        if (resultModal.hidden) return;
+        resultModal.hidden = true;
+        window.scrollTo({ top: savedScrollY, behavior: 'instant' });
+        openSummaryBtn.focus({ preventScroll: true });
+      }
+
+      function buildPlainTextReport() {
+        const { answeredCount, rows } = buildSummaryData();
+        const lines = ['【决策罗盘 · 第一轮校准结果（已选 ' + answeredCount + '/12）】'];
+        rows.forEach((r) => {
+          let line = r.id + ': ' + r.keysText + '（' + r.labelText + '）';
+          if (r.note) line += ' ｜ 补充：' + r.note;
+          lines.push(line);
+        });
+        return lines.join('\n');
+      }
+
+      async function copyReportText() {
+        const text = buildPlainTextReport();
+        let copied = false;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          try {
+            await navigator.clipboard.writeText(text);
+            copied = true;
+          } catch (err) {
+            copied = false;
+          }
+        }
+        if (!copied) {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            copied = document.execCommand('copy');
+          } catch (err) {
+            copied = false;
+          }
+          document.body.removeChild(ta);
+        }
+        copyFeedback.textContent = copied ? '已复制到剪贴板' : '复制受限，请直接截图发我';
+        copyFeedback.classList.add('is-visible');
+      }
+
+      resetAllBtn.addEventListener('click', () => {
+        state = { answers: {}, notes: {} };
+        saveState();
+        document.querySelectorAll('.note-input').forEach((el) => {
+          el.value = '';
+        });
+        document.querySelectorAll('.limit-notice').forEach((el) => {
+          el.classList.remove('is-visible');
+        });
+        syncUI();
+      });
+
+      openSummaryBtn.addEventListener('click', openSummary);
+      closeSummaryBtn.addEventListener('click', closeSummary);
+      backEditBtn.addEventListener('click', closeSummary);
+      copyTextBtn.addEventListener('click', copyReportText);
+
+      resultModal.addEventListener('click', (e) => {
+        if (e.target === resultModal) {
+          closeSummary();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !resultModal.hidden) {
+          e.preventDefault();
+          closeSummary();
+        }
+      });
+
+      renderQuiz();
+    })();
+  </script>
+  <script src="../../page-toc.js" defer></script>
+  <script src="../../lightbox.js" defer></script>
+</body>
+</html>
