@@ -44,6 +44,10 @@
 #da-channels th:first-child,#da-channels td:first-child{width:43%;text-align:left;overflow-wrap:anywhere}
 #da-channels .da-name{font-weight:650;text-align:left;padding-top:20px}
 #da-def p{max-width:70ch;margin:12px 0}
+.da-method-fold>summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none}
+.da-method-fold>summary::-webkit-details-marker{display:none}
+.da-method-fold>summary::after{content:'展开';font-size:14px;color:var(--accent);font-weight:550;margin-left:auto}
+.da-method-fold[open]>summary::after{content:'收起'}
 .da-service-brand h3,.da-service-source h4{margin:0}
 .da-service-brand h3{font-size:18px;color:var(--oe)}
 .da-service-brand:nth-child(2) h3{color:var(--cz)}

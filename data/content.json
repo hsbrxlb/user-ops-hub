@@ -18,7 +18,7 @@
     },
     {
       "id": "daily-ops",
-      "label": "团队运营与新人上手",
+      "label": "运营规范与新人上手",
       "file": "daily-ops.html",
       "group": "日常驾驶舱"
     },
@@ -27,12 +27,6 @@
       "label": "Discord 活跃度",
       "file": "discord-activity.html",
       "group": "日常驾驶舱"
-    },
-    {
-      "id": "loyalty-credits-hub",
-      "label": "积分打通与权益体系",
-      "file": "loyalty-credits-hub.html",
-      "group": "社媒执行与运营"
     },
     {
       "id": "tracker-oedro",
@@ -44,7 +38,8 @@
       "id": "tracker-cozeware",
       "label": "Cozeware 发帖 Tracker",
       "file": "tracker-cozeware.html",
-      "group": "社媒执行与运营"
+      "group": "社媒执行与运营",
+      "parent": "tracker-oedro"
     },
     {
       "id": "content-pool",
@@ -110,6 +105,13 @@
       "label": "晒单、积分与复购",
       "file": "ugc-engine.html",
       "group": "社媒执行与运营"
+    },
+    {
+      "id": "loyalty-credits-hub",
+      "label": "积分打通与权益体系",
+      "file": "loyalty-credits-hub.html",
+      "group": "社媒执行与运营",
+      "parent": "ugc-engine"
     },
     {
       "id": "loyalty",
@@ -251,7 +253,8 @@
       "id": "brand-voice-cozeware",
       "label": "Cozeware 品牌口吻",
       "file": "topic.html?slug=brand-voice-cozeware",
-      "group": "品牌口吻与创作规范"
+      "group": "品牌口吻与创作规范",
+      "parent": "brand-voice-system"
     },
     {
       "id": "content-guides",

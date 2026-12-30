@@ -126,11 +126,27 @@
 }
 
 #content .dz-step-head {
-  display: grid;
-  grid-template-columns: 58px minmax(0, 1fr);
-  gap: 10px;
-  align-items: baseline;
+  display: block;
   margin-bottom: 22px;
+}
+
+#content .dz-ex-fold {
+  margin: 12px 0 6px;
+}
+
+#content .dz-ex-fold > summary {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+#content .dz-ex-fold > summary:hover {
+  color: var(--accent-hover);
 }
 
 #content .dz-num {

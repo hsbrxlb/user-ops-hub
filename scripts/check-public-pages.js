@@ -85,8 +85,14 @@ for (const file of codeFiles) {
       && /^<details class="goods-(?:directory|rfq|placement)">$/.test(match[0]);
     const surveyAccordion = /^survey-(?:tonneau|order)\.html$/.test(path.relative(root, file))
       && match[0] === '<details class="sv-accordion">';
+    const opsSecondaryDisclosure = (
+      (path.relative(root, file) === 'daily-ops-board.html' && /class="dob-trend-disclosure"/.test(match[0]))
+      || (path.relative(root, file) === 'daily-ops-board.js' && /class="dob-drawer"/.test(match[0]))
+      || (path.relative(root, file) === 'daily-ops.html' && /class="dz-ex-fold"/.test(match[0]))
+      || (path.relative(root, file) === 'discord-activity.html' && /class="da-method-fold"/.test(match[0]))
+    );
     const sidebarTree = /^<details class="nav-children"/.test(match[0]);
-    if (!guidesFaq && !merchandiseReference && !surveyAccordion && !sidebarTree && !revisedReference && !loyaltyReference && !competitorEvidence && !unverifiedVoiceArchive && !intentionalHistory && !demoFaq && !mobileArticleToc && !draftControls && !emailImportFiles && !emailPreviewSpec && !analyticsDefinition && !intentionalProductDetail && !/\bopen\b/i.test(match[0])) errors.push(path.relative(root, file) + ' 有正文details未默认展开：' + match[0]);
+    if (!guidesFaq && !merchandiseReference && !surveyAccordion && !opsSecondaryDisclosure && !sidebarTree && !revisedReference && !loyaltyReference && !competitorEvidence && !unverifiedVoiceArchive && !intentionalHistory && !demoFaq && !mobileArticleToc && !draftControls && !emailImportFiles && !emailPreviewSpec && !analyticsDefinition && !intentionalProductDetail && !/\bopen\b/i.test(match[0])) errors.push(path.relative(root, file) + ' 有正文details未默认展开：' + match[0]);
   }
   for (const match of source.matchAll(/<[^>]+aria-expanded="false"[^>]*>/gi)) {
     const sampleMenu = /^(?:fakesite|experiences\/oedro-guides(?:-before)?)\/[^/]+\.html$/.test(path.relative(root,file)) && /class="menu-(?:toggle|button)"/.test(match[0]);

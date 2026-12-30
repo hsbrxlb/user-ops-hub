@@ -24,16 +24,18 @@ assert.ok(home.includes('base.css') && home.includes('theme.css'), 'keep existin
 assert.ok(home.includes('class="menu-button"') && home.includes('class="skip-link"'));
 
 
-for (const [id, label] of Object.entries({"daily-ops": "团队运营与新人上手", "mascot": "OEDRO 吉祥物", "merch-plan": "OEDRO 周边", "ugc-activity": "OEDRO 车主故事征集", "campaigns-oedro": "OEDRO 年末抽奖", "campaigns-cozeware": "Cozeware 年末抽奖", "user-segments-oedro": "OEDRO 用户分层", "video-oedro-projector-worklight-v2": "OEDRO 透镜工作灯"})) assert.equal(nav.find(item => item.id === id)?.label, label);
-assert.deepEqual(nav.filter(item => !item.parent).map(item => item.id), ["home", "daily-ops-board", "daily-ops", "discord-activity", "loyalty-credits-hub", "tracker-oedro", "tracker-cozeware", "content-pool", "ad-tests", "discord-community", "newsletter", "ugc-engine", "promotions", "campaigns-oedro", "campaigns-cozeware", "brand-voice-system", "brand-voice-cozeware", "content-guides", "content-review", "products", "mascot", "merch-plan", "video-storyboards", "skills", "survey-index", "customer-analytics", "ai-dev"]);
+for (const [id, label] of Object.entries({"daily-ops": "运营规范与新人上手", "mascot": "OEDRO 吉祥物", "merch-plan": "OEDRO 周边", "ugc-activity": "OEDRO 车主故事征集", "campaigns-oedro": "OEDRO 年末抽奖", "campaigns-cozeware": "Cozeware 年末抽奖", "user-segments-oedro": "OEDRO 用户分层", "video-oedro-projector-worklight-v2": "OEDRO 透镜工作灯"})) assert.equal(nav.find(item => item.id === id)?.label, label);
+assert.deepEqual(nav.filter(item => !item.parent).map(item => item.id), ["home", "daily-ops-board", "daily-ops", "discord-activity", "tracker-oedro", "content-pool", "ad-tests", "discord-community", "newsletter", "ugc-engine", "promotions", "campaigns-oedro", "campaigns-cozeware", "brand-voice-system", "content-guides", "content-review", "products", "mascot", "merch-plan", "video-storyboards", "skills", "survey-index", "customer-analytics", "ai-dev"]);
 // Sub-pages sit directly after their parent and only one level deep.
 const branches = {
+  "tracker-oedro": ["tracker-cozeware"],
   "discord-community": ["discord-community-cozeware", "discord-invite-plan"],
   "newsletter": ["newsletter-cozeware", "email-templates", "email-templates-cozeware"],
-  "ugc-engine": ["loyalty", "loyalty-cozeware", "repurchase", "ugc-plan", "ugc-weekly", "ugc-activity"],
+  "ugc-engine": ["loyalty-credits-hub", "loyalty", "loyalty-cozeware", "repurchase", "ugc-plan", "ugc-weekly", "ugc-activity"],
   "promotions": ["giveaway-r1", "giveaway-r2-prizes"],
   "campaigns-oedro": [1, 2, 3, 4].map(n => `campaigns-oedro-r${n}`),
   "campaigns-cozeware": [1, 2, 3, 4].map(n => `campaigns-cozeware-r${n}`),
+  "brand-voice-system": ["brand-voice-cozeware"],
   "content-guides": ["content-guides-oedro", "content-guides-cozeware", "social-brand"],
   "content-review": ["studio", "comics-gallery"],
   "products": ["products-cozeware", "freshflow"],
