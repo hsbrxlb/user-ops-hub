@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T15:00:24+08:00",
+  "generated_at": "2026-12-30T18:23:17+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-30",
   "yesterday": "2026-12-29",
@@ -223,7 +223,7 @@
       "id": "discord-engagement",
       "label": "Discord 日常波次",
       "ok": true,
-      "count": 44
+      "count": 47
     },
     {
       "id": "discord-reply-drain",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 536
+      "count": 540
     },
     {
       "id": "daily-ops-ledger",
@@ -261,7 +261,7 @@
     "max_width": 720,
     "max_kb": 80,
     "retention_days": 14,
-    "attached_count": 26
+    "attached_count": 28
   },
   "days": {
     "2026-12-17": {
@@ -13104,10 +13104,10 @@
       "date": "2026-12-30",
       "is_today": true,
       "is_yesterday": false,
-      "total": 8,
+      "total": 12,
       "brands": {
         "OEDRO": {
-          "total": 3,
+          "total": 7,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -13315,9 +13315,9 @@
               "counts": {
                 "post": 1,
                 "outbound": 0,
-                "reply": 1,
-                "community": 0,
-                "share": 0
+                "reply": 2,
+                "community": 1,
+                "share": 2
               },
               "targets": {
                 "post": 0,
@@ -13327,9 +13327,9 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 2,
+              "total": 6,
               "target_total": 3,
-              "status": "low",
+              "status": "ok",
               "items": {
                 "post": [
                   {
@@ -13345,14 +13345,46 @@
                 "outbound": [],
                 "reply": [
                   {
+                    "time": "18:17",
+                    "summary": "回复成员 `inder2879` 领券提问（`coupon please`，带真 `` 与 `<#1518850450953212077>` 引导点 `Get my code`）",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587776741441536074",
+                    "source": "outbound-log"
+                  },
+                  {
                     "time": "11:26",
                     "summary": "在 OEDRO 4帽投票原生卡片投出首票（选 C · Washed Olive Field Cap）并留 1 条暖场评论",
                     "url": "https://discord.com/channels/1518518326551121980/1587471731290022109/1587673027489964156",
                     "source": "outbound-log"
                   }
                 ],
-                "community": [],
-                "share": []
+                "community": [
+                  {
+                    "time": "18:20",
+                    "summary": "发送每日原生可点击投票卡片（wave2·副驾归谁坐，4 选项原生投票 `lunch_poll`）",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587777265717215354",
+                    "source": "outbound-log"
+                  }
+                ],
+                "share": [
+                  {
+                    "time": "18:21",
+                    "summary": "发送日常互动生活实拍分享（wave3·周中山脊公路观景台 SUV 随手拍，`drive_home`，附 1 张写实图）",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587777515865374751",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-30/oedro-discord-c7841ab96e.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 540
+                  },
+                  {
+                    "time": "18:19",
+                    "summary": "发送日常互动生活实拍分享（wave1·周三清晨猫咪蜷在温热 SUV 引擎盖随手拍，`morning_photo`，附 1 张写实图）",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587777005653459028",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-30/oedro-discord-b721c9fbdc.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 540
+                  }
+                ]
               }
             }
           },
@@ -13428,28 +13460,6 @@
                   "label": "出站互动",
                   "actual": 0,
                   "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 2,
-              "target": 3,
-              "missing": [
-                {
-                  "action": "community",
-                  "label": "原生投票",
-                  "actual": 0,
-                  "target": 1
-                },
-                {
-                  "action": "share",
-                  "label": "生活分享",
-                  "actual": 0,
-                  "target": 2
                 }
               ],
               "low": [],
@@ -13825,18 +13835,18 @@
               {
                 "id": "dc-share",
                 "label": "Discord #garage-talk 分享",
-                "rule": "每日 2 条（早安图+下班片） · 自动波次未发",
-                "value": "0/2",
-                "status": "miss",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "2/2",
+                "status": "ok",
                 "platform": "Discord",
                 "action": "share"
               },
               {
                 "id": "dc-poll",
                 "label": "Discord 每日原生投票",
-                "rule": "每日 1 条可点投票卡 · 自动波次未发",
-                "value": "0/1",
-                "status": "miss",
+                "rule": "每日 1 条可点投票卡",
+                "value": "1/1",
+                "status": "ok",
                 "platform": "Discord",
                 "action": "community"
               },
@@ -13853,7 +13863,7 @@
                 "id": "dc-qa",
                 "label": "Discord 成员 Q&A / 工单",
                 "rule": "每日实时值守与领奖跟进",
-                "value": "已回 1 条",
+                "value": "已回 2 条",
                 "status": "ok",
                 "platform": "Discord",
                 "action": "reply"
