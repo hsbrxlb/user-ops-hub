@@ -1,0 +1,1295 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>决策罗盘 · 第二轮深度情景校准</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --bg: #f6f5f1;
+      --surface: #ffffff;
+      --surface-subtle: #f1efe9;
+      --ink: #181a1f;
+      --ink-secondary: #4e5460;
+      --border: #e1ded4;
+      --border-strong: #c9c4b6;
+      --accent: #1e3a5f;
+      --accent-soft: #edf2f8;
+      --accent-ink: #ffffff;
+      --ok: #166534;
+      --ok-soft: #f0fdf4;
+      --radius-card: 12px;
+      --radius-control: 10px;
+      --shadow-card: 0 1px 2px rgba(24, 26, 31, 0.05);
+      --shadow-bar: 0 -4px 16px rgba(24, 26, 31, 0.08);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      padding-bottom: 96px;
+    }
+
+    .page-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 20px 20px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .header-lead {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--ink-secondary);
+    }
+
+    .reset-btn:focus-visible,
+    .option-btn:focus-visible,
+    .note-input:focus-visible,
+    .primary-btn:focus-visible,
+    .secondary-btn:focus-visible,
+    .modal-close:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .quiz-shell {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+
+    .quiz-column {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .quiz-section {
+      scroll-margin-top: 72px;
+    }
+
+    .section-heading {
+      margin: 0 0 14px;
+      font-size: 20px;
+      line-height: 1.35;
+      font-weight: 700;
+      color: var(--ink);
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .question-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-card);
+      transition: border-color 0.15s ease;
+    }
+
+    .q-card.is-answered {
+      border-color: #b7c6d9;
+    }
+
+    .q-head {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .q-num {
+      flex: 0 0 auto;
+      font-variant-numeric: tabular-nums;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-radius: 6px;
+      padding: 2px 8px;
+      line-height: 1.4;
+    }
+
+    .q-title {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.45;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .q-type {
+      font-weight: 500;
+      color: var(--ink-secondary);
+      font-size: 14px;
+      margin-left: 4px;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .option-btn {
+      appearance: none;
+      width: 100%;
+      text-align: left;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-control);
+      padding: 11px 14px;
+      min-height: 48px;
+      font-family: inherit;
+      font-size: 15px;
+      line-height: 1.45;
+      cursor: pointer;
+      transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    }
+
+    .option-btn:hover {
+      background: #faf9f6;
+      border-color: var(--border-strong);
+    }
+
+    .option-btn.is-selected {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .option-key {
+      flex: 0 0 auto;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    .option-btn.is-selected .option-key {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .option-text {
+      flex: 1 1 auto;
+    }
+
+    .note-row {
+      margin-top: 10px;
+    }
+
+    .note-input {
+      width: 100%;
+      border: 1px solid var(--border);
+      background: #faf9f6;
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 8px 12px;
+      min-height: 40px;
+      font-family: inherit;
+      font-size: 16px;
+      line-height: 1.4;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .note-input::placeholder {
+      color: #6b7280;
+    }
+
+    .note-input:focus {
+      background: var(--surface);
+      border-color: var(--accent);
+    }
+
+    /* Sticky bottom action bar */
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 30;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      box-shadow: var(--shadow-bar);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .sticky-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .sticky-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .progress-text {
+      font-size: 15px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .progress-track {
+      width: 100px;
+      height: 8px;
+      background: var(--surface-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 100%;
+      background: var(--accent);
+      transform-origin: left center;
+      transform: scaleX(0);
+      transition: transform 0.2s ease;
+    }
+
+    .reset-btn {
+      appearance: none;
+      background: var(--surface);
+      color: var(--ink-secondary);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-control);
+      padding: 8px 12px;
+      min-height: 44px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .reset-btn:hover {
+      background: var(--surface-subtle);
+      color: var(--ink);
+      border-color: var(--ink-secondary);
+    }
+
+    .primary-btn {
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-radius: var(--radius-control);
+      padding: 10px 18px;
+      min-height: 44px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: opacity 0.15s ease, transform 0.1s ease;
+    }
+
+    .primary-btn:hover {
+      opacity: 0.92;
+    }
+
+    .primary-btn:active {
+      transform: translateY(1px);
+    }
+
+    /* One-Screen Summary Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(24, 26, 31, 0.72);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+    }
+
+    .modal-backdrop[hidden] {
+      display: none;
+    }
+
+    .summary-card {
+      width: 100%;
+      max-width: 820px;
+      max-height: calc(100dvh - 20px);
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 14px 16px;
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.24);
+    }
+
+    .summary-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .summary-title-group {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+    }
+
+    .summary-title {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.3;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .summary-count {
+      font-size: 14px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+    }
+
+    .modal-close {
+      appearance: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--ink);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 auto;
+    }
+
+    .modal-close:hover {
+      background: #e7e4db;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 5px 10px;
+    }
+
+    .summary-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 5px 8px;
+      border-radius: 7px;
+      background: #faf9f6;
+      border: 1px solid var(--border);
+      font-size: 14px;
+      line-height: 1.32;
+    }
+
+    .summary-row.is-empty {
+      background: var(--surface);
+      border-style: dashed;
+      color: var(--ink-secondary);
+    }
+
+    .summary-main {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .summary-qid {
+      flex: 0 0 auto;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+      min-width: 28px;
+    }
+
+    .summary-choice {
+      flex: 0 0 auto;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-radius: 5px;
+      padding: 0 5px;
+      font-size: 14px;
+    }
+
+    .summary-row.is-empty .summary-choice {
+      background: var(--surface-subtle);
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+
+    .summary-label {
+      flex: 1 1 auto;
+      min-width: 0;
+      color: var(--ink);
+      font-weight: 500;
+      overflow-wrap: anywhere;
+    }
+
+    .summary-note {
+      font-size: 14px;
+      color: var(--accent);
+      padding-left: 34px;
+      overflow-wrap: anywhere;
+    }
+
+    .summary-foot {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .summary-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .secondary-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: var(--radius-control);
+      padding: 8px 14px;
+      min-height: 40px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .secondary-btn:hover {
+      background: var(--surface-subtle);
+    }
+
+    .copy-feedback {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ok);
+      background: var(--ok-soft);
+      border-radius: 6px;
+      padding: 4px 10px;
+      display: none;
+    }
+
+    .copy-feedback.is-visible {
+      display: inline-block;
+    }
+
+    @media (max-width: 1099px) {
+      .header-inner {
+        padding: 62px 20px 18px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding-bottom: 84px;
+      }
+
+      .header-inner {
+        padding: 60px 14px 14px;
+      }
+
+      h1 {
+        font-size: 20px;
+      }
+
+      .header-lead {
+        font-size: 14px;
+      }
+
+      .quiz-shell {
+        padding: 16px 14px;
+      }
+
+      .q-card {
+        padding: 14px 14px;
+      }
+
+      .option-btn {
+        padding: 10px 12px;
+      }
+
+      .progress-track {
+        display: none;
+      }
+
+      .sticky-bar {
+        padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+      }
+
+      .sticky-inner {
+        gap: 6px;
+      }
+
+      .sticky-left {
+        gap: 6px;
+      }
+
+      .progress-text {
+        font-size: 14px;
+      }
+
+      .reset-btn {
+        padding: 8px 10px;
+      }
+
+      .primary-btn {
+        padding: 9px 11px;
+        font-size: 14px;
+      }
+
+      .modal-backdrop {
+        padding: 6px;
+      }
+
+      .summary-card {
+        padding: 10px 10px;
+        max-height: calc(100dvh - 12px);
+      }
+
+      .summary-head {
+        padding-bottom: 6px;
+        margin-bottom: 6px;
+      }
+
+      .summary-title {
+        font-size: 16px;
+      }
+
+      .summary-grid {
+        grid-template-columns: 1fr;
+        gap: 3px;
+      }
+
+      .summary-row {
+        padding: 3px 7px;
+        line-height: 1.28;
+      }
+
+      .summary-foot {
+        margin-top: 8px;
+        padding-top: 8px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-inner">
+      <h1>决策罗盘 · 第二轮深度情景校准</h1>
+      <p class="header-lead">点选后在底部生成一屏结果卡，直接截图或复制文字发回即可，内容保存在当前浏览器。</p>
+    </div>
+  </header>
+
+  <div class="quiz-shell">
+    <main class="quiz-column" id="quiz-root"></main>
+  </div>
+
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <div class="sticky-left">
+        <span class="progress-text" id="progress-text">已选 0 / 18</span>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <button type="button" class="reset-btn" id="reset-all-btn">清空</button>
+      </div>
+      <button type="button" class="primary-btn" id="open-summary-btn">生成一屏结果卡（截图发 AI）</button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="result-modal" role="dialog" aria-modal="true" aria-labelledby="summary-modal-title" hidden>
+    <div class="summary-card" id="summary-card">
+      <div class="summary-head">
+        <div class="summary-title-group">
+          <h2 class="summary-title" id="summary-modal-title" data-no-toc>决策罗盘 · 第二轮校准结果</h2>
+          <span class="summary-count" id="summary-count">已选 0 / 18</span>
+        </div>
+        <button type="button" class="modal-close" id="close-summary-btn" aria-label="关闭结果卡">✕</button>
+      </div>
+      <div class="summary-grid" id="summary-grid"></div>
+      <div class="summary-foot">
+        <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite">已复制到剪贴板</span>
+        <div class="summary-actions">
+          <button type="button" class="secondary-btn" id="back-edit-btn">返回修改</button>
+          <button type="button" class="primary-btn" id="copy-text-btn">复制文本发聊天</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'decision_compass_r2_v1';
+
+      const SECTIONS = [
+        { id: 'sec-1', title: '一、向上管理与汇报（3 题）' },
+        { id: 'sec-2', title: '二、花钱与回报真实手感（3 题）' },
+        { id: 'sec-3', title: '三、速度、质量与止损线（3 题）' },
+        { id: 'sec-4', title: '四、审美、文字与交付底线（3 题）' },
+        { id: 'sec-5', title: '五、人情世故与对外博弈（3 题）' },
+        { id: 'sec-6', title: '六、副业推进与个人精力节奏（3 题）' }
+      ];
+
+      const QUESTIONS = [
+        {
+          id: 'Q1',
+          section: 'sec-1',
+          type: 'single',
+          typeLabel: '单选',
+          title: '手里推进的事出了岔子或确定要延期，怎么向直属领导报？',
+          options: [
+            { key: 'A', label: '立刻坦白现状，同时附上 1–2 个补救方案', short: '立刻坦白+补救方案' },
+            { key: 'B', label: '自己先抢救 1–2 小时，有眉目或兜底方案再一起报', short: '先抢救有眉目再报' },
+            { key: 'C', label: '看严重程度：能自己消化就不报，会牵连别人或错过大节点立刻报', short: '分级：自救不报/牵连立刻报' }
+          ]
+        },
+        {
+          id: 'Q2',
+          section: 'sec-1',
+          type: 'single',
+          typeLabel: '单选',
+          title: '领导临时拍脑袋加了个性价比很低的需求，你通常怎么接？',
+          options: [
+            { key: 'A', label: '先顺着做个最小可行版交差，花最少精力把事了结', short: '做最小版快速交差' },
+            { key: 'B', label: '拿真实数据或成本温和劝退，顺手给一个更划算的替代方案', short: '数据温和劝退+给替代' },
+            { key: 'C', label: '先问清对方真正想达成什么目标，再一起排轻重缓急', short: '问清真目标再排轻重' }
+          ]
+        },
+        {
+          id: 'Q3',
+          section: 'sec-1',
+          type: 'single',
+          typeLabel: '单选',
+          title: '领导喜欢的方案和用户实测结果打架时，怎么呈现最妥？',
+          options: [
+            { key: 'A', label: '先把真实用户结论摆在最前面，让领导自己拍板', short: '先摆实测让领导拍' },
+            { key: 'B', label: '两版并排对照呈现，温和推荐数据更稳的那一版', short: '两版并排+温和推数据版' },
+            { key: 'C', label: '按领导的方向改完交上去，顺带留一行风险提醒', short: '按领导改+留风险提醒' }
+          ]
+        },
+        {
+          id: 'Q4',
+          section: 'sec-2',
+          type: 'single',
+          typeLabel: '单选',
+          title: '公司营销预算里，什么样的回报才算「值得继续加钱」？',
+          options: [
+            { key: 'A', label: '盯紧直接可算的硬指标（获粉成本、咨询量、直接成交）', short: '认直接可算硬指标' },
+            { key: 'B', label: '品牌曝光和口碑也认账，但限定用小额预算先试水', short: '曝光认账/限小预算试水' },
+            { key: 'C', label: '跑完一轮测试没看到硬回报，立刻停掉换方向', short: '没硬回报立刻停' }
+          ]
+        },
+        {
+          id: 'Q5',
+          section: 'sec-2',
+          type: 'single',
+          typeLabel: '单选',
+          title: '自己掏钱买提效工具、AI 会员或硬件设备，真实的心理门槛在哪？',
+          options: [
+            { key: 'A', label: '月费 ¥150 以内、每天高频用得上，看准就直接冲', short: '月¥150内高频直接冲' },
+            { key: 'B', label: '单次超过 ¥500 必须反复比价，有折扣或免息分期才下手', short: '超¥500必比价等折扣' },
+            { key: 'C', label: '能用免费方案或凑合顶住，就尽量不掏钱', short: '能免费凑合就不花' }
+          ]
+        },
+        {
+          id: 'Q6',
+          section: 'sec-2',
+          type: 'single',
+          typeLabel: '单选',
+          title: '面对「省钱但自己折腾 2 小时」和「多花 ¥200–500 外包买省心」，怎么选？',
+          options: [
+            { key: 'A', label: '看是不是主业急事：主业赶节点果断花钱，平时能省则省', short: '主业急事花钱/平时省' },
+            { key: 'B', label: '超过 1 小时的纯体力活，花几百块能买回时间就果断外包', short: '超1h体力活花钱买时间' },
+            { key: 'C', label: '优先自己或让 AI 解决，实在搞不定再花钱', short: '优先自己或AI解决' }
+          ]
+        },
+        {
+          id: 'Q7',
+          section: 'sec-3',
+          type: 'single',
+          typeLabel: '单选',
+          title: '什么情况下「70 分今天发出去」明显强过「95 分下周再发」？',
+          options: [
+            { key: 'A', label: '日常社媒更新、社群暖场和追热点，先占住节奏和曝光', short: '日常社媒/社群追热点' },
+            { key: 'B', label: '用户调研或新玩法试水，抢先拿到真实反馈比抠细节重要', short: '调研/试水抢反馈' },
+            { key: 'C', label: '除了大老板要看或花大钱的正式项目，其余一律快字当头', short: '非正式大项一律求快' }
+          ]
+        },
+        {
+          id: 'Q8',
+          section: 'sec-3',
+          type: 'multi',
+          typeLabel: '多选',
+          title: '哪些事宁可晚交一天，也必须死磕到 90 分以上？',
+          options: [
+            { key: 'A', label: '向上汇报或跨部门对齐的正式方案、复盘和展示网页', short: '正式方案与汇报网页' },
+            { key: 'B', label: '对外品牌门面（官网页面、大促邮件、视频成片、主视觉）', short: '对外品牌门面' },
+            { key: 'C', label: '涉及真金白银、抽奖规则、法务合规和财务报销的文件', short: '钱/规则/合规报销' },
+            { key: 'D', label: '发给外包或下属长期照着做的标准模板', short: '下属/外包标准模板' }
+          ]
+        },
+        {
+          id: 'Q9',
+          section: 'sec-3',
+          type: 'single',
+          typeLabel: '单选',
+          title: '一个项目做了一半发现效果远不如预期，AI 什么时候该劝你干脆砍掉停损？',
+          options: [
+            { key: 'A', label: '投入超过原计划一半还没起色，直接喊停别硬撑', short: '投超50%无起色喊停' },
+            { key: 'B', label: '先带着 1 个低成本拐弯方案来找我，试完再定砍不砍', short: '先给1个低成本拐弯方案' },
+            { key: 'C', label: '要是挂钩考核的硬指标，效果一般也得凑够基本盘先交差', short: 'KPI硬指标先凑够交差' }
+          ]
+        },
+        {
+          id: 'Q10',
+          section: 'sec-4',
+          type: 'single',
+          typeLabel: '单选',
+          title: 'AI 做的图片、视频或网页带有一点小瑕疵（比如边缘微瑕，但整体自然），放行底线是？',
+          options: [
+            { key: 'A', label: '手机屏幕上第一眼看不出穿帮，就直接放行', short: '手机第一眼不穿帮放行' },
+            { key: 'B', label: '品牌主图和产品结构零容忍，普通暖场配图可以放宽', short: '主图严控/暖场放宽' },
+            { key: 'C', label: '肉眼能挑出来的瑕疵一律返工，宁可多花点时间', short: '肉眼可见瑕疵一律返工' }
+          ]
+        },
+        {
+          id: 'Q11',
+          section: 'sec-4',
+          type: 'single',
+          typeLabel: '单选',
+          title: '给同事、外籍团队或供应商发消息，你最看重的分寸感是什么？',
+          options: [
+            { key: 'A', label: '像真人聊天一样简短利落，少客套不啰嗦', short: '像真人简短利落' },
+            { key: 'B', label: '温和客气、给对方留足余地，尽量避免正面冲突', short: '温和客气留余地' },
+            { key: 'C', label: '把要求、格式和截止时间写得明明白白，防止对方装糊涂', short: '要求死线写死防糊涂' }
+          ]
+        },
+        {
+          id: 'Q12',
+          section: 'sec-4',
+          type: 'single',
+          typeLabel: '单选',
+          title: 'AI 给你汇报进展或解释复杂问题，最舒服的篇幅和风格是？',
+          options: [
+            { key: 'A', label: '先给 1 句结论和要我拍板的选项，细节全收起来等我追问', short: '1句结论+拍板项/细节藏' },
+            { key: 'B', label: '3 分钟内能扫完的带重点短拆解，有数据也有推荐', short: '3分钟内带重点短拆解' },
+            { key: 'C', label: '日常快事给一句话，遇到重要策略允许展开讲透底层逻辑', short: '日常极简/重要策略讲透' }
+          ]
+        },
+        {
+          id: 'Q13',
+          section: 'sec-5',
+          type: 'single',
+          typeLabel: '单选',
+          title: '合作方（供应商、达人或外包）拖延交货或临时改口加价，默认怎么应对？',
+          options: [
+            { key: 'A', label: '先礼后兵，温和催一次，同时暗地里备好 2 家可替换的', short: '先礼后兵+暗找2备选' },
+            { key: 'B', label: '直接亮明底线和违约后果，不惯着对方得寸进尺', short: '直接亮底线不惯着' },
+            { key: 'C', label: '小钱小事能忍就忍，涉及核心利益和底线寸步不让', short: '小事忍/核心利益寸步不让' }
+          ]
+        },
+        {
+          id: 'Q14',
+          section: 'sec-5',
+          type: 'single',
+          typeLabel: '单选',
+          title: '海外用户或群友在公开区提不合理要求、带节奏抱怨，默认尺度是？',
+          options: [
+            { key: 'A', label: '尽量息事宁人，温和安抚并顺势拉进私聊或工单消化', short: '温和安抚拉私聊' },
+            { key: 'B', label: '不卑不亢把规矩讲清楚，绝不乱承诺额外赔付', short: '讲清规矩绝不乱赔' },
+            { key: 'C', label: '看着苗头不对、可能闹大的，先停手报给我再回复', short: '可能闹大先上报再回' }
+          ]
+        },
+        {
+          id: 'Q15',
+          section: 'sec-5',
+          type: 'single',
+          typeLabel: '单选',
+          title: '下属或协作同事交上来的活差强人意，默认怎么处理？',
+          options: [
+            { key: 'A', label: '看是不是关键期，大差不差就放行，省得抠细节伤和气', short: '大差不差就放行' },
+            { key: 'B', label: '明确指出哪几处不行让对方改，但语气友好给足台阶', short: '明确指错+友好给台阶' },
+            { key: 'C', label: '懒得来回扯皮，干脆让 AI 帮着顺手补完算了', short: '让AI顺手补完省扯皮' }
+          ]
+        },
+        {
+          id: 'Q16',
+          section: 'sec-6',
+          type: 'single',
+          typeLabel: '单选',
+          title: '现阶段做个人副业或自研项目，心里的核心打法是？',
+          options: [
+            { key: 'A', label: '小步快跑，尽早跑出第一批真实用户和现金流，不求大而全', short: '小步快跑先出用户现金流' },
+            { key: 'B', label: '先静下心打磨出自己满意的精品，再正式往外推', short: '先打磨精品再推' },
+            { key: 'C', label: '放平心态，利用碎片时间和闲置 AI 额度慢慢养着', short: '碎片时间+闲置额度慢养' }
+          ]
+        },
+        {
+          id: 'Q17',
+          section: 'sec-6',
+          type: 'single',
+          typeLabel: '单选',
+          title: '下班后、周末或休假期间，AI 主动找你的边界在哪？',
+          options: [
+            { key: 'A', label: '除非账号异常、扣钱或紧急危机，平时别弹我，等我主动打开看', short: '非紧急别打扰/等我开' },
+            { key: 'B', label: '出了重要成果，或需要我 10 秒拍板的事，可以发一句简短提醒', short: '重要成果/10秒拍板轻提醒' },
+            { key: 'C', label: '随时有进展就推给我，看见了顺手回一句', short: '随时推进展看见就回' }
+          ]
+        },
+        {
+          id: 'Q18',
+          section: 'sec-6',
+          type: 'single',
+          typeLabel: '单选',
+          title: 'AI 帮着推进个人副业时，默认可以替你干到哪一步？',
+          options: [
+            { key: 'A', label: '自己做调研、写代码、出原型和本地测试，公开上线和花钱前问我', short: '调研开发自测/上线花钱问' },
+            { key: 'B', label: '除了花钱和公开上线，连文案、视觉和交互都可以直接定稿推进', short: '除花钱上线外全权推进' },
+            { key: 'C', label: '每次动到大方向或大改版，先给我看 2 个方案再动手', short: '大方向先给2方案再动' }
+          ]
+        }
+      ];
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return { answers: {}, notes: {} };
+          const parsed = JSON.parse(raw);
+          return {
+            answers: parsed && typeof parsed.answers === 'object' ? parsed.answers : {},
+            notes: parsed && typeof parsed.notes === 'object' ? parsed.notes : {}
+          };
+        } catch (err) {
+          return { answers: {}, notes: {} };
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {
+          // Ignore storage quota errors in restricted browsing modes
+        }
+      }
+
+      let state = loadState();
+      let savedScrollY = 0;
+
+      const quizRoot = document.getElementById('quiz-root');
+      const progressText = document.getElementById('progress-text');
+      const progressFill = document.getElementById('progress-fill');
+      const resetAllBtn = document.getElementById('reset-all-btn');
+      const openSummaryBtn = document.getElementById('open-summary-btn');
+      const resultModal = document.getElementById('result-modal');
+      const closeSummaryBtn = document.getElementById('close-summary-btn');
+      const backEditBtn = document.getElementById('back-edit-btn');
+      const copyTextBtn = document.getElementById('copy-text-btn');
+      const summaryGrid = document.getElementById('summary-grid');
+      const summaryCount = document.getElementById('summary-count');
+      const copyFeedback = document.getElementById('copy-feedback');
+
+      function getSelectedKeys(qId) {
+        const val = state.answers[qId];
+        if (Array.isArray(val)) return val;
+        if (typeof val === 'string' && val) return [val];
+        return [];
+      }
+
+      function renderQuiz() {
+        quizRoot.innerHTML = '';
+
+        SECTIONS.forEach((sec) => {
+          const sectionEl = document.createElement('section');
+          sectionEl.className = 'quiz-section';
+          sectionEl.id = sec.id;
+
+          const h2 = document.createElement('h2');
+          h2.className = 'section-heading';
+          h2.id = sec.id + '-title';
+          h2.textContent = sec.title;
+          sectionEl.appendChild(h2);
+
+          const listEl = document.createElement('div');
+          listEl.className = 'question-list';
+
+          QUESTIONS.filter((q) => q.section === sec.id).forEach((q) => {
+            const card = document.createElement('article');
+            card.className = 'q-card';
+            card.id = 'card-' + q.id;
+
+            const head = document.createElement('div');
+            head.className = 'q-head';
+
+            const num = document.createElement('span');
+            num.className = 'q-num';
+            num.textContent = q.id;
+
+            const title = document.createElement('h3');
+            title.className = 'q-title';
+            title.setAttribute('data-no-toc', '');
+            title.textContent = q.title;
+
+            const typeSpan = document.createElement('span');
+            typeSpan.className = 'q-type';
+            typeSpan.textContent = '（' + q.typeLabel + '）';
+            title.appendChild(typeSpan);
+
+            head.appendChild(num);
+            head.appendChild(title);
+            card.appendChild(head);
+
+            const optsWrap = document.createElement('div');
+            optsWrap.className = 'options-grid';
+            optsWrap.setAttribute('role', q.type === 'multi' ? 'group' : 'radiogroup');
+            optsWrap.setAttribute('aria-label', q.id + ' ' + q.title);
+
+            q.options.forEach((opt) => {
+              const btn = document.createElement('button');
+              btn.type = 'button';
+              btn.className = 'option-btn';
+              btn.dataset.qid = q.id;
+              btn.dataset.key = opt.key;
+              btn.setAttribute('role', q.type === 'multi' ? 'checkbox' : 'radio');
+              btn.setAttribute('aria-checked', 'false');
+
+              const keyBox = document.createElement('span');
+              keyBox.className = 'option-key';
+              keyBox.textContent = opt.key;
+
+              const txt = document.createElement('span');
+              txt.className = 'option-text';
+              txt.textContent = opt.label;
+
+              btn.appendChild(keyBox);
+              btn.appendChild(txt);
+              btn.addEventListener('click', () => handleOptionClick(q, opt.key));
+              optsWrap.appendChild(btn);
+            });
+
+            card.appendChild(optsWrap);
+
+            const noteRow = document.createElement('div');
+            noteRow.className = 'note-row';
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.className = 'note-input';
+            input.placeholder = '补充一句（可选）';
+            input.setAttribute('aria-label', q.id + ' 补充一句');
+            input.value = state.notes[q.id] || '';
+            input.addEventListener('input', (e) => {
+              const val = e.target.value;
+              if (val.trim()) {
+                state.notes[q.id] = val;
+              } else {
+                delete state.notes[q.id];
+              }
+              saveState();
+            });
+            noteRow.appendChild(input);
+            card.appendChild(noteRow);
+
+            listEl.appendChild(card);
+          });
+
+          sectionEl.appendChild(listEl);
+          quizRoot.appendChild(sectionEl);
+        });
+
+        syncUI();
+      }
+
+      function handleOptionClick(q, key) {
+        if (q.type === 'single') {
+          if (state.answers[q.id] === key) {
+            delete state.answers[q.id];
+          } else {
+            state.answers[q.id] = key;
+          }
+        } else {
+          const current = getSelectedKeys(q.id).slice();
+          const idx = current.indexOf(key);
+          if (idx >= 0) {
+            current.splice(idx, 1);
+          } else {
+            current.push(key);
+          }
+          if (current.length > 0) {
+            state.answers[q.id] = current.sort();
+          } else {
+            delete state.answers[q.id];
+          }
+        }
+        saveState();
+        syncUI();
+      }
+
+      function syncUI() {
+        let totalAnswered = 0;
+
+        QUESTIONS.forEach((q) => {
+          const selected = getSelectedKeys(q.id);
+          const answered = selected.length > 0;
+          if (answered) totalAnswered += 1;
+
+          const card = document.getElementById('card-' + q.id);
+          if (card) {
+            card.classList.toggle('is-answered', answered);
+          }
+
+          const btns = card ? card.querySelectorAll('.option-btn') : [];
+          btns.forEach((btn) => {
+            const active = selected.includes(btn.dataset.key);
+            btn.classList.toggle('is-selected', active);
+            btn.setAttribute('aria-checked', active ? 'true' : 'false');
+          });
+        });
+
+        progressText.textContent = '已选 ' + totalAnswered + ' / ' + QUESTIONS.length;
+        progressFill.style.transform = 'scaleX(' + (totalAnswered / QUESTIONS.length) + ')';
+      }
+
+      function buildSummaryData() {
+        let answeredCount = 0;
+        const rows = QUESTIONS.map((q) => {
+          const keys = getSelectedKeys(q.id);
+          if (keys.length > 0) answeredCount += 1;
+          const shorts = keys.map((k) => {
+            const found = q.options.find((o) => o.key === k);
+            return found ? found.short : k;
+          });
+          const note = (state.notes[q.id] || '').trim();
+          return {
+            id: q.id,
+            keysText: keys.length > 0 ? keys.join('+') : '未选',
+            labelText: keys.length > 0 ? shorts.join('、') : '暂未作答',
+            note: note,
+            empty: keys.length === 0
+          };
+        });
+        return { answeredCount, rows };
+      }
+
+      function openSummary() {
+        savedScrollY = window.scrollY;
+        const { answeredCount, rows } = buildSummaryData();
+        summaryCount.textContent = '已选 ' + answeredCount + ' / ' + QUESTIONS.length;
+        copyFeedback.classList.remove('is-visible');
+        summaryGrid.innerHTML = '';
+
+        rows.forEach((row) => {
+          const item = document.createElement('div');
+          item.className = 'summary-row' + (row.empty ? ' is-empty' : '');
+
+          const main = document.createElement('div');
+          main.className = 'summary-main';
+
+          const qid = document.createElement('span');
+          qid.className = 'summary-qid';
+          qid.textContent = row.id;
+
+          const choice = document.createElement('span');
+          choice.className = 'summary-choice';
+          choice.textContent = row.keysText;
+
+          const label = document.createElement('span');
+          label.className = 'summary-label';
+          label.textContent = row.labelText;
+
+          main.appendChild(qid);
+          main.appendChild(choice);
+          main.appendChild(label);
+          item.appendChild(main);
+
+          if (row.note) {
+            const noteEl = document.createElement('div');
+            noteEl.className = 'summary-note';
+            noteEl.textContent = '补充：' + row.note;
+            item.appendChild(noteEl);
+          }
+
+          summaryGrid.appendChild(item);
+        });
+
+        resultModal.hidden = false;
+        closeSummaryBtn.focus();
+      }
+
+      function closeSummary() {
+        if (resultModal.hidden) return;
+        resultModal.hidden = true;
+        window.scrollTo({ top: savedScrollY, behavior: 'instant' });
+        openSummaryBtn.focus({ preventScroll: true });
+      }
+
+      function buildPlainTextReport() {
+        const { answeredCount, rows } = buildSummaryData();
+        const lines = ['【决策罗盘 · 第二轮校准结果（已选 ' + answeredCount + '/18）】'];
+        rows.forEach((r) => {
+          let line = r.id + ': ' + r.keysText + '（' + r.labelText + '）';
+          if (r.note) line += ' ｜ 补充：' + r.note;
+          lines.push(line);
+        });
+        return lines.join('\n');
+      }
+
+      async function copyReportText() {
+        const text = buildPlainTextReport();
+        let copied = false;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          try {
+            await navigator.clipboard.writeText(text);
+            copied = true;
+          } catch (err) {
+            copied = false;
+          }
+        }
+        if (!copied) {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            copied = document.execCommand('copy');
+          } catch (err) {
+            copied = false;
+          }
+          document.body.removeChild(ta);
+        }
+        copyFeedback.textContent = copied ? '已复制到剪贴板' : '复制受限，请直接截图发我';
+        copyFeedback.classList.add('is-visible');
+      }
+
+      resetAllBtn.addEventListener('click', () => {
+        state = { answers: {}, notes: {} };
+        saveState();
+        document.querySelectorAll('.note-input').forEach((el) => {
+          el.value = '';
+        });
+        syncUI();
+      });
+
+      openSummaryBtn.addEventListener('click', openSummary);
+      closeSummaryBtn.addEventListener('click', closeSummary);
+      backEditBtn.addEventListener('click', closeSummary);
+      copyTextBtn.addEventListener('click', copyReportText);
+
+      resultModal.addEventListener('click', (e) => {
+        if (e.target === resultModal) {
+          closeSummary();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !resultModal.hidden) {
+          e.preventDefault();
+          closeSummary();
+        }
+      });
+
+      renderQuiz();
+    })();
+  </script>
+  <script src="../../page-toc.js" defer></script>
+  <script src="../../lightbox.js" defer></script>
+</body>
+</html>
