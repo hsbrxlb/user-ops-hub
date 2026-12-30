@@ -4,7 +4,7 @@
 
   const mode = root.dataset.mode;
   const srcUrl = root.dataset.src;
-  const PAGE_SIZE = 8;
+  const PAGE_SIZE = mode === 'tonneau' ? 5 : 8;
 
   let allItems = [];
   let filtered = [];
@@ -143,9 +143,36 @@
     const prioHtml = (it.priorities && it.priorities.length)
       ? `<div class="sv-resp-tags">${it.priorities.map((p) => `<span class="sv-mini-tag">${esc(p)}</span>`).join('')}</div>`
       : '';
-    const quotesHtml = (it.quotes && it.quotes.length)
-      ? `<div class="sv-resp-quotes">${it.quotes.map((q) => renderQuoteBlock(q.k, q.zh, q.t)).join('')}</div>`
-      : '';
+
+    let quotesHtml = '';
+    const qs = it.quotes || [];
+    if (qs.length) {
+      const qTerm = query.trim().toLowerCase();
+      let primary = [];
+      let extra = [];
+      if (qTerm) {
+        const matched = qs.filter((x) => `${x.k} ${x.zh || ''} ${x.t || ''}`.toLowerCase().includes(qTerm));
+        const rest = qs.filter((x) => !matched.includes(x));
+        primary = matched.length ? matched : qs.slice(0, 2);
+        extra = matched.length ? rest : qs.slice(2);
+      } else {
+        const priorityKeys = ['选款原因', '补充建议', '核心顾虑', '实际不便'];
+        const sorted = [...qs].sort((a, b) => {
+          const ia = priorityKeys.indexOf(a.k);
+          const ib = priorityKeys.indexOf(b.k);
+          return (ia === -1 ? 9 : ia) - (ib === -1 ? 9 : ib);
+        });
+        primary = sorted.slice(0, 2);
+        extra = sorted.slice(2);
+      }
+      const primaryHtml = primary.map((q) => renderQuoteBlock(q.k, q.zh, q.t)).join('');
+      const extraHtml = extra.length
+        ? `<div class="sv-resp-quotes-more" hidden>${extra.map((q) => renderQuoteBlock(q.k, q.zh, q.t)).join('')}</div>
+           <button type="button" class="sv-more-btn" data-more-count="${extra.length}">展开其余 ${extra.length} 条问答</button>`
+        : '';
+      quotesHtml = `<div class="sv-resp-quotes">${primaryHtml}${extraHtml}</div>`;
+    }
+
     return `
       <article class="sv-resp-card">
         <div class="sv-resp-head">
@@ -269,6 +296,17 @@
     prevBtn.disabled = page <= 1;
     nextBtn.disabled = page >= totalPages;
   };
+
+  listEl.addEventListener('click', (ev) => {
+    const btn = ev.target.closest('.sv-more-btn');
+    if (!btn) return;
+    const box = btn.previousElementSibling;
+    if (!box) return;
+    const willOpen = box.hidden;
+    box.hidden = !willOpen;
+    const n = btn.dataset.moreCount || '';
+    btn.textContent = willOpen ? '收起其余问答' : `展开其余 ${n} 条问答`;
+  });
 
   root.querySelectorAll('.sv-pill').forEach((btn) => {
     btn.addEventListener('click', () => {
