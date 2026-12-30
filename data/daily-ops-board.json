@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T00:03:06+08:00",
+  "generated_at": "2026-12-31T01:33:55+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-31",
   "yesterday": "2026-12-30",
@@ -13729,7 +13729,7 @@
               {
                 "id": "dc-poll",
                 "label": "Discord 每日原生投票",
-                "rule": "每日 1 条可点投票卡",
+                "rule": "每日 1 条可点投票卡 · 自动波次未发",
                 "value": "0/1",
                 "status": "miss",
                 "platform": "Discord",
