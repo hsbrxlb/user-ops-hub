@@ -264,31 +264,31 @@
     const land = filtered.filter((s) => s.ratio >= 1.15);
     const port = filtered.filter((s) => s.ratio < 1.15);
 
-    const cardHtml = (it) => {
+    const cardHtml = (it, idx) => {
       const bCls = it.brand === 'OEDRO' ? 'is-oe' : 'is-cz';
       const altText = `${it.brand} ${platDisplayName(it.platform, true)} ${it.time} · ${it.summary}`;
       const dimAttrs = it.screenshot_w && it.screenshot_h
         ? ` width="${it.screenshot_w}" height="${it.screenshot_h}"`
         : '';
+      const loadMode = idx < 4 ? 'eager' : 'lazy';
       const extLink = it.url
-        ? `<a class="dob-shot-ext" href="${esc(it.url)}" target="_blank" rel="noopener">打开原帖 ↗</a>`
-        : '<span class="dob-shot-zoom-hint">快拍/站内预览</span>';
+        ? `<a class="dob-shot-ext" href="${esc(it.url)}" target="_blank" rel="noopener">原帖 ↗</a>`
+        : '<span class="dob-shot-zoom-hint">快拍预览</span>';
       return `<article class="dob-shot-card">
         <div class="dob-shot-matte">
-          <img class="dob-shot-img" src="${esc(it.screenshot)}" alt="${esc(altText)}" loading="lazy" decoding="async" data-lightbox="1"${dimAttrs}>
+          <img class="dob-shot-img" src="${esc(it.screenshot)}" alt="${esc(altText)}" loading="${loadMode}" decoding="async" data-lightbox="1"${dimAttrs}>
         </div>
         <div class="dob-shot-body">
           <div class="dob-shot-meta">
             <div class="dob-shot-badges">
               <span class="dob-tag-brand ${bCls}">${esc(it.brand)}</span>
               <span class="dob-tag-plat">${esc(platDisplayName(it.platform, true))}</span>
-              <span class="dob-tag-act">${esc(it.actionLabel)}</span>
             </div>
             <time class="dob-shot-time">${esc(it.time || '--:--')}</time>
           </div>
           <p class="dob-shot-cap">${esc(it.summary)}</p>
           <div class="dob-shot-foot">
-            <span class="dob-shot-zoom-hint">点图放大 · 键盘左右切图</span>
+            <span class="dob-shot-zoom-hint">点图放大</span>
             ${extLink}
           </div>
         </div>

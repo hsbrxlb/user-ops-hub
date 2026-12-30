@@ -881,16 +881,16 @@
 }
 
 .dob-duty-rule {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--text-muted);
-  line-height: 1.3;
+  line-height: 1.35;
 }
 
 .dob-duty-pill {
   flex: 0 0 auto;
-  padding: 3px 9px;
+  padding: 4px 10px;
   border-radius: 6px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   white-space: nowrap;
   border: 1px solid transparent;
@@ -1037,14 +1037,14 @@
 }
 
 .dob-shot-time {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--text-muted);
 }
 
 .dob-shot-cap {
   margin: 0;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.45;
   color: var(--text);
   display: -webkit-box;
@@ -1060,7 +1060,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .dob-shot-zoom-hint {
@@ -1124,12 +1124,22 @@
 @media (max-width: 600px) {
   .dob-gal-grid.is-land,
   .dob-gal-grid.is-port {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
   }
   .dob-gal-grid.is-land .dob-shot-matte {
-    height: 200px;
+    height: 124px;
+    padding: 5px;
   }
   .dob-gal-grid.is-port .dob-shot-matte {
-    height: 280px;
+    height: 164px;
+    padding: 5px;
+  }
+  .dob-shot-body {
+    padding: 9px 10px 10px;
+    gap: 5px;
+  }
+  .dob-shot-zoom-hint {
+    display: none;
   }
 }
