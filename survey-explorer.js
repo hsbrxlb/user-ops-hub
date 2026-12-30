@@ -1,4 +1,16 @@
 (() => {
+  // Interactive cohort view toggle (all 229 vs verified 53 vs side-by-side)
+  document.querySelectorAll('[data-cohort-scope]').forEach((section) => {
+    const btns = section.querySelectorAll('[data-cohort-btn]');
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const nextView = btn.dataset.cohortBtn || 'both';
+        section.dataset.cohortView = nextView;
+        btns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      });
+    });
+  });
+
   const root = document.getElementById('sv-explorer-root');
   if (!root) return;
 
@@ -28,13 +40,15 @@
     if (zh && en && zh !== en) {
       return `
         <div class="sv-resp-quote">
-          <div class="sv-resp-quote-zh"><b>${esc(label)}</b>${esc(zh)}</div>
+          <span class="sv-resp-quote-label">${esc(label)}</span>
+          <div class="sv-resp-quote-zh">${esc(zh)}</div>
           <div class="sv-resp-quote-en" lang="en">${esc(en)}</div>
         </div>`;
     }
     return `
       <div class="sv-resp-quote">
-        <div class="sv-resp-quote-zh"><b>${esc(label)}</b>${esc(zh || en)}</div>
+        <span class="sv-resp-quote-label">${esc(label)}</span>
+        <div class="sv-resp-quote-zh">${esc(zh || en)}</div>
       </div>`;
   };
 
@@ -117,7 +131,7 @@
           <button type="button" id="sv-prev" class="sv-page-btn">上一页</button>
           <button type="button" id="sv-next" class="sv-page-btn">下一页</button>
         </div>
-        <span id="sv-pager-label"></span>
+        <span id="sv-pager-label" class="sv-pager-label"></span>
       </div>
     </div>`;
 
@@ -134,12 +148,14 @@
   const resetBtn = document.getElementById('sv-reset');
 
   const renderCardTonneau = (it) => {
-    const badge = it.verified
-      ? '<span class="sv-tag ok">老客/自然来源</span>'
-      : '<span class="sv-tag">直接链接</span>';
+    const sourceBadge = it.verified
+      ? `<span class="sv-resp-badge is-verified">老客/自然来源（${esc(it.channel)}）</span>`
+      : `<span class="sv-resp-badge is-direct">${esc(it.channel)}</span>`;
+
     const wtpParts = [];
-    if (it.conceptPrice) wtpParts.push(`款型愿付 <strong>${esc(it.conceptPrice)}</strong>`);
-    if (it.budget) wtpParts.push(`总预算 <strong>${esc(it.budget)}</strong>`);
+    if (it.conceptPrice) wtpParts.push(`<span>款型愿付<strong>${esc(it.conceptPrice)}</strong></span>`);
+    if (it.budget) wtpParts.push(`<span>总预算<strong>${esc(it.budget)}</strong></span>`);
+
     const prioHtml = (it.priorities && it.priorities.length)
       ? `<div class="sv-resp-tags">${it.priorities.map((p) => `<span class="sv-mini-tag">${esc(p)}</span>`).join('')}</div>`
       : '';
@@ -176,19 +192,17 @@
     return `
       <article class="sv-resp-card">
         <div class="sv-resp-head">
-          <span class="sv-resp-id">${esc(it.id)}</span>
-          <div class="sv-resp-meta">
-            ${badge}
-            <span class="sv-tag accent">${esc(it.channel)}</span>
-            <span class="sv-tag">${esc(it.date)}</span>
+          <div class="sv-resp-title-group">
+            <span class="sv-resp-id">${esc(it.id)}</span>
+            <span class="sv-resp-subject">${esc(it.vehicle || it.make)}</span>
           </div>
+          ${sourceBadge}
         </div>
         <div class="sv-resp-facts">
-          <span>车型：<strong>${esc(it.vehicle || it.make)}</strong></span>
-          <span>货箱：<strong>${esc(it.bed)}</strong></span>
-          <span>现装：<strong>${esc(it.setup)}</strong></span>
-          <span>选款：<strong>${esc(it.conceptLabel)}</strong></span>
-          ${wtpParts.length ? `<span>${wtpParts.join(' / ')}</span>` : ''}
+          <span>货箱<strong>${esc(it.bed)}</strong></span>
+          <span>现装<strong>${esc(it.setup)}</strong></span>
+          <span>偏好<strong>${esc(it.conceptLabel)}</strong></span>
+          ${wtpParts.join('')}
         </div>
         ${prioHtml}
         ${quotesHtml}
@@ -196,9 +210,9 @@
   };
 
   const renderCardShopping = (it) => {
-    const statusTag = it.hitFriction
-      ? `<span class="sv-tag no">${esc(it.frictionLabel)}</span>`
-      : '<span class="sv-tag ok">全程顺畅</span>';
+    const statusBadge = it.hitFriction
+      ? `<span class="sv-resp-badge is-friction">遇阻：${esc(it.frictionLabel)}</span>`
+      : '<span class="sv-resp-badge is-smooth">全程顺畅</span>';
     const sourcesHtml = (it.sources && it.sources.length)
       ? `<div class="sv-resp-tags">${it.sources.map((s) => `<span class="sv-mini-tag">${esc(s)}</span>`).join('')}</div>`
       : '';
@@ -212,16 +226,15 @@
     return `
       <article class="sv-resp-card">
         <div class="sv-resp-head">
-          <span class="sv-resp-id">${esc(it.id)}</span>
-          <div class="sv-resp-meta">
-            ${statusTag}
-            <span class="sv-tag accent">${esc(it.channel)}</span>
-            <span class="sv-tag">${esc(it.date)}</span>
+          <div class="sv-resp-title-group">
+            <span class="sv-resp-id">${esc(it.id)}</span>
+            <span class="sv-resp-subject">${esc(it.driver)}</span>
           </div>
+          ${statusBadge}
         </div>
         <div class="sv-resp-facts">
-          <span>下单原因：<strong>${esc(it.driver)}</strong></span>
-          <span>临门影响：<strong>${esc(it.influence)}</strong></span>
+          <span>临门影响<strong>${esc(it.influence)}</strong></span>
+          <span>来源入口<strong>${esc(it.channel)}</strong></span>
         </div>
         ${sourcesHtml}
         ${quotes.length ? `<div class="sv-resp-quotes">${quotes.join('')}</div>` : ''}
@@ -281,11 +294,11 @@
     const start = (page - 1) * PAGE_SIZE;
     const slice = filtered.slice(start, start + PAGE_SIZE);
 
-    countEl.textContent = `显示 ${filtered.length} / ${allItems.length} 条（均含中英对照）`;
+    countEl.textContent = `显示 ${filtered.length} / ${allItems.length} 条（中英对照）`;
     pageInfoEl.textContent = filtered.length ? `第 ${page} / ${totalPages} 页` : '';
 
     if (!slice.length) {
-      listEl.innerHTML = '<div class="sv-empty">没有符合条件的记录，点「重置」看全部。</div>';
+      listEl.innerHTML = '<div class="sv-empty">没有符合条件的记录，点「重置」查看全部。</div>';
       pagerEl.hidden = true;
       return;
     }
