@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="robots" content="noindex, nofollow, noarchive"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="description" content="OEDRO Facebook 社群（OEDRO Garage）现状复盘、与 Discord 分工、后台配置包与日常运营落地规划"/>
+<meta name="theme-color" content="#f3ece2"/>
+<link rel="icon" href="data:,"/>
+<title>OEDRO Facebook 社群｜海外用户运营 Hub</title>
+<style>
+:root {
+  --page-bg: #f3ece2;
+  --paper: #f5efe7;
+  --surface: #fffcf7;
+  --surface-sunken: rgba(28, 31, 39, .035);
+  --sidebar-bg: rgba(248, 244, 237, .96);
+  --topbar-bg: #f5f0e8;
+  --text: #1c1f27;
+  --text-secondary: #3d4250;
+  --text-muted: #5e6372;
+  --border: rgba(28, 31, 39, .12);
+  --border-strong: rgba(28, 31, 39, .22);
+  --accent: #2d47b0;
+  --accent-hover: #1f3590;
+  --accent-soft: rgba(45, 71, 176, .08);
+  --sage: #22603a;
+  --sage-bg: #e5f1e7;
+  --amber: #8d4312;
+  --amber-bg: #f9ebd9;
+  --radius-card: 16px;
+  --radius-control: 10px;
+  --shadow-1: 0 1px 2px rgba(48, 38, 24, .05), 0 8px 22px -14px rgba(48, 38, 24, .18);
+  --sidebar-width: 248px;
+  --topbar-height: 58px;
+  --font-body: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--page-bg); scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { color: var(--accent); text-underline-offset: .24em; text-decoration-thickness: 1px; }
+a:hover { color: var(--accent-hover); }
+:where(a, button, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+:where(h1, h2, h3, h4) { color: var(--text); text-wrap: balance; margin: 0; }
+:where(p, li, dd) { text-wrap: pretty; }
+:where(main, section, article, details, figure, div, .fbg-table-wrap, .fbg-verdict, .fbg-panel, .fbg-copy-card, .fbg-drawer, .fbg-tabpanel) { min-width: 0; }
+code { overflow-wrap: anywhere; word-break: break-word; font-family: var(--font-mono); font-size: .9em; }
+img { max-width: 100%; height: auto; display: block; }
+
+.skip-link {
+  position: absolute; left: -9999px; top: 8px; z-index: 999;
+  padding: 10px 16px; background: var(--text); color: #fff; border-radius: 8px; text-decoration: none;
+}
+.skip-link:focus { left: 12px; }
+
+/* Hub App Shell */
+.app-shell {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  min-height: 100vh;
+}
+.sidebar {
+  position: sticky; top: 0; height: 100vh; overflow-y: auto;
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  display: flex; flex-direction: column;
+}
+.sidebar-head {
+  display: flex; align-items: center; gap: 12px;
+  padding: 22px 20px 18px;
+  text-decoration: none; color: var(--text);
+}
+.brand-mark {
+  width: 34px; height: 34px; flex: 0 0 auto; border-radius: 10px;
+  background: var(--text); position: relative;
+}
+.brand-mark::after {
+  content: 'H'; position: absolute; inset: 0; display: grid; place-items: center;
+  color: #fbf8f2; font-family: Georgia, serif; font-size: 20px; line-height: 1;
+}
+.brand-copy strong { display: block; font-size: 15px; font-weight: 650; line-height: 1.3; }
+.brand-copy span { display: block; font-size: 14px; color: var(--text-muted); font-family: Georgia, serif; }
+
+.nav-list { display: grid; align-content: start; gap: 3px; padding: 6px 14px 36px; }
+.nav-group {
+  margin: 16px 8px 6px; padding: 14px 6px 0;
+  border-top: 1px solid rgba(28, 31, 39, .1);
+  color: #635f59; font-size: 13px; font-weight: 700; letter-spacing: .04em;
+}
+.nav-group:first-child { margin-top: 2px; padding-top: 0; border-top: 0; }
+.nav-list a {
+  position: relative; min-height: 40px; display: flex; align-items: center;
+  padding: 8px 14px; border-radius: var(--radius-control);
+  color: #262932; font-size: 14.5px; font-weight: 500; text-decoration: none;
+}
+.nav-list a:hover { background: rgba(28, 31, 39, .05); color: var(--text); }
+.nav-list a.active {
+  background: var(--accent-soft); color: var(--accent-hover); font-weight: 650;
+}
+.nav-list a.active::before {
+  content: ''; position: absolute; inset: 9px auto 9px 0; width: 3px;
+  border-radius: 0 3px 3px 0; background: var(--accent);
+}
+.nav-branch { position: relative; display: grid; }
+.nav-branch > a { padding-right: 40px; }
+.nav-children { display: grid; gap: 2px; }
+.nav-children > summary {
+  position: absolute; top: 0; right: 0; width: 38px; height: 40px;
+  display: grid; place-items: center; list-style: none; cursor: pointer;
+  color: var(--text-muted); border-radius: var(--radius-control);
+}
+.nav-children > summary::-webkit-details-marker { display: none; }
+.nav-chevron {
+  width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: translateY(-1px) rotate(-45deg); transition: transform 180ms ease;
+}
+.nav-children[open] > summary .nav-chevron { transform: translateY(-3px) rotate(45deg); }
+.nav-children > a.nav-child {
+  margin-left: 12px; padding-left: 16px; font-size: 14px; color: #545761; font-weight: 450;
+  border-left: 1px solid var(--border); border-radius: 0 var(--radius-control) var(--radius-control) 0;
+}
+
+.mobile-overlay {
+  position: fixed; inset: 0; z-index: 40;
+  background: rgba(28, 31, 39, .42);
+}
+.mobile-overlay[hidden] { display: none; }
+
+/* Workspace & Topbar */
+.workspace { min-width: 0; display: flex; flex-direction: column; }
+.topbar {
+  position: sticky; top: 0; z-index: 20;
+  min-height: var(--topbar-height);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 0 40px;
+  background: rgba(245, 240, 232, .94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.menu-button {
+  display: none; min-width: 44px; min-height: 44px;
+  border: 1px solid var(--border); border-radius: var(--radius-control);
+  background: var(--surface); color: var(--text); font-size: 18px; cursor: pointer;
+}
+.breadcrumb { font-size: 14px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.breadcrumb strong { color: var(--text); font-weight: 600; }
+
+/* Layout with Right TOC Rail */
+.fbg-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 196px;
+  gap: 36px;
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  padding: 40px 40px 96px;
+  align-items: start;
+}
+.main-content { min-width: 0; display: grid; gap: 44px; }
+
+/* Right TOC */
+.fbg-toc {
+  position: sticky; top: 82px;
+  display: grid; gap: 6px;
+  padding-left: 16px;
+  border-left: 1px solid var(--border);
+}
+.fbg-toc-title {
+  font-size: 12.5px; font-weight: 700; color: var(--text-muted);
+  letter-spacing: .04em; margin-bottom: 4px;
+}
+.fbg-toc a {
+  display: block; padding: 5px 8px; border-radius: 7px;
+  font-size: 13.5px; line-height: 1.45; color: var(--text-muted); text-decoration: none;
+}
+.fbg-toc a:hover { color: var(--text); background: rgba(28, 31, 39, .04); }
+.fbg-toc a.is-current { color: var(--accent-hover); font-weight: 650; background: var(--accent-soft); }
+
+.fbg-mobile-toc {
+  display: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+.fbg-mobile-toc summary {
+  font-size: 14px; font-weight: 650; color: var(--text); cursor: pointer;
+  min-height: 36px; display: flex; align-items: center; justify-content: space-between;
+}
+.fbg-mobile-toc nav { display: grid; gap: 4px; padding-top: 8px; }
+.fbg-mobile-toc nav a {
+  display: block; padding: 8px 10px; border-radius: 8px;
+  font-size: 14px; color: var(--text-secondary); text-decoration: none;
+}
+.fbg-mobile-toc nav a:hover { background: var(--surface-sunken); color: var(--text); }
+
+/* Hero & Verdict */
+.fbg-header { display: grid; gap: 14px; }
+.fbg-header h1 {
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1.2; font-weight: 680; letter-spacing: -.022em;
+}
+.fbg-lede {
+  margin: 0; max-width: 64ch;
+  font-size: 16.5px; line-height: 1.72; color: var(--text-secondary);
+}
+
+.fbg-verdict {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-1);
+  overflow: hidden;
+}
+.fbg-verdict-top {
+  padding: 26px 28px 22px;
+  display: grid; gap: 16px;
+}
+.fbg-status-line {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  font-size: 14px; font-weight: 600; color: var(--amber);
+}
+.fbg-status-chip {
+  display: inline-flex; align-items: center;
+  padding: 3px 10px; border-radius: 999px;
+  background: var(--amber-bg); color: var(--amber);
+  font-size: 13px; font-weight: 650;
+}
+.fbg-status-chip.is-done { background: var(--sage-bg); color: var(--sage); }
+.fbg-verdict h2 {
+  font-size: clamp(20px, 2vw, 24px);
+  line-height: 1.35; font-weight: 650; letter-spacing: -.015em;
+}
+.fbg-verdict-note { margin: 0; color: var(--text-secondary); font-size: 15.5px; line-height: 1.72; }
+
+.fbg-decision-box {
+  background: #fbf6ee;
+  border-top: 1px solid var(--border);
+  padding: 20px 28px;
+  display: grid; gap: 10px;
+}
+.fbg-decision-box h3 { font-size: 16px; font-weight: 680; color: var(--amber); }
+.fbg-decision-box p { margin: 0; font-size: 15px; line-height: 1.7; color: var(--text-secondary); }
+
+.fbg-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+.fbg-kpi {
+  padding: 18px 24px;
+  display: grid; gap: 4px;
+}
+.fbg-kpi + .fbg-kpi { border-left: 1px solid var(--border); }
+.fbg-kpi dt { font-size: 13.5px; color: var(--text-muted); }
+.fbg-kpi dd {
+  margin: 0; font-size: 22px; font-weight: 680; color: var(--text);
+  font-variant-numeric: tabular-nums; line-height: 1.25;
+}
+.fbg-kpi small { font-size: 13.5px; color: var(--text-muted); line-height: 1.5; }
+
+/* Live Cover Preview */
+.fbg-cover-card {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: var(--shadow-1);
+}
+.fbg-cover-btn {
+  display: block; width: 100%; padding: 0; border: 0; background: #14171d;
+  cursor: zoom-in; position: relative;
+}
+.fbg-cover-btn img { width: 100%; aspect-ratio: 1640 / 856; object-fit: cover; }
+.fbg-cover-cap {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px;
+  padding: 14px 20px; font-size: 14px; color: var(--text-secondary);
+}
+.fbg-cover-cap a { font-weight: 600; word-break: break-all; }
+
+/* Sections */
+.fbg-section {
+  display: grid; gap: 20px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 76px;
+}
+.fbg-sec-head { display: grid; gap: 8px; }
+.fbg-sec-head h2 {
+  font-size: clamp(21px, 2.1vw, 26px);
+  line-height: 1.3; font-weight: 650; letter-spacing: -.015em;
+}
+.fbg-sec-head p { margin: 0; max-width: 66ch; font-size: 15.5px; color: var(--text-secondary); }
+
+/* Clean Table */
+.fbg-table-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  overflow-x: auto;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+  box-shadow: var(--shadow-1);
+}
+.fbg-table {
+  width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.62;
+}
+.fbg-table th, .fbg-table td {
+  padding: 14px 18px; text-align: left; vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+.fbg-table thead th {
+  font-size: 13.5px; font-weight: 650; color: var(--text-muted);
+  background: #faf6ef; white-space: nowrap;
+}
+.fbg-table tbody tr:last-child td { border-bottom: 0; }
+.fbg-tag {
+  display: inline-block; padding: 2px 9px; border-radius: 999px;
+  font-size: 12.5px; font-weight: 650; white-space: nowrap;
+}
+.fbg-tag.done { background: var(--sage-bg); color: var(--sage); }
+.fbg-tag.ready { background: var(--accent-soft); color: var(--accent-hover); }
+.fbg-tag.hold { background: var(--amber-bg); color: var(--amber); }
+
+/* Two-Column Comparison */
+.fbg-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.fbg-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 24px 26px;
+  display: grid; gap: 14px; align-content: start;
+  box-shadow: var(--shadow-1);
+}
+.fbg-panel h3 { font-size: 18px; font-weight: 660; }
+.fbg-panel-sub { margin: -6px 0 0; font-size: 14.5px; color: var(--text-muted); }
+.fbg-list { margin: 0; padding-left: 18px; display: grid; gap: 8px; color: var(--text-secondary); font-size: 15px; }
+.fbg-list strong { color: var(--text); }
+
+.fbg-bridge {
+  background: #faf6ef;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 22px;
+  font-size: 15px; color: var(--text-secondary); line-height: 1.7;
+}
+.fbg-bridge strong { color: var(--text); }
+
+/* Segmented Tabs for Config Pack */
+.fbg-tabs {
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.fbg-tab {
+  min-height: 44px; padding: 8px 16px;
+  border: 1px solid var(--border); border-radius: 999px;
+  background: var(--surface); color: var(--text-secondary);
+  font-family: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer;
+}
+.fbg-tab:hover { border-color: var(--border-strong); color: var(--text); }
+.fbg-tab[aria-selected="true"] {
+  background: var(--text); border-color: var(--text); color: #fbf8f2;
+}
+.fbg-tabpanel[hidden] { display: none; }
+
+/* Copyable Bilingual Cards */
+.fbg-copy-stack { display: grid; gap: 14px; }
+.fbg-copy-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 22px;
+  display: grid; gap: 10px;
+}
+.fbg-copy-head {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+}
+.fbg-copy-title { font-size: 15.5px; font-weight: 650; color: var(--text); }
+.fbg-copy-meta { font-size: 13.5px; color: var(--text-muted); }
+.fbg-copy-btn {
+  min-height: 36px; padding: 6px 14px;
+  border: 1px solid var(--border-strong); border-radius: 8px;
+  background: var(--paper); color: var(--text);
+  font-family: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer;
+}
+.fbg-copy-btn:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-hover); }
+.fbg-copy-btn.copied { background: var(--sage-bg); border-color: var(--sage); color: var(--sage); }
+
+.fbg-zh { margin: 0; font-size: 15px; color: var(--text); line-height: 1.68; }
+.fbg-en {
+  margin: 0; padding: 12px 14px;
+  background: #f7f3ec; border-radius: 10px;
+  font-size: 14.5px; color: var(--text-secondary); line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.fbg-options {
+  margin: 0; padding: 0; list-style: none;
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.fbg-options li {
+  padding: 4px 11px; border-radius: 8px;
+  background: #f7f3ec; border: 1px solid var(--border);
+  font-size: 13.5px; color: var(--text-secondary);
+}
+
+/* Collapsible Drawers */
+.fbg-drawer {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: var(--shadow-1);
+}
+.fbg-drawer summary {
+  list-style: none; cursor: pointer;
+  min-height: 58px; padding: 16px 22px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  font-size: 16.5px; font-weight: 650; color: var(--text);
+}
+.fbg-drawer summary::-webkit-details-marker { display: none; }
+.fbg-drawer summary:hover { background: #faf6ef; }
+.fbg-drawer-hint { font-size: 13.5px; font-weight: 500; color: var(--text-muted); white-space: nowrap; flex-shrink: 0; }
+.fbg-drawer-body {
+  padding: 0 22px 22px;
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+  display: grid; gap: 14px;
+}
+
+/* Code / Config Block */
+.fbg-code {
+  margin: 0; padding: 14px 16px;
+  background: #1c1f27; color: #f1ece4;
+  border-radius: 12px; overflow-x: auto;
+  font-family: var(--font-mono); font-size: 13.5px; line-height: 1.6;
+}
+
+/* Lightbox Modal */
+.fbg-lightbox {
+  position: fixed; inset: 0; z-index: 100;
+  background: rgba(16, 18, 24, .92);
+  display: grid; place-items: center;
+  padding: 24px;
+}
+.fbg-lightbox[hidden] { display: none; }
+.fbg-lightbox-inner {
+  max-width: min(1240px, 100%); max-height: 90vh;
+  display: grid; gap: 12px; justify-items: center;
+}
+.fbg-lightbox-inner img {
+  max-height: 80vh; width: auto; border-radius: 10px;
+}
+.fbg-lightbox-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  width: 100%; color: #e8e4dc; font-size: 14px;
+}
+.fbg-lightbox-close {
+  min-width: 44px; min-height: 44px; padding: 0 16px;
+  border: 1px solid rgba(255, 255, 255, .28); border-radius: 999px;
+  background: rgba(255, 255, 255, .1); color: #fff;
+  font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+}
+.fbg-lightbox-close:hover { background: rgba(255, 255, 255, .2); }
+
+/* Responsive */
+@media (max-width: 1220px) {
+  .fbg-stage { grid-template-columns: minmax(0, 1fr); padding: 32px 28px 80px; }
+  .fbg-toc { display: none; }
+  .fbg-mobile-toc { display: block; }
+}
+@media (max-width: 900px) {
+  .app-shell { grid-template-columns: minmax(0, 1fr); }
+  .sidebar {
+    position: fixed; inset: 0 auto 0 0; z-index: 50; width: 268px;
+    transform: translateX(-100%); transition: transform 220ms ease;
+    box-shadow: 8px 0 30px rgba(0, 0, 0, .18);
+  }
+  .sidebar.is-open { transform: translateX(0); }
+  .menu-button { display: inline-grid; place-items: center; }
+  .topbar { padding: 0 16px; }
+  .fbg-stage { padding: 22px 16px 72px; }
+  .fbg-split { grid-template-columns: minmax(0, 1fr); }
+  .fbg-kpi-strip { grid-template-columns: minmax(0, 1fr); }
+  .fbg-kpi + .fbg-kpi { border-left: 0; border-top: 1px solid var(--border); }
+  .fbg-verdict-top, .fbg-decision-box { padding: 20px 18px; }
+  .fbg-panel { padding: 20px 18px; }
+  .fbg-copy-card { padding: 16px; }
+  .fbg-drawer summary { padding: 14px 16px; }
+  .fbg-drawer-body { padding: 14px 16px 18px; }
+  .fbg-table thead { display: none; }
+  .fbg-table, .fbg-table tbody, .fbg-table tr, .fbg-table td { display: block; width: 100%; }
+  .fbg-table tr { padding: 14px 16px; border-bottom: 1px solid var(--border); display: grid; gap: 6px; }
+  .fbg-table tbody tr:last-child { border-bottom: 0; }
+  .fbg-table td { padding: 0; border: 0; font-size: 14.5px; line-height: 1.62; }
+  .fbg-table td:first-child { font-size: 15.5px; }
+}
+</style>
+</head>
+<body data-page="oedro-fb-group">
+<a class="skip-link" href="#content">跳到正文</a>
+
+<div class="app-shell">
+<aside aria-label="工作台导航" class="sidebar" id="sidebar">
+<a aria-label="海外用户运营工作台首页" class="sidebar-head" href="index.html">
+<span aria-hidden="true" class="brand-mark"></span>
+<span class="brand-copy"><strong id="site-title">海外用户运营</strong><span id="site-subtitle">Hub</span></span>
+</a>
+<nav aria-label="主页面" class="nav-list" id="nav-list">
+<div class="nav-group">日常驾驶舱</div>
+<a href="index.html" data-page="home"><span>首页</span></a>
+<a href="daily-ops-board.html" data-page="daily-ops-board"><span>每日动作看板</span></a>
+<a href="daily-ops.html" data-page="daily-ops"><span>运营规范与新人上手</span></a>
+<a href="discord-activity.html" data-page="discord-activity"><span>Discord 活跃度</span></a>
+<div class="nav-group">社媒执行与运营</div>
+<div class="nav-branch" data-branch="tracker-oedro"><a href="tracker-oedro.html" data-page="tracker-oedro"><span>OEDRO 发帖 Tracker</span></a><details class="nav-children"><summary aria-label="OEDRO 发帖 Tracker的子页（1）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="tracker-cozeware.html" data-page="tracker-cozeware" class="nav-child"><span>Cozeware 发帖 Tracker</span></a></details></div>
+<a href="content-pool.html" data-page="content-pool"><span>社媒内容池</span></a>
+<a href="ad-tests.html" data-page="ad-tests"><span>广告测试</span></a>
+<div class="nav-branch" data-branch="discord-community"><a href="topic.html?slug=discord-community" data-page="discord-community"><span>Discord 频道</span></a><details class="nav-children"><summary aria-label="Discord 频道的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="topic.html?slug=discord-community-cozeware" data-page="discord-community-cozeware" class="nav-child"><span>Cozeware Discord 频道</span></a><a href="discord-invite-plan.html" data-page="discord-invite-plan" class="nav-child"><span>OEDRO Discord 邀请活动</span></a></details></div>
+<a href="oedro-fb-group.html" data-page="oedro-fb-group" class="active" aria-current="page"><span>OEDRO Facebook 社群</span></a>
+<div class="nav-branch" data-branch="newsletter"><a href="newsletter.html" data-page="newsletter"><span>邮件期刊与模板</span></a><details class="nav-children"><summary aria-label="邮件期刊与模板的子页（3）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="newsletter-cozeware.html" data-page="newsletter-cozeware" class="nav-child"><span>Cozeware 邮件期刊</span></a><a href="email-templates.html" data-page="email-templates" class="nav-child"><span>OEDRO 邮件模板</span></a><a href="email-templates-cozeware.html" data-page="email-templates-cozeware" class="nav-child"><span>Cozeware 邮件模板</span></a></details></div>
+<div class="nav-branch" data-branch="ugc-engine"><a href="ugc-engine.html" data-page="ugc-engine"><span>晒单、积分与复购</span></a><details class="nav-children"><summary aria-label="晒单、积分与复购的子页（7）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="loyalty-credits-hub.html" data-page="loyalty-credits-hub" class="nav-child"><span>积分打通与权益体系</span></a><a href="loyalty.html" data-page="loyalty" class="nav-child"><span>OEDRO 积分商城</span></a><a href="loyalty-cozeware.html" data-page="loyalty-cozeware" class="nav-child"><span>Cozeware 积分商城</span></a><a href="repurchase.html" data-page="repurchase" class="nav-child"><span>复购办法</span></a><a href="ugc-plan.html" data-page="ugc-plan" class="nav-child"><span>晒单月评方案</span></a><a href="ugc-weekly.html" data-page="ugc-weekly" class="nav-child"><span>晒单周报</span></a><a href="ugc-activity.html" data-page="ugc-activity" class="nav-child"><span>OEDRO 车主故事征集</span></a></details></div>
+<div class="nav-branch" data-branch="promotions"><a href="promotions.html" data-page="promotions"><span>活动与折扣</span></a><details class="nav-children"><summary aria-label="活动与折扣的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="giveaway-r1.html" data-page="giveaway-r1" class="nav-child"><span>抽奖第 1 轮复盘</span></a><a href="giveaway-r2-prizes.html" data-page="giveaway-r2-prizes" class="nav-child"><span>第 2 轮抽奖奖品</span></a></details></div>
+<div class="nav-branch" data-branch="campaigns-oedro"><a href="campaigns-oedro.html" data-page="campaigns-oedro"><span>OEDRO 年末抽奖</span></a><details class="nav-children"><summary aria-label="OEDRO 年末抽奖的子页（4）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="campaign-oedro-r1.html" data-page="campaigns-oedro-r1" class="nav-child"><span>第 1 轮 · 11/23–11/29</span></a><a href="campaign-oedro-r2.html" data-page="campaigns-oedro-r2" class="nav-child"><span>第 2 轮 · 11/30–12/06</span></a><a href="campaign-oedro-r3.html" data-page="campaigns-oedro-r3" class="nav-child"><span>第 3 轮 · 12/07–12/13</span></a><a href="campaign-oedro-r4.html" data-page="campaigns-oedro-r4" class="nav-child"><span>第 4 轮 · 12/14–12/20</span></a></details></div>
+<div class="nav-branch" data-branch="campaigns-cozeware"><a href="campaigns-cozeware.html" data-page="campaigns-cozeware"><span>Cozeware 年末抽奖</span></a><details class="nav-children"><summary aria-label="Cozeware 年末抽奖的子页（4）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="campaign-cozeware-r1.html" data-page="campaigns-cozeware-r1" class="nav-child"><span>第 1 轮 · 11/23–11/29</span></a><a href="campaign-cozeware-r2.html" data-page="campaigns-cozeware-r2" class="nav-child"><span>第 2 轮 · 11/30–12/06</span></a><a href="campaign-cozeware-r3.html" data-page="campaigns-cozeware-r3" class="nav-child"><span>第 3 轮 · 12/07–12/13</span></a><a href="campaign-cozeware-r4.html" data-page="campaigns-cozeware-r4" class="nav-child"><span>第 4 轮 · 12/14–12/20</span></a></details></div>
+<div class="nav-group">品牌口吻与创作规范</div>
+<div class="nav-branch" data-branch="brand-voice-system"><a href="topic.html?slug=brand-voice-system" data-page="brand-voice-system"><span>OEDRO 品牌口吻</span></a><details class="nav-children"><summary aria-label="OEDRO 品牌口吻的子页（1）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="topic.html?slug=brand-voice-cozeware" data-page="brand-voice-cozeware" class="nav-child"><span>Cozeware 品牌口吻</span></a></details></div>
+<div class="nav-branch" data-branch="content-guides"><a href="content-guides.html" data-page="content-guides"><span>内容与视觉规范</span></a><details class="nav-children"><summary aria-label="内容与视觉规范的子页（3）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="content-guides-oedro.html" data-page="content-guides-oedro" class="nav-child"><span>OEDRO 内容指南</span></a><a href="content-guides-cozeware.html" data-page="content-guides-cozeware" class="nav-child"><span>Cozeware 内容指南</span></a><a href="social-brand.html" data-page="social-brand" class="nav-child"><span>OEDRO 社媒形象焕新</span></a></details></div>
+<div class="nav-branch" data-branch="content-review"><a href="content-review.html" data-page="content-review"><span>过审标准与画风</span></a><details class="nav-children"><summary aria-label="过审标准与画风的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="content-studio.html" data-page="studio" class="nav-child"><span>内容生产流程</span></a><a href="comics-gallery.html" data-page="comics-gallery" class="nav-child"><span>多种绘画风格</span></a></details></div>
+<div class="nav-branch" data-branch="products"><a href="products.html" data-page="products"><span>产品知识库</span></a><details class="nav-children"><summary aria-label="产品知识库的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="products-cozeware.html" data-page="products-cozeware" class="nav-child"><span>Cozeware 产品知识库</span></a><a href="freshflow.html" data-page="freshflow" class="nav-child"><span>Cozeware FreshFlow 新风机</span></a></details></div>
+<div class="nav-branch" data-branch="mascot"><a href="mascot.html" data-page="mascot"><span>OEDRO 吉祥物</span></a><details class="nav-children"><summary aria-label="OEDRO 吉祥物的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="mascot-friends.html" data-page="mascot-friends" class="nav-child"><span>Bruno 和朋友们</span></a><a href="mascot-cozeware.html" data-page="mascot-cozeware" class="nav-child"><span>Cozeware 吉祥物</span></a></details></div>
+<div class="nav-branch" data-branch="merch-plan"><a href="merch-plan.html" data-page="merch-plan"><span>OEDRO 周边</span></a><details class="nav-children"><summary aria-label="OEDRO 周边的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="merch-revised-1127.html" data-page="merch-revised" class="nav-child"><span>OEDRO 周边方案</span></a><a href="merch-cozeware.html" data-page="merch-cozeware" class="nav-child"><span>Cozeware 周边</span></a></details></div>
+<div class="nav-group">资产、调研与工具</div>
+<div class="nav-branch" data-branch="video-storyboards"><a href="video-freshflow-sleep.html" data-page="video-storyboards"><span>视频分镜与样片</span></a><details class="nav-children"><summary aria-label="视频分镜与样片的子页（2）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="video-freshflow-sleep.html" data-page="video-freshflow-sleep" class="nav-child"><span>FreshFlow 睡眠与脑雾</span></a><a href="video-oedro-projector-worklight-v2.html" data-page="video-oedro-projector-worklight-v2" class="nav-child"><span>OEDRO 透镜工作灯</span></a></details></div>
+<a href="skills.html" data-page="skills"><span>可复用技能库</span></a>
+<div class="nav-branch" data-branch="survey-index"><a href="survey-index.html" data-page="survey-index"><span>用户调研问卷</span></a><details class="nav-children"><summary aria-label="用户调研问卷的子页（4）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="survey-tonneau.html" data-page="survey-tonneau" class="nav-child"><span>皮卡后高盖需求问卷</span></a><a href="survey-order.html" data-page="survey-order" class="nav-child"><span>下单全流程体验问卷</span></a><a href="survey-lamp.html" data-page="survey-lamp" class="nav-child"><span>OEDRO Discord 小范围投票</span></a><a href="research.html" data-page="research" class="nav-child"><span>OEDRO 工作灯问卷</span></a></details></div>
+<div class="nav-branch" data-branch="customer-analytics"><a href="customer-analytics.html" data-page="customer-analytics"><span>用户与市场研究</span></a><details class="nav-children"><summary aria-label="用户与市场研究的子页（3）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="first-outreach.html" data-page="first-outreach" class="nav-child"><span>OEDRO 首批客户画像与触达话术</span></a><a href="competitor-experience.html" data-page="competitor-experience" class="nav-child"><span>竞品官网购物体验对比</span></a><a href="user-segments-oedro.html" data-page="user-segments-oedro" class="nav-child"><span>OEDRO 用户分层</span></a></details></div>
+<div class="nav-branch" data-branch="ai-dev"><a href="ai-dev.html" data-page="ai-dev"><span>AI 开发成果</span></a><details class="nav-children"><summary aria-label="AI 开发成果的子页（8）"><span class="nav-chevron" aria-hidden="true"></span></summary><a href="ai-dev-voice.html" data-page="ai-dev-voice" class="nav-child"><span>全网讨论</span></a><a href="ai-dev-survey.html" data-page="ai-dev-survey" class="nav-child"><span>Cozeware FreshFlow AI 访谈</span></a><a href="ai-dev-bruno.html" data-page="ai-dev-bruno" class="nav-child"><span>OEDRO Discord 机器人</span></a><a href="ai-dev-site.html" data-page="ai-dev-site" class="nav-child"><span>OEDRO 内容站样站</span></a><a href="ai-dev-guides.html" data-page="ai-dev-guides" class="nav-child"><span>OEDRO 官网 Blog / Guides</span></a><a href="ai-dev-flipbooks.html" data-page="ai-dev-flipbooks" class="nav-child"><span>互动翻页书</span></a><a href="ai-dev-light.html" data-page="ai-dev-light" class="nav-child"><span>OEDRO 工作灯 AI 问卷</span></a><a href="ai-dev-hub.html" data-page="ai-dev-hub" class="nav-child"><span>本 Hub 的搭建</span></a></details></div>
+</nav>
+</aside>
+</div>
+</div>
+</div>
+
+<!-- Lightbox -->
+<div class="fbg-lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览" hidden>
+<div class="fbg-lightbox-inner">
+<div class="fbg-lightbox-bar">
+<span id="lightbox-caption">OEDRO Garage 当前上线封面图（1640×856）</span>
+<button type="button" class="fbg-lightbox-close" id="lightbox-close">关闭 (ESC)</button>
+</div>
+<img id="lightbox-img" src="" alt=""/>
+</div>
+</div>
+
+<script>
+(() => {
+  // 1. Mobile sidebar drawer
+  const sidebar = document.getElementById('sidebar');
+  const overlay = document.getElementById('mobile-overlay');
+  const menuBtn = document.getElementById('menu-btn');
+  function setMenu(open) {
+    sidebar.classList.toggle('is-open', open);
+    overlay.hidden = !open;
+    menuBtn.setAttribute('aria-expanded', String(open));
+  }
+  menuBtn?.addEventListener('click', () => setMenu(!sidebar.classList.contains('is-open')));
+  overlay?.addEventListener('click', () => setMenu(false));
+
+  // 2. Auto-build desktop + mobile TOC from h2
+  const headings = [...document.querySelectorAll('#content section > .fbg-sec-head > h2')];
+  const desktopToc = document.getElementById('desktop-toc-links');
+  const mobileTocLinks = document.getElementById('mobile-toc-links');
+  const mobileTocDetails = document.getElementById('mobile-toc');
+  headings.forEach((h2) => {
+    const sec = h2.closest('section');
+    if (!sec?.id) return;
+    const label = h2.textContent.trim();
+    const a1 = document.createElement('a');
+    a1.href = '#' + sec.id;
+    a1.textContent = label;
+    desktopToc?.appendChild(a1);
+
+    const a2 = document.createElement('a');
+    a2.href = '#' + sec.id;
+    a2.textContent = label;
+    a2.addEventListener('click', () => { if (mobileTocDetails) mobileTocDetails.open = false; });
+    mobileTocLinks?.appendChild(a2);
+  });
+
+  if ('IntersectionObserver' in window && desktopToc) {
+    const links = [...desktopToc.querySelectorAll('a')];
+    const map = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          links.forEach((l) => l.classList.remove('is-current'));
+          map.get(e.target.id)?.classList.add('is-current');
+        }
+      });
+    }, { rootMargin: '-18% 0px -68% 0px' });
+    headings.forEach((h2) => { const s = h2.closest('section'); if (s) io.observe(s); });
+  }
+
+  // 3. Segmented tabs
+  const tabs = [...document.querySelectorAll('.fbg-tab[role="tab"]')];
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      tabs.forEach((t) => {
+        const active = t === tab;
+        t.setAttribute('aria-selected', String(active));
+        const panel = document.getElementById(t.getAttribute('aria-controls'));
+        if (panel) panel.hidden = !active;
+      });
+    });
+  });
+
+  // 4. One-click copy pure English text
+  document.querySelectorAll('.fbg-copy-btn[data-copy]').forEach((btn) => {
+    const orig = btn.textContent;
+    btn.addEventListener('click', async () => {
+      const text = btn.getAttribute('data-copy') || '';
+      try {
+        await navigator.clipboard.writeText(text);
+        btn.textContent = '已复制';
+        btn.classList.add('copied');
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        btn.textContent = '已复制';
+        btn.classList.add('copied');
+      }
+      window.setTimeout(() => {
+        btn.textContent = orig;
+        btn.classList.remove('copied');
+      }, 1600);
+    });
+  });
+
+  // 5. Native Lightbox preserving scrollY
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  const lbClose = document.getElementById('lightbox-close');
+  const zoomBtn = document.getElementById('cover-zoom-btn');
+  let savedY = 0;
+
+  function openLightbox() {
+    savedY = window.scrollY;
+    const img = zoomBtn?.querySelector('img');
+    if (!img || !lb || !lbImg) return;
+    lbImg.src = img.currentSrc || img.src;
+    lbImg.alt = img.alt;
+    lb.hidden = false;
+    lbClose?.focus({ preventScroll: true });
+  }
+  function closeLightbox() {
+    if (!lb || lb.hidden) return;
+    lb.hidden = true;
+    window.scrollTo(0, savedY);
+    zoomBtn?.focus({ preventScroll: true });
+  }
+  zoomBtn?.addEventListener('click', openLightbox);
+  lbClose?.addEventListener('click', closeLightbox);
+  lb?.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeLightbox();
+      setMenu(false);
+    }
+  });
+})();
+</script>
+<script src="page-toc.js?v=toc4" defer></script>
+<script src="lightbox.js?v=lb2" defer></script>
+</body>
+</html>

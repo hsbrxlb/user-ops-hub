@@ -25,7 +25,7 @@ assert.ok(home.includes('class="menu-button"') && home.includes('class="skip-lin
 
 
 for (const [id, label] of Object.entries({"daily-ops": "运营规范与新人上手", "mascot": "OEDRO 吉祥物", "merch-plan": "OEDRO 周边", "ugc-activity": "OEDRO 车主故事征集", "campaigns-oedro": "OEDRO 年末抽奖", "campaigns-cozeware": "Cozeware 年末抽奖", "user-segments-oedro": "OEDRO 用户分层", "video-oedro-projector-worklight-v2": "OEDRO 透镜工作灯"})) assert.equal(nav.find(item => item.id === id)?.label, label);
-assert.deepEqual(nav.filter(item => !item.parent).map(item => item.id), ["home", "daily-ops-board", "daily-ops", "discord-activity", "tracker-oedro", "content-pool", "ad-tests", "discord-community", "newsletter", "ugc-engine", "promotions", "campaigns-oedro", "campaigns-cozeware", "brand-voice-system", "content-guides", "content-review", "products", "mascot", "merch-plan", "video-storyboards", "skills", "survey-index", "customer-analytics", "ai-dev"]);
+assert.deepEqual(nav.filter(item => !item.parent).map(item => item.id), ["home", "daily-ops-board", "daily-ops", "discord-activity", "tracker-oedro", "content-pool", "ad-tests", "discord-community", "oedro-fb-group", "newsletter", "ugc-engine", "promotions", "campaigns-oedro", "campaigns-cozeware", "brand-voice-system", "content-guides", "content-review", "products", "mascot", "merch-plan", "video-storyboards", "skills", "survey-index", "customer-analytics", "ai-dev"]);
 // Sub-pages sit directly after their parent and only one level deep.
 const branches = {
   "tracker-oedro": ["tracker-cozeware"],
