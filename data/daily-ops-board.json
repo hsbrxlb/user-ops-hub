@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T18:23:17+08:00",
+  "generated_at": "2026-12-30T19:13:48+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-30",
   "yesterday": "2026-12-29",
@@ -223,7 +223,7 @@
       "id": "discord-engagement",
       "label": "Discord 日常波次",
       "ok": true,
-      "count": 47
+      "count": 46
     },
     {
       "id": "discord-reply-drain",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 540
+      "count": 539
     },
     {
       "id": "daily-ops-ledger",
@@ -261,7 +261,7 @@
     "max_width": 720,
     "max_kb": 80,
     "retention_days": 14,
-    "attached_count": 28
+    "attached_count": 27
   },
   "days": {
     "2026-12-17": {
@@ -13104,10 +13104,10 @@
       "date": "2026-12-30",
       "is_today": true,
       "is_yesterday": false,
-      "total": 12,
+      "total": 11,
       "brands": {
         "OEDRO": {
-          "total": 7,
+          "total": 6,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -13317,7 +13317,7 @@
                 "outbound": 0,
                 "reply": 2,
                 "community": 1,
-                "share": 2
+                "share": 1
               },
               "targets": {
                 "post": 0,
@@ -13327,9 +13327,9 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 6,
+              "total": 5,
               "target_total": 3,
-              "status": "ok",
+              "status": "low",
               "items": {
                 "post": [
                   {
@@ -13366,15 +13366,6 @@
                   }
                 ],
                 "share": [
-                  {
-                    "time": "18:21",
-                    "summary": "发送日常互动生活实拍分享（wave3·周中山脊公路观景台 SUV 随手拍，`drive_home`，附 1 张写实图）",
-                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587777515865374751",
-                    "source": "outbound-log",
-                    "screenshot": "assets/daily-board-shots/2026-12-30/oedro-discord-c7841ab96e.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 540
-                  },
                   {
                     "time": "18:19",
                     "summary": "发送日常互动生活实拍分享（wave1·周三清晨猫咪蜷在温热 SUV 引擎盖随手拍，`morning_photo`，附 1 张写实图）",
@@ -13463,6 +13454,22 @@
                 }
               ],
               "low": [],
+              "over": []
+            },
+            {
+              "platform": "Discord",
+              "status": "low",
+              "actual": 5,
+              "target": 3,
+              "missing": [],
+              "low": [
+                {
+                  "action": "share",
+                  "label": "生活分享",
+                  "actual": 1,
+                  "target": 2
+                }
+              ],
               "over": []
             }
           ]
@@ -13835,9 +13842,9 @@
               {
                 "id": "dc-share",
                 "label": "Discord #garage-talk 分享",
-                "rule": "每日 2 条（早安图+下班片）",
-                "value": "2/2",
-                "status": "ok",
+                "rule": "每日 2 条（早安图+下班片） · 自动波次未发",
+                "value": "1/2",
+                "status": "low",
                 "platform": "Discord",
                 "action": "share"
               },
