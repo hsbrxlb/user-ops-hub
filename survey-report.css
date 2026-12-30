@@ -249,6 +249,8 @@
 }
 
 .sv-sec-head:has(+ .sv-data-sheet),
+.sv-sec-head:has(+ .sv-depth-sheet),
+.sv-sec-head:has(+ .sv-channel-sheet),
 .sv-sec-head:has(+ .sv-action-sheet),
 .sv-sec-head:has(+ .sv-featured-quotes),
 .sv-sec-head:has(+ .sv-decision-layout),
@@ -1660,8 +1662,363 @@
   text-decoration-color: rgba(200, 90, 23, .38);
 }
 
+/* ---------- Survey Depth Proof & Channel Cost Sheets ---------- */
+.sv-depth-sheet,
+.sv-channel-sheet {
+  background: var(--sv-surface);
+  border-radius: var(--sv-radius-sheet);
+  border: 1px solid var(--sv-rule);
+  box-shadow: var(--sv-shadow-sheet);
+  overflow: hidden;
+}
+
+.sv-channel-sheet {
+  margin-top: 24px;
+}
+
+.sv-sheet-head {
+  padding: 26px 34px 18px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 20px;
+}
+
+.sv-sheet-head h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--sv-ink);
+}
+
+.sv-sheet-tag {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--sv-brand-deep);
+}
+
+.sv-sheet-tag.is-sage {
+  color: var(--sv-sage);
+}
+
+.sv-depth-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--sv-rule);
+  border-bottom: 1px solid var(--sv-rule);
+  background: var(--sv-surface-tint);
+}
+
+.sv-depth-metric {
+  padding: 22px 28px;
+  min-width: 0;
+}
+
+.sv-depth-metric + .sv-depth-metric {
+  border-left: 1px solid var(--sv-rule);
+}
+
+.sv-depth-num {
+  font-family: var(--font-numerals);
+  font-size: clamp(26px, 2.5vw, 32px);
+  line-height: 1.1;
+  font-weight: 650;
+  color: var(--sv-ink);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.015em;
+  margin-bottom: 6px;
+}
+
+.sv-depth-num.is-accent {
+  color: var(--sv-brand);
+}
+
+.sv-depth-num.is-sage {
+  color: var(--sv-sage);
+}
+
+.sv-depth-num .unit {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  margin-left: 4px;
+  color: var(--sv-ink-2);
+}
+
+.sv-depth-metric strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 650;
+  color: var(--sv-ink);
+  margin-bottom: 5px;
+}
+
+.sv-depth-metric p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.62;
+  color: var(--sv-ink-2);
+  max-width: none;
+}
+
+.sv-dur-visual {
+  padding: 24px 34px 28px;
+}
+
+.sv-dur-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px 16px;
+  margin-bottom: 12px;
+}
+
+.sv-dur-head strong {
+  font-size: 15px;
+  font-weight: 650;
+  color: var(--sv-ink);
+}
+
+.sv-dur-head span {
+  font-size: 14px;
+  color: var(--sv-ink-3);
+}
+
+.sv-dur-stacked {
+  display: flex;
+  height: 14px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--sv-slate-track);
+  gap: 3px;
+}
+
+.sv-dur-seg {
+  height: 100%;
+  min-width: 8px;
+}
+
+.sv-dur-seg:first-child {
+  border-radius: 999px 0 0 999px;
+}
+
+.sv-dur-seg:last-child {
+  border-radius: 0 999px 999px 0;
+}
+
+.sv-dur-seg.s1 {
+  background: #cbd5e1;
+}
+
+.sv-dur-seg.s2 {
+  background: #64748b;
+}
+
+.sv-dur-seg.s3 {
+  background: var(--sv-brand-bright);
+}
+
+.sv-dur-seg.s4 {
+  background: var(--sv-brand-deep);
+}
+
+.sv-dur-seg.s-sage {
+  background: var(--sv-sage);
+}
+
+.sv-dur-legend {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px 18px;
+  margin-top: 16px;
+}
+
+.sv-dur-bucket {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.sv-dur-bucket-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--sv-ink);
+}
+
+.sv-dur-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.sv-dur-dot.s1 { background: #cbd5e1; }
+.sv-dur-dot.s2 { background: #64748b; }
+.sv-dur-dot.s3 { background: var(--sv-brand-bright); }
+.sv-dur-dot.s4 { background: var(--sv-brand-deep); }
+.sv-dur-dot.s-sage { background: var(--sv-sage); }
+
+.sv-dur-bucket-val {
+  font-family: var(--font-numerals);
+  font-size: 15.5px;
+  font-weight: 650;
+  color: var(--sv-ink);
+  font-variant-numeric: tabular-nums;
+  padding-left: 18px;
+}
+
+.sv-dur-bucket-val span {
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  font-weight: 450;
+  color: var(--sv-ink-3);
+  margin-left: 4px;
+}
+
+.sv-dur-note {
+  margin: 16px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--sv-rule);
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--sv-ink-2);
+  max-width: none;
+}
+
+.sv-cost-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--sv-rule);
+  border-bottom: 1px solid var(--sv-rule);
+  background: var(--sv-surface-tint);
+}
+
+.sv-cost-item {
+  padding: 20px 28px;
+  min-width: 0;
+}
+
+.sv-cost-item + .sv-cost-item {
+  border-left: 1px solid var(--sv-rule);
+}
+
+.sv-cost-label {
+  font-size: 13.5px;
+  font-weight: 550;
+  color: var(--sv-ink-3);
+  margin-bottom: 5px;
+}
+
+.sv-cost-val {
+  font-family: var(--font-numerals);
+  font-size: 26px;
+  line-height: 1.15;
+  font-weight: 650;
+  color: var(--sv-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.sv-cost-val.is-sage {
+  color: var(--sv-sage);
+}
+
+.sv-cost-val.is-accent {
+  color: var(--sv-brand);
+}
+
+.sv-cost-sub {
+  margin-top: 4px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--sv-ink-2);
+}
+
+.sv-channel-table-wrap {
+  padding: 10px 34px 26px;
+}
+
+.sv-channel-table-wrap .table-scroll {
+  margin-top: 6px;
+}
+
+.sv-share-cell {
+  display: grid;
+  gap: 5px;
+  min-width: 96px;
+}
+
+.sv-share-cell span {
+  font-family: var(--font-numerals);
+  font-weight: 600;
+  color: var(--sv-ink);
+}
+
+.sv-mini-bar {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--sv-slate-track);
+  overflow: hidden;
+}
+
+.sv-mini-bar > i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--sv-brand);
+}
+
+.sv-mini-bar > i.is-slate {
+  background: var(--sv-slate);
+}
+
+.sv-mini-bar > i.is-sage {
+  background: var(--sv-sage);
+}
+
+.sv-mini-bar > i.is-muted {
+  background: var(--sv-slate-soft);
+}
+
+.sv-ch-note {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--sv-ink-3);
+}
+
+.sv-ch-cost-zero {
+  font-weight: 650;
+  color: var(--sv-sage);
+}
+
+.sv-ch-cost-paid {
+  font-weight: 650;
+  color: var(--sv-brand-deep);
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
+  .sv-depth-metrics,
+  .sv-cost-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .sv-depth-metric + .sv-depth-metric,
+  .sv-cost-item + .sv-cost-item {
+    border-left: 0;
+    border-top: 1px solid var(--sv-rule);
+  }
+
+  .sv-dur-legend {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .sv-hero-pillars {
     grid-template-columns: 1fr;
     gap: 14px;
@@ -1747,6 +2104,28 @@
   .sv-decision-primary,
   .sv-fq-card {
     padding: 22px 18px;
+  }
+
+  .sv-sheet-head {
+    padding: 20px 18px 14px;
+  }
+
+  .sv-depth-metric,
+  .sv-cost-item {
+    padding: 18px 18px;
+  }
+
+  .sv-dur-visual {
+    padding: 18px 18px 22px;
+  }
+
+  .sv-channel-table-wrap {
+    padding: 6px 18px 20px;
+  }
+
+  .sv-dur-legend {
+    grid-template-columns: 1fr;
+    gap: 10px;
   }
 
   .sv-action-sheet {
