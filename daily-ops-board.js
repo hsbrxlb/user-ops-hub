@@ -270,13 +270,13 @@
       const dimAttrs = it.screenshot_w && it.screenshot_h
         ? ` width="${it.screenshot_w}" height="${it.screenshot_h}"`
         : '';
-      const loadMode = idx < 4 ? 'eager' : 'lazy';
+      const prioAttr = idx < 4 ? '' : ' fetchpriority="low"';
       const extLink = it.url
         ? `<a class="dob-shot-ext" href="${esc(it.url)}" target="_blank" rel="noopener">原帖 ↗</a>`
         : '<span class="dob-shot-zoom-hint">快拍预览</span>';
       return `<article class="dob-shot-card">
         <div class="dob-shot-matte">
-          <img class="dob-shot-img" src="${esc(it.screenshot)}" alt="${esc(altText)}" loading="${loadMode}" decoding="async" data-lightbox="1"${dimAttrs}>
+          <img class="dob-shot-img" src="${esc(it.screenshot)}" alt="${esc(altText)}" decoding="async"${prioAttr} data-lightbox="1"${dimAttrs}>
         </div>
         <div class="dob-shot-body">
           <div class="dob-shot-meta">

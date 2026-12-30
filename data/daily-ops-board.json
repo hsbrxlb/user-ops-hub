@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T14:47:58+08:00",
+  "generated_at": "2026-12-30T15:00:24+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-30",
   "yesterday": "2026-12-29",
@@ -1190,8 +1190,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "待审 0（近巡 12-27）",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
                 "action": "outbound"
@@ -2619,8 +2619,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "已响 14 条",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "已响 14",
                 "status": "ok",
                 "platform": "ALL",
                 "action": "outbound"
@@ -3761,8 +3761,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "已响 19 条",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "已响 19",
                 "status": "ok",
                 "platform": "ALL",
                 "action": "outbound"
@@ -4538,8 +4538,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "待审 0（近巡 12-27）",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
                 "action": "outbound"
@@ -5366,8 +5366,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "待审 0（近巡 12-27）",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
                 "action": "outbound"
@@ -6362,8 +6362,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "已响 4 条",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "已响 4",
                 "status": "ok",
                 "platform": "ALL",
                 "action": "outbound"
@@ -7511,8 +7511,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "已响 1 条",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "已响 1",
                 "status": "ok",
                 "platform": "ALL",
                 "action": "outbound"
@@ -8455,8 +8455,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "待审 0（近巡 12-27）",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
                 "action": "outbound"
@@ -9331,8 +9331,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "待审 0（近巡 12-27）",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
                 "action": "outbound"
@@ -10189,8 +10189,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "待审 0（近巡 12-27）",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
                 "action": "outbound"
@@ -11021,8 +11021,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "待审 0（近巡 12-27）",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
                 "action": "outbound"
@@ -12059,8 +12059,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "已响 10 条",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "已响 10",
                 "status": "ok",
                 "platform": "ALL",
                 "action": "outbound"
@@ -13081,8 +13081,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "待审 0（近巡 12-27）",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
                 "action": "outbound"
@@ -13861,8 +13861,8 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查 + 非负面点赞回复",
-                "value": "待审 0（近巡 12-27）",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
                 "action": "outbound"
