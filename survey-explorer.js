@@ -58,7 +58,7 @@
         <div class="sv-toolbar">
           <div class="sv-pills" role="group" aria-label="样本范围筛选">
             <button type="button" class="sv-pill" data-scope="all" aria-pressed="true">全部车主 (229)</button>
-            <button type="button" class="sv-pill" data-scope="verified" aria-pressed="false">老客及自然来源 (53)</button>
+            <button type="button" class="sv-pill" data-scope="verified" aria-pressed="false"><i class="sv-pill-dot is-sage" aria-hidden="true"></i>老客及自然来源 (53)</button>
             <button type="button" class="sv-pill" data-scope="quoted" aria-pressed="false">有文字留言</button>
           </div>
           <div class="sv-controls">
@@ -91,7 +91,7 @@
       <div class="sv-toolbar">
         <div class="sv-pills" role="group" aria-label="样本范围筛选">
           <button type="button" class="sv-pill" data-scope="all" aria-pressed="true">全部买家 (132)</button>
-          <button type="button" class="sv-pill" data-scope="friction" aria-pressed="false">遇到卡点 (43)</button>
+          <button type="button" class="sv-pill" data-scope="friction" aria-pressed="false"><i class="sv-pill-dot is-crimson" aria-hidden="true"></i>遇到卡点 (43)</button>
           <button type="button" class="sv-pill" data-scope="feedback" aria-pressed="false">有改站建议 (66)</button>
         </div>
         <div class="sv-controls">

@@ -11,7 +11,7 @@
 <link href="base.css?v=hub27" rel="stylesheet"/>
 <link href="theme.css?v=hub27" rel="stylesheet"/>
 <link href="hub-refresh.css?v=hub31" rel="stylesheet"/>
-<link href="survey-report.css?v=s11" rel="stylesheet"/>
+<link href="survey-report.css?v=s12" rel="stylesheet"/>
 </head>
 <body data-page="survey-tonneau">
 <a class="skip-link" href="#content">跳到正文</a>
@@ -116,29 +116,33 @@
 <div class="sv-dur-visual" aria-label="填答耗时分布">
 <div class="sv-dur-head">
 <strong>填答耗时分布（301 份规则通过样本）</strong>
-<span>中位 15.0 分钟 · 最长 99.5 分钟</span>
+<span>浅灰到深棕 = 作答由快到深 · 中位 15.0 分钟 · 最长 99.5 分钟</span>
 </div>
 <div class="sv-dur-stacked" role="img" aria-label="10分钟以内占比29.9%，10至20分钟占比41.2%，20至30分钟占比16.3%，30分钟以上占比12.6%">
-<div class="sv-dur-seg s1" style="width:29.9%"></div>
-<div class="sv-dur-seg s2" style="width:41.2%"></div>
-<div class="sv-dur-seg s3" style="width:16.3%"></div>
-<div class="sv-dur-seg s4" style="width:12.6%"></div>
+<div class="sv-dur-seg s1" style="width:29.9%">29.9%</div>
+<div class="sv-dur-seg s2" style="width:41.2%">41.2%</div>
+<div class="sv-dur-seg s3" style="width:16.3%">16.3%</div>
+<div class="sv-dur-seg s4" style="width:12.6%">12.6%</div>
 </div>
-<div class="sv-dur-legend">
+<div class="sv-dur-legend" aria-label="填答耗时颜色图例">
 <div class="sv-dur-bucket">
 <div class="sv-dur-bucket-top"><i class="sv-dur-dot s1" aria-hidden="true"></i>10 分钟以内</div>
+<div class="sv-dur-bucket-desc">浅灰 · 快速完成</div>
 <div class="sv-dur-bucket-val">90 人<span>29.9%</span></div>
 </div>
 <div class="sv-dur-bucket">
 <div class="sv-dur-bucket-top"><i class="sv-dur-dot s2" aria-hidden="true"></i>10–20 分钟</div>
+<div class="sv-dur-bucket-desc">深灰蓝 · 常规细填</div>
 <div class="sv-dur-bucket-val">124 人<span>41.2%</span></div>
 </div>
 <div class="sv-dur-bucket">
 <div class="sv-dur-bucket-top"><i class="sv-dur-dot s3" aria-hidden="true"></i>20–30 分钟</div>
+<div class="sv-dur-bucket-desc">亮橙 · 深度投入</div>
 <div class="sv-dur-bucket-val">49 人<span>16.3%</span></div>
 </div>
 <div class="sv-dur-bucket">
 <div class="sv-dur-bucket-top"><i class="sv-dur-dot s4" aria-hidden="true"></i>30 分钟以上</div>
+<div class="sv-dur-bucket-desc">深棕 · 超长走心</div>
 <div class="sv-dur-bucket-val">38 人<span>12.6%</span></div>
 </div>
 </div>
@@ -169,6 +173,11 @@
 </div>
 </div>
 <div class="sv-channel-table-wrap">
+<div class="sv-legend-bar is-compact" aria-label="渠道占比条颜色图例">
+<span class="sv-legend-tag">占比条图例</span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-sage" aria-hidden="true"></i>$0 免费渠道<em>（合计 216 份 · 占 94.3%）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-brand" aria-hidden="true"></i>付费广告投放<em>（$42.41 · 13 份 · 占 5.7%，已止损）</em></span>
+</div>
 <div class="table-scroll">
 <table class="report-table wide">
 <thead>
@@ -187,7 +196,7 @@
 <th scope="row">直访与社群自然扩散（Direct）</th>
 <td>545</td>
 <td><strong>176</strong></td>
-<td><div class="sv-share-cell"><span>76.9%</span><div class="sv-mini-bar"><i style="width:76.9%"></i></div></div></td>
+<td><div class="sv-share-cell"><span>76.9%</span><div class="sv-mini-bar"><i class="is-sage" style="width:76.9%"></i></div></div></td>
 <td>32.3%</td>
 <td class="sv-ch-cost-zero">$0</td>
 <td>$0 · 自然扩散主力，已自动拦截 369 份刷单</td>
@@ -205,7 +214,7 @@
 <th scope="row">Meta 信息流广告（Paid Boost）</th>
 <td>124</td>
 <td><strong>13</strong><span class="sv-ch-note">规则通过 85，剔除 72 份脚本</span></td>
-<td><div class="sv-share-cell"><span>5.7%</span><div class="sv-mini-bar"><i class="is-muted" style="width:5.7%"></i></div></div></td>
+<td><div class="sv-share-cell"><span>5.7%</span><div class="sv-mini-bar"><i style="width:5.7%"></i></div></div></td>
 <td>10.5%</td>
 <td class="sv-ch-cost-paid">$42.41</td>
 <td>$3.26 · 带来 0 IG 新粉已果断关停，省下 $77.59</td>
@@ -214,7 +223,7 @@
 <th scope="row">官网横幅 &amp; 社媒快拍/互动</th>
 <td>14</td>
 <td><strong>9</strong></td>
-<td><div class="sv-share-cell"><span>3.9%</span><div class="sv-mini-bar"><i class="is-slate" style="width:3.9%"></i></div></div></td>
+<td><div class="sv-share-cell"><span>3.9%</span><div class="sv-mini-bar"><i class="is-sage" style="width:3.9%"></i></div></div></td>
 <td>64.3%</td>
 <td class="sv-ch-cost-zero">$0</td>
 <td>$0 · 官网横幅与 FB / Threads 精准触达</td>
@@ -237,6 +246,12 @@
 <details class="sv-accordion">
 <summary>样本反刷单清洗漏斗与访问转化技术明细（715 → 301 → 229 → 53）</summary>
 <div class="sv-accordion-body">
+<div class="sv-legend-bar is-compact" aria-label="清洗漏斗颜色图例">
+<span class="sv-legend-tag">漏斗图例</span>
+<span class="sv-legend-item"><i class="sv-swatch is-funnel-raw" aria-hidden="true"></i>未清洗原始提交<em>（715 份）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-funnel-clean" aria-hidden="true"></i>逐级过滤留存池<em>（301 → 229 位真实车主）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-brand" aria-hidden="true"></i>最高可信老客/自然基准池<em>（53 位）</em></span>
+</div>
 <div class="sv-funnel" aria-label="样本清洗分层">
 <div class="sv-funnel-step">
 <div class="sv-funnel-label"><strong>原始提交</strong><span>全渠道去测试</span></div>
@@ -304,9 +319,10 @@
 <div class="sv-split-2">
 <div class="sv-col-panel">
 <h3 class="sv-chart-title">四选一造型偏好</h3>
-<div class="sv-legend-inline">
-<span class="sv-series-verified"><i class="sv-legend-swatch"></i>老客/自然来源 n=53</span>
-<span class="sv-series-all"><i class="sv-legend-swatch is-slate"></i>全部真实车主 n=229</span>
+<div class="sv-legend-bar is-compact" aria-label="造型偏好样本口径图例">
+<span class="sv-legend-tag">图例</span>
+<span class="sv-legend-item sv-series-verified"><i class="sv-swatch is-bar is-brand" aria-hidden="true"></i>老客/自然来源<em>（53 人 · 左列橙字）</em></span>
+<span class="sv-legend-item sv-series-all"><i class="sv-swatch is-bar is-slate" aria-hidden="true"></i>全部真实车主<em>（229 人 · 右列灰字）</em></span>
 </div>
 <div class="sv-bars">
 <div class="sv-bar-item">
@@ -321,7 +337,7 @@
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
-<span class="sv-bar-label">齐平固定玻璃硬顶盖</span>
+<span class="sv-bar-label">齐平固定玻璃硬顶盖<span class="sv-row-tag is-rec">推荐主推</span></span>
 <span class="sv-bar-nums"><span class="sv-num-primary sv-series-verified">26.4%</span><span class="sv-num-secondary sv-series-all">22.7%</span></span>
 </div>
 <div class="sv-track-stack">
@@ -341,12 +357,12 @@
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
-<span class="sv-bar-label">可折叠软顶篷盖</span>
+<span class="sv-bar-label">可折叠软顶篷盖<span class="sv-row-tag is-drop">建议跳过</span></span>
 <span class="sv-bar-nums"><span class="sv-num-primary sv-series-verified">7.5%</span><span class="sv-num-secondary sv-series-all">10.0%</span></span>
 </div>
 <div class="sv-track-stack">
-<div class="sv-track sv-series-verified"><div class="sv-fill is-warn" style="width:7.5%"></div></div>
-<div class="sv-track sv-series-all"><div class="sv-fill is-muted" style="width:10.0%"></div></div>
+<div class="sv-track sv-series-verified"><div class="sv-fill" style="width:7.5%"></div></div>
+<div class="sv-track sv-series-all"><div class="sv-fill is-slate" style="width:10.0%"></div></div>
 </div>
 </div>
 <div class="sv-bar-item">
@@ -355,8 +371,8 @@
 <span class="sv-bar-nums"><span class="sv-num-primary sv-series-verified">15.1%</span><span class="sv-num-secondary sv-series-all">6.1%</span></span>
 </div>
 <div class="sv-track-stack">
-<div class="sv-track sv-series-verified"><div class="sv-fill is-muted" style="width:15.1%"></div></div>
-<div class="sv-track sv-series-all"><div class="sv-fill is-muted" style="width:6.1%"></div></div>
+<div class="sv-track sv-series-verified"><div class="sv-fill" style="width:15.1%"></div></div>
+<div class="sv-track sv-series-all"><div class="sv-fill is-slate" style="width:6.1%"></div></div>
 </div>
 </div>
 </div>
@@ -364,14 +380,15 @@
 
 <div class="sv-col-panel">
 <h3 class="sv-chart-title">单款心理价上限（裸盖中位价）</h3>
-<div class="sv-legend-inline">
-<span class="sv-series-verified"><i class="sv-legend-swatch"></i>老客/自然中位价</span>
-<span class="sv-series-all"><i class="sv-legend-swatch is-slate"></i>全部车主中位价</span>
+<div class="sv-legend-bar is-compact" aria-label="心理价样本口径图例">
+<span class="sv-legend-tag">图例</span>
+<span class="sv-legend-item sv-series-verified"><i class="sv-swatch is-bar is-brand" aria-hidden="true"></i>老客/自然中位价<em>（53 人 · 左列橙字）</em></span>
+<span class="sv-legend-item sv-series-all"><i class="sv-swatch is-bar is-slate" aria-hidden="true"></i>全部车主中位价<em>（229 人 · 右列灰字）</em></span>
 </div>
 <div class="sv-bars">
 <div class="sv-bar-item">
 <div class="sv-bar-top">
-<span class="sv-bar-label">齐平固定玻璃硬顶盖</span>
+<span class="sv-bar-label">齐平固定玻璃硬顶盖<span class="sv-row-tag is-rec">愿付最高</span></span>
 <span class="sv-bar-nums"><span class="sv-num-primary sv-series-verified">$1,625</span><span class="sv-num-secondary sv-series-all">$2,000</span></span>
 </div>
 <div class="sv-track-stack">
@@ -401,12 +418,12 @@
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
-<span class="sv-bar-label">可折叠软顶篷盖</span>
+<span class="sv-bar-label">可折叠软顶篷盖<span class="sv-row-tag is-drop">建议跳过</span></span>
 <span class="sv-bar-nums"><span class="sv-num-primary sv-series-verified">$700</span><span class="sv-num-secondary sv-series-all">$1,000</span></span>
 </div>
 <div class="sv-track-stack">
-<div class="sv-track sv-series-verified"><div class="sv-fill is-warn" style="width:28.0%"></div></div>
-<div class="sv-track sv-series-all"><div class="sv-fill is-muted" style="width:40.0%"></div></div>
+<div class="sv-track sv-series-verified"><div class="sv-fill" style="width:28.0%"></div></div>
+<div class="sv-track sv-series-all"><div class="sv-fill is-slate" style="width:40.0%"></div></div>
 </div>
 </div>
 </div>
@@ -418,6 +435,13 @@
 <div class="sv-ladder-head">
 <h3>价格带梯队对照</h3>
 <span>竞品集中在 $3,000 以上，$1,399–$1,899 为明显空白带</span>
+</div>
+<div class="sv-legend-bar" aria-label="价格带颜色图例">
+<span class="sv-legend-tag">区间图例</span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-muted" aria-hidden="true"></i>现售入门 / 非主打款参考</span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-slate" aria-hidden="true"></i>主力硬顶盖车主愿付区间</span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-brand" aria-hidden="true"></i>OEDRO 推荐定价带<em>（空白甜点区）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-crimson" aria-hidden="true"></i>海外高价竞品<em>（$3,000+ 门槛）</em></span>
 </div>
 <div class="sv-ladder-rows">
 <div class="sv-ladder-row">
@@ -452,7 +476,7 @@
 </div>
 <div class="sv-ladder-row">
 <div class="sv-ladder-lab">LEER / SmartCap 竞品</div>
-<div class="sv-ladder-track"><span class="sv-ladder-bar is-muted" style="left:50.0%;width:41.67%"></span></div>
+<div class="sv-ladder-track"><span class="sv-ladder-bar is-competitor" style="left:50.0%;width:41.67%"></span></div>
 <div class="sv-ladder-val">$3,000–$5,500</div>
 </div>
 </div>
@@ -463,8 +487,8 @@
 <section id="vehicles-features" data-cohort-scope data-cohort-view="both">
 <div class="sv-sec-head">
 <h2>车型与功能配置</h2>
-<div class="sv-seg-switch" role="group" aria-label="切换功能权重口径">
-<button type="button" class="sv-seg-btn" data-cohort-btn="both" aria-pressed="true">双口径对比</button>
+<div class="sv-seg-switch" role="group" aria-label="切换右侧功能权重口径">
+<button type="button" class="sv-seg-btn" data-cohort-btn="both" aria-pressed="true">右侧功能：双口径</button>
 <button type="button" class="sv-seg-btn" data-cohort-btn="verified" aria-pressed="false">老客/自然 (53)</button>
 <button type="button" class="sv-seg-btn" data-cohort-btn="all" aria-pressed="false">全部车主 (229)</button>
 </div>
@@ -474,22 +498,28 @@
 <div class="sv-data-sheet">
 <div class="sv-split-2">
 <div class="sv-col-panel">
-<h3 class="sv-chart-title">皮卡车型分布（n=229）</h3>
+<h3 class="sv-chart-title">皮卡车型分布（全样本 229 人）</h3>
 <p class="sv-chart-sub">短床（5–5¾ ft）与标准床（6–6¾ ft）合计占 83.4%</p>
+<div class="sv-legend-bar is-compact" aria-label="车型适配优先级图例">
+<span class="sv-legend-tag">图例</span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-teal" aria-hidden="true"></i>首批优先适配主力<em>（56.3%）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-slate" aria-hidden="true"></i>后续跟进车型<em>（17.9%）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-muted" aria-hidden="true"></i>其余分散品牌合并<em>（25.7%）</em></span>
+</div>
 <div class="sv-bars">
 <div class="sv-bar-item">
 <div class="sv-bar-top">
 <span class="sv-bar-label">Ford F-150</span>
-<span class="sv-bar-nums"><span class="sv-num-primary">34.5%</span><span class="sv-num-sub">79 人</span></span>
+<span class="sv-bar-nums"><span class="sv-num-teal">34.5%</span><span class="sv-num-sub">79 人</span></span>
 </div>
-<div class="sv-track is-single"><div class="sv-fill" style="width:69.0%"></div></div>
+<div class="sv-track is-single"><div class="sv-fill is-teal" style="width:69.0%"></div></div>
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
 <span class="sv-bar-label">Chevy Silverado 1500</span>
-<span class="sv-bar-nums"><span class="sv-num-plain">11.4%</span><span class="sv-num-sub">26 人</span></span>
+<span class="sv-bar-nums"><span class="sv-num-teal">11.4%</span><span class="sv-num-sub">26 人</span></span>
 </div>
-<div class="sv-track is-single"><div class="sv-fill is-slate" style="width:22.8%"></div></div>
+<div class="sv-track is-single"><div class="sv-fill is-teal" style="width:22.8%"></div></div>
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
@@ -501,9 +531,9 @@
 <div class="sv-bar-item">
 <div class="sv-bar-top">
 <span class="sv-bar-label">Toyota Tacoma</span>
-<span class="sv-bar-nums"><span class="sv-num-plain">10.5%</span><span class="sv-num-sub">24 人</span></span>
+<span class="sv-bar-nums"><span class="sv-num-teal">10.5%</span><span class="sv-num-sub">24 人</span></span>
 </div>
-<div class="sv-track is-single"><div class="sv-fill is-slate" style="width:21.0%"></div></div>
+<div class="sv-track is-single"><div class="sv-fill is-teal" style="width:21.0%"></div></div>
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
@@ -524,9 +554,11 @@
 
 <div class="sv-col-panel">
 <h3 class="sv-chart-title">车主核心关注功能（最多选 3 项）</h3>
-<div class="sv-legend-inline">
-<span class="sv-series-verified"><i class="sv-legend-swatch"></i>老客/自然来源 n=53</span>
-<span class="sv-series-all"><i class="sv-legend-swatch is-slate"></i>全部真实车主 n=229</span>
+<p class="sv-chart-sub">按选中率降序排列，可点上方按钮切换单口径</p>
+<div class="sv-legend-bar is-compact" aria-label="功能权重样本口径图例">
+<span class="sv-legend-tag">图例</span>
+<span class="sv-legend-item sv-series-verified"><i class="sv-swatch is-bar is-brand" aria-hidden="true"></i>老客/自然来源<em>（53 人 · 左列橙字）</em></span>
+<span class="sv-legend-item sv-series-all"><i class="sv-swatch is-bar is-slate" aria-hidden="true"></i>全部真实车主<em>（229 人 · 右列灰字）</em></span>
 </div>
 <div class="sv-bars">
 <div class="sv-bar-item">
@@ -700,6 +732,6 @@
 <script src="image-viewer.js?v=hub27"></script>
 <script src="page-toc.js?v=toc4" defer></script>
 <script src="lightbox.js?v=lb2" defer></script>
-<script src="survey-explorer.js?v=se5" defer></script>
+<script src="survey-explorer.js?v=se6" defer></script>
 </body>
 </html>

@@ -11,7 +11,7 @@
 <link href="base.css?v=hub27" rel="stylesheet"/>
 <link href="theme.css?v=hub27" rel="stylesheet"/>
 <link href="hub-refresh.css?v=hub31" rel="stylesheet"/>
-<link href="survey-report.css?v=s11" rel="stylesheet"/>
+<link href="survey-report.css?v=s12" rel="stylesheet"/>
 </head>
 <body data-page="survey-order">
 <a class="skip-link" href="#content">跳到正文</a>
@@ -73,12 +73,12 @@
 <h2 class="sv-hero-verdict" id="verdict-title" data-no-toc>77.3% 买家冲适配明确和性价比下单，三分之一在下单前遇到过卡点</h2>
 <div class="sv-ratio-strip" aria-label="顺畅与遇阻买家占比">
 <div class="sv-ratio-labels">
-<span class="sv-ratio-ok">全程顺畅无阻 67.4%（89 人）</span>
-<span class="sv-ratio-warn">下单前遇阻 32.6%（43 人）</span>
+<span class="sv-ratio-ok"><i class="sv-swatch is-sage" aria-hidden="true"></i>全程顺畅无阻 67.4%（89 人）</span>
+<span class="sv-ratio-warn"><i class="sv-swatch is-brand" aria-hidden="true"></i>下单前遇阻 32.6%（43 人）</span>
 </div>
 <div class="sv-ratio-bar">
-<div class="seg-ok" style="width:67.4%"></div>
-<div class="seg-warn" style="width:32.6%"></div>
+<div class="seg-ok" style="width:67.4%">67.4%</div>
+<div class="seg-warn" style="width:32.6%">32.6%</div>
 </div>
 </div>
 <ul class="sv-hero-pillars">
@@ -126,29 +126,33 @@
 <div class="sv-dur-visual" aria-label="轻问卷填答耗时分布">
 <div class="sv-dur-head">
 <strong>填答耗时分布（132 位真实买家）</strong>
-<span>中位 2.3 分钟 · 最长 42.9 分钟</span>
+<span>浅灰到深棕 = 作答由快到深 · 中位 2.3 分钟 · 最长 42.9 分钟</span>
 </div>
 <div class="sv-dur-stacked" role="img" aria-label="2分钟以内占比36.4%，2至3分钟占比31.8%，3至5分钟占比17.4%，5分钟以上占比14.4%">
-<div class="sv-dur-seg s1" style="width:36.4%"></div>
-<div class="sv-dur-seg s2" style="width:31.8%"></div>
-<div class="sv-dur-seg s3" style="width:17.4%"></div>
-<div class="sv-dur-seg s4" style="width:14.4%"></div>
+<div class="sv-dur-seg s1" style="width:36.4%">36.4%</div>
+<div class="sv-dur-seg s2" style="width:31.8%">31.8%</div>
+<div class="sv-dur-seg s3" style="width:17.4%">17.4%</div>
+<div class="sv-dur-seg s4" style="width:14.4%">14.4%</div>
 </div>
-<div class="sv-dur-legend">
+<div class="sv-dur-legend" aria-label="填答耗时颜色图例">
 <div class="sv-dur-bucket">
 <div class="sv-dur-bucket-top"><i class="sv-dur-dot s1" aria-hidden="true"></i>2 分钟以内</div>
+<div class="sv-dur-bucket-desc">浅灰 · 快速答完</div>
 <div class="sv-dur-bucket-val">48 人<span>36.4%</span></div>
 </div>
 <div class="sv-dur-bucket">
 <div class="sv-dur-bucket-top"><i class="sv-dur-dot s2" aria-hidden="true"></i>2–3 分钟</div>
+<div class="sv-dur-bucket-desc">深灰蓝 · 认真填答</div>
 <div class="sv-dur-bucket-val">42 人<span>31.8%</span></div>
 </div>
 <div class="sv-dur-bucket">
 <div class="sv-dur-bucket-top"><i class="sv-dur-dot s3" aria-hidden="true"></i>3–5 分钟</div>
+<div class="sv-dur-bucket-desc">亮橙 · 细写建议</div>
 <div class="sv-dur-bucket-val">23 人<span>17.4%</span></div>
 </div>
 <div class="sv-dur-bucket">
 <div class="sv-dur-bucket-top"><i class="sv-dur-dot s4" aria-hidden="true"></i>5 分钟以上</div>
+<div class="sv-dur-bucket-desc">深棕 · 深度长评</div>
 <div class="sv-dur-bucket-val">19 人<span>14.4%</span></div>
 </div>
 </div>
@@ -179,6 +183,11 @@
 </div>
 </div>
 <div class="sv-channel-table-wrap">
+<div class="sv-legend-bar is-compact" aria-label="渠道占比条颜色图例">
+<span class="sv-legend-tag">占比条图例</span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-sage" aria-hidden="true"></i>$0 专项批量触达<em>（老客邮件 · 占 97.0%）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-slate" aria-hidden="true"></i>$0 常开长效入口<em>（购后自动流 / 社群 · 持续进单，占 3.0%）</em></span>
+</div>
 <div class="table-scroll">
 <table class="report-table wide">
 <thead>
@@ -207,7 +216,7 @@
 <td>16</td>
 <td>6</td>
 <td><strong>3</strong></td>
-<td><div class="sv-share-cell"><span>2.3%</span><div class="sv-mini-bar"><i style="width:2.3%"></i></div></div></td>
+<td><div class="sv-share-cell"><span>2.3%</span><div class="sv-mini-bar"><i class="is-slate" style="width:2.3%"></i></div></div></td>
 <td><strong>100% 有效</strong><span class="sv-ch-note">随新订单持续自动进单，筛出 1 位非已购</span></td>
 <td class="sv-ch-cost-zero">$0</td>
 </tr>
@@ -245,22 +254,28 @@
 <div class="sv-data-sheet">
 <div class="sv-split-2">
 <div class="sv-col-panel">
-<h3 class="sv-chart-title">官网下单核心动因（n=132）</h3>
+<h3 class="sv-chart-title">官网下单核心动因（132 人）</h3>
 <p class="sv-chart-sub">前两项合计 77.3%，远高于发货或品牌口碑</p>
+<div class="sv-legend-bar is-compact" aria-label="下单动因颜色图例">
+<span class="sv-legend-tag">图例</span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-teal" aria-hidden="true"></i>主力成交动因<em>（前 2 项 · 77.3%）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-slate" aria-hidden="true"></i>辅助考量<em>（15.9%）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-muted" aria-hidden="true"></i>长尾原因<em>（6.8%）</em></span>
+</div>
 <div class="sv-bars">
 <div class="sv-bar-item">
 <div class="sv-bar-top">
 <span class="sv-bar-label">明确适配我的车型</span>
-<span class="sv-bar-nums"><span class="sv-num-primary">50.8%</span><span class="sv-num-sub">67 人</span></span>
+<span class="sv-bar-nums"><span class="sv-num-teal">50.8%</span><span class="sv-num-sub">67 人</span></span>
 </div>
-<div class="sv-track is-single"><div class="sv-fill" style="width:50.8%"></div></div>
+<div class="sv-track is-single"><div class="sv-fill is-teal" style="width:50.8%"></div></div>
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
 <span class="sv-bar-label">价格划算</span>
-<span class="sv-bar-nums"><span class="sv-num-plain">26.5%</span><span class="sv-num-sub">35 人</span></span>
+<span class="sv-bar-nums"><span class="sv-num-teal">26.5%</span><span class="sv-num-sub">35 人</span></span>
 </div>
-<div class="sv-track is-single"><div class="sv-fill is-slate" style="width:26.5%"></div></div>
+<div class="sv-track is-single"><div class="sv-fill is-teal" style="width:26.5%"></div></div>
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
@@ -289,48 +304,54 @@
 <div class="sv-col-panel">
 <h3 class="sv-chart-title">下单环节遇阻分布（43 人遇阻）</h3>
 <p class="sv-chart-sub">89 人全程顺畅，43 人卡在适配、详情、结账或用码环节</p>
+<div class="sv-legend-bar is-compact" aria-label="下单遇阻颜色图例">
+<span class="sv-legend-tag">图例</span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-sage" aria-hidden="true"></i>顺畅无阻<em>（89 人）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-crimson" aria-hidden="true"></i>头号卡点 · 选品页<em>（24 人，优先改）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-amber" aria-hidden="true"></i>次级卡点 · 结账/信任/用码<em>（19 人）</em></span>
+</div>
 <div class="sv-bars">
 <div class="sv-bar-item">
 <div class="sv-bar-top">
 <span class="sv-bar-label">全程顺畅无阻</span>
-<span class="sv-bar-nums"><span class="sv-num-plain">67.4%</span><span class="sv-num-sub">89 人</span></span>
+<span class="sv-bar-nums"><span class="sv-num-sage">67.4%</span><span class="sv-num-sub">89 人</span></span>
 </div>
 <div class="sv-track is-single"><div class="sv-fill is-sage" style="width:67.4%"></div></div>
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
 <span class="sv-bar-label">确认车型适配</span>
-<span class="sv-bar-nums"><span class="sv-num-primary">12.1%</span><span class="sv-num-sub">16 人</span></span>
+<span class="sv-bar-nums"><span class="sv-num-crimson">12.1%</span><span class="sv-num-sub">16 人</span></span>
 </div>
-<div class="sv-track is-single"><div class="sv-fill" style="width:12.1%"></div></div>
+<div class="sv-track is-single"><div class="sv-fill is-warn" style="width:12.1%"></div></div>
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
 <span class="sv-bar-label">找商品详情和尺寸</span>
-<span class="sv-bar-nums"><span class="sv-num-primary">6.1%</span><span class="sv-num-sub">8 人</span></span>
+<span class="sv-bar-nums"><span class="sv-num-crimson">6.1%</span><span class="sv-num-sub">8 人</span></span>
 </div>
-<div class="sv-track is-single"><div class="sv-fill" style="width:6.1%"></div></div>
+<div class="sv-track is-single"><div class="sv-fill is-warn" style="width:6.1%"></div></div>
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
 <span class="sv-bar-label">多链接混乱 / 首次不放心</span>
-<span class="sv-bar-nums"><span class="sv-num-plain">5.3%</span><span class="sv-num-sub">7 人</span></span>
+<span class="sv-bar-nums"><span class="sv-num-amber">5.3%</span><span class="sv-num-sub">7 人</span></span>
 </div>
-<div class="sv-track is-single"><div class="sv-fill is-warn" style="width:5.3%"></div></div>
+<div class="sv-track is-single"><div class="sv-fill is-amber" style="width:5.3%"></div></div>
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
 <span class="sv-bar-label">结账登录 / PayPal 退回</span>
-<span class="sv-bar-nums"><span class="sv-num-plain">4.5%</span><span class="sv-num-sub">6 人</span></span>
+<span class="sv-bar-nums"><span class="sv-num-amber">4.5%</span><span class="sv-num-sub">6 人</span></span>
 </div>
-<div class="sv-track is-single"><div class="sv-fill is-warn" style="width:4.5%"></div></div>
+<div class="sv-track is-single"><div class="sv-fill is-amber" style="width:4.5%"></div></div>
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
 <span class="sv-bar-label">用折扣码 / 查预计送达日</span>
-<span class="sv-bar-nums"><span class="sv-num-plain">4.5%</span><span class="sv-num-sub">6 人</span></span>
+<span class="sv-bar-nums"><span class="sv-num-amber">4.5%</span><span class="sv-num-sub">6 人</span></span>
 </div>
-<div class="sv-track is-single"><div class="sv-fill is-warn" style="width:4.5%"></div></div>
+<div class="sv-track is-single"><div class="sv-fill is-amber" style="width:4.5%"></div></div>
 </div>
 </div>
 </div>
@@ -344,13 +365,19 @@
 <div class="sv-col-panel">
 <h3 class="sv-chart-title">购前信息参考渠道（多选）</h3>
 <p class="sv-chart-sub">43.2% 买家下单前会交叉核对 2 个以上渠道</p>
+<div class="sv-legend-bar is-compact" aria-label="购前参考渠道颜色图例">
+<span class="sv-legend-tag">图例</span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-teal" aria-hidden="true"></i>头号流量入口<em>（超半数）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-slate" aria-hidden="true"></i>高频交叉验证<em>（20%–35%）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-bar is-muted" aria-hidden="true"></i>辅助比价参考<em>（15% 以下）</em></span>
+</div>
 <div class="sv-bars">
 <div class="sv-bar-item">
 <div class="sv-bar-top">
 <span class="sv-bar-label">搜索引擎（Google 等）</span>
-<span class="sv-bar-nums"><span class="sv-num-primary">58.3%</span><span class="sv-num-sub">77 人</span></span>
+<span class="sv-bar-nums"><span class="sv-num-teal">58.3%</span><span class="sv-num-sub">77 人</span></span>
 </div>
-<div class="sv-track is-single"><div class="sv-fill" style="width:58.3%"></div></div>
+<div class="sv-track is-single"><div class="sv-fill is-teal" style="width:58.3%"></div></div>
 </div>
 <div class="sv-bar-item">
 <div class="sv-bar-top">
@@ -407,6 +434,11 @@
 <section id="priorities">
 <div class="sv-sec-head">
 <h2>优先改这 5 件事</h2>
+</div>
+<div class="sv-legend-bar is-section" aria-label="优先级序号颜色图例">
+<span class="sv-legend-tag">序号图例</span>
+<span class="sv-legend-item"><i class="sv-swatch is-brand" aria-hidden="true"></i>橙号 01–02：立刻优先落地<em>（直击最大转化流失与高频差评）</em></span>
+<span class="sv-legend-item"><i class="sv-swatch is-rank-slate" aria-hidden="true"></i>灰号 03–05：紧随排期跟进<em>（补齐确认邮件、折扣码与手机支付链路）</em></span>
 </div>
 <div class="sv-action-sheet">
 <article class="sv-action-row is-top">
@@ -527,6 +559,6 @@
 <script src="image-viewer.js?v=hub27"></script>
 <script src="page-toc.js?v=toc4" defer></script>
 <script src="lightbox.js?v=lb2" defer></script>
-<script src="survey-explorer.js?v=se5" defer></script>
+<script src="survey-explorer.js?v=se6" defer></script>
 </body>
 </html>
