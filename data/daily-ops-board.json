@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T00:53:28+08:00",
+  "generated_at": "2026-12-30T11:42:12+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-30",
   "yesterday": "2026-12-29",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 532
+      "count": 534
     },
     {
       "id": "daily-ops-ledger",
@@ -10954,10 +10954,10 @@
       "date": "2026-12-30",
       "is_today": true,
       "is_yesterday": false,
-      "total": 0,
+      "total": 2,
       "brands": {
         "OEDRO": {
-          "total": 0,
+          "total": 2,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -11153,10 +11153,10 @@
             },
             "Discord": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
-                "community": 0,
+                "community": 1,
                 "share": 0
               },
               "targets": {
@@ -11167,14 +11167,28 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 0,
+              "total": 2,
               "target_total": 3,
-              "status": "miss",
+              "status": "low",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "11:26",
+                    "summary": "在 `#announcements` 发布 4帽共创投票带图宣传帖（附 `oedro_4hat_vote_grid.png`，无 `@everyone`，已过 `voice_gate --stamp`）",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850161827123280/1587673286542622773",
+                    "source": "outbound-log"
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
-                "community": [],
+                "community": [
+                  {
+                    "time": "11:26",
+                    "summary": "在 OEDRO 4帽投票原生卡片投出首票（选 C · Washed Olive Field Cap）并留 1 条暖场评论（已过 `voice_gate --stamp`）",
+                    "url": "https://discord.com/channels/1518518326551121980/1587471731290022109/1587673027489964156",
+                    "source": "outbound-log"
+                  }
+                ],
                 "share": []
               }
             }
@@ -11274,16 +11288,10 @@
             },
             {
               "platform": "Discord",
-              "status": "miss",
-              "actual": 0,
+              "status": "low",
+              "actual": 2,
               "target": 3,
               "missing": [
-                {
-                  "action": "community",
-                  "label": "原生投票",
-                  "actual": 0,
-                  "target": 1
-                },
                 {
                   "action": "share",
                   "label": "生活分享",
