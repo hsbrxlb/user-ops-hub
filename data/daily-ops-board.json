@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T06:30:48+08:00",
+  "generated_at": "2026-12-31T07:51:31+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-31",
   "yesterday": "2026-12-30",
@@ -245,8 +245,8 @@
     }
   ],
   "fullweb_status": {
-    "last_crawl_date": "2026-12-27",
-    "total_tracked": 1470,
+    "last_crawl_date": "2026-12-30",
+    "total_tracked": 1505,
     "pending": {
       "OEDRO": 0,
       "Cozeware": 2
@@ -1668,7 +1668,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "已响 14",
                 "status": "ok",
                 "platform": "ALL",
@@ -2810,7 +2810,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "已响 19",
                 "status": "ok",
                 "platform": "ALL",
@@ -3587,7 +3587,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
@@ -4415,7 +4415,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
@@ -5411,7 +5411,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "已响 4",
                 "status": "ok",
                 "platform": "ALL",
@@ -6570,7 +6570,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "已响 1",
                 "status": "ok",
                 "platform": "ALL",
@@ -7514,7 +7514,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
@@ -8390,7 +8390,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
@@ -9242,7 +9242,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
@@ -10074,7 +10074,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
@@ -11112,7 +11112,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "已响 10",
                 "status": "ok",
                 "platform": "ALL",
@@ -12134,7 +12134,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
@@ -13029,7 +13029,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
@@ -13764,7 +13764,7 @@
               {
                 "id": "fullweb-mention",
                 "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-27",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
                 "value": "待审 0",
                 "status": "idle",
                 "platform": "ALL",
