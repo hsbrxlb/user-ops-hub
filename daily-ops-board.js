@@ -462,7 +462,7 @@
         ? `<a class="dob-item-link" href="${esc(it.url)}" target="_blank" rel="noopener">打开原帖 ↗</a>`
         : '<span class="dob-tag-act">无公开链接</span>';
       const thumbHtml = it.screenshot
-        ? `<div class="dob-item-thumb-box"><img class="dob-item-thumb" src="${esc(it.screenshot)}" alt="${esc(`${it.brand} ${platDisplayName(it.platform, true)} ${it.time} · ${it.summary}`)}" loading="lazy" decoding="async"></div>`
+        ? `<div class="dob-item-thumb-box"><img class="dob-item-thumb" src="${esc(it.screenshot)}" alt="${esc(`${it.brand} ${platDisplayName(it.platform, true)} ${it.time} · ${it.summary}`)}" decoding="async"></div>`
         : '';
       return `<div class="dob-item${thumbHtml ? ' has-thumb' : ''}">
         <time class="dob-item-time">${esc(it.time || '--:--')}</time>
