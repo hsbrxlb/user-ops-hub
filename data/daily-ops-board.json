@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T17:44:42+08:00",
+  "generated_at": "2026-12-31T17:47:40+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-31",
   "yesterday": "2026-12-30",
@@ -261,7 +261,7 @@
     "max_width": 1200,
     "max_kb": 220,
     "retention_days": 14,
-    "attached_count": 52
+    "attached_count": 54
   },
   "days": {
     "2026-12-18": {
@@ -13468,7 +13468,10 @@
                     "time": "17:27",
                     "summary": "发布 2027 社群两项新福利公告（每周五 Rig of the Week 晒车上 45,000+ 官号墙 + Garage Star 互助授勋与每月抽自家现货 OEDRO 全天候脚垫；合并 1 条自然流发布，无 @e…",
                     "url": "https://discord.com/channels/1518518326551121980/1518850161827123280/1588126553622052956",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-31/oedro-discord-b704529cc5.webp",
+                    "screenshot_w": 1200,
+                    "screenshot_h": 313
                   }
                 ],
                 "outbound": [],
@@ -13485,7 +13488,10 @@
                     "time": "17:15",
                     "summary": "发布深渊车灯双模概念研究主帖及原生可点击投票卡片（单选、1周、4选项）",
                     "url": "https://discord.com/channels/1518518326551121980/1588122842975830168",
-                    "source": "outbound-log"
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-31/oedro-discord-2d28836b54.webp",
+                    "screenshot_w": 638,
+                    "screenshot_h": 806
                   },
                   {
                     "time": "15:33",
