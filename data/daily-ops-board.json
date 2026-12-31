@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T13:34:30+08:00",
+  "generated_at": "2026-12-31T15:36:22+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-31",
   "yesterday": "2026-12-30",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 532
+      "count": 534
     },
     {
       "id": "daily-ops-ledger",
@@ -261,7 +261,7 @@
     "max_width": 720,
     "max_kb": 80,
     "retention_days": 14,
-    "attached_count": 39
+    "attached_count": 40
   },
   "days": {
     "2026-12-18": {
@@ -13052,10 +13052,10 @@
       "date": "2026-12-31",
       "is_today": true,
       "is_yesterday": false,
-      "total": 1,
+      "total": 3,
       "brands": {
         "OEDRO": {
-          "total": 1,
+          "total": 3,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -13253,8 +13253,8 @@
               "counts": {
                 "post": 0,
                 "outbound": 0,
-                "reply": 0,
-                "community": 0,
+                "reply": 1,
+                "community": 1,
                 "share": 1
               },
               "targets": {
@@ -13265,14 +13265,31 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 1,
+              "total": 3,
               "target_total": 3,
               "status": "low",
               "items": {
                 "post": [],
                 "outbound": [],
-                "reply": [],
-                "community": [],
+                "reply": [
+                  {
+                    "time": "15:31",
+                    "summary": "回复成员 `e.m0424`",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1588097231305703516",
+                    "source": "outbound-log"
+                  }
+                ],
+                "community": [
+                  {
+                    "time": "15:33",
+                    "summary": "发送每日原生可点击投票卡片",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1588097808777355365",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-31/oedro-discord-9b6d6303b1.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 374
+                  }
+                ],
                 "share": [
                   {
                     "time": "06:30",
@@ -13380,16 +13397,9 @@
             {
               "platform": "Discord",
               "status": "low",
-              "actual": 1,
+              "actual": 3,
               "target": 3,
-              "missing": [
-                {
-                  "action": "community",
-                  "label": "原生投票",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
+              "missing": [],
               "low": [
                 {
                   "action": "share",
@@ -13737,9 +13747,9 @@
               {
                 "id": "dc-poll",
                 "label": "Discord 每日原生投票",
-                "rule": "每日 1 条可点投票卡 · 自动波次未发",
-                "value": "0/1",
-                "status": "miss",
+                "rule": "每日 1 条可点投票卡",
+                "value": "1/1",
+                "status": "ok",
                 "platform": "Discord",
                 "action": "community"
               },
@@ -13756,8 +13766,8 @@
                 "id": "dc-qa",
                 "label": "Discord 成员 Q&A / 工单",
                 "rule": "每日实时值守与领奖跟进",
-                "value": "值守中",
-                "status": "idle",
+                "value": "已回 1 条",
+                "status": "ok",
                 "platform": "Discord",
                 "action": "reply"
               },
