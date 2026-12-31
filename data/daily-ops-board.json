@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T00:02:45+08:00",
+  "generated_at": "2027-01-01T01:30:51+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2027-01-01",
   "yesterday": "2026-12-31",
@@ -223,7 +223,7 @@
       "id": "discord-engagement",
       "label": "Discord 日常波次",
       "ok": true,
-      "count": 48
+      "count": 49
     },
     {
       "id": "discord-reply-drain",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 455
+      "count": 456
     },
     {
       "id": "daily-ops-ledger",
@@ -12492,10 +12492,10 @@
       "date": "2027-01-01",
       "is_today": true,
       "is_yesterday": false,
-      "total": 0,
+      "total": 1,
       "brands": {
         "OEDRO": {
-          "total": 0,
+          "total": 1,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -12694,7 +12694,7 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 0,
+                "community": 1,
                 "share": 0
               },
               "targets": {
@@ -12705,14 +12705,21 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 0,
+              "total": 1,
               "target_total": 3,
-              "status": "miss",
+              "status": "low",
               "items": {
                 "post": [],
                 "outbound": [],
                 "reply": [],
-                "community": [],
+                "community": [
+                  {
+                    "time": "01:30",
+                    "summary": "发送日常互动帖（wave2·周五午休原生投票：周五下班车内听什么）",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1588248071257465056",
+                    "source": "outbound-log"
+                  }
+                ],
                 "share": []
               }
             }
@@ -12812,16 +12819,10 @@
             },
             {
               "platform": "Discord",
-              "status": "miss",
-              "actual": 0,
+              "status": "low",
+              "actual": 1,
               "target": 3,
               "missing": [
-                {
-                  "action": "community",
-                  "label": "原生投票",
-                  "actual": 0,
-                  "target": 1
-                },
                 {
                   "action": "share",
                   "label": "生活分享",
@@ -13170,8 +13171,8 @@
                 "id": "dc-poll",
                 "label": "Discord 每日原生投票",
                 "rule": "每日 1 条可点投票卡",
-                "value": "0/1",
-                "status": "miss",
+                "value": "1/1",
+                "status": "ok",
                 "platform": "Discord",
                 "action": "community"
               },
