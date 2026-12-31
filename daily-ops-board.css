@@ -1,4 +1,4 @@
-/* 每日动作看板 · Apple Minimalist（Simple ≠ Bare：清晰层级、克制留白、真实截图直看） */
+/* 社媒/社群每日看板 · Apple Minimalist（Simple ≠ Bare：清晰层级、克制留白、真实高清截图直看） */
 .dob {
   --ok-fg: #1b6538;
   --ok-bg: rgba(27, 101, 56, .09);
@@ -341,7 +341,7 @@
 }
 
 .dob-post.has-shot {
-  grid-template-columns: 220px minmax(0, 1fr);
+  grid-template-columns: 260px minmax(0, 1fr);
 }
 
 .dob-post + .dob-post {
@@ -358,8 +358,8 @@
 #content .dob-post-shot {
   display: block;
   width: auto;
-  max-width: 220px;
-  max-height: 220px;
+  max-width: 260px;
+  max-height: 240px;
   height: auto;
   object-fit: contain;
   border-radius: 10px;

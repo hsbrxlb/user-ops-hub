@@ -90,6 +90,7 @@ for (const file of codeFiles) {
       || (path.relative(root, file) === 'daily-ops-board.js' && /class="dob-drawer"/.test(match[0]))
       || (path.relative(root, file) === 'daily-ops.html' && /class="dz-ex-fold"/.test(match[0]))
       || (path.relative(root, file) === 'discord-activity.html' && /class="da-method-fold"/.test(match[0]))
+      || (path.relative(root, file) === 'oedro-fb-group.html' && /class="fbg-drawer"/.test(match[0]))
     );
     const sidebarTree = /^<details class="nav-children"/.test(match[0]);
     if (!guidesFaq && !merchandiseReference && !surveyAccordion && !opsSecondaryDisclosure && !sidebarTree && !revisedReference && !loyaltyReference && !competitorEvidence && !unverifiedVoiceArchive && !intentionalHistory && !demoFaq && !mobileArticleToc && !draftControls && !emailImportFiles && !emailPreviewSpec && !analyticsDefinition && !intentionalProductDetail && !/\bopen\b/i.test(match[0])) errors.push(path.relative(root, file) + ' 有正文details未默认展开：' + match[0]);
@@ -127,6 +128,13 @@ for (const file of publicFiles.filter((item) => textExtensions.has(path.extname(
 
 for (const file of publicFiles.filter((item) => path.extname(item) === '.html')) {
   const source = fs.readFileSync(file, 'utf8');
+  // Guard against truncated/blank Hub shell pages (e.g. nav rebuild accidentally stripping <main>)
+  if (path.dirname(file) === root && /id="nav-list"/.test(source)) {
+    const mainMatch = source.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
+    if (!mainMatch) {
+      errors.push(path.relative(root, file) + ' 缺少 <main> 正文容器（疑似被导航脚本误删变空白页）');
+    }
+  }
   if (/sidebar-search|page-search|search-status|搜索本页内容|按 \/ 搜索/.test(source)) {
     errors.push(path.relative(root, file) + ' 仍含侧栏页内搜索');
   }

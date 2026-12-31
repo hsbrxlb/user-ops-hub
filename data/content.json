@@ -12,7 +12,7 @@
     },
     {
       "id": "daily-ops-board",
-      "label": "每日动作看板",
+      "label": "社媒/社群每日看板",
       "file": "daily-ops-board.html",
       "group": "日常驾驶舱"
     },

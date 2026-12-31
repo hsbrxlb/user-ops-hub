@@ -1,4 +1,4 @@
-/* 每日动作看板 · Apple Minimalist 极简清晰版（零 AI、纯静态 JSON 渲染） */
+/* 社媒/社群每日看板 · Apple Minimalist 极简清晰版（零 AI、纯静态 JSON 渲染） */
 (() => {
   const DATA_URL = 'data/daily-ops-board.json';
   const els = {
@@ -449,7 +449,7 @@
       renderAll();
     } catch (err) {
       els.clock.textContent = '数据读取失败';
-      els.error.textContent = `无法加载每日动作数据（${err.message}），请刷新重试。`;
+      els.error.textContent = `无法加载社媒/社群每日看板数据（${err.message}），请刷新重试。`;
       els.error.hidden = false;
     }
   }
