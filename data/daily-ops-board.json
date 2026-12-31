@@ -1,12 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T20:31:00+08:00",
+  "generated_at": "2027-01-01T00:02:45+08:00",
   "timezone": "Asia/Shanghai",
-  "today": "2026-12-31",
-  "yesterday": "2026-12-30",
-  "default_date": "2026-12-31",
+  "today": "2027-01-01",
+  "yesterday": "2026-12-31",
+  "default_date": "2027-01-01",
   "dates": [
-    "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
@@ -19,7 +18,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "brands": [
     "OEDRO",
@@ -205,19 +205,19 @@
       "id": "post-tracker",
       "label": "发帖 Tracker",
       "ok": true,
-      "count": 127
+      "count": 111
     },
     {
       "id": "social-patrol",
       "label": "社媒巡评",
       "ok": true,
-      "count": 169
+      "count": 103
     },
     {
       "id": "fullweb-mentions",
       "label": "全网提及处理",
       "ok": true,
-      "count": 73
+      "count": 49
     },
     {
       "id": "discord-engagement",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 564
+      "count": 455
     },
     {
       "id": "daily-ops-ledger",
@@ -264,1429 +264,6 @@
     "attached_count": 55
   },
   "days": {
-    "2026-12-18": {
-      "date": "2026-12-18",
-      "is_today": false,
-      "is_yesterday": false,
-      "total": 126,
-      "brands": {
-        "OEDRO": {
-          "total": 80,
-          "target_total": 26,
-          "platforms": {
-            "Instagram": {
-              "counts": {
-                "post": 3,
-                "outbound": 9,
-                "reply": 1,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 1,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {
-                "post": 1
-              },
-              "total": 13,
-              "target_total": 1,
-              "status": "over",
-              "items": {
-                "post": [
-                  {
-                    "time": "17:24",
-                    "summary": "误发：Business Suite 发帖框把上一条 Facebook 版同时发到了 OEDRO Instagram（发帖框显示只选了 Facebook，实际同步了；配文含可见的 discord.gg 链接，和正式 Instagram 帖重复）",
-                    "url": "",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "17:19",
-                    "summary": "OEDRO Instagram 开奖帖",
-                    "url": "https://www.instagram.com/p/DhFaqOwh2a8/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "15:24",
-                    "summary": "Pack your gear, close the cover, and hit the road. Where's your next winter adventure? 🏔️ Join our Discord community through the link in bio!",
-                    "url": "https://www.instagram.com/p/DhFNfyaGBIS/",
-                    "source": "post-tracker"
-                  }
-                ],
-                "outbound": [
-                  {
-                    "time": "21:04",
-                    "summary": "Instagram 提及帖评论：campground dirt and sandy shoes are a tough test, so months later and still going is a nice update. safe roads to the whole crew.",
-                    "url": "https://www.instagram.com/p/DhDfwbfRg4b/c/18118043411140189/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "20:50",
-                    "summary": "Instagram 提及帖评论：\"random little treasures\" is the line that got us. here's to a tougher week for the crumb patrol.",
-                    "url": "https://www.instagram.com/p/DhBcYvLRvjU/c/18148910125609730/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "20:39",
-                    "summary": "Instagram 提及帖评论：\"held up well\" is about the best review a floor mat can get. hope the Tacoma keeps it that way.",
-                    "url": "https://www.instagram.com/p/DhCaJtFh9VJ/c/18082850612748542/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "20:29",
-                    "summary": "Instagram 提及帖评论：you're welcome, wyatt. may that slush leave nothing worse than a small boot print.",
-                    "url": "https://www.instagram.com/p/DhBnMO2x3ug/c/18113935364190962/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "18:40",
-                    "summary": "更正：18:3x 那次 OEDRO Instagram 点赞 thatmodernlife 时脚本点到了博主自己的一条评论（PS: Use code MODERN…），已取消该评论赞，并改点帖子本身；脚本 ig.mjs 已改为只认帖子心形",
-                    "url": "https://www.instagram.com/thatmodernlife/reel/DhBcYvLRvjU/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "18:36",
-                    "summary": "Instagram 品牌提及点赞",
-                    "url": "https://www.instagram.com/roadrabers/reel/DhDfwbfRg4b/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "18:34",
-                    "summary": "Instagram 品牌提及点赞",
-                    "url": "https://www.instagram.com/thatmodernlife/reel/DhBcYvLRvjU/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "18:32",
-                    "summary": "Instagram 品牌提及点赞",
-                    "url": "https://www.instagram.com/tacokingian/reel/DhCaJtFh9VJ/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "18:27",
-                    "summary": "Instagram 品牌提及点赞",
-                    "url": "https://www.instagram.com/wyatt5oh/reel/DhBnMO2x3ug/",
-                    "source": "outbound-log"
-                  }
-                ],
-                "reply": [
-                  {
-                    "time": "17:43",
-                    "summary": "中奖私信：Hi ashleysnativedesigns, congratulations, you're one of our 3 winners! Join our Discord at and open a ticket in the ticket channel with your entry account, full name and U.S.",
-                    "url": "",
-                    "source": "outbound-log"
-                  }
-                ],
-                "community": [],
-                "share": []
-              }
-            },
-            "IG Story": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 0,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "Facebook": {
-              "counts": {
-                "post": 2,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 1,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 2,
-              "target_total": 1,
-              "status": "ok",
-              "items": {
-                "post": [
-                  {
-                    "time": "17:24",
-                    "summary": "Our giveaway winners are in! The 3 Carhartt beanies go to mountaindewwooke and ashleysnativedesigns on Instagram, and cneat5 on X. Congrats! Thank you to everyone who joined.",
-                    "url": "https://www.facebook.com/270866812786036",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "17:24",
-                    "summary": "OEDRO Facebook 开奖帖",
-                    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0wti6nRwPgWjWRZ3d8b1CqWvVM6rLbvMXYDDTrEedX3fY7rW3DNLhhP2Jdje7bC7nl&id=61560226375409",
-                    "source": "outbound-log"
-                  }
-                ],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "FB Story": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 0,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "X": {
-              "counts": {
-                "post": 5,
-                "outbound": 13,
-                "reply": 1,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 5,
-                "outbound": 5,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 19,
-              "target_total": 10,
-              "status": "ok",
-              "items": {
-                "post": [
-                  {
-                    "time": "17:17",
-                    "summary": "From late-night trails and camping to outdoor work and unexpected stops, a little extra light goes a long way. How do you use yours? Join our Discord community. Link in bio!",
-                    "url": "https://x.com/oedroautoparts/status/2133854245858443667",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "17:16",
-                    "summary": "Cold nights, snowy trails, and more adventures ahead. ❄️ Share your winter adventures in our Discord community. Link in bio!",
-                    "url": "https://x.com/oedroautoparts/status/2133853854156369969",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "17:16",
-                    "summary": "Sometimes, the smallest upgrades make the biggest difference. 💡 Show us your lighting setup on Discord. Link in bio!",
-                    "url": "https://x.com/oedroautoparts/status/2133853985975218549",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "17:11",
-                    "summary": "X 第一条回复：discord",
-                    "url": "https://x.com/oedroautoparts/status/2133852639612080186",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "17:09",
-                    "summary": "第 2 轮开奖帖（X 主帖，纯文字）：giveaway winners are in! our 3 Carhartt beanies go to @cneat5, plus mountaindewwooke and ashleysnativedesigns on Instagram. congrats!",
-                    "url": "https://x.com/oedroautoparts/status/2133852103256985655",
-                    "source": "outbound-log"
-                  }
-                ],
-                "outbound": [
-                  {
-                    "time": "12:28",
-                    "summary": "热帖评论（chat）：a bug with the engine over the drive wheels grips better than anyone expects. the expensive suspension may need a pep talk.",
-                    "url": "https://x.com/oedroautoparts/status/2133781337735905535",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:24",
-                    "summary": "热帖评论（chat）：5 or 6 calls and an all-night drive to fix a late delivery. Johnny earned that tip, and a long sleep once he's home for Christmas.",
-                    "url": "https://x.com/oedroautoparts/status/2133780366058238227",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:19",
-                    "summary": "热帖评论（chat）：fair, nobody drives a dad truck and feels uncool. it's physically not possible.",
-                    "url": "https://x.com/oedroautoparts/status/2133779099131015667",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:15",
-                    "summary": "热帖评论（chat）：the neighbor will never forget that one. scraper, defrost, coffee, in that order.",
-                    "url": "https://x.com/oedroautoparts/status/2133778190955053075",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:26",
-                    "summary": "热帖评论（chat）：that little white pickup under the wing is doing its best out there. airport ground trucks work harder than most of us and deserve a victory lap.",
-                    "url": "https://x.com/oedroautoparts/status/2133645058851369066",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:20",
-                    "summary": "热帖评论（btw）：a body on frame Audi is going to start some very polite arguments at the trailhead.",
-                    "url": "https://x.com/oedroautoparts/status/2133643492421517782",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:12",
-                    "summary": "热帖评论（btw）：yes please. park them side by side at one trailhead and let the comments sort it out. oh btw, we're giving away 3 Carhartt beanies to truck folks, here's the post",
-                    "url": "https://x.com/oedroautoparts/status/2133641565981827343",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:10",
-                    "summary": "热帖评论（btw）：cold glass plus hot water never ends well, a scraper and 5 patient minutes always does.",
-                    "url": "https://x.com/oedroautoparts/status/2133638443737722920",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:05",
-                    "summary": "热帖评论（chat）：\"pull over and let it by\" might be the best driving advice in this whole post.",
-                    "url": "https://x.com/oedroautoparts/status/2133639750808682847",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "02:55",
-                    "summary": "热帖评论（chat）：fingers crossed on that paycheck. a loaded 4Runner under the tree is a strong move, and the first mud puddle is already waiting for it.",
-                    "url": "https://x.com/oedroautoparts/status/2133637111425409229",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "02:48",
-                    "summary": "热帖评论（chat）：dad's truck has a built in cool factor, no question. bet the seat is still set for him and the radio is still on his station.",
-                    "url": "https://x.com/oedroautoparts/status/2133635524820939173",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "02:44",
-                    "summary": "热帖评论（btw）：the Power Wagon wish list never gets shorter, does it. oh btw, we're giving away 3 Carhartt beanies if you want in on something while you wait, here's the post",
-                    "url": "https://x.com/oedroautoparts/status/2133634345835569253",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "02:39",
-                    "summary": "热帖评论（chat）：the 3 pedal anti theft system still beats any alarm. nobody's getting far in that Cummins without finding the clutch.",
-                    "url": "https://x.com/oedroautoparts/status/2133632994191819051",
-                    "source": "outbound-log"
-                  }
-                ],
-                "reply": [
-                  {
-                    "time": "17:12",
-                    "summary": "回复中奖人 cneat5 的评论「Looking forward to it!」：congrats, you're one of our 3 winners! join our Discord at and open a ticket in the ticket channel to claim it 🏁（X 私信要口令，没走私信，按草稿只发公开回复）",
-                    "url": "https://x.com/oedroautoparts/status/2133852805693862202",
-                    "source": "outbound-log"
-                  }
-                ],
-                "community": [],
-                "share": []
-              }
-            },
-            "Threads": {
-              "counts": {
-                "post": 5,
-                "outbound": 6,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 5,
-                "outbound": 5,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 11,
-              "target_total": 10,
-              "status": "ok",
-              "items": {
-                "post": [
-                  {
-                    "time": "20:44",
-                    "summary": "Cold nights, snowy trails, and more adventures ahead. ❄️ Share your winter adventures in our Discord community. Link in bio!",
-                    "url": "https://www.threads.com/@oedroautoparts/post/DhFyCzElOvs",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "20:44",
-                    "summary": "Sometimes, the smallest upgrades make the biggest difference. 💡 Show us your lighting setup on Discord. Link in bio!",
-                    "url": "https://www.threads.com/@oedroautoparts/post/DhFyFOZFHMe",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "20:44",
-                    "summary": "From late-night trails and camping to outdoor work and unexpected stops, a little extra light goes a long way. How do you use yours? Join our Discord community. Link in bio!",
-                    "url": "https://www.threads.com/@oedroautoparts/post/DhFyICUlL9q",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "17:13",
-                    "summary": "giveaway winners are in! our 3 Carhartt beanies go to mountaindewwooke and ashleysnativedesigns on Instagram, and cneat5 on X. congrats, and thank you to everyone who joined!",
-                    "url": "https://www.threads.com/@oedroautoparts/post/DhFZ7y8lJkc",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "15:25",
-                    "summary": "Pack your gear, close the cover, and hit the road. Where's your next winter adventure? 🏔️ Join our Discord community through the link in bio!",
-                    "url": "https://www.threads.com/@oedroautoparts/post/DhFNg8pmLR3",
-                    "source": "post-tracker"
-                  }
-                ],
-                "outbound": [
-                  {
-                    "time": "20:44",
-                    "summary": "Instagram 提及帖评论：they found a good home. those mats are about to meet a whole winter of slush and dropped fries",
-                    "url": "https://www.threads.com/@oedroautoparts/post/DhFxDh-lLGt",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "20:35",
-                    "summary": "Threads 品牌提及点赞",
-                    "url": "https://www.threads.com/@wyatt5oh/post/DhBnlKtE89C",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:15",
-                    "summary": "热帖评论（chat）：a supercharged F150 sleeper is the best surprise a car at the light can get. how'd the runs go?",
-                    "url": "https://www.threads.com/@oedroautoparts/post/DhD4_e1lGuR",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:00",
-                    "summary": "热帖评论（chat）：bringing your own road along is the most stubborn fix ever. somewhere an engineer said fine, we'll lay it ourselves, and everybody just went with it.",
-                    "url": "https://www.threads.com/@oedroautoparts/post/DhD4VCJFN8K",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "02:52",
-                    "summary": "热帖评论（chat）：that truck has talked more than a few not a truck guys into a maybe. the sound alone does half the selling.",
-                    "url": "https://www.threads.com/@oedroautoparts/post/DhD3VT-lKmi",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "02:45",
-                    "summary": "热帖评论（chat）：congrats! the best truck purchases are the ones you didn't strictly need. enjoy the first drive with the seat all the way back and the radio too loud.",
-                    "url": "https://www.threads.com/@oedroautoparts/post/DhD2jWmFJ8B",
-                    "source": "outbound-log"
-                  }
-                ],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "YouTube": {
-              "counts": {
-                "post": 0,
-                "outbound": 4,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 1,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 4,
-              "target_total": 1,
-              "status": "ok",
-              "items": {
-                "post": [],
-                "outbound": [
-                  {
-                    "time": "21:54",
-                    "summary": "我们点了赞。",
-                    "url": "https://www.youtube.com/watch?v=q2sy50RImrE",
-                    "source": "fullweb-mentions"
-                  },
-                  {
-                    "time": "21:54",
-                    "summary": "我们点了赞。",
-                    "url": "https://www.youtube.com/watch?v=d5qMpDaNnvY",
-                    "source": "fullweb-mentions"
-                  },
-                  {
-                    "time": "21:50",
-                    "summary": "YouTube 提及视频点赞加评论：gerson, thanks for telling it straight after six months of mud and sand. the Rubicon cargo mat notes and the JK ask in the comments are going to the team.",
-                    "url": "https://www.youtube.com/watch?v=q2sy50RImrE&lc=UgxdEfHt1zz4OWSo6iB4AaABAg",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "21:50",
-                    "summary": "YouTube 提及视频点赞加评论：carlos, thanks for putting the mats in your Ram 2500 on video. glad they landed well in the truck.",
-                    "url": "https://www.youtube.com/watch?v=d5qMpDaNnvY&lc=UgwUZgRwEAR6K441XLZ4AaABAg",
-                    "source": "outbound-log"
-                  }
-                ],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "Discord": {
-              "counts": {
-                "post": 2,
-                "outbound": 0,
-                "reply": 20,
-                "community": 9,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 1,
-                "share": 2
-              },
-              "max_targets": {},
-              "total": 31,
-              "target_total": 3,
-              "status": "low",
-              "items": {
-                "post": [
-                  {
-                    "time": "17:41",
-                    "summary": "OEDRO Discord 开奖公告",
-                    "url": "https://discord.com/channels/1518518326551121980/1518850245834834060/1583418869547270156",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "01:00",
-                    "summary": "图文消息：「ok somebody got a little carried away with the amber 😅 if you could only keep one set of lights on this truck, which one stays?」附 oedro-lamp-truck-1.jpg",
-                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1583167043782316293",
-                    "source": "outbound-log"
-                  }
-                ],
-                "outbound": [],
-                "reply": [
-                  {
-                    "time": "23:43",
-                    "summary": "开单约 1 小时仍是空单（只有系统消息），追问是要邮件码还是结账卡住",
-                    "url": "https://discord.com/channels/1518518326551121980/1583494417002532896/1583509898837106902",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "23:43",
-                    "summary": "中奖人 Rooke 说在 Instagram 广告上看到我们并关注，回一句高兴并问他开什么车（地址只留工单）",
-                    "url": "https://discord.com/channels/1518518326551121980/1583446506705260544/1583510013601644776",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "22:42",
-                    "summary": "中奖人（Instagram 毛线帽）发来姓名地址后，在工单回收到、帽子在订、寄出后在此告知，并问他从哪知道我们的",
-                    "url": "https://discord.com/channels/1518518326551121980/1583446506705260544/1583494759597482085",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "21:41",
-                    "summary": "Discord 领奖工单回复 OEDRO 疑似中奖者 mattrooke777（Instagram 私信里的 Rooke，他 21:04 在 ticket-223 自报「won the giveaway for the hat on Instagram」；IG 私信里他只点了赞没回 Discord 名）",
-                    "url": "https://discord.com/channels/1518518326551121980/1583446506705260544/1583479294217429024",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "20:48",
-                    "summary": "引用回复，说明目录里没有电动尾门的适配信息，请 Vincent 确认 2024-2026 5ft Tacoma 低矮货箱盖的适配",
-                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1583466077483044885",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "20:47",
-                    "summary": "追问是要邮件优惠码还是结账有问题",
-                    "url": "https://discord.com/channels/1518518326551121980/1583446506705260544/1583465662863642745",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "20:19",
-                    "summary": "Discord 领奖工单回复 OEDRO 中奖者 cneat5（Discord 名 poolec4，X 资料名 Chris Poole，工单里自报 cneat5 on X 并给了姓名和地址，地址不记）",
-                    "url": "https://discord.com/channels/1518518326551121980/1583446753758158903/1583458632270614648",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "16:50",
-                    "summary": "回复 Rafael 的「I need my $80 off my purchase」，指给 #ticket 的 Get my code，只有本人看得到码",
-                    "url": "https://discord.com/channels/1518518326551121980/1518850304395841588/1583405971034734635",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "16:50",
-                    "summary": "回复 gothicfuzzball 的「5ft, TRD Sport」。2024-2026 Tacoma 低矮盒盖按 5ft 和 deck rail 列适配，但所有页面都没提电动尾门，已再请 Vincent 核这一项并问他是不是原厂电动尾门",
-                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1583406135510175916",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:43",
-                    "summary": "空单（12:09 开，满 20 分钟仍只有机器人消息）追问，问对方是要码还是结账卡住",
-                    "url": "https://discord.com/channels/1518518326551121980/1583335282374090862/1583343952202039487",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:42",
-                    "summary": "回复 4 代 Tacoma 货箱盖能否配电动尾门的提问：商品页没写，不乱猜，已艾特 Vincent 并问床长和配置",
-                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1583343748656537802",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "11:44",
-                    "summary": "问了代码没生效时页面提示和购物车小计，没提任何抵扣",
-                    "url": "https://discord.com/channels/1518518326551121980/1583284582458073089/1583329160527347754",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "10:42",
-                    "summary": "回 Bigred 和 Talan 的领码请求，指向 ticket 频道的 Get my code 按钮",
-                    "url": "https://discord.com/channels/1518518326551121980/1583304930893111467",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "09:45",
-                    "summary": "空单开了约 5 小时只有机器人消息，追问要邮件优惠码还是卡在结账",
-                    "url": "https://discord.com/channels/1518518326551121980/1583221932847796386/1583299137699446845",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "08:42",
-                    "summary": "告知 Discord 码需应付额满 $200，截图购物车 $189.99，请加购后再试",
-                    "url": "https://discord.com/channels/1518518326551121980/1583270861660487781/1583283337315876967",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "02:49",
-                    "summary": "领码指路回复",
-                    "url": "https://discord.com/channels/1518518326551121980/1582904619850399835/1583194368347607103",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "02:44",
-                    "summary": "领码指路回复",
-                    "url": "https://discord.com/channels/1518518326551121980/1583129135159578754/1583193114645106842",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "02:43",
-                    "summary": "领码指路回复",
-                    "url": "https://discord.com/channels/1518518326551121980/1583173317882548234/1583192843751530557",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "02:43",
-                    "summary": "领码指路回复",
-                    "url": "https://discord.com/channels/1518518326551121980/1583178818334630050/1583192903109582950",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "02:42",
-                    "summary": "领码指路回复",
-                    "url": "https://discord.com/channels/1518518326551121980/1583167008315539626/1583192755880861829",
-                    "source": "outbound-log"
-                  }
-                ],
-                "community": [
-                  {
-                    "time": "21:49",
-                    "summary": "指到 &lt;#1518850450953212077&gt; 里的 Get my code 按钮",
-                    "url": "https://discord.com/channels/1518518326551121980/1582547022425362603/1583481297601433823",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "21:46",
-                    "summary": "问结账页提示原文，以及购物车商品和总价",
-                    "url": "https://discord.com/channels/1518518326551121980/1583173317882548234/1583480514482806965",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "20:46",
-                    "summary": "友好接话，问是在弄车还是有问题要问",
-                    "url": "https://discord.com/channels/1518518326551121980/1583346218862645319/1583465441953841185",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "11:46",
-                    "summary": "指到 #ticket 的 Get my code 按钮",
-                    "url": "https://discord.com/channels/1518518326551121980/1583317978030673923/1583329577202090116",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "11:45",
-                    "summary": "回了欢迎并问来意",
-                    "url": "https://discord.com/channels/1518518326551121980/1583322520961163387/1583329372507738155",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "08:45",
-                    "summary": "指路 #ticket 的 Get my code",
-                    "url": "https://discord.com/channels/1518518326551121980/1583280990212849795/1583283991090303176",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "08:44",
-                    "summary": "说明码只显示在本人屏幕上，再指路 Get my code",
-                    "url": "https://discord.com/channels/1518518326551121980/1583270922721300540/1583283769534586901",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "08:43",
-                    "summary": "指路 #ticket 的 Get my code",
-                    "url": "https://discord.com/channels/1518518326551121980/1583254466616889496/1583283546674561025",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "02:50",
-                    "summary": "OEDRO start-here 串 Address 回成员 Will：「hey Will, welcome in. what can we help you with today?」",
-                    "url": "https://discord.com/channels/1518518326551121980/1582484969316688032",
-                    "source": "outbound-log"
-                  }
-                ],
-                "share": []
-              }
-            }
-          },
-          "gaps": [
-            {
-              "platform": "Instagram",
-              "status": "over",
-              "actual": 13,
-              "target": 1,
-              "missing": [],
-              "low": [],
-              "over": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 3,
-                  "max": 1
-                }
-              ]
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 31,
-              "target": 3,
-              "missing": [
-                {
-                  "action": "share",
-                  "label": "生活分享",
-                  "actual": 0,
-                  "target": 2
-                }
-              ],
-              "low": [],
-              "over": []
-            }
-          ]
-        },
-        "Cozeware": {
-          "total": 46,
-          "target_total": 0,
-          "platforms": {
-            "Instagram": {
-              "counts": {
-                "post": 2,
-                "outbound": 6,
-                "reply": 1,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 9,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [
-                  {
-                    "time": "23:41",
-                    "summary": "Cold mornings, hot afternoons, and everything in between. With COZEWARE mini-split, your comfort doesn't have to change with the seasons. What's your ideal indoor temperature?",
-                    "url": "https://www.instagram.com/p/DhGGVWxpPr6/",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "17:28",
-                    "summary": "Cozeware Instagram 开奖帖",
-                    "url": "https://www.instagram.com/p/DhFbq-ApzDJ/",
-                    "source": "outbound-log"
-                  }
-                ],
-                "outbound": [
-                  {
-                    "time": "20:57",
-                    "summary": "Instagram 提及帖评论：how-to videos are the ones people bookmark before they pick up a drill. glad our mini split made it onto your channel.",
-                    "url": "https://www.instagram.com/p/DhEotrBgZFL/c/18082961168754090/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "20:46",
-                    "summary": "Instagram 提及帖评论：unboxing on the lawn with cardboard everywhere is how it all starts. hope the house felt great by the end of the day.",
-                    "url": "https://www.instagram.com/p/Dg3c2hXyr1l/c/18104563319400588/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "20:29",
-                    "summary": "Instagram 提及帖评论：Colorado winter plus a 3-car garage is a big job for a mini split. fun to see your setup.",
-                    "url": "https://www.instagram.com/p/DhFDnCzjjiQ/c/18131893195913764/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "18:40",
-                    "summary": "Instagram 品牌提及点赞",
-                    "url": "https://www.instagram.com/p/DhFDnCzjjiQ/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "18:33",
-                    "summary": "Instagram 品牌提及点赞",
-                    "url": "https://www.instagram.com/p/Dg3c2hXyr1l/",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "18:29",
-                    "summary": "Instagram 品牌提及点赞",
-                    "url": "https://www.instagram.com/p/DhEotrBgZFL/",
-                    "source": "outbound-log"
-                  }
-                ],
-                "reply": [
-                  {
-                    "time": "17:53",
-                    "summary": "回复 jimmy sides（jimsides42）的私信（他 12-17 问「Who won the ugg b l ankwts」，12-18 又问「Who won.",
-                    "url": "https://www.instagram.com/direct/t/107506630757135/",
-                    "source": "outbound-log"
-                  }
-                ],
-                "community": [],
-                "share": []
-              }
-            },
-            "IG Story": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 0,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "Facebook": {
-              "counts": {
-                "post": 1,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 1,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [
-                  {
-                    "time": "17:37",
-                    "summary": "Cozeware Facebook 开奖帖",
-                    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid036N9rVyhx5Dve3FSzHHzevQ8MBTBjfHN64FUeUpaskRuufqyGN6uJcYWvYPSx5BVql&id=61584247498045",
-                    "source": "outbound-log"
-                  }
-                ],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "FB Story": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 0,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "X": {
-              "counts": {
-                "post": 0,
-                "outbound": 22,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 22,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [],
-                "outbound": [
-                  {
-                    "time": "18:30",
-                    "summary": "X 品牌提及点赞",
-                    "url": "https://x.com/wa56048_warren/status/2131431678312632469",
-                    "source": "fullweb-mentions"
-                  },
-                  {
-                    "time": "18:30",
-                    "summary": "我们点了个赞。",
-                    "url": "https://x.com/sernoyes/status/2131439260268150846",
-                    "source": "fullweb-mentions"
-                  },
-                  {
-                    "time": "12:30",
-                    "summary": "热帖评论（chat）：the only rush hour out there is the sunrise, and that one's worth getting up for.",
-                    "url": "https://x.com/cozewareac/status/2133781692393607184",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:26",
-                    "summary": "热帖评论（chat）：5 minutes to fix a misaligned bracket is a win on any first project. thanks for the kind words, and for filming the whole thing.",
-                    "url": "https://x.com/cozewareac/status/2133780793805967512",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:22",
-                    "summary": "热帖评论（chat）：big ceilings are supposed to feel cold, and then mid century lofts go and pull off cozy anyway. warm wood must do a lot of the work.",
-                    "url": "https://x.com/cozewareac/status/2133779724073865518",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:19",
-                    "summary": "热帖评论（chat）：how long before he starts charging rent for that spot?",
-                    "url": "https://x.com/cozewareac/status/2133779002313801977",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "12:16",
-                    "summary": "热帖评论（chat）：a pharmacist for the chemistry corrections and a laser thermometer for the drafts. that 1961 house is well staffed.",
-                    "url": "https://x.com/cozewareac/status/2133778199679254776",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "04:54",
-                    "summary": "热帖评论（mention）：thanks for sharing that. an easy install and a happier budget sounds like a pretty good week.",
-                    "url": "https://x.com/cozewareac/status/2133666972407943378",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "04:51",
-                    "summary": "热帖评论（chat）：is 165 pounds of dog in the living room still a dog, or is it officially a small sofa now?",
-                    "url": "https://x.com/cozewareac/status/2133666160554217586",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "04:47",
-                    "summary": "热帖评论（chat）：warm sunshine on your own land and zero traffic noise sounds like a morning where the rooster is the only alarm clock.",
-                    "url": "https://x.com/cozewareac/status/2133665150335160328",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "04:38",
-                    "summary": "热帖评论（chat）：one knob that's a thermostat, a dimmer and a printer chamber boss makes the average pile of remotes look pretty lazy.",
-                    "url": "https://x.com/cozewareac/status/2133662947134341161",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "04:32",
-                    "summary": "热帖评论（chat）：central skylight plus room for the whole family sounds like a house where everyone still ends up in the kitchen.",
-                    "url": "https://x.com/cozewareac/status/2133661394776240142",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "04:25",
-                    "summary": "热帖评论（chat）：nothing makes a sleet forecast more dramatic than a window unit playing the drum section. here's hoping it stays just rain.",
-                    "url": "https://x.com/cozewareac/status/2133659592714564033",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "04:18",
-                    "summary": "热帖评论（chat）：that space heater has clearly been voted best seat in the house by someone with excellent taste in toasty spots.",
-                    "url": "https://x.com/cozewareac/status/2133657960840925589",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "04:08",
-                    "summary": "热帖评论（chat）：thermometers just announce the bad news to the whole room, while the thermostat at least gets to quietly do something about it.",
-                    "url": "https://x.com/cozewareac/status/2133655438914941032",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:52",
-                    "summary": "热帖评论（chat）：slow mornings, comfy clothes, phone on silent: what's not to love? a bedroom that isn't stuffy only helps the cause.",
-                    "url": "https://x.com/cozewareac/status/2133651323828756981",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:44",
-                    "summary": "热帖评论（chat）：a smol blanket monster greeting mommy at the door sounds like the best welcome home party. the sofa never stood a chance.",
-                    "url": "https://x.com/cozewareac/status/2133649386899218599",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:36",
-                    "summary": "热帖评论（chat）：a round house means no corners to lose socks in. we're already picturing the curved bookshelf.",
-                    "url": "https://x.com/cozewareac/status/2133647437957067145",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:29",
-                    "summary": "热帖评论（chat）：a laser thermometer in a 1961 house is basically a treasure map to every sneaky cold spot. the weekend hunt sounds like fun.",
-                    "url": "https://x.com/cozewareac/status/2133645510208827522",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:23",
-                    "summary": "热帖评论（chat）：that cat has clearly found the best seat in the house and isn't offering to share it with anyone.",
-                    "url": "https://x.com/cozewareac/status/2133644204551401916",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:12",
-                    "summary": "热帖评论（chat）：waffle iron heating up and nowhere to be is the only kind of Monday we'd sign off on.",
-                    "url": "https://x.com/cozewareac/status/2133640648536498255",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:01",
-                    "summary": "热帖评论（mention）：thanks so much for the kind words. glad your home's feeling comfy.",
-                    "url": "https://x.com/cozewareac/status/2133638813583024166",
-                    "source": "outbound-log"
-                  }
-                ],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "Threads": {
-              "counts": {
-                "post": 3,
-                "outbound": 9,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 12,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [
-                  {
-                    "time": "23:42",
-                    "summary": "The weather outside can do whatever it wants. We're keeping things comfortable inside. Speaking of comfort, what's your go-to thermostat setting?",
-                    "url": "https://www.threads.com/@cozeware/post/DhGGa_REijF",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "17:30",
-                    "summary": "giveaway winners are in! our 3 UGG throw blankets go to joannaonthelake, its_sarah_707 and juliedelacruz550 on Instagram. congrats, and thank you to everyone who joined!",
-                    "url": "https://www.threads.com/@cozeware/post/DhFb0lII5z-",
-                    "source": "post-tracker"
-                  },
-                  {
-                    "time": "12:20",
-                    "summary": "补记（脚本报超时，其实发出）Cozeware Threads 评论：yes, and the thrifted pieces make it feel like it's been a christmas house for years.",
-                    "url": "https://www.threads.com/@cozeware/post/DhE32uEEZRe",
-                    "source": "outbound-log"
-                  }
-                ],
-                "outbound": [
-                  {
-                    "time": "12:22",
-                    "summary": "热帖评论（chat）：worth leaving a on top of the indoor unit, just in case.",
-                    "url": "https://www.threads.com/@cozeware/post/DhE4piGkaeC",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "04:35",
-                    "summary": "热帖评论（chat）：coffee, cozy blankets and staying home make a seriously committed three-item to-do list, and we respect it.",
-                    "url": "https://www.threads.com/@cozeware/post/DhEDGVZmS6U",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "04:31",
-                    "summary": "热帖互动：jackets on dogs prove that warm and adorable can be the same project.",
-                    "url": "https://www.threads.com/@cozeware/post/DhEAcQwGYFD",
-                    "source": "social-patrol"
-                  },
-                  {
-                    "time": "04:30",
-                    "summary": "热帖互动：78 to 80 degrees in Florida is quite the commitment to making indoors hotter than outdoors.",
-                    "url": "https://www.threads.com/@cozeware/post/DhEDzPbmX5Z",
-                    "source": "social-patrol"
-                  },
-                  {
-                    "time": "04:28",
-                    "summary": "热帖评论（chat）：paying the gas bill to skip the cold air is a trade plenty of people would happily sign. toes get a vote too.",
-                    "url": "https://www.threads.com/@cozeware/post/DhECWXtGTAM",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "04:21",
-                    "summary": "热帖评论（chat）：sun baking the living room all late afternoon is the kind of detail listing photos conveniently skip.",
-                    "url": "https://www.threads.com/@cozeware/post/DhEBlVSGYmR",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "04:03",
-                    "summary": "热帖评论（chat）：a thrifted find, a string of lights and a teddy bear on holiday duty sounds like the right Christmas setup. 🧸",
-                    "url": "https://www.threads.com/@cozeware/post/DhD-rc8oCRH",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:41",
-                    "summary": "热帖评论（chat）：blankets versus 72° is the thermostat war in its purest form, with a fuzzy throw on one side.",
-                    "url": "https://www.threads.com/@cozeware/post/DhD89puIAu-",
-                    "source": "outbound-log"
-                  },
-                  {
-                    "time": "03:34",
-                    "summary": "热帖评论（chat）：the thermostat was always the forbidden artifact. somebody's dad guarded it like a museum piece.",
-                    "url": "https://www.threads.com/@cozeware/post/DhD5oMRIIV0",
-                    "source": "outbound-log"
-                  }
-                ],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "YouTube": {
-              "counts": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 0,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [],
-                "outbound": [],
-                "reply": [],
-                "community": [],
-                "share": []
-              }
-            },
-            "Discord": {
-              "counts": {
-                "post": 1,
-                "outbound": 0,
-                "reply": 1,
-                "community": 0,
-                "share": 0
-              },
-              "targets": {
-                "post": 0,
-                "outbound": 0,
-                "reply": 0,
-                "community": 0,
-                "share": 0
-              },
-              "max_targets": {},
-              "total": 2,
-              "target_total": 0,
-              "status": "idle",
-              "items": {
-                "post": [
-                  {
-                    "time": "17:41",
-                    "summary": "Cozeware Discord 开奖公告",
-                    "url": "https://discord.com/channels/1485563726449868852/1487011493726654534/1583419019011035166",
-                    "source": "outbound-log"
-                  }
-                ],
-                "outbound": [],
-                "reply": [
-                  {
-                    "time": "21:42",
-                    "summary": "Discord 私信 Cozeware 疑似中奖者 juliedelacruz0076（昵称 Julie Delacruz，18:28 进群、账号今天才注册、没说过话；Instagram 中奖名 juliedelacruz550，资料名对不上）",
-                    "url": "",
-                    "source": "outbound-log"
-                  }
-                ],
-                "community": [],
-                "share": []
-              }
-            }
-          },
-          "gaps": []
-        }
-      },
-      "duty_checklist": {
-        "oedro_groups": [
-          {
-            "id": "feed-story",
-            "title": "主页与快拍",
-            "items": [
-              {
-                "id": "ig-feed",
-                "label": "IG 主页 Feed / Reel",
-                "rule": "每日 1 条 · 硬上限 1",
-                "value": "3/1 超限",
-                "status": "over",
-                "platform": "Instagram",
-                "action": "post"
-              },
-              {
-                "id": "ig-story",
-                "label": "IG Story 快拍",
-                "rule": "另算 · 建议 3–5 帧",
-                "value": "0 帧",
-                "status": "low",
-                "platform": "IG Story",
-                "action": "post"
-              },
-              {
-                "id": "fb-feed",
-                "label": "Facebook 主页",
-                "rule": "每日 1 条",
-                "value": "2/1",
-                "status": "ok",
-                "platform": "Facebook",
-                "action": "post"
-              },
-              {
-                "id": "fb-story",
-                "label": "FB Story 快拍",
-                "rule": "活动/日常同步",
-                "value": "按需",
-                "status": "idle",
-                "platform": "FB Story",
-                "action": "post"
-              }
-            ]
-          },
-          {
-            "id": "high-freq",
-            "title": "高频发文与出站互动",
-            "items": [
-              {
-                "id": "x-post",
-                "label": "X 原创 / 转帖",
-                "rule": "每日 ≥5 条（≥2 带图）",
-                "value": "5/5",
-                "status": "ok",
-                "platform": "X",
-                "action": "post"
-              },
-              {
-                "id": "x-outbound",
-                "label": "X 热帖出站互动",
-                "rule": "每日 ≥5 条自然回复",
-                "value": "13/5",
-                "status": "ok",
-                "platform": "X",
-                "action": "outbound"
-              },
-              {
-                "id": "th-post",
-                "label": "Threads 原创 / 转帖",
-                "rule": "每日 ≥5 条（≥2 带图）",
-                "value": "5/5",
-                "status": "ok",
-                "platform": "Threads",
-                "action": "post"
-              },
-              {
-                "id": "th-outbound",
-                "label": "Threads 热帖出站互动",
-                "rule": "每日 ≥5 条自然回复",
-                "value": "6/5",
-                "status": "ok",
-                "platform": "Threads",
-                "action": "outbound"
-              },
-              {
-                "id": "yt-all",
-                "label": "YouTube 评论 & Shorts",
-                "rule": "评论 ≥1/日 · Shorts 0 条",
-                "value": "评 4/1",
-                "status": "ok",
-                "platform": "YouTube",
-                "action": "ALL"
-              }
-            ]
-          },
-          {
-            "id": "community-web",
-            "title": "Discord 社群与全网提及",
-            "items": [
-              {
-                "id": "dc-share",
-                "label": "Discord #garage-talk 分享",
-                "rule": "每日 2 条（早安图+下班片）",
-                "value": "0/2",
-                "status": "miss",
-                "platform": "Discord",
-                "action": "share"
-              },
-              {
-                "id": "dc-poll",
-                "label": "Discord 每日原生投票",
-                "rule": "每日 1 条可点投票卡",
-                "value": "9/1",
-                "status": "ok",
-                "platform": "Discord",
-                "action": "community"
-              },
-              {
-                "id": "dc-study",
-                "label": "Discord #oedro-study 研究卡",
-                "rule": "每周 1–2 次产品/周边投票",
-                "value": "近7天 0 条",
-                "status": "low",
-                "platform": "Discord",
-                "action": "ALL"
-              },
-              {
-                "id": "dc-qa",
-                "label": "Discord 成员 Q&A / 工单",
-                "rule": "每日实时值守与领奖跟进",
-                "value": "已回 20 条",
-                "status": "ok",
-                "platform": "Discord",
-                "action": "reply"
-              },
-              {
-                "id": "fullweb-mention",
-                "label": "全网品牌提及响应",
-                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
-                "value": "已响 14",
-                "status": "ok",
-                "platform": "ALL",
-                "action": "outbound"
-              }
-            ]
-          }
-        ],
-        "cozeware_handoff": {
-          "status": "handoff",
-          "badge": "月底交出 · 不计日常缺口",
-          "posts_count": 7,
-          "discord_count": 2,
-          "total_count": 46,
-          "fullweb_pending": 2
-        }
-      }
-    },
     "2026-12-19": {
       "date": "2026-12-19",
       "is_today": false,
@@ -12155,7 +10732,7 @@
     "2026-12-30": {
       "date": "2026-12-30",
       "is_today": false,
-      "is_yesterday": true,
+      "is_yesterday": false,
       "total": 33,
       "brands": {
         "OEDRO": {
@@ -13049,8 +11626,8 @@
     },
     "2026-12-31": {
       "date": "2026-12-31",
-      "is_today": true,
-      "is_yesterday": false,
+      "is_today": false,
+      "is_yesterday": true,
       "total": 32,
       "brands": {
         "OEDRO": {
@@ -13886,6 +12463,733 @@
                 "rule": "每日实时值守与领奖跟进",
                 "value": "已回 1 条",
                 "status": "ok",
+                "platform": "Discord",
+                "action": "reply"
+              },
+              {
+                "id": "fullweb-mention",
+                "label": "全网品牌提及响应",
+                "rule": "Fullweb 巡查与回复 · 近巡 12-30",
+                "value": "待审 0",
+                "status": "idle",
+                "platform": "ALL",
+                "action": "outbound"
+              }
+            ]
+          }
+        ],
+        "cozeware_handoff": {
+          "status": "handoff",
+          "badge": "月底交出 · 不计日常缺口",
+          "posts_count": 0,
+          "discord_count": 0,
+          "total_count": 0,
+          "fullweb_pending": 2
+        }
+      }
+    },
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "is_today": true,
+      "is_yesterday": false,
+      "total": 0,
+      "brands": {
+        "OEDRO": {
+          "total": 0,
+          "target_total": 26,
+          "platforms": {
+            "Instagram": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 1,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {
+                "post": 1
+              },
+              "total": 0,
+              "target_total": 1,
+              "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "Facebook": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 1,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 1,
+              "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "X": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 5,
+                "outbound": 5,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 10,
+              "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "Threads": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 5,
+                "outbound": 5,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 10,
+              "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "YouTube": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 1,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 1,
+              "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "Discord": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 1,
+                "share": 2
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 3,
+              "status": "miss",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            }
+          },
+          "gaps": [
+            {
+              "platform": "Instagram",
+              "status": "miss",
+              "actual": 0,
+              "target": 1,
+              "missing": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 0,
+                  "target": 1
+                }
+              ],
+              "low": [],
+              "over": []
+            },
+            {
+              "platform": "Facebook",
+              "status": "miss",
+              "actual": 0,
+              "target": 1,
+              "missing": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 0,
+                  "target": 1
+                }
+              ],
+              "low": [],
+              "over": []
+            },
+            {
+              "platform": "X",
+              "status": "miss",
+              "actual": 0,
+              "target": 10,
+              "missing": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 0,
+                  "target": 5
+                },
+                {
+                  "action": "outbound",
+                  "label": "出站互动",
+                  "actual": 0,
+                  "target": 5
+                }
+              ],
+              "low": [],
+              "over": []
+            },
+            {
+              "platform": "Threads",
+              "status": "miss",
+              "actual": 0,
+              "target": 10,
+              "missing": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 0,
+                  "target": 5
+                },
+                {
+                  "action": "outbound",
+                  "label": "出站互动",
+                  "actual": 0,
+                  "target": 5
+                }
+              ],
+              "low": [],
+              "over": []
+            },
+            {
+              "platform": "YouTube",
+              "status": "miss",
+              "actual": 0,
+              "target": 1,
+              "missing": [
+                {
+                  "action": "outbound",
+                  "label": "出站互动",
+                  "actual": 0,
+                  "target": 1
+                }
+              ],
+              "low": [],
+              "over": []
+            },
+            {
+              "platform": "Discord",
+              "status": "miss",
+              "actual": 0,
+              "target": 3,
+              "missing": [
+                {
+                  "action": "community",
+                  "label": "原生投票",
+                  "actual": 0,
+                  "target": 1
+                },
+                {
+                  "action": "share",
+                  "label": "生活分享",
+                  "actual": 0,
+                  "target": 2
+                }
+              ],
+              "low": [],
+              "over": []
+            }
+          ]
+        },
+        "Cozeware": {
+          "total": 0,
+          "target_total": 0,
+          "platforms": {
+            "Instagram": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "IG Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "Facebook": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "FB Story": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "X": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "Threads": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "YouTube": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            },
+            "Discord": {
+              "counts": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "targets": {
+                "post": 0,
+                "outbound": 0,
+                "reply": 0,
+                "community": 0,
+                "share": 0
+              },
+              "max_targets": {},
+              "total": 0,
+              "target_total": 0,
+              "status": "idle",
+              "items": {
+                "post": [],
+                "outbound": [],
+                "reply": [],
+                "community": [],
+                "share": []
+              }
+            }
+          },
+          "gaps": []
+        }
+      },
+      "duty_checklist": {
+        "oedro_groups": [
+          {
+            "id": "feed-story",
+            "title": "主页与快拍",
+            "items": [
+              {
+                "id": "ig-feed",
+                "label": "IG 主页 Feed / Reel",
+                "rule": "每日 1 条 · 硬上限 1",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Instagram",
+                "action": "post"
+              },
+              {
+                "id": "ig-story",
+                "label": "IG Story 快拍",
+                "rule": "另算 · 建议 3–5 帧",
+                "value": "0 帧",
+                "status": "low",
+                "platform": "IG Story",
+                "action": "post"
+              },
+              {
+                "id": "fb-feed",
+                "label": "Facebook 主页",
+                "rule": "每日 1 条",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Facebook",
+                "action": "post"
+              },
+              {
+                "id": "fb-story",
+                "label": "FB Story 快拍",
+                "rule": "活动/日常同步",
+                "value": "按需",
+                "status": "idle",
+                "platform": "FB Story",
+                "action": "post"
+              }
+            ]
+          },
+          {
+            "id": "high-freq",
+            "title": "高频发文与出站互动",
+            "items": [
+              {
+                "id": "x-post",
+                "label": "X 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "post"
+              },
+              {
+                "id": "x-outbound",
+                "label": "X 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "X",
+                "action": "outbound"
+              },
+              {
+                "id": "th-post",
+                "label": "Threads 原创 / 转帖",
+                "rule": "每日 ≥5 条（≥2 带图）",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "Threads",
+                "action": "post"
+              },
+              {
+                "id": "th-outbound",
+                "label": "Threads 热帖出站互动",
+                "rule": "每日 ≥5 条自然回复",
+                "value": "0/5",
+                "status": "miss",
+                "platform": "Threads",
+                "action": "outbound"
+              },
+              {
+                "id": "yt-all",
+                "label": "YouTube 评论 & Shorts",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 0/1",
+                "status": "miss",
+                "platform": "YouTube",
+                "action": "ALL"
+              }
+            ]
+          },
+          {
+            "id": "community-web",
+            "title": "Discord 社群与全网提及",
+            "items": [
+              {
+                "id": "dc-share",
+                "label": "Discord #garage-talk 分享",
+                "rule": "每日 2 条（早安图+下班片）",
+                "value": "0/2",
+                "status": "miss",
+                "platform": "Discord",
+                "action": "share"
+              },
+              {
+                "id": "dc-poll",
+                "label": "Discord 每日原生投票",
+                "rule": "每日 1 条可点投票卡",
+                "value": "0/1",
+                "status": "miss",
+                "platform": "Discord",
+                "action": "community"
+              },
+              {
+                "id": "dc-study",
+                "label": "Discord #oedro-study 研究卡",
+                "rule": "每周 1–2 次产品/周边投票",
+                "value": "近7天 4 条",
+                "status": "ok",
+                "platform": "Discord",
+                "action": "ALL"
+              },
+              {
+                "id": "dc-qa",
+                "label": "Discord 成员 Q&A / 工单",
+                "rule": "每日实时值守与领奖跟进",
+                "value": "值守中",
+                "status": "idle",
                 "platform": "Discord",
                 "action": "reply"
               },
