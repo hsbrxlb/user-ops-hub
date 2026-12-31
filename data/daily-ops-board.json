@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T17:29:09+08:00",
+  "generated_at": "2026-12-31T17:44:42+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-31",
   "yesterday": "2026-12-30",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 561
+      "count": 563
     },
     {
       "id": "daily-ops-ledger",
@@ -13052,17 +13052,17 @@
       "date": "2026-12-31",
       "is_today": true,
       "is_yesterday": false,
-      "total": 30,
+      "total": 31,
       "brands": {
         "OEDRO": {
-          "total": 30,
+          "total": 31,
           "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
                 "post": 1,
                 "outbound": 0,
-                "reply": 0,
+                "reply": 1,
                 "community": 0,
                 "share": 0
               },
@@ -13076,23 +13076,30 @@
               "max_targets": {
                 "post": 1
               },
-              "total": 1,
+              "total": 2,
               "target_total": 1,
               "status": "ok",
               "items": {
                 "post": [
                   {
-                    "time": "15:36",
-                    "summary": "发布 IG 主页图文帖",
-                    "url": "https://www.instagram.com/oedroautoparts/p/Dhms4XyR5x3/",
+                    "time": "17:22",
+                    "summary": "发布 IG 主页单图实拍帖",
+                    "url": "https://www.instagram.com/oedroautoparts/p/Dhm5PanRtdQ/",
                     "source": "outbound-log",
-                    "screenshot": "assets/daily-board-shots/2026-12-31/oedro-instagram-ebd3d4ea54.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 507
+                    "screenshot": "assets/daily-board-shots/2026-12-31/oedro-instagram-2d8e6383eb.webp",
+                    "screenshot_w": 976,
+                    "screenshot_h": 604
                   }
                 ],
                 "outbound": [],
-                "reply": [],
+                "reply": [
+                  {
+                    "time": "17:24",
+                    "summary": "发送 IG 私信给 Gerson（`@onelife4wd`）通知 6 个月 Wrangler JL 脚垫长测故事上线官网博客（逐字发出：`your 6-month Wrangler JL story is live…",
+                    "url": "",
+                    "source": "outbound-log"
+                  }
+                ],
                 "community": [],
                 "share": []
               }
@@ -13215,8 +13222,8 @@
                     "url": "https://x.com/oedroautoparts/status/2138541014495461506",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-x-f8f9f809a1.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 507
+                    "screenshot_w": 598,
+                    "screenshot_h": 267
                   },
                   {
                     "time": "15:40",
@@ -13224,8 +13231,8 @@
                     "url": "https://x.com/oedroautoparts/status/2138540765186085312",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-x-0d46a3f55c.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 507
+                    "screenshot_w": 598,
+                    "screenshot_h": 291
                   },
                   {
                     "time": "15:39",
@@ -13233,8 +13240,8 @@
                     "url": "https://x.com/oedroautoparts/status/2138540499820814723",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-x-44e659f611.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 507
+                    "screenshot_w": 598,
+                    "screenshot_h": 599
                   },
                   {
                     "time": "15:38",
@@ -13242,8 +13249,8 @@
                     "url": "https://x.com/oedroautoparts/status/2138540208325066839",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-x-f50468a38a.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 507
+                    "screenshot_w": 598,
+                    "screenshot_h": 704
                   },
                   {
                     "time": "15:37",
@@ -13251,8 +13258,8 @@
                     "url": "https://x.com/oedroautoparts/status/2138539898084929946",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-x-073a0f2ecc.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 507
+                    "screenshot_w": 598,
+                    "screenshot_h": 815
                   }
                 ],
                 "outbound": [
@@ -13319,8 +13326,8 @@
                     "url": "https://www.threads.com/@oedroautoparts/post/DhmtzcglJ2N",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-threads-6269b12c01.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 507
+                    "screenshot_w": 639,
+                    "screenshot_h": 286
                   },
                   {
                     "time": "15:41",
@@ -13328,8 +13335,8 @@
                     "url": "https://www.threads.com/@oedroautoparts/post/DhmtqXaFJjU",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-threads-db675e4249.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 507
+                    "screenshot_w": 639,
+                    "screenshot_h": 174
                   },
                   {
                     "time": "15:40",
@@ -13337,8 +13344,8 @@
                     "url": "https://www.threads.com/@oedroautoparts/post/DhmtjVdFBdL",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-threads-11802282cb.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 507
+                    "screenshot_w": 639,
+                    "screenshot_h": 622
                   },
                   {
                     "time": "15:38",
@@ -13346,8 +13353,8 @@
                     "url": "https://www.threads.com/@oedroautoparts/post/Dhmtar_lN92",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-threads-a5de6d051f.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 507
+                    "screenshot_w": 639,
+                    "screenshot_h": 524
                   },
                   {
                     "time": "15:37",
@@ -13355,8 +13362,8 @@
                     "url": "https://www.threads.com/@oedroautoparts/post/DhmtR80lM98",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-threads-40fa79f0ac.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 507
+                    "screenshot_w": 639,
+                    "screenshot_h": 524
                   }
                 ],
                 "outbound": [
