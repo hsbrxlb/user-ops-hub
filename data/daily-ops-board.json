@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T18:42:05+08:00",
+  "generated_at": "2026-12-31T20:31:00+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-31",
   "yesterday": "2026-12-30",
@@ -223,7 +223,7 @@
       "id": "discord-engagement",
       "label": "Discord 日常波次",
       "ok": true,
-      "count": 47
+      "count": 48
     },
     {
       "id": "discord-reply-drain",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 563
+      "count": 564
     },
     {
       "id": "daily-ops-ledger",
@@ -261,7 +261,7 @@
     "max_width": 1200,
     "max_kb": 220,
     "retention_days": 14,
-    "attached_count": 54
+    "attached_count": 55
   },
   "days": {
     "2026-12-18": {
@@ -13051,10 +13051,10 @@
       "date": "2026-12-31",
       "is_today": true,
       "is_yesterday": false,
-      "total": 31,
+      "total": 32,
       "brands": {
         "OEDRO": {
-          "total": 31,
+          "total": 32,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -13448,7 +13448,7 @@
                 "outbound": 0,
                 "reply": 1,
                 "community": 2,
-                "share": 2
+                "share": 3
               },
               "targets": {
                 "post": 0,
@@ -13458,7 +13458,7 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 6,
+              "total": 7,
               "target_total": 3,
               "status": "ok",
               "items": {
@@ -13503,6 +13503,15 @@
                   }
                 ],
                 "share": [
+                  {
+                    "time": "20:30",
+                    "summary": "发送日常互动帖（wave1·周四清晨后窗山峰狗爪车贴随手拍）",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1588172618148872298",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2026-12-31/oedro-discord-1a721e053d.webp",
+                    "screenshot_w": 1152,
+                    "screenshot_h": 864
+                  },
                   {
                     "time": "16:36",
                     "summary": "发送 KOL 音视频分享（#garage-stories 红人实测：AskTheCarExperts 2021 Ford F-150 Lariat 180°旋转货箱侧边工具箱 OEIPSB-0009 + 全天候脚垫 OEIPFM-1280，带公开 YouTube 原链并号召全车型车友晒使用经历，未置顶）",
@@ -13848,7 +13857,7 @@
                 "id": "dc-share",
                 "label": "Discord #garage-talk 分享",
                 "rule": "每日 2 条（早安图+下班片）",
-                "value": "2/2",
+                "value": "3/2",
                 "status": "ok",
                 "platform": "Discord",
                 "action": "share"
