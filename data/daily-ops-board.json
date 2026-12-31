@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T17:04:44+08:00",
+  "generated_at": "2026-12-31T17:16:36+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-31",
   "yesterday": "2026-12-30",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 559
+      "count": 560
     },
     {
       "id": "daily-ops-ledger",
@@ -13052,10 +13052,10 @@
       "date": "2026-12-31",
       "is_today": true,
       "is_yesterday": false,
-      "total": 28,
+      "total": 29,
       "brands": {
         "OEDRO": {
-          "total": 28,
+          "total": 29,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -13441,7 +13441,7 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 1,
-                "community": 1,
+                "community": 2,
                 "share": 2
               },
               "targets": {
@@ -13452,7 +13452,7 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 4,
+              "total": 5,
               "target_total": 3,
               "status": "ok",
               "items": {
@@ -13467,6 +13467,12 @@
                   }
                 ],
                 "community": [
+                  {
+                    "time": "17:15",
+                    "summary": "发布深渊车灯双模概念研究主帖及原生可点击投票卡片（单选、1周、4选项）",
+                    "url": "https://discord.com/channels/1518518326551121980/1588122842975830168",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "15:33",
                     "summary": "发送每日原生可点击投票卡片",
@@ -13832,7 +13838,7 @@
                 "id": "dc-poll",
                 "label": "Discord 每日原生投票",
                 "rule": "每日 1 条可点投票卡",
-                "value": "1/1",
+                "value": "2/1",
                 "status": "ok",
                 "platform": "Discord",
                 "action": "community"
@@ -13841,7 +13847,7 @@
                 "id": "dc-study",
                 "label": "Discord #oedro-study 研究卡",
                 "rule": "每周 1–2 次产品/周边投票",
-                "value": "近7天 3 条",
+                "value": "近7天 4 条",
                 "status": "ok",
                 "platform": "Discord",
                 "action": "ALL"
