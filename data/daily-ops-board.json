@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T15:51:25+08:00",
+  "generated_at": "2026-12-31T16:37:32+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-31",
   "yesterday": "2026-12-30",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 558
+      "count": 559
     },
     {
       "id": "daily-ops-ledger",
@@ -13052,10 +13052,10 @@
       "date": "2026-12-31",
       "is_today": true,
       "is_yesterday": false,
-      "total": 27,
+      "total": 28,
       "brands": {
         "OEDRO": {
-          "total": 27,
+          "total": 28,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -13442,7 +13442,7 @@
                 "outbound": 0,
                 "reply": 1,
                 "community": 1,
-                "share": 1
+                "share": 2
               },
               "targets": {
                 "post": 0,
@@ -13452,9 +13452,9 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 3,
+              "total": 4,
               "target_total": 3,
-              "status": "low",
+              "status": "ok",
               "items": {
                 "post": [],
                 "outbound": [],
@@ -13479,6 +13479,12 @@
                 ],
                 "share": [
                   {
+                    "time": "16:36",
+                    "summary": "发送 KOL 音视频分享（#garage-stories 红人实测：AskTheCarExperts 2021 Ford F-150 Lariat 180°旋转货箱侧边工具箱 OEIPSB-0009 + 全天候脚垫 O…",
+                    "url": "https://discord.com/channels/1518518326551121980/1552631507993231521/1588113699816874075",
+                    "source": "outbound-log"
+                  },
+                  {
                     "time": "06:30",
                     "summary": "发送日常互动帖（wave3·周四晚高峰歌单：Bob Seger - Turn The Page）",
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587961163466145894",
@@ -13488,24 +13494,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 3,
-              "target": 3,
-              "missing": [],
-              "low": [
-                {
-                  "action": "share",
-                  "label": "生活分享",
-                  "actual": 1,
-                  "target": 2
-                }
-              ],
-              "over": []
-            }
-          ]
+          "gaps": []
         },
         "Cozeware": {
           "total": 0,
@@ -13834,8 +13823,8 @@
                 "id": "dc-share",
                 "label": "Discord #garage-talk 分享",
                 "rule": "每日 2 条（早安图+下班片）",
-                "value": "1/2",
-                "status": "low",
+                "value": "2/2",
+                "status": "ok",
                 "platform": "Discord",
                 "action": "share"
               },
