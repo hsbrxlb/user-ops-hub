@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T16:37:32+08:00",
+  "generated_at": "2026-12-31T17:04:44+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-31",
   "yesterday": "2026-12-30",
@@ -258,8 +258,8 @@
       "post",
       "share"
     ],
-    "max_width": 720,
-    "max_kb": 80,
+    "max_width": 1200,
+    "max_kb": 220,
     "retention_days": 14,
     "attached_count": 52
   },
@@ -11216,8 +11216,8 @@
                     "url": "",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-29/oedro-ig-story-afe92ec02b.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 1280
+                    "screenshot_w": 1080,
+                    "screenshot_h": 1920
                   },
                   {
                     "time": "11:24",
@@ -11299,8 +11299,8 @@
                     "url": "",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-29/oedro-fb-story-cc3e9f9633.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 1280
+                    "screenshot_w": 1080,
+                    "screenshot_h": 1920
                   }
                 ],
                 "outbound": [],
@@ -11661,8 +11661,8 @@
                     "url": "https://discord.com/channels/1518518326551121980/1587471731290022109",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-29/oedro-discord-465d19a854.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 724
+                    "screenshot_w": 766,
+                    "screenshot_h": 770
                   },
                   {
                     "time": "06:30",
@@ -11676,8 +11676,8 @@
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587206200234090548",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-29/oedro-discord-10c2e6f3a0.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 900
+                    "screenshot_w": 1152,
+                    "screenshot_h": 1440
                   }
                 ],
                 "share": [
@@ -11687,8 +11687,8 @@
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587449230040236157",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-29/oedro-discord-c574d86dd9.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 540
+                    "screenshot_w": 1152,
+                    "screenshot_h": 864
                   },
                   {
                     "time": "01:30",
@@ -11972,8 +11972,8 @@
                     "url": "https://discord.com/channels/1485563726449868852/1485811028158709831/1587206442107015300",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-29/cozeware-discord-ffff160d0a.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 900
+                    "screenshot_w": 1152,
+                    "screenshot_h": 1440
                   }
                 ],
                 "share": [
@@ -12562,8 +12562,8 @@
                     "url": "https://discord.com/channels/1518518326551121980/1518850161827123280/1587673286542622773",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-30/oedro-discord-655592d0e8.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 789
+                    "screenshot_w": 1200,
+                    "screenshot_h": 1315
                   }
                 ],
                 "outbound": [],
@@ -12588,8 +12588,8 @@
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587777265717215354",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-30/oedro-discord-d148676536.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 374
+                    "screenshot_w": 1200,
+                    "screenshot_h": 624
                   }
                 ],
                 "share": [
@@ -12599,8 +12599,8 @@
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1587777005653459028",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-30/oedro-discord-b721c9fbdc.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 540
+                    "screenshot_w": 1152,
+                    "screenshot_h": 864
                   }
                 ]
               }
@@ -12870,8 +12870,8 @@
                     "url": "https://discord.com/channels/1485563726449868852/1487011493726654534/1587715958712311881",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-30/cozeware-discord-4c7f966b78.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 147
+                    "screenshot_w": 1197,
+                    "screenshot_h": 243
                   }
                 ],
                 "outbound": [],
@@ -13151,8 +13151,8 @@
                     "url": "https://www.facebook.com/61560226375409/posts/122235181454340879",
                     "source": "manual-ledger",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-facebook-6a69590c5c.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 507
+                    "screenshot_w": 701,
+                    "screenshot_h": 657
                   }
                 ],
                 "outbound": [],
@@ -13473,8 +13473,8 @@
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1588097808777355365",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-discord-9b6d6303b1.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 374
+                    "screenshot_w": 497,
+                    "screenshot_h": 381
                   }
                 ],
                 "share": [
