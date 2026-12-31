@@ -2,7 +2,6 @@
 (() => {
   const DATA_URL = 'data/daily-ops-board.json';
   const els = {
-    clock: document.getElementById('dob-clock'),
     dates: document.getElementById('dob-dates'),
     brands: document.getElementById('dob-brands'),
     error: document.getElementById('dob-error'),
@@ -442,13 +441,10 @@
       state.data = data;
       // ALWAYS default to the latest available date
       state.selectedDate = (data.dates && data.dates[data.dates.length - 1]) || data.today || data.default_date;
-      const gen = String(data.generated_at || '').replace('T', ' ').slice(5, 16);
-      els.clock.textContent = `更新于 ${gen}（北京时间） · 自动同步`;
       els.app.hidden = false;
       bindEvents();
       renderAll();
     } catch (err) {
-      els.clock.textContent = '数据读取失败';
       els.error.textContent = `无法加载社媒/社群每日看板数据（${err.message}），请刷新重试。`;
       els.error.hidden = false;
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T18:38:15+08:00",
+  "generated_at": "2026-12-31T18:42:05+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-31",
   "yesterday": "2026-12-30",
@@ -299,19 +299,19 @@
                 "post": [
                   {
                     "time": "17:24",
-                    "summary": "误发：Business Suite 发帖框把上一条 Facebook 版同时发到了 OEDRO Instagram（发帖框显示只选了 Facebook，实际同步了；配文含可见的 discord.gg 链接，和正式 In…",
+                    "summary": "误发：Business Suite 发帖框把上一条 Facebook 版同时发到了 OEDRO Instagram（发帖框显示只选了 Facebook，实际同步了；配文含可见的 discord.gg 链接，和正式 Instagram 帖重复）",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:19",
-                    "summary": "OEDRO Instagram 开奖帖（草稿原文 + 已审的 oedro-g4 开奖底图「Winners are in.」，不叠账号；发帖框里把「同步发到 Threads」关掉）",
+                    "summary": "OEDRO Instagram 开奖帖",
                     "url": "https://www.instagram.com/p/DhFaqOwh2a8/",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:24",
-                    "summary": "Pack your gear, close the cover, and hit the road. Where's your next winter adventure? 🏔️ Join our Discord co…",
+                    "summary": "Pack your gear, close the cover, and hit the road. Where's your next winter adventure? 🏔️ Join our Discord community through the link in bio!",
                     "url": "https://www.instagram.com/p/DhFNfyaGBIS/",
                     "source": "post-tracker"
                   }
@@ -319,19 +319,19 @@
                 "outbound": [
                   {
                     "time": "21:04",
-                    "summary": "Instagram 提及帖评论：campground dirt and sandy shoes are a tough test, so months later and still going is a nice u…",
+                    "summary": "Instagram 提及帖评论：campground dirt and sandy shoes are a tough test, so months later and still going is a nice update. safe roads to the whole crew.",
                     "url": "https://www.instagram.com/p/DhDfwbfRg4b/c/18118043411140189/",
                     "source": "outbound-log"
                   },
                   {
                     "time": "20:50",
-                    "summary": "Instagram 提及帖评论：\"random little treasures\" is the line that got us. here's to a tougher week for the crumb pat…",
+                    "summary": "Instagram 提及帖评论：\"random little treasures\" is the line that got us. here's to a tougher week for the crumb patrol.",
                     "url": "https://www.instagram.com/p/DhBcYvLRvjU/c/18148910125609730/",
                     "source": "outbound-log"
                   },
                   {
                     "time": "20:39",
-                    "summary": "Instagram 提及帖评论：\"held up well\" is about the best review a floor mat can get. hope the Tacoma keeps it that wa…",
+                    "summary": "Instagram 提及帖评论：\"held up well\" is about the best review a floor mat can get. hope the Tacoma keeps it that way.",
                     "url": "https://www.instagram.com/p/DhCaJtFh9VJ/c/18082850612748542/",
                     "source": "outbound-log"
                   },
@@ -343,7 +343,7 @@
                   },
                   {
                     "time": "18:40",
-                    "summary": "更正：18:3x 那次 OEDRO Instagram 点赞 thatmodernlife 时脚本点到了博主自己的一条评论（PS: Use code MODERN…），已取消该评论赞，并改点帖子本身；脚本 ig.mjs…",
+                    "summary": "更正：18:3x 那次 OEDRO Instagram 点赞 thatmodernlife 时脚本点到了博主自己的一条评论（PS: Use code MODERN…），已取消该评论赞，并改点帖子本身；脚本 ig.mjs 已改为只认帖子心形",
                     "url": "https://www.instagram.com/thatmodernlife/reel/DhBcYvLRvjU/",
                     "source": "outbound-log"
                   },
@@ -375,7 +375,7 @@
                 "reply": [
                   {
                     "time": "17:43",
-                    "summary": "中奖私信（草稿原文，{name} 换成账号名）：Hi ashleysnativedesigns, congratulations, you're one of our 3 winners! Join our Disco…",
+                    "summary": "中奖私信：Hi ashleysnativedesigns, congratulations, you're one of our 3 winners! Join our Discord at and open a ticket in the ticket channel with your entry account, full name and U.S.",
                     "url": "",
                     "source": "outbound-log"
                   }
@@ -434,13 +434,13 @@
                 "post": [
                   {
                     "time": "17:24",
-                    "summary": "Our giveaway winners are in! The 3 Carhartt beanies go to mountaindewwooke and ashleysnativedesigns on Instag…",
+                    "summary": "Our giveaway winners are in! The 3 Carhartt beanies go to mountaindewwooke and ashleysnativedesigns on Instagram, and cneat5 on X. Congrats! Thank you to everyone who joined.",
                     "url": "https://www.facebook.com/270866812786036",
                     "source": "post-tracker"
                   },
                   {
                     "time": "17:24",
-                    "summary": "OEDRO Facebook 开奖帖（草稿原文 + 同图）",
+                    "summary": "OEDRO Facebook 开奖帖",
                     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0wti6nRwPgWjWRZ3d8b1CqWvVM6rLbvMXYDDTrEedX3fY7rW3DNLhhP2Jdje7bC7nl&id=61560226375409",
                     "source": "outbound-log"
                   }
@@ -501,19 +501,19 @@
                 "post": [
                   {
                     "time": "17:17",
-                    "summary": "From late-night trails and camping to outdoor work and unexpected stops, a little extra light goes a long way…",
+                    "summary": "From late-night trails and camping to outdoor work and unexpected stops, a little extra light goes a long way. How do you use yours? Join our Discord community. Link in bio!",
                     "url": "https://x.com/oedroautoparts/status/2133854245858443667",
                     "source": "post-tracker"
                   },
                   {
                     "time": "17:16",
-                    "summary": "Cold nights, snowy trails, and more adventures ahead. ❄️ Share your winter adventures in our Discord communit…",
+                    "summary": "Cold nights, snowy trails, and more adventures ahead. ❄️ Share your winter adventures in our Discord community. Link in bio!",
                     "url": "https://x.com/oedroautoparts/status/2133853854156369969",
                     "source": "post-tracker"
                   },
                   {
                     "time": "17:16",
-                    "summary": "Sometimes, the smallest upgrades make the biggest difference. 💡 Show us your lighting setup on Discord. Link…",
+                    "summary": "Sometimes, the smallest upgrades make the biggest difference. 💡 Show us your lighting setup on Discord. Link in bio!",
                     "url": "https://x.com/oedroautoparts/status/2133853985975218549",
                     "source": "post-tracker"
                   },
@@ -525,7 +525,7 @@
                   },
                   {
                     "time": "17:09",
-                    "summary": "第 2 轮开奖帖（X 主帖，纯文字）：giveaway winners are in! our 3 Carhartt beanies go to @cneat5, plus mountaindewwooke and a…",
+                    "summary": "第 2 轮开奖帖（X 主帖，纯文字）：giveaway winners are in! our 3 Carhartt beanies go to @cneat5, plus mountaindewwooke and ashleysnativedesigns on Instagram. congrats!",
                     "url": "https://x.com/oedroautoparts/status/2133852103256985655",
                     "source": "outbound-log"
                   }
@@ -533,13 +533,13 @@
                 "outbound": [
                   {
                     "time": "12:28",
-                    "summary": "热帖评论（chat）：a bug with the engine over the drive wheels grips better than anyone expects. the expensive suspen…",
+                    "summary": "热帖评论（chat）：a bug with the engine over the drive wheels grips better than anyone expects. the expensive suspension may need a pep talk.",
                     "url": "https://x.com/oedroautoparts/status/2133781337735905535",
                     "source": "outbound-log"
                   },
                   {
                     "time": "12:24",
-                    "summary": "热帖评论（chat）：5 or 6 calls and an all-night drive to fix a late delivery. Johnny earned that tip, and a long sle…",
+                    "summary": "热帖评论（chat）：5 or 6 calls and an all-night drive to fix a late delivery. Johnny earned that tip, and a long sleep once he's home for Christmas.",
                     "url": "https://x.com/oedroautoparts/status/2133780366058238227",
                     "source": "outbound-log"
                   },
@@ -557,55 +557,55 @@
                   },
                   {
                     "time": "03:26",
-                    "summary": "热帖评论（chat）：that little white pickup under the wing is doing its best out there. airport ground trucks work ha…",
+                    "summary": "热帖评论（chat）：that little white pickup under the wing is doing its best out there. airport ground trucks work harder than most of us and deserve a victory lap.",
                     "url": "https://x.com/oedroautoparts/status/2133645058851369066",
                     "source": "outbound-log"
                   },
                   {
                     "time": "03:20",
-                    "summary": "热帖评论（btw）：a body on frame Audi is going to start some very polite arguments at the trailhead. oh btw, we're g…",
+                    "summary": "热帖评论（btw）：a body on frame Audi is going to start some very polite arguments at the trailhead.",
                     "url": "https://x.com/oedroautoparts/status/2133643492421517782",
                     "source": "outbound-log"
                   },
                   {
                     "time": "03:12",
-                    "summary": "热帖评论（btw）：yes please. park them side by side at one trailhead and let the comments sort it out. oh btw, we're…",
+                    "summary": "热帖评论（btw）：yes please. park them side by side at one trailhead and let the comments sort it out. oh btw, we're giving away 3 Carhartt beanies to truck folks, here's the post",
                     "url": "https://x.com/oedroautoparts/status/2133641565981827343",
                     "source": "outbound-log"
                   },
                   {
                     "time": "03:10",
-                    "summary": "热帖评论（btw）：cold glass plus hot water never ends well, a scraper and 5 patient minutes always does. oh btw, we'…",
+                    "summary": "热帖评论（btw）：cold glass plus hot water never ends well, a scraper and 5 patient minutes always does.",
                     "url": "https://x.com/oedroautoparts/status/2133638443737722920",
                     "source": "outbound-log"
                   },
                   {
                     "time": "03:05",
-                    "summary": "热帖评论（chat）：\"pull over and let it by\" might be the best driving advice in this whole post. appreciate the Haye…",
+                    "summary": "热帖评论（chat）：\"pull over and let it by\" might be the best driving advice in this whole post.",
                     "url": "https://x.com/oedroautoparts/status/2133639750808682847",
                     "source": "outbound-log"
                   },
                   {
                     "time": "02:55",
-                    "summary": "热帖评论（chat）：fingers crossed on that paycheck. a loaded 4Runner under the tree is a strong move, and the first…",
+                    "summary": "热帖评论（chat）：fingers crossed on that paycheck. a loaded 4Runner under the tree is a strong move, and the first mud puddle is already waiting for it.",
                     "url": "https://x.com/oedroautoparts/status/2133637111425409229",
                     "source": "outbound-log"
                   },
                   {
                     "time": "02:48",
-                    "summary": "热帖评论（chat）：dad's truck has a built in cool factor, no question. bet the seat is still set for him and the rad…",
+                    "summary": "热帖评论（chat）：dad's truck has a built in cool factor, no question. bet the seat is still set for him and the radio is still on his station.",
                     "url": "https://x.com/oedroautoparts/status/2133635524820939173",
                     "source": "outbound-log"
                   },
                   {
                     "time": "02:44",
-                    "summary": "热帖评论（btw）：the Power Wagon wish list never gets shorter, does it. oh btw, we're giving away 3 Carhartt beanies…",
+                    "summary": "热帖评论（btw）：the Power Wagon wish list never gets shorter, does it. oh btw, we're giving away 3 Carhartt beanies if you want in on something while you wait, here's the post",
                     "url": "https://x.com/oedroautoparts/status/2133634345835569253",
                     "source": "outbound-log"
                   },
                   {
                     "time": "02:39",
-                    "summary": "热帖评论（chat）：the 3 pedal anti theft system still beats any alarm. nobody's getting far in that Cummins without…",
+                    "summary": "热帖评论（chat）：the 3 pedal anti theft system still beats any alarm. nobody's getting far in that Cummins without finding the clutch.",
                     "url": "https://x.com/oedroautoparts/status/2133632994191819051",
                     "source": "outbound-log"
                   }
@@ -613,7 +613,7 @@
                 "reply": [
                   {
                     "time": "17:12",
-                    "summary": "回复中奖人 cneat5 的评论「Looking forward to it!」：congrats, you're one of our 3 winners! join our Discord at and open…",
+                    "summary": "回复中奖人 cneat5 的评论「Looking forward to it!」：congrats, you're one of our 3 winners! join our Discord at and open a ticket in the ticket channel to claim it 🏁（X 私信要口令，没走私信，按草稿只发公开回复）",
                     "url": "https://x.com/oedroautoparts/status/2133852805693862202",
                     "source": "outbound-log"
                   }
@@ -645,31 +645,31 @@
                 "post": [
                   {
                     "time": "20:44",
-                    "summary": "Cold nights, snowy trails, and more adventures ahead. ❄️ Share your winter adventures in our Discord communit…",
+                    "summary": "Cold nights, snowy trails, and more adventures ahead. ❄️ Share your winter adventures in our Discord community. Link in bio!",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhFyCzElOvs",
                     "source": "post-tracker"
                   },
                   {
                     "time": "20:44",
-                    "summary": "Sometimes, the smallest upgrades make the biggest difference. 💡 Show us your lighting setup on Discord. Link…",
+                    "summary": "Sometimes, the smallest upgrades make the biggest difference. 💡 Show us your lighting setup on Discord. Link in bio!",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhFyFOZFHMe",
                     "source": "post-tracker"
                   },
                   {
                     "time": "20:44",
-                    "summary": "From late-night trails and camping to outdoor work and unexpected stops, a little extra light goes a long way…",
+                    "summary": "From late-night trails and camping to outdoor work and unexpected stops, a little extra light goes a long way. How do you use yours? Join our Discord community. Link in bio!",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhFyICUlL9q",
                     "source": "post-tracker"
                   },
                   {
                     "time": "17:13",
-                    "summary": "giveaway winners are in! our 3 Carhartt beanies go to mountaindewwooke and ashleysnativedesigns on Instagram,…",
+                    "summary": "giveaway winners are in! our 3 Carhartt beanies go to mountaindewwooke and ashleysnativedesigns on Instagram, and cneat5 on X. congrats, and thank you to everyone who joined!",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhFZ7y8lJkc",
                     "source": "post-tracker"
                   },
                   {
                     "time": "15:25",
-                    "summary": "Pack your gear, close the cover, and hit the road. Where's your next winter adventure? 🏔️ Join our Discord co…",
+                    "summary": "Pack your gear, close the cover, and hit the road. Where's your next winter adventure? 🏔️ Join our Discord community through the link in bio!",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhFNg8pmLR3",
                     "source": "post-tracker"
                   }
@@ -695,19 +695,19 @@
                   },
                   {
                     "time": "03:00",
-                    "summary": "热帖评论（chat）：bringing your own road along is the most stubborn fix ever. somewhere an engineer said fine, we'll…",
+                    "summary": "热帖评论（chat）：bringing your own road along is the most stubborn fix ever. somewhere an engineer said fine, we'll lay it ourselves, and everybody just went with it.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhD4VCJFN8K",
                     "source": "outbound-log"
                   },
                   {
                     "time": "02:52",
-                    "summary": "热帖评论（chat）：that truck has talked more than a few not a truck guys into a maybe. the sound alone does half the…",
+                    "summary": "热帖评论（chat）：that truck has talked more than a few not a truck guys into a maybe. the sound alone does half the selling.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhD3VT-lKmi",
                     "source": "outbound-log"
                   },
                   {
                     "time": "02:45",
-                    "summary": "热帖评论（chat）：congrats! the best truck purchases are the ones you didn't strictly need. enjoy the first drive wi…",
+                    "summary": "热帖评论（chat）：congrats! the best truck purchases are the ones you didn't strictly need. enjoy the first drive with the seat all the way back and the radio too loud.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhD2jWmFJ8B",
                     "source": "outbound-log"
                   }
@@ -753,13 +753,13 @@
                   },
                   {
                     "time": "21:50",
-                    "summary": "YouTube 提及视频点赞加评论：gerson, thanks for telling it straight after six months of mud and sand. the Rubicon cargo…",
+                    "summary": "YouTube 提及视频点赞加评论：gerson, thanks for telling it straight after six months of mud and sand. the Rubicon cargo mat notes and the JK ask in the comments are going to the team.",
                     "url": "https://www.youtube.com/watch?v=q2sy50RImrE&lc=UgxdEfHt1zz4OWSo6iB4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "21:50",
-                    "summary": "YouTube 提及视频点赞加评论：carlos, thanks for putting the mats in your Ram 2500 on video. glad they landed well in the…",
+                    "summary": "YouTube 提及视频点赞加评论：carlos, thanks for putting the mats in your Ram 2500 on video. glad they landed well in the truck.",
                     "url": "https://www.youtube.com/watch?v=d5qMpDaNnvY&lc=UgwUZgRwEAR6K441XLZ4AaABAg",
                     "source": "outbound-log"
                   }
@@ -792,13 +792,13 @@
                 "post": [
                   {
                     "time": "17:41",
-                    "summary": "OEDRO Discord 开奖公告（草稿原文 + 同图，不 @ 人，没有 @everyone）",
+                    "summary": "OEDRO Discord 开奖公告",
                     "url": "https://discord.com/channels/1518518326551121980/1518850245834834060/1583418869547270156",
                     "source": "outbound-log"
                   },
                   {
                     "time": "01:00",
-                    "summary": "图文消息：「ok somebody got a little carried away with the amber 😅 if you could only keep one set of lights on this…",
+                    "summary": "图文消息：「ok somebody got a little carried away with the amber 😅 if you could only keep one set of lights on this truck, which one stays?」附 oedro-lamp-truck-1.jpg",
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1583167043782316293",
                     "source": "outbound-log"
                   }
@@ -825,7 +825,7 @@
                   },
                   {
                     "time": "21:41",
-                    "summary": "Discord 领奖工单回复 OEDRO 疑似中奖者 mattrooke777（Instagram 私信里的 Rooke，他 21:04 在 ticket-223 自报「won the giveaway for the…",
+                    "summary": "Discord 领奖工单回复 OEDRO 疑似中奖者 mattrooke777（Instagram 私信里的 Rooke，他 21:04 在 ticket-223 自报「won the giveaway for the hat on Instagram」；IG 私信里他只点了赞没回 Discord 名）",
                     "url": "https://discord.com/channels/1518518326551121980/1583446506705260544/1583479294217429024",
                     "source": "outbound-log"
                   },
@@ -843,7 +843,7 @@
                   },
                   {
                     "time": "20:19",
-                    "summary": "Discord 领奖工单回复 OEDRO 中奖者 cneat5（Discord 名 poolec4，X 资料名 Chris Poole，工单里自报 cneat5 on X 并给了姓名和地址，地址不记）：「hey Chr…",
+                    "summary": "Discord 领奖工单回复 OEDRO 中奖者 cneat5（Discord 名 poolec4，X 资料名 Chris Poole，工单里自报 cneat5 on X 并给了姓名和地址，地址不记）",
                     "url": "https://discord.com/channels/1518518326551121980/1583446753758158903/1583458632270614648",
                     "source": "outbound-log"
                   },
@@ -855,7 +855,7 @@
                   },
                   {
                     "time": "16:50",
-                    "summary": "回复 gothicfuzzball 的「5ft, TRD Sport」。2024-2026 Tacoma 低矮盒盖按 5ft 和 deck rail 列适配，但所有页面都没提电动尾门，已再请 Vincent 核这一项并…",
+                    "summary": "回复 gothicfuzzball 的「5ft, TRD Sport」。2024-2026 Tacoma 低矮盒盖按 5ft 和 deck rail 列适配，但所有页面都没提电动尾门，已再请 Vincent 核这一项并问他是不是原厂电动尾门",
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1583406135510175916",
                     "source": "outbound-log"
                   },
@@ -1048,13 +1048,13 @@
                 "post": [
                   {
                     "time": "23:41",
-                    "summary": "Cold mornings, hot afternoons, and everything in between. With COZEWARE mini-split, your comfort doesn't have…",
+                    "summary": "Cold mornings, hot afternoons, and everything in between. With COZEWARE mini-split, your comfort doesn't have to change with the seasons. What's your ideal indoor temperature?",
                     "url": "https://www.instagram.com/p/DhGGVWxpPr6/",
                     "source": "post-tracker"
                   },
                   {
                     "time": "17:28",
-                    "summary": "Cozeware Instagram 开奖帖（草稿原文 + cozeware-g4 开奖底图，不叠账号；同步到 Threads 的开关本来就是关的）",
+                    "summary": "Cozeware Instagram 开奖帖",
                     "url": "https://www.instagram.com/p/DhFbq-ApzDJ/",
                     "source": "outbound-log"
                   }
@@ -1062,13 +1062,13 @@
                 "outbound": [
                   {
                     "time": "20:57",
-                    "summary": "Instagram 提及帖评论：how-to videos are the ones people bookmark before they pick up a drill. glad our mini split m…",
+                    "summary": "Instagram 提及帖评论：how-to videos are the ones people bookmark before they pick up a drill. glad our mini split made it onto your channel.",
                     "url": "https://www.instagram.com/p/DhEotrBgZFL/c/18082961168754090/",
                     "source": "outbound-log"
                   },
                   {
                     "time": "20:46",
-                    "summary": "Instagram 提及帖评论：unboxing on the lawn with cardboard everywhere is how it all starts. hope the house felt grea…",
+                    "summary": "Instagram 提及帖评论：unboxing on the lawn with cardboard everywhere is how it all starts. hope the house felt great by the end of the day.",
                     "url": "https://www.instagram.com/p/Dg3c2hXyr1l/c/18104563319400588/",
                     "source": "outbound-log"
                   },
@@ -1100,7 +1100,7 @@
                 "reply": [
                   {
                     "time": "17:53",
-                    "summary": "回复 jimmy sides（jimsides42）的私信（他 12-17 问「Who won the ugg b l ankwts」，12-18 又问「Who won. I didnt see any announc…",
+                    "summary": "回复 jimmy sides（jimsides42）的私信（他 12-17 问「Who won the ugg b l ankwts」，12-18 又问「Who won.",
                     "url": "https://www.instagram.com/direct/t/107506630757135/",
                     "source": "outbound-log"
                   }
@@ -1159,7 +1159,7 @@
                 "post": [
                   {
                     "time": "17:37",
-                    "summary": "Cozeware Facebook 开奖帖（草稿原文 + 同图；发前把默认勾选的 Instagram、3 个 Facebook 小组都取消，也关掉「分享到 Facebook 快拍」，只发 Cozeware 主页）",
+                    "summary": "Cozeware Facebook 开奖帖",
                     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid036N9rVyhx5Dve3FSzHHzevQ8MBTBjfHN64FUeUpaskRuufqyGN6uJcYWvYPSx5BVql&id=61584247498045",
                     "source": "outbound-log"
                   }
@@ -1239,13 +1239,13 @@
                   },
                   {
                     "time": "12:26",
-                    "summary": "热帖评论（chat）：5 minutes to fix a misaligned bracket is a win on any first project. thanks for the kind words, an…",
+                    "summary": "热帖评论（chat）：5 minutes to fix a misaligned bracket is a win on any first project. thanks for the kind words, and for filming the whole thing.",
                     "url": "https://x.com/cozewareac/status/2133780793805967512",
                     "source": "outbound-log"
                   },
                   {
                     "time": "12:22",
-                    "summary": "热帖评论（chat）：big ceilings are supposed to feel cold, and then mid century lofts go and pull off cozy anyway. wa…",
+                    "summary": "热帖评论（chat）：big ceilings are supposed to feel cold, and then mid century lofts go and pull off cozy anyway. warm wood must do a lot of the work.",
                     "url": "https://x.com/cozewareac/status/2133779724073865518",
                     "source": "outbound-log"
                   },
@@ -1257,7 +1257,7 @@
                   },
                   {
                     "time": "12:16",
-                    "summary": "热帖评论（chat）：a pharmacist for the chemistry corrections and a laser thermometer for the drafts. that 1961 house…",
+                    "summary": "热帖评论（chat）：a pharmacist for the chemistry corrections and a laser thermometer for the drafts. that 1961 house is well staffed.",
                     "url": "https://x.com/cozewareac/status/2133778199679254776",
                     "source": "outbound-log"
                   },
@@ -1275,49 +1275,49 @@
                   },
                   {
                     "time": "04:47",
-                    "summary": "热帖评论（chat）：warm sunshine on your own land and zero traffic noise sounds like a morning where the rooster is t…",
+                    "summary": "热帖评论（chat）：warm sunshine on your own land and zero traffic noise sounds like a morning where the rooster is the only alarm clock.",
                     "url": "https://x.com/cozewareac/status/2133665150335160328",
                     "source": "outbound-log"
                   },
                   {
                     "time": "04:38",
-                    "summary": "热帖评论（chat）：one knob that's a thermostat, a dimmer and a printer chamber boss makes the average pile of remote…",
+                    "summary": "热帖评论（chat）：one knob that's a thermostat, a dimmer and a printer chamber boss makes the average pile of remotes look pretty lazy.",
                     "url": "https://x.com/cozewareac/status/2133662947134341161",
                     "source": "outbound-log"
                   },
                   {
                     "time": "04:32",
-                    "summary": "热帖评论（chat）：central skylight plus room for the whole family sounds like a house where everyone still ends up i…",
+                    "summary": "热帖评论（chat）：central skylight plus room for the whole family sounds like a house where everyone still ends up in the kitchen.",
                     "url": "https://x.com/cozewareac/status/2133661394776240142",
                     "source": "outbound-log"
                   },
                   {
                     "time": "04:25",
-                    "summary": "热帖评论（chat）：nothing makes a sleet forecast more dramatic than a window unit playing the drum section. here's h…",
+                    "summary": "热帖评论（chat）：nothing makes a sleet forecast more dramatic than a window unit playing the drum section. here's hoping it stays just rain.",
                     "url": "https://x.com/cozewareac/status/2133659592714564033",
                     "source": "outbound-log"
                   },
                   {
                     "time": "04:18",
-                    "summary": "热帖评论（chat）：that space heater has clearly been voted best seat in the house by someone with excellent taste in…",
+                    "summary": "热帖评论（chat）：that space heater has clearly been voted best seat in the house by someone with excellent taste in toasty spots.",
                     "url": "https://x.com/cozewareac/status/2133657960840925589",
                     "source": "outbound-log"
                   },
                   {
                     "time": "04:08",
-                    "summary": "热帖评论（chat）：thermometers just announce the bad news to the whole room, while the thermostat at least gets to q…",
+                    "summary": "热帖评论（chat）：thermometers just announce the bad news to the whole room, while the thermostat at least gets to quietly do something about it.",
                     "url": "https://x.com/cozewareac/status/2133655438914941032",
                     "source": "outbound-log"
                   },
                   {
                     "time": "03:52",
-                    "summary": "热帖评论（chat）：slow mornings, comfy clothes, phone on silent: what's not to love? a bedroom that isn't stuffy onl…",
+                    "summary": "热帖评论（chat）：slow mornings, comfy clothes, phone on silent: what's not to love? a bedroom that isn't stuffy only helps the cause.",
                     "url": "https://x.com/cozewareac/status/2133651323828756981",
                     "source": "outbound-log"
                   },
                   {
                     "time": "03:44",
-                    "summary": "热帖评论（chat）：a smol blanket monster greeting mommy at the door sounds like the best welcome home party. the sof…",
+                    "summary": "热帖评论（chat）：a smol blanket monster greeting mommy at the door sounds like the best welcome home party. the sofa never stood a chance.",
                     "url": "https://x.com/cozewareac/status/2133649386899218599",
                     "source": "outbound-log"
                   },
@@ -1329,7 +1329,7 @@
                   },
                   {
                     "time": "03:29",
-                    "summary": "热帖评论（chat）：a laser thermometer in a 1961 house is basically a treasure map to every sneaky cold spot. the wee…",
+                    "summary": "热帖评论（chat）：a laser thermometer in a 1961 house is basically a treasure map to every sneaky cold spot. the weekend hunt sounds like fun.",
                     "url": "https://x.com/cozewareac/status/2133645510208827522",
                     "source": "outbound-log"
                   },
@@ -1380,19 +1380,19 @@
                 "post": [
                   {
                     "time": "23:42",
-                    "summary": "The weather outside can do whatever it wants. We're keeping things comfortable inside. Speaking of comfort, w…",
+                    "summary": "The weather outside can do whatever it wants. We're keeping things comfortable inside. Speaking of comfort, what's your go-to thermostat setting?",
                     "url": "https://www.threads.com/@cozeware/post/DhGGa_REijF",
                     "source": "post-tracker"
                   },
                   {
                     "time": "17:30",
-                    "summary": "giveaway winners are in! our 3 UGG throw blankets go to joannaonthelake, its_sarah_707 and juliedelacruz550 o…",
+                    "summary": "giveaway winners are in! our 3 UGG throw blankets go to joannaonthelake, its_sarah_707 and juliedelacruz550 on Instagram. congrats, and thank you to everyone who joined!",
                     "url": "https://www.threads.com/@cozeware/post/DhFb0lII5z-",
                     "source": "post-tracker"
                   },
                   {
                     "time": "12:20",
-                    "summary": "补记（脚本报超时，其实发出）Cozeware Threads 评论：yes, and the thrifted pieces make it feel like it's been a christmas house…",
+                    "summary": "补记（脚本报超时，其实发出）Cozeware Threads 评论：yes, and the thrifted pieces make it feel like it's been a christmas house for years.",
                     "url": "https://www.threads.com/@cozeware/post/DhE32uEEZRe",
                     "source": "outbound-log"
                   }
@@ -1406,7 +1406,7 @@
                   },
                   {
                     "time": "04:35",
-                    "summary": "热帖评论（chat）：coffee, cozy blankets and staying home make a seriously committed three-item to-do list, and we re…",
+                    "summary": "热帖评论（chat）：coffee, cozy blankets and staying home make a seriously committed three-item to-do list, and we respect it.",
                     "url": "https://www.threads.com/@cozeware/post/DhEDGVZmS6U",
                     "source": "outbound-log"
                   },
@@ -1424,19 +1424,19 @@
                   },
                   {
                     "time": "04:28",
-                    "summary": "热帖评论（chat）：paying the gas bill to skip the cold air is a trade plenty of people would happily sign. toes get…",
+                    "summary": "热帖评论（chat）：paying the gas bill to skip the cold air is a trade plenty of people would happily sign. toes get a vote too.",
                     "url": "https://www.threads.com/@cozeware/post/DhECWXtGTAM",
                     "source": "outbound-log"
                   },
                   {
                     "time": "04:21",
-                    "summary": "热帖评论（chat）：sun baking the living room all late afternoon is the kind of detail listing photos conveniently sk…",
+                    "summary": "热帖评论（chat）：sun baking the living room all late afternoon is the kind of detail listing photos conveniently skip.",
                     "url": "https://www.threads.com/@cozeware/post/DhEBlVSGYmR",
                     "source": "outbound-log"
                   },
                   {
                     "time": "04:03",
-                    "summary": "热帖评论（chat）：a thrifted find, a string of lights and a teddy bear on holiday duty sounds like the right Christm…",
+                    "summary": "热帖评论（chat）：a thrifted find, a string of lights and a teddy bear on holiday duty sounds like the right Christmas setup. 🧸",
                     "url": "https://www.threads.com/@cozeware/post/DhD-rc8oCRH",
                     "source": "outbound-log"
                   },
@@ -1508,7 +1508,7 @@
                 "post": [
                   {
                     "time": "17:41",
-                    "summary": "Cozeware Discord 开奖公告（草稿原文 + 同图；公告频道的「Publish」没点）",
+                    "summary": "Cozeware Discord 开奖公告",
                     "url": "https://discord.com/channels/1485563726449868852/1487011493726654534/1583419019011035166",
                     "source": "outbound-log"
                   }
@@ -1517,7 +1517,7 @@
                 "reply": [
                   {
                     "time": "21:42",
-                    "summary": "Discord 私信 Cozeware 疑似中奖者 juliedelacruz0076（昵称 Julie Delacruz，18:28 进群、账号今天才注册、没说过话；Instagram 中奖名 juliedelacr…",
+                    "summary": "Discord 私信 Cozeware 疑似中奖者 juliedelacruz0076（昵称 Julie Delacruz，18:28 进群、账号今天才注册、没说过话；Instagram 中奖名 juliedelacruz550，资料名对不上）",
                     "url": "",
                     "source": "outbound-log"
                   }
@@ -1722,7 +1722,7 @@
                 "post": [
                   {
                     "time": "16:16",
-                    "summary": "Winter can get messy, especially when snow starts piling up in your truck bed. ❄️ How do you keep yours prote…",
+                    "summary": "Winter can get messy, especially when snow starts piling up in your truck bed. ❄️ How do you keep yours protected? Let's talk in our Discord community. Link in bio!",
                     "url": "https://www.instagram.com/p/DhH4Pw6BKhy/",
                     "source": "post-tracker"
                   }
@@ -1730,7 +1730,7 @@
                 "outbound": [
                   {
                     "time": "02:21",
-                    "summary": "Instagram 提及帖评论：Rear seat liner that finally fits is the kind of news we love hearing. come show it off with…",
+                    "summary": "Instagram 提及帖评论：Rear seat liner that finally fits is the kind of news we love hearing. come show it off with the crew here",
                     "url": "https://www.instagram.com/p/DePcs-LAJcN/",
                     "source": "outbound-log"
                   },
@@ -1857,13 +1857,13 @@
                 "post": [
                   {
                     "time": "22:00",
-                    "summary": "6:42 a.m. and the truck is wearing last night's frost like a coat. the scraper is somewhere in the cab. it's…",
+                    "summary": "6:42 a.m. and the truck is wearing last night's frost like a coat. the scraper is somewhere in the cab. it's always somewhere in the cab.",
                     "url": "https://x.com/oedroautoparts/status/2134287650215567683",
                     "source": "post-tracker"
                   },
                   {
                     "time": "19:04",
-                    "summary": "平台自带定时 G2 一字不改（X，@onelife4wd 已核是他本人：主页链到他的 YouTube），美西 12-20 05:00（美东 08:00，北京 12-20 21:00）发出，还没发出；第一条自回复放他的…",
+                    "summary": "平台自带定时 G2 一字不改（X，@onelife4wd 已核是他本人：主页链到他的 YouTube），美西 12-20 05:00（美东 08:00，北京 12-20 21:00）发出，还没发出；第一条自回复放他的 YouTube 链接，没配视频（G9 剪辑未做）",
                     "url": "",
                     "source": "outbound-log"
                   },
@@ -1881,49 +1881,49 @@
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OX2 「6:42 a.m. and the truck is wearing last night's frost like a…」，美西 12-19 06:00（美东 09:00，北京 12-19 2…",
+                    "summary": "平台自带定时：OX2 「6:42 a.m. and the truck is wearing last night's frost like a…」，美西 12-19 06:00（美东 09:00，北京 12-19 22:00）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OX1 「dogs plan the weekend, floor mats handle the paw prints. the…」，美西 12-19 08:30（美东 11:30，北京 12-20 0…",
+                    "summary": "平台自带定时：OX1 「dogs plan the weekend, floor mats handle the paw prints. the…」，美西 12-19 08:30（美东 11:30，北京 12-20 00:30）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OX4 「center console inventory check: a tire gauge, 3 ketchup pack…」，美西 12-19 11:00（美东 14:00，北京 12-20 0…",
+                    "summary": "平台自带定时：OX4 「center console inventory check: a tire gauge, 3 ketchup pack…」，美西 12-19 11:00（美东 14:00，北京 12-20 03:00）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OX5 「got a winter truck story or a fitment question? bring it to …」，美西 12-19 14:30（美东 17:30，北京 12-20 0…",
+                    "summary": "平台自带定时：OX5 「got a winter truck story or a fitment question? bring it to …」，美西 12-19 14:30（美东 17:30，北京 12-20 06:30）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OX8 「slush on the driveway, slush on the boots, and before breakf…」，美西 12-20 06:30（美东 09:30，北京 12-20 2…",
+                    "summary": "平台自带定时：OX8 「slush on the driveway, slush on the boots, and before breakf…」，美西 12-20 06:30（美东 09:30，北京 12-20 22:30）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OX7 「your rig goes everywhere, so the inside gets the dust, the s…」，美西 12-20 09:00（美东 12:00，北京 12-21 0…",
+                    "summary": "平台自带定时：OX7 「your rig goes everywhere, so the inside gets the dust, the s…」，美西 12-20 09:00（美东 12:00，北京 12-21 01:00）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OX9 「toolbox, bed box or glovebox: where does the good flashlight…」，美西 12-20 11:30（美东 14:30，北京 12-21 0…",
+                    "summary": "平台自带定时：OX9 「toolbox, bed box or glovebox: where does the good flashlight…」，美西 12-20 11:30（美东 14:30，北京 12-21 03:30）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OX10 「found the 10 mm socket. started the project. now the 12 mm h…」，美西 12-20 15:00（美东 18:00，北京 12-21…",
+                    "summary": "平台自带定时：OX10 「found the 10 mm socket. started the project. now the 12 mm h…」，美西 12-20 15:00（美东 18:00，北京 12-21 07:00）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   }
@@ -1969,55 +1969,55 @@
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OT3 「slow saturday project: figure out why the truck smells like …」，美西 12-19 05:30（美东 08:30，北京 12-19 2…",
+                    "summary": "平台自带定时：OT3 「slow saturday project: figure out why the truck smells like …」，美西 12-19 05:30（美东 08:30，北京 12-19 21:30）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OT1 「66 seconds is all @neverbored_s10_addict needed to show OEDR…」，美西 12-19 07:30（美东 10:30，北京 12-19 2…",
+                    "summary": "平台自带定时：OT1 「66 seconds is all @neverbored_s10_addict needed to show OEDR…」，美西 12-19 07:30（美东 10:30，北京 12-19 23:30）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OT4 「winter confession time: what's the one thing you keep in the…」，美西 12-19 09:30（美东 12:30，北京 12-20 0…",
+                    "summary": "平台自带定时：OT4 「winter confession time: what's the one thing you keep in the…」，美西 12-19 09:30（美东 12:30，北京 12-20 01:30）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OT2 「weekend plan: find some dust, find some trail, deal with the…」，美西 12-19 12:30（美东 15:30，北京 12-20 0…",
+                    "summary": "平台自带定时：OT2 「weekend plan: find some dust, find some trail, deal with the…」，美西 12-19 12:30（美东 15:30，北京 12-20 04:30）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OT5 「holiday weekend install coming up? ask your fitment question…」，美西 12-19 16:00（美东 19:00，北京 12-20 0…",
+                    "summary": "平台自带定时：OT5 「holiday weekend install coming up? ask your fitment question…」，美西 12-19 16:00（美东 19:00，北京 12-20 08:00）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OT8 「tailgate sunday: coffee in the thermos lid, and someone aski…」，美西 12-20 06:00（美东 09:00，北京 12-20 2…",
+                    "summary": "平台自带定时：OT8 「tailgate sunday: coffee in the thermos lid, and someone aski…」，美西 12-20 06:00（美东 09:00，北京 12-20 22:00）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OT7 「one muddy trail walk can mean a month of paw prints, unless …」，美西 12-20 08:00（美东 11:00，北京 12-21 0…",
+                    "summary": "平台自带定时：OT7 「one muddy trail walk can mean a month of paw prints, unless …」，美西 12-20 08:00（美东 11:00，北京 12-21 00:00）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OT9 「last-minute gift wrapping happens in the truck more than any…」，美西 12-20 10:30（美东 13:30，北京 12-21 0…",
+                    "summary": "平台自带定时：OT9 「last-minute gift wrapping happens in the truck more than any…」，美西 12-20 10:30（美东 13:30，北京 12-21 02:30）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：OT10 「monday's truck is never the same truck as friday's. what's t…」，美西 12-20 13:30（美东 16:30，北京 12-21…",
+                    "summary": "平台自带定时：OT10 「monday's truck is never the same truck as friday's. what's t…」，美西 12-20 13:30（美东 16:30，北京 12-21 05:30）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   }
@@ -2025,7 +2025,7 @@
                 "outbound": [
                   {
                     "time": "22:27",
-                    "summary": "热帖评论（chat）：two trucks with the same paint and the same mods is as close to twins as a parking lot gets. someb…",
+                    "summary": "热帖评论（chat）：two trucks with the same paint and the same mods is as close to twins as a parking lot gets. somebody's about to have a very specific group chat.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhIiormFEFu",
                     "source": "outbound-log"
                   }
@@ -2037,8 +2037,8 @@
             },
             "YouTube": {
               "counts": {
-                "post": 1,
-                "outbound": 20,
+                "post": 0,
+                "outbound": 21,
                 "reply": 0,
                 "community": 0,
                 "share": 0
@@ -2055,30 +2055,23 @@
               "target_total": 1,
               "status": "ok",
               "items": {
-                "post": [
-                  {
-                    "time": "14:50",
-                    "summary": "YouTube 编辑自己已发的评论：those footwell close-ups are what everybody actually wants to see before ordering. if you e…",
-                    "url": "https://www.youtube.com/watch?v=_qNXKnaGo_c&lc=UgzFHGQchU3qNCWaiZJ4AaABAg",
-                    "source": "outbound-log"
-                  }
-                ],
+                "post": [],
                 "outbound": [
                   {
                     "time": "16:31",
-                    "summary": "YouTube 提及视频评论：\"didn't expect floor mats to change my truck this much\" might be our favorite title yet. that…",
+                    "summary": "YouTube 提及视频评论：\"didn't expect floor mats to change my truck this much\" might be our favorite title yet.",
                     "url": "https://www.youtube.com/watch?v=mnerc3GTclE&lc=Ugx93IcDp7mwZcylQK94AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "16:06",
-                    "summary": "YouTube 提及视频评论：\"i tried to destroy them\" is a bold title to hang on our mats. respect for putting them throug…",
+                    "summary": "YouTube 提及视频评论：\"i tried to destroy them\" is a bold title to hang on our mats. respect for putting them through the wringer.",
                     "url": "https://www.youtube.com/watch?v=DRLaQ-IF09E&lc=UgyFSWGamUc_aC12crh4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:25",
-                    "summary": "提及帖评论：since 2021 and still riding along, that bin has more seniority than most of the stuff inside it. cheers…",
+                    "summary": "提及帖评论：since 2021 and still riding along, that bin has more seniority than most of the stuff inside it. cheers for sharing that.",
                     "url": "https://www.youtube.com/watch?v=jhPKVFBma2A&lc=UgwpxQ0odjF1HGbF0Ix4AaABAg.AaBjtuXnY0LAeaIEiMsE7A",
                     "source": "social-patrol"
                   },
@@ -2090,7 +2083,7 @@
                   },
                   {
                     "time": "14:31",
-                    "summary": "YouTube 提及视频评论：back for the follow-up and the mats still got their close-up, so we were nervous and proud at…",
+                    "summary": "YouTube 提及视频评论：back for the follow-up and the mats still got their close-up, so we were nervous and proud at once. appreciate you showing how they held up.",
                     "url": "https://www.youtube.com/watch?v=XQ5Wl_P20Yo&lc=UgxHg696_8tFYSM4TtR4AaABAg",
                     "source": "outbound-log"
                   },
@@ -2108,7 +2101,7 @@
                   },
                   {
                     "time": "13:30",
-                    "summary": "YouTube 提及视频评论：new truck and a do-it-yourself job makes for a fun weekend. if a step ever looks odd, there is…",
+                    "summary": "YouTube 提及视频评论：new truck and a do-it-yourself job makes for a fun weekend. if a step ever looks odd, there is a crew over here that has probably been there",
                     "url": "https://www.youtube.com/watch?v=bP8EIKvzCG8&lc=Ugy60XQhw3Fnp5e__mB4AaABAg.AaGWar-9pPMAea53qDq4u4",
                     "source": "outbound-log"
                   },
@@ -2120,19 +2113,19 @@
                   },
                   {
                     "time": "12:41",
-                    "summary": "YouTube 提及视频评论：Raptor with an aftermarket subwoofer in the back is a real curveball for a rear mat, and we're…",
+                    "summary": "YouTube 提及视频评论：Raptor with an aftermarket subwoofer in the back is a real curveball for a rear mat, and we're glad you put ours through it.",
                     "url": "https://www.youtube.com/watch?v=Crab9bI--YI&lc=UgxkdIIuE0xEhcb2qzh4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "12:06",
-                    "summary": "YouTube 提及视频评论：tonneau cover, hitch step and running boards all getting the long haul treatment? we'll take t…",
+                    "summary": "YouTube 提及视频评论：tonneau cover, hitch step and running boards all getting the long haul treatment? we'll take that report card any day.",
                     "url": "https://www.youtube.com/watch?v=UBJpCqPZRtA&lc=Ugxmzl2gglIy8mXPFDh4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "11:30",
-                    "summary": "提及帖评论：low-profile hard quad-fold on the way is a good day. we'd love to hear how the install goes, and a few…",
+                    "summary": "提及帖评论：low-profile hard quad-fold on the way is a good day. we'd love to hear how the install goes, and a few folks post finished builds over here",
                     "url": "https://www.youtube.com/watch?v=DEaUTkVxoyo&lc=Ugz_yImCICRsp5oDsid4AaABAg.Ad_DbUR8a8kAe_sKI7L8EI",
                     "source": "social-patrol"
                   },
@@ -2144,7 +2137,7 @@
                   },
                   {
                     "time": "10:30",
-                    "summary": "YouTube 提及视频评论：glad that follow-up review helped you pull the trigger. enjoy the wait, your Tacoma is about t…",
+                    "summary": "YouTube 提及视频评论：glad that follow-up review helped you pull the trigger. enjoy the wait, your Tacoma is about to get a lid.",
                     "url": "https://www.youtube.com/watch?v=DEaUTkVxoyo&lc=UgzVWcigx9UlRH2SFCd4AaABAg.AcildZvVm4TAe_lSX1aNXJ",
                     "source": "outbound-log"
                   },
@@ -2156,31 +2149,37 @@
                   },
                   {
                     "time": "09:55",
-                    "summary": "YouTube 提及视频评论：an honest, real-world look at the roll-up on a 5.5 foot Tundra bed is our kind of video. credi…",
+                    "summary": "YouTube 提及视频评论：an honest, real-world look at the roll-up on a 5.5 foot Tundra bed is our kind of video. credit for taking the time to do it right.",
                     "url": "https://www.youtube.com/watch?v=isUMbQ0wMxA&lc=UgzOB7uenvHfeKM0kQ94AaABAg&pp=0gcJCUsANpG00pGi",
                     "source": "outbound-log"
                   },
                   {
                     "time": "09:30",
-                    "summary": "YouTube 提及视频评论：bench seat crew cab is the layout that makes everyone squint at the mat diagram, so seeing it…",
+                    "summary": "YouTube 提及视频评论：bench seat crew cab is the layout that makes everyone squint at the mat diagram, so seeing it on a real F-150 helps a lot.",
                     "url": "https://www.youtube.com/watch?v=zR5ibSOs47M&lc=UgxbymOH39zNAq42A7x4AaABAg",
                     "source": "outbound-log"
                   },
                   {
+                    "time": "02:48",
+                    "summary": "YouTube 视频下评论加点赞：Tesla drivers will like a Model Y footwell review. they post their setup photos in our chat",
+                    "url": "https://www.youtube.com/watch?v=_qNXKnaGo_c&lc=UgzFHGQchU3qNCWaiZJ4AaABAg",
+                    "source": "outbound-log"
+                  },
+                  {
                     "time": "02:39",
-                    "summary": "YouTube 视频下评论加点赞：good to see the Ram 1500 mats lined up fairly against the Mopar set. the rear piece comparis…",
+                    "summary": "YouTube 视频下评论加点赞：good to see the Ram 1500 mats lined up fairly against the Mopar set. the rear piece comparison gives shoppers something solid to look at.",
                     "url": "https://www.youtube.com/watch?v=XZsnIF_uJmo&lc=UgxL61JhPdpAe4uXUXp4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "02:31",
-                    "summary": "YouTube 视频下评论加点赞：fresh floors and clean trim can brighten an older cab fast. which mod from this build was yo…",
+                    "summary": "YouTube 视频下评论加点赞：fresh floors and clean trim can brighten an older cab fast. which mod from this build was your favorite to finish? come share your Silverado progress here",
                     "url": "https://www.youtube.com/watch?v=5Eh97tNvTKw&lc=Ugw5L07XEaZFKUY8KM94AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "02:22",
-                    "summary": "YouTube 视频下评论加点赞：cheers for showing such a simple install on the new Silverado. if you ever want to post fini…",
+                    "summary": "YouTube 视频下评论加点赞：cheers for showing such a simple install on the new Silverado. if you ever want to post finished shots, our server is open",
                     "url": "https://www.youtube.com/watch?v=MqoUdX8S3GI&lc=UgzVXaeUtA0DqPzmFpJ4AaABAg",
                     "source": "outbound-log"
                   }
@@ -2381,7 +2380,7 @@
                 "post": [
                   {
                     "time": "19:56",
-                    "summary": "Fresh air is on the menu, every single day. Enjoy filtered outdoor air, reduced CO₂ buildup, and quiet everyd…",
+                    "summary": "Fresh air is on the menu, every single day. Enjoy filtered outdoor air, reduced CO₂ buildup, and quiet everyday comfort without opening your window.",
                     "url": "https://www.instagram.com/p/DhIRbEREbjl/",
                     "source": "post-tracker"
                   }
@@ -2442,7 +2441,7 @@
                 "post": [
                   {
                     "time": "20:17",
-                    "summary": "A little luxury your home deserves every day: fresh air. COZEWARE FreshFlow brings filtered outdoor air insid…",
+                    "summary": "A little luxury your home deserves every day: fresh air.",
                     "url": "https://www.facebook.com/859351733932879",
                     "source": "post-tracker"
                   }
@@ -2536,55 +2535,55 @@
                   },
                   {
                     "time": "19:04",
-                    "summary": "平台自带定时 CT6（原稿后附 westernmihandyman 的 IG 原帖链接；@ 保留但 Threads 上没有这个用户名，会显示成普通文字），美西 12-20 13:45（美东 16:45，北京 12-21…",
+                    "summary": "平台自带定时 CT6（原稿后附 westernmihandyman 的 IG 原帖链接；@ 保留但 Threads 上没有这个用户名，会显示成普通文字），美西 12-20 13:45（美东 16:45，北京 12-21 05:45）",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：CT2 「a room that's been shut since the first frost is stuffy. cra…」，美西 12-19 05:45（美东 08:45，北京 12-19 2…",
+                    "summary": "平台自带定时：CT2 「a room that's been shut since the first frost is stuffy. cra…」，美西 12-19 05:45（美东 08:45，北京 12-19 21:45）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：CT3 「winter in one picture: the sweater pile on the armchair has …」，美西 12-19 08:15（美东 11:15，北京 12-20 0…",
+                    "summary": "平台自带定时：CT3 「winter in one picture: the sweater pile on the armchair has …」，美西 12-19 08:15（美东 11:15，北京 12-20 00:15）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：CT4 「slippers or thick socks? anyone who answers 'both' is correc…」，美西 12-19 10:45（美东 13:45，北京 12-20 0…",
+                    "summary": "平台自带定时：CT4 「slippers or thick socks? anyone who answers 'both' is correc…」，美西 12-19 10:45（美东 13:45，北京 12-20 02:45）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：CT5 「window AC, mini split or FreshFlow question? our Discord has…」，美西 12-19 14:15（美东 17:15，北京 12-20 0…",
+                    "summary": "平台自带定时：CT5 「window AC, mini split or FreshFlow question? our Discord has…」，美西 12-19 14:15（美东 17:15，北京 12-20 06:15）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：CT7 「the best part of a winter evening: a warm room waiting at th…」，美西 12-20 07:00（美东 10:00，北京 12-20 2…",
+                    "summary": "平台自带定时：CT7 「the best part of a winter evening: a warm room waiting at th…」，美西 12-20 07:00（美东 10:00，北京 12-20 23:00）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：CT8 「kitchen window cracked for the casserole smell, living room …」，美西 12-20 09:00（美东 12:00，北京 12-21 0…",
+                    "summary": "平台自带定时：CT8 「kitchen window cracked for the casserole smell, living room …」，美西 12-20 09:00（美东 12:00，北京 12-21 01:00）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：CT9 「work-from-home choice: the spot by the glass or the spot by …」，美西 12-20 12:00（美东 15:00，北京 12-21 0…",
+                    "summary": "平台自带定时：CT9 「work-from-home choice: the spot by the glass or the spot by …」，美西 12-20 12:00（美东 15:00，北京 12-21 04:00）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   },
                   {
                     "time": "17:28",
-                    "summary": "平台自带定时：CT10 「tip for the week: the window latch is the best draft detecto…」，美西 12-20 15:30（美东 18:30，北京 12-21…",
+                    "summary": "平台自带定时：CT10 「tip for the week: the window latch is the best draft detecto…」，美西 12-20 15:30（美东 18:30，北京 12-21 07:30）发出，还没发出",
                     "url": "",
                     "source": "outbound-log"
                   }
@@ -2759,8 +2758,8 @@
               {
                 "id": "yt-all",
                 "label": "YouTube 评论 & Shorts",
-                "rule": "评论 ≥1/日 · Shorts 1 条",
-                "value": "评 20/1",
+                "rule": "评论 ≥1/日 · Shorts 0 条",
+                "value": "评 21/1",
                 "status": "ok",
                 "platform": "YouTube",
                 "action": "ALL"
@@ -2864,7 +2863,7 @@
                 "post": [
                   {
                     "time": "16:22",
-                    "summary": "Not sure if it’ll fit your truck? You don’t have to figure it out alone. Connect with real drivers, ask quest…",
+                    "summary": "Not sure if it’ll fit your truck? You don’t have to figure it out alone. Connect with real drivers, ask questions, and get fitment support from the OEDRO community.",
                     "url": "https://www.instagram.com/p/DhKdo3VBgzH/",
                     "source": "post-tracker"
                   }
@@ -2979,19 +2978,19 @@
                 "post": [
                   {
                     "time": "06:30",
-                    "summary": "got a winter truck story or a fitment question? bring it to garage-talk in our Discord. link's in the first r…",
+                    "summary": "got a winter truck story or a fitment question? bring it to garage-talk in our Discord. link's in the first reply.",
                     "url": "https://x.com/oedroautoparts/status/2134415985591349699",
                     "source": "post-tracker"
                   },
                   {
                     "time": "03:00",
-                    "summary": "center console inventory check: a tire gauge, 3 ketchup packets and one glove that lost its partner. what's l…",
+                    "summary": "center console inventory check: a tire gauge, 3 ketchup packets and one glove that lost its partner. what's living in yours?",
                     "url": "https://x.com/oedroautoparts/status/2134363144193786149",
                     "source": "post-tracker"
                   },
                   {
                     "time": "01:45",
-                    "summary": "the mats barely made it into the Rubicon before the mud found them. one quick hose-down later, socalmangotang…",
+                    "summary": "the mats barely made it into the Rubicon before the mud found them. one quick hose-down later, socalmangotango had them lying flat again.",
                     "url": "https://x.com/oedroautoparts/status/2134344259025424540",
                     "source": "post-tracker"
                   },
@@ -3219,7 +3218,7 @@
                 "post": [
                   {
                     "time": "10:00",
-                    "summary": "Fresh air should be an everyday luxury, not a compromise. Meet COZEWARE FreshFlow. Designed to bring filtered…",
+                    "summary": "Fresh air should be an everyday luxury, not a compromise. Meet COZEWARE FreshFlow. Designed to bring filtered outdoor air into your home, even with your windows closed.",
                     "url": "https://www.instagram.com/p/DhJx9iOlD1K/",
                     "source": "post-tracker"
                   }
@@ -3280,7 +3279,7 @@
                 "post": [
                   {
                     "time": "07:20",
-                    "summary": "What if fresh air didn't have to come with an open window? COZEWARE FreshFlow brings filtered outdoor air ins…",
+                    "summary": "What if fresh air didn't have to come with an open window? COZEWARE FreshFlow brings filtered outdoor air inside, helping your home feel fresher and more comfortable every day.",
                     "url": "https://www.facebook.com/859351733932879",
                     "source": "post-tracker"
                   }
@@ -3368,13 +3367,13 @@
                 "post": [
                   {
                     "time": "10:00",
-                    "summary": "Fresh air without opening your windows? That's the kind of upgrade we're here for. Meet COZEWARE FreshFlow. B…",
+                    "summary": "Fresh air without opening your windows? That's the kind of upgrade we're here for. Meet COZEWARE FreshFlow. Because staying indoors shouldn't mean settling for stale air.",
                     "url": "https://www.threads.com/@cozeware/post/DhJx96vgfFy",
                     "source": "post-tracker"
                   },
                   {
                     "time": "07:00",
-                    "summary": "The only thing that should be dropping faster than your room temperature is your energy bill. More comfort, l…",
+                    "summary": "The only thing that should be dropping faster than your room temperature is your energy bill. More comfort, less energy waste. Sounds like a win to us.",
                     "url": "https://www.threads.com/@cozeware/post/DhJda5EihYN",
                     "source": "post-tracker"
                   },
@@ -3641,7 +3640,7 @@
                 "post": [
                   {
                     "time": "10:43",
-                    "summary": "A little prep before sunset goes a long way. Got any winter off-road setup tips? Share them with fellow drive…",
+                    "summary": "A little prep before sunset goes a long way. Got any winter off-road setup tips? Share them with fellow drivers on our Discord, link in bio!",
                     "url": "https://www.instagram.com/p/DhMbsuqBrjy/",
                     "source": "post-tracker"
                   }
@@ -3756,13 +3755,13 @@
                 "post": [
                   {
                     "time": "11:02",
-                    "summary": "A little prep before sunset goes a long way. Got any winter off-road setup tips? Share them with fellow drive…",
+                    "summary": "A little prep before sunset goes a long way. Got any winter off-road setup tips? Share them with fellow drivers on our Discord — link in bio!",
                     "url": "https://x.com/oedroautoparts/status/2134846845138653555",
                     "source": "post-tracker"
                   },
                   {
                     "time": "07:00",
-                    "summary": "found the 10 mm socket. started the project. now the 12 mm has left the building. every garage has one of the…",
+                    "summary": "found the 10 mm socket. started the project. now the 12 mm has left the building. every garage has one of these Sundays.",
                     "url": "https://x.com/oedroautoparts/status/2134785937188045230",
                     "source": "post-tracker"
                   },
@@ -3780,7 +3779,7 @@
                   },
                   {
                     "time": "01:00",
-                    "summary": "your rig goes everywhere, so the inside gets the dust, the spills and whatever the dogs drag in. 4r.dyota has…",
+                    "summary": "your rig goes everywhere, so the inside gets the dust, the spills and whatever the dogs drag in. 4r.dyota has the interior covered.",
                     "url": "https://x.com/oedroautoparts/status/2134695332806263082",
                     "source": "post-tracker"
                   }
@@ -3814,25 +3813,25 @@
                 "post": [
                   {
                     "time": "10:43",
-                    "summary": "A little prep before sunset goes a long way. Got any winter off-road setup tips? Share them with fellow drive…",
+                    "summary": "A little prep before sunset goes a long way. Got any winter off-road setup tips? Share them with fellow drivers on our Discord, link in bio!",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhMbt1biUKO",
                     "source": "post-tracker"
                   },
                   {
                     "time": "05:30",
-                    "summary": "monday's truck is never the same truck as friday's. what's the first thing that proves it on yours, a coffee…",
+                    "summary": "monday's truck is never the same truck as friday's. what's the first thing that proves it on yours, a coffee ring or a boot print?",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhL3zsBgXEw",
                     "source": "post-tracker"
                   },
                   {
                     "time": "02:30",
-                    "summary": "last-minute gift wrapping happens in the truck more than anyone admits. driver's seat, back seat or the hood?…",
+                    "summary": "last-minute gift wrapping happens in the truck more than anyone admits. driver's seat, back seat or the hood? where's your wrapping station?",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhLjSZojnrI",
                     "source": "post-tracker"
                   },
                   {
                     "time": "00:00",
-                    "summary": "one muddy trail walk can mean a month of paw prints, unless the mats are on the job. @thebreemitchell's pups…",
+                    "summary": "one muddy trail walk can mean a month of paw prints, unless the mats are on the job. @thebreemitchell's pups approve.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhLSFQNDgSQ",
                     "source": "post-tracker"
                   }
@@ -3840,7 +3839,7 @@
                 "outbound": [
                   {
                     "time": "21:59",
-                    "summary": "热帖评论（chat）：we'd match the mileage and asking price on those F-150s, too. then gray and red can race to the so…",
+                    "summary": "热帖评论（chat）：we'd match the mileage and asking price on those F-150s, too. then gray and red can race to the sold sign.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhNpEtFlIES",
                     "source": "outbound-log"
                   }
@@ -4041,7 +4040,7 @@
                 "post": [
                   {
                     "time": "10:00",
-                    "summary": "Seasons change. Your comfort doesn't have to. From chilly winter mornings to warm summer afternoons, COZEWARE…",
+                    "summary": "Seasons change. Your comfort doesn't have to. From chilly winter mornings to warm summer afternoons, COZEWARE keeps your space comfortable all year round.",
                     "url": "https://www.instagram.com/p/DhMWz19hN6g/",
                     "source": "post-tracker"
                   }
@@ -4102,7 +4101,7 @@
                 "post": [
                   {
                     "time": "08:50",
-                    "summary": "One system, comfort through every season. Enjoy heating and cooling with COZEWARE, no matter what the weather…",
+                    "summary": "One system, comfort through every season. Enjoy heating and cooling with COZEWARE, no matter what the weather brings.",
                     "url": "https://www.facebook.com/859351733932879",
                     "source": "post-tracker"
                   }
@@ -4202,13 +4201,13 @@
                   },
                   {
                     "time": "07:30",
-                    "summary": "tip for the week: the window latch is the best draft detector in the house. hold the back of your hand near i…",
+                    "summary": "tip for the week: the window latch is the best draft detector in the house. hold the back of your hand near it on a cold morning.",
                     "url": "https://www.threads.com/@cozeware/post/DhMFl_Agean",
                     "source": "post-tracker"
                   },
                   {
                     "time": "07:00",
-                    "summary": "You've refreshed your feed 20 times today. When was the last time you refreshed the air in your room? Just a…",
+                    "summary": "You've refreshed your feed 20 times today. When was the last time you refreshed the air in your room? Just a little reminder from COZEWARE FreshFlow.",
                     "url": "https://www.threads.com/@cozeware/post/DhMCHMwAmq6",
                     "source": "post-tracker"
                   }
@@ -4469,7 +4468,7 @@
                 "post": [
                   {
                     "time": "15:11",
-                    "summary": "Amber or white? Different winter conditions call for different lighting. Which one do you prefer? Join the co…",
+                    "summary": "Amber or white? Different winter conditions call for different lighting. Which one do you prefer? Join the conversation on our Discord community link in bio!",
                     "url": "https://www.instagram.com/p/DhPfKeThZJG/",
                     "source": "post-tracker"
                   }
@@ -4591,7 +4590,7 @@
                 "post": [
                   {
                     "time": "15:12",
-                    "summary": "Amber or white? Different winter conditions call for different lighting. Which one do you prefer? Join the co…",
+                    "summary": "Amber or white? Different winter conditions call for different lighting. Which one do you prefer? Join the conversation on our Discord community, link in bio!",
                     "url": "https://x.com/oedroautoparts/status/2135272289021391205",
                     "source": "post-tracker"
                   }
@@ -4625,7 +4624,7 @@
                 "post": [
                   {
                     "time": "15:11",
-                    "summary": "Amber or white? Different winter conditions call for different lighting. Which one do you prefer? Join the co…",
+                    "summary": "Amber or white? Different winter conditions call for different lighting. Which one do you prefer? Join the conversation on our Discord community link in bio!",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhPfLw8CZ_M",
                     "source": "post-tracker"
                   }
@@ -4633,13 +4632,13 @@
                 "outbound": [
                   {
                     "time": "22:00",
-                    "summary": "热帖评论（chat）：we'd take the Wrangler. watching where the Cayenne puts its front tires might show us a line we'd…",
+                    "summary": "热帖评论（chat）：we'd take the Wrangler. watching where the Cayenne puts its front tires might show us a line we'd miss from the driver's seat.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhQN7uxHaMH",
                     "source": "outbound-log"
                   },
                   {
                     "time": "08:25",
-                    "summary": "热帖评论（chat）：which part of the 2015 Tacoma would you keep as is? we'd give the backup camera the first line on…",
+                    "summary": "热帖评论（chat）：which part of the 2015 Tacoma would you keep as is? we'd give the backup camera the first line on the options sheet.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhOwm86kgvy",
                     "source": "outbound-log"
                   }
@@ -5009,7 +5008,7 @@
                 "post": [
                   {
                     "time": "10:00",
-                    "summary": "Let's talk about something we breathe every day but rarely think about. Stuffy rooms? Dust and allergens? Lin…",
+                    "summary": "Let's talk about something we breathe every day but rarely think about. Stuffy rooms? Dust and allergens? Lingering odors? Poor ventilation? What's your biggest indoor air concern?",
                     "url": "https://www.instagram.com/p/DhO7lMQlGEX/",
                     "source": "post-tracker"
                   }
@@ -5077,7 +5076,7 @@
                 "post": [
                   {
                     "time": "08:20",
-                    "summary": "Every home has its own indoor air challenges. Whether it's dust, allergens, stale air, or not being able to o…",
+                    "summary": "Every home has its own indoor air challenges. Whether it's dust, allergens, stale air, or not being able to open your windows, we want to hear about your experience.",
                     "url": "https://www.facebook.com/859351733932879",
                     "source": "post-tracker"
                   }
@@ -5144,7 +5143,7 @@
                   },
                   {
                     "time": "15:46",
-                    "summary": "补发第 2 轮开奖主帖（原文：giveaway winners are in! 3 UGG throw blankets go to joannaonthelake, its_sarah_707 and juliede…",
+                    "summary": "补发第 2 轮开奖主帖（原文：giveaway winners are in! 3 UGG throw blankets go to joannaonthelake, its_sarah_707 and juliedelacruz550 on Instagram. congrats!",
                     "url": "https://x.com/cozewareac/status/2135280692108161234",
                     "source": "outbound-log"
                   }
@@ -5191,7 +5190,7 @@
                   },
                   {
                     "time": "11:00",
-                    "summary": "Can we talk about how opening a window sometimes creates more problems than it solves? Dust, outside noise, c…",
+                    "summary": "Can we talk about how opening a window sometimes creates more problems than it solves? Dust, outside noise, cold drafts... the struggle is real.",
                     "url": "https://www.threads.com/@cozeware/post/DhPCba8ikwH",
                     "source": "post-tracker"
                   },
@@ -5205,7 +5204,7 @@
                 "outbound": [
                   {
                     "time": "05:28",
-                    "summary": "热帖评论（chat）：with Tim on light duty, try the thermostat 1 degree lower for an evening. the couch gets the decid…",
+                    "summary": "热帖评论（chat）：with Tim on light duty, try the thermostat 1 degree lower for an evening. the couch gets the deciding vote.",
                     "url": "https://www.threads.com/@cozeware/post/DhOcDAGkgHa",
                     "source": "outbound-log"
                   }
@@ -5465,7 +5464,7 @@
                 "post": [
                   {
                     "time": "21:20",
-                    "summary": "Winter trails hit different after dark. ❄️ What’s your go-to lighting setup for nighttime adventures? Share i…",
+                    "summary": "Winter trails hit different after dark. ❄️ What’s your go-to lighting setup for nighttime adventures? Share it with fellow drivers on our Discord — link in bio!",
                     "url": "https://www.instagram.com/p/DhSuLmFhy50/",
                     "source": "post-tracker"
                   },
@@ -5620,7 +5619,7 @@
                 "post": [
                   {
                     "time": "21:20",
-                    "summary": "Winter trails hit different after dark. ❄️ What’s your go-to lighting setup for nighttime adventures? Share i…",
+                    "summary": "Winter trails hit different after dark. ❄️ What’s your go-to lighting setup for nighttime adventures? Share it with fellow drivers on our Discord — link in bio!",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhSuMj0CVnc",
                     "source": "post-tracker"
                   }
@@ -6176,7 +6175,7 @@
                 "post": [
                   {
                     "time": "10:00",
-                    "summary": "Comfort is about more than just temperature. Cooling and fresh air come together with COZEWARE Aier, bringing…",
+                    "summary": "Comfort is about more than just temperature. Cooling and fresh air come together with COZEWARE Aier, bringing a new perspective to everyday home comfort. Curious to learn more?",
                     "url": "https://www.instagram.com/p/DhRgTn8B8_W/",
                     "source": "post-tracker"
                   }
@@ -6237,7 +6236,7 @@
                 "post": [
                   {
                     "time": "09:20",
-                    "summary": "A comfortable home deserves more than just cool air. COZEWARE Aier brings cooling and fresh air together for…",
+                    "summary": "A comfortable home deserves more than just cool air. COZEWARE Aier brings cooling and fresh air together for a more complete comfort experience. Have questions?",
                     "url": "https://www.facebook.com/859351733932879",
                     "source": "post-tracker"
                   }
@@ -6325,13 +6324,13 @@
                 "post": [
                   {
                     "time": "12:00",
-                    "summary": "My biggest motivation to finish work on time? Knowing my room is at the perfect temperature. Anyone else in a…",
+                    "summary": "My biggest motivation to finish work on time? Knowing my room is at the perfect temperature. Anyone else in a committed relationship with their AC?",
                     "url": "https://www.threads.com/@cozeware/post/DhRuHxEgGUF",
                     "source": "post-tracker"
                   },
                   {
                     "time": "09:00",
-                    "summary": "Ever been in a room that's perfectly cool but still feels stuffy? Temperature isn't everything when it comes…",
+                    "summary": "Ever been in a room that's perfectly cool but still feels stuffy? Temperature isn't everything when it comes to comfort. That's where COZEWARE Aier comes in.",
                     "url": "https://www.threads.com/@cozeware/post/DhRZbwsDJmA",
                     "source": "post-tracker"
                   }
@@ -6339,25 +6338,25 @@
                 "outbound": [
                   {
                     "time": "22:27",
-                    "summary": "热帖评论（chat）：try lifting just the corner of the blankets nearest her. she can take her time inspecting the entr…",
+                    "summary": "热帖评论（chat）：try lifting just the corner of the blankets nearest her. she can take her time inspecting the entrance while you're still tucked in.",
                     "url": "https://www.threads.com/@cozeware/post/DhS1xgQoHan",
                     "source": "outbound-log"
                   },
                   {
                     "time": "07:27",
-                    "summary": "热帖评论（chat）：i'd swap seats before turning it up a degree. the chair by the window might be the one asking for…",
+                    "summary": "热帖评论（chat）：i'd swap seats before turning it up a degree. the chair by the window might be the one asking for a sweater.",
                     "url": "https://www.threads.com/@cozeware/post/DhRO1bYGcBW",
                     "source": "outbound-log"
                   },
                   {
                     "time": "06:25",
-                    "summary": "热帖评论（chat）：the heating pad gets right to the cold spot. i'm curious which made the bigger difference for you…",
+                    "summary": "热帖评论（chat）：the heating pad gets right to the cold spot. i'm curious which made the bigger difference for you today, the pad or the space heater.",
                     "url": "https://www.threads.com/@cozeware/post/DhRHtJ9mfSf",
                     "source": "outbound-log"
                   },
                   {
                     "time": "04:50",
-                    "summary": "热帖评论（chat）：a chapter by the fake woodstove, then clear a spot to set the book down. that's the housework port…",
+                    "summary": "热帖评论（chat）：a chapter by the fake woodstove, then clear a spot to set the book down. that's the housework portion of book club.",
                     "url": "https://www.threads.com/@cozeware/post/DhQ806MmR-I",
                     "source": "outbound-log"
                   }
@@ -6624,7 +6623,7 @@
                 "post": [
                   {
                     "time": "23:45",
-                    "summary": "The best gifts aren’t always under the tree. 🎁 What’s on your truck’s Christmas wishlist? Share it with us on…",
+                    "summary": "The best gifts aren’t always under the tree. 🎁 What’s on your truck’s Christmas wishlist? Share it with us on Discord — link in bio!",
                     "url": "https://www.instagram.com/p/DhVjka3xSIw/",
                     "source": "post-tracker"
                   }
@@ -6692,7 +6691,7 @@
                 "post": [
                   {
                     "time": "15:52",
-                    "summary": "重做并上线 2 张 OEDRO 专业汽配风高清封面：① OEDRO Office 主页封面；② OEDRO Garage 群封面；主页改名 `OEDRO Office → OEDRO Official` 已走到「提交审…",
+                    "summary": "重做并上线 2 张 OEDRO 专业汽配风高清封面：① OEDRO Office 主页封面；② OEDRO Garage 群封面；主页改名 `OEDRO Office → OEDRO Official` 已走到「提交审核」确认页，触发 Facebook「确认密码」校验，已依规停步留待本人输密",
                     "url": "",
                     "source": "outbound-log"
                   },
@@ -6786,7 +6785,7 @@
                 "post": [
                   {
                     "time": "23:45",
-                    "summary": "The best gifts aren’t always under the tree. 🎁 What’s on your truck’s Christmas wishlist? Share it with us on…",
+                    "summary": "The best gifts aren’t always under the tree. 🎁 What’s on your truck’s Christmas wishlist? Share it with us on Discord — link in bio!",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhVjlkYiQBS",
                     "source": "post-tracker"
                   }
@@ -6794,7 +6793,7 @@
                 "outbound": [
                   {
                     "time": "23:13",
-                    "summary": "热帖评论（chat）：what trick helped your friends get that F-150 rolling? that parking lot was doing driver's ed over…",
+                    "summary": "热帖评论（chat）：what trick helped your friends get that F-150 rolling? that parking lot was doing driver's ed overtime.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhVf41ElI-p",
                     "source": "outbound-log"
                   },
@@ -6806,13 +6805,13 @@
                   },
                   {
                     "time": "11:14",
-                    "summary": "热帖评论（chat）：quiet road days are great until you're the one running errands. at least that trailer truck broke…",
+                    "summary": "热帖评论（chat）：quiet road days are great until you're the one running errands. at least that trailer truck broke trail for the 4wd crowd.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhUNieuHfe_",
                     "source": "outbound-log"
                   },
                   {
                     "time": "01:21",
-                    "summary": "热帖评论（chat）：there's a decade between the 2012 Ford and the 2022. we'd be curious which detail from the older t…",
+                    "summary": "热帖评论（chat）：there's a decade between the 2012 Ford and the 2022. we'd be curious which detail from the older truck you'd carry over.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhTJuTMlGKJ",
                     "source": "outbound-log"
                   }
@@ -7081,13 +7080,13 @@
                 "post": [
                   {
                     "time": "17:17",
-                    "summary": "Fresh air at your fingertips. Adjust airflow, change fan speeds, and manage your FreshFlow settings directly…",
+                    "summary": "Fresh air at your fingertips. Adjust airflow, change fan speeds, and manage your FreshFlow settings directly from your phone. More convenience. Less effort. Fresher indoor air.",
                     "url": "https://www.instagram.com/p/DhU3NjuJCJN/",
                     "source": "post-tracker"
                   },
                   {
                     "time": "16:59",
-                    "summary": "Team Heating or Team Cooling? Why not both? With COZEWARE mini-split, you get two comfort modes in one system…",
+                    "summary": "Team Heating or Team Cooling? Why not both? With COZEWARE mini-split, you get two comfort modes in one system. Whatever the season, you're on the winning team.",
                     "url": "https://www.instagram.com/p/DhU1EkHpZNb/",
                     "source": "post-tracker"
                   }
@@ -7167,7 +7166,7 @@
                 "post": [
                   {
                     "time": "17:13",
-                    "summary": "Two modes. One winning combination. From cold mornings to hot afternoons, COZEWARE brings heating and cooling…",
+                    "summary": "Two modes. One winning combination. From cold mornings to hot afternoons, COZEWARE brings heating and cooling together in one mini-split system. Which mode are you using right now?",
                     "url": "https://www.facebook.com/859351733932879",
                     "source": "post-tracker"
                   }
@@ -7240,7 +7239,7 @@
                   },
                   {
                     "time": "17:04",
-                    "summary": "Clean air and fresh air aren't the same thing. So why settle for just one? FreshFlow Pro combines fresh air i…",
+                    "summary": "Clean air and fresh air aren't the same thing. So why settle for just one? FreshFlow Pro combines fresh air intake and air purification in one device. Your home deserves both.",
                     "url": "https://x.com/cozewareac/status/2136025221153079569",
                     "source": "post-tracker"
                   },
@@ -7254,7 +7253,7 @@
                 "outbound": [
                   {
                     "time": "11:16",
-                    "summary": "热帖评论（chat）：dining room table office plus vinyl blasting in the background beats every fluorescent cubicle. ju…",
+                    "summary": "热帖评论（chat）：dining room table office plus vinyl blasting in the background beats every fluorescent cubicle. just double check your mute button before any calls.",
                     "url": "https://x.com/cozewareac/status/2135937287074836918",
                     "source": "outbound-log"
                   }
@@ -7287,13 +7286,13 @@
                 "post": [
                   {
                     "time": "17:04",
-                    "summary": "Clean air and fresh air aren't the same thing. So why settle for just one? FreshFlow Pro combines fresh air i…",
+                    "summary": "Clean air and fresh air aren't the same thing. So why settle for just one? FreshFlow Pro combines fresh air intake and air purification in one device. Your home deserves both.",
                     "url": "https://www.threads.com/@cozeware/post/DhU1ps2GY8J",
                     "source": "post-tracker"
                   },
                   {
                     "time": "17:00",
-                    "summary": "Team heating vs. team cooling. Plot twist: they're both on the same team. One mini-split. Two modes. Problem…",
+                    "summary": "Team heating vs. team cooling. Plot twist: they're both on the same team. One mini-split. Two modes. Problem solved.",
                     "url": "https://www.threads.com/@cozeware/post/DhU1OKMGZrA",
                     "source": "post-tracker"
                   }
@@ -7301,7 +7300,7 @@
                 "outbound": [
                   {
                     "time": "11:12",
-                    "summary": "热帖评论（chat）：bonus volume while scrolling your phone beats holding a blow dryer any day. give that space heater…",
+                    "summary": "热帖评论（chat）：bonus volume while scrolling your phone beats holding a blow dryer any day. give that space heater a couple feet of breathing room from the bed.",
                     "url": "https://www.threads.com/@cozeware/post/DhUNAcyI0fx",
                     "source": "outbound-log"
                   }
@@ -7574,7 +7573,7 @@
                   },
                   {
                     "time": "13:09",
-                    "summary": "Merry Christmas from the OEDRO family! 🎄 Wishing you warm moments, safe travels, and unforgettable adventures…",
+                    "summary": "Merry Christmas from the OEDRO family! 🎄 Wishing you warm moments, safe travels, and unforgettable adventures. Share your holiday adventures with us on Discord — link in bio!",
                     "url": "https://www.instagram.com/p/DhW_iynxT9E/",
                     "source": "post-tracker"
                   }
@@ -7703,7 +7702,7 @@
                 "post": [
                   {
                     "time": "13:10",
-                    "summary": "Merry Christmas from the OEDRO family! 🎄 Wishing you warm moments, safe travels, and unforgettable adventures…",
+                    "summary": "Merry Christmas from the OEDRO family! 🎄 Wishing you warm moments, safe travels, and unforgettable adventures. Share your holiday adventures with us on Discord — link in bio!",
                     "url": "https://x.com/oedroautoparts/status/2136328733976047759",
                     "source": "post-tracker"
                   }
@@ -7743,7 +7742,7 @@
                   },
                   {
                     "time": "13:09",
-                    "summary": "Merry Christmas from the OEDRO family! 🎄 Wishing you warm moments, safe travels, and unforgettable adventures…",
+                    "summary": "Merry Christmas from the OEDRO family! 🎄 Wishing you warm moments, safe travels, and unforgettable adventures. Share your holiday adventures with us on Discord — link in bio!",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhW_j5wCeiy",
                     "source": "post-tracker"
                   }
@@ -7751,19 +7750,19 @@
                 "outbound": [
                   {
                     "time": "23:19",
-                    "summary": "热帖评论（chat）：if ride quality's the priority, i'd keep the factory suspension and try a satin hood stripe on the…",
+                    "summary": "热帖评论（chat）：if ride quality's the priority, i'd keep the factory suspension and try a satin hood stripe on the Tacoma. let the hood do the showing off.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhYFT7gFK-n",
                     "source": "outbound-log"
                   },
                   {
                     "time": "06:57",
-                    "summary": "热帖评论（chat）：which piece of trail gear gets first dibs on all that space inside? we'd save the life jackets for…",
+                    "summary": "热帖评论（chat）：which piece of trail gear gets first dibs on all that space inside? we'd save the life jackets for the speed boat build.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhWU_PnHXJ5",
                     "source": "outbound-log"
                   },
                   {
                     "time": "05:14",
-                    "summary": "热帖评论（chat）：road magnets could pull the truck forward. turn them on just ahead of the truck and off as it reac…",
+                    "summary": "热帖评论（chat）：road magnets could pull the truck forward. turn them on just ahead of the truck and off as it reaches them, and you've got the bones of a linear motor.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhWJODKnYFY",
                     "source": "outbound-log"
                   }
@@ -7971,13 +7970,13 @@
                   },
                   {
                     "time": "16:56",
-                    "summary": "Christmas is all about the little things. Slow mornings, shared laughter, and time spent with the people you…",
+                    "summary": "Christmas is all about the little things. Slow mornings, shared laughter, and time spent with the people you love. Wishing you a Christmas filled with warmth and happiness.",
                     "url": "https://www.instagram.com/p/DhXZlXapCNj/",
                     "source": "post-tracker"
                   },
                   {
                     "time": "09:00",
-                    "summary": "Every great comfort upgrade starts somewhere. From the first unboxing to the final setup, here's a closer loo…",
+                    "summary": "Every great comfort upgrade starts somewhere. From the first unboxing to the final setup, here's a closer look at what comes with a COZEWARE mini-split. Planning your own upgrade?",
                     "url": "https://www.instagram.com/p/DhWjIhThovL/",
                     "source": "post-tracker"
                   }
@@ -8044,7 +8043,7 @@
                   },
                   {
                     "time": "19:15",
-                    "summary": "What's inside a COZEWARE mini-split box? Here's a real unboxing and a closer look at the indoor and outdoor u…",
+                    "summary": "What's inside a COZEWARE mini-split box? Here's a real unboxing and a closer look at the indoor and outdoor units before installation. Thinking about upgrading your home comfort?",
                     "url": "https://www.facebook.com/859351733932879",
                     "source": "post-tracker"
                   }
@@ -8163,13 +8162,13 @@
                   },
                   {
                     "time": "18:00",
-                    "summary": "Forget the diamond. We want fresh air, fewer stuffy rooms, and a comfortable home. FreshFlow, it's a yes from…",
+                    "summary": "Forget the diamond. We want fresh air, fewer stuffy rooms, and a comfortable home. FreshFlow, it's a yes from us.",
                     "url": "https://www.threads.com/@cozeware/post/DhXg06cieA6",
                     "source": "post-tracker"
                   },
                   {
                     "time": "16:57",
-                    "summary": "Good food, lazy mornings, lots of laughter, and your favorite people. That's what Christmas is all about. Wha…",
+                    "summary": "Good food, lazy mornings, lots of laughter, and your favorite people. That's what Christmas is all about. What's Christmas looking like at your place?",
                     "url": "https://www.threads.com/@cozeware/post/DhXZt4FGSMP",
                     "source": "post-tracker"
                   }
@@ -8177,7 +8176,7 @@
                 "outbound": [
                   {
                     "time": "08:27",
-                    "summary": "热帖评论（chat）：when it makes it upstairs, try it in the room where you usually reach for a blanket. that's where…",
+                    "summary": "热帖评论（chat）：when it makes it upstairs, try it in the room where you usually reach for a blanket. that's where you'll find out if it earned the trip out of the foyer.",
                     "url": "https://www.threads.com/@cozeware/post/DhWfSAPmTjZ",
                     "source": "outbound-log"
                   }
@@ -8444,7 +8443,7 @@
                 "post": [
                   {
                     "time": "07:48",
-                    "summary": "Gear packed, truck loaded, and the family ready to roll! What's your road trip essential? Share your packing…",
+                    "summary": "Gear packed, truck loaded, and the family ready to roll! What's your road trip essential? Share your packing tips with the OEDRO Discord community — link in bio!",
                     "url": "https://www.instagram.com/p/DhY_ppOxYb1/",
                     "source": "post-tracker"
                   }
@@ -8559,7 +8558,7 @@
                 "post": [
                   {
                     "time": "07:50",
-                    "summary": "Gear packed, truck loaded, and the family ready to roll! What's your road trip essential? Share your packing…",
+                    "summary": "Gear packed, truck loaded, and the family ready to roll! What's your road trip essential? Share your packing tips with the OEDRO Discord community — link in bio!",
                     "url": "https://x.com/oedroautoparts/status/2136610538675490847",
                     "source": "post-tracker"
                   }
@@ -8593,7 +8592,7 @@
                 "post": [
                   {
                     "time": "07:48",
-                    "summary": "Gear packed, truck loaded, and the family ready to roll! What's your road trip essential? Share your packing…",
+                    "summary": "Gear packed, truck loaded, and the family ready to roll! What's your road trip essential? Share your packing tips with the OEDRO Discord community — link in bio!",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhY_qvFCX5q",
                     "source": "post-tracker"
                   }
@@ -8607,19 +8606,19 @@
                   },
                   {
                     "time": "05:02",
-                    "summary": "热帖评论（chat）：before picking paint for that dentside, i'd check the cab corners for rust. that's where a paint j…",
+                    "summary": "热帖评论（chat）：before picking paint for that dentside, i'd check the cab corners for rust. that's where a paint job can turn into a welding job.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhYsn35FRLT",
                     "source": "outbound-log"
                   },
                   {
                     "time": "03:47",
-                    "summary": "热帖评论（chat）：if it's your daily driver, take the Bronco and Wrangler down the same stretch of highway. see whic…",
+                    "summary": "热帖评论（chat）：if it's your daily driver, take the Bronco and Wrangler down the same stretch of highway. see which one's easier to hold a conversation in at 65 mph.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhYkBYOD8YW",
                     "source": "outbound-log"
                   },
                   {
                     "time": "00:03",
-                    "summary": "热帖评论（chat）：a hitch ball can get shiny right where the trailer coupler rubs. that’s a tiny spot for a towing r…",
+                    "summary": "热帖评论（chat）：a hitch ball can get shiny right where the trailer coupler rubs. that’s a tiny spot for a towing résumé.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhYKWpLEaDD",
                     "source": "outbound-log"
                   }
@@ -8943,7 +8942,7 @@
                   },
                   {
                     "time": "19:30",
-                    "summary": "My biggest motivation to finish work on time? Knowing my room is at the perfect temperature. Anyone else in a…",
+                    "summary": "My biggest motivation to finish work on time? Knowing my room is at the perfect temperature. Anyone else in a committed relationship with their AC?",
                     "url": "https://x.com/cozewareac/status/2136786609924145373",
                     "source": "post-tracker"
                   },
@@ -8957,7 +8956,7 @@
                 "outbound": [
                   {
                     "time": "23:05",
-                    "summary": "热帖评论（chat）：if your fridge lives in the garage, check the manual for the lowest room temperature it's rated fo…",
+                    "summary": "热帖评论（chat）：if your fridge lives in the garage, check the manual for the lowest room temperature it's rated for.",
                     "url": "https://x.com/cozewareac/status/2136840651295850809",
                     "source": "outbound-log"
                   }
@@ -8990,7 +8989,7 @@
                 "post": [
                   {
                     "time": "23:00",
-                    "summary": "If I can order dinner, turn off the lights, and control my AC from my phone, why not my fresh air too? FreshF…",
+                    "summary": "If I can order dinner, turn off the lights, and control my AC from my phone, why not my fresh air too? FreshFlow understood the assignment.",
                     "url": "https://www.threads.com/@cozeware/post/Dhan9H4Csx-",
                     "source": "post-tracker"
                   },
@@ -9002,7 +9001,7 @@
                   },
                   {
                     "time": "00:00",
-                    "summary": "Some people get excited about unboxing new gadgets. Others get excited about unboxing a mini-split. We get it…",
+                    "summary": "Some people get excited about unboxing new gadgets. Others get excited about unboxing a mini-split. We get it. Find your fellow home comfort enthusiasts here",
                     "url": "https://www.threads.com/@cozeware/post/DhYKEasCt70",
                     "source": "post-tracker"
                   }
@@ -9010,13 +9009,13 @@
                 "outbound": [
                   {
                     "time": "06:49",
-                    "summary": "热帖评论（chat）：the mugs got a thank-you for keeping you warm. we'd love to hear if they earned a spot in the free…",
+                    "summary": "热帖评论（chat）：the mugs got a thank-you for keeping you warm. we'd love to hear if they earned a spot in the freezer come summer.",
                     "url": "https://www.threads.com/@cozeware/post/DhY41w8mYhN",
                     "source": "outbound-log"
                   },
                   {
                     "time": "02:52",
-                    "summary": "热帖评论（chat）：i’m curious how much room that bracket gave you to reach the connections behind the mini split. th…",
+                    "summary": "热帖评论（chat）：i’m curious how much room that bracket gave you to reach the connections behind the mini split. that’s the part a finished install hides.",
                     "url": "https://www.threads.com/@cozeware/post/DhYdXc9mYHF",
                     "source": "outbound-log"
                   }
@@ -9296,7 +9295,7 @@
                 "post": [
                   {
                     "time": "12:15",
-                    "summary": "Warm fires, cold nights, and the best company to end the year. 🎆 How are you spending New Year's Eve? Share y…",
+                    "summary": "Warm fires, cold nights, and the best company to end the year. 🎆 How are you spending New Year's Eve? Share your holiday moments on our Discord, link in bio!",
                     "url": "https://www.instagram.com/p/DhcC8ipREOR/",
                     "source": "post-tracker"
                   }
@@ -9438,7 +9437,7 @@
                 "post": [
                   {
                     "time": "12:15",
-                    "summary": "Warm fires, cold nights, and the best company to end the year. 🎆 How are you spending New Year's Eve? Share y…",
+                    "summary": "Warm fires, cold nights, and the best company to end the year. 🎆 How are you spending New Year's Eve? Share your holiday moments on our Discord, link in bio!",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhcC9hOCQYp",
                     "source": "post-tracker"
                   }
@@ -9452,7 +9451,7 @@
                   },
                   {
                     "time": "01:02",
-                    "summary": "热帖评论（chat）：the Coyote gets the first look. i'd go back to see how they made room for the rear axle to move wi…",
+                    "summary": "热帖评论（chat）：the Coyote gets the first look. i'd go back to see how they made room for the rear axle to move with the Ford sitting that low.",
                     "url": "https://www.threads.com/@oedroautoparts/post/Dha19ZukgaE",
                     "source": "outbound-log"
                   }
@@ -9661,7 +9660,7 @@
                 "post": [
                   {
                     "time": "10:00",
-                    "summary": "Not just another AC. Smart control, adjustable airflow, and heating and cooling in one system. COZEWARE makes…",
+                    "summary": "Not just another AC. Smart control, adjustable airflow, and heating and cooling in one system. COZEWARE makes everyday comfort a little more personal.",
                     "url": "https://www.instagram.com/p/Dhbze8QB2GO/",
                     "source": "post-tracker"
                   }
@@ -9803,13 +9802,13 @@
                 "post": [
                   {
                     "time": "23:00",
-                    "summary": "Being able to control your AC without getting out of bed is a luxury I refuse to give up. Especially when it…",
+                    "summary": "Being able to control your AC without getting out of bed is a luxury I refuse to give up. Especially when it handles both heating and cooling. Anyone else?",
                     "url": "https://www.threads.com/@cozeware/post/DhdMy26DHYx",
                     "source": "post-tracker"
                   },
                   {
                     "time": "22:00",
-                    "summary": "Match day essentials: Big screen. Snacks. Good company. Perfect room temperature. The only thing making me sw…",
+                    "summary": "Match day essentials: Big screen. Snacks. Good company. Perfect room temperature. The only thing making me sweat should be the penalty shootout.",
                     "url": "https://www.threads.com/@cozeware/post/DhdF-YJEZCj",
                     "source": "post-tracker"
                   },
@@ -10128,7 +10127,7 @@
                 "post": [
                   {
                     "time": "15:13",
-                    "summary": "A new year means new places to explore and more adventures to share. 🏜️ What’s on your 2027 adventure list? L…",
+                    "summary": "A new year means new places to explore and more adventures to share. 🏜️ What’s on your 2027 adventure list? Let's talk on Discord — link in bio!",
                     "url": "https://www.instagram.com/p/Dhe8K0JR92P/",
                     "source": "post-tracker"
                   }
@@ -10148,7 +10147,7 @@
                   },
                   {
                     "time": "15:08",
-                    "summary": "Instagram 提及帖评论：those running boards fit right in with the rest of the truck. solid step up from the driveway…",
+                    "summary": "Instagram 提及帖评论：those running boards fit right in with the rest of the truck. solid step up from the driveway, too!",
                     "url": "https://www.instagram.com/p/DhUBQjhxvLx/c/18133337317854879/",
                     "source": "outbound-log"
                   }
@@ -10277,31 +10276,31 @@
                 "outbound": [
                   {
                     "time": "23:02",
-                    "summary": "热帖评论（chat）：i'd lean toward the Sierra Grande. ask the seller to leave it cold before the test drive so you ca…",
+                    "summary": "热帖评论（chat）：i'd lean toward the Sierra Grande. ask the seller to leave it cold before the test drive so you can hear how it starts and whether it settles into a steady idle.",
                     "url": "https://x.com/oedroautoparts/status/2137564835768643661",
                     "source": "outbound-log"
                   },
                   {
                     "time": "21:19",
-                    "summary": "热帖评论（chat）：we'd keep the newer truck for the commute. for a Saturday drive, hand us the keys to the '78 and w…",
+                    "summary": "热帖评论（chat）：we'd keep the newer truck for the commute. for a Saturday drive, hand us the keys to the '78 and whatever tape's still in the player.",
                     "url": "https://x.com/oedroautoparts/status/2137538937136836714",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:16",
-                    "summary": "热帖评论（chat）：carrying beef uphill through switchback snow is serious dedication. hope the truck came back down…",
+                    "summary": "热帖评论（chat）：carrying beef uphill through switchback snow is serious dedication. hope the truck came back down cleanly once the delivery was done.",
                     "url": "https://x.com/oedroautoparts/status/2137447586646950297",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:15",
-                    "summary": "热帖评论（chat）：winter road film on a Bronco just proves it actually leaves the pavement. waiting for a 45-degree…",
+                    "summary": "热帖评论（chat）：winter road film on a Bronco just proves it actually leaves the pavement. waiting for a 45-degree afternoon to hose it down?",
                     "url": "https://x.com/oedroautoparts/status/2137447170735538580",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:09",
-                    "summary": "热帖评论（chat）：simple math: the lawn mower doesn't have heated seats, and the holiday tubs claimed the other bay…",
+                    "summary": "热帖评论（chat）：simple math: the lawn mower doesn't have heated seats, and the holiday tubs claimed the other bay in 2019.",
                     "url": "https://x.com/oedroautoparts/status/2137445772836917529",
                     "source": "outbound-log"
                   }
@@ -10348,19 +10347,19 @@
                 "outbound": [
                   {
                     "time": "15:17",
-                    "summary": "热帖评论（chat）：registration renewal day always hits harder when you remember half the state's trucks also pay wei…",
+                    "summary": "热帖评论（chat）：registration renewal day always hits harder when you remember half the state's trucks also pay weight fees on top.",
                     "url": "https://www.threads.com/@oedroautoparts/post/Dhe8la5gHfh",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:15",
-                    "summary": "热帖评论（chat）：tailgate sunset on the oregon coast in a 4Runner is tough to top. did you roll the rear window dow…",
+                    "summary": "热帖评论（chat）：tailgate sunset on the oregon coast in a 4Runner is tough to top. did you roll the rear window down for the ocean breeze?",
                     "url": "https://www.threads.com/@oedroautoparts/post/Dhe8ZGUAH2g",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:10",
-                    "summary": "热帖评论（chat）：midwest snow is flat and polite. tahoe sierra cement on a mountain grade is a whole different exam…",
+                    "summary": "热帖评论（chat）：midwest snow is flat and polite. tahoe sierra cement on a mountain grade is a whole different exam, especially when it freezes overnight.",
                     "url": "https://www.threads.com/@oedroautoparts/post/Dhe7yIRgGCz",
                     "source": "outbound-log"
                   }
@@ -10394,43 +10393,43 @@
                 "outbound": [
                   {
                     "time": "19:38",
-                    "summary": "YouTube 提及视频点赞并评论：Haha tell your wife we're sorry about the driveway glare! Seriously though, thanks for putt…",
+                    "summary": "YouTube 提及视频点赞并评论：Haha tell your wife we're sorry about the driveway glare! Seriously though, thanks for putting the 4\" pods through a real night test.",
                     "url": "https://www.youtube.com/watch?v=7VOcWiMNhjk&lc=UgzuN9HxL82esYiqVTx4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:22",
-                    "summary": "YouTube 提及视频评论：good to see both the floor mats and the under-seat storage fitted in a 2024 Ram 1500. if you w…",
+                    "summary": "YouTube 提及视频评论：good to see both the floor mats and the under-seat storage fitted in a 2024 Ram 1500.",
                     "url": "https://www.youtube.com/watch?v=6-KT9AfydC4&lc=UgzDNk34JnOcLjpfGNR4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:22",
-                    "summary": "YouTube 提及视频评论：your wife's line made our day, and glad those 4-inch spotlights are lighting up the trail well…",
+                    "summary": "YouTube 提及视频评论：your wife's line made our day, and glad those 4-inch spotlights are lighting up the trail well. swing by our Discord if you ever want to show off the night setup",
                     "url": "https://www.youtube.com/watch?v=sstF61S0TCI&lc=UgxNY22DZy_Y9cqy3Tt4AaABAg.Aesxwvp47kCAexT4mRdZjh",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:21",
-                    "summary": "YouTube 提及视频评论：a daily driven 2014 Ford Raptor definitely gives floor liners an honest workout through dirt,…",
+                    "summary": "YouTube 提及视频评论：a daily driven 2014 Ford Raptor definitely gives floor liners an honest workout through dirt, mud, and rain.",
                     "url": "https://www.youtube.com/watch?v=VsJt6-lrvHc&lc=UgwMFxsBIoTCVr_hQ6B4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:20",
-                    "summary": "YouTube 提及视频评论：putting floor mats straight through mud and spills is the only real test that counts. come han…",
+                    "summary": "YouTube 提及视频评论：putting floor mats straight through mud and spills is the only real test that counts. come hang out in our Discord if you want to check out other builds",
                     "url": "https://www.youtube.com/watch?v=BHY7p6LgwS0&lc=Ugzl21sda4yE69-Md-94AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:19",
-                    "summary": "YouTube 提及视频评论：under 10 minutes for a step install is moving fast, and having an easier reach to the roof is…",
+                    "summary": "YouTube 提及视频评论：under 10 minutes for a step install is moving fast, and having an easier reach to the roof is a nice bonus. drop by our Discord if you ever want to trade garage tips",
                     "url": "https://www.youtube.com/watch?v=Oe14xLWTL0M&lc=Ugyi_KS9OszUPNi6kk14AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:18",
-                    "summary": "YouTube 提及视频评论：glad those floor mats are holding up in your 2024 Silverado through work days and projects. if…",
+                    "summary": "YouTube 提及视频评论：glad those floor mats are holding up in your 2024 Silverado through work days and projects.",
                     "url": "https://www.youtube.com/watch?v=NBKUZvlpTcQ&lc=UgzHwXBsYcI7ACpHKix4AaABAg",
                     "source": "outbound-log"
                   }
@@ -10624,13 +10623,13 @@
                 "post": [
                   {
                     "time": "21:53",
-                    "summary": "Winter can bring the cold. We'll bring the warmth. Turn your home into your favorite winter escape with COZEW…",
+                    "summary": "Winter can bring the cold. We'll bring the warmth. Turn your home into your favorite winter escape with COZEWARE mini-split heating. What's your go-to temperature this season?",
                     "url": "https://www.instagram.com/p/Dhfp-VkJTYp/",
                     "source": "post-tracker"
                   },
                   {
                     "time": "21:46",
-                    "summary": "Too cold to open the window, too stuffy to keep it closed? COZEWARE FreshFlow brings filtered outdoor air ins…",
+                    "summary": "Too cold to open the window, too stuffy to keep it closed?",
                     "url": "https://www.instagram.com/p/DhfpH4LpbR3/",
                     "source": "post-tracker"
                   },
@@ -10650,13 +10649,13 @@
                   },
                   {
                     "time": "15:10",
-                    "summary": "Instagram 提及帖评论：clean setup by the window, and glad you shared it with your corner of IG. always fun seeing F…",
+                    "summary": "Instagram 提及帖评论：clean setup by the window, and glad you shared it with your corner of IG. always fun seeing FreshFlow in a real room!",
                     "url": "https://www.instagram.com/p/DhYkfF1BFIe/c/18096455393300221/",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:08",
-                    "summary": "Instagram 提及帖评论：arizona dust storms sneak into every room when you're stuck keeping windows shut. glad FreshF…",
+                    "summary": "Instagram 提及帖评论：arizona dust storms sneak into every room when you're stuck keeping windows shut. glad FreshFlow makes sense for days like that!",
                     "url": "https://www.instagram.com/p/DhacKz3zA4j/c/17949692160390183/",
                     "source": "outbound-log"
                   },
@@ -10791,19 +10790,19 @@
                 "outbound": [
                   {
                     "time": "15:13",
-                    "summary": "热帖评论（chat）：nothing warms up a home office faster than a heavy render. give it 2 hours with the door shut and…",
+                    "summary": "热帖评论（chat）：nothing warms up a home office faster than a heavy render. give it 2 hours with the door shut and the room turns into a cozy sauna.",
                     "url": "https://x.com/cozewareac/status/2137446559340224552",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:11",
-                    "summary": "热帖评论（chat）：obi figured out the best seat in the house in record time. give that heater a couple feet of open…",
+                    "summary": "热帖评论（chat）：obi figured out the best seat in the house in record time. give that heater a couple feet of open space once he settles in for the post-bath nap.",
                     "url": "https://x.com/cozewareac/status/2137446145697923354",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:11",
-                    "summary": "热帖评论（chat）：13 degrees inside is full coat-on-the-couch weather. hot tea and wool socks only buy you so much t…",
+                    "summary": "热帖评论（chat）：13 degrees inside is full coat-on-the-couch weather. hot tea and wool socks only buy you so much time before the thermostat negotiations start.",
                     "url": "https://x.com/cozewareac/status/2137446354066808907",
                     "source": "outbound-log"
                   }
@@ -10844,31 +10843,31 @@
                 "outbound": [
                   {
                     "time": "23:40",
-                    "summary": "热帖评论（chat）：how long do your hands stay warm after you set the hand warmers down to type? cold fingers can mak…",
+                    "summary": "热帖评论（chat）：how long do your hands stay warm after you set the hand warmers down to type? cold fingers can make even a short email feel like a project.",
                     "url": "https://www.threads.com/@cozeware/post/Dhf2I6SmSi-",
                     "source": "outbound-log"
                   },
                   {
                     "time": "23:09",
-                    "summary": "热帖评论（chat）：we're curious which room felt better with the extra light. the space heater can pay its share in w…",
+                    "summary": "热帖评论（chat）：we're curious which room felt better with the extra light. the space heater can pay its share in warm feet.",
                     "url": "https://www.threads.com/@cozeware/post/DhfyR3UmbJt",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:13",
-                    "summary": "热帖评论（chat）：congrats on the new place! first week tip: check which room feels drafty or stuffy after dark befo…",
+                    "summary": "热帖评论（chat）：congrats on the new place! first week tip: check which room feels drafty or stuffy after dark before locking in where the desk and bed go.",
                     "url": "https://www.threads.com/@cozeware/post/Dhe8HNimcVV",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:12",
-                    "summary": "热帖评论（chat）：68 during the day and a couple degrees cooler at night for sleeping. the real debate at home is al…",
+                    "summary": "热帖评论（chat）：68 during the day and a couple degrees cooler at night for sleeping. the real debate at home is always who sneaks over to nudge it up.",
                     "url": "https://www.threads.com/@cozeware/post/Dhe78ekmW6M",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:09",
-                    "summary": "热帖评论（chat）：damp cold with no central heat hits way deeper than dry snow outside. you end up wearing a hoodie…",
+                    "summary": "热帖评论（chat）：damp cold with no central heat hits way deeper than dry snow outside. you end up wearing a hoodie indoors while checking the forecast in disbelief.",
                     "url": "https://www.threads.com/@cozeware/post/Dhe7qj2GQKw",
                     "source": "outbound-log"
                   }
@@ -11166,7 +11165,7 @@
                 "post": [
                   {
                     "time": "20:03",
-                    "summary": "New year, new roads, and more memories together. ❄️ Where's your first road trip plan of 2027? Share your pla…",
+                    "summary": "New year, new roads, and more memories together. ❄️ Where's your first road trip plan of 2027? Share your plans on our Discord community via the link in bio!",
                     "url": "https://www.instagram.com/p/DhiCI4zRBhq/",
                     "source": "post-tracker",
                     "screenshot": "assets/daily-board-shots/2026-12-29/oedro-instagram-c5dcdaf939.webp",
@@ -11212,10 +11211,10 @@
                 "post": [
                   {
                     "time": "18:34",
-                    "summary": "发布 OEDRO 皮卡后箱盖 $15 调研 9:16 四款实拍拼图快拍（IG 快拍含可点击链接贴图 `Take 3-Min Survey ($15)` 指向 `?src=ig_story`，FB 快拍含上滑链接 `?s…",
+                    "summary": "发布 OEDRO 皮卡后箱盖 $15 调研 9:16 四款实拍拼图快拍（IG 快拍含可点击链接贴图 `Take 3-Min Survey ($15)` 指向 `?src=ig_story`，FB 快拍含上滑链接 `?src=fb_story`；严守 IG 主页 1 条/天红线，未发第 2 条主页帖）",
                     "url": "",
                     "source": "outbound-log",
-                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-ig-story-afe92ec02b.webp",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-ig-story-c078a01d3a.webp",
                     "screenshot_w": 1080,
                     "screenshot_h": 1920
                   },
@@ -11295,10 +11294,10 @@
                 "post": [
                   {
                     "time": "18:34",
-                    "summary": "发布 OEDRO 皮卡后箱盖 $15 调研 9:16 四款实拍拼图快拍（IG 快拍含可点击链接贴图 `Take 3-Min Survey ($15)` 指向 `?src=ig_story`，FB 快拍含上滑链接 `?s…",
+                    "summary": "发布 OEDRO 皮卡后箱盖 $15 调研 9:16 四款实拍拼图快拍（IG 快拍含可点击链接贴图 `Take 3-Min Survey ($15)` 指向 `?src=ig_story`，FB 快拍含上滑链接 `?src=fb_story`；严守 IG 主页 1 条/天红线，未发第 2 条主页帖）",
                     "url": "",
                     "source": "outbound-log",
-                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-fb-story-cc3e9f9633.webp",
+                    "screenshot": "assets/daily-board-shots/2026-12-29/oedro-fb-story-9ec426f185.webp",
                     "screenshot_w": 1080,
                     "screenshot_h": 1920
                   }
@@ -11525,7 +11524,7 @@
                   },
                   {
                     "time": "06:45",
-                    "summary": "热帖评论（chat）：before you head west for winter camping, try grabbing your warm layers with gloves on. that's a qu…",
+                    "summary": "热帖评论（chat）：before you head west for winter camping, try grabbing your warm layers with gloves on. that's a quick way to find out what belongs by the tailgate.",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhgmcHCE_2b",
                     "source": "outbound-log"
                   },
@@ -11746,7 +11745,7 @@
                 "post": [
                   {
                     "time": "10:00",
-                    "summary": "Your favorite space deserves its own comfort upgrade. Whether it's a workshop, garage, or your everyday hango…",
+                    "summary": "Your favorite space deserves its own comfort upgrade.",
                     "url": "https://www.instagram.com/p/Dhg9Kq6BWfh/",
                     "source": "post-tracker",
                     "screenshot": "assets/daily-board-shots/2026-12-29/cozeware-instagram-f995f2e159.webp",
@@ -11954,13 +11953,13 @@
                 "reply": [
                   {
                     "time": "16:49",
-                    "summary": "发送 R2 UGG 盖毯已下单暖心更新：Quick update, Sarah, your UGG throw blanket order is officially in and headed your way wi…",
+                    "summary": "发送 R2 UGG 盖毯已下单暖心更新：Quick update, Sarah, your UGG throw blanket order is officially in and headed your way with an estimated delivery of Jan 5 to Jan 11!",
                     "url": "https://discord.com/channels/1485563726449868852/1583487934110109826/1587392143373242521",
                     "source": "outbound-log"
                   },
                   {
                     "time": "16:47",
-                    "summary": "发送 R2 UGG 盖毯已下单暖心更新：Quick update, Joanna, your UGG throw blanket order is officially in and headed your way w…",
+                    "summary": "发送 R2 UGG 盖毯已下单暖心更新：Quick update, Joanna, your UGG throw blanket order is officially in and headed your way with an estimated delivery of Jan 4 to Jan 8!",
                     "url": "https://discord.com/channels/1485563726449868852/1583516973902594139/1587391580593979404",
                     "source": "outbound-log"
                   }
@@ -12252,7 +12251,7 @@
                 "post": [
                   {
                     "time": "03:11",
-                    "summary": "Pickup owners, grab a $15 Amazon gift card for telling us how you really use your truck bed! We're building a…",
+                    "summary": "Pickup owners, grab a $15 Amazon gift card for telling us how you really use your truck bed!",
                     "url": "https://www.facebook.com/270866812786036",
                     "source": "post-tracker",
                     "screenshot": "assets/daily-board-shots/2026-12-30/oedro-facebook-dd4cfb0d7f.webp",
@@ -12363,31 +12362,31 @@
                 "outbound": [
                   {
                     "time": "19:39",
-                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @Jon_Galland / @OnyitexHQ / @RestoMod804 / @mrtimer2022 / @ArcTheSnep，（1/5）",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @Jon_Galland / @OnyitexHQ / @RestoMod804 / @mrtimer2022 / @ArcTheSnep，已记入 interacted.jsonl）（1/5）",
                     "url": "https://x.com/oedroautoparts/status/2138234807725510728",
                     "source": "outbound-log"
                   },
                   {
                     "time": "19:39",
-                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @Jon_Galland / @OnyitexHQ / @RestoMod804 / @mrtimer2022 / @ArcTheSnep，（2/5）",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @Jon_Galland / @OnyitexHQ / @RestoMod804 / @mrtimer2022 / @ArcTheSnep，已记入 interacted.jsonl）（2/5）",
                     "url": "https://x.com/oedroautoparts/status/2138235776223813860",
                     "source": "outbound-log"
                   },
                   {
                     "time": "19:39",
-                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @Jon_Galland / @OnyitexHQ / @RestoMod804 / @mrtimer2022 / @ArcTheSnep，（3/5）",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @Jon_Galland / @OnyitexHQ / @RestoMod804 / @mrtimer2022 / @ArcTheSnep，已记入 interacted.jsonl）（3/5）",
                     "url": "https://x.com/oedroautoparts/status/2138236763948868051",
                     "source": "outbound-log"
                   },
                   {
                     "time": "19:39",
-                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @Jon_Galland / @OnyitexHQ / @RestoMod804 / @mrtimer2022 / @ArcTheSnep，（4/5）",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @Jon_Galland / @OnyitexHQ / @RestoMod804 / @mrtimer2022 / @ArcTheSnep，已记入 interacted.jsonl）（4/5）",
                     "url": "https://x.com/oedroautoparts/status/2138238196563808681",
                     "source": "outbound-log"
                   },
                   {
                     "time": "19:39",
-                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @Jon_Galland / @OnyitexHQ / @RestoMod804 / @mrtimer2022 / @ArcTheSnep，（5/5）",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @Jon_Galland / @OnyitexHQ / @RestoMod804 / @mrtimer2022 / @ArcTheSnep，已记入 interacted.jsonl）（5/5）",
                     "url": "https://x.com/oedroautoparts/status/2138238648093167772",
                     "source": "outbound-log"
                   }
@@ -12467,31 +12466,31 @@
                 "outbound": [
                   {
                     "time": "19:40",
-                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @wicked_overland / @makoanorthshore / @lastlineofdefense / @jess（1/5）",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @wicked_overland / @makoanorthshore / @lastlineofdefense / @jessib2007 / @zzquilt，已记入 interacted.jsonl）（1/5）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhkjF1pHdLw",
                     "source": "outbound-log"
                   },
                   {
                     "time": "19:40",
-                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @wicked_overland / @makoanorthshore / @lastlineofdefense / @jess（2/5）",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @wicked_overland / @makoanorthshore / @lastlineofdefense / @jessib2007 / @zzquilt，已记入 interacted.jsonl）（2/5）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhkjLoonYR3",
                     "source": "outbound-log"
                   },
                   {
                     "time": "19:40",
-                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @wicked_overland / @makoanorthshore / @lastlineofdefense / @jess（3/5）",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @wicked_overland / @makoanorthshore / @lastlineofdefense / @jessib2007 / @zzquilt，已记入 interacted.jsonl）（3/5）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhkjaLDHZfV",
                     "source": "outbound-log"
                   },
                   {
                     "time": "19:40",
-                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @wicked_overland / @makoanorthshore / @lastlineofdefense / @jess（4/5）",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @wicked_overland / @makoanorthshore / @lastlineofdefense / @jessib2007 / @zzquilt，已记入 interacted.jsonl）（4/5）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhkkD7xnfLm",
                     "source": "outbound-log"
                   },
                   {
                     "time": "19:40",
-                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @wicked_overland / @makoanorthshore / @lastlineofdefense / @jess（5/5）",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @wicked_overland / @makoanorthshore / @lastlineofdefense / @jessib2007 / @zzquilt，已记入 interacted.jsonl）（5/5）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhkkRDcHUnj",
                     "source": "outbound-log"
                   }
@@ -12525,7 +12524,7 @@
                 "outbound": [
                   {
                     "time": "19:19",
-                    "summary": "发送 YouTube 出站评论 1 条（YT-1，The Jeep Insider《10 Winter Mods Every Wrangler Owner Needs Before the First Snow!》视频…",
+                    "summary": "发送 YouTube 出站评论 1 条（YT-1，The Jeep Insider《10 Winter Mods Every Wrangler Owner Needs Before the First Snow!》视频下真诚补充脱困板与干毛巾技巧）",
                     "url": "https://www.youtube.com/watch?v=Sz2WBuBRoWU&lc=UgzzhGuWsFZlKwv026h4AaABAg",
                     "source": "outbound-log"
                   }
@@ -12793,7 +12792,7 @@
                   },
                   {
                     "time": "11:00",
-                    "summary": "Ever step outside and realize how stuffy your room actually was? Imagine bringing that fresh-air feeling indo…",
+                    "summary": "Ever step outside and realize how stuffy your room actually was? Imagine bringing that fresh-air feeling indoors without opening your window. That's the idea behind FreshFlow.",
                     "url": "https://www.threads.com/@cozeware/post/DhjoxyAjlxt",
                     "source": "post-tracker",
                     "screenshot": "assets/daily-board-shots/2026-12-30/cozeware-threads-ef30e0256b.webp",
@@ -12802,7 +12801,7 @@
                   },
                   {
                     "time": "10:00",
-                    "summary": "My winter personality is basically just turning on the heat and finding reasons not to leave the house. Anyon…",
+                    "summary": "My winter personality is basically just turning on the heat and finding reasons not to leave the house. Anyone else?",
                     "url": "https://www.threads.com/@cozeware/post/Dhjh77ik9v7",
                     "source": "post-tracker",
                     "screenshot": "assets/daily-board-shots/2026-12-30/cozeware-threads-a7b32a4a4c.webp",
@@ -13095,7 +13094,7 @@
                 "reply": [
                   {
                     "time": "17:24",
-                    "summary": "发送 IG 私信给 Gerson（`@onelife4wd`）通知 6 个月 Wrangler JL 脚垫长测故事上线官网博客（逐字发出：`your 6-month Wrangler JL story is live…",
+                    "summary": "发送 IG 私信给 Gerson（`@onelife4wd`）通知 6 个月 Wrangler JL 脚垫长测故事上线官网博客",
                     "url": "",
                     "source": "outbound-log"
                   }
@@ -13265,31 +13264,31 @@
                 "outbound": [
                   {
                     "time": "15:49",
-                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @LeeAllen0337 / @Hankthecarman / @07Amrik / @Rocknc（1/5）",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @LeeAllen0337 / @Hankthecarman / @07Amrik / @Rocknchop，已记入 interacted.jsonl）（1/5）",
                     "url": "https://x.com/oedroautoparts/status/2138542172022641047",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:49",
-                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @LeeAllen0337 / @Hankthecarman / @07Amrik / @Rocknc（2/5）",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @LeeAllen0337 / @Hankthecarman / @07Amrik / @Rocknchop，已记入 interacted.jsonl）（2/5）",
                     "url": "https://x.com/oedroautoparts/status/2138542374569795724",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:49",
-                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @LeeAllen0337 / @Hankthecarman / @07Amrik / @Rocknc（3/5）",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @LeeAllen0337 / @Hankthecarman / @07Amrik / @Rocknchop，已记入 interacted.jsonl）（3/5）",
                     "url": "https://x.com/oedroautoparts/status/2138542565230297555",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:49",
-                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @LeeAllen0337 / @Hankthecarman / @07Amrik / @Rocknc（4/5）",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @LeeAllen0337 / @Hankthecarman / @07Amrik / @Rocknchop，已记入 interacted.jsonl）（4/5）",
                     "url": "https://x.com/oedroautoparts/status/2138542752396902829",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:49",
-                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @LeeAllen0337 / @Hankthecarman / @07Amrik / @Rocknc（5/5）",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @LeeAllen0337 / @Hankthecarman / @07Amrik / @Rocknchop，已记入 interacted.jsonl）（5/5）",
                     "url": "https://x.com/oedroautoparts/status/2138542944470843444",
                     "source": "outbound-log"
                   }
@@ -13369,31 +13368,31 @@
                 "outbound": [
                   {
                     "time": "15:49",
-                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @jekabs_qw / @go_roundabout_days / @ridewithrosa / @cameron_buce（1/5）",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @jekabs_qw / @go_roundabout_days / @ridewithrosa / @cameron_bucek / @nathanbattler，已记入 interacted.jsonl）（1/5）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhmuS3YlNRO",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:49",
-                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @jekabs_qw / @go_roundabout_days / @ridewithrosa / @cameron_buce（2/5）",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @jekabs_qw / @go_roundabout_days / @ridewithrosa / @cameron_bucek / @nathanbattler，已记入 interacted.jsonl）（2/5）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhmuYkplNwL",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:49",
-                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @jekabs_qw / @go_roundabout_days / @ridewithrosa / @cameron_buce（3/5）",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @jekabs_qw / @go_roundabout_days / @ridewithrosa / @cameron_bucek / @nathanbattler，已记入 interacted.jsonl）（3/5）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhmueMrlLAW",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:49",
-                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @jekabs_qw / @go_roundabout_days / @ridewithrosa / @cameron_buce（4/5）",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @jekabs_qw / @go_roundabout_days / @ridewithrosa / @cameron_bucek / @nathanbattler，已记入 interacted.jsonl）（4/5）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhmujmVFCzy",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:49",
-                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @jekabs_qw / @go_roundabout_days / @ridewithrosa / @cameron_buce（5/5）",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @jekabs_qw / @go_roundabout_days / @ridewithrosa / @cameron_bucek / @nathanbattler，已记入 interacted.jsonl）（5/5）",
                     "url": "https://www.threads.com/@oedroautoparts/post/DhmupP5lNTA",
                     "source": "outbound-log"
                   }
@@ -13427,13 +13426,13 @@
                 "outbound": [
                   {
                     "time": "15:50",
-                    "summary": "发送 YouTube 出站评论 1 条（YT-1，Driving Sports TV《Which is best in deep snow? Subaru Trailseeker vs Rivian R2》视频下真诚补…",
+                    "summary": "发送 YouTube 出站评论 1 条（YT-1，Driving Sports TV《Which is best in deep snow? Subaru Trailseeker vs Rivian R2》视频下真诚补充深雪油门控制与后备厢折叠雪铲+干手套实用经验）",
                     "url": "https://www.youtube.com/watch?v=0y8274NFR-Q&lc=UgyuewIr8nJWU2qFBOR4AaABAg",
                     "source": "outbound-log"
                   },
                   {
                     "time": "15:50",
-                    "summary": "发送 YouTube 出站评论 1 条（YT-2，RamGuru《15 WINTER MODS Every Ram 1500 Owner NEEDS (But 3 Are a WASTE!)》视频下真诚补充寒潮前门封与…",
+                    "summary": "发送 YouTube 出站评论 1 条（YT-2，RamGuru《15 WINTER MODS Every Ram 1500 Owner NEEDS (But 3 Are a WASTE!)》视频下真诚补充寒潮前门封与尾门胶条擦硅油防冻撕裂技巧）",
                     "url": "https://www.youtube.com/watch?v=EGUDREZegkI&lc=Ugwozy86-sa5x0c7WHx4AaABAg",
                     "source": "outbound-log"
                   }
@@ -13466,7 +13465,7 @@
                 "post": [
                   {
                     "time": "17:27",
-                    "summary": "发布 2027 社群两项新福利公告（每周五 Rig of the Week 晒车上 45,000+ 官号墙 + Garage Star 互助授勋与每月抽自家现货 OEDRO 全天候脚垫；合并 1 条自然流发布，无 @e…",
+                    "summary": "发布 2027 社群两项新福利公告（每周五 Rig of the Week 晒车上 45,000+ 官号墙 + Garage Star 互助授勋与每月抽自家现货 OEDRO 全天候脚垫；合并 1 条自然流发布，无 @everyone、未置顶）",
                     "url": "https://discord.com/channels/1518518326551121980/1518850161827123280/1588126553622052956",
                     "source": "outbound-log",
                     "screenshot": "assets/daily-board-shots/2026-12-31/oedro-discord-b704529cc5.webp",
@@ -13478,7 +13477,7 @@
                 "reply": [
                   {
                     "time": "15:31",
-                    "summary": "回复成员 `e.m0424`",
+                    "summary": "回复成员 `e.m0424`（回复车友咨询：祝贺提到 2026 Ram RHO，坦诚说明宽体底盘护杠位与普通 1500 可能不同、不瞎推错件，询问想要贴身岩杠还是宽踏板并引导去 `<#1542087718018748506>` 发车侧图核实适配）",
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1588097231305703516",
                     "source": "outbound-log"
                   }
@@ -13506,7 +13505,7 @@
                 "share": [
                   {
                     "time": "16:36",
-                    "summary": "发送 KOL 音视频分享（#garage-stories 红人实测：AskTheCarExperts 2021 Ford F-150 Lariat 180°旋转货箱侧边工具箱 OEIPSB-0009 + 全天候脚垫 O…",
+                    "summary": "发送 KOL 音视频分享（#garage-stories 红人实测：AskTheCarExperts 2021 Ford F-150 Lariat 180°旋转货箱侧边工具箱 OEIPSB-0009 + 全天候脚垫 OEIPFM-1280，带公开 YouTube 原链并号召全车型车友晒使用经历，未置顶）",
                     "url": "https://discord.com/channels/1518518326551121980/1552631507993231521/1588113699816874075",
                     "source": "outbound-log"
                   },

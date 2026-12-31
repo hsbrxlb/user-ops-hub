@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:,">
+  <title>OEDRO 近期样片预览</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f5f5f7;
+      --ink: #1d1d1f;
+      --ink-2: #515154;
+      --ink-3: #86868b;
+      --hairline: #e5e5ea;
+      --radius: 18px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+                   "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: clamp(28px, 5vw, 56px) clamp(16px, 4vw, 32px) 72px;
+      display: grid;
+      gap: 48px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(26px, 3.6vw, 36px);
+      line-height: 1.18;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    .reel {
+      display: grid;
+      gap: 16px;
+      padding-top: 32px;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .reel:first-of-type {
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    .reel-head {
+      display: grid;
+      gap: 6px;
+    }
+
+    .reel-head h2 {
+      margin: 0;
+      font-size: clamp(19px, 2.2vw, 23px);
+      font-weight: 650;
+      letter-spacing: -0.015em;
+    }
+
+    .reel-head p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-2);
+      max-width: 64ch;
+    }
+
+    .player-stage {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: clamp(12px, 2.5vw, 24px);
+      display: flex;
+      justify-content: center;
+    }
+
+    .player-frame {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #000000;
+    }
+
+    .player-frame.is-vertical {
+      max-width: 390px;
+    }
+
+    .player-frame.is-horizontal {
+      max-width: 872px;
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      background: #000000;
+    }
+
+    .player-frame.is-vertical video {
+      max-height: 76vh;
+    }
+
+    video:fullscreen,
+    video:-webkit-full-screen {
+      object-fit: contain !important;
+      width: 100% !important;
+      height: 100% !important;
+      max-height: none !important;
+      aspect-ratio: auto !important;
+    }
+
+    @media (max-width: 640px) {
+      main { gap: 36px; }
+      .player-stage { padding: 10px; }
+      .player-frame.is-vertical { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>OEDRO 近期样片预览</h1>
+    </header>
+
+    <section class="reel" aria-labelledby="v1-title">
+      <div class="reel-head">
+        <h2 id="v1-title">Gerson 40 秒真车主泥坑实测（X 试投终版）</h2>
+        <p>9:16 竖屏实拍 · 牧马人 Wrangler JL 脚垫 6 个月真实泥沙使用与冲洗表现，保留原声与清晰字幕。</p>
+      </div>
+      <div class="player-stage">
+        <div class="player-frame is-vertical">
+          <video controls playsinline preload="metadata" poster="media/gerson-poster.jpg">
+            <source src="media/gerson-wrangler-40s.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="reel" aria-labelledby="v2-title">
+      <div class="reel-head">
+        <h2 id="v2-title">深渊车灯 28 秒双模切换 3D 样片</h2>
+        <p>16:9 横屏 3D 动态样片 · 展示白光主照明与外圈无限镜深渊氛围双模切换效果。</p>
+      </div>
+      <div class="player-stage">
+        <div class="player-frame is-horizontal">
+          <video controls playsinline preload="metadata" poster="media/abyss-poster.jpg">
+            <source src="media/abyss-dual-mode-28s.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="../../page-toc.js" defer></script>
+  <script src="../../lightbox.js" defer></script>
+</body>
+</html>

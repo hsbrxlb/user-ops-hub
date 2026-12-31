@@ -4,36 +4,32 @@
 <meta charset="utf-8"/>
 <meta name="robots" content="noindex, nofollow, noarchive"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta name="description" content="OEDRO Facebook 社群（OEDRO Garage）线上状态、与 Discord 分工、后台配置包与日常运营规划"/>
-<meta name="theme-color" content="#f3ece2"/>
+<meta name="description" content="OEDRO Facebook 社群（OEDRO Garage）上线状态、与 Discord 分工、核心配置清单与两周推进节奏"/>
+<meta name="theme-color" content="#f5f5f7"/>
 <link rel="icon" href="data:,"/>
 <title>OEDRO Facebook 社群｜海外用户运营 Hub</title>
 <style>
 :root {
-  --page-bg: #f3ece2;
-  --paper: #f5efe7;
-  --surface: #fffcf7;
-  --surface-sunken: rgba(28, 31, 39, .035);
+  --page-bg: #f5f5f7;
+  --surface: #ffffff;
+  --surface-soft: #f5f5f7;
   --sidebar-bg: rgba(248, 244, 237, .96);
-  --topbar-bg: #f5f0e8;
-  --text: #1c1f27;
-  --text-secondary: #3d4250;
-  --text-muted: #5e6372;
-  --border: rgba(28, 31, 39, .12);
-  --border-strong: rgba(28, 31, 39, .22);
-  --accent: #2d47b0;
-  --accent-hover: #1f3590;
-  --accent-soft: rgba(45, 71, 176, .08);
-  --sage: #22603a;
-  --sage-bg: #e5f1e7;
-  --amber: #8d4312;
-  --amber-bg: #f9ebd9;
-  --radius-card: 16px;
+  --topbar-bg: rgba(245, 245, 247, .92);
+  --text: #1d1d1f;
+  --text-secondary: #424245;
+  --text-muted: #6e6e73;
+  --border: rgba(29, 29, 31, .09);
+  --border-strong: rgba(29, 29, 31, .18);
+  --accent: #0071e3;
+  --accent-hover: #0058b0;
+  --accent-soft: rgba(0, 113, 227, .09);
+  --ok: #1b6b3a;
+  --ok-bg: #e9f6ee;
+  --radius-card: 18px;
   --radius-control: 10px;
-  --shadow-1: 0 1px 2px rgba(48, 38, 24, .05), 0 8px 22px -14px rgba(48, 38, 24, .18);
   --sidebar-width: 248px;
-  --topbar-height: 58px;
-  --font-body: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+  --topbar-height: 56px;
+  --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
 }
 
@@ -45,22 +41,21 @@ body {
   color: var(--text);
   font-family: var(--font-body);
   font-size: 16px;
-  line-height: 1.72;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
-a { color: var(--accent); text-underline-offset: .24em; text-decoration-thickness: 1px; }
-a:hover { color: var(--accent-hover); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
 :where(a, button, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
-:where(h1, h2, h3, h4) { color: var(--text); text-wrap: balance; margin: 0; }
-:where(p, li, dd) { text-wrap: pretty; }
-:where(main, section, article, details, figure, div, .fbg-table-wrap, .fbg-verdict, .fbg-panel, .fbg-copy-card, .fbg-drawer, .fbg-tabpanel) { min-width: 0; }
-code { overflow-wrap: anywhere; word-break: break-word; font-family: var(--font-mono); font-size: .9em; }
+:where(h1, h2, h3) { color: var(--text); text-wrap: balance; margin: 0; }
+:where(main, section, article, details, figure, div) { min-width: 0; }
+code { overflow-wrap: anywhere; font-family: var(--font-mono); font-size: .88em; }
 img { max-width: 100%; height: auto; display: block; }
 
 .skip-link {
   position: absolute; left: -9999px; top: 8px; z-index: 999;
-  padding: 10px 16px; background: var(--text); color: #fff; border-radius: 8px; text-decoration: none;
+  padding: 10px 16px; background: var(--text); color: #fff; border-radius: 8px;
 }
 .skip-link:focus { left: 12px; }
 
@@ -73,24 +68,25 @@ img { max-width: 100%; height: auto; display: block; }
 .sidebar {
   position: sticky; top: 0; height: 100vh; overflow-y: auto;
   background: var(--sidebar-bg);
-  border-right: 1px solid var(--border);
+  border-right: 1px solid rgba(28, 31, 39, .1);
   display: flex; flex-direction: column;
 }
 .sidebar-head {
   display: flex; align-items: center; gap: 12px;
   padding: 22px 20px 18px;
-  text-decoration: none; color: var(--text);
+  color: var(--text);
 }
+.sidebar-head:hover { text-decoration: none; }
 .brand-mark {
   width: 34px; height: 34px; flex: 0 0 auto; border-radius: 10px;
-  background: var(--text); position: relative;
+  background: #1c1f27; position: relative;
 }
 .brand-mark::after {
   content: 'H'; position: absolute; inset: 0; display: grid; place-items: center;
   color: #fbf8f2; font-family: Georgia, serif; font-size: 20px; line-height: 1;
 }
 .brand-copy strong { display: block; font-size: 15px; font-weight: 650; line-height: 1.3; }
-.brand-copy span { display: block; font-size: 14px; color: var(--text-muted); font-family: Georgia, serif; }
+.brand-copy span { display: block; font-size: 14px; color: #5e6372; font-family: Georgia, serif; }
 
 .nav-list { display: grid; align-content: start; gap: 3px; padding: 6px 14px 36px; }
 .nav-group {
@@ -102,15 +98,15 @@ img { max-width: 100%; height: auto; display: block; }
 .nav-list a {
   position: relative; min-height: 40px; display: flex; align-items: center;
   padding: 8px 14px; border-radius: var(--radius-control);
-  color: #262932; font-size: 14.5px; font-weight: 500; text-decoration: none;
+  color: #262932; font-size: 14.5px; font-weight: 500;
 }
-.nav-list a:hover { background: rgba(28, 31, 39, .05); color: var(--text); }
+.nav-list a:hover { background: rgba(28, 31, 39, .05); color: var(--text); text-decoration: none; }
 .nav-list a.active {
-  background: var(--accent-soft); color: var(--accent-hover); font-weight: 650;
+  background: rgba(45, 71, 176, .08); color: #1f3590; font-weight: 650;
 }
 .nav-list a.active::before {
   content: ''; position: absolute; inset: 9px auto 9px 0; width: 3px;
-  border-radius: 0 3px 3px 0; background: var(--accent);
+  border-radius: 0 3px 3px 0; background: #2d47b0;
 }
 .nav-branch { position: relative; display: grid; }
 .nav-branch > a { padding-right: 40px; }
@@ -118,7 +114,7 @@ img { max-width: 100%; height: auto; display: block; }
 .nav-children > summary {
   position: absolute; top: 0; right: 0; width: 38px; height: 40px;
   display: grid; place-items: center; list-style: none; cursor: pointer;
-  color: var(--text-muted); border-radius: var(--radius-control);
+  color: #5e6372; border-radius: var(--radius-control);
 }
 .nav-children > summary::-webkit-details-marker { display: none; }
 .nav-chevron {
@@ -128,13 +124,10 @@ img { max-width: 100%; height: auto; display: block; }
 .nav-children[open] > summary .nav-chevron { transform: translateY(-3px) rotate(45deg); }
 .nav-children > a.nav-child {
   margin-left: 12px; padding-left: 16px; font-size: 14px; color: #545761; font-weight: 450;
-  border-left: 1px solid var(--border); border-radius: 0 var(--radius-control) var(--radius-control) 0;
+  border-left: 1px solid rgba(28, 31, 39, .12); border-radius: 0 var(--radius-control) var(--radius-control) 0;
 }
 
-.mobile-overlay {
-  position: fixed; inset: 0; z-index: 40;
-  background: rgba(28, 31, 39, .42);
-}
+.mobile-overlay { position: fixed; inset: 0; z-index: 40; background: rgba(29, 29, 31, .42); }
 .mobile-overlay[hidden] { display: none; }
 
 /* Workspace & Topbar */
@@ -142,288 +135,222 @@ img { max-width: 100%; height: auto; display: block; }
 .topbar {
   position: sticky; top: 0; z-index: 20;
   min-height: var(--topbar-height);
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  display: flex; align-items: center; gap: 12px;
   padding: 0 40px;
-  background: rgba(245, 240, 232, .94);
-  backdrop-filter: blur(8px);
+  background: var(--topbar-bg);
   border-bottom: 1px solid var(--border);
 }
-.topbar-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .menu-button {
   display: none; min-width: 44px; min-height: 44px;
-  border: 1px solid var(--border); border-radius: var(--radius-control);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-control);
   background: var(--surface); color: var(--text); font-size: 18px; cursor: pointer;
 }
 .breadcrumb { font-size: 14px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .breadcrumb strong { color: var(--text); font-weight: 600; }
 
-/* Centered Reading Stage (shared page-toc.js provides right rail on wide screens) */
+/* Apple Airy Reading Stage */
 .fbg-stage {
-  width: min(940px, 100%);
+  width: min(920px, 100%);
   margin: 0 auto;
-  padding: 40px 40px 96px;
+  padding: 48px 40px 96px;
 }
-.main-content { min-width: 0; display: grid; gap: 44px; }
+.main-content { min-width: 0; display: grid; gap: 48px; }
 
-/* Hero & Verdict */
-.fbg-header { display: grid; gap: 14px; }
-.fbg-header h1 {
-  font-size: clamp(28px, 3vw, 36px);
-  line-height: 1.2; font-weight: 680; letter-spacing: -.022em;
+/* 1. Hero + 3 Core Numbers */
+.fbg-hero { display: grid; gap: 28px; }
+.fbg-hero-head { display: grid; gap: 12px; }
+.fbg-hero-head h1 {
+  font-size: clamp(30px, 3.6vw, 40px);
+  line-height: 1.15; font-weight: 700; letter-spacing: -.028em;
 }
 .fbg-lede {
-  margin: 0; max-width: 64ch;
-  font-size: 16.5px; line-height: 1.72; color: var(--text-secondary);
+  margin: 0; max-width: 58ch;
+  font-size: 17px; line-height: 1.6; color: var(--text-secondary);
 }
+.fbg-actions {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px;
+  margin-top: 4px;
+}
+.fbg-btn-primary {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 42px; padding: 0 20px; border-radius: 999px;
+  background: var(--text); color: #ffffff; font-size: 14.5px; font-weight: 600;
+}
+.fbg-btn-primary:hover { background: #333336; text-decoration: none; }
+.fbg-link-secondary { font-size: 14.5px; font-weight: 600; color: var(--accent); }
 
-.fbg-verdict {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
-  box-shadow: var(--shadow-1);
-  overflow: hidden;
-}
-.fbg-verdict-top {
-  padding: 26px 28px 22px;
-  display: grid; gap: 16px;
-}
-.fbg-status-line {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
-  font-size: 14px; font-weight: 600;
-}
-.fbg-status-chip {
-  display: inline-flex; align-items: center;
-  padding: 3px 10px; border-radius: 999px;
-  background: var(--accent-soft); color: var(--accent-hover);
-  font-size: 13px; font-weight: 650;
-}
-.fbg-status-chip.is-done { background: var(--sage-bg); color: var(--sage); }
-.fbg-verdict h2 {
-  font-size: clamp(20px, 2vw, 24px);
-  line-height: 1.35; font-weight: 650; letter-spacing: -.015em;
-}
-.fbg-verdict-note { margin: 0; color: var(--text-secondary); font-size: 15.5px; line-height: 1.72; }
-
-.fbg-live-box {
-  background: #f3f8f4;
-  border-top: 1px solid var(--border);
-  padding: 20px 28px;
-  display: grid; gap: 10px;
-}
-.fbg-live-box h3 { font-size: 16px; font-weight: 680; color: var(--sage); }
-.fbg-live-box p { margin: 0; font-size: 15px; line-height: 1.7; color: var(--text-secondary); }
-.fbg-live-links {
-  display: flex; flex-wrap: wrap; gap: 10px 18px;
-  margin-top: 2px; font-size: 14.5px; font-weight: 600;
-}
-
-.fbg-kpi-strip {
+.fbg-kpi-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  border-top: 1px solid var(--border);
-  background: var(--surface);
+  gap: 16px;
 }
 .fbg-kpi {
-  padding: 18px 24px;
-  display: grid; gap: 4px;
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: 22px 24px;
+  display: grid; gap: 6px; align-content: start;
 }
-.fbg-kpi + .fbg-kpi { border-left: 1px solid var(--border); }
-.fbg-kpi dt { font-size: 13.5px; color: var(--text-muted); }
-.fbg-kpi dd {
-  margin: 0; font-size: 21px; font-weight: 680; color: var(--text);
-  font-variant-numeric: tabular-nums; line-height: 1.25;
+.fbg-kpi-label { font-size: 13.5px; font-weight: 500; color: var(--text-muted); }
+.fbg-kpi-val {
+  font-size: 22px; font-weight: 700; letter-spacing: -.02em;
+  line-height: 1.25; color: var(--text);
+  overflow-wrap: anywhere;
 }
-.fbg-kpi small { font-size: 13.5px; color: var(--text-muted); line-height: 1.5; }
+.fbg-kpi-val.is-ok { color: var(--ok); }
+.fbg-kpi-sub { margin: 0; font-size: 14px; color: var(--text-secondary); line-height: 1.45; }
 
-/* Live Cover Preview */
-.fbg-cover-card {
+/* Live Cover */
+.fbg-cover {
   margin: 0;
   background: var(--surface);
-  border: 1px solid var(--border);
   border-radius: var(--radius-card);
   overflow: hidden;
-  box-shadow: var(--shadow-1);
 }
 .fbg-cover-btn {
-  display: block; width: 100%; padding: 0; border: 0; background: #14171d;
-  cursor: zoom-in; position: relative;
+  display: block; width: 100%; padding: 0; border: 0;
+  background: #14171d; cursor: zoom-in;
 }
 .fbg-cover-btn img { width: 100%; aspect-ratio: 1640 / 856; object-fit: cover; }
-.fbg-cover-cap {
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px;
-  padding: 14px 20px; font-size: 14px; color: var(--text-secondary);
+.fbg-cover figcaption {
+  padding: 13px 20px; font-size: 14px; color: var(--text-muted);
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
 }
-.fbg-cover-cap a { font-weight: 600; word-break: break-all; }
 
-/* Sections */
-.fbg-section {
-  display: grid; gap: 20px;
-  padding-top: 32px;
-  border-top: 1px solid var(--border);
-  scroll-margin-top: 76px;
+/* Section Layout */
+.fbg-section { display: grid; gap: 20px; scroll-margin-top: 76px; }
+.fbg-section h2 {
+  font-size: clamp(22px, 2.4vw, 26px);
+  line-height: 1.25; font-weight: 700; letter-spacing: -.02em;
 }
-.fbg-sec-head { display: grid; gap: 8px; }
-.fbg-sec-head h2 {
-  font-size: clamp(21px, 2.1vw, 26px);
-  line-height: 1.3; font-weight: 650; letter-spacing: -.015em;
-}
-.fbg-sec-head p { margin: 0; max-width: 66ch; font-size: 15.5px; color: var(--text-secondary); }
 
-/* Clean Table */
-.fbg-table-wrap {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-card);
-  overflow-x: auto;
-  max-width: 100%;
-  -webkit-overflow-scrolling: touch;
-  box-shadow: var(--shadow-1);
-}
-.fbg-table {
-  width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.62;
-}
-.fbg-table th, .fbg-table td {
-  padding: 14px 18px; text-align: left; vertical-align: top;
-  border-bottom: 1px solid var(--border);
-}
-.fbg-table thead th {
-  font-size: 13.5px; font-weight: 650; color: var(--text-muted);
-  background: #faf6ef; white-space: nowrap;
-}
-.fbg-table tbody tr:last-child td { border-bottom: 0; }
-.fbg-tag {
-  display: inline-block; padding: 2px 9px; border-radius: 999px;
-  font-size: 12.5px; font-weight: 650; white-space: nowrap;
-}
-.fbg-tag.done { background: var(--sage-bg); color: var(--sage); }
-.fbg-tag.ready { background: var(--accent-soft); color: var(--accent-hover); }
-.fbg-tag.hold { background: var(--amber-bg); color: var(--amber); }
-
-/* Two-Column Comparison */
+/* 2. Two-Column Comparison */
 .fbg-split {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: 16px;
 }
-.fbg-panel {
+.fbg-card {
   background: var(--surface);
-  border: 1px solid var(--border);
   border-radius: var(--radius-card);
   padding: 24px 26px;
   display: grid; gap: 14px; align-content: start;
-  box-shadow: var(--shadow-1);
 }
-.fbg-panel h3 { font-size: 18px; font-weight: 660; }
-.fbg-panel-sub { margin: -6px 0 0; font-size: 14.5px; color: var(--text-muted); }
-.fbg-list { margin: 0; padding-left: 18px; display: grid; gap: 8px; color: var(--text-secondary); font-size: 15px; }
+.fbg-card h3 { font-size: 18px; font-weight: 680; }
+.fbg-card-sub { margin: -8px 0 0; font-size: 14px; color: var(--text-muted); }
+.fbg-list {
+  margin: 0; padding-left: 18px;
+  display: grid; gap: 10px;
+  font-size: 15px; color: var(--text-secondary); line-height: 1.55;
+}
 .fbg-list strong { color: var(--text); }
-
 .fbg-bridge {
-  background: #faf6ef;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 18px 22px;
-  font-size: 15px; color: var(--text-secondary); line-height: 1.7;
+  margin: 0; padding: 16px 22px;
+  background: var(--surface); border-radius: 14px;
+  font-size: 14.5px; color: var(--text-secondary); line-height: 1.6;
 }
 .fbg-bridge strong { color: var(--text); }
 
-/* Segmented Tabs for Config Pack */
-.fbg-tabs {
-  display: flex; flex-wrap: wrap; gap: 8px;
-}
-.fbg-tab {
-  min-height: 44px; padding: 8px 16px;
-  border: 1px solid var(--border); border-radius: 999px;
-  background: var(--surface); color: var(--text-secondary);
-  font-family: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer;
-}
-.fbg-tab:hover { border-color: var(--border-strong); color: var(--text); }
-.fbg-tab[aria-selected="true"] {
-  background: var(--text); border-color: var(--text); color: #fbf8f2;
-}
-.fbg-tabpanel[hidden] { display: none; }
-
-/* Copyable Bilingual Cards */
-.fbg-copy-stack { display: grid; gap: 14px; }
-.fbg-copy-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 18px 22px;
-  display: grid; gap: 10px;
-}
-.fbg-copy-head {
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
-}
-.fbg-copy-title { font-size: 15.5px; font-weight: 650; color: var(--text); }
-.fbg-copy-meta { font-size: 13.5px; color: var(--text-muted); }
-.fbg-copy-btn {
-  min-height: 36px; padding: 6px 14px;
-  border: 1px solid var(--border-strong); border-radius: 8px;
-  background: var(--paper); color: var(--text);
-  font-family: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer;
-}
-.fbg-copy-btn:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-hover); }
-.fbg-copy-btn.copied { background: var(--sage-bg); border-color: var(--sage); color: var(--sage); }
-
-.fbg-zh { margin: 0; font-size: 15px; color: var(--text); line-height: 1.68; }
-.fbg-en {
-  margin: 0; padding: 12px 14px;
-  background: #f7f3ec; border-radius: 10px;
-  font-size: 14.5px; color: var(--text-secondary); line-height: 1.65;
-  overflow-wrap: anywhere;
-}
-.fbg-options {
+/* 3. Clean 1-Line Config Checklist */
+.fbg-check-list {
   margin: 0; padding: 0; list-style: none;
-  display: flex; flex-wrap: wrap; gap: 8px;
-}
-.fbg-options li {
-  padding: 4px 11px; border-radius: 8px;
-  background: #f7f3ec; border: 1px solid var(--border);
-  font-size: 13.5px; color: var(--text-secondary);
-}
-
-/* Collapsible Drawers */
-.fbg-drawer {
   background: var(--surface);
-  border: 1px solid var(--border);
   border-radius: var(--radius-card);
   overflow: hidden;
-  box-shadow: var(--shadow-1);
+}
+.fbg-check-list li {
+  padding: 16px 24px;
+  display: grid;
+  grid-template-columns: 168px minmax(0, 1fr);
+  gap: 12px 20px;
+  align-items: baseline;
+  border-bottom: 1px solid var(--border);
+  font-size: 15px;
+}
+.fbg-check-list li:last-child { border-bottom: 0; }
+.fbg-check-key { font-weight: 650; color: var(--text); }
+.fbg-check-val { color: var(--text-secondary); line-height: 1.55; }
+
+/* 4. Next 2 Weeks 3-Step Timeline */
+.fbg-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.fbg-step {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: 22px 24px;
+  display: grid; gap: 8px; align-content: start;
+}
+.fbg-step-num {
+  font-size: 13px; font-weight: 700; color: var(--accent);
+  letter-spacing: .02em;
+}
+.fbg-step h3 { font-size: 16.5px; font-weight: 660; }
+.fbg-step p { margin: 0; font-size: 14.5px; color: var(--text-secondary); line-height: 1.58; }
+
+/* 5. Folded Copy Templates (fbg-drawer whitelisted by check-public-pages.js) */
+.fbg-drawers { display: grid; gap: 12px; }
+.fbg-drawer {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  overflow: hidden;
 }
 .fbg-drawer summary {
   list-style: none; cursor: pointer;
-  min-height: 58px; padding: 16px 22px;
+  min-height: 56px; padding: 16px 24px;
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
-  font-size: 16.5px; font-weight: 650; color: var(--text);
+  font-size: 15.5px; font-weight: 650; color: var(--text);
 }
 .fbg-drawer summary::-webkit-details-marker { display: none; }
-.fbg-drawer summary:hover { background: #faf6ef; }
-.fbg-drawer-hint { font-size: 13.5px; font-weight: 500; color: var(--text-muted); white-space: nowrap; flex-shrink: 0; }
+.fbg-drawer summary::after {
+  content: "+"; font-size: 20px; font-weight: 400; color: var(--text-muted); flex-shrink: 0;
+}
+.fbg-drawer[open] summary::after { content: "−"; }
 .fbg-drawer-body {
-  padding: 18px 22px 22px;
+  padding: 8px 24px 24px;
   border-top: 1px solid var(--border);
   display: grid; gap: 14px;
 }
+.fbg-copy-item {
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  display: grid; gap: 8px;
+}
+.fbg-copy-item:first-child { padding-top: 6px; border-top: 0; }
+.fbg-copy-head {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+}
+.fbg-copy-title { font-size: 15px; font-weight: 650; color: var(--text); }
+.fbg-copy-btn {
+  min-height: 34px; padding: 4px 13px;
+  border: 1px solid var(--border-strong); border-radius: 999px;
+  background: var(--surface-soft); color: var(--text);
+  font-family: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer;
+}
+.fbg-copy-btn:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-hover); }
+.fbg-copy-btn.copied { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
+.fbg-en {
+  margin: 0; padding: 12px 14px; border-radius: 10px;
+  background: var(--surface-soft); font-size: 14px; color: var(--text-secondary);
+  line-height: 1.6; overflow-wrap: anywhere;
+}
 
-/* Lightbox Modal */
+/* Native Lightbox */
 .fbg-lightbox {
   position: fixed; inset: 0; z-index: 100;
   background: rgba(16, 18, 24, .92);
-  display: grid; place-items: center;
-  padding: 24px;
+  display: grid; place-items: center; padding: 24px;
 }
 .fbg-lightbox[hidden] { display: none; }
 .fbg-lightbox-inner {
   max-width: min(1240px, 100%); max-height: 90vh;
   display: grid; gap: 12px; justify-items: center;
 }
-.fbg-lightbox-inner img {
-  max-height: 80vh; width: auto; border-radius: 10px;
-}
+.fbg-lightbox-inner img { max-height: 80vh; width: auto; border-radius: 10px; }
 .fbg-lightbox-bar {
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
-  width: 100%; color: #e8e4dc; font-size: 14px;
+  width: 100%; color: #f5f5f7; font-size: 14px;
 }
 .fbg-lightbox-close {
   min-width: 44px; min-height: 44px; padding: 0 16px;
@@ -434,9 +361,6 @@ img { max-width: 100%; height: auto; display: block; }
 .fbg-lightbox-close:hover { background: rgba(255, 255, 255, .2); }
 
 /* Responsive */
-@media (max-width: 1100px) {
-  .fbg-stage { padding: 32px 28px 80px; }
-}
 @media (max-width: 900px) {
   .app-shell { grid-template-columns: minmax(0, 1fr); }
   .sidebar {
@@ -446,22 +370,18 @@ img { max-width: 100%; height: auto; display: block; }
   }
   .sidebar.is-open { transform: translateX(0); }
   .menu-button { display: inline-grid; place-items: center; }
-  .topbar { padding: 0 16px; }
-  .fbg-stage { padding: 22px 16px 72px; }
-  .fbg-split { grid-template-columns: minmax(0, 1fr); }
-  .fbg-kpi-strip { grid-template-columns: minmax(0, 1fr); }
-  .fbg-kpi + .fbg-kpi { border-left: 0; border-top: 1px solid var(--border); }
-  .fbg-verdict-top, .fbg-live-box { padding: 20px 18px; }
-  .fbg-panel { padding: 20px 18px; }
-  .fbg-copy-card { padding: 16px; }
-  .fbg-drawer summary { padding: 14px 16px; }
-  .fbg-drawer-body { padding: 14px 16px 18px; }
-  .fbg-table thead { display: none; }
-  .fbg-table, .fbg-table tbody, .fbg-table tr, .fbg-table td { display: block; width: 100%; }
-  .fbg-table tr { padding: 14px 16px; border-bottom: 1px solid var(--border); display: grid; gap: 6px; }
-  .fbg-table tbody tr:last-child { border-bottom: 0; }
-  .fbg-table td { padding: 0; border: 0; font-size: 14.5px; line-height: 1.62; }
-  .fbg-table td:first-child { font-size: 15.5px; }
+  .topbar { padding: 0 96px 0 16px; }
+  .fbg-stage { padding: 28px 16px 72px; }
+  .main-content { gap: 36px; }
+  .fbg-kpi-grid,
+  .fbg-split,
+  .fbg-steps { grid-template-columns: minmax(0, 1fr); }
+  .fbg-check-list li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px; padding: 14px 18px;
+  }
+  .fbg-drawer summary { padding: 14px 18px; }
+  .fbg-drawer-body { padding: 8px 18px 18px; }
 }
 </style>
 </head>
@@ -511,544 +431,230 @@ img { max-width: 100%; height: auto; display: block; }
 
 <div class="workspace">
 <header class="topbar">
-<div class="topbar-left">
 <button aria-expanded="false" aria-label="打开导航" class="menu-button" id="menu-btn" type="button">☰</button>
 <div class="breadcrumb">海外用户运营 / <strong id="breadcrumb-page">OEDRO Facebook 社群</strong></div>
-</div>
 </header>
 
 <div class="fbg-stage">
 <main class="main-content" id="content">
 
-<header class="fbg-header">
-<h1>OEDRO Facebook 社群（OEDRO Garage）</h1>
-<p class="fbg-lede">作为 OEDRO Discord 的轻门槛补充阵地，面向习惯在 Facebook 看实车照片、问适配和聊装车的北美全车型车主；永久短链、群规、入群问答、自动防骗审核与开场第 1 帖已全部上线运转。</p>
-</header>
+<!-- 1. Hero + 3 Core Metrics -->
+<section class="fbg-hero">
+<div class="fbg-hero-head">
+<h1>OEDRO Garage</h1>
+<p class="fbg-lede">面向北美全车型车主的 Facebook 公开晒车与装车交流阵地，后台基建与开场首帖已全面上线。</p>
+<div class="fbg-actions">
+<a class="fbg-btn-primary" href="https://www.facebook.com/groups/oedrogarage/" target="_blank" rel="noopener noreferrer">打开 OEDRO Garage ↗</a>
+<a class="fbg-link-secondary" href="https://www.facebook.com/groups/oedrogarage/posts/1166434129494574/" target="_blank" rel="noopener noreferrer">查看开场首帖 ↗</a>
+</div>
+</div>
 
-<!-- Hero Verdict -->
-<section class="fbg-verdict" aria-labelledby="verdict-h2">
-<div class="fbg-verdict-top">
-<div class="fbg-status-line">
-<span class="fbg-status-chip is-done">正式上线运转</span>
-<span class="fbg-status-chip is-done">短链 · 群规 · 问答 · 防骗 · 首帖全到位</span>
-</div>
-<h2 id="verdict-h2" data-no-toc>OEDRO Garage 已完成全套后台配置并上线开场首帖，永久短链与 6 项防骗审核全部生效</h2>
-<p class="fbg-verdict-note">永久短链 <a href="https://www.facebook.com/groups/oedrogarage/" target="_blank" rel="noopener noreferrer">facebook.com/groups/oedrogarage/</a> 已正式生效，关联在 1.6 万粉 <strong>OEDRO</strong> 公共主页下。封面、全车型简介、置顶欢迎帖、5 条群规、3 道入群问答（开启同意群规开关）、6 项自动防骗审核（Admin Assist）及开场第 1 帖（全车型报到晒车 Roll Call）均已线上生效。</p>
-</div>
-<div class="fbg-live-box">
-<h3>当前上线进度与下一步导流节奏</h3>
-<p>后台基建已 100% 落地，现进入常态化运营阶段：按每周 3 条节奏陆续发布其余 5 条种子帖，同步通过现有 1.6 万粉主页邀粉、Klaviyo 订单后邮件页脚及 IG/Threads 入口引入真实车主。原 17.8 万粉老主页权限核清后可在群设置里随时追加关联，与当前冷启动并行推进。</p>
-<div class="fbg-live-links">
-<a href="https://www.facebook.com/groups/oedrogarage/" target="_blank" rel="noopener noreferrer">访问 OEDRO Garage 社群 ↗</a>
-<a href="https://www.facebook.com/groups/oedrogarage/posts/1166434129494574/" target="_blank" rel="noopener noreferrer">查看开场第 1 帖（Roll Call）↗</a>
-</div>
-</div>
-<dl class="fbg-kpi-strip">
+<div class="fbg-kpi-grid">
 <div class="fbg-kpi">
-<dt>永久社群短链</dt>
-<dd>/groups/oedrogarage</dd>
-<small>已生效，可印入邮件页脚与全渠道入口</small>
+<span class="fbg-kpi-label">上线状态</span>
+<span class="fbg-kpi-val is-ok">正式运转</span>
+<p class="fbg-kpi-sub">关联 1.6 万粉主页，开场首帖在线</p>
 </div>
 <div class="fbg-kpi">
-<dt>后台规则与防线</dt>
-<dd>5 规 · 3 问 · 6 防骗</dd>
-<small>含同意群规必选开关与自动拦截审核</small>
+<span class="fbg-kpi-label">永久直链</span>
+<span class="fbg-kpi-val">/groups/oedrogarage</span>
+<p class="fbg-kpi-sub">全渠道简介与邮件页脚可用</p>
 </div>
 <div class="fbg-kpi">
-<dt>开场内容上线</dt>
-<dd>欢迎帖 + 首帖在线</dd>
-<small>全车型晒车 Roll Call 已发布，其余 5 帖排期推进</small>
+<span class="fbg-kpi-label">核心防垃圾</span>
+<span class="fbg-kpi-val">6 项已生效</span>
+<p class="fbg-kpi-sub">5 条群规 · 3 道问答 · 自动防骗拦截</p>
 </div>
-</dl>
-</section>
+</div>
 
-<!-- Real Live Cover Visual -->
-<figure class="fbg-cover-card">
+<figure class="fbg-cover">
 <button type="button" class="fbg-cover-btn" id="cover-zoom-btn" aria-label="点击放大查看 OEDRO Garage 当前在线群封面图">
-<img src="assets/oedro-garage-cover.jpg" width="1640" height="856" alt="OEDRO Garage 群封面：脚垫、双阶踏板、三折货箱盖与五透镜工作灯产品主角构图，居中标题 OEDRO GARAGE Auto Parts Mods Real Owners" data-no-zoom/>
+<img src="assets/oedro-garage-cover.jpg" width="1640" height="856" alt="OEDRO Garage 群封面：脚垫、双阶踏板、三折货箱盖与五透镜工作灯产品主角构图" data-no-zoom/>
 </button>
-<figcaption class="fbg-cover-cap">
-<span>当前已上线群封面（1640×856，文字位于居中安全区，点击可放大查看）</span>
-<a href="https://www.facebook.com/groups/oedrogarage/" target="_blank" rel="noopener noreferrer">打开 OEDRO Garage ↗</a>
+<figcaption>
+<span>当前已上线群封面（点击放大）</span>
+<span>1640 × 856</span>
 </figcaption>
 </figure>
-
-<!-- Section 1: Live Launch Audit -->
-<section class="fbg-section" id="audit">
-<div class="fbg-sec-head">
-<h2>上线核查与运转清单</h2>
-<p>逐项记录 OEDRO Garage 已在线生效的配置、开场帖链接及后续放大导流项。</p>
-</div>
-<div class="fbg-table-wrap">
-<table class="fbg-table">
-<thead>
-<tr>
-<th>模块</th>
-<th>状态</th>
-<th>实核情况与线上入口</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>建群与永久短链</strong></td>
-<td><span class="fbg-tag done">已上线</span></td>
-<td>公开可发现小组 <strong>OEDRO Garage</strong>，永久短链 <a href="https://www.facebook.com/groups/oedrogarage/" target="_blank" rel="noopener noreferrer">facebook.com/groups/oedrogarage/</a> 已生效，挂在 1.6 万粉 <strong>OEDRO</strong> 主页（ID <code>61560226375409</code>）Groups 栏下。</td>
-</tr>
-<tr>
-<td><strong>视觉封面与置顶欢迎帖</strong></td>
-<td><span class="fbg-tag done">已上线</span></td>
-<td>真实汽配主角封面（脚垫/双阶踏板/三折盖/工作灯）与全车型欢迎帖均已上线并固定到「精选」，多余换封面动态已清理。</td>
-</tr>
-<tr>
-<td><strong>5 条群规与 3 道入群问答</strong></td>
-<td><span class="fbg-tag done">已上线</span></td>
-<td>5 条群规、3 道互动问答（车型画像、升级意向、自愿邮箱）与「必须同意群规」开关已全部写入生效。</td>
-</tr>
-<tr>
-<td><strong>6 项自动防骗审核</strong></td>
-<td><span class="fbg-tag done">已上线</span></td>
-<td>Admin Assist 6 项防垃圾/防诈骗规则全部开启（陌生外链拦截、诈骗词自动删除、30 天内新号及无头像先审、未同意群规拦截、多人举报自动下架与异常高频发帖拦截）。</td>
-</tr>
-<tr>
-<td><strong>开场第 1 帖（Roll Call）</strong></td>
-<td><span class="fbg-tag done">已上线</span></td>
-<td>全车型报到晒车首帖已正式上线：<a href="https://www.facebook.com/groups/oedrogarage/posts/1166434129494574/" target="_blank" rel="noopener noreferrer">查看原帖 ↗</a>，引导车主晒车聊首件满意升级。</td>
-</tr>
-<tr>
-<td><strong>其余 5 条种子帖与 4 渠道导流</strong></td>
-<td><span class="fbg-tag ready">按节奏推进</span></td>
-<td>其余 5 条暖场种子帖按每周 3 条陆续发布；主页公告、Klaviyo 订单邮件页脚、IG/Threads 及 Discord 温和导流文案已备齐。</td>
-</tr>
-<tr>
-<td><strong>17.8 万粉老主页追加关联</strong></td>
-<td><span class="fbg-tag hold">后续追加</span></td>
-<td>老主页 <code>facebook.com/oedroautoparts/</code> 权限归属核清后，可直接在群设置里追加关联放大自然导流，不影响当前冷启动。</td>
-</tr>
-</tbody>
-</table>
-</div>
 </section>
 
-<!-- Section 2: Division of Labor -->
-<section class="fbg-section" id="positioning">
-<div class="fbg-sec-head">
-<h2>Facebook 社群与 Discord 清晰分工</h2>
-<p>两个社群面向不同使用习惯的北美车主，各自承接最擅长的场景，避免内容照搬或互相抢人。</p>
-</div>
+<!-- 2. Division of Labor -->
+<section class="fbg-section" id="division">
+<h2>与 Discord 清晰分工</h2>
 <div class="fbg-split">
-<article class="fbg-panel">
-<h3>OEDRO Garage（Facebook 公开群）</h3>
-<p class="fbg-panel-sub">大众北美车主晒车广场 · 轻门槛公开沉淀</p>
+<article class="fbg-card">
+<h3>OEDRO Garage（Facebook）</h3>
+<p class="fbg-card-sub">大众车主公开晒车广场</p>
 <ul class="fbg-list">
-<li><strong>核心人群：</strong>35–65 岁主流皮卡、SUV、Jeep、Bronco 与日常家用车车主，习惯在 Facebook 看真车装车图和避坑心得。</li>
-<li><strong>核心内容：</strong>80% 车主实车照、安装省时技巧、车型适配问答与轻投票；20% 抽奖与新品抢先看。</li>
-<li><strong>独特价值：</strong>公开可搜索、主页粉丝一键加入、用 3 道问答收集车型与自愿邮箱，反哺 Klaviyo 邮件池与公开 UGC 实拍。</li>
+<li><strong>核心人群：</strong>习惯在 Facebook 刷真车照的皮卡、SUV、Jeep 与家用车车主。</li>
+<li><strong>内容比例：</strong>80% 实车晒图、安装技巧与适配问答，20% 抽奖与新品抢先看。</li>
+<li><strong>独特价值：</strong>公开可搜、主页粉丝一键加入，通过入群问答合规收集车型与自愿邮箱。</li>
 </ul>
 </article>
-<article class="fbg-panel">
-<h3>OEDRO Discord 社区</h3>
-<p class="fbg-panel-sub">核心车友与即时服务站 · 高转化深度留存</p>
+<article class="fbg-card">
+<h3>OEDRO Discord</h3>
+<p class="fbg-card-sub">核心车友与即时服务站</p>
 <ul class="fbg-list">
-<li><strong>核心人群：</strong>高活跃改装车主、领取 $80 会员券的意向买家、愿意深度参与产品调研的种子用户。</li>
-<li><strong>核心内容：</strong><code>#🎁-get-80-code</code> 领码闭环、快速适配与售后工单、<code>#oedro-study</code> 结构化投票、日常聊车暖场。</li>
-<li><strong>独特价值：</strong>支持机器人自动发码、工单私密追踪，并作为官网积分打通的首发试点。</li>
+<li><strong>核心人群：</strong>高活跃改装车主、领取 $80 会员券的意向买家与深度调研用户。</li>
+<li><strong>核心场景：</strong>机器人自动发码、一对一售后工单与 <code>#oedro-study</code> 投票共创。</li>
+<li><strong>独特价值：</strong>响应更快、私密追踪订单，并作为官网积分体系的首发试点。</li>
 </ul>
 </article>
 </div>
-<div class="fbg-bridge">
-<strong>双向互导方式：</strong>Facebook 群内所有涉及 $80 会员码、查订单与快速售后回复的场景，统一通过社媒专用链接 <code>https://discord.gg/95JDW89pyG</code> 引导进入 Discord 闭环；Discord 里爱晒实车图的车主，顺手受邀把照片发到 OEDRO Garage 赚更多公开点赞与曝光。
+<p class="fbg-bridge"><strong>双向衔接：</strong>Facebook 群内查订单、售后或领 $80 码统一引流至 Discord（<code>discord.gg/95JDW89pyG</code>）；Discord 爱晒车的成员受邀顺手把实拍发到 OEDRO Garage 赚更多公开点赞。</p>
+</section>
+
+<!-- 3. Launched Config Checklist -->
+<section class="fbg-section" id="launched">
+<h2>已上线配置清单</h2>
+<ul class="fbg-check-list">
+<li>
+<span class="fbg-check-key">建群与永久短链</span>
+<span class="fbg-check-val">公开可发现小组，永久短链 <a href="https://www.facebook.com/groups/oedrogarage/" target="_blank" rel="noopener noreferrer">facebook.com/groups/oedrogarage/</a> 已生效并挂在 1.6 万粉 OEDRO 主页下。</span>
+</li>
+<li>
+<span class="fbg-check-key">封面与欢迎帖</span>
+<span class="fbg-check-val">真实汽配主角封面与全车型欢迎帖已上线并置顶「精选」，冗余系统动态已清理。</span>
+</li>
+<li>
+<span class="fbg-check-key">5 条群规</span>
+<span class="fbg-check-val">明确尊重交流、欢迎真车分享、拒绝垃圾外链、保护订单隐私及动工前核对适配与电路安全。</span>
+</li>
+<li>
+<span class="fbg-check-key">3 道入群问答</span>
+<span class="fbg-check-val">依次收集车型画像、近期升级意向与自愿邮箱，并已开启「必须同意群规」开关。</span>
+</li>
+<li>
+<span class="fbg-check-key">6 项自动防骗</span>
+<span class="fbg-check-val">Admin Assist 全开：拦陌生外链、删诈骗词、30 天新号/无头像先审、未同意群规拦截、多人举报下架、高频刷屏限流。</span>
+</li>
+<li>
+<span class="fbg-check-key">开场首帖上线</span>
+<span class="fbg-check-val">全车型晒车报到（Roll Call）已发布：<a href="https://www.facebook.com/groups/oedrogarage/posts/1166434129494574/" target="_blank" rel="noopener noreferrer">查看原帖 ↗</a>。</span>
+</li>
+</ul>
+</section>
+
+<!-- 4. Next 2 Weeks 3-Step Plan -->
+<section class="fbg-section" id="next-steps">
+<h2>接下来 2 周 3 步动作</h2>
+<div class="fbg-steps">
+<article class="fbg-step">
+<span class="fbg-step-num">STEP 1</span>
+<h3>每周 3 条种子帖暖场</h3>
+<p>陆续发布其余 5 条实车痛点、30 分钟小改装与收纳讨论帖，同步每周将 1 条高赞主页帖分享进群。</p>
+</article>
+<article class="fbg-step">
+<span class="fbg-step-num">STEP 2</span>
+<h3>四渠道零成本导流</h3>
+<p>通过 1.6 万粉主页邀粉、Klaviyo 订单邮件页脚、IG/Threads 入口及 Discord 随口告知持续引入真车主。</p>
+</article>
+<article class="fbg-step">
+<span class="fbg-step-num">STEP 3</span>
+<h3>邮箱回流与主页扩容</h3>
+<p>每周导出问答第 3 题自愿邮箱同步进 Klaviyo；17.8 万粉老主页权限核清后直接追加关联放大自然流量。</p>
+</article>
 </div>
 </section>
 
-<!-- Section 3: Backend Configuration Pack -->
-<section class="fbg-section" id="config-pack">
-<div class="fbg-sec-head">
-<h2>已上线后台配置文案存档（中英对照）</h2>
-<p>以下所有英文配置均已通过品牌口吻机检并正式写入 OEDRO Garage 后台，留档备查或一键复制复用。</p>
-</div>
-
-<div class="fbg-tabs" role="tablist" aria-label="后台配置模块切换">
-<button type="button" class="fbg-tab" role="tab" aria-selected="true" aria-controls="panel-basic" id="tab-basic">短链与简介</button>
-<button type="button" class="fbg-tab" role="tab" aria-selected="false" aria-controls="panel-rules" id="tab-rules">5 条群规</button>
-<button type="button" class="fbg-tab" role="tab" aria-selected="false" aria-controls="panel-questions" id="tab-questions">3 道入群问答</button>
-<button type="button" class="fbg-tab" role="tab" aria-selected="false" aria-controls="panel-assist" id="tab-assist">6 项自动防骗</button>
-</div>
-
-<!-- Tab 1: Slug & Bio -->
-<div class="fbg-tabpanel" id="panel-basic" role="tabpanel" aria-labelledby="tab-basic">
-<div class="fbg-copy-stack">
-<article class="fbg-copy-card">
+<!-- 5. Folded Copy Templates -->
+<section class="fbg-section" id="templates">
+<h2>可复用英文配置与文案</h2>
+<div class="fbg-drawers">
+<details class="fbg-drawer">
+<summary>后台英文配置（简介 / 欢迎帖 / 5 条群规 / 3 道入群问答）</summary>
+<div class="fbg-drawer-body">
+<div class="fbg-copy-item">
 <div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">永久自定义短链（已生效）</div>
-<div class="fbg-copy-meta">路径：小组设置 → 自定义网址</div>
+<span class="fbg-copy-title">群简介（Description）</span>
+<button type="button" class="fbg-copy-btn" aria-label="复制英文内容" data-copy="A hangout for OEDRO owners and anyone wrenching on a truck, SUV, Jeep, Bronco, or daily driver. Swap build photos, install tips, and real floor liner stories from wet boots to muddy dog paws. Early heads-up on giveaways and owner codes land here too!">复制英文</button>
 </div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="https://www.facebook.com/groups/oedrogarage/">复制短链</button>
-</div>
-<p class="fbg-zh">永久访问地址已生效，可直接用于邮件页脚、社媒简介与官网入口。</p>
-<p class="fbg-en">https://www.facebook.com/groups/oedrogarage/</p>
-</article>
-
-<article class="fbg-copy-card">
-<div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">群简介（Description · 已在线）</div>
-<div class="fbg-copy-meta">覆盖皮卡、SUV、Jeep、Bronco 与日常家用车</div>
-</div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="A hangout for OEDRO owners and anyone wrenching on a truck, SUV, Jeep, Bronco, or daily driver. Swap build photos, install tips, and real floor liner stories from wet boots to muddy dog paws. Early heads-up on giveaways and owner codes land here too!">复制英文</button>
-</div>
-<p class="fbg-zh">OEDRO 车主与所有折腾皮卡、SUV、Jeep、Bronco 或日常代步车车友的聚集地。在这里晒装车照、聊安装省事诀窍、分享脚垫扛住雨雪泥爪的真实经历，抽奖与车主码也会优先发在这里。</p>
 <p class="fbg-en">A hangout for OEDRO owners and anyone wrenching on a truck, SUV, Jeep, Bronco, or daily driver. Swap build photos, install tips, and real floor liner stories from wet boots to muddy dog paws. Early heads-up on giveaways and owner codes land here too!</p>
-</article>
-
-<article class="fbg-copy-card">
+</div>
+<div class="fbg-copy-item">
 <div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">置顶欢迎帖（Pinned Welcome · 已固定至精选）</div>
-<div class="fbg-copy-meta">首句号召评论晒车，末尾自然桥接社媒专用 Discord 邀请</div>
+<span class="fbg-copy-title">置顶欢迎帖（Pinned Welcome）</span>
+<button type="button" class="fbg-copy-btn" aria-label="复制英文内容" data-copy="Welcome to OEDRO Garage! Drop a photo of what you're driving in the comments, from F-150s and Tacomas to Jeeps, Broncos, SUVs, and daily drivers. This is the spot to swap build updates, trade install shortcuts, and ask fitment questions before guessing which cab or trim fits. Giveaways and owner codes land here first too, so stick around. If you want faster answers on an order or a fitment check, our Discord is open at https://discord.gg/95JDW89pyG.">复制英文</button>
 </div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Welcome to OEDRO Garage! Drop a photo of what you're driving in the comments, from F-150s and Tacomas to Jeeps, Broncos, SUVs, and daily drivers. This is the spot to swap build updates, trade install shortcuts, and ask fitment questions before guessing which cab or trim fits. Giveaways and owner codes land here first too, so stick around. If you want faster answers on an order or a fitment check, our Discord is open at https://discord.gg/95JDW89pyG.">复制英文</button>
-</div>
-<p class="fbg-zh">欢迎来到 OEDRO Garage！欢迎在评论区晒出你的座驾照片，不管是 F-150、Tacoma，还是 Jeep、Bronco、SUV 和日常代步车都欢迎。这里是交流改装近况、安装小技巧和下单前核清驾驶室与款型的地方，抽奖与车主福利码也会优先放这里。如果需要更快查订单或核适配，可以直接来我们的 Discord。</p>
 <p class="fbg-en">Welcome to OEDRO Garage! Drop a photo of what you're driving in the comments, from F-150s and Tacomas to Jeeps, Broncos, SUVs, and daily drivers. This is the spot to swap build updates, trade install shortcuts, and ask fitment questions before guessing which cab or trim fits. Giveaways and owner codes land here first too, so stick around. If you want faster answers on an order or a fitment check, our Discord is open at https://discord.gg/95JDW89pyG.</p>
-</article>
 </div>
-</div>
-
-<!-- Tab 2: 5 Group Rules -->
-<div class="fbg-tabpanel" id="panel-rules" role="tabpanel" aria-labelledby="tab-rules" hidden>
-<div class="fbg-copy-stack">
-<article class="fbg-copy-card">
+<div class="fbg-copy-item">
 <div class="fbg-copy-head">
-<div class="fbg-copy-title">规则 1：互相尊重，对事不对人</div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Keep it respectful. Debate gear, builds, and setups all day, and leave personal attacks out of the comments.">复制英文</button>
+<span class="fbg-copy-title">5 条群规汇总（已上线）</span>
+<button type="button" class="fbg-copy-btn" aria-label="复制英文内容" data-copy="1. Keep it respectful. Debate gear, builds, and setups all day, and leave personal attacks out of the comments.
+2. Share real rides and real feedback. Photos of your truck, SUV, Jeep, or daily driver are always welcome, messy garage and all. Honest install notes help the next owner save an hour.
+3. Keep promos and spam out. Unrelated sales posts, affiliate links, and scam pitches get removed right away so the feed stays useful.
+4. Keep personal order info private. Leave addresses and order numbers out of public posts. For quick order or warranty help, head to our Discord at https://discord.gg/95JDW89pyG or email service@oedro.com.
+5. Double-check fitment and wiring before drilling. Confirm your year, cab, and trim first, and check with a local shop if any electrical step looks off.">复制全部</button>
 </div>
-<p class="fbg-zh">配件和改装方案随便讨论，但不要在评论区人身攻击。</p>
-<p class="fbg-en">Keep it respectful. Debate gear, builds, and setups all day, and leave personal attacks out of the comments.</p>
-</article>
-
-<article class="fbg-copy-card">
+<p class="fbg-en">1. Keep it respectful · 2. Share real rides &amp; honest install notes · 3. Keep promos &amp; spam out · 4. Keep order info private (Discord / service@oedro.com) · 5. Double-check fitment &amp; wiring before drilling.</p>
+</div>
+<div class="fbg-copy-item">
 <div class="fbg-copy-head">
-<div class="fbg-copy-title">规则 2：欢迎真实座驾与实用体验</div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Share real rides and real feedback. Photos of your truck, SUV, Jeep, or daily driver are always welcome, messy garage and all. Honest install notes help the next owner save an hour.">复制英文</button>
+<span class="fbg-copy-title">3 道入群问答汇总（已上线）</span>
+<button type="button" class="fbg-copy-btn" aria-label="复制英文内容" data-copy="Q1: What are you driving right now (year, make, and model)? Trucks, SUVs, Jeeps, Broncos, and daily drivers are all welcome.
+Q2: What are you working on or shopping for next? Pick the closest match so we share more useful posts. (Floor liners / Running boards / Tonneau cover / Lights &amp; bumpers / Just hanging out)
+Q3: Want early heads-up on giveaways and owner perks? Drop your email here if you'd like updates, and unsubscribe anytime.">复制全部</button>
 </div>
-<p class="fbg-zh">皮卡、SUV、Jeep 或代步车的真车照都欢迎，车库乱点也无妨；真实安装心得能帮下一位车主少走一小时弯路。</p>
-<p class="fbg-en">Share real rides and real feedback. Photos of your truck, SUV, Jeep, or daily driver are always welcome, messy garage and all. Honest install notes help the next owner save an hour.</p>
-</article>
-
-<article class="fbg-copy-card">
-<div class="fbg-copy-head">
-<div class="fbg-copy-title">规则 3：拒绝硬广、垃圾外链与诈骗帖</div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Keep promos and spam out. Unrelated sales posts, affiliate links, and scam pitches get removed right away so the feed stays useful.">复制英文</button>
-</div>
-<p class="fbg-zh">无关卖货帖、带返佣外链与诈骗信息会第一时间清理，保持讨论区干净有用。</p>
-<p class="fbg-en">Keep promos and spam out. Unrelated sales posts, affiliate links, and scam pitches get removed right away so the feed stays useful.</p>
-</article>
-
-<article class="fbg-copy-card">
-<div class="fbg-copy-head">
-<div class="fbg-copy-title">规则 4：保护个人订单隐私，售后走专属入口</div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Keep personal order info private. Leave addresses and order numbers out of public posts. For quick order or warranty help, head to our Discord at https://discord.gg/95JDW89pyG or email service@oedro.com.">复制英文</button>
-</div>
-<p class="fbg-zh">不要在公开帖里发住址或订单号；需要快速查订单或保修，请前往 OEDRO Discord 或发邮件至 service@oedro.com。</p>
-<p class="fbg-en">Keep personal order info private. Leave addresses and order numbers out of public posts. For quick order or warranty help, head to our Discord at https://discord.gg/95JDW89pyG or email service@oedro.com.</p>
-</article>
-
-<article class="fbg-copy-card">
-<div class="fbg-copy-head">
-<div class="fbg-copy-title">规则 5：动工前先核年份款型与电路安全</div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Double-check fitment and wiring before drilling. Confirm your year, cab, and trim first, and check with a local shop if any electrical step looks off.">复制英文</button>
-</div>
-<p class="fbg-zh">钻孔或接线前先核对年份、驾驶室和款型，遇到拿不准的电路步骤请先咨询当地汽修店。</p>
-<p class="fbg-en">Double-check fitment and wiring before drilling. Confirm your year, cab, and trim first, and check with a local shop if any electrical step looks off.</p>
-</article>
+<p class="fbg-en">Q1 车型年份画像 · Q2 近期升级意向单选 · Q3 自愿留邮（含随时退订说明）</p>
 </div>
 </div>
-
-<!-- Tab 3: 3 Participation Questions -->
-<div class="fbg-tabpanel" id="panel-questions" role="tabpanel" aria-labelledby="tab-questions" hidden>
-<div class="fbg-copy-stack">
-<article class="fbg-copy-card">
-<div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">问答 1：核实车型与用户画像（文本题 · 已开启同意群规开关）</div>
-<div class="fbg-copy-meta">Meta 单题上限 200 字符 · 顺手沉淀车系分布</div>
-</div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="What are you driving right now (year, make, and model)? Trucks, SUVs, Jeeps, Broncos, and daily drivers are all welcome.">复制英文</button>
-</div>
-<p class="fbg-zh">你现在开的是什么车（年份、品牌和车型）？皮卡、SUV、Jeep、Bronco 和日常代步车都欢迎。</p>
-<p class="fbg-en">What are you driving right now (year, make, and model)? Trucks, SUVs, Jeeps, Broncos, and daily drivers are all welcome.</p>
-</article>
-
-<article class="fbg-copy-card">
-<div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">问答 2：摸底近期升级需求（单选题）</div>
-<div class="fbg-copy-meta">决定群内后续优先发哪类干货与测评</div>
-</div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="What are you working on or shopping for next? Pick the closest match so we share more useful posts.">复制英文</button>
-</div>
-<p class="fbg-zh">你接下来打算折腾或入手哪类配件？选一个最接近的，方便我们多发对你有用的内容。</p>
-<p class="fbg-en">What are you working on or shopping for next? Pick the closest match so we share more useful posts.</p>
-<ul class="fbg-options" aria-label="问答 2 的五个选项">
-<li>Floor liners and interior gear</li>
-<li>Running boards or side steps</li>
-<li>Tonneau cover or bed storage</li>
-<li>Lights, bumpers, or off-road mods</li>
-<li>Just here to hang out and see builds</li>
-</ul>
-</article>
-
-<article class="fbg-copy-card">
-<div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">问答 3：合规收集自愿邮箱（文本题）</div>
-<div class="fbg-copy-meta">含随时退订说明 · 仅导出自愿留邮者进 Klaviyo</div>
-</div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Want early heads-up on giveaways and owner perks? Drop your email here if you'd like updates, and unsubscribe anytime.">复制英文</button>
-</div>
-<p class="fbg-zh">想第一时间收到抽奖和车主福利通知吗？愿意接收更新的话可以留下邮箱，随时可以退订。</p>
-<p class="fbg-en">Want early heads-up on giveaways and owner perks? Drop your email here if you'd like updates, and unsubscribe anytime.</p>
-</article>
-</div>
-</div>
-
-<!-- Tab 4: 6 Admin Assist Rules -->
-<div class="fbg-tabpanel" id="panel-assist" role="tabpanel" aria-labelledby="tab-assist" hidden>
-<div class="fbg-table-wrap">
-<table class="fbg-table">
-<thead>
-<tr>
-<th>已开启规则项</th>
-<th>触发条件（Admin Assist 自动拦截）</th>
-<th>自动动作</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>1. 拦截陌生外链</strong></td>
-<td>非管理员发布的帖子包含 <code>.com</code>、<code>.net</code>、<code>bit.ly</code>、<code>tinyurl</code>、<code>t.me</code>、<code>wa.me</code></td>
-<td>自动拒绝或转入待审</td>
-</tr>
-<tr>
-<td><strong>2. 屏蔽诈骗关键词</strong></td>
-<td>帖子或评论含 <code>crypto</code>、<code>forex</code>、<code>whatsapp</code>、<code>telegram</code>、<code>dm me for</code>、<code>cashapp</code>、<code>earn money</code></td>
-<td>自动删除并通知管理员</td>
-</tr>
-<tr>
-<td><strong>3. 新号先审后发</strong></td>
-<td>Facebook 账号注册不满 30 天，或无个人头像的账号发帖</td>
-<td>转入待审核帖子队列</td>
-</tr>
-<tr>
-<td><strong>4. 未勾选群规过滤</strong></td>
-<td>公开群入群/互动请求提交时未同意小组规则</td>
-<td>自动拒绝参与请求</td>
-</tr>
-<tr>
-<td><strong>5. 多人举报止损</strong></td>
-<td>同一内容被 2 位以上成员举报</td>
-<td>自动移出信息流待复核</td>
-</tr>
-<tr>
-<td><strong>6. 高频刷屏限流</strong></td>
-<td>短时间内异常高频连发、转发垃圾推广帖或低质重复帖</td>
-<td>自动拦截并转入管理员队列</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-</section>
-
-<!-- Section 4: Seed Posts & Cross-Funnel Copy -->
-<section class="fbg-section" id="content-launch">
-<div class="fbg-sec-head">
-<h2>首两周 6 条种子帖与 4 渠道导流文案</h2>
-<p>第 1 条开场晒车帖已正式上线，其余 5 条按每周 3 条节奏陆续发布，同步开启多渠道导流入口。</p>
-</div>
+</details>
 
 <details class="fbg-drawer">
-<summary>
-<span>首两周 6 条群内种子帖（第 1 帖已上线，其余 5 帖已过口吻机检）</span>
-<span class="fbg-drawer-hint">展开 / 收起</span>
-</summary>
+<summary>其余 5 条待发种子帖与 4 渠道导流文案（一键复制）</summary>
 <div class="fbg-drawer-body">
-<article class="fbg-copy-card">
+<div class="fbg-copy-item">
 <div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">第 1 帖 · 全车型报到晒车（Roll Call） <span class="fbg-tag done">已上线</span></div>
-<div class="fbg-copy-meta"><a href="https://www.facebook.com/groups/oedrogarage/posts/1166434129494574/" target="_blank" rel="noopener noreferrer">查看线上原帖 ↗</a></div>
+<span class="fbg-copy-title">种子第 2 帖 · 脚垫脏污考验</span>
+<button type="button" class="fbg-copy-btn" aria-label="复制英文内容" data-copy="Muddy boots, iced coffee, or a wet dog jumping straight into the back seat? Tell us what tests your floor liners the hardest every week. Photos of the real mess are welcome, because clean showroom floors never last past Monday.">复制英文</button>
 </div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="New spot, fresh roll call! Drop a photo of your daily driver, truck, Jeep, or SUV below and tell us the 1 upgrade you're glad you did first. Bonus points if it's still got dirt from the weekend on the tires.">复制英文</button>
-</div>
-<p class="fbg-zh">新阵地首轮报到！欢迎在评论区甩一张你的代步车、皮卡、Jeep 或 SUV 照片，说说你最庆幸最先装上的 1 件升级。轮胎上还带着周末泥点的直接加分。</p>
-<p class="fbg-en">New spot, fresh roll call! Drop a photo of your daily driver, truck, Jeep, or SUV below and tell us the 1 upgrade you're glad you did first. Bonus points if it's still got dirt from the weekend on the tires.</p>
-</article>
-
-<article class="fbg-copy-card">
-<div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">第 2 帖 · 脚垫真实脏污大考验</div>
-<div class="fbg-copy-meta">切中脚垫最高频痛点 · 引导车主晒实车脏垫照</div>
-</div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Muddy boots, iced coffee, or a wet dog jumping straight into the back seat? Tell us what tests your floor liners the hardest every week. Photos of the real mess are welcome, because clean showroom floors never last past Monday.">复制英文</button>
-</div>
-<p class="fbg-zh">泥靴子、洒了的冰咖啡，还是刚淋雨就往后座跳的狗？说说每周最折腾你脚垫的罪魁祸首是什么。欢迎直接晒真实脏乱现场，展厅那种干净地板撑不过周一。</p>
 <p class="fbg-en">Muddy boots, iced coffee, or a wet dog jumping straight into the back seat? Tell us what tests your floor liners the hardest every week. Photos of the real mess are welcome, because clean showroom floors never last past Monday.</p>
-</article>
-
-<article class="fbg-copy-card">
+</div>
+<div class="fbg-copy-item">
 <div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">第 3 帖 · 周六 30 分钟省心小改装</div>
-<div class="fbg-copy-meta">周末实操互助帖 · 适合踏板/脚垫/灯光等轻安装品</div>
+<span class="fbg-copy-title">种子第 3 帖 · 周六 30 分钟省心改装</span>
+<button type="button" class="fbg-copy-btn" aria-label="复制英文内容" data-copy="Saturday garage check-in! What's a 30-minute upgrade that actually made your commute or weekend trips easier? Drop a quick tip or photo if you've got one, since half the group is probably eyeing the same mod.">复制英文</button>
 </div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Saturday garage check-in! What's a 30-minute upgrade that actually made your commute or weekend trips easier? Drop a quick tip or photo if you've got one, since half the group is probably eyeing the same mod.">复制英文</button>
-</div>
-<p class="fbg-zh">周六车库打卡！有什么半小时就能装完、但真让通勤或周末出行省事不少的小升级？有照片或安装心得欢迎发出来，群里多半有一半人正盯着同款。</p>
 <p class="fbg-en">Saturday garage check-in! What's a 30-minute upgrade that actually made your commute or weekend trips easier? Drop a quick tip or photo if you've got one, since half the group is probably eyeing the same mod.</p>
-</article>
-
-<article class="fbg-copy-card">
+</div>
+<div class="fbg-copy-item">
 <div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">第 4 帖 · 货箱与后备箱防乱收纳讨论</div>
-<div class="fbg-copy-meta">同时覆盖皮卡货箱与 SUV 后备箱 · 触发高回复对比</div>
+<span class="fbg-copy-title">种子第 4 帖 · 货箱与后备箱收纳讨论</span>
+<button type="button" class="fbg-copy-btn" aria-label="复制英文内容" data-copy="Quick debate for truck and SUV owners: how are you keeping loose straps, jumper cables, and groceries from sliding around back there? Under-seat bin, cargo mat, milk crate, or pure chaos? Show us the setup that survived real life.">复制英文</button>
 </div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Quick debate for truck and SUV owners: how are you keeping loose straps, jumper cables, and groceries from sliding around back there? Under-seat bin, cargo mat, milk crate, or pure chaos? Show us the setup that survived real life.">复制英文</button>
-</div>
-<p class="fbg-zh">皮卡和 SUV 车主来聊聊：拖车带、搭电线和刚买的菜怎么才不在后面到处滚？座椅下收纳箱、后备箱垫、塑料筐还是随缘乱放？晒晒你那套真扛住日常用的方案。</p>
 <p class="fbg-en">Quick debate for truck and SUV owners: how are you keeping loose straps, jumper cables, and groceries from sliding around back there? Under-seat bin, cargo mat, milk crate, or pure chaos? Show us the setup that survived real life.</p>
-</article>
-
-<article class="fbg-copy-card">
+</div>
+<div class="fbg-copy-item">
 <div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">第 5 帖 · 温和桥接 Discord 查适配与领会员码</div>
-<div class="fbg-copy-meta">双向导流核心帖 · 使用社媒专用 Discord 邀请链接</div>
+<span class="fbg-copy-title">种子第 5 帖 · 桥接 Discord 查适配与领码</span>
+<button type="button" class="fbg-copy-btn" aria-label="复制英文内容" data-copy="Heads-up for anyone sorting out a fitment question or eyeing an upgrade: our OEDRO Discord is also open at https://discord.gg/95JDW89pyG. Replies land faster there, other owners swap cab and trim notes, and you can grab a member code in the coupon channel while you're hanging out!">复制英文</button>
 </div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Heads-up for anyone sorting out a fitment question or eyeing an upgrade: our OEDRO Discord is also open at https://discord.gg/95JDW89pyG. Replies land faster there, other owners swap cab and trim notes, and you can grab a member code in the coupon channel while you're hanging out!">复制英文</button>
-</div>
-<p class="fbg-zh">提醒一下正在核适配或打算升级配件的车友：我们的 OEDRO Discord 也随时开放。那边回复更快，车友们常互相核对驾驶室和款型细节，顺手还能在领码频道拿车主优惠码。</p>
 <p class="fbg-en">Heads-up for anyone sorting out a fitment question or eyeing an upgrade: our OEDRO Discord is also open at https://discord.gg/95JDW89pyG. Replies land faster there, other owners swap cab and trim notes, and you can grab a member code in the coupon channel while you're hanging out!</p>
-</article>
-
-<article class="fbg-copy-card">
+</div>
+<div class="fbg-copy-item">
 <div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">第 6 帖 · 车主用车痛点共创征集</div>
-<div class="fbg-copy-meta">温和诚恳致谢口吻 · 收集选品与改进线索</div>
+<span class="fbg-copy-title">种子第 6 帖 · 车主用车痛点征集</span>
+<button type="button" class="fbg-copy-btn" aria-label="复制英文内容" data-copy="Real question for the garage: what annoying little problem in your truck, Jeep, or SUV still has zero good aftermarket fix? We read every reply and pass the best ones straight to our product team, so we'd really appreciate hearing what bugs you most.">复制英文</button>
 </div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Real question for the garage: what annoying little problem in your truck, Jeep, or SUV still has zero good aftermarket fix? We read every reply and pass the best ones straight to our product team, so we'd really appreciate hearing what bugs you most.">复制英文</button>
-</div>
-<p class="fbg-zh">认真请教车友们一个问题：你的皮卡、Jeep 或 SUV 里，还有哪个烦人的小毛病至今没买到顺手的改装件？每条留言我们都会看并转给产品团队，很感谢愿意分享你最头疼的槽点。</p>
 <p class="fbg-en">Real question for the garage: what annoying little problem in your truck, Jeep, or SUV still has zero good aftermarket fix? We read every reply and pass the best ones straight to our product team, so we'd really appreciate hearing what bugs you most.</p>
-</article>
 </div>
-</details>
-
-<details class="fbg-drawer">
-<summary>
-<span>4 条零成本导流渠道文案（主页公告 / Klaviyo 页脚 / IG &amp; Threads / Discord）</span>
-<span class="fbg-drawer-hint">展开 / 收起</span>
-</summary>
-<div class="fbg-drawer-body">
-<article class="fbg-copy-card">
+<div class="fbg-copy-item">
 <div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">渠道 1：OEDRO Facebook 主页（1.6 万粉）建群公告帖</div>
-<div class="fbg-copy-meta">发帖后顺手在群内点「邀请主页粉丝」放大首波冷启动</div>
+<span class="fbg-copy-title">主页公告导流文案（1.6 万粉主页）</span>
+<button type="button" class="fbg-copy-btn" aria-label="复制英文内容" data-copy="We just opened OEDRO Garage, our Facebook group for truck, SUV, Jeep, Bronco, and daily-driver owners! Come drop a photo of your ride, swap install shortcuts, and get early heads-up on giveaways before they hit the main feed. Join in here: https://www.facebook.com/groups/oedrogarage/">复制英文</button>
 </div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="We just opened OEDRO Garage, our Facebook group for truck, SUV, Jeep, Bronco, and daily-driver owners! Come drop a photo of your ride, swap install shortcuts, and get early heads-up on giveaways before they hit the main feed. Join in here: https://www.facebook.com/groups/oedrogarage/">复制英文</button>
-</div>
-<p class="fbg-zh">我们的车主交流群 OEDRO Garage 正式开了，欢迎皮卡、SUV、Jeep、Bronco 和日常代步车车主来晒爱车、聊安装省事技巧，还能比主页更早看到抽奖预告。</p>
 <p class="fbg-en">We just opened OEDRO Garage, our Facebook group for truck, SUV, Jeep, Bronco, and daily-driver owners! Come drop a photo of your ride, swap install shortcuts, and get early heads-up on giveaways before they hit the main feed. Join in here: https://www.facebook.com/groups/oedrogarage/</p>
-</article>
-
-<article class="fbg-copy-card">
+</div>
+<div class="fbg-copy-item">
 <div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">渠道 2：Klaviyo 订单后邮件与周刊固定页脚（最高真车主转化）</div>
-<div class="fbg-copy-meta">严格使用邮件专用 Discord 链接 HUKBUEdQ4H</div>
+<span class="fbg-copy-title">Klaviyo 订单后邮件固定页脚</span>
+<button type="button" class="fbg-copy-btn" aria-label="复制英文内容" data-copy="Want to swap build photos and install tips with other owners? Join OEDRO Garage on Facebook at https://www.facebook.com/groups/oedrogarage/. Need quick fitment help or want to claim a member code? Hop into our Discord at https://discord.gg/HUKBUEdQ4H.">复制英文</button>
 </div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="Want to swap build photos and install tips with other owners? Join OEDRO Garage on Facebook at https://www.facebook.com/groups/oedrogarage/. Need quick fitment help or want to claim a member code? Hop into our Discord at https://discord.gg/HUKBUEdQ4H.">复制英文</button>
-</div>
-<p class="fbg-zh">想和其他车主晒装车照、聊安装经验？欢迎加入 Facebook 的 OEDRO Garage；需要快速查适配或领车主优惠码，直接进我们的 Discord。</p>
 <p class="fbg-en">Want to swap build photos and install tips with other owners? Join OEDRO Garage on Facebook at https://www.facebook.com/groups/oedrogarage/. Need quick fitment help or want to claim a member code? Hop into our Discord at https://discord.gg/HUKBUEdQ4H.</p>
-</article>
-
-<article class="fbg-copy-card">
-<div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">渠道 3：Instagram Story / Threads 温和引流</div>
-<div class="fbg-copy-meta">IG Story 配原生链接贴纸指向 facebook.com/groups/oedrogarage/</div>
 </div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="If you spend more time scrolling build photos on Facebook than anywhere else, OEDRO Garage is now open! Trucks, SUVs, Jeeps, Broncos, and daily drivers are all welcome to share installs, trade fitment notes, and catch giveaways early.">复制英文</button>
-</div>
-<p class="fbg-zh">如果你平时更习惯在 Facebook 刷装车图，OEDRO Garage 已经开放了！皮卡、SUV、Jeep、Bronco 和日常代步车车主都可以来晒安装、聊适配和抢先看抽奖。</p>
-<p class="fbg-en">If you spend more time scrolling build photos on Facebook than anywhere else, OEDRO Garage is now open! Trucks, SUVs, Jeeps, Broncos, and daily drivers are all welcome to share installs, trade fitment notes, and catch giveaways early.</p>
-</article>
-
-<article class="fbg-copy-card">
-<div class="fbg-copy-head">
-<div>
-<div class="fbg-copy-title">渠道 4：Discord #garage-talk 随口告知（低打扰）</div>
-<div class="fbg-copy-meta">自然群友口吻，不抢 Discord 主阵地定位</div>
-</div>
-<button type="button" class="fbg-copy-btn" aria-label="复制该条纯英文内容" data-copy="quick heads-up for anyone who also hangs out on facebook, our OEDRO Garage group is up at https://www.facebook.com/groups/oedrogarage/ if you ever feel like dropping build photos over there too. everything here stays our main spot for fast fitment checks, studies, and codes.">复制英文</button>
-</div>
-<p class="fbg-zh">顺嘴提一句，平时也刷 Facebook 的朋友，我们的 OEDRO Garage 群已经开了，想顺手发装车照也可以去那逛逛；这边依然是快速核适配、调研和领码的主阵地。</p>
-<p class="fbg-en">quick heads-up for anyone who also hangs out on facebook, our OEDRO Garage group is up at https://www.facebook.com/groups/oedrogarage/ if you ever feel like dropping build photos over there too. everything here stays our main spot for fast fitment checks, studies, and codes.</p>
-</article>
 </div>
 </details>
-</section>
-
-<!-- Section 5: Backend Operations & Hub Integration -->
-<section class="fbg-section" id="backend-plan">
-<div class="fbg-sec-head">
-<h2>日常运营节奏与 Hub 体系接入</h2>
-<p>不买第三方排期工具，全部复用现有社媒环境、Klaviyo、社媒/社群每日看板与官网积分体系，保持可持续稳定运转。</p>
-</div>
-
-<div class="fbg-table-wrap">
-<table class="fbg-table">
-<thead>
-<tr>
-<th>运营环节</th>
-<th>节奏与负责方式</th>
-<th>具体落地动作与红线</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>周度发帖与分享</strong></td>
-<td>每周 3 条原生群帖</td>
-<td>2 条车主互动/实用技巧/轻投票 + 1 条装车实拍或活动预告；每周顺手将 1 条高赞主页帖「分享到小组」。保持 80% 交流 / 20% 品牌信息。</td>
-</tr>
-<tr>
-<td><strong>每日巡检与售后红线</strong></td>
-<td>每天 1 次后台巡查</td>
-<td>处理待审帖、新评论与入群问答。订单与售后一律引导去 Discord 或 <code>service@oedro.com</code>；遇冒烟、焦味、火花或电路安全反馈，群内不回复，立刻按客服安全升级流程转专人处理。</td>
-</tr>
-<tr>
-<td><strong>邮箱合规回流</strong></td>
-<td>每周汇总 1 次</td>
-<td>仅导出问答第 3 题自愿留下邮箱的真实车主，打上 <code>source:fb-group</code> 与车型标签同步进 Klaviyo 欢迎邮件流。</td>
-</tr>
-<tr>
-<td><strong>接入社媒/社群每日看板</strong></td>
-<td>零额度自动汇总</td>
-<td>将群内发帖与每日巡检动作统一记账，自动呈现在 <a href="daily-ops-board.html">社媒/社群每日看板</a> 中。</td>
-</tr>
-<tr>
-<td><strong>阶段成长与积分打通</strong></td>
-<td>按成员规模分三步推进</td>
-<td><strong>0→100 人</strong>跑通种子帖与 Klaviyo 页脚导流；<strong>100→500 人</strong>结合老主页追加关联放大；<strong>500+ 人</strong>把精选装车晒图接入官网 Reward Credits 积分体系。</td>
-</tr>
-</tbody>
-</table>
 </div>
 </section>
 
@@ -1061,16 +667,15 @@ img { max-width: 100%; height: auto; display: block; }
 <div class="fbg-lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览" hidden>
 <div class="fbg-lightbox-inner">
 <div class="fbg-lightbox-bar">
-<span id="lightbox-caption">OEDRO Garage 当前上线封面图（1640×856）</span>
+<span>OEDRO Garage 当前上线封面图（1640×856）</span>
 <button type="button" class="fbg-lightbox-close" id="lightbox-close">关闭 (ESC)</button>
 </div>
-<img id="lightbox-img" src="" alt=""/>
+<img id="lightbox-img" src="assets/oedro-garage-cover.jpg" alt="OEDRO Garage 群封面"/>
 </div>
 </div>
 
 <script>
 (() => {
-  // 1. Mobile sidebar drawer
   const sidebar = document.getElementById('sidebar');
   const overlay = document.getElementById('mobile-overlay');
   const menuBtn = document.getElementById('menu-btn');
@@ -1082,28 +687,12 @@ img { max-width: 100%; height: auto; display: block; }
   menuBtn?.addEventListener('click', () => setMenu(!sidebar.classList.contains('is-open')));
   overlay?.addEventListener('click', () => setMenu(false));
 
-  // 2. Segmented tabs
-  const tabs = [...document.querySelectorAll('.fbg-tab[role="tab"]')];
-  tabs.forEach((tab) => {
-    tab.addEventListener('click', () => {
-      tabs.forEach((t) => {
-        const active = t === tab;
-        t.setAttribute('aria-selected', String(active));
-        const panel = document.getElementById(t.getAttribute('aria-controls'));
-        if (panel) panel.hidden = !active;
-      });
-    });
-  });
-
-  // 3. One-click copy pure English text
   document.querySelectorAll('.fbg-copy-btn[data-copy]').forEach((btn) => {
     const orig = btn.textContent;
     btn.addEventListener('click', async () => {
       const text = btn.getAttribute('data-copy') || '';
       try {
         await navigator.clipboard.writeText(text);
-        btn.textContent = '已复制';
-        btn.classList.add('copied');
       } catch {
         const ta = document.createElement('textarea');
         ta.value = text;
@@ -1113,17 +702,16 @@ img { max-width: 100%; height: auto; display: block; }
         ta.select();
         document.execCommand('copy');
         ta.remove();
-        btn.textContent = '已复制';
-        btn.classList.add('copied');
       }
+      btn.textContent = '已复制';
+      btn.classList.add('copied');
       window.setTimeout(() => {
         btn.textContent = orig;
         btn.classList.remove('copied');
-      }, 1600);
+      }, 1500);
     });
   });
 
-  // 4. Native Lightbox preserving scrollY
   const lb = document.getElementById('lightbox');
   const lbImg = document.getElementById('lightbox-img');
   const lbClose = document.getElementById('lightbox-close');
