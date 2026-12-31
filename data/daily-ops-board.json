@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T17:16:36+08:00",
+  "generated_at": "2026-12-31T17:29:09+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2026-12-31",
   "yesterday": "2026-12-30",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 560
+      "count": 561
     },
     {
       "id": "daily-ops-ledger",
@@ -13052,10 +13052,10 @@
       "date": "2026-12-31",
       "is_today": true,
       "is_yesterday": false,
-      "total": 29,
+      "total": 30,
       "brands": {
         "OEDRO": {
-          "total": 29,
+          "total": 30,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -13438,7 +13438,7 @@
             },
             "Discord": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 1,
                 "community": 2,
@@ -13452,11 +13452,18 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 5,
+              "total": 6,
               "target_total": 3,
               "status": "ok",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "17:27",
+                    "summary": "发布 2027 社群两项新福利公告（每周五 Rig of the Week 晒车上 45,000+ 官号墙 + Garage Star 互助授勋与每月抽自家现货 OEDRO 全天候脚垫；合并 1 条自然流发布，无 @e…",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850161827123280/1588126553622052956",
+                    "source": "outbound-log"
+                  }
+                ],
                 "outbound": [],
                 "reply": [
                   {
