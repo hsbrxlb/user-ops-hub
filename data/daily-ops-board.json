@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T09:18:00+08:00",
+  "generated_at": "2027-01-01T13:40:38+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2027-01-01",
   "yesterday": "2026-12-31",
@@ -205,7 +205,7 @@
       "id": "post-tracker",
       "label": "发帖 Tracker",
       "ok": true,
-      "count": 111
+      "count": 130
     },
     {
       "id": "social-patrol",
@@ -261,7 +261,7 @@
     "max_width": 1200,
     "max_kb": 220,
     "retention_days": 14,
-    "attached_count": 68
+    "attached_count": 75
   },
   "days": {
     "2026-12-19": {
@@ -8673,7 +8673,7 @@
       "date": "2026-12-28",
       "is_today": false,
       "is_yesterday": false,
-      "total": 61,
+      "total": 62,
       "brands": {
         "OEDRO": {
           "total": 37,
@@ -9174,12 +9174,12 @@
           ]
         },
         "Cozeware": {
-          "total": 24,
+          "total": 25,
           "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 3,
+                "post": 4,
                 "outbound": 4,
                 "reply": 0,
                 "community": 0,
@@ -9193,11 +9193,17 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 7,
+              "total": 8,
               "target_total": 0,
               "status": "idle",
               "items": {
                 "post": [
+                  {
+                    "time": "22:12",
+                    "summary": "New year, fresh air, fresh beginnings. ✨ Here's to a brighter 2027, better everyday habits, and a home that feels a little fresher with COZEWARE FreshFlow.",
+                    "url": "https://www.instagram.com/p/DhfsHcHJQ6x/",
+                    "source": "post-tracker"
+                  },
                   {
                     "time": "21:53",
                     "summary": "Winter can bring the cold. We'll bring the warmth. Turn your home into your favorite winter escape with COZEWARE mini-split heating. What's your go-to temperature this season?",
@@ -9700,9 +9706,9 @@
         "cozeware_handoff": {
           "status": "handoff",
           "badge": "月底交出 · 不计日常缺口",
-          "posts_count": 6,
+          "posts_count": 7,
           "discord_count": 6,
-          "total_count": 24,
+          "total_count": 25,
           "fullweb_pending": 2
         }
       }
@@ -10733,10 +10739,10 @@
       "date": "2026-12-30",
       "is_today": false,
       "is_yesterday": false,
-      "total": 33,
+      "total": 32,
       "brands": {
         "OEDRO": {
-          "total": 28,
+          "total": 27,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -10807,7 +10813,7 @@
             },
             "Facebook": {
               "counts": {
-                "post": 1,
+                "post": 0,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -10821,21 +10827,11 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 1,
+              "total": 0,
               "target_total": 1,
-              "status": "ok",
+              "status": "miss",
               "items": {
-                "post": [
-                  {
-                    "time": "03:11",
-                    "summary": "Pickup owners, grab a $15 Amazon gift card for telling us how you really use your truck bed!",
-                    "url": "https://www.facebook.com/270866812786036",
-                    "source": "post-tracker",
-                    "screenshot": "assets/daily-board-shots/2026-12-30/oedro-facebook-dd4cfb0d7f.webp",
-                    "screenshot_w": 720,
-                    "screenshot_h": 405
-                  }
-                ],
+                "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -11184,6 +11180,22 @@
           },
           "gaps": [
             {
+              "platform": "Facebook",
+              "status": "miss",
+              "actual": 0,
+              "target": 1,
+              "missing": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 0,
+                  "target": 1
+                }
+              ],
+              "low": [],
+              "over": []
+            },
+            {
               "platform": "Discord",
               "status": "low",
               "actual": 5,
@@ -11495,8 +11507,8 @@
                 "id": "fb-feed",
                 "label": "Facebook 主页",
                 "rule": "每日 1 条",
-                "value": "1/1",
-                "status": "ok",
+                "value": "0/1",
+                "status": "miss",
                 "platform": "Facebook",
                 "action": "post"
               },
@@ -11628,7 +11640,7 @@
       "date": "2026-12-31",
       "is_today": false,
       "is_yesterday": true,
-      "total": 32,
+      "total": 35,
       "brands": {
         "OEDRO": {
           "total": 32,
@@ -12108,12 +12120,12 @@
           "gaps": []
         },
         "Cozeware": {
-          "total": 0,
+          "total": 3,
           "target_total": 0,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -12127,11 +12139,21 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 1,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "09:00",
+                    "summary": "Heating in the morning, cooling by the afternoon. Can the weather make up its mind? Luckily, COZEWARE handles both. One system, two comfort modes, whatever the weather decides.",
+                    "url": "https://www.instagram.com/p/Dhl_z1jhkIj/",
+                    "source": "post-tracker",
+                    "screenshot": "assets/daily-board-shots/2026-12-31/cozeware-instagram-6a01c0b4c9.webp",
+                    "screenshot_w": 506,
+                    "screenshot_h": 900
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -12248,7 +12270,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 0,
+                "post": 2,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -12262,11 +12284,27 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 2,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "13:00",
+                    "summary": "no new year's eve plans? perfect. come hang with us.",
+                    "url": "https://www.threads.com/@cozeware/post/DhmbRZKD65_",
+                    "source": "post-tracker"
+                  },
+                  {
+                    "time": "12:00",
+                    "summary": "My AC wishlist: Quiet enough to forget it's there. Energy efficient. Easy to control. Reliable through every season. Apparently, I'm picky about comfort. And that's okay.",
+                    "url": "https://www.threads.com/@cozeware/post/DhmUbYxChVl",
+                    "source": "post-tracker",
+                    "screenshot": "assets/daily-board-shots/2026-12-31/cozeware-threads-46c13d6d79.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 900
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -12481,9 +12519,9 @@
         "cozeware_handoff": {
           "status": "handoff",
           "badge": "月底交出 · 不计日常缺口",
-          "posts_count": 0,
+          "posts_count": 3,
           "discord_count": 0,
-          "total_count": 0,
+          "total_count": 3,
           "fullweb_pending": 2
         }
       }
@@ -12492,15 +12530,15 @@
       "date": "2027-01-01",
       "is_today": true,
       "is_yesterday": false,
-      "total": 28,
+      "total": 31,
       "brands": {
         "OEDRO": {
-          "total": 28,
+          "total": 30,
           "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 1,
+                "post": 2,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -12516,11 +12554,20 @@
               "max_targets": {
                 "post": 1
               },
-              "total": 1,
+              "total": 2,
               "target_total": 1,
-              "status": "ok",
+              "status": "over",
               "items": {
                 "post": [
+                  {
+                    "time": "12:45",
+                    "summary": "Happy New Year 2027! 🎉 Here's to new adventures, exciting upgrades, and more miles of unforgettable memories.",
+                    "url": "https://www.instagram.com/p/Dho-bGMRnUl/",
+                    "source": "post-tracker",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-instagram-3414b9bd5d.webp",
+                    "screenshot_w": 640,
+                    "screenshot_h": 640
+                  },
                   {
                     "time": "09:01",
                     "summary": "发布 IG 主页 3 图原生轮播帖（IG-1，2025-2026 Tesla Model Y Juniper 5座 9 件套全天候脚垫+椅背+尾箱+前备箱实装与晒平贴合技巧，关闭同步 Threads）",
@@ -12734,7 +12781,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 5,
+                "post": 6,
                 "outbound": 5,
                 "reply": 0,
                 "community": 0,
@@ -12748,11 +12795,20 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 10,
+              "total": 11,
               "target_total": 10,
               "status": "ok",
               "items": {
                 "post": [
+                  {
+                    "time": "12:45",
+                    "summary": "Happy New Year 2027! 🎉 Here's to new adventures, exciting upgrades, and more miles of unforgettable memories.",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dho-b9siUOU",
+                    "source": "post-tracker",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-threads-55cd4f4ada.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 900
+                  },
                   {
                     "time": "09:06",
                     "summary": "发布 Threads 原创纯文帖（T-5，2027 全车型 OEDRO Discord 车友社区自然邀约帖，含社媒专用邀请链）",
@@ -12934,10 +12990,27 @@
               }
             }
           },
-          "gaps": []
+          "gaps": [
+            {
+              "platform": "Instagram",
+              "status": "over",
+              "actual": 2,
+              "target": 1,
+              "missing": [],
+              "low": [],
+              "over": [
+                {
+                  "action": "post",
+                  "label": "发帖",
+                  "actual": 2,
+                  "max": 1
+                }
+              ]
+            }
+          ]
         },
         "Cozeware": {
-          "total": 0,
+          "total": 1,
           "target_total": 0,
           "platforms": {
             "Instagram": {
@@ -13077,7 +13150,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -13091,11 +13164,21 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 1,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "10:00",
+                    "summary": "2027 resolutions: More rest. Less stress. More fresh air. More moments that feel like home. Happy New Year! What's on your list? Come hang out with us on Discord",
+                    "url": "https://www.threads.com/@cozeware/post/Dhord88ia5s",
+                    "source": "post-tracker",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/cozeware-threads-259feba8e0.webp",
+                    "screenshot_w": 720,
+                    "screenshot_h": 900
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -13170,8 +13253,8 @@
                 "id": "ig-feed",
                 "label": "IG 主页 Feed / Reel",
                 "rule": "每日 1 条 · 硬上限 1",
-                "value": "1/1",
-                "status": "ok",
+                "value": "2/1 超限",
+                "status": "over",
                 "platform": "Instagram",
                 "action": "post"
               },
@@ -13230,7 +13313,7 @@
                 "id": "th-post",
                 "label": "Threads 原创 / 转帖",
                 "rule": "每日 ≥5 条（≥2 带图）",
-                "value": "5/5",
+                "value": "6/5",
                 "status": "ok",
                 "platform": "Threads",
                 "action": "post"
@@ -13310,9 +13393,9 @@
         "cozeware_handoff": {
           "status": "handoff",
           "badge": "月底交出 · 不计日常缺口",
-          "posts_count": 0,
+          "posts_count": 1,
           "discord_count": 0,
-          "total_count": 0,
+          "total_count": 1,
           "fullweb_pending": 2
         }
       }
