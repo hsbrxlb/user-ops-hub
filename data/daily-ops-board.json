@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T00:00:43+08:00",
+  "generated_at": "2027-01-02T00:11:02+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2027-01-02",
   "yesterday": "2027-01-01",
@@ -261,7 +261,7 @@
     "max_width": 1200,
     "max_kb": 220,
     "retention_days": 14,
-    "attached_count": 78
+    "attached_count": 76
   },
   "days": {
     "2026-12-20": {
@@ -11468,10 +11468,7 @@
                     "time": "14:45",
                     "summary": "发布 2027 新年大促 IG Story + FB Story 快拍",
                     "url": "",
-                    "source": "outbound-log",
-                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-ig-story-ad661ad164.webp",
-                    "screenshot_w": 1080,
-                    "screenshot_h": 1920
+                    "source": "outbound-log"
                   }
                 ],
                 "outbound": [],
@@ -11542,10 +11539,7 @@
                     "time": "14:45",
                     "summary": "发布 2027 新年大促 IG Story + FB Story 快拍",
                     "url": "",
-                    "source": "outbound-log",
-                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-fb-story-adb893d35d.webp",
-                    "screenshot_w": 1080,
-                    "screenshot_h": 1920
+                    "source": "outbound-log"
                   }
                 ],
                 "outbound": [],
