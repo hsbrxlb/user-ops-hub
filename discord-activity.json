@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T10:44:37+08:00",
+  "generated_at": "2027-01-01T16:34:48+08:00",
   "timezone": "Asia/Shanghai",
   "days": [
     "2026-12-18",
@@ -281,7 +281,7 @@
           "team_reply_to_member": 0,
           "member_questions": 1,
           "member_questions_with_team_reply": 0,
-          "team_messages": 4,
+          "team_messages": 5,
           "pending_messages": 0,
           "bot_messages": 0
         }
@@ -1223,7 +1223,7 @@
               "team_reply_to_member": 0,
               "member_questions": 0,
               "member_questions_with_team_reply": 0,
-              "team_messages": 0,
+              "team_messages": 1,
               "pending_messages": 0,
               "bot_messages": 0
             }
@@ -1274,7 +1274,7 @@
             "team_reply_to_member": 0,
             "member_questions": 1,
             "member_questions_with_team_reply": 0,
-            "team_messages": 0,
+            "team_messages": 1,
             "pending_messages": 0,
             "bot_messages": 0,
             "in_progress": true
