@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T06:30:43+08:00",
+  "generated_at": "2027-01-01T09:18:00+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2027-01-01",
   "yesterday": "2026-12-31",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 457
+      "count": 483
     },
     {
       "id": "daily-ops-ledger",
@@ -261,7 +261,7 @@
     "max_width": 1200,
     "max_kb": 220,
     "retention_days": 14,
-    "attached_count": 55
+    "attached_count": 68
   },
   "days": {
     "2026-12-19": {
@@ -12492,15 +12492,15 @@
       "date": "2027-01-01",
       "is_today": true,
       "is_yesterday": false,
-      "total": 2,
+      "total": 28,
       "brands": {
         "OEDRO": {
-          "total": 2,
+          "total": 28,
           "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -12516,11 +12516,21 @@
               "max_targets": {
                 "post": 1
               },
-              "total": 0,
+              "total": 1,
               "target_total": 1,
-              "status": "miss",
+              "status": "ok",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "09:01",
+                    "summary": "发布 IG 主页 3 图原生轮播帖（IG-1，2025-2026 Tesla Model Y Juniper 5座 9 件套全天候脚垫+椅背+尾箱+前备箱实装与晒平贴合技巧，关闭同步 Threads）",
+                    "url": "https://www.instagram.com/oedroautoparts/p/DhokpVOn81U/",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-instagram-a13884491f.webp",
+                    "screenshot_w": 947,
+                    "screenshot_h": 612
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -12556,7 +12566,7 @@
             },
             "Facebook": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -12570,11 +12580,21 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 1,
               "target_total": 1,
-              "status": "miss",
+              "status": "ok",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "09:01",
+                    "summary": "发布 Facebook 主页双图实拍帖（FB-1，2021 Ford F-150 Lariat 180°旋转轮拱工具箱 OEIPSB-0009，带货箱内衬找孔实操技巧，不含快拍、未同步 IG、未发小组）",
+                    "url": "https://www.facebook.com/61560226375409/posts/122235270110340879/",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-facebook-253a0e956f.webp",
+                    "screenshot_w": 686,
+                    "screenshot_h": 987
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -12610,8 +12630,8 @@
             },
             "X": {
               "counts": {
-                "post": 0,
-                "outbound": 0,
+                "post": 5,
+                "outbound": 5,
                 "reply": 0,
                 "community": 0,
                 "share": 0
@@ -12624,12 +12644,89 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 10,
               "target_total": 10,
-              "status": "miss",
+              "status": "ok",
               "items": {
-                "post": [],
-                "outbound": [],
+                "post": [
+                  {
+                    "time": "09:06",
+                    "summary": "发布 X 原创纯文帖（X-5，2027 第一天全车型车库真实自查趣味互动，首条自回复附 Discord 社媒专用邀请链）",
+                    "url": "https://x.com/oedroautoparts/status/2138803858570961354",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-x-89fe25a9e5.webp",
+                    "screenshot_w": 610,
+                    "screenshot_h": 279
+                  },
+                  {
+                    "time": "09:05",
+                    "summary": "发布 X 原创纯文帖（X-4，元旦清晨全车型前挡集雨槽清冰与防冻雨刮实用贴士，无外链）",
+                    "url": "https://x.com/oedroautoparts/status/2138803605046165986",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-x-65b2996dad.webp",
+                    "screenshot_w": 610,
+                    "screenshot_h": 303
+                  },
+                  {
+                    "time": "09:03",
+                    "summary": "发布 X 原创图文帖（X-3，2019-2026 Ram 2500 Crew Cab 门槛包边挡冬季融雪碎石实拍，无外链）",
+                    "url": "https://x.com/oedroautoparts/status/2138803340360446222",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-x-47f850d0ab.webp",
+                    "screenshot_w": 610,
+                    "screenshot_h": 634
+                  },
+                  {
+                    "time": "09:02",
+                    "summary": "发布 X 原创图文帖",
+                    "url": "https://x.com/oedroautoparts/status/2138803050932510783",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-x-ea137b16a3.webp",
+                    "screenshot_w": 610,
+                    "screenshot_h": 634
+                  },
+                  {
+                    "time": "09:01",
+                    "summary": "发布 X 原创图文帖（X-1，2022 Toyota RAV4 LE 放倒分体椅背+尾箱实装护绒面，无外链）",
+                    "url": "https://x.com/oedroautoparts/status/2138802765698945226",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-x-37e5b234f6.webp",
+                    "screenshot_w": 610,
+                    "screenshot_h": 634
+                  }
+                ],
+                "outbound": [
+                  {
+                    "time": "09:10",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @ElectricTechAdv / @GerryHartley58 / @TesCalendar1 / @LeviRuble143245）（1/5）",
+                    "url": "https://x.com/oedroautoparts/status/2138804200436060247",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "09:10",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @ElectricTechAdv / @GerryHartley58 / @TesCalendar1 / @LeviRuble143245）（2/5）",
+                    "url": "https://x.com/oedroautoparts/status/2138804370913591561",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "09:10",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @ElectricTechAdv / @GerryHartley58 / @TesCalendar1 / @LeviRuble143245）（3/5）",
+                    "url": "https://x.com/oedroautoparts/status/2138804543618236821",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "09:10",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @ElectricTechAdv / @GerryHartley58 / @TesCalendar1 / @LeviRuble143245）（4/5）",
+                    "url": "https://x.com/oedroautoparts/status/2138804721326620797",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "09:10",
+                    "summary": "批量完成 X 热帖评论出站评论 5 条（X-R1~X-R5，分别互动 @AlexsWashandWax / @ElectricTechAdv / @GerryHartley58 / @TesCalendar1 / @LeviRuble143245）（5/5）",
+                    "url": "https://x.com/oedroautoparts/status/2138804894459216120",
+                    "source": "outbound-log"
+                  }
+                ],
                 "reply": [],
                 "community": [],
                 "share": []
@@ -12637,8 +12734,8 @@
             },
             "Threads": {
               "counts": {
-                "post": 0,
-                "outbound": 0,
+                "post": 5,
+                "outbound": 5,
                 "reply": 0,
                 "community": 0,
                 "share": 0
@@ -12651,12 +12748,89 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 10,
               "target_total": 10,
-              "status": "miss",
+              "status": "ok",
               "items": {
-                "post": [],
-                "outbound": [],
+                "post": [
+                  {
+                    "time": "09:06",
+                    "summary": "发布 Threads 原创纯文帖（T-5，2027 全车型 OEDRO Discord 车友社区自然邀约帖，含社媒专用邀请链）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/DholVLngaHM",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-threads-ae3effa7b4.webp",
+                    "screenshot_w": 654,
+                    "screenshot_h": 421
+                  },
+                  {
+                    "time": "09:05",
+                    "summary": "发布 Threads 原创纯文帖（T-4，元旦后备厢杂物大盘点轻松互动，全车型日常通勤口语）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/DholMAAgYQ_",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-threads-b8e49d6853.webp",
+                    "screenshot_w": 654,
+                    "screenshot_h": 329
+                  },
+                  {
+                    "time": "09:04",
+                    "summary": "发布 Threads 原创图文帖（T-3，2025-2026 Tesla Model Y Juniper 阳光车道 9 件套铺展与冬季 15 分钟晒平贴士）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/DholE5PAYD1",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-threads-c1bb4de696.webp",
+                    "screenshot_w": 654,
+                    "screenshot_h": 668
+                  },
+                  {
+                    "time": "09:03",
+                    "summary": "发布 Threads 原创图文帖（T-2，2015 Chevy Silverado 1500 泥靴踩踏深槽兜泥实拍）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dhok8iiAc0m",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-threads-f2d6846c06.webp",
+                    "screenshot_w": 654,
+                    "screenshot_h": 647
+                  },
+                  {
+                    "time": "09:02",
+                    "summary": "发布 Threads 原创图文帖（T-1，2022 Toyota RAV4 LE 驾驶位实装特写，雪水买菜不湿原车地毯）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dhok0PgAfn7",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-threads-28cfe40446.webp",
+                    "screenshot_w": 654,
+                    "screenshot_h": 647
+                  }
+                ],
+                "outbound": [
+                  {
+                    "time": "09:10",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @aamandallove / @revdharvey / @11dantheman11 / @jameslipford / @euphjoel）（1/5）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/DholcvUASdf",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "09:10",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @aamandallove / @revdharvey / @11dantheman11 / @jameslipford / @euphjoel）（2/5）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dholhw1AVar",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "09:10",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @aamandallove / @revdharvey / @11dantheman11 / @jameslipford / @euphjoel）（3/5）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/DholmwiAXNZ",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "09:10",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @aamandallove / @revdharvey / @11dantheman11 / @jameslipford / @euphjoel）（4/5）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dholr-UgaXe",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "09:10",
+                    "summary": "批量完成 Threads 热帖评论出站评论 5 条（T-R1~T-R5，分别互动 @aamandallove / @revdharvey / @11dantheman11 / @jameslipford / @euphjoel）（5/5）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/Dholw7DAVfM",
+                    "source": "outbound-log"
+                  }
+                ],
                 "reply": [],
                 "community": [],
                 "share": []
@@ -12665,7 +12839,7 @@
             "YouTube": {
               "counts": {
                 "post": 0,
-                "outbound": 0,
+                "outbound": 2,
                 "reply": 0,
                 "community": 0,
                 "share": 0
@@ -12678,12 +12852,25 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 2,
               "target_total": 1,
-              "status": "miss",
+              "status": "ok",
               "items": {
                 "post": [],
-                "outbound": [],
+                "outbound": [
+                  {
+                    "time": "09:11",
+                    "summary": "发送 YouTube 出站评论 1 条（YT-1，Iowa Tesla Guy 中西部雪地实测视频下真诚交流雪泥通勤体感）",
+                    "url": "https://www.youtube.com/watch?v=Lrhfd52QgNI&lc=UgwOmHRxekJcTPaXaPR4AaABAg",
+                    "source": "outbound-log"
+                  },
+                  {
+                    "time": "09:11",
+                    "summary": "发送 YouTube 出站评论 1 条（YT-2，AB TALKS TECH 2027 Model Y 实用配件实测视频下真诚交流冬季座舱贴合体验）",
+                    "url": "https://www.youtube.com/watch?v=iImWYo8bPXc&lc=Ugw7EqXhzrCkfgNdg6p4AaABAg",
+                    "source": "outbound-log"
+                  }
+                ],
                 "reply": [],
                 "community": [],
                 "share": []
@@ -12693,9 +12880,9 @@
               "counts": {
                 "post": 0,
                 "outbound": 0,
-                "reply": 0,
+                "reply": 1,
                 "community": 1,
-                "share": 1
+                "share": 2
               },
               "targets": {
                 "post": 0,
@@ -12705,13 +12892,20 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 2,
+              "total": 4,
               "target_total": 3,
-              "status": "low",
+              "status": "ok",
               "items": {
                 "post": [],
                 "outbound": [],
-                "reply": [],
+                "reply": [
+                  {
+                    "time": "09:13",
+                    "summary": "回复 Discord 成员领码求助 2 人（自动回复/工单引导 @DocOck 与 @Ismael 前往领码频道点击 Get my code）",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1588364511570563156",
+                    "source": "outbound-log"
+                  }
+                ],
                 "community": [
                   {
                     "time": "01:30",
@@ -12722,6 +12916,15 @@
                 ],
                 "share": [
                   {
+                    "time": "09:14",
+                    "summary": "发送生活分享图文帖（深渊双模工作灯 2x2 实景对照图错峰带节奏，引导全车型车友去 #oedro-study 看 28 秒视频并顺手一键投票，未置顶）",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1588364786796601384",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-discord-df2c995174.webp",
+                    "screenshot_w": 1198,
+                    "screenshot_h": 432
+                  },
+                  {
                     "time": "06:30",
                     "summary": "发送日常互动帖（wave3·周五晚高峰歌单：Chris Stapleton - Tennessee Whiskey）",
                     "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1588323532968951808",
@@ -12731,116 +12934,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Instagram",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Facebook",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "X",
-              "status": "miss",
-              "actual": 0,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Threads",
-              "status": "miss",
-              "actual": 0,
-              "target": 10,
-              "missing": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 0,
-                  "target": 5
-                },
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 5
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "YouTube",
-              "status": "miss",
-              "actual": 0,
-              "target": 1,
-              "missing": [
-                {
-                  "action": "outbound",
-                  "label": "出站互动",
-                  "actual": 0,
-                  "target": 1
-                }
-              ],
-              "low": [],
-              "over": []
-            },
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 2,
-              "target": 3,
-              "missing": [],
-              "low": [
-                {
-                  "action": "share",
-                  "label": "生活分享",
-                  "actual": 1,
-                  "target": 2
-                }
-              ],
-              "over": []
-            }
-          ]
+          "gaps": []
         },
         "Cozeware": {
           "total": 0,
@@ -13076,8 +13170,8 @@
                 "id": "ig-feed",
                 "label": "IG 主页 Feed / Reel",
                 "rule": "每日 1 条 · 硬上限 1",
-                "value": "0/1",
-                "status": "miss",
+                "value": "1/1",
+                "status": "ok",
                 "platform": "Instagram",
                 "action": "post"
               },
@@ -13094,8 +13188,8 @@
                 "id": "fb-feed",
                 "label": "Facebook 主页",
                 "rule": "每日 1 条",
-                "value": "0/1",
-                "status": "miss",
+                "value": "1/1",
+                "status": "ok",
                 "platform": "Facebook",
                 "action": "post"
               },
@@ -13118,8 +13212,8 @@
                 "id": "x-post",
                 "label": "X 原创 / 转帖",
                 "rule": "每日 ≥5 条（≥2 带图）",
-                "value": "0/5",
-                "status": "miss",
+                "value": "5/5",
+                "status": "ok",
                 "platform": "X",
                 "action": "post"
               },
@@ -13127,8 +13221,8 @@
                 "id": "x-outbound",
                 "label": "X 热帖出站互动",
                 "rule": "每日 ≥5 条自然回复",
-                "value": "0/5",
-                "status": "miss",
+                "value": "5/5",
+                "status": "ok",
                 "platform": "X",
                 "action": "outbound"
               },
@@ -13136,8 +13230,8 @@
                 "id": "th-post",
                 "label": "Threads 原创 / 转帖",
                 "rule": "每日 ≥5 条（≥2 带图）",
-                "value": "0/5",
-                "status": "miss",
+                "value": "5/5",
+                "status": "ok",
                 "platform": "Threads",
                 "action": "post"
               },
@@ -13145,8 +13239,8 @@
                 "id": "th-outbound",
                 "label": "Threads 热帖出站互动",
                 "rule": "每日 ≥5 条自然回复",
-                "value": "0/5",
-                "status": "miss",
+                "value": "5/5",
+                "status": "ok",
                 "platform": "Threads",
                 "action": "outbound"
               },
@@ -13154,8 +13248,8 @@
                 "id": "yt-all",
                 "label": "YouTube 评论 & Shorts",
                 "rule": "评论 ≥1/日 · Shorts 0 条",
-                "value": "评 0/1",
-                "status": "miss",
+                "value": "评 2/1",
+                "status": "ok",
                 "platform": "YouTube",
                 "action": "ALL"
               }
@@ -13169,8 +13263,8 @@
                 "id": "dc-share",
                 "label": "Discord #garage-talk 分享",
                 "rule": "每日 2 条（早安图+下班片）",
-                "value": "1/2",
-                "status": "low",
+                "value": "2/2",
+                "status": "ok",
                 "platform": "Discord",
                 "action": "share"
               },
@@ -13196,8 +13290,8 @@
                 "id": "dc-qa",
                 "label": "Discord 成员 Q&A / 工单",
                 "rule": "每日实时值守与领奖跟进",
-                "value": "值守中",
-                "status": "idle",
+                "value": "已回 1 条",
+                "status": "ok",
                 "platform": "Discord",
                 "action": "reply"
               },
