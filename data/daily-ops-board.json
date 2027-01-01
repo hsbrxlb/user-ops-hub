@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T01:51:14+08:00",
+  "generated_at": "2027-01-02T06:30:45+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2027-01-02",
   "yesterday": "2027-01-01",
@@ -223,7 +223,7 @@
       "id": "discord-engagement",
       "label": "Discord 日常波次",
       "ok": true,
-      "count": 51
+      "count": 52
     },
     {
       "id": "discord-reply-drain",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 422
+      "count": 423
     },
     {
       "id": "daily-ops-ledger",
@@ -12272,10 +12272,10 @@
       "date": "2027-01-02",
       "is_today": true,
       "is_yesterday": false,
-      "total": 2,
+      "total": 3,
       "brands": {
         "OEDRO": {
-          "total": 2,
+          "total": 3,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -12485,7 +12485,7 @@
                 "outbound": 0,
                 "reply": 0,
                 "community": 1,
-                "share": 0
+                "share": 1
               },
               "targets": {
                 "post": 0,
@@ -12495,7 +12495,7 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 1,
+              "total": 2,
               "target_total": 3,
               "status": "low",
               "items": {
@@ -12510,7 +12510,14 @@
                     "source": "outbound-log"
                   }
                 ],
-                "share": []
+                "share": [
+                  {
+                    "time": "06:30",
+                    "summary": "发送日常互动帖（wave3·周六晚间趣片：车库修车翻车合集 Short）",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850510323449926/1588685926777884835",
+                    "source": "outbound-log"
+                  }
+                ]
               }
             }
           },
@@ -12594,17 +12601,17 @@
             {
               "platform": "Discord",
               "status": "low",
-              "actual": 1,
+              "actual": 2,
               "target": 3,
-              "missing": [
+              "missing": [],
+              "low": [
                 {
                   "action": "share",
                   "label": "生活分享",
-                  "actual": 0,
+                  "actual": 1,
                   "target": 2
                 }
               ],
-              "low": [],
               "over": []
             }
           ]
@@ -12936,8 +12943,8 @@
                 "id": "dc-share",
                 "label": "Discord #garage-talk 分享",
                 "rule": "每日 2 条（早安图+下班片）",
-                "value": "0/2",
-                "status": "miss",
+                "value": "1/2",
+                "status": "low",
                 "platform": "Discord",
                 "action": "share"
               },
