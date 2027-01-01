@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T13:40:38+08:00",
+  "generated_at": "2027-01-01T15:16:55+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2027-01-01",
   "yesterday": "2026-12-31",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 483
+      "count": 487
     },
     {
       "id": "daily-ops-ledger",
@@ -261,7 +261,7 @@
     "max_width": 1200,
     "max_kb": 220,
     "retention_days": 14,
-    "attached_count": 75
+    "attached_count": 78
   },
   "days": {
     "2026-12-19": {
@@ -12530,10 +12530,10 @@
       "date": "2027-01-01",
       "is_today": true,
       "is_yesterday": false,
-      "total": 31,
+      "total": 35,
       "brands": {
         "OEDRO": {
-          "total": 30,
+          "total": 34,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -12586,7 +12586,7 @@
             },
             "IG Story": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -12600,11 +12600,21 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 1,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "14:45",
+                    "summary": "发布 2027 新年大促 IG Story + FB Story 快拍",
+                    "url": "",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-ig-story-ad661ad164.webp",
+                    "screenshot_w": 1080,
+                    "screenshot_h": 1920
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -12650,7 +12660,7 @@
             },
             "FB Story": {
               "counts": {
-                "post": 0,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -12664,11 +12674,21 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 0,
+              "total": 1,
               "target_total": 0,
               "status": "idle",
               "items": {
-                "post": [],
+                "post": [
+                  {
+                    "time": "14:45",
+                    "summary": "发布 2027 新年大促 IG Story + FB Story 快拍",
+                    "url": "",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-fb-story-adb893d35d.webp",
+                    "screenshot_w": 1080,
+                    "screenshot_h": 1920
+                  }
+                ],
                 "outbound": [],
                 "reply": [],
                 "community": [],
@@ -12677,7 +12697,7 @@
             },
             "X": {
               "counts": {
-                "post": 5,
+                "post": 6,
                 "outbound": 5,
                 "reply": 0,
                 "community": 0,
@@ -12691,11 +12711,20 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 10,
+              "total": 11,
               "target_total": 10,
               "status": "ok",
               "items": {
                 "post": [
+                  {
+                    "time": "15:08",
+                    "summary": "发布 X 原创视频帖并开启 \\$60 付费试投（Gerson 6 个月 Wrangler JL 实测 40s 终版视频，首条自回复附官网博客链接；X Ads 计划 43594493 已 Active，日限 \\$25 硬止损 / 总上限 \\$60，投前粉丝基线 8,521）",
+                    "url": "https://x.com/oedroautoparts/status/2138889130373480642",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-x-b6fcc23b67.webp",
+                    "screenshot_w": 598,
+                    "screenshot_h": 811
+                  },
                   {
                     "time": "09:06",
                     "summary": "发布 X 原创纯文帖（X-5，2027 第一天全车型车库真实自查趣味互动，首条自回复附 Discord 社媒专用邀请链）",
@@ -12936,7 +12965,7 @@
               "counts": {
                 "post": 0,
                 "outbound": 0,
-                "reply": 1,
+                "reply": 2,
                 "community": 1,
                 "share": 2
               },
@@ -12948,13 +12977,19 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 4,
+              "total": 5,
               "target_total": 3,
               "status": "ok",
               "items": {
                 "post": [],
                 "outbound": [],
                 "reply": [
+                  {
+                    "time": "14:42",
+                    "summary": "回复 Discord 成员适配求助（#fitment-install-help Ram RHO 帖子回复 @e.m0424，说明暂未验证 2026 Ram RHO 宽体踏板适配并邀其发门槛实拍核对支架）",
+                    "url": "https://discord.com/channels/1518518326551121980/1588064807331041463/1588447372923379824",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "09:13",
                     "summary": "回复 Discord 成员领码求助 2 人（自动回复/工单引导 @DocOck 与 @Ismael 前往领码频道点击 Get my code）",
@@ -13262,8 +13297,8 @@
                 "id": "ig-story",
                 "label": "IG Story 快拍",
                 "rule": "另算 · 建议 3–5 帧",
-                "value": "0 帧",
-                "status": "low",
+                "value": "1 帧",
+                "status": "ok",
                 "platform": "IG Story",
                 "action": "post"
               },
@@ -13280,8 +13315,8 @@
                 "id": "fb-story",
                 "label": "FB Story 快拍",
                 "rule": "活动/日常同步",
-                "value": "按需",
-                "status": "idle",
+                "value": "1 帧",
+                "status": "ok",
                 "platform": "FB Story",
                 "action": "post"
               }
@@ -13295,7 +13330,7 @@
                 "id": "x-post",
                 "label": "X 原创 / 转帖",
                 "rule": "每日 ≥5 条（≥2 带图）",
-                "value": "5/5",
+                "value": "6/5",
                 "status": "ok",
                 "platform": "X",
                 "action": "post"
@@ -13373,7 +13408,7 @@
                 "id": "dc-qa",
                 "label": "Discord 成员 Q&A / 工单",
                 "rule": "每日实时值守与领奖跟进",
-                "value": "已回 1 条",
+                "value": "已回 2 条",
                 "status": "ok",
                 "platform": "Discord",
                 "action": "reply"
