@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T01:30:53+08:00",
+  "generated_at": "2027-01-02T01:51:14+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2027-01-02",
   "yesterday": "2027-01-01",
@@ -261,7 +261,7 @@
     "max_width": 1200,
     "max_kb": 220,
     "retention_days": 14,
-    "attached_count": 78
+    "attached_count": 77
   },
   "days": {
     "2026-12-20": {
@@ -11389,15 +11389,15 @@
       "date": "2027-01-01",
       "is_today": false,
       "is_yesterday": true,
-      "total": 35,
+      "total": 34,
       "brands": {
         "OEDRO": {
-          "total": 34,
+          "total": 33,
           "target_total": 26,
           "platforms": {
             "Instagram": {
               "counts": {
-                "post": 2,
+                "post": 1,
                 "outbound": 0,
                 "reply": 0,
                 "community": 0,
@@ -11413,9 +11413,9 @@
               "max_targets": {
                 "post": 1
               },
-              "total": 2,
+              "total": 1,
               "target_total": 1,
-              "status": "over",
+              "status": "ok",
               "items": {
                 "post": [
                   {
@@ -11426,15 +11426,6 @@
                     "screenshot": "assets/daily-board-shots/2027-01-01/oedro-instagram-3414b9bd5d.webp",
                     "screenshot_w": 640,
                     "screenshot_h": 640
-                  },
-                  {
-                    "time": "09:01",
-                    "summary": "发布 IG 主页 3 图原生轮播帖（IG-1，2025-2026 Tesla Model Y Juniper 5座 9 件套全天候脚垫+椅背+尾箱+前备箱实装与晒平贴合技巧，关闭同步 Threads）",
-                    "url": "https://www.instagram.com/oedroautoparts/p/DhokpVOn81U/",
-                    "source": "outbound-log",
-                    "screenshot": "assets/daily-board-shots/2027-01-01/oedro-instagram-a13884491f.webp",
-                    "screenshot_w": 947,
-                    "screenshot_h": 612
                   }
                 ],
                 "outbound": [],
@@ -11884,24 +11875,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Instagram",
-              "status": "over",
-              "actual": 2,
-              "target": 1,
-              "missing": [],
-              "low": [],
-              "over": [
-                {
-                  "action": "post",
-                  "label": "发帖",
-                  "actual": 2,
-                  "max": 1
-                }
-              ]
-            }
-          ]
+          "gaps": []
         },
         "Cozeware": {
           "total": 1,
@@ -12147,8 +12121,8 @@
                 "id": "ig-feed",
                 "label": "IG 主页 Feed / Reel",
                 "rule": "每日 1 条 · 硬上限 1",
-                "value": "2/1 超限",
-                "status": "over",
+                "value": "1/1",
+                "status": "ok",
                 "platform": "Instagram",
                 "action": "post"
               },
