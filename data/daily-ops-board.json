@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T08:49:30+08:00",
+  "generated_at": "2027-01-02T10:30:45+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2027-01-02",
   "yesterday": "2027-01-01",
@@ -235,7 +235,7 @@
       "id": "outbound-log",
       "label": "外发总记录",
       "ok": true,
-      "count": 447
+      "count": 452
     },
     {
       "id": "daily-ops-ledger",
@@ -261,7 +261,7 @@
     "max_width": 1200,
     "max_kb": 220,
     "retention_days": 14,
-    "attached_count": 89
+    "attached_count": 93
   },
   "days": {
     "2026-12-20": {
@@ -12272,10 +12272,10 @@
       "date": "2027-01-02",
       "is_today": true,
       "is_yesterday": false,
-      "total": 27,
+      "total": 32,
       "brands": {
         "OEDRO": {
-          "total": 27,
+          "total": 32,
           "target_total": 26,
           "platforms": {
             "Instagram": {
@@ -12419,7 +12419,7 @@
             },
             "X": {
               "counts": {
-                "post": 5,
+                "post": 7,
                 "outbound": 5,
                 "reply": 0,
                 "community": 0,
@@ -12433,11 +12433,26 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 10,
+              "total": 12,
               "target_total": 10,
               "status": "ok",
               "items": {
                 "post": [
+                  {
+                    "time": "10:15",
+                    "summary": "发布 X 原创双图帖（2027 周边共创帽子+T恤亮棚双图邀约，主帖无外链，首条自回复挂 Discord 社媒专用邀请链与官网）",
+                    "url": "https://x.com/oedroautoparts/status/2139183852870672475",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-02/oedro-x-a3fc4edd39.webp",
+                    "screenshot_w": 598,
+                    "screenshot_h": 512
+                  },
+                  {
+                    "time": "10:04",
+                    "summary": "暂停止损 X Ads 计划 43594493（Gerson 40s 视频试投实耗 $38.44、省下余款 $21.56：18,011 播放 546 赞但 0 真评论、0 链接点击、净粉 -1 仅 1 归因涨粉，触发 $25 硬止损立刻暂停并刷新核实 Paused）",
+                    "url": "",
+                    "source": "outbound-log"
+                  },
                   {
                     "time": "08:40",
                     "summary": "发布 X 原创图文帖（X-1，3D 下沉式镂空踏板冬季防滑排水剖面图，全车型，无外链）",
@@ -12523,7 +12538,7 @@
             },
             "Threads": {
               "counts": {
-                "post": 5,
+                "post": 6,
                 "outbound": 5,
                 "reply": 0,
                 "community": 0,
@@ -12537,11 +12552,20 @@
                 "share": 0
               },
               "max_targets": {},
-              "total": 10,
+              "total": 11,
               "target_total": 10,
               "status": "ok",
               "items": {
                 "post": [
+                  {
+                    "time": "10:19",
+                    "summary": "发布 Threads 原创双图帖（2027 周边共创帽子+T恤亮棚双图邀约，474 字符精简过检版，含 Discord 社媒专用链与官网）",
+                    "url": "https://www.threads.com/@oedroautoparts/post/DhrSeIYlF7K",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-02/oedro-threads-d07b00538d.webp",
+                    "screenshot_w": 638,
+                    "screenshot_h": 689
+                  },
                   {
                     "time": "08:43",
                     "summary": "发布 Threads 原创图文帖（T-3，三折货箱盖边缘密封条 3D 剖面结构演示）",
@@ -12670,8 +12694,8 @@
                 "post": 0,
                 "outbound": 0,
                 "reply": 0,
-                "community": 1,
-                "share": 1
+                "community": 2,
+                "share": 2
               },
               "targets": {
                 "post": 0,
@@ -12681,14 +12705,23 @@
                 "share": 2
               },
               "max_targets": {},
-              "total": 2,
+              "total": 4,
               "target_total": 3,
-              "status": "low",
+              "status": "ok",
               "items": {
                 "post": [],
                 "outbound": [],
                 "reply": [],
                 "community": [
+                  {
+                    "time": "10:08",
+                    "summary": "发送 2027 周边共创 T 恤 3 选 1 研究帖与 7 天原生可点击投票卡片（附亮棚 3 拼 + A/B/C 三张单图，#oedro-study 论坛帖与原生单选投票双齐）",
+                    "url": "https://discord.com/channels/1518518326551121980/1588740336547663964/1588740805927899343",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-02/oedro-discord-aaaa1fa89e.webp",
+                    "screenshot_w": 709,
+                    "screenshot_h": 811
+                  },
                   {
                     "time": "01:30",
                     "summary": "发送日常互动帖（wave2·周六午休原生投票：满油箱周六去哪儿）",
@@ -12697,6 +12730,15 @@
                   }
                 ],
                 "share": [
+                  {
+                    "time": "10:10",
+                    "summary": "发送生活分享与 2027 周边共创双图公告",
+                    "url": "https://discord.com/channels/1518518326551121980/1518850161827123280/1588741332581744732",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-02/oedro-discord-8b3ba4e3d6.webp",
+                    "screenshot_w": 1200,
+                    "screenshot_h": 582
+                  },
                   {
                     "time": "06:30",
                     "summary": "发送日常互动帖（wave3·周六晚间趣片：车库修车翻车合集 Short）",
@@ -12707,24 +12749,7 @@
               }
             }
           },
-          "gaps": [
-            {
-              "platform": "Discord",
-              "status": "low",
-              "actual": 2,
-              "target": 3,
-              "missing": [],
-              "low": [
-                {
-                  "action": "share",
-                  "label": "生活分享",
-                  "actual": 1,
-                  "target": 2
-                }
-              ],
-              "over": []
-            }
-          ]
+          "gaps": []
         },
         "Cozeware": {
           "total": 0,
@@ -13002,7 +13027,7 @@
                 "id": "x-post",
                 "label": "X 原创 / 转帖",
                 "rule": "每日 ≥5 条（≥2 带图）",
-                "value": "5/5",
+                "value": "7/5",
                 "status": "ok",
                 "platform": "X",
                 "action": "post"
@@ -13020,7 +13045,7 @@
                 "id": "th-post",
                 "label": "Threads 原创 / 转帖",
                 "rule": "每日 ≥5 条（≥2 带图）",
-                "value": "5/5",
+                "value": "6/5",
                 "status": "ok",
                 "platform": "Threads",
                 "action": "post"
@@ -13053,8 +13078,8 @@
                 "id": "dc-share",
                 "label": "Discord #garage-talk 分享",
                 "rule": "每日 2 条（早安图+下班片）",
-                "value": "1/2",
-                "status": "low",
+                "value": "2/2",
+                "status": "ok",
                 "platform": "Discord",
                 "action": "share"
               },
@@ -13062,7 +13087,7 @@
                 "id": "dc-poll",
                 "label": "Discord 每日原生投票",
                 "rule": "每日 1 条可点投票卡",
-                "value": "1/1",
+                "value": "2/1",
                 "status": "ok",
                 "platform": "Discord",
                 "action": "community"
@@ -13071,7 +13096,7 @@
                 "id": "dc-study",
                 "label": "Discord #oedro-study 研究卡",
                 "rule": "每周 1–2 次产品/周边投票",
-                "value": "近7天 4 条",
+                "value": "近7天 5 条",
                 "status": "ok",
                 "platform": "Discord",
                 "action": "ALL"
