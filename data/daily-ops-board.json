@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T10:30:45+08:00",
+  "generated_at": "2027-01-02T13:35:52+08:00",
   "timezone": "Asia/Shanghai",
   "today": "2027-01-02",
   "yesterday": "2027-01-01",
@@ -205,7 +205,7 @@
       "id": "post-tracker",
       "label": "发帖 Tracker",
       "ok": true,
-      "count": 126
+      "count": 136
     },
     {
       "id": "social-patrol",
@@ -261,7 +261,7 @@
     "max_width": 1200,
     "max_kb": 220,
     "retention_days": 14,
-    "attached_count": 93
+    "attached_count": 94
   },
   "days": {
     "2026-12-20": {
@@ -12455,24 +12455,6 @@
                   },
                   {
                     "time": "08:40",
-                    "summary": "发布 X 原创图文帖（X-1，3D 下沉式镂空踏板冬季防滑排水剖面图，全车型，无外链）",
-                    "url": "https://x.com/oedroautoparts/status/2139159808255328457",
-                    "source": "outbound-log",
-                    "screenshot": "assets/daily-board-shots/2027-01-02/oedro-x-d3700b88d5.webp",
-                    "screenshot_w": 1196,
-                    "screenshot_h": 1582
-                  },
-                  {
-                    "time": "08:40",
-                    "summary": "发布 X 原创图文帖（X-2，2026 现代胜达混动原车裸地毯与冬季融雪盐斑提醒实拍，无外链）",
-                    "url": "https://x.com/oedroautoparts/status/2139159864358359423",
-                    "source": "outbound-log",
-                    "screenshot": "assets/daily-board-shots/2027-01-02/oedro-x-e5feb54669.webp",
-                    "screenshot_w": 1196,
-                    "screenshot_h": 1244
-                  },
-                  {
-                    "time": "08:40",
                     "summary": "发布 X 原创图文帖",
                     "url": "https://x.com/oedroautoparts/status/2139159912936800729",
                     "source": "outbound-log",
@@ -12497,6 +12479,24 @@
                     "screenshot": "assets/daily-board-shots/2027-01-02/oedro-x-875cada8d1.webp",
                     "screenshot_w": 1196,
                     "screenshot_h": 534
+                  },
+                  {
+                    "time": "08:40",
+                    "summary": "发布 X 原创图文帖（X-1，3D 下沉式镂空踏板冬季防滑排水剖面图，全车型，无外链）",
+                    "url": "https://x.com/oedroautoparts/status/2139159808255328457",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-02/oedro-x-d3700b88d5.webp",
+                    "screenshot_w": 1196,
+                    "screenshot_h": 1582
+                  },
+                  {
+                    "time": "08:40",
+                    "summary": "发布 X 原创图文帖（X-2，2026 现代胜达混动原车裸地毯与冬季融雪盐斑提醒实拍，无外链）",
+                    "url": "https://x.com/oedroautoparts/status/2139159864358359423",
+                    "source": "outbound-log",
+                    "screenshot": "assets/daily-board-shots/2027-01-02/oedro-x-e5feb54669.webp",
+                    "screenshot_w": 1196,
+                    "screenshot_h": 1244
                   }
                 ],
                 "outbound": [
